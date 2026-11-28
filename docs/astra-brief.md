@@ -1,288 +1,533 @@
-# Brief for Astra: marking, linking and grading the bhakti books and Avvaiyar
+# Brief for Astra: completing the bhakti canon, Avvaiyar, Vallalar and Bharathiyar
 
-This is the complete brief for an agent (Astra) to bring the last parsed books into the graph. It is in
-three parts: the methodology (what has to happen and why), the stages with their acceptance checks,
-and the prompts to run, copy-ready. Read all of it before starting.
+You are Astra (GPT 6.2). This brief is everything you need to continue a knowledge graph of Tamil
+literature that other agents built over many sessions: what is there, what to add, the method every
+earlier wave followed, how to keep the Tamil Corpus Atlas and the other pages current as you go, the
+checks that say a stage is done, and copy-ready prompts. Read it all before you change anything.
 
-Repository: `/Users/harilakshmanan/Cursor/cosci_knowledge_graph` (private). Commit straight to `main`;
-the owner pushes. Python is always `python3 -I`, standard library only; install nothing.
-
----
-
-## 1. What is being added
-
-Every book below is already parsed into `kg/core/` (Tamil text, numbered, with its place in the work).
-None is marked, linked or graded. Together they are about 21,000 units, as much as the whole graph
-holds now (40 books, 20,606 verses).
-
-| Book (kg/core file) | Units | What it is | Field set | New group |
-|---|---|---|---|---|
-| Tiruvasagam (`tiruvasagam.jsonl`) | 661 stanzas, 51 hymns | Manikkavasagar, Thirumurai 8 | `bhakti` | `thirumurai` |
-| Thirumurai 11 + Thiruvisaippa, Thirupallandu (`thirumurai.jsonl`, thirumurai 9 and 11) | 1,720 | Karaikkal Ammaiyar, Pattinathu Pillaiyar, Nakkirar, Kapilar, Paranar, Cheraman, Karuvur Devar, Nambiyandar Nambi | `bhakti` | `thirumurai` |
-| Thirukkovaiyar (`thirumurai.jsonl`, thirumurai 8, work திருக்கோவையார்) | 400 | Manikkavasagar's akam kovai | `akam` | `thirumurai` |
-| Thevaram (`thirumurai.jsonl`, thirumurai 1-7) | 8,141 verses, 795 pathigams | Sambandar, Appar, Sundarar | `bhakti` (per pathigam) | `thirumurai` |
-| Periya Puranam (`thirumurai.jsonl`, thirumurai 12) | 4,286 | Sekkizhar, the lives of the 63 Nayanmars | `narrative` | `thirumurai` |
-| Nalayira Divya Prabandham (`prabandham.jsonl`) | 3,961 pasurams, 25 works | the twelve Alvars | `bhakti` (per decade; andadhis and Thiruppavai per verse) | `prabandham` |
-| Avvaiyar (`avvaiyar.jsonl`) | 274 | Aathichudi, Kondrai Vendhan, Nalvazhi, Moodurai | `ethics` | `ethics` |
-| Tholkappiyam (`tholkappiyam.jsonl`) | 1,603 nurpas | the grammar | frame only (tags, no links) | `grammar` |
-
-The Nayanmars' works are the Thirumurai (1-7 Thevaram, 8 Tiruvasagam and Thirukkovaiyar, 9 Thiruvisaippa
-and Thirupallandu, 11 the twelve poets, 12 Periya Puranam; Thirumurai 10 is the Tirumanthiram, already
-in the graph). The Alvars' works are the Prabandham. Both are already parsed.
-
-**Order** (from `docs/next-books.md`, most relevant to the graph's questions first):
-1. Tiruvasagam (pilot of the `bhakti` field set; 661 is a good pilot size)
-2. Thirumurai 11 and 9 (the Thirumurai that argues rather than praises: Karaikkal Ammaiyar, Pattinathar)
-3. Prabandham: Thiruvaimozhi first (1,102), then the Mudhal Alvars' andadhis, Thiruppavai, Periya
-   Thirumozhi and the rest
-4. Avvaiyar (one batch, ethics field set, no new engineering)
-5. Thirukkovaiyar (akam field set, no new engineering)
-6. Thevaram (per pathigam, the largest batch)
-7. Periya Puranam (narrative field set, like the epics)
-8. Tholkappiyam frame tags (`docs/tholkappiyam-tagging-brief.md`; the 2% pilot is in
-   `kg/themes/tholkappiyam_pilot/`)
+Repository: `/Users/harilakshmanan/Cursor/cosci_knowledge_graph` (private). You work on `main`.
 
 ---
 
-## 2. Methodology
+## 0. Standing rules (never break these)
 
-The graph's credibility rests on four rules. Every earlier wave followed them; follow them exactly.
+1. **Python** is always `python3 -I`, standard library only. Install nothing. No pip, no npm.
+2. **Commits** go straight to `main`, one per stage or wave, with the numbers in the message. **Never
+   push** (the owner pushes). Never rewrite git history. Never force anything.
+3. **The Tamil is the source.** Readings are written from the Tamil, in your own words.
+4. **Modern (in-copyright) translations and commentaries are references only.** They may be consulted
+   to check a hard sense. They are **never quoted, never closely paraphrased, never put in a grading
+   packet, never exported** to `viz/` or `site/`, and never shown to a grader. They are:
+   - `kg/core/tiruvasagam.jsonl` field `hart`
+   - `kg/core/avvaiyar.jsonl` fields `shanmuganar` and `ramabharathi`
+   - T. N. Ramachandran's English Bharathiyar (Project Madurai pmuni0992-pmuni1010) and any other
+     translation or commentary whose author died after 1960 or whose date you cannot establish
+   - Public-domain witnesses that may be read freely (still never copied into a reading): Pope's 1900
+     Tiruvasagam (`pope`), Arumuga Navalar (`navalar`), Parimelazhagar, Manakkudavar.
+5. **No web search for meanings.** The only sources are the files in the repository.
+6. **Siddha, yogic and medical content is history, never practice or remedy.** Say what the text says.
+7. **Graders are blind.** A grader sees only its packet and the grader brief, in a context that has
+   never seen the marks, the marker's reasoning, earlier grades or the answer key. If you cannot spawn
+   separate agents, run each grader as a fresh session or API call with only those two files. **Never
+   grade links you proposed in the same context.**
+8. **Report honestly.** Low sound rates, failed checks and skipped steps go in the report as they are.
+9. **Do not touch** `site/nilai/v4/chapters.json`, `site/nilai/v4/story.json` content other than the
+   counts named in section 6, `site/unarvu.html`, `site/nilai.html`, `site/nilai/index.html`,
+   `site/nilai/v2/`, `research-atlas/`, or anything under `data/private/` and `data/incoming/`.
 
-### 2.1 Mark, then propose links, then grade blind
+---
 
-1. **Marking.** A marker agent reads one chapter (a run of verses, a hymn, a decade) from the Tamil and
-   writes `kg/themes/<book>/chNNN.json`: per verse a `reading` in its own words, 1-4 `concepts` from
-   `kg/themes/concepts.json`, optional `nuance`, `uncertain` where the sense is not secure, and the
-   field set's own fields; per chapter a `chapter_theme`; and a few `links` with a `type`, a `note`
-   and a `teaches` sentence (what the pairing shows that neither verse shows alone).
-2. **Linking** is part of marking: links may point within the book or to any marked verse in the graph
-   (`<book>:<key>`). Most verses need none. A link must teach something; shared topic is not a link.
-3. **Grading.** Every proposed link is graded **blind** by **two** grader agents who see only a packet
-   (the two verses' Tamil and readings, the type, note and teaches) and the grader brief, never the
-   marker's identity, never earlier grades. Hidden **calibration links** of known grade are mixed in.
-   Grades: `sound`, `weak`, `forced`, `wrong`; plus `teaches_holds` and an optional `better_type`.
-4. **Merge.** The **strictest** grade of the two counts. Only `sound` links become threads in Nilai and
-   bright bridges in the atlas.
+## 1. Where things are
 
-### 2.2 Read the Tamil, never a modern translation or commentary
+| Path | What it is |
+|---|---|
+| `data/catalog/works.jsonl` | Project Madurai's catalogue: `title`, `author`, `text_ids` (`utf8__pmuniNNNN` -> `data/text/pmuniNNNN.txt`) |
+| `data/text/*.txt` | The mirrored Tamil e-texts: licence header, `=== BODY ===`, text, `=== FOOTER ===`; headings start with `#` |
+| `kg/core/<book>.jsonl` | Parsed books: one record per unit, `id`, numbering, place in the work, `tamil` |
+| `kg/themes/<book>/chNNN.json` | The marks: one file per chapter (readings, concepts, fields, links) |
+| `kg/themes/concepts.json` | The shared concept list (reuse ids; add only when nothing fits) |
+| `kg/themes/concept_categories.json` | The 13-category taxonomy every concept must sit in |
+| `kg/themes/SCHEMA.md` | The base marking schema (Kural) every brief extends |
+| `kg/themes/sangam_grading/<run>/` | Every grading run: `packet_N.md`, `key.json`, `graded/packet_N.<grader>.json`, `scores.json` |
+| `kg/groups/` | The built graph: per group `nodes.jsonl`, `edges.jsonl`, `link_audit.json`; `all_link_audit.json`, `bridges.jsonl`, `bridges_summary.json`, `index.json` |
+| `kg/kural/`, `kg/naladiyar/`, `kg/tirumanthiram/`, `kg/thiruppugazh/`, `kg/siddhar/` | The five older graphs, kept as they are |
+| `viz/index.html` + `viz/data_*.js` | **The Tamil Corpus Atlas** and its data shards (written by `scripts/export_viz.py`) |
+| `site/nilai/v4/` | Nilai v4 (`build.py` builds `index.html`; it reads the graph for its counts and constellation) |
+| `docs/report/index.html` | The methods report (written by `scripts/gen_report.py`) |
+| `public/` | The publishable static site (written by `scripts/build_publish.py`; gitignored) |
+| `docs/corpus-groups.md`, `docs/corpus-summary.md`, `docs/next-books.md` | Group definitions, the corpus summary, the reading order |
 
-- Readings rest on the Tamil. Old public-domain renderings may be read as witnesses (Pope's 1900
-  Tiruvasagam is in the record as `pope`), never copied.
-- **In-copyright material in these records must never be shown to a marker or grader, quoted, or used:**
-  - `kg/core/tiruvasagam.jsonl` field `hart` (a modern translation)
-  - `kg/core/avvaiyar.jsonl` field `shanmuganar` (a modern commentary); treat `ramabharathi` as modern
-    unless its date is verified
-  - **These fields are committed in the repository today.** Stage 0 strips them from the working tree
-    (see below); removing them from git history is the owner's decision (`scripts/git_strip_modern_commentary.py`).
-- No web search for meanings. A short true reading beats a full confident one; use `uncertain`.
+Scripts you will use (each has a docstring; read it before running):
 
-### 2.3 What to watch for in bhakti verse
+| Script | Does |
+|---|---|
+| `scripts/book_marks.py <book> chapters / show N / check N` | List a book's chapters, print one for marking, validate marks |
+| `scripts/book_marks.py index OUT` | One line per marked verse of every finished book (for finding link targets) |
+| `scripts/make_sangam_packets.py OUTDIR book:ch ...` | Build blind grading packets with hidden calibration links |
+| `scripts/score_sangam_grades.py OUTDIR` | Score a run: grades, calibration, agreement (kappa) |
+| `scripts/merge_sangam_grades.py` | Merge every run into `kg/groups/*/link_audit.json` and `all_link_audit.json` |
+| `scripts/build_group_graphs.py` | Build `kg/groups/` from the marks and the merged audit |
+| `scripts/export_viz.py` | Write the atlas shards `viz/data_*.js` |
+| `scripts/gen_report.py` | Rebuild `docs/report/index.html` (run from the repo root) |
+| `site/nilai/v4/validate_chapters.py`, `site/nilai/v4/build.py` | Check and rebuild Nilai v4 |
+| `scripts/build_publish.py` | Rebuild `public/` and check every local link |
 
-These are the failure modes the graders in earlier waves found most often, adapted to the new books:
+Worked examples to read before writing any brief or mark: `kg/themes/kural/ch038.json`,
+`kg/themes/tirumanthiram/ch004.json`, `kg/themes/thiruppugazh/ch004.json`, a Siddhar chapter,
+an epic chapter (`kg/themes/manimekalai/`), and the briefs `docs/thiruppugazh-marking-brief.md`,
+`docs/epic-marking-brief.md`, `docs/sangam-grader-brief.md`, `docs/epic-grader-brief.md`.
 
-- **Stock praise is not a theme.** Siva's matted hair, the Ganga, the burning of the three cities,
-  Vishnu's ten forms, the conch and discus appear in almost every hymn. Concepts and links mark what
-  is distinctive in a hymn, not its epithets.
+---
+
+## 2. What you are adding
+
+### 2.1 Already parsed (in `kg/core/`), not yet marked
+
+| Book key (new) | Source | Units | What it is | Field set | Group |
+|---|---|---|---|---|---|
+| `tiruvasagam` | `tiruvasagam.jsonl` | 661 stanzas, 51 hymns | Manikkavasagar, Thirumurai 8 | `song` | `thirumurai` |
+| `thiruvisaippa` | `thirumurai.jsonl`, thirumurai 9 | 301 | Thiruvisaippa (288) and Thirupallandu (13): nine poets | `song` | `thirumurai` |
+| `thirumurai11` | `thirumurai.jsonl`, thirumurai 11 | 1,419 | Karaikkal Ammaiyar, Pattinathu Pillaiyar, Nakkirar, Kapilar, Paranar, Cheraman, Nambiyandar Nambi and others | `song` | `thirumurai` |
+| `thirukkovaiyar` | `thirumurai.jsonl`, thirumurai 8 | 400 | Manikkavasagar's akam kovai | `akam` | `thirumurai` |
+| `thevaram` | `thirumurai.jsonl`, thirumurai 1-7 | 8,141 verses in 795 pathigams | Sambandar, Appar, Sundarar | `song`, **unit = pathigam** | `thirumurai` |
+| `periya_puranam` | `thirumurai.jsonl`, thirumurai 12 | 4,286 | Sekkizhar, the lives of the 63 Nayanmars | `narrative` | `thirumurai` |
+| `prabandham` | `prabandham.jsonl` | 3,961 pasurams, 25 works | the twelve Alvars | `song`, unit = decade where the work has decades, else verse | `prabandham` |
+| `avvaiyar` | `avvaiyar.jsonl` | 274 | Aathichudi, Kondrai Vendhan, Nalvazhi, Moodurai | `ethics` | `ethics` |
+| `tholkappiyam` | `tholkappiyam.jsonl` | 1,603 nurpas | the grammar | frame tags only (`docs/tholkappiyam-tagging-brief.md`) | `grammar` |
+
+The Nayanmars' works are the Thirumurai (1-7 Thevaram; 8 Tiruvasagam and Thirukkovaiyar; 9 Thiruvisaippa
+and Thirupallandu; 10 the Tirumanthiram, already in the graph; 11 the twelve poets; 12 Periya Puranam).
+The Alvars' works are the Prabandham. `thirumurai.jsonl` holds several works: each gets its own book
+key, filtered by the record's `thirumurai` (and `work`) field, so ids, chapters and links stay per work.
+
+### 2.2 To ingest first (mirrored in `data/text/`, not yet parsed)
+
+**Vallalar (இராமலிங்க அடிகள், 1823-1874): Thiruvarutpa.** Public domain. Book key `arutpa`, group
+`modern`, field set `song`.
+
+| Part | Verses (printed) | Project Madurai files |
+|---|---|---|
+| Thirumurai 1 | 1-570 | pmuni0018_01, pmuni0018_02 |
+| Thirumurai 2.1 | 571-1006 | pmuni0018_01, pmuni0018_02 |
+| Thirumurai 2.2 | 1007-1958 | pmuni0136_01, pmuni0136_02 |
+| Thirumurai 3 | 1959-2570 | pmuni0124 |
+| Thirumurai 4 | 2571-3028 | pmuni0125 |
+| Thirumurai 5 | 3029-3266 | pmuni0128 |
+| Thirumurai 6.1 | 3267-3871 | pmuni0130 |
+| Thirumurai 6.2 | 3872-4614 | pmuni0135_01, pmuni0135_02 |
+| Thirumurai 6.3 | 4615-5818 | pmuni0146_01, pmuni0146_02 |
+| Thanippadalgal | (separate numbering) | pmuni0135_01, pmuni0135_02 |
+| Arutperunjothi Agaval, Vadivudai Manikka Malai | (lines; agaval) | pmuni0031 |
+
+Unit: the pathigam for Thirumurai 1-5 (as the Thevaram); the verse for Thirumurai 6 (the mature,
+mystical and reforming songs: the Arutperunjothi, the critique of caste, ritual and religion, the
+deathless body; mark these closely); the Agaval in units of 15-30 lines at sense breaks (like
+`kg/core/silappathikaram_units.jsonl`).
+
+**Bharathiyar (சி. சுப்பிரமணிய பாரதியார், 1882-1921): the poetry only.** Public domain (the Tamil Nadu
+government nationalised his works in 1949). Book key `bharathi`, group `modern`. Prose is excluded
+(essays, stories, the Gita translation, Gnanaratham, Chandrikaiyin Kathai).
+
+| Collection | Project Madurai file | Unit | Field set |
+|---|---|---|---|
+| Desiya Geethangal (national songs) | pmuni0012_01 | poem | `song` |
+| Deiva Paadalgal (devotional songs) | pmuni0012_02 | poem | `song` |
+| Gnana Paadalgal, Palvagai Paadalgal, Suya Sarithai (verse) | pmuni0021 | poem | `song` |
+| Kannan Paattu, Kuyil Paattu, Paadalgal 3 | pmuni0049 | poem (Kannan Paattu); units of 15-30 lines (Kuyil Paattu) | `song`; Kuyil Paattu `narrative` |
+| Panchali Sabatham, parts 1 and 2 | pmuni0091, pmuni0888 | units of 15-30 lines at sense breaks | `narrative` |
+| Vinayagar Nanmanimalai | pmuni0245 | verse | `song` |
+
+Check each file's licence header and headings before parsing; if a collection is split oddly across
+files, follow the headings, not the file boundaries, and record what you found in the parser's docstring.
+
+### 2.3 Order of work
+
+1. Stage 0 engineering (section 5), including the two ingests.
+2. **Tiruvasagam** as the pilot of the `song` field set.
+3. **Thirumurai 11 and Thiruvisaippa** (the Thirumurai that argues: Karaikkal Ammaiyar, Pattinathar).
+4. **Prabandham**: Thiruvaimozhi first (1,102), then the Mudhal Alvars' andadhis, Thiruppavai,
+   Nachiyar Thirumozhi, Periyalvar Thirumozhi, Periya Thirumozhi, the rest.
+5. **Vallalar, Thirumurai 6 first** (the Arutperunjothi Agaval and 3267-5818), then 1-5.
+6. **Bharathiyar**: Gnana Paadalgal and Kannan Paattu first, then the national and devotional songs,
+   Kuyil Paattu, Panchali Sabatham.
+7. **Avvaiyar** (ethics field set, one batch).
+8. **Thirukkovaiyar** (akam field set).
+9. **Thevaram** (per pathigam; the largest batch).
+10. **Periya Puranam** (narrative field set).
+11. **Tholkappiyam** frame tags (`docs/tholkappiyam-tagging-brief.md`; pilot in `kg/themes/tholkappiyam_pilot/`).
+
+Waves of up to ~40 chapters, each graded and built before the next is marked. Update the atlas after
+every wave (section 6), so the work is visible as it grows.
+
+---
+
+## 3. The method (what every earlier wave did)
+
+### 3.1 Mark
+
+A marker reads one chapter from the Tamil and writes `kg/themes/<book>/chNNN.json`:
+- per chapter: `chapter_theme` (one or two sentences), optional `structure_note`, `source_issues`;
+- per unit ("verse" in the schema): `reading` (one to three sentences in the marker's own words),
+  `concepts` (1-4 ids, most central first), optional `nuance` (what a quick reader would miss), and
+  `uncertain: true` when the sense depends on a doubtful word split, an obscure word, an allusion the
+  marker cannot identify, or a corrupt line; plus the field set's fields (3.3);
+- `links`: each `{a, b, type, note, teaches}`; `b` is a key in the same book or `<book>:<key>` anywhere
+  in the graph; `type` is one of `tension`, `agrees`, `develops`, `qualifies`, `same_image`,
+  `parallel_domain`; `note` says what each verse does; `teaches` says what the pairing shows that
+  neither verse shows alone. At most three links per unit; most units need none;
+- `new_concepts`: `{id, tamil, gloss, label_source}`, only when nothing in `concepts.json` fits, and
+  each must be placed in a category of `concept_categories.json`.
+
+### 3.2 Grade blind, merge strictest
+
+1. `make_sangam_packets.py` shuffles every proposed link of the chosen chapters into packets (at most
+   `PER_PACKET` links each) and mixes in hidden **calibration links** of known grade. The answers go to
+   `key.json`, never into a packet.
+2. **Two graders per packet** (`g1`, `g2`), each blind (rule 7), grade every link `sound`, `weak`,
+   `forced` or `wrong`, with `teaches_holds`, an optional `better_type` and a reason citing the Tamil;
+   Part B is a blind re-tag of the field set's experimental fields.
+3. `score_sangam_grades.py` reports grades, calibration (each grader against the known grades) and
+   agreement (exact, Cohen's kappa).
+4. `merge_sangam_grades.py` keeps the **strictest** grade per link. Only `sound` links are threads in
+   Nilai and bright bridges in the atlas.
+
+### 3.3 The `song` field set (new; for Thirumurai, Prabandham, Vallalar, Bharathiyar)
+
+Per unit, in addition to SCHEMA.md's fields:
+
+| Field | Required | Values |
+|---|---|---|
+| `voice` | yes | `poet` (the poet's own voice) / `nayaki` (the poet as the woman in love with the god) / `mother` / `friend` / `devotee` (a voice addressing other devotees) / `god` / `other` (+ `voice_note`) |
+| `akam_frame` | when `voice` is `nayaki`, `mother` or `friend` | `{thinai, situation, line}`: the akam convention reused |
+| `deity` | when named | the form named, as the Tamil names it (`அம்பலவாணன்`, `அரங்கன்`, `அருட்பெருஞ்சோதி`, `கண்ணன்`, `பராசக்தி`) |
+| `place` | when named | the shrine or place (`தில்லை`, `திருவரங்கம்`, `வடலூர்`) |
+| `claims` | when the unit argues | `[{claim, school, stance, line}]` with `school` from `SCHOOLS` in `book_marks.py` (extend it with `nationalist`, `reformist`, `smarta`, `siddhanta` if needed, and say so) and `stance` `asserted` / `refuted` / `reported` |
+| `echoes` | when the unit quotes or echoes an earlier text | `[{b, kind, words, line}]`, `b` a graph key, `kind` `quote` or `echo` |
+| `polemic` | when the unit attacks another group | `{target, line}`; recorded, never endorsed |
+
+Part B for `song` (blind re-tag by graders, to measure agreement on the new fields): `voice`,
+`akam_frame.thinai`, and whether the unit `claims` anything (and which school).
+
+### 3.4 What to watch for (the failure modes graders found most often, adapted)
+
+- **Stock praise is not a theme.** Siva's matted hair and the Ganga, the burning of the three cities,
+  Vishnu's avatars, conch and discus recur in almost every hymn. Concepts and links mark what is
+  distinctive in a unit.
 - **Shared topic is not a link.** "Both praise the Lord's feet" or "both lament the body" is weak at
-  best. A link needs a specific relation: one verse answers another, a doctrine moves between periods
-  or traditions, an image changes use.
-- **Bridal mysticism (நாயகி பாவம்) is akam in another key.** Nammalvar's Thiruviruttam, Andal, parts of
-  the Thevaram and the whole Thirukkovaiyar use akam conventions (thinai, the friend, the mother, the
-  lovesick girl). These are the richest bridges in the graph: mark the akam frame (`voice`, `akam_frame`)
-  and link to the Ettuthogai and Kilkanakku akam books where the convention is specifically reused.
-- **Polemic is a claim.** Sambandar and Appar attack the Jains and Buddhists; the Alvars contest other
-  gods. Record these as `claims` with `school` and `stance` (as the epics do), report them, never
-  endorse them, and link to the Jain epics (Neelakesi, Civaka Cintamani) only where the doctrine named
-  is the one argued there.
-- **Saiva-Vaishnava pairs are the new bridge to test.** The same image or plea in Appar and Nammalvar
-  is the kind of cross-tradition link the graph exists to grade; it counts only if it beats the
-  within-group baseline.
-- **Places are data, not themes.** Each Thevaram pathigam and many decades name a shrine (தலம்) and a
-  deity form; record them as fields, not concepts.
-- **Hagiography is not doctrine.** Periya Puranam tells lives; mark who acts and what is claimed, like
-  the epics, and link a life to the saint's own hymn only where the story cites it.
-- **Siddha and yogic content stays history.** Breath, longevity and medicine in these texts are
-  recorded as what the text says, never as practice or remedy.
-
-### 2.4 Model and quality bar
-
-- Markers and graders must be the strongest model available. Wave 6 used Sonnet to mark the Jain minor
-  epics and Soolamani: their links held at 7-14% sound (10.0% overall), against 18.3% for the
-  Opus-marked Civaka Cintamani chapters in the same wave and 30-58% for most other Opus-marked books
-  (`kg/groups/all_link_audit.json`, `summary` and `by_book`).
-- **Pilot first, always.** Each new field set starts with a pilot of 3-5 chapters, graded, scored and
-  read by Astra before the rest is marked. Stop and revise the brief if the pilot's sound rate is
-  under 20% or grader agreement (kappa on sound/not sound) is under 0.5.
-- Waves of at most ~40 chapters, each graded before the next is marked, so a bad pattern is caught early.
+  best. A link needs one verse answering another, a doctrine moving between periods or traditions, or an
+  image changing use. A `teaches` sentence that restates the shared topic in grander words is the
+  commonest failure.
+- **Test every `tension`.** The two verses must make incompatible claims about the same thing; state
+  which reading the conflict depends on. It was the most overused type in every audit.
+- **Bridal mysticism is akam in another key.** Nammalvar's Thiruviruttam, Andal, parts of the Thevaram,
+  the Thirukkovaiyar and Bharathi's Kannan Paattu reuse akam conventions. These are the richest bridges
+  in the graph: mark `akam_frame`, and link to the Ettuthogai and Kilkanakku akam books **only** where
+  the specific convention (the friend's speech, the mother's lament, the messenger bird, the thinai) is
+  reused.
+- **Polemic is a claim.** Sambandar and Appar attack the Jains and Buddhists; Vallalar attacks caste
+  and ritual; the Alvars contest other gods. Record it in `claims` and `polemic`; link to the Jain epics
+  or the Siddhars only where the same doctrine is argued.
+- **Saiva-Vaishnava pairs are the new bridge to test**; a pair counts only if it beats the within-group
+  baseline.
+- **Vallalar and the Siddhars.** Vallalar's sixth Thirumurai (the deathless body, the light, the refusal
+  of caste and scripture) is the clearest descendant of the Siddhar critique: link where the claim is
+  the same claim, not where both mention light.
+- **Bharathi reuses everything.** He echoes the Kural, Avvaiyar, the Alvars and the Siddhars by design:
+  use `echoes` for those, and `links` only where the reuse changes the meaning (Avvaiyar's Aathichudi
+  against his Puthiya Aathichudi is the model case).
+- **Places and deities are data**, not concepts.
+- **Hagiography is not doctrine.** Periya Puranam: mark who acts and what is claimed, as for the epics;
+  link a life to the saint's own hymn only where the story cites it.
+- **Don't invent certainty.** A short true reading beats a full confident one.
 
 ---
 
-## 3. Stages and acceptance checks
+## 4. Models and the quality bar
 
-### Stage 0. Engineering (one session, before any marking)
+- Markers and graders: the strongest model available. Wave 6 used a weaker model (Sonnet) to mark the
+  Jain minor epics and Soolamani; their links held at 7-14% sound (10.0% overall), against 18.3% for the
+  Opus-marked Civaka Cintamani chapters in the same wave and 30-58% for most other books
+  (`kg/groups/all_link_audit.json`: `summary`, `by_book`).
+- **Graders from a second model family** are strongly preferred (for example one GPT grader and one
+  Claude grader per packet), so a marker's blind spots are not shared by both graders. Record the model
+  of every marker and grader (Stage 0, step 6).
+- **Pilot every field set** (3-5 chapters) before marking the rest, and stop to revise the briefs if:
+  either grader matches fewer than 2 of 3 calibration links; kappa on sound/not sound is under 0.5;
+  or the sound rate is under 20%.
 
-1. **Strip the copyright fields from the working tree**: remove `hart` from `kg/core/tiruvasagam.jsonl`
-   and `shanmuganar` (and `ramabharathi`, unless verified public domain) from `kg/core/avvaiyar.jsonl`,
-   by changing `scripts/parse_tiruvasagam.py` and `scripts/parse_avvaiyar.py` to keep them out (or to
-   write them only to `data/private/`, which is gitignored), then re-running the parsers. Add both to the
-   `.gitignore` comment list of modern commentaries. Do not rewrite git history.
-2. **Register the books** in `scripts/book_marks.py`:
-   - add `bhakti` as a field set in `NEW`, with chapter schemes: Tiruvasagam by hymn (split long hymns
-     into runs of 25), Thevaram by pathigam, Prabandham by decade (`pathu`, `decade`) and per verse
-     for works with no decades (runs of 25), Thirumurai 9 and 11 by work (runs of 25);
-   - Thirukkovaiyar under `akam`, Periya Puranam under `narrative`, Avvaiyar under `ethics` (runs of 20).
-     `thirumurai.jsonl` holds several works: give each its own book key (`tiruvasagam`, `thevaram`,
-     `thirukkovaiyar`, `thiruvisaippa`, `thirumurai11`, `periya_puranam`) with a filter on the record,
-     so ids, chapters and links stay per work.
-   - `bhakti` fields per verse: `reading`, `concepts`, `nuance`, `uncertain` (as SCHEMA.md); `voice`
-     (`poet` | `nayaki` | `mother` | `friend` | `devotee` | `other`); `akam_frame` (thinai and situation,
-     when the voice is not the poet's own); `deity` (form named); `place` (shrine, when named);
-     `claims` (school, stance, line, as the epics); `echoes` (quotes or echoes of earlier texts, as the
-     epics). `check` must validate all of them.
-3. **Grading**: map `bhakti` to a new grader brief `docs/bhakti-grader-brief.md` in
-   `scripts/make_sangam_packets.py` (`BRIEF`, `GROUP`), with Part B a blind re-tag of `voice` and
-   `claims` (to measure agreement on the new fields), and teach `scripts/score_sangam_grades.py` and
-   `scripts/merge_sangam_grades.py` the new brief and the new groups.
-4. **Graph**: add the `thirumurai` and `prabandham` groups to `docs/corpus-groups.md`, to `GROUP` in
-   `make_sangam_packets.py`, and to `scripts/build_group_graphs.py` (fields for `bhakti`); then to
-   `scripts/export_viz.py` (a shard per new group, the `bhakti` detail frame) and the group colours and
-   book names in `viz/index.html` and `site/nilai/v4/build.py` (`BOOK_NAME`, and `story_ta.json`'s
-   `books` and `groups`).
-5. **Calibration fix (recommended)**: in `merge_sangam_grades.py`, keep a calibration link's regrade in
-   its record but do not let it lower that link's merged grade (wave 7 demoted nanmanikkadigai:70 ->
-   kural:83 that way). Say in the docstring what changed.
+---
 
-**Accept when:** `book_marks.py <book> chapters` lists sensible chapters for every new book; `check` on
-a hand-made sample chapter passes and rejects a bad one; `make_sangam_packets.py` builds a packet for a
-sample chapter with the right brief; the full rebuild (below) runs clean with no new books marked; and
-`git grep -n hart kg/core/tiruvasagam.jsonl` finds nothing.
+## 5. Stage 0: engineering (one session, before any marking)
 
-### Stage 1. Write the briefs
-
-- `docs/bhakti-marking-brief.md`, modelled on `docs/thiruppugazh-marking-brief.md` and
-  `docs/epic-marking-brief.md`: how to read a hymn or decade, the fields, section 2.3 above, link
-  targets (list the marked books and how to search them: `book_marks.py index OUT` gives one line per
-  marked verse), the copyright rules, and the reply format.
-- `docs/bhakti-grader-brief.md`, modelled on `docs/sangam-grader-brief.md`: Part A link grading with
-  section 2.3's failure modes, Part B blind re-tag of `voice` and `claims`.
-- Book notes inside the marking brief for each book (form, voice, what is stock, what is distinctive).
-
-**Accept when:** a pilot marker can follow the brief without asking anything (the pilot shows this).
-
-### Stage 2. Pilot (per field set)
-
-1. Mark Tiruvasagam hymns 1-5 (or its first 3-5 chapters) with one marker agent per chapter.
-2. `python3 -I scripts/book_marks.py tiruvasagam check 1 2 3 4 5` passes.
-3. Build packets: `python3 -I scripts/make_sangam_packets.py kg/themes/sangam_grading/wave8-pilot tiruvasagam:1 tiruvasagam:2 ...`
-4. Two grader agents per packet, each seeing only its packet and the grader brief (copy both into an
-   empty scratch folder; the grader gets no repository access). Save their JSON to
-   `kg/themes/sangam_grading/wave8-pilot/graded/packet_N.g1.json` and `.g2.json`.
-5. `python3 -I scripts/score_sangam_grades.py kg/themes/sangam_grading/wave8-pilot`
-6. Read the scores and a sample of the readings yourself. Revise the briefs if needed.
-
-**Accept when:** both graders match the calibration links' known grades on at least 2 of every 3;
-kappa on sound/not sound >= 0.5; sound rate >= 20%; no in-copyright text anywhere in the marks.
-
-### Stage 3. Waves
-
-Repeat for each book in the order above, waves of up to ~40 chapters: mark (one agent per 1-3
-chapters, in parallel), `check`, packet, two blind graders, score, then merge and rebuild:
+Do the steps in order. After each, run the regression check: rebuild with no new marks and confirm
+`kg/groups/` and `viz/data_*.js` are byte-identical to before, except where a step says otherwise.
 
 ```bash
-python3 -I scripts/merge_sangam_grades.py
-python3 -I scripts/build_group_graphs.py
-python3 -I scripts/export_viz.py
-python3 -I site/nilai/v4/validate_chapters.py     # must still print VALIDATION PASSED
-python3 -I site/nilai/v4/build.py                 # Nilai reads the sound-bridge count from the graph
-python3 -I scripts/build_publish.py               # the static site
+python3 -I scripts/merge_sangam_grades.py && python3 -I scripts/build_group_graphs.py && python3 -I scripts/export_viz.py
+git status --short kg/groups viz          # must be empty for a pure refactor step
 ```
 
-Commit after each wave with the wave's numbers in the message (chapters, links, grade counts, sound %,
-calibration, kappa). The owner pushes.
+1. **Ingest Vallalar and Bharathiyar** (follow `docs/ingest-brief.md`; models: `scripts/parse_kural.py`,
+   `scripts/parse_tiruvasagam.py`, `scripts/build_epics_core.py` for line units). Write
+   `scripts/parse_arutpa.py` -> `kg/core/arutpa.jsonl` (+ `kg/core/arutpa_units.jsonl` for the Agaval) and
+   `scripts/parse_bharathi.py` -> `kg/core/bharathi.jsonl` (+ `bharathi_units.jsonl` for Kuyil Paattu and
+   Panchali Sabatham). Each record: `id` (`arutpa:<printed number>`, `bharathi:<collection>:<poem>`),
+   `number`, the printed numbering, `thirumurai`/`collection`, `pathigam`/`poem` and its title, `tamil`
+   (lines), and `source` (the pmuni file). Report the count per part against the printed ranges above
+   and every gap or duplicate in the parser's output.
+2. **Register the books** in `scripts/book_marks.py`: add each new book key to `NEW` with its field set
+   and chapter scheme (`("key", (field,), min, max)` runs, `("units",)`, or a new `("pathigam",)`
+   scheme for the Thevaram and Arutpa 1-5 that makes one unit per pathigam with its verses as lines),
+   with the `thirumurai.jsonl` filters of 2.1. Add the `song` field set and make `check` validate every
+   field of 3.3 (types, required-when rules, vocabularies, that `echoes.b` and link targets exist).
+   Add the new books to `GROUP` in `scripts/make_sangam_packets.py`.
+3. **Grader brief wiring**: add `song` to `BRIEF` in `make_sangam_packets.py` (-> `docs/song-grader-brief.md`),
+   with its packet printing (Tamil with numbered lines, reading, voice, akam_frame, deity, place, claims,
+   for each end) and its Part B; teach `score_sangam_grades.py` the `song` Part B (kappa on voice and
+   on "claims", Jaccard on schools).
+4. **Groups**: add `thirumurai` ("Thirumurai, the Nayanmars"), `prabandham` ("Divya Prabandham, the
+   Alvars") and `modern` ("Vallalar and Bharathiyar") to `GROUP_NAMES` in `scripts/build_group_graphs.py`,
+   to `docs/corpus-groups.md` (a row each, with core concern and frame) and to `scripts/gen_report.py`
+   (`GN`). Teach `build_group_graphs.py` the `song` fields (nodes: `voice`, `akam_frame`, `deity`,
+   `place`; edges: `CLAIMS`, `ECHOES`, `POLEMIC`, and `NAMES` for deity and place as Entity nodes).
+5. **Calibration fix**: in `merge_sangam_grades.py`, keep a calibration link's regrade in its `grades`
+   list but do not let it lower that link's merged grade (wave 7 demoted nanmanikkadigai:70 -> kural:83
+   from sound to weak this way). Expected diff: that one link returns to sound; say so in the commit.
+6. **Model provenance**: `merge_sangam_grades.py` hard-codes `grader_model()` and `marker_model()` (Opus,
+   except wave 6's Sonnet) and `export_viz.py` flags only `sonnet`. Replace both with a record: each run
+   directory gets a `models.json` (`{"marker": {...per book/chapter...}, "graders": {"g1": "...", "g2": "..."}}`)
+   and the existing runs get one written from the current hard-coded facts, so nothing changes for them.
+   The atlas then shows the marker model of any verse not marked by Opus.
+7. **Atlas and site registries** (section 6.1): add every new book to `BOOKS` in `scripts/export_viz.py`
+   and `BOOK_NAME` in `site/nilai/v4/build.py`, and to `story_ta.json`'s `books`; add the new groups to
+   `GROUP_ORDER` and `GROUP_SHORT` in `viz/index.html`, to `GROUP_LABEL` in `site/nilai/v4/build.py`, and
+   to `story_ta.json`'s `groups` and `trad`; add a `songFrame` to the atlas (6.2). With no new marks,
+   nothing new appears yet, and the regression check must pass.
+8. **Remove hard-coded counts** so the pages follow the graph (6.4).
 
-**Accept per wave when:** every chapter passes `check`; `grep -c not_audited kg/groups/*/edges.jsonl`
-is 0 for every group; the rebuild and validation pass; calibration and agreement are reported.
-
-### Stage 4. Report
-
-Write `docs/bhakti-wave-report.md`: per book units marked, links proposed, grade counts and sound %,
-within-group against cross-group sound %, the strongest new bridges (Saiva-Vaishnava, bhakti-akam,
-bhakti-Siddhar, bhakti-Jain polemic), grader calibration and agreement, uncertain counts, text problems,
-and anything the briefs got wrong.
+**Stage 0 is done when:** both parsers run and report counts; `book_marks.py <book> chapters` lists
+sensible chapters for every new book; `check` passes a hand-made valid sample chapter and rejects a bad
+one (missing `voice`, unknown concept, link to a missing key); `make_sangam_packets.py` builds a packet
+for the sample with the `song` brief and no in-copyright field in it (`grep -c hart packet_1.md` = 0);
+the regression check passes (apart from step 5's one link); and one commit per step is on `main`.
 
 ---
 
-## 4. Prompts (copy-ready)
+## 6. Keeping the Tamil Corpus Atlas (and the other pages) current
 
-### 4.1 Astra, the orchestrator
+The atlas is `viz/index.html`, a single page that loads `viz/data_core.js` and then every file in
+`window.KG_FILES` (one per group, split by book if a group passes 16 MB). It shows only **marked**
+verses: a book appears once its first chapter is built. Update it after **every** wave.
 
-> You are bringing the Tamil bhakti books and Avvaiyar into a knowledge graph of Tamil literature at
+### 6.1 Registries (Stage 0, once per new book or group)
+
+- `scripts/export_viz.py`, `BOOKS`: `book: (prefix, English name, Tamil name, hue, unit word)`. The
+  prefix is the short id the atlas uses in links and search (`#verse-<prefix>:<key>`); it must be unique
+  (an assert checks). Suggested: `tiruvasagam` `tvs`, `thiruvisaippa` `tvi`, `thirumurai11` `t11`,
+  `thirukkovaiyar` `tko`, `thevaram` `tvr`, `periya_puranam` `ppr`, `prabandham` `dp`, `avvaiyar` `av`,
+  `arutpa` `ar`, `bharathi` `bh`. Hues: pick ones not already used (0-360; list the used ones first).
+  Unit words: `stanzas`, `pathigams`, `pasurams`, `decades`, `songs`, `poems`, `units`, `sayings`.
+- `viz/index.html`: `GROUP_ORDER` (where the group sits in lists, the matrix and the graph) and
+  `GROUP_SHORT` (its short label).
+- New book names resolve in the atlas search by key, English and Tamil name automatically: the search
+  builds its table from `KG.books` (`NAME_BOOK` in `viz/index.html`). Verse references like
+  `<English name> 12` work once the book's prefix and key scheme are in `BOOKS`; test a few per book.
+
+### 6.2 The verse detail frame for `song`
+
+`viz/index.html` picks a frame by field set (`fs` in `KG.books`): `sangamFrame`, `ethicsFrame`,
+`narrativeFrame`. Add `songFrame(v)` showing voice, akam frame, deity, place, claims (school, stance),
+echoes (each a link to its verse) and polemic, with the same styles as the others. Export these fields
+compactly in `group_book_verses()` of `export_viz.py` (short keys, as the other frames do: e.g. `vo`,
+`af`, `dy`, `pl`, `cl`, `ec`, `pm`). Make deity, place, voice and school **clickable pivots** like the
+existing poet and karu pivots (`#pivot-<kind>-<name>`), and add them to the full-text search's pivot
+results. Never export a `hart`, `shanmuganar`, `ramabharathi` or other modern field.
+
+### 6.3 Progress in the atlas
+
+So the owner can see the work advance:
+- add to each book in `KG.books` its total units from `kg/core` (`total`) beside `verses` (marked), and
+  show "marked 120 of 661" in the book list and book header while a book is incomplete;
+- show the group in the Bridges matrix as soon as it has graded links; the matrix's "ungraded" count
+  must be 0 after every wave.
+
+### 6.4 Counts that must follow the graph (no hard-coded numbers)
+
+These say "forty", "40", "20,606" or "nine groups" today. Make each read the number from the data:
+- `viz/index.html`: the `<h1>` ("40 books in nine groups") and the graph's `aria-label` ("forty Tamil
+  books") -> from `KG.books` and `KG.groups`.
+- `site/nilai/v4/build.py`: the guard `if N_BOOKS != 40` and the texts in `story.json` / `story_ta.json`
+  that say "forty books" / "நாற்பது நூல்கள்" (`epilogue.E2.body`): replace with `{books}` filled from
+  `N_BOOKS` (the `FMT` dict already fills `{sound}` and `{verses}`; add `books`), numerals in both
+  languages. Nilai's walks do not change; only its counts and its constellation of books do.
+- `scripts/build_publish.py`: the landing page's "forty books" and `20606` -> from `kg/groups/index.json`.
+- `docs/report/index.html` via `scripts/gen_report.py` (group names `GN`).
+
+### 6.5 After every wave, run in this order
+
+```bash
+python3 -I scripts/book_marks.py <book> check <chapters>          # every chapter of the wave
+python3 -I scripts/score_sangam_grades.py kg/themes/sangam_grading/<run>
+python3 -I scripts/merge_sangam_grades.py
+python3 -I scripts/build_group_graphs.py
+python3 -I scripts/export_viz.py                                   # prints books, verses, links, dropped, shard sizes
+grep -c not_audited kg/groups/*/edges.jsonl                         # every count must be 0
+python3 -I site/nilai/v4/validate_chapters.py                      # must print VALIDATION PASSED
+python3 -I site/nilai/v4/build.py
+python3 -I scripts/gen_report.py
+python3 -I scripts/build_publish.py                                # must end "wrote public/: ..."
+```
+
+Then check the atlas in a browser, served from `public/` so its links to Nilai and the Research Atlas
+work (`python3 -I -m http.server 8821 --bind 127.0.0.1 --directory public`, then
+`http://localhost:8821/viz/index.html`):
+- no console errors; the loading count reaches every file;
+- the new book appears with its Tamil and English names, its marked/total count, and its shape;
+- `#verse-<prefix>:<key>` opens a new verse, and clicking a verse sets that hash;
+- searching the book's English name, its Tamil name, a distinctive Tamil word from a marked verse, and a
+  deity or place returns results;
+- the song frame shows voice, deity, place, claims and echoes, and the pivots list their verses;
+- the Bridges matrix shows the new group with its sound % and no ungraded links;
+- at 375px wide there is no sideways scrolling;
+- Nilai v4 (`/site/nilai/v4/index.html`) still builds and its first graph beat shows the new books'
+  clusters without labels colliding (screenshot it).
+
+**Shard budget.** The atlas loads every shard at start (about 39 MB now). The new books may roughly
+double that. If total `viz/data_*.js` passes 80 MB, or the atlas takes more than ~15 s to load on a
+laptop, change the loader to fetch `data_core.js` first and each group's shard on demand (when the group
+is shown, searched or linked to), keeping full-text search working by loading remaining shards in the
+background with the existing progress count. Do this as its own commit with before/after load times.
+
+---
+
+## 7. Stages after Stage 0
+
+### Stage 1: briefs
+
+Write, modelled on the existing ones (same sections, same reply formats):
+- `docs/song-marking-brief.md`: how to read a hymn, pathigam, decade or poem; the `song` fields; section
+  3.4; per-book notes (form, voices, what is stock, what is distinctive) for Tiruvasagam, Thirumurai 9
+  and 11, the Prabandham works, the Thevaram, Vallalar, Bharathiyar; link targets and how to find them
+  (`book_marks.py index OUT` and `grep`); rule 4; the reply format.
+- `docs/song-grader-brief.md`: Part A as `docs/sangam-grader-brief.md` with section 3.4's failure modes;
+  Part B the blind re-tag of 3.3.
+- Avvaiyar uses `docs/ethics-marking-brief.md` with a short addendum (Aathichudi's one-line sayings are
+  units; Nalvazhi and Moodurai are venbas). Thirukkovaiyar uses `docs/sangam-marking-brief.md`'s akam
+  rules with an addendum (the kovai's sequence of situations; the god as the hero's patron). Periya
+  Puranam uses `docs/epic-marking-brief.md` with an addendum (the cast is the Nayanmars; mark the saint
+  and the miracle as event, the claim as claim).
+
+**Done when** a pilot marker follows the brief without questions (the pilot shows this).
+
+### Stage 2: pilot of each new field set or brief
+
+`song` (Tiruvasagam, 3-5 chapters), then Avvaiyar (ethics addendum), Thirukkovaiyar (akam addendum),
+Periya Puranam (epic addendum) when their turn comes. For each:
+1. one marker per chapter; `check` passes;
+2. `python3 -I scripts/make_sangam_packets.py kg/themes/sangam_grading/<run> <book>:<ch> ...`
+   (run names continue the series: `wave8-pilot`, `wave8`, `wave9`, ...);
+3. two blind graders per packet (rule 7); save to `<run>/graded/packet_N.g1.json` and `.g2.json`;
+   write `<run>/models.json`;
+4. score; read the scores and ten readings yourself; revise the briefs if 4's thresholds fail.
+
+### Stage 3: waves
+
+Marking in parallel (one marker per 1-3 chapters), then grading, then section 6.5, then a commit:
+
+```
+Wave <n>: <book> chapters <a>-<b>
+
+<units> units marked (<uncertain> uncertain), <links> links proposed.
+Grades (strictest): <sound> sound, <weak> weak, <forced> forced, <wrong> wrong (<pct>% sound).
+Calibration: g1 <x>/<y>, g2 <x>/<y>. Agreement: kappa <k> on grade, <k> on sound.
+Markers: <model>. Graders: g1 <model>, g2 <model>.
+New concepts: <ids>. Text problems: <n> (see chapter source_issues).
+```
+
+Keep `docs/astra-progress.md` current: one row per book (units total, marked, chapters, links, sound %,
+last wave) and one line per wave.
+
+### Stage 4: report
+
+`docs/song-wave-report.md`: per book and per group units marked, links, grades and sound %, within-group
+against cross-group sound %, the strongest new sound bridges (Saiva-Vaishnava, song-akam, Vallalar-
+Siddhar, Bharathi-Kural/Avvaiyar, polemic-Jain), grader calibration and agreement, uncertain counts, text
+problems, and what the briefs got wrong. Update `docs/corpus-summary.md` with the new totals.
+
+---
+
+## 8. Prompts (copy-ready)
+
+### 8.1 Astra, the orchestrator (you)
+
+> You are continuing a knowledge graph of Tamil literature at
 > `/Users/harilakshmanan/Cursor/cosci_knowledge_graph`. Read `docs/astra-brief.md` in full, then
-> `kg/themes/SCHEMA.md`, `docs/corpus-groups.md`, `docs/next-books.md`, `docs/thiruppugazh-marking-brief.md`,
-> `docs/epic-marking-brief.md` and `docs/sangam-grader-brief.md`. Do Stage 0, then Stage 1, then the
-> Stage 2 pilot, and stop to report the pilot's numbers and five sample readings before Stage 3.
-> Rules: Python as `python3 -I`, standard library only, install nothing. Never quote, store or show to
-> any agent a modern (in-copyright) translation or commentary, including the `hart` and `shanmuganar`
-> fields. No web search for meanings. Siddha and yogic content is history, never practice or remedy.
-> Graders are blind: each sees only its packet and the grader brief, in an empty folder. Commit straight
-> to `main` after each stage; never push; never rewrite git history. Report numbers honestly, including
-> failures.
+> `kg/themes/SCHEMA.md`, `docs/corpus-groups.md`, `docs/next-books.md`, `docs/ingest-brief.md`,
+> `docs/thiruppugazh-marking-brief.md`, `docs/epic-marking-brief.md`, `docs/sangam-grader-brief.md` and
+> the docstrings of every script in section 1. Do Stage 0 (section 5) step by step with its regression
+> check and one commit per step; then Stage 1; then the Stage 2 pilot of the `song` field set on
+> Tiruvasagam. Stop after the pilot and report its numbers (grades, calibration, kappa), ten sample
+> readings and any brief changes, before starting the waves. Follow section 0's rules without exception:
+> `python3 -I`, standard library only; modern translations and commentaries are references only, never
+> quoted, packeted or exported; no web search; Siddha content is history; graders blind and never in
+> your own context; commit to `main`, never push, never rewrite history; report failures as they are.
 
-### 4.2 Marker (one per 1-3 chapters; fill in the brackets)
+### 8.2 Marker (one per 1-3 chapters)
 
 > You are marking [BOOK] chapters [N, M] for a knowledge graph of Tamil literature at
-> `/Users/harilakshmanan/Cursor/cosci_knowledge_graph`. Read `docs/bhakti-marking-brief.md` and
-> `kg/themes/SCHEMA.md` and follow them exactly; read the worked examples they name. Show your chapters
-> with `python3 -I scripts/book_marks.py [BOOK] show [N M]`. Write `kg/themes/[BOOK]/chNNN.json` for
-> each, and run `python3 -I scripts/book_marks.py [BOOK] check [N M]` until it passes. Read the Tamil
-> first; readings are your own words; use `uncertain` when the sense is not secure. Links: few, each
-> with a `teaches` sentence that says what the pair shows that neither shows alone; read the other verse
-> before linking (`book_marks.py <book> show <chapter>`, or grep the index at [INDEX PATH]). Do not use
-> or look up any modern translation or commentary, and do not search the web. Edit only your chapter
-> files; do not commit. Reply only with: chapters done, new concept ids, link counts by target book,
-> verses marked uncertain, and text problems.
+> `/Users/harilakshmanan/Cursor/cosci_knowledge_graph`. Read `docs/[song|ethics|sangam|epic]-marking-brief.md`
+> and `kg/themes/SCHEMA.md` and follow them exactly; read the worked examples they name. Print your
+> chapters with `python3 -I scripts/book_marks.py [BOOK] show [N M]`. Write `kg/themes/[BOOK]/chNNN.json`
+> for each and run `python3 -I scripts/book_marks.py [BOOK] check [N M]` until it passes. Read the Tamil
+> first; readings are in your own words; use `uncertain` whenever the sense is not secure. Links are few,
+> each with a `teaches` sentence that says what the pair shows that neither shows alone; read the other
+> verse before linking (`book_marks.py <book> show <chapter>`, or grep `[INDEX PATH]`). You may consult
+> a modern translation in the record only to check a hard sense; never quote or closely paraphrase it.
+> No web search. Edit only your chapter files; do not commit. Reply only with: chapters done, new
+> concept ids, link counts by target book, units marked uncertain, and text problems.
 
-### 4.3 Grader (two per packet, each in an empty folder with two files)
+### 8.3 Grader (two per packet; each alone in an empty folder with two files)
 
-> You are grading links in a knowledge graph of Tamil literature. Your folder has two files: a packet
-> (`packet_[N].md`) and a brief (`bhakti-grader-brief.md`). Read the brief, then the packet, and nothing
-> else: no other files, no web, no memory of any modern translation or commentary. Grade every link on
-> its merits from the Tamil; the marked readings were written by another agent and are a claim to
-> check, not evidence. Write your answer as the JSON the packet asks for to `packet_[N].[g1|g2].json`
-> in this folder. Reasons cite the Tamil.
+> You are grading links in a knowledge graph of Tamil literature. Your folder holds a packet
+> (`packet_[N].md`) and a brief (`[song|sangam|ethics|epic]-grader-brief.md`). Read the brief, then the
+> packet, and nothing else: no other files, no web, no recalled modern translation or commentary. Grade
+> every link on its merits from the Tamil; the readings were written by another agent and are a claim to
+> check, not evidence. Do not aim for any share of passes or failures. Write the JSON the packet asks for
+> to `packet_[N].[g1|g2].json` in this folder. Reasons cite the Tamil.
 
-### 4.4 Stage 0 engineer
+### 8.4 Ingest (one per book: Vallalar, Bharathiyar)
 
-> Do Stage 0 of `docs/astra-brief.md` in `/Users/harilakshmanan/Cursor/cosci_knowledge_graph`: strip
-> the in-copyright fields from the working tree via the parsers, register the new books and the `bhakti`
-> field set in `scripts/book_marks.py`, wire the new grader brief and groups through
-> `make_sangam_packets.py`, `score_sangam_grades.py`, `merge_sangam_grades.py`, `build_group_graphs.py`,
-> `export_viz.py`, `viz/index.html` and `site/nilai/v4/build.py`, and apply the calibration fix. Follow
-> the existing patterns in each file; keep every existing book's output unchanged (diff
-> `kg/groups/` and `viz/data_*.js` before and after with no new marks: they must be identical apart from
-> the calibration fix). Python as `python3 -I`, standard library only. Run every acceptance check in
-> Stage 0 and report each result. Commit to `main`; do not push.
+> Follow `docs/ingest-brief.md` and section 2.2 of `docs/astra-brief.md` to ingest [Vallalar's
+> Thiruvarutpa | Bharathiyar's poetry] from the Project Madurai files listed there into
+> `kg/core/[arutpa|bharathi].jsonl` (and `_units.jsonl` for the long poems), with
+> `scripts/parse_[arutpa|bharathi].py` (standard library, `python3 -I`, reading only `data/text/`).
+> Keep the printed numbering, the part, the pathigam or poem and its title, and the source file. Exclude
+> prose. Store no modern translation or commentary. Report counts per part against the printed ranges,
+> every gap, duplicate and corrupt line, and commit to `main`.
+
+### 8.5 Stage 0 engineer
+
+> Do Stage 0 of `docs/astra-brief.md` (section 5) in `/Users/harilakshmanan/Cursor/cosci_knowledge_graph`,
+> steps 1-8 in order, each followed by the regression check and its own commit. Follow the patterns
+> already in each file; keep every existing book's output byte-identical except step 5's one link. Then
+> run every Stage 0 acceptance check and report each result.
 
 ---
 
-## 5. Does this complete the Tamil corpus?
+## 9. Will this complete the Tamil corpus?
 
-No, but it completes the **classical canon to about the 12th century**. With these books the graph holds:
-all of the Sangam (Ettuthogai 8 of 8, Pattupattu 10 of 10), the Pathinenkilkanakku (18 of 18), the five
-great and five minor epics, the whole Thirumurai (1-12), the whole Nalayira Divya Prabandham, the
-Tirumanthiram, the Thiruppugazh, the Siddhars, Avvaiyar and the Tholkappiyam.
+No. It completes the **classical and devotional canon to about the 12th century**, plus Vallalar and
+Bharathiyar: all of the Sangam (Ettuthogai 8 of 8, Pattupattu 10 of 10), the Pathinenkilkanakku (18 of
+18), the five great and five minor epics, the whole Thirumurai (1-12), the whole Nalayira Divya
+Prabandham, the Tirumanthiram, the Thiruppugazh, the Siddhars, Avvaiyar, the Tholkappiyam, Vallalar's
+Thiruvarutpa and Bharathiyar's poetry.
 
-Still outside it, if the owner wants them later (each needs ingest first, from Project Madurai where it
-has them):
-- **Kamba Ramayanam** (about 10,500 verses), the largest gap; then Villiputhurar's Bharatam
-- the **puranas**: Kanda Puranam, Thiruvilaiyadal Puranam
-- the **minor genres** (சிற்றிலக்கியம்): Kalingattupparani, Nandikkalambakam, Muvar Ula, the kovai,
-  ula, parani, kalambakam and pillaitamil poems
-- **later devotion and philosophy**: Thayumanavar, Vallalar's Thiruvarutpa, Kumaraguruparar,
-  Sivagnana Bodham and the Saiva Siddhanta sastras
-- **Islamic and Christian Tamil epics**: Umaru Pulavar's Seerapuranam, Veeramamunivar's Thembavani
-- **later grammars**: Nannul, Yapparungalam, Dandiyalankaram
-- **modern public-domain poets**: Bharathiyar (died 1921), Bharathidasan's status to be checked
+Left for later (each needs ingest first): Kamba Ramayanam (about 10,500 verses), Villiputhurar's
+Bharatam, Kanda Puranam, Thiruvilaiyadal Puranam, the minor genres (Kalingattupparani, Nandikkalambakam,
+Muvar Ula, the kovai, ula, parani, kalambakam and pillaitamil poems), Thayumanavar, Kumaraguruparar, the
+Saiva Siddhanta sastras, Seerapuranam and Thembavani, the later grammars (Nannul, Yapparungalam), and
+Bharathidasan (check his copyright status first).
 
-Note on overlaps: Pattinathar appears both in the Siddhar songs and in Thirumurai 11 (Pattinathu
-Pillaiyar); the attributions differ. Keep them as separate works and link them where a verse repeats.
+Overlaps to keep separate: Pattinathar appears in the Siddhar songs and in Thirumurai 11 (Pattinathu
+Pillaiyar) with different attributions; Bharathi's Puthiya Aathichudi answers Avvaiyar's Aathichudi;
+link them, never merge them.
