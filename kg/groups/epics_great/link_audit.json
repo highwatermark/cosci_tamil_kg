@@ -20,10 +20,10 @@
   "teaches_failed": 924,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 462,
-   "exact": 310,
-   "exact_pct": 67.1,
-   "kappa_sound": 0.572,
+   "grade_pairs": 489,
+   "exact": 335,
+   "exact_pct": 68.5,
+   "kappa_sound": 0.586,
    "disagreements": 83
   },
   "calibration": {
@@ -47,10 +47,10 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 123,
-     "exact": 76,
-     "exact_pct": 61.8,
-     "kappa_sound": 0.277,
+     "grade_pairs": 145,
+     "exact": 96,
+     "exact_pct": 66.2,
+     "kappa_sound": 0.292,
      "disagreements": 31
     },
     "calibration": {
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 18
+     "gpt-6.2-astra": 22
     }
    },
    "kundalakesi": {
@@ -152,10 +152,10 @@
     "teaches_failed": 105,
     "agreement": {
      "links_graded_more_than_once": 63,
-     "grade_pairs": 139,
-     "exact": 101,
-     "exact_pct": 72.7,
-     "kappa_sound": 0.667,
+     "grade_pairs": 144,
+     "exact": 106,
+     "exact_pct": 73.6,
+     "kappa_sound": 0.674,
      "disagreements": 19
     },
     "calibration": {
@@ -172,7 +172,7 @@
     "grader_models": {
      "opus": 448,
      "sonnet": 7,
-     "gpt-6.2-astra": 8
+     "gpt-6.2-astra": 10
     }
    },
    "valayapathi": {
@@ -224,10 +224,10 @@
     "teaches_failed": 91,
     "agreement": {
      "links_graded_more_than_once": 21,
-     "grade_pairs": 63,
-     "exact": 43,
-     "exact_pct": 68.3,
-     "kappa_sound": 0.352,
+     "grade_pairs": 76,
+     "exact": 56,
+     "exact_pct": 73.7,
+     "kappa_sound": 0.378,
      "disagreements": 10
     },
     "calibration": {
@@ -251,10 +251,10 @@
     "teaches_failed": 425,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 175,
-     "exact": 124,
-     "exact_pct": 70.9,
-     "kappa_sound": 0.631,
+     "grade_pairs": 180,
+     "exact": 129,
+     "exact_pct": 71.7,
+     "kappa_sound": 0.643,
      "disagreements": 35
     },
     "calibration": {
@@ -304,10 +304,10 @@
     "teaches_failed": 341,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 176,
-     "exact": 109,
-     "exact_pct": 61.9,
-     "kappa_sound": 0.482,
+     "grade_pairs": 185,
+     "exact": 116,
+     "exact_pct": 62.7,
+     "kappa_sound": 0.491,
      "disagreements": 30
     },
     "calibration": {
@@ -29577,7 +29577,7 @@
    "b": "naladiyar:3",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -29610,6 +29610,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -29631,6 +29649,8 @@
    "reasons": [
     "«சிங்கா சனத்தின்மேற் சிங்கம்போற் ... இருந்தான்» shows a king seated in splendour, with no displaced ruler or claim about the duration of his reign. «வினைஉலப்ப வேறாகி வீழ்வர்» gives a condition under which rulers fall, but the identification of this enthronement as one turn in such a reversal requires an event outside the stanza.",
     "The quatrain places a condition on the security of royal splendour in ‘வினைஉலப்ப வேறாகி வீழ்வர்’. It can lend that perspective to ‘சிங்கா சனத்தின்மேற் ... மன்னர் முடிகள் சூழ’, but the narrator shows the king seated in glory. This stanza supplies neither the predecessor's fall nor a sign that the new king's enthronement is itself being presented as another turn of fortune.",
+    "‘சிங்கா சனத்தின்மேற் சிங்கம்போற்’ describes how the seated king looks among other crowned heads. The fortune reversed by ‘வினைஉலப்ப வேறாகி வீழ்வர்’ belongs to the quatrain's rulers. Making this particular enthronement a turn in that cycle requires supplying a fallen predecessor and a cause or prospect of reversal absent from the stanza.",
+    "‘சிங்கா சனத்தின்மேற் சிங்கம்போற் … இருந்தான்’ presents a king seated amid crowns, with no predecessor or reversal in the stanza. ‘வினைஉலப்ப வேறாகி வீழ்வர்’ gives the quatrain's warning about royal fortune, but the enthroned figure supplies neither an exception to it nor evidence that the narrator presents his reign as a turn of that cycle.",
     "2371 is purely a scene of the lion throne and crowned kings (சிங்காசனத்தின்மேல் ... மன்னர் முடிகள் சூழ); ND 3 says kings who rode under the umbrella fall when their deeds turn. Nothing in 2371 hints at a fall or a warning, so reading it as one turn of a wheel is imported.",
     "2371 is a pure enthronement picture (சிங்காசனத்தின்மேல் சிங்கம்போல் ... இருந்தான்), with no hint of a turning wheel or of a fall to come. The warning comes entirely from Naladiyar 3. The other-side gain is false, because the quatrain already has the rival as agent (மனையாளை மாற்றார் கொள)."
    ],
@@ -39350,12 +39370,12 @@
    "b": "tirumanthiram:219",
    "type": "tension",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "3081 'எரி முழக்கம் அன்ன சுக்கிலத் தியானம் என்னும் கணை' uses fire only as a simile for an arrow of meditation; Tirumanthiram 219 'அங்கி வினை சுடுமாமே' is a claim about a worshipped fire. The shared word is fire, and 'disagree on where the fire is' makes a simile into a doctrine.",
-   "text_issue": "Civaka 3081.2–4 leaves the precise identity of the obstructing kings implicit. Tirumanthiram 219's வீழிசெய்து is obscure and supplies no secure detail about feeding the fire. | Civaka Cintamani 3081.2–4 does not explicitly identify each foe as a karma. Tirumanthiram 219’s வீழிசெய்து is obscure and cannot establish an offering of ghee. | Cintamani lines 2–4 leave the identification of the falling rulers with particular karmas implicit. Tirumanthiram’s final ‘வீழிசெய்து’ is obscure. | 3081, lines 2–4 leave the foes’ precise karmic identities implicit. In 219, «வீழிசெய்து» is unclear. | both verses flagged uncertain | tirumanthiram:219 வீழிசெய்து is obscure.",
+   "text_issue": "Civaka 3081.2–4 leaves the precise identity of the obstructing kings implicit. Tirumanthiram 219's வீழிசெய்து is obscure and supplies no secure detail about feeding the fire. | Civaka Cintamani 3081.2–4 does not explicitly identify each foe as a karma. Tirumanthiram 219’s வீழிசெய்து is obscure and cannot establish an offering of ghee. | Cintamani lines 2–4 leave the identification of the falling rulers with particular karmas implicit. Tirumanthiram’s final ‘வீழிசெய்து’ is obscure. | 3081, lines 2–4 leave the foes’ precise karmic identities implicit. In 219, «வீழிசெய்து» is unclear. | 3081 does not explicitly name the fallen foes as deeds. In 219 the final ‘வீழிசெய்து’ is unclear, so a particular offering cannot securely be read from it. | 3081, lines 2–4, leave the precise identities of the foes implicit. In 219 the final ‘வீழிசெய்து’ does not securely specify a ritual action. | both verses flagged uncertain | tirumanthiram:219 வீழிசெய்து is obscure.",
    "chapter": 131,
    "book": "civaka_cintamani",
    "target_book": "tirumanthiram",
@@ -39401,6 +39421,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "parallel_domain",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -39424,6 +39462,8 @@
     "The epic narrator names an arrow சுக்கிலத் தியானம் and likens it to எரி முழக்கம் as the foes fall. அங்கி வினைசுடும் attributes the burning of deeds to fire, without specifying ghee or disputing the efficacy of meditation. Defeat and burning can illustrate the removal of obstacles without committing either speaker to an exclusive location for fire.",
     "The narrator calls meditation a ‘கணை’ and compares it to the roar of fire, ‘எரி முழக்க மன்ன’. Tirumantiram says ‘அங்கி வினைசுடு’, but neither speaker makes an exclusive claim about where deeds can be destroyed. The verse about the wick also supplies no ghee.",
     "The narrator calls meditation a missile, «சுக்கிலத் தியான மென்னுங் கணை», and compares it to the roar of fire. In «அங்கி வினைசுடு» fire itself burns deeds. The fall of enemies and the fall of karmic ills can be compared, but neither text disputes the other’s account of where fire must be, and 219 does not specify ghee.",
+    "The narrator calls meditation a ‘கணை’ and likens it to the roar of blazing fire in ‘எரி முழக்க மன்ன’. The other singer says ‘அங்கி வினைசுடு’, giving fire the act of burning deeds. Neither speaker excludes the other's account, and the printed fire verse supplies no explicit ghee.",
+    "The narrator calls the weapon ‘சுக்கிலத் தியான மென்னுங் கணை’, and ‘எரி முழக்க மன்ன’ compares it to the roar of fire. ‘அங்கி வினைசுடு’ assigns the burning of deeds to fire, but neither speaker claims that fire can act only in one place. Ghee is also absent from the printed lines.",
     "3081 'எரி முழக்கம் அன்ன சுக்கிலத் தியானம் என்னும் கணை' uses fire only as a simile for an arrow of meditation; Tirumanthiram 219 'அங்கி வினை சுடுமாமே' is a claim about a worshipped fire. The shared word is fire, and 'disagree on where the fire is' makes a simile into a doctrine.",
     "In 3081 the fire is only a simile for the arrow of white meditation (இணர் எரி முழக்கம் அன்ன சுக்கிலத் தியானம் என்னுங் கணை); Tirumanthiram 219 has the kindled fire burn deeds (அங்கி வினைசுடும்). Both have deeds destroyed, and a difference in means of burning is not an incompatible claim about release; the 'Jain fire' of the gains clause is a figure of speech."
    ],
@@ -54996,12 +55036,12 @@
    "b": "silappathikaram:3:1-16",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The two halves of one story are joined. 6:20-24 tells the curse (நாடகம் உருப்பசி நல்காளாகி ... மண்மிசைத் தங்குக இவள் எனச் சாபம் பெற்ற மங்கை மாதவி), and 3:1-3 tells heavenly women freed from a sage's curse at the தலைக்கோல் தானம். But in kaathai 3 the curse ends at the talaikkol place for the heavenly women, and nothing says Madhavi's own first performance ended it. The teaches' 'a curse that her first performance was said to end' misstates the third kaathai, and 3:6 (பிறப்பிற் குன்றா) does not settle descent.",
-   "text_issue": "The syntax of 6:20-24 (who is cursed, Urvasi or a second dancer) is not settled; the marker flagged both units as uncertain.",
+   "text_issue": "6.20–24 leaves the relation of Urvasi to the cursed ‘மங்கை மாதவி’ uncertain. In 3.4–7 ‘பிறப்பிற் குன்றா’ compares births without specifying the genealogy. | 6:20–24 leaves the relation between உருப்பசி and மங்கை மாதவி uncertain. In 3:3–7, பிறப்பிற் குன்றா can compare Madhavi's birth with that of the celestial women. | The syntax of 6:20-24 (who is cursed, Urvasi or a second dancer) is not settled; the marker flagged both units as uncertain.",
    "chapter": 7,
    "book": "silappathikaram",
    "target_book": "silappathikaram",
@@ -55010,6 +55050,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -55030,6 +55088,8 @@
     }
    ],
    "reasons": [
+    "The invitation to the beloved links an earthly dance to a celestial mishap through ‘சாபம் பெற்ற’ and ‘வழிமுதல் தோன்றிய’. The narrator places release ‘தலைக்கோல் தானத்துச் சாபம் நீங்கிய’ in the account of the heavenly women and subsequently describes Madhavi training to appear before the king, ‘மன்னற்குக் காட்டல் வேண்டி’. Neither statement makes her own debut the event that ended the curse.",
+    "The invitation to the beloved connects the dance she can see with ‘மண்மிசைத் தங்குக’ and a line of descent in ‘வழிமுதல் தோன்றிய’. The narrator says the curse ended ‘தலைக்கோல் தானத்து’, then introduces Madhavi's training and intention ‘மன்னற்குக் காட்டல் வேண்டி’. That juxtaposition gives her dance a celestial history but does not say that her own debut ended the curse.",
     "The two halves of one story are joined. 6:20-24 tells the curse (நாடகம் உருப்பசி நல்காளாகி ... மண்மிசைத் தங்குக இவள் எனச் சாபம் பெற்ற மங்கை மாதவி), and 3:1-3 tells heavenly women freed from a sage's curse at the தலைக்கோல் தானம். But in kaathai 3 the curse ends at the talaikkol place for the heavenly women, and nothing says Madhavi's own first performance ended it. The teaches' 'a curse that her first performance was said to end' misstates the third kaathai, and 3:6 (பிறப்பிற் குன்றா) does not settle descent.",
     "The units connect: 3:1-3 has heavenly women freed from a curse at the தலைக்கோல் தானத்து, and 6:20-24 has a dancer cursed to earth (மண்மிசைத் தங்குக இவள்எனச் சாபம்) from whose line Madhavi comes. The teaches sentence says Madhavi's first performance was 'said to end' the curse, but 3:1-7 only compares or links her birth to the freed women (பிறப்பிற் குன்றா); it does not say her debut ends a curse."
    ],

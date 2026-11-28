@@ -16,6 +16,8 @@ Sources, all in data/text/:
 Each pasuram in the base files follows a line holding its traditional number ("13:" or
 "948"). The printed numbers are sometimes wrong, so each is checked against the running
 count and the numbers that follow it; repairs and dropped duplicates are printed.
+Thirukurunthandakam 4 (2035) also uses pmuni0007's mirrored HTML. An unclosed
+line break swallowed its seventh line during text extraction.
 Hart is aligned by position over her 1,102 numbered Tamil verses and each pairing is
 checked with letter trigrams against the base text.
 """
@@ -119,6 +121,20 @@ def split_tail(lines, source=None, madal=False):
     return lines[:-1], tail  # the number stood on its own line
 
 
+def recover_thandakam_line(lines):
+    """Recover the line lost from 2035 between two surviving lines of the HTML witness."""
+    if len(lines) == 8:
+        return lines
+    if len(lines) != 7:
+        raise ValueError("Unexpected text layout in Thirukurunthandakam 4")
+    html = (ROOT / "data/raw/utf8/pmuni0007.html").read_text(encoding="utf-8")
+    between = r"[ \t]*<br[ \t]*\r?\n[ \t]*([஀-௿][^<\r\n]*)<br>\s*(?:&nbsp;\s*)*"
+    matches = re.findall(re.escape(lines[-2]) + between + re.escape(lines[-1]), html)
+    if len(matches) != 1:
+        raise ValueError("Cannot identify the missing line of Thirukurunthandakam 4 in its HTML")
+    return lines[:-1] + [matches[0].strip(), lines[-1]]
+
+
 def raw_units():
     """Every numbered block in the base files, in file order, with the headings before it."""
     units = []
@@ -152,6 +168,8 @@ def raw_units():
                 else:
                     text.extend(x.strip() for x in t.split("< br>"))  # one HTML break in pmuni0006_02
                 j += 1
+            if name == "pmuni0007" and label == 2035:
+                text = recover_thandakam_line(text)
             units.append({"file": name, "line": i + 1 + header_offset(name), "label": label,
                           "heads": heads, "lines": text, "madal": madal})
             heads, i = [], j

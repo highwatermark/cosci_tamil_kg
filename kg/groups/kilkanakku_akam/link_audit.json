@@ -19,14 +19,14 @@
   },
   "sound_pct": 36.7,
   "sound_or_weak_pct": 91.7,
-  "teaches_failed": 144,
+  "teaches_failed": 145,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 276,
-   "exact": 186,
-   "exact_pct": 67.4,
-   "kappa_sound": 0.563,
-   "disagreements": 24
+   "grade_pairs": 294,
+   "exact": 196,
+   "exact_pct": 66.7,
+   "kappa_sound": 0.549,
+   "disagreements": 25
   },
   "calibration": {
    "links": 196,
@@ -112,14 +112,14 @@
     },
     "sound_pct": 18.8,
     "sound_or_weak_pct": 85.4,
-    "teaches_failed": 26,
+    "teaches_failed": 27,
     "agreement": {
      "links_graded_more_than_once": 7,
-     "grade_pairs": 21,
-     "exact": 13,
-     "exact_pct": 61.9,
-     "kappa_sound": 1.0,
-     "disagreements": 1
+     "grade_pairs": 39,
+     "exact": 23,
+     "exact_pct": 59.0,
+     "kappa_sound": 0.458,
+     "disagreements": 2
     },
     "calibration": {
      "links": 128,
@@ -134,7 +134,7 @@
     },
     "grader_models": {
      "opus": 56,
-     "gpt-6.2-astra": 2,
+     "gpt-6.2-astra": 6,
      "sonnet": 1
     }
    },
@@ -316,14 +316,14 @@
     },
     "sound_pct": 38.5,
     "sound_or_weak_pct": 90.8,
-    "teaches_failed": 71,
+    "teaches_failed": 72,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 121,
-     "exact": 85,
-     "exact_pct": 70.2,
-     "kappa_sound": 0.546,
-     "disagreements": 13
+     "grade_pairs": 139,
+     "exact": 95,
+     "exact_pct": 68.3,
+     "kappa_sound": 0.525,
+     "disagreements": 14
     },
     "calibration": {
      "links": 192,
@@ -5249,12 +5249,12 @@
    "b": "natrinai:167",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The phrase is shared exactly: Natrinai 167 துறைவன் தூதொடும் வந்த ... பாண நின் வாய்ப் பணி மொழி, Kainnilai 51 சேர்ப்பற்குத் தூதொடு வந்த பணிமொழிப் புள்ளே பற. The venba gives the refused envoy's formula to a bird told to fly off, a specific transfer; line 2's lacuna leaves the man's deed unclear.",
-   "text_issue": "Kainnilai 51 line 2 is partly lost (dots in the source).",
+   "text_issue": "Kainnilai 51.2 loses part of the clause before the errand in lines 3–4, limiting what can be inferred about the speaker's intention. | Kainnilai 51:2 is lacunose. In lines 3–4 சேர்ப்பற்குத் can mark the shore lord as the intended recipient, and the command to fly leaves the direction open. | Kainnilai 51 line 2 is partly lost (dots in the source).",
    "chapter": 5,
    "book": "kainnilai",
    "target_book": "natrinai",
@@ -5263,6 +5263,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -5283,6 +5301,8 @@
     }
    ],
    "reasons": [
+    "The friend addresses the bard as ‘துறைவன் தூதொடும் வந்த ... பாண’ and says his ‘பணி மொழி’ cannot lift the girl's pallor. The venba closely echoes that wording in ‘தூதொடு வந்த பணிமொழிப் புள்ளே’, but ‘சேர்ப்பற்குத்’ leaves the direction of the errand open, and ‘பற’ can dispatch a bird as readily as dismiss it. The wording supports the comparison more securely than the claim that the whole doorway refusal survives in miniature.",
+    "The friend's address to the ‘பாண’ who came ‘துறைவன் தூதொடும்’ expressly declares his ‘பணி மொழி’ powerless against the girl's pallor. ‘தூதொடு வந்த பணிமொழிப் புள்ளே பற’ closely matches the language and transfers the address to a bird, but ‘பற’ can also dispatch it on an errand. The surviving words establish the change of messenger more firmly than a repetition of the refusal.",
     "The phrase is shared exactly: Natrinai 167 துறைவன் தூதொடும் வந்த ... பாண நின் வாய்ப் பணி மொழி, Kainnilai 51 சேர்ப்பற்குத் தூதொடு வந்த பணிமொழிப் புள்ளே பற. The venba gives the refused envoy's formula to a bird told to fly off, a specific transfer; line 2's lacuna leaves the man's deed unclear.",
     "தூதொடு வந்த பணிமொழிப் புள்ளே பற (Kainnilai 51) repeats துறைவன் தூதொடும் வந்த ... பாண நின் வாய்ப் பணி மொழி (Natrinai 167): the refused messenger at the door becomes a bird in the later quatrain. The verbal echo is close and the teaches says what the venba does with it."
    ],
@@ -5337,7 +5357,7 @@
    "b": "kuruntokai:320",
    "type": "tension",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": "same_image",
    "teaches_holds": false,
@@ -5362,6 +5382,24 @@
     },
     {
      "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave20",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -5409,6 +5447,8 @@
    "reasons": [
     "One woman recalls guarding «இறவுணங்கல்» when the lover «நலனுண்ட», while the other describes «இறவின் வாடல்» on his shore and denies even «ஒருநாள் நக்கதோர் பழி». Their accounts concern different relationships, so both can be true. The drying catch does serve two distinct utterances, an accusation against a lover and a defence against gossip.",
     "The woman guarding “இறவுணங்கல்” remembers a lover who lied and “நலனுண்ட”. The woman describing fish and prawns spread over the dunes denies even “ஒருநாள் நக்கதோர் பழி” despite the town's gossip. The drying catch gives the two women a common coastal setting, but their statements concern different encounters and can both be true.",
+    "இறவுணங்கல் belongs to the first woman’s account of the lover who பொய்த்தெம்மை and நலனுண்ட. The drying இறவின் வாடல் identifies the other woman’s shore, where she denies even ஒருநாள் நக்கதோர் பழி despite the town’s அலர். These are different encounters, so her defence and the first woman’s accusation can both be true.",
+    "The woman guarding இறவுணங்கல் recalls the shore lord who spoke falsely and நலனுண்ட, whereas the woman describing இறவின் வாடல் denies even ஒருநாள் நக்கதோர் பழி and blames the gossiping town. These are different women’s accounts of different relationships, so the drying catch supports the comparison of accusation and defence without producing a contradiction.",
     "Kuruntokai 320 says நக்கதோர் பழியு மிலமே of a different heroine, and its drying fish and prawns (மீன் உணங்கல், இறவின் வாடல்) are only the epithet of the துறைவன், not a place where she sat; Kainnilai 54's இறவுணங்கல் is where she guarded the catch. Two speakers in two situations are not incompatible claims, and the drying ground is not 'the scene of an innocence' in 320.",
     "In Kuruntokai 320 the drying catch (கொண்மீன் உணங்கல் ... இறவின் வாடலொடு) only describes the துறைவன்'s shore; it is not the place of any meeting, and the denial (நக்கதோர் பழியு மிலமே) is about the town's gossip. Kainnilai 54's heroine guarding prawns (இறவுணங்கல் யாம்கடிந்து) was deceived (பொய்த்து ... நலனுண்ட). Two different heroines in different situations are not incompatible claims about one thing; the link is a shared shore detail dressed up as a tension.",
     "These are different heroines in different poems. Kuruntokai 320 (நக்கதோர் பழியும் இலமே) and Kainnilai 54 (பொய்த்தெம்மை ... நலனுண்ட சேர்ப்பனை) make no incompatible claim about the same case. What they share is the prawn-drying shore (இறவுணங்கல்; இறவின் வாடல்), which the teaches sentence uses well as a same_image link.",

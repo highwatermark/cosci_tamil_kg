@@ -17,10 +17,10 @@
   "teaches_failed": 170,
   "agreement": {
    "links_graded_more_than_once": 148,
-   "grade_pairs": 828,
-   "exact": 609,
-   "exact_pct": 73.6,
-   "kappa_sound": 0.648,
+   "grade_pairs": 837,
+   "exact": 614,
+   "exact_pct": 73.4,
+   "kappa_sound": 0.643,
    "disagreements": 64
   },
   "calibration": {
@@ -79,10 +79,10 @@
     "teaches_failed": 144,
     "agreement": {
      "links_graded_more_than_once": 122,
-     "grade_pairs": 753,
-     "exact": 560,
-     "exact_pct": 74.4,
-     "kappa_sound": 0.668,
+     "grade_pairs": 762,
+     "exact": 565,
+     "exact_pct": 74.1,
+     "kappa_sound": 0.662,
      "disagreements": 53
     },
     "calibration": {
@@ -99,7 +99,7 @@
     "grader_models": {
      "opus": 639,
      "sonnet": 25,
-     "gpt-6.2-astra": 16
+     "gpt-6.2-astra": 18
     }
    }
   },
@@ -140,10 +140,10 @@
     "teaches_failed": 70,
     "agreement": {
      "links_graded_more_than_once": 68,
-     "grade_pairs": 459,
-     "exact": 342,
-     "exact_pct": 74.5,
-     "kappa_sound": 0.679,
+     "grade_pairs": 468,
+     "exact": 347,
+     "exact_pct": 74.1,
+     "kappa_sound": 0.669,
      "disagreements": 29
     },
     "calibration": {
@@ -8787,7 +8787,7 @@
    "b": "naladiyar:5",
    "type": "develops",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -8820,6 +8820,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
      "run": "wave4",
      "grader": "g1",
      "model": "opus",
@@ -8841,6 +8859,8 @@
    "reasons": [
     "139 argues for speed, not waiting for the ripe moment (கனிபதம் பார்க்கும் காலை யன்றே), because the patron 'சாதல் அஞ்சாய்' and a battle may come one day; Naladiyar 5 says give now (பின்னாவது என்று பிடித்திரா), for Death drags all away. The maxim and its working plea in a bard's mouth are a specific pairing.",
     "139 l.10 கனிபதம் பார்க்கும் காலையன்றே and l.12-14 (சாதல் அஞ்சாய் ... ஒருநாள் அருஞ்சமம் வருகுவதாயின்) argue for giving now because death may come, which is Naladiyar 5's பின்னாவதென்று பிடித்திரா ... கூற்றம். The difference (the bard's troupe loses in 139, the giver's fate in the Naladiyar) is what teaches names.",
+    "‘பின்னாவ தென்று பிடித்திரா’ urges anyone who possesses something to give before Death takes hold. The bard gives that urgency a particular beneficiary and danger: because his patron ‘வேந்தற்குச் சாதல் அஞ்சாய்’, a battle could leave ‘என் பைதலங் கடும்பே’ in distress if the party waits. The application is visible in the plea itself.",
+    "‘பின்னாவ தென்று பிடித்திரா’ urges the possessor to give in view of the road along which Death takes its captives. In the bard's ‘கனிபதம் பார்க்கும் காலை யன்றே’, delay puts his own dependants at risk because the patron ‘வேந்தற்குச் சாதல் அஞ்சாய்’. The plea shows the maxim's practical force in a particular exchange without requiring historical transmission.",
     "Both urge giving now because of death. Purananuru 139 has கனிபதம் பார்க்கும் காலை யன்றே and சாதல் அஞ்சாய், and Naladiyar 5 has பின்னாவ தென்று பிடித்திரா ... கூற்றம். But the reasons differ: the Naladiyar's is the giver's own escape (கொடுத்தார் உயப்போவர்), while the bard's is the patron's likely death and his troupe's hardship (வருந்தலு முண்டு, என் பைதலங் கடும்பே). Calling them the same maxim overstates the match.",
     "Both urge giving now because death can come (Nal 5 கூற்றம்; 139 சாதல் அஞ்சாய் ... அருஞ்சமம் வருகுவதாயின்), but 139 is a bard's plea for his own troupe and the Tamil of 11-12 is flagged unsure. 'Already a working plea' reverses the order of the two works, so teaches overstates it."
    ],

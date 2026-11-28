@@ -20,11 +20,11 @@
   "teaches_failed": 961,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 403,
-   "exact": 258,
-   "exact_pct": 64.0,
-   "kappa_sound": 0.662,
-   "disagreements": 66
+   "grade_pairs": 434,
+   "exact": 276,
+   "exact_pct": 63.6,
+   "kappa_sound": 0.668,
+   "disagreements": 67
   },
   "calibration": {
    "links": 376,
@@ -118,10 +118,10 @@
     "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 131,
-     "exact": 72,
-     "exact_pct": 55.0,
-     "kappa_sound": 0.227,
+     "grade_pairs": 157,
+     "exact": 89,
+     "exact_pct": 56.7,
+     "kappa_sound": 0.234,
      "disagreements": 27
     },
     "calibration": {
@@ -138,7 +138,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 24
+     "gpt-6.2-astra": 28
     }
    },
    "udayana_kumara_kaviyam": {
@@ -189,11 +189,11 @@
     "teaches_failed": 113,
     "agreement": {
      "links_graded_more_than_once": 14,
-     "grade_pairs": 41,
-     "exact": 21,
-     "exact_pct": 51.2,
-     "kappa_sound": 0.474,
-     "disagreements": 6
+     "grade_pairs": 46,
+     "exact": 22,
+     "exact_pct": 47.8,
+     "kappa_sound": 0.477,
+     "disagreements": 7
     },
     "calibration": {
      "links": 232,
@@ -208,7 +208,7 @@
     },
     "grader_models": {
      "sonnet": 170,
-     "gpt-6.2-astra": 6,
+     "gpt-6.2-astra": 8,
      "opus": 14
     }
    }
@@ -227,10 +227,10 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 80,
-     "exact": 51,
-     "exact_pct": 63.8,
-     "kappa_sound": 0.934,
+     "grade_pairs": 106,
+     "exact": 68,
+     "exact_pct": 64.2,
+     "kappa_sound": 0.936,
      "disagreements": 9
     },
     "calibration": {
@@ -307,11 +307,11 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 185,
-     "exact": 122,
-     "exact_pct": 65.9,
+     "grade_pairs": 190,
+     "exact": 123,
+     "exact_pct": 64.7,
      "kappa_sound": 0.677,
-     "disagreements": 22
+     "disagreements": 23
     },
     "calibration": {
      "links": 376,
@@ -21630,12 +21630,12 @@
    "b": "tirumanthiram:349",
    "type": "tension",
    "grade": "forced",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "395 has the world take refuge at the feet of the first lord (ஆழிக் காதியாம் பிரான்றன் சேவடி); 349 says the First gave the discus (ஆழி கொடுத்தனன்) to Achyuta. The only link is the word ஆழி, which may mean ocean or wheel in either verse, and 395 says nothing of bearing a wheel or of not passing it on. The 'rival firsts' claim is built on a doubtful word.",
-   "text_issue": "Soolamani 395.1, “டழழுவிய வாழிக் காதியாம்”, is difficult to divide. The identification as a dharma-wheel depends on this line, and the proposed rivalry requires still more than that reading. | Soolamani 395.1, ‘டழழுவிய வாழிக் காதியாம்’, has an insecure division and sense. Tirumanthiram 349 also uses ‘ஆழி’ more than once, though the gift to Achyuta is comparatively clear. | ஆழி uncertain in both verses | Tirumanthiram 349 lines 1-2 are uncertain.",
+   "text_issue": "Soolamani 395.1, “டழழுவிய வாழிக் காதியாம்”, is difficult to divide. The identification as a dharma-wheel depends on this line, and the proposed rivalry requires still more than that reading. | Soolamani 395.1, ‘டழழுவிய வாழிக் காதியாம்’, has an insecure division and sense. Tirumanthiram 349 also uses ‘ஆழி’ more than once, though the gift to Achyuta is comparatively clear. | Soolamani 395.1, “டழழுவிய வாழிக் காதியாம்”, is difficult to divide. Even the proposed ஆழி reading falls short of identifying the two wheels. | Soolamani 395.1, “வாழிக் காதியாம்,” is difficult to divide. The argument about rival origins fails even on the proposed wheel reading. | ஆழி uncertain in both verses | Tirumanthiram 349 lines 1-2 are uncertain.",
    "chapter": 19,
    "book": "soolamani",
    "target_book": "tirumanthiram",
@@ -21655,6 +21655,24 @@
     },
     {
      "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -21684,6 +21702,8 @@
    "reasons": [
     "The clear movement in 395 is toward the lord's feet and grace, “சீரருள் சரணென வுலகஞ் சேர்ந்ததே”. Tirumanthiram explicitly assigns giver and recipient in “ஆழி கொடுத்தனன் அச்சுதற்கு”. Even a wheel reading in 395 supplies neither an account of its origin nor grounds for identifying it with the object given to Achyuta.",
     "The clear outcome in 395 is ‘சீரருள் சரணென வுலகஞ் சேர்ந்ததே’, the world's recourse to grace. Even a wheel reading of ‘வாழிக் காதியாம்’ supplies no account of the origin of Achyuta's weapon. ‘ஆழி கொடுத்தனன் அச்சுதற்க்’ does identify a giver and recipient, but there is no common wheel whose provenance the two speakers dispute.",
+    "The clearest action in 395 is the world seeking refuge, “சீரருள் சரணென வுலகஞ் சேர்ந்ததே”. Even if the opening associates a wheel with the first lord, it says nothing about who originated Achyuta’s weapon. “ஆழி கொடுத்தனன் அச்சுதற்கு” identifies the giver and recipient of that weapon without settling the provenance of the other emblem.",
+    "The Soolamani praise culminates in the world taking refuge, “சீரருள் சரணென வுலகஞ் சேர்ந்ததே.” Even granting a wheel in its opening, the speaker gives no account of its origin. “ஆழி கொடுத்தனன் அச்சுதற்க்” expressly gives Achyuta a discus, but nothing identifies it with the first poem’s wheel or makes two sources compete for it.",
     "395 has the world take refuge at the feet of the first lord (ஆழிக் காதியாம் பிரான்றன் சேவடி); 349 says the First gave the discus (ஆழி கொடுத்தனன்) to Achyuta. The only link is the word ஆழி, which may mean ocean or wheel in either verse, and 395 says nothing of bearing a wheel or of not passing it on. The 'rival firsts' claim is built on a doubtful word.",
     "Soolamani 395's ஆழிக் காதி is the Jina's dharma-wheel emblem, while Tirumanthiram 349's ஆழி கொடுத்தனன் அச்சுதற்கு is Vishnu's discus, and 349's first ஆழி may be the sea. The shared word names two different things, so there is no claim about one wheel's source to disagree over."
    ],
@@ -23507,12 +23527,12 @@
    "b": "tirumanthiram:494",
    "type": "tension",
    "grade": "forced",
-   "graders": 8,
+   "graders": 10,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "கேவலம் here is one word with two doctrines: the Jain full knowledge as bride (கேவலப் பெண்) and Saiva kevala as the soul's first bound state (கேவலத்தாரது விட்டவர்). Different schools, same word, no claim about one thing; this is not a tension, and 'gains' on the epic side names nothing a Jain verse lacks.",
-   "text_issue": "Tirumanthiram 494.1 compresses the classification in கேவலத் தாரது விட்டவர் and supplies no explicit sequence of stages. | Tirumanthiram 494, first line. How ‘அது விட்டவர்’ attaches to ‘கேவலத் தார்’ affects the proposed account of what the knowers have left. | The division of «கேவலத் தாரது விட்டவர்» in tirumanthiram:494 line 1 complicates the precise classification. Even the proposed reading does not establish a common referent. | The division and reference of «கேவலத் தாரது» in 494.1 affect how precisely the abandoned condition can be specified. | Tirumanthiram 494, first line. The compressed classification supports departure more directly than it establishes the ordinal description ‘first’. | Tirumanthiram:494 line 1, the division and reference of கேவலத் தாரது affect precisely what விட்டவர் says has been left. | both verses flagged uncertain; TM 494 reading is loose",
+   "text_issue": "Tirumanthiram 494.1 compresses the classification in கேவலத் தாரது விட்டவர் and supplies no explicit sequence of stages. | Tirumanthiram 494, first line. How ‘அது விட்டவர்’ attaches to ‘கேவலத் தார்’ affects the proposed account of what the knowers have left. | The division of «கேவலத் தாரது விட்டவர்» in tirumanthiram:494 line 1 complicates the precise classification. Even the proposed reading does not establish a common referent. | The division and reference of «கேவலத் தாரது» in 494.1 affect how precisely the abandoned condition can be specified. | Tirumanthiram 494, first line. The compressed classification supports departure more directly than it establishes the ordinal description ‘first’. | Tirumanthiram:494 line 1, the division and reference of கேவலத் தாரது affect precisely what விட்டவர் says has been left. | 494.1, «கேவலத் தாரது விட்டவர்», is compressed about what is left. Its place in a chronological series is unspecified. | 494.1 compresses the subject and object of ‘விட்டவர்’. Line 4 explicitly names ‘ஆணவம்’ with another act of leaving. | both verses flagged uncertain; TM 494 reading is loose",
    "chapter": 26,
    "book": "soolamani",
    "target_book": "tirumanthiram",
@@ -23576,6 +23596,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -23601,6 +23639,8 @@
     "The narrated wedding brings the radiant «கேவலப் பெண்» into the soul, after which the man is «அமரர்க்கு மரியன்». The classification «விஞ்ஞானர் கேவலத் தாரது விட்டவர்» associates kevala with something left behind. The opposite movements give a reason to distinguish the word's uses, but the passages neither identify a common state about which they disagree nor explicitly call the second one the soul's first bound state.",
     "Taking «கேவலப் பெண்» into his soul elevates the bridegroom, whereas «கேவலத் தாரது விட்டவர்» distinguishes knowers by what they have left. This supports the warning against putting the two uses on one ladder. Their different referents also prevent the verses from giving incompatible answers about a single state.",
     "The wedding speaker's கேவலப் பெண் is taken into the soul before the man becomes அரியன் even to the gods. கேவலத் தாரது விட்டவர் allows a reading of leaving kevala, but neither the identity of the two states nor the description of this one as the soul's first state follows from the shared word.",
+    "The wedding narrative makes «கேவலப் பெண்» a luminous bride taken «ஆவியு ளடக்கி», whereas the classification of knowers associates «கேவலத்» with «விட்டவர்». Opposite movements around a shared word do not establish incompatible claims about one state, and 494 does not identify it here as the soul's first state.",
+    "The radiant ‘கேவலப் பெண்’ is received ‘ஆவியுள்’ at a wedding, whereas ‘கேவலத் தாரது விட்டவர்’ describes a class of knowers through a leaving. This distinguishes uses of a word without establishing contrary judgments about one state under common conditions. The Tirumanthiram verse also gives no explicit temporal ranking of kevala as the soul's first bondage.",
     "கேவலம் here is one word with two doctrines: the Jain full knowledge as bride (கேவலப் பெண்) and Saiva kevala as the soul's first bound state (கேவலத்தாரது விட்டவர்). Different schools, same word, no claim about one thing; this is not a tension, and 'gains' on the epic side names nothing a Jain verse lacks.",
     "The tension is one of words only: Soolamani 560's கேவலப் பெண் is the Jain kevala knowledge, while Tirumanthiram 494's கேவலத்து ஆரது விட்டவர் uses the Siddhanta term for the soul's state under anava alone. The two texts make no claims about the same thing, so this is a homonym across schools, not an incompatible claim. The Tirumanthiram gains nothing about its own doctrine."
    ],
@@ -51641,8 +51681,8 @@
    "b": "kural:259",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": "agrees",
    "teaches_holds": false,
    "reason": "Both rest on the case of the beneficiary's flesh being eaten, but 196 shows only the brahmins eating (தின்றனர்) and blessing; the kid's identity is in the next verse, so 'the dead eat the dead' is not in this verse. It illustrates Kural 259's point (உயிர்செகுத்து உண்ணாமை) rather than qualifying it.",
@@ -51655,6 +51695,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -51675,6 +51733,8 @@
     }
    ],
    "reasons": [
+    "The Kural values “ஒன்றன் உயிர்செகுத் துண்ணாமை” above a thousand sacrifices. The epic reports eating and assigns the blessing “உம்பரு லகினுள் வாழ்க” to the Veda-knowers speaking about Yasodharan and his mother. The dead are the beneficiaries of their words, whereas the proposal makes them the eaters and supplies an identity for the food that this stanza never gives.",
+    "The Kural ranks “ஒன்றன் உயிர்செகுத் துண்ணாமை” above a thousand offerings. In the epic the eaters’ blessing wishes Yasodharan and his mother life above, “உம்பர் உலகினுள் வாழ்கென,” and “நான்மறை யாளரே” identifies those pronouncing it. The proposal turns the beneficiaries into eaters, identifies the meal with the dead man beyond this stanza’s evidence, and supplies no exception to the Kural’s judgment.",
     "Both rest on the case of the beneficiary's flesh being eaten, but 196 shows only the brahmins eating (தின்றனர்) and blessing; the kid's identity is in the next verse, so 'the dead eat the dead' is not in this verse. It illustrates Kural 259's point (உயிர்செகுத்து உண்ணாமை) rather than qualifying it.",
     "The epic does not limit Kural 259 (அவிசொரிந் தாயிரம் வேட்டலின் ... உயிர்செகுத் துண்ணாமை நன்று); it condemns the flesh rite as the couplet does, so the link is agreement or development. Teaches says 'the dead eat the dead', but in 196 the brahmins (நான்மறை யாளரே) eat and bless the dead king. That the meat is the reborn king himself comes from the next verse, not from 196."
    ],

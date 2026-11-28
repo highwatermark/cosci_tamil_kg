@@ -2,7 +2,7 @@
 
 ## Resume
 
-Periya Thirumozhi is complete. Continue with Wave 20, Prabandham chapters 46–67, the first 364 marking units of the remaining works. Freeze the new accepted index before dispatch. Wave 21 completes chapters 68–90 before Vallalar’s sixth Thirumurai.
+Continue with Wave 21, Prabandham chapters 68–90. These 382 marking units finish the remaining Prabandham works. Keep the long madals and the printed numbering corrections intact. Freeze this wave’s newly accepted index before dispatch. Vallalar’s sixth Thirumurai, beginning with the Agaval in Arutpa chapters 1–6, follows Prabandham.
 
 ## Book ledger
 
@@ -13,7 +13,7 @@ Periya Thirumozhi is complete. Continue with Wave 20, Prabandham chapters 46–6
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
-| Prabandham | 1,341 | 595 | 45 / 90 | 430 | 94.7% | wave19 |
+| Prabandham | 1,341 | 959 | 67 / 90 | 613 | 94.0% | wave20 |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
@@ -627,3 +627,56 @@ Both graders accepted the word-for-word petition at 1,316 and 3,756. They divide
 Each grader matched nine of twelve historical grades and all twelve sound versus unsound decisions. Both moved the same two forced controls to weak and one weak control to forced. They agreed that the fourteen-member exchange in 1,908–1,921 uses several voices, including the child’s. They also agreed on the framing mother in the clapping song while differing on whether it makes a claim.
 
 All 85 Chrome checks passed. The five echo chips displayed the quoted Tamil and member number, and each opened the intended target. The new Tamil work heading linked to திருமங்கையாழ்வார். Searches at the start, middle and end of 1,888–1,897 opened the correct decade. All 108 readings, 1,084 pasurams and 105 strictest grades matched the published files. The graph has 16,246 links and 2,734 sound cross-group bridges. The full published directory is 80.2 MB, of which the twelve Atlas data files occupy 46.02 MB.
+
+### wave20 · prabandham chapters 46–67
+
+364 units marked (127 uncertain), 183 links proposed.
+Grades (strictest): 169 sound, 14 weak, 0 forced, 0 wrong (92.3% sound).
+Calibration: g1 17/20, g2 16/20. Agreement: kappa 0.710 on grade, 0.710 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: aravanai, ettezhuthu, kadalkadaithal, piththu, seedam, ulagamundal, varam. Text problems: 59 (see chapter source_issues).
+
+20 markers and 38 independent graders across 19 packets. Elapsed through publication checks 23 min 19 s.
+
+#### Ten readings
+
+- **prabandham:1** (chapter 46). The singer wishes the jewel-coloured lord many years, stretching the count from thousands into crores. His shoulders have already prevailed in wrestling, yet the singer asks that the lovely red feet should come to no harm.
+- **prabandham:770** (chapter 48). The discus-bearer once became a bird to recite the four Vedas and once split a bird’s beak. He bears a bird on his banner and rides a bird, so the poet wants to know why he chose to lie in the sea on the bird’s sworn enemy.
+- **prabandham:811** (chapter 50). At Vengadam the tall bamboo falls under a heavy fall of dew, dries and springs up to strike the sky where the god stands. The poet asks that standing figure whether he is also Māl lying at Kudandai among honeyed flowering groves and great flourishing pools.
+- **prabandham:851** (chapter 52, uncertain). The poet asks for the hard-to-obtain devotion to the lord’s feet that can get someone out of the whirlpool of birth and distress. He pictures even people poor in understanding being brought up onto the bank, and asks the wondrous giver for that very means of crossing.
+- **prabandham:891** (chapter 55). In the current-swept Arangam the wondrous one sleeps on a serpent. The poet lingers over chest, emerald form, shoulders, eyes and coral mouth, then asks whether the splendour of that crowned figure could ever leave his devotees.
+- **prabandham:932** (chapter 58). The father at Arangam relieved the distress of the one who wears the white crescent. His throat swallowed the worlds, the great earth and all seven great mountains. Look, says the poet, that very throat has taken this servant into its care and saved him.
+- **prabandham:2056** (chapter 61). One foot stands planted through water while the other exceeds even the demon's reckoning, rises through the heavens, and sweeps past sun, moon and stars. When the poet finally bows to those flower-like feet, the entire earth is already within their reach.
+- **prabandham:2396** (chapter 63, uncertain). Many gods praise the one who strode across the earth. If the hearers too can send flowers to those feet, bow and praise, the state seen by Nirkandan will come to them in the manner Markandan witnessed.
+- **prabandham:2437** (chapter 65). The poet tells his listeners that no one can stand against the father of the god of love. Even the one who drank the salt sea's poison stood alongside Vāṇan out of a sense of obligation and went down in defeat with him.
+- **prabandham:2477** (chapter 67). Now I know you, the poet says to his lord, as the god of Isan and the Four-faced One. He calls Narayanan the one of good deeds and the cause of things, finding him in everything already learned and everything still to learn.
+
+Between the two blind graders, 364 song re-tags gave κ 0.940 for voice, 1.000 for thinai and 0.928 for claim presence. School-tag Jaccard was 0.931.
+
+The rebuilt Atlas contains 44 books and 23,946 marked units. Chrome loaded all 11 group shards in 0.56 s. Nilai’s first graph beat displayed 967 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** The remaining Prabandham works use the song marking and grading briefs already piloted on Tiruvasagam.
+
+The ten works contain 459 printed pasurams in 364 marking units. Nine works are marked by individual stanza. Kulasekhara Alvar’s Perumal Thirumozhi supplies the ten grouped units, covering 105 members. Every pasuram was located in the mirrored HTML. Across the 459 stanzas there are 3,017 printed verse lines.
+
+In Thiruchanda Viruttam, the source prints 753 twice and sets the labels 780 and 781 between 799 and 802. The local stanza numbers give the intervening sequence as 2–4 and 48–51. In Thirumalai 913 occurs twice, with local stanza numbers 42 and 43. The four established canonical numbers 754, 800, 801 and 914 retain the readings at those positions.
+
+Thirukurunthandakam 4 (pasuram 2035) had been counted as seven lines. The original HTML has an unfinished `<br` on line 99. The Tamil `வேட்கைமீ தூர வாங்கி` survives on the following line, between the speaker’s enumeration of his faculties and the final act of swallowing. The parser now recovers that line by matching the Tamil on both sides. A full reparse changed only the Tamil of 2035 among 3,961 records. The raw HTML and plain-text mirror retain their original layouts.
+
+Thirumazhisai Alvar’s Nanmugan Thiruvandhadi crosses all four chapter boundaries by carrying a sound or word from the previous stanza. At 2,461–2,462 the stanza that sets a gate beside the threat of hell gives its last word to the next speaker’s thought about the heart. He goes on to name good Tamil as the seed sown there. At the outer join his closing first-person நான் meets the opening நான்முகனை, the four-faced one whose origin he is about to recount.
+
+The last verse line of 921 at Arangam is also the whole last line of Tiruvasagam 368 at Perunturai, down to the address to “our lord” before the request to rise. At Arangam the singer sees the immortals arrive with their garlands. At Perunturai the singers bring their own flowers. The same complete refrain appears at 370–374 in the Saiva hymn. The two local poems establish a shared wake-up formula. The direction of historical borrowing is undetermined.
+
+At 2,401 the whole third line and all but the last word of the fourth repeat Peyalvar’s wording at 2,319, from the fire and mountains through the eight directions and the two lights above them. These are the only two Prabandham stanzas to carry that full stretch of words. Peyalvar repeats “he himself” as he names what the god is. Thirumazhisai Alvar turns and addresses the god as “you”.
+
+The source has six underscores across five stanzas (818, 822, 2,081, 2,409 and 2,421). All five are identified in the chapter notes. Before grading, the source screen found English overlaps in the readings of 773, 2,059 and 2,467 and the claim at 2,059. Each field was rewritten from the Tamil. The screening record preserves the before-and-after digests.
+
+One grader repeated the JSON label `b` before an endpoint in packet 5. The archived raw return and the parsed return differ only by that repeated label. Both the endpoint order and every literary judgment were retained.
+
+The two graders agreed on 177 of 183 proposed links. Inside Prabandham 97/103 were sound (94.2%). Across groups 72/80 were sound (90.0%). The 16/18 sound pairings with the Thirumurai (88.9%) fell below this wave’s within-group rate. All seven pairings with the Eight Anthologies’ akam poems were sound. Both graders accepted the link between Kulasekhara Alvar’s rain and sceptre at 688–697 and Kural 542. Both also accepted Devaki’s unfulfilled wish to nurse the child at 708–718 beside the intimate nursing scene in Periyalvar’s 128–138.
+
+At the two awakening hymns (921 and Tiruvasagam 368), both graders heard the flowers, the feet and the closing petition. They also agreed that the speaker’s position changes. One graded the proposed `parallel_domain` sound. The other chose weak and preferred `same_image`, since both speakers already participate in the same rite. The strictest link remains weak. Both graders accepted the linked argument at 2,401 and 2,319. Both marked the proposed agreement between the two Pallandu choruses at 3 and Thiruvisaippa 290 weak. The Vaishnava singer singles out service undertaken for food, while the Saiva chorus distinguishes the obstinate from the true devotees.
+
+Both graders matched 19 of the 20 control decisions on sound versus unsound. Exact four-grade calibration was 17/20 and 16/20. Both changed the historical sound comparison of Kainnilai 51 with Natrinai 167 to weak. They independently graded the weak Yasodhara Kaviyam 196–Kural 259 control wrong. Both graders heard Devaki as the mother and Dasaratha as a speaking father. They divided between mother and poet in the lullaby at 719–729, where Kausalya is named in the third person and the signature credits Kulasekhara with the song. The marking retains its uncertainty.
+
+All 95 Chrome checks passed. The search for 2,035 opened all eight printed lines, including the recovered seventh. Each of the ten newly represented works showed its own Tamil title and correct poet. The four new verbal echoes opened their intended verses. The Atlas contains 23,946 units and 16,429 links, including 2,806 sound cross-group bridges. Its twelve data files occupy 46.73 MB. The check of 1,092 private Prabandham witnesses found zero matching English twelve-word passages in the twelve public shards or 361 archived packets.

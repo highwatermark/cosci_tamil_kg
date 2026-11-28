@@ -13,13 +13,13 @@
   },
   "sound_pct": 91.5,
   "sound_or_weak_pct": 100.0,
-  "teaches_failed": 29,
+  "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1089,
-   "exact": 1065,
-   "exact_pct": 97.8,
-   "kappa_sound": 0.856,
+   "grade_pairs": 1119,
+   "exact": 1095,
+   "exact_pct": 97.9,
+   "kappa_sound": 0.863,
    "disagreements": 21
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 607,
-     "exact": 593,
-     "exact_pct": 97.7,
-     "kappa_sound": 0.862,
+     "grade_pairs": 632,
+     "exact": 618,
+     "exact_pct": 97.8,
+     "kappa_sound": 0.863,
      "disagreements": 14
     },
     "calibration": {
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1006
+     "gpt-6.2-astra": 1016
     }
    },
    "thiruvisaippa": {
@@ -70,13 +70,13 @@
     },
     "sound_pct": 91.7,
     "sound_or_weak_pct": 100.0,
-    "teaches_failed": 6,
+    "teaches_failed": 7,
     "agreement": {
      "links_graded_more_than_once": 133,
-     "grade_pairs": 133,
-     "exact": 130,
-     "exact_pct": 97.7,
-     "kappa_sound": 0.83,
+     "grade_pairs": 138,
+     "exact": 135,
+     "exact_pct": 97.8,
+     "kappa_sound": 0.884,
      "disagreements": 3
     },
     "calibration": {
@@ -91,7 +91,7 @@
      "gpt-6.2-astra": 133
     },
     "grader_models": {
-     "gpt-6.2-astra": 266
+     "gpt-6.2-astra": 268
     }
    },
    "tiruvasagam": {
@@ -139,8 +139,8 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 278,
-     "grade_pairs": 362,
-     "exact": 357,
+     "grade_pairs": 367,
+     "exact": 362,
      "exact_pct": 98.6,
      "kappa_sound": 0.918,
      "disagreements": 5
@@ -239,10 +239,10 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 129,
-     "exact": 126,
-     "exact_pct": 97.7,
-     "kappa_sound": 0.788,
+     "grade_pairs": 134,
+     "exact": 131,
+     "exact_pct": 97.8,
+     "kappa_sound": 0.789,
      "disagreements": 3
     },
     "calibration": {
@@ -361,13 +361,13 @@
     },
     "sound_pct": 91.8,
     "sound_or_weak_pct": 100.0,
-    "teaches_failed": 9,
+    "teaches_failed": 10,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 347,
-     "exact": 340,
-     "exact_pct": 98.0,
-     "kappa_sound": 0.887,
+     "grade_pairs": 367,
+     "exact": 360,
+     "exact_pct": 98.1,
+     "kappa_sound": 0.901,
      "disagreements": 7
     },
     "calibration": {
@@ -2294,7 +2294,7 @@
    "b": "kalittokai:1",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -2325,11 +2325,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Ammaiyar's paired ‘காணவோ’ asks the dancer whether the young woman or the ghoul company is to see him. The invocation asks ‘முன் பாணி தருவாளோ’ and gathers the answers in ‘பாணியும் தூக்கும் சீரும் ... அரிவை காப்ப’, giving the woman responsibility for the timing of the performance.",
-    "The repeated ‘காணவோ’ asks the dancer whether the young woman or the ghoul company is there to see his dance. The invocation asks him ‘முன் பாணி தருவாளோ’ and then gathers ‘பாணியும் தூக்கும் சீரும்’ under ‘அரிவை காப்ப’, giving the woman responsibility for keeping time as he dances."
+    "The repeated ‘காணவோ’ asks the dancer whether the young woman or the ghoul company is there to see his dance. The invocation asks him ‘முன் பாணி தருவாளோ’ and then gathers ‘பாணியும் தூக்கும் சீரும்’ under ‘அரிவை காப்ப’, giving the woman responsibility for keeping time as he dances.",
+    "Ammaiyar's repeated «காணவோ» asks the dancer whether the woman or the ghouls are the intended spectators. The invocation asks the dancer «முன் பாணி தருவாளோ?» and then affirms «பாணியும் தூக்கும் சீரும் … அரிவை காப்ப», giving the woman a part in keeping the dance in time.",
+    "Ammaiyar repeats ‘காணவோ’ of the woman and the ghouls while asking the dancer for whose sight he dances. The invocation asks him ‘முன் பாணி தருவாளோ?’ and gathers the measures into ‘பாணியும் தூக்கும் சீரும் … அரிவை காப்ப’, giving the woman an active musical part."
    ],
    "within_group": false
   },
@@ -2798,7 +2818,7 @@
    "b": "thiruppugazh:1146",
    "type": "agrees",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -2829,11 +2849,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The destination நரகத்து makes அரனடி யாரை அலைமின்களே an ironic warning to anyone inclined to harry Hara's servants. The catalogue includes those who scorn ஈசர் விஷ்ணுவை சேவைசெய் வோர் in its verdict ஏழ்நர குழல்வாரே, extending the warning both to contempt and to the treatment of Vishnu's worshippers.",
-    "The destination ‘நரகத்துநிற்கும்’ gives the apparent instruction ‘அரனடி யாரை அலைமின்களே’ its force as a warning. The catalogue likewise puts those who scorn ‘ஈசர் விஷ்ணுவை சேவைசெய் வோர்’ among those who ‘ஏழ்நரகுழல்வாரே’, explicitly extending the judgment to contempt for Vishnu's worshippers."
+    "The destination ‘நரகத்துநிற்கும்’ gives the apparent instruction ‘அரனடி யாரை அலைமின்களே’ its force as a warning. The catalogue likewise puts those who scorn ‘ஈசர் விஷ்ணுவை சேவைசெய் வோர்’ among those who ‘ஏழ்நரகுழல்வாரே’, explicitly extending the judgment to contempt for Vishnu's worshippers.",
+    "The instruction அரனடி யாரை அலைமின்களே is addressed ironically to those seeking a place in நரகம். The catalogue explicitly includes ஈசர் விஷ்ணுவை சேவைசெய் வோர்தமை யிகழ்வோர்கள் in its sentence of ஏழ்நரகு, extending the warning to contempt and naming Vishnu’s worshippers alongside Siva’s.",
+    "After naming hell as a destination, the andadhi ironically invites its aspirants to அரனடி யாரை அலைமின்களே. The catalogue includes those who scorn ஈசர் விஷ்ணுவை சேவைசெய் வோர் in its sentence ஏழ்நர … குழல்வாரே, extending both the group of worshippers concerned and the conduct condemned."
    ],
    "within_group": false
   },
@@ -10126,7 +10166,7 @@
    "b": "tiruvasagam:31",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -10157,11 +10197,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The movement from ‘நாவாய் அகத்துளதே’ to ‘நாவாய்போல்’ lets the poet find the ship that figures the lord’s help in the very sounds that locate the tongue. The solitary speaker in 31 gives the five letters the role of raft in ‘பணை பிடித்து’, then credits the lord he addresses with ‘கரைகாட்டி’.",
-    "“நாவாய் அகத்துளதே” puts the tongue in the mouth before “நம்மீசன் நாவாய்போல்” makes the lord the vessel carrying the speakers toward the good way. The solitary swimmer of 31 grasps “அஞ்சு எழுத்தின் பணை,” and “கரைகாட்டி ஆட்கொண்டாய்” gives the showing of the shore to the lord he addresses."
+    "“நாவாய் அகத்துளதே” puts the tongue in the mouth before “நம்மீசன் நாவாய்போல்” makes the lord the vessel carrying the speakers toward the good way. The solitary swimmer of 31 grasps “அஞ்சு எழுத்தின் பணை,” and “கரைகாட்டி ஆட்கொண்டாய்” gives the showing of the shore to the lord he addresses.",
+    "நாவாய் அகத்துளதே locates the tongue in the mouth, then நாவாய்போல் makes the lord a ship carrying the singers to நன்னெறி. The other speaker grasps அஞ்சு எழுத்தின் பணை in the sea of birth and tells Siva கரைகாட்டி ஆட்கொண்டாய். Sacred speech supplies the craft through a pun in one and a desperate act of grasping in the other.",
+    "நா வாய் அகத்துளதே locates the tongue in the mouth before நம்மீசன் நாவாய்போல் turns the same sound into the vessel by which the lord carries the singers. In the sea of birth the other speaker grasps அஞ்சு எழுத்தின் பணை, making sacred speech itself his flotation while the lord shows him the shore."
    ],
    "within_group": true
   },
@@ -10434,7 +10494,7 @@
    "b": "thirumurai11:314",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -10465,11 +10525,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "“கதையிலே கேளீர்” introduces Pārttan’s receipt of the weapon and the victory recalled in “போர்வென்றிலனோ பண்டு.” The petitioner repeats Pārttan’s praise in addressing the giver, turning “அன்றளித்த” into “இன்றளியென் பால்.”",
-    "The storyteller's ‘கேளீர்’ leads the audience from ‘பாசுபதம் பெற்றுச்’ to Pārttan's victory in battle. The petitioner recalls Pārttan bowing in praise and turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’. The earlier recipient gives the present speaker grounds to ask."
+    "The storyteller's ‘கேளீர்’ leads the audience from ‘பாசுபதம் பெற்றுச்’ to Pārttan's victory in battle. The petitioner recalls Pārttan bowing in praise and turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’. The earlier recipient gives the present speaker grounds to ask.",
+    "314 asks its audience to hear how Parttan ‘பாசுபதம் பெற்றுச்’ went on to victory. In 686 the poet recalls Parttan's praise and bow, then turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’. The development runs from the narrated gift in 314 to the present petition in 686.",
+    "In 314, ‘கதையிலே கேளீர்’ invites an audience to hear how Parthan received the weapon and ‘போர் வென்றிலனோ’. The further step belongs to 686. The singer recalls Parthan bowing in praise and turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’, making the earlier gift a precedent for a present petition."
    ],
    "within_group": true
   },
@@ -12494,7 +12574,7 @@
    "b": "tiruvasagam:235",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -12525,11 +12605,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "As ‘மாலொடயன் தேட’, the Tillai singer already knows the master as one who noticed him and became ‘தாயனையன்’. The second song specifies both the feet that escaped Mal and the lord’s initiative, ‘அந்தணனாய் ஆண்டுகொண்டான்’. ‘பாடிநாம்’ turns that disclosure into an invitation to sing together.",
-    "In 850 the lord takes account of «நாயனைய என்னை» with a mother’s care while «மாலொடயன் தேட» continues. In 235 the owner of the feet Mal failed to know comes «அந்தணனாய்» and takes the singer into service. «திருநாமம் பாடிநாம்» extends that disclosure into an invitation to sing together."
+    "In 850 the lord takes account of «நாயனைய என்னை» with a mother’s care while «மாலொடயன் தேட» continues. In 235 the owner of the feet Mal failed to know comes «அந்தணனாய்» and takes the singer into service. «திருநாமம் பாடிநாம்» extends that disclosure into an invitation to sing together.",
+    "“நாயனைய என்னைப் பொருட்படுத்தி” gives the initiative to the lord who mothers the singer while “மாலொடயன் தேட”. The second song specifies both the feet Mal failed to know and the form in which their owner took the singer into service, “அந்தணனாய் ஆண்டுகொண்டான்”. It then makes the resulting knowledge singable by the group in “திருநாமம் பாடிநாம்”.",
+    "In 850 the speaker receives care from the lord “தாயனைய னாயருளும்” even as “மாலொடயன் தேட” leaves the divine search in progress. In 235 Tirumal’s failure to know the feet is explicit, and “அந்தணனாய் ஆண்டுகொண்டான்” gives the lord’s initiative a visible form. “திருநாமம் பாடிநாம்” then extends the encounter into a collective act."
    ],
    "within_group": true
   },
@@ -26522,10 +26622,10 @@
    "b": "thirumurai11:931",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "same_image",
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "மாலவன் காண்கிலன் precedes the speaker's pounding wish பத்தியாற் சென்று கண்டிட, whereas the inaccessibility of feet and crown at Ekambam prompts யாம்எங்ஙனே … வணங்குவதே. Those responses give the failed search different force, though both operate in worship, and என்மனம் பதைபதைப்பு alone gives limited grounds for a distinct bridal situation.",
    "text_issue": null,
    "chapter": 23,
@@ -26553,11 +26653,31 @@
      "grade": "weak",
      "better_type": "same_image",
      "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "மாலவன் காண்கிலன் precedes the speaker's pounding wish பத்தியாற் சென்று கண்டிட, whereas the inaccessibility of feet and crown at Ekambam prompts யாம்எங்ஙனே … வணங்குவதே. Those responses give the failed search different force, though both operate in worship, and என்மனம் பதைபதைப்பு alone gives limited grounds for a distinct bridal situation.",
-    "The same failed search for feet and crown leads from மாலவன் காண்கிலன் to the individual’s pounding wish பத்தியாற் சென்று கண்டிட, and at Ekambam to the collective question யாம்எங்ஙனே … வணங்குவதே. The difference in responses is clear, although both belong to devotional approach and the first stanza’s என்மனம் leaves a specifically bridal identity open."
+    "The same failed search for feet and crown leads from மாலவன் காண்கிலன் to the individual’s pounding wish பத்தியாற் சென்று கண்டிட, and at Ekambam to the collective question யாம்எங்ஙனே … வணங்குவதே. The difference in responses is clear, although both belong to devotional approach and the first stanza’s என்மனம் leaves a specifically bridal identity open.",
+    "மாலவன் காண்கிலன் leads to the restless wish of என்மனம் to go and see, while the inaccessible feet and crown elicit யாம்எங்ஙனே … வணங்குவதே in the address to Ekambam’s lord. The contrast in responses is audible, but the pounding heart does not identify a female lover, and யாம் alone scarcely establishes a separate group undertaking worship. Both reuse the same divine search.",
+    "மாலவன் காண்கிலன் leads to one speaker’s pounding wish பத்தியாற் சென்று கண்டிட, while the inaccessible feet and crown at Ekambam lead to யாம்எங்ஙனே … வணங்குவதே. The different responses to the same divine search are clear, but என்மனம் and பத்தியால் establish devotional urgency without identifying a woman in love, and both responses belong to the same domain of worship."
    ],
    "within_group": true
   },

@@ -1,7 +1,7 @@
 # Ingest report: Nalayira Divya Prabandham (`prabandham`)
 
 Outputs
-- Script: `/Users/harilakshmanan/Cursor/cosci_knowledge_graph/scripts/parse_prabandham.py` (stdlib only; run `python3 -I scripts/parse_prabandham.py`; reads only `data/text/`; prints every repair as `CHECK ...`)
+- Run `python3 -I scripts/parse_prabandham.py`. The parser reads `data/text/` and, for the missing line in 2035, `data/raw/utf8/pmuni0007.html`.
 - Data: `/Users/harilakshmanan/Cursor/cosci_knowledge_graph/kg/core/prabandham.jsonl`, 3,961 records covering all 4,000 traditional pasuram numbers, in canonical order
 
 ## Record shape
@@ -84,7 +84,7 @@ Printed decade references:
 - Some references are printed oddly but are read correctly: `(6.1.10)` on a line of its own, `4-10-8`, `(5.6 .9)`, `1.6. 2` and `10. 5.3`.
 
 Corrupted text:
-- 2035 (Thirukurunthandakam 4) has 7 lines instead of 8; one line is missing in the source.
+- In 2035 (Thirukurunthandakam 4), the HTML prints `வேட்கைமீ தூர வாங்கி` between the speaker's list of faculties and his final act of swallowing. The preceding `<br` lacks its closing `>`, which suppressed this seventh line in the plain-text mirror. The parser recovers it between the two surviving lines in the HTML. The stanza has eight lines.
 - A stray Latin `f` appears inside Tamil words in 87 records, mostly in Periya Thirumozhi and Thiruvaimozhi (e.g. `பதம்f`). It is an old font artefact.
 - `_` stands in for a lost letter (usually நூ/நு) in 56 records, e.g. `முப்புரி _லொடு`.
 - One HTML `< br>` in 1581 was split into two lines.

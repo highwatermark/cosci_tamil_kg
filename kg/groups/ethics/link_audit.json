@@ -24,10 +24,10 @@
   "teaches_failed": 307,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 708,
-   "exact": 461,
-   "exact_pct": 65.1,
-   "kappa_sound": 0.46,
+   "grade_pairs": 715,
+   "exact": 468,
+   "exact_pct": 65.5,
+   "kappa_sound": 0.465,
    "disagreements": 106
   },
   "calibration": {
@@ -119,10 +119,10 @@
     "teaches_failed": 12,
     "agreement": {
      "links_graded_more_than_once": 6,
-     "grade_pairs": 8,
-     "exact": 6,
-     "exact_pct": 75.0,
-     "kappa_sound": 0.6,
+     "grade_pairs": 15,
+     "exact": 13,
+     "exact_pct": 86.7,
+     "kappa_sound": 0.634,
      "disagreements": 2
     },
     "calibration": {
@@ -137,7 +137,8 @@
      "opus": 46
     },
     "grader_models": {
-     "opus": 53
+     "opus": 53,
+     "gpt-6.2-astra": 2
     }
    },
    "innaa_narpathu": {
@@ -416,10 +417,10 @@
     "teaches_failed": 293,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 683,
-     "exact": 445,
-     "exact_pct": 65.2,
-     "kappa_sound": 0.465,
+     "grade_pairs": 690,
+     "exact": 452,
+     "exact_pct": 65.5,
+     "kappa_sound": 0.47,
      "disagreements": 100
     },
     "calibration": {
@@ -7843,7 +7844,7 @@
    "b": "kural:1060",
    "type": "agrees",
    "grade": "weak",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -7857,6 +7858,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -7886,6 +7905,8 @@
     }
    ],
    "reasons": [
+    "«பிச்சைபுக் குண்பான் பிளிறாமை» commends restraint in what the alms-seeker gives voice to, while «இரப்பான் வெகுளாமை வேண்டும்» requires restraint of anger and invokes the asker's own hardship. The shared duty on the receiver is identifiable, but neither passage articulates the additional duty on the rich invoked in the teaching.",
+    "‘பிச்சைபுக் குண்பான் பிளிறாமை’ values restraint in what the alms-seeker voices, while ‘இரப்பான் வெகுளாமை வேண்டும்’ requires restraint of anger and appeals to the seeker's own experience of want. The shared duty of the receiver is specific, but neither passage supplies the corresponding duty of the rich claimed in the teaching.",
     "பிச்சைபுக்குண்பான் பிளிறாமை and இரப்பான் வெகுளாமை both lay restraint on the receiver; the teaches line is true but stays close to the shared virtue. list_adds turns the alms-eater into a renouncer and துச்சில் into his lodging, which the verse does not settle: துச்சில் may simply be a poor man's borrowed rooms.",
     "பிச்சைபுக்குண்பான் பிளிறாமை and the Kural's இரப்பான் வெகுளாமை make the same claim, and teaches only restates that restraint falls on the receiver, which the Kural already says. List_adds makes it 'a renouncer's poverty', but the verse does not say that the alms-eater or the one in துச்சில் is a renouncer.",
     "Both lay restraint on the asker: பிச்சைபுக் குண்பான் பிளிறாமை and இரப்பான் வெகுளாமை. The agreement is real, but both are didactic books of the same group and the teaches says only that the needy too have a duty, which each verse already shows alone."

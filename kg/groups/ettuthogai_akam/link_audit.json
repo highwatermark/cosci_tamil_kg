@@ -20,10 +20,10 @@
   "teaches_failed": 425,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 914,
-   "exact": 660,
-   "exact_pct": 72.2,
-   "kappa_sound": 0.567,
+   "grade_pairs": 919,
+   "exact": 665,
+   "exact_pct": 72.4,
+   "kappa_sound": 0.57,
    "disagreements": 104
   },
   "calibration": {
@@ -83,10 +83,10 @@
     "teaches_failed": 112,
     "agreement": {
      "links_graded_more_than_once": 92,
-     "grade_pairs": 530,
-     "exact": 410,
-     "exact_pct": 77.4,
-     "kappa_sound": 0.702,
+     "grade_pairs": 535,
+     "exact": 415,
+     "exact_pct": 77.6,
+     "kappa_sound": 0.704,
      "disagreements": 36
     },
     "calibration": {
@@ -103,7 +103,7 @@
     "grader_models": {
      "opus": 443,
      "sonnet": 19,
-     "gpt-6.2-astra": 10
+     "gpt-6.2-astra": 12
     }
    },
    "kalittokai": {
@@ -253,10 +253,10 @@
     "teaches_failed": 160,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 317,
-     "exact": 230,
-     "exact_pct": 72.6,
-     "kappa_sound": 0.512,
+     "grade_pairs": 322,
+     "exact": 235,
+     "exact_pct": 73.0,
+     "kappa_sound": 0.517,
      "disagreements": 39
     },
     "calibration": {
@@ -19815,7 +19815,7 @@
    "b": "kural:1223",
    "type": "agrees",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -19846,11 +19846,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Both have evening and cold (பனிகடி கொண்ட பண்பில் வாடை மருளின் மாலை; பனிஅரும்பிப் பைதல்கொள் மாலை) worsen the woman's grief, which is the stock situation of separation. The teaches claims the couplet 'presupposes the landscape', which neither verse shows; the pairing only notes the same situation.",
-    "Both have evening and chill sharpen grief (மருளின் மாலையொடு அருளின்றி நலிய; பனிஅரும்பிப் பைதல்கொள் மாலை). That is the shared situation. பனி in the Kural may be trembling, not cold, so 'the couplet presupposes the landscape' turns on one reading and on a claim about derivation the texts do not show."
+    "Both have evening and chill sharpen grief (மருளின் மாலையொடு அருளின்றி நலிய; பனிஅரும்பிப் பைதல்கொள் மாலை). That is the shared situation. பனி in the Kural may be trembling, not cold, so 'the couplet presupposes the landscape' turns on one reading and on a claim about derivation the texts do not show.",
+    "‘பனிகடி கொண்ட ... வாடை’ and ‘மாலையொடு ... நலிய’ connect chill, evening and distress in the woman's address to her friend. The couplet likewise pairs ‘பனிஅரும்பி’ with ‘துனிஅரும்பித் துன்பம் வளர’, but that verbal doubling conveys increasing sorrow on its own. Nothing in it requires the particular wind, rain or flowers of the longer poem.",
+    "The woman tells her friend how ‘பனிகடி கொண்ட ... வாடை’ joins evening to torment her, while the couplet joins ‘பனிஅரும்பி’ to ‘துன்பம் வளர’. Both connect evening chill with increasing distress. The couplet’s repeated budding verb makes that connection intelligible on its own and gives no reason to presuppose the longer poem’s particular wind, rain or flowers."
    ],
    "within_group": false
   },

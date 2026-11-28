@@ -17,10 +17,10 @@
   "teaches_failed": 301,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1374,
-   "exact": 1028,
+   "grade_pairs": 1388,
+   "exact": 1038,
    "exact_pct": 74.8,
-   "kappa_sound": 0.665,
+   "kappa_sound": 0.662,
    "disagreements": 99
   },
   "calibration": {
@@ -6512,7 +6512,7 @@
    "b": "kural:1223",
    "type": "agrees",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -6543,11 +6543,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Both have evening and cold (பனிகடி கொண்ட பண்பில் வாடை மருளின் மாலை; பனிஅரும்பிப் பைதல்கொள் மாலை) worsen the woman's grief, which is the stock situation of separation. The teaches claims the couplet 'presupposes the landscape', which neither verse shows; the pairing only notes the same situation.",
-    "Both have evening and chill sharpen grief (மருளின் மாலையொடு அருளின்றி நலிய; பனிஅரும்பிப் பைதல்கொள் மாலை). That is the shared situation. பனி in the Kural may be trembling, not cold, so 'the couplet presupposes the landscape' turns on one reading and on a claim about derivation the texts do not show."
+    "Both have evening and chill sharpen grief (மருளின் மாலையொடு அருளின்றி நலிய; பனிஅரும்பிப் பைதல்கொள் மாலை). That is the shared situation. பனி in the Kural may be trembling, not cold, so 'the couplet presupposes the landscape' turns on one reading and on a claim about derivation the texts do not show.",
+    "‘பனிகடி கொண்ட ... வாடை’ and ‘மாலையொடு ... நலிய’ connect chill, evening and distress in the woman's address to her friend. The couplet likewise pairs ‘பனிஅரும்பி’ with ‘துனிஅரும்பித் துன்பம் வளர’, but that verbal doubling conveys increasing sorrow on its own. Nothing in it requires the particular wind, rain or flowers of the longer poem.",
+    "The woman tells her friend how ‘பனிகடி கொண்ட ... வாடை’ joins evening to torment her, while the couplet joins ‘பனிஅரும்பி’ to ‘துன்பம் வளர’. Both connect evening chill with increasing distress. The couplet’s repeated budding verb makes that connection intelligible on its own and gives no reason to presuppose the longer poem’s particular wind, rain or flowers."
    ],
    "within_group": false
   },
@@ -15778,7 +15798,7 @@
    "b": "naladiyar:5",
    "type": "develops",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -15811,6 +15831,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave20",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave20",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
      "run": "wave4",
      "grader": "g1",
      "model": "opus",
@@ -15832,6 +15870,8 @@
    "reasons": [
     "139 argues for speed, not waiting for the ripe moment (கனிபதம் பார்க்கும் காலை யன்றே), because the patron 'சாதல் அஞ்சாய்' and a battle may come one day; Naladiyar 5 says give now (பின்னாவது என்று பிடித்திரா), for Death drags all away. The maxim and its working plea in a bard's mouth are a specific pairing.",
     "139 l.10 கனிபதம் பார்க்கும் காலையன்றே and l.12-14 (சாதல் அஞ்சாய் ... ஒருநாள் அருஞ்சமம் வருகுவதாயின்) argue for giving now because death may come, which is Naladiyar 5's பின்னாவதென்று பிடித்திரா ... கூற்றம். The difference (the bard's troupe loses in 139, the giver's fate in the Naladiyar) is what teaches names.",
+    "‘பின்னாவ தென்று பிடித்திரா’ urges anyone who possesses something to give before Death takes hold. The bard gives that urgency a particular beneficiary and danger: because his patron ‘வேந்தற்குச் சாதல் அஞ்சாய்’, a battle could leave ‘என் பைதலங் கடும்பே’ in distress if the party waits. The application is visible in the plea itself.",
+    "‘பின்னாவ தென்று பிடித்திரா’ urges the possessor to give in view of the road along which Death takes its captives. In the bard's ‘கனிபதம் பார்க்கும் காலை யன்றே’, delay puts his own dependants at risk because the patron ‘வேந்தற்குச் சாதல் அஞ்சாய்’. The plea shows the maxim's practical force in a particular exchange without requiring historical transmission.",
     "Both urge giving now because of death. Purananuru 139 has கனிபதம் பார்க்கும் காலை யன்றே and சாதல் அஞ்சாய், and Naladiyar 5 has பின்னாவ தென்று பிடித்திரா ... கூற்றம். But the reasons differ: the Naladiyar's is the giver's own escape (கொடுத்தார் உயப்போவர்), while the bard's is the patron's likely death and his troupe's hardship (வருந்தலு முண்டு, என் பைதலங் கடும்பே). Calling them the same maxim overstates the match.",
     "Both urge giving now because death can come (Nal 5 கூற்றம்; 139 சாதல் அஞ்சாய் ... அருஞ்சமம் வருகுவதாயின்), but 139 is a bard's plea for his own troupe and the Tamil of 11-12 is flagged unsure. 'Already a working plea' reverses the order of the two works, so teaches overstates it."
    ],
