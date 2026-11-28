@@ -15,7 +15,8 @@ by scripts/score_sangam_grades.py) and writes:
 Per link:
 - grade: the STRICTEST grade any blind grader gave it (sound < weak < forced < wrong). Every grade is
   kept in `grades` with its run (the grading directory), grader, model and role. A proposal that a
-  later packet reused as a calibration link was graded blind again, and that grade counts too.
+  later packet reused as a calibration link was graded blind again. These regrades measure
+  calibration; only grades given to the proposal itself determine its merged grade and reason.
 - teaches_holds false if any grader failed `teaches`; list_adds_holds and gains_holds the same.
 - better_type and reason come from the grader whose grade was kept; every reason is in `reasons`.
 
@@ -195,9 +196,10 @@ def main():
     links = []
     for (a, b), (run, k) in proposals.items():
         gs = grades.get((a, b), [])
-        if not gs:
+        proposal_grades = [g for g in gs if g["role"] == "proposal"]
+        if not proposal_grades:
             continue
-        kept = max(gs, key=lambda g: ORDER.get(g["grade"], 9))
+        kept = max(proposal_grades, key=lambda g: ORDER.get(g["grade"], 9))
         issues = [g["text_issue"] for g in gs if g.get("text_issue")]
         rec = {
             "a": a, "b": b, "type": k["type"], "grade": kept["grade"],
@@ -261,7 +263,7 @@ def main():
         "run": "Blind grading of every marked book's links, all grading runs merged, 2026-11-27",
         "method": ("Every proposed link in kg/themes/<book>/ch*.json that a packet under kg/themes/sangam_grading "
                    "held was graded blind per docs/sangam-, ethics- or epic-grader-brief.md, with links of known "
-                   "grade hidden in each packet. Where more than one grader graded a link the strictest grade is "
+                   "grade hidden in each packet. Where more than one grader graded a proposal the strictest proposal grade is "
                    "kept and all are recorded with grader and model; teaches_holds, list_adds_holds and "
                    "gains_holds are false if any grader failed them."),
         "models": {"graders": "Opus in every run except wave6 g1 (Sonnet); wave6 g2 is an Opus spot-check",
