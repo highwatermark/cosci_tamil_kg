@@ -22,11 +22,11 @@
   "teaches_failed": 141,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 237,
-   "exact": 162,
-   "exact_pct": 68.4,
-   "kappa_sound": 0.645,
-   "disagreements": 22
+   "grade_pairs": 246,
+   "exact": 166,
+   "exact_pct": 67.5,
+   "kappa_sound": 0.613,
+   "disagreements": 23
   },
   "calibration": {
    "links": 196,
@@ -185,11 +185,11 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 16,
-     "grade_pairs": 106,
-     "exact": 71,
-     "exact_pct": 67.0,
-     "kappa_sound": 0.694,
-     "disagreements": 6
+     "grade_pairs": 115,
+     "exact": 75,
+     "exact_pct": 65.2,
+     "kappa_sound": 0.621,
+     "disagreements": 7
     },
     "calibration": {
      "links": 56,
@@ -204,7 +204,7 @@
     },
     "grader_models": {
      "opus": 64,
-     "gpt-6.2-astra": 4,
+     "gpt-6.2-astra": 6,
      "sonnet": 2
     }
    },
@@ -369,11 +369,11 @@
     "teaches_failed": 26,
     "agreement": {
      "links_graded_more_than_once": 7,
-     "grade_pairs": 24,
-     "exact": 18,
-     "exact_pct": 75.0,
-     "kappa_sound": 0.529,
-     "disagreements": 2
+     "grade_pairs": 33,
+     "exact": 22,
+     "exact_pct": 66.7,
+     "kappa_sound": 0.353,
+     "disagreements": 3
     },
     "calibration": {
      "links": 154,
@@ -6877,8 +6877,8 @@
    "b": "kar_narpathu:7",
    "type": "develops",
    "grade": "weak",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Verse 7 names 'நச்சியார்க் கீதலு நண்ணார்த் தெறுதலும்' and verse 8 'மன்னும் புகழ்வேண்டி', so the motive does vary. But 7 already ties his aim to புகழ் (புகழ்வேள்வித் தீ), giving is itself the road to fame, and the sign is not the same (flashing rain in 7, kaayaa in the woodland in 8); the 'others to himself' arc and the 'fixed cure' are imposed on the series.",
@@ -6910,6 +6910,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
      "run": "wave3/ethics",
      "grader": "g1",
      "model": "opus",
@@ -6931,6 +6949,8 @@
    "reasons": [
     "Verse 7 names 'நச்சியார்க் கீதலு நண்ணார்த் தெறுதலும்' and verse 8 'மன்னும் புகழ்வேண்டி', so the motive does vary. But 7 already ties his aim to புகழ் (புகழ்வேள்வித் தீ), giving is itself the road to fame, and the sign is not the same (flashing rain in 7, kaayaa in the woodland in 8); the 'others to himself' arc and the 'fixed cure' are imposed on the series.",
     "Verse 7 gives the aim as 'நச்சியார்க்கு ஈதலும் நண்ணார்த் தெறுதலும்', verse 8 as 'மன்னும் புகழ் வேண்டி'; the variation is real. But it is sequence in a series by one poet, not one verse extending the other, and the season sign is not the same (lightning in 7, kaayaa buds in 8).",
+    "The friend in 7 gives «நச்சியார்க் கீதலு நண்ணார்த் தெறுதலும்» as purposes of departure, while 8 takes the account of motive to the lasting reputation he seeks, «மன்னும் புகழ்வேண்டி». Her reassurance still comes from reading the season for the waiting woman, through lightning in 7 and the opening kaya in 8.",
+    "The companion in 7 names ஈதலும் and தெறுதலும் and points to எச்சாரு மின்னு மழை, while in 8 she names மன்னும் புகழ்வேண்டி and points to the flowering காயா. The recurring reassurance and the change of motive hold, but the second explanation stands alongside the first without making fame a further consequence of those duties.",
     "The two verses do give different motives for the journey (நச்சியார்க் கீதலு நண்ணார்த் தெறுதலும் against மன்னும் புகழ்வேண்டி), but 7 already has தற்செய்வான் and a புகழ்வேள்வி image, so the move 'from others to himself' is overstated. The 'same rain-season sign' is also false: 7 offers lightning-flashing rain (மின்னு மழை), 8 the kaayaa buds of the woodland (காயாவும் ... புறவு).",
     "The two verses do give different purposes for the journey: ஈதல், தெறுதல் in 7 and மன்னும் புகழ் in 8. But 7 already frames them as தற்செய்வான், making himself, so 'from duties toward others to fame for himself' overstates the contrast. Two motive formulas in a series of the same thurai vary the motive; they do not develop it."
    ],

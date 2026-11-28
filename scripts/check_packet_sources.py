@@ -277,14 +277,14 @@ def safe_ref(book, value):
     return vid
 
 
-def chapter_inputs(paths, witness):
+def chapter_inputs(paths, witness, loaded=None):
     expected_a, expected_b = Counter(), Counter()
     for p in paths:
         book = p.parent.name
         if book not in packets.MARKED_BOOKS or not re.fullmatch(r"ch\d+\.json", p.name):
             raise ValueError("invalid chapter input")
         chapter = int(p.stem[2:])
-        obj = json.loads(p.read_text())
+        obj = json.loads(p.read_text()) if loaded is None else loaded[p]
         for k, v in obj["verses"].items():
             vid = safe_ref(book, k)
             scan_tree(v, (vid,), vid, witness)
@@ -381,7 +381,7 @@ def check_header(number, rows, other_books, prefix, markers):
     return kind, {r[side] for r in a for side in ("a", "b")}
 
 
-def check_blind(row, block, corpus, kind, shown):
+def check_blind(row, block, corpus, kind, shown, witness):
     vid = safe_ref(row["book"], row["id"])
     require(row["fieldset"] == kind, "mixed Part B fieldsets", vid)
     require(vid not in shown or (kind == "akam" and row.get("reading_in_own_packet")), "blind overlap", vid)
@@ -390,7 +390,18 @@ def check_blind(row, block, corpus, kind, shown):
     context = ("WORK:", "HEADING:", "BOOK:", "BEFORE (context only;", "AFTER (context only;", "COLOPHON:")
     for line in block[1:]:
         require(PRIMARY_LINE.match(line) or line.startswith(context), "ineligible Part B line", vid)
-    _, primary, _, _ = corpus.unit_text(vid)
+        if line.startswith(("WORK:", "HEADING:", "BOOK:", "COLOPHON:")):
+            witness.check(line.partition(":")[2].strip(), (vid,), f"{vid}.PartB.metadata")
+    title, primary, _, _ = corpus.unit_text(vid)
+    require(block[0] == f"## {packets.PART_B_HEAD[kind]} {vid} ({title})", "Part B heading", vid)
+    neighbors = []
+    if kind == "narrative":
+        before, after = corpus.context(vid)
+        for side, member in (("BEFORE", before), ("AFTER", after)):
+            if member:
+                neighbors.append(f"{side} (context only; {member[0]}): {member[1]}")
+    require([s for s in block if s.startswith(("BEFORE (", "AFTER ("))] == neighbors,
+            "Part B context differs from source", vid)
     require(primary and [s for s in block if PRIMARY_LINE.match(s)] == [f"{i:4} {v}" for i, v in primary],
             "Part B primary", vid)
     counts["blind Part B blocks"] += 1
@@ -426,28 +437,59 @@ def check_link(row, block, corpus, witness, where):
     return a, b, row["type"]
 
 
-def check_run(path, corpus, witness, seen_a, seen_b):
-    key = json.loads((path / "key.json").read_text())
+def check_packet(number, content, rows, other_books, corpus, witness, seen_a, seen_b):
+    """Check exactly the rendered packet content, whether read from disk or awaiting publication."""
+    where = f"packet_{int(number)}"
+    prefix, markers, blocks = packet_parts(content.splitlines())
+    require(len(blocks) == len(rows), "wrong block count", where)
+    kind, shown = check_header(number, rows, other_books, prefix, markers)
+    for row, block in zip(rows, blocks):
+        if row["part"] == "B":
+            seen_b[check_blind(row, block, corpus, kind, shown, witness)] += 1
+        else:
+            link = check_link(row, block, corpus, witness, where)
+            if row["kind"] == "proposal":
+                seen_a[link] += 1
+    counts["packets"] += 1
+
+
+def check_packet_set(key, names, read_packet, corpus, witness, seen_a, seen_b, other_books):
     by_packet = defaultdict(list)
     for row in key:
         by_packet[row["packet"]].append(row)
-    other_books = sorted({r["book"] for r in key if r["kind"] != "calibration"} - set(packets.SANGAM))
-    require({p.name for p in path.glob("packet_*.md")} == {f"packet_{i}.md" for i in by_packet},
-            "packet file set differs from key", "run")
+    require(set(names) == {f"packet_{i}.md" for i in by_packet}, "packet file set differs from key", "run")
     for number, rows in sorted(by_packet.items()):
-        where = f"packet_{int(number)}"
-        lines = (path / f"{where}.md").read_text().splitlines()
-        prefix, markers, blocks = packet_parts(lines)
-        require(len(blocks) == len(rows), "wrong block count", where)
-        kind, shown = check_header(number, rows, other_books, prefix, markers)
-        for row, block in zip(rows, blocks):
-            if row["part"] == "B":
-                seen_b[check_blind(row, block, corpus, kind, shown)] += 1
-            else:
-                link = check_link(row, block, corpus, witness, where)
-                if row["kind"] == "proposal":
-                    seen_a[link] += 1
-        counts["packets"] += 1
+        name = f"packet_{int(number)}.md"
+        if name in names:
+            check_packet(number, read_packet(name), rows, other_books, corpus, witness, seen_a, seen_b)
+
+
+def check_run(path, corpus, witness, seen_a, seen_b, chapters):
+    key = json.loads((path / "key.json").read_text())
+    briefs = {r.get("brief") or packets.brief_of(r["book"], r["chapter"]) for r in key}
+    other_books = sorted({p.parent.name for p in chapters
+                          if packets.brief_of(p.parent.name, int(p.stem[2:])) in briefs} - set(packets.SANGAM))
+    names = {p.name for p in path.glob("packet_*.md")}
+    check_packet_set(key, names, lambda name: (path / name).read_text(encoding="utf-8"),
+                     corpus, witness, seen_a, seen_b, other_books)
+
+
+def check_coverage(expected_links, expected_blind, seen_links, seen_blind):
+    require(seen_links == expected_links, "incomplete/extra proposed links", "chapters")
+    require(seen_blind == expected_blind, "incomplete/extra eligible Part B items", "chapters")
+
+
+def start_run():
+    WitnessIndex.hits.cache_clear()
+    WitnessIndex.near_hits.cache_clear()
+    counts.clear()
+    issues.clear()
+    return WitnessIndex()
+
+
+def report_issues():
+    for category, location in sorted(issues):
+        print(f"FAIL {category} at {location}")
 
 
 def main():
@@ -455,7 +497,7 @@ def main():
     parser.add_argument("run", type=Path)
     parser.add_argument("chapters", nargs="+", type=Path)
     args = parser.parse_args()
-    witness = WitnessIndex()
+    witness = start_run()
     expected_links, expected_blind = chapter_inputs(args.chapters, witness)
     counts["chapter files"] = len(args.chapters)
     corpus = packets.Corpus()
@@ -463,13 +505,11 @@ def main():
     keys = sorted(args.run.rglob("key.json"))
     require(bool(keys), "no key found", "run")
     for key in keys:
-        check_run(key.parent, corpus, witness, seen_links, seen_blind)
-    require(seen_links == expected_links, "incomplete/extra proposed links", "chapters")
-    require(seen_blind == expected_blind, "incomplete/extra eligible Part B items", "chapters")
+        check_run(key.parent, corpus, witness, seen_links, seen_blind, args.chapters)
+    check_coverage(expected_links, expected_blind, seen_links, seen_blind)
     for label, n in counts.items():
         print(f"{label}: {n}")
-    for category, location in sorted(issues):
-        print(f"FAIL {category} at {location}")
+    report_issues()
     print(f"{'FAIL' if issues else 'PASS'} | {len(issues)} disqualifying findings")
     return bool(issues)
 

@@ -14,14 +14,14 @@
   },
   "sound_pct": 45.5,
   "sound_or_weak_pct": 95.1,
-  "teaches_failed": 298,
+  "teaches_failed": 299,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1268,
-   "exact": 966,
-   "exact_pct": 76.2,
+   "grade_pairs": 1318,
+   "exact": 995,
+   "exact_pct": 75.5,
    "kappa_sound": 0.672,
-   "disagreements": 96
+   "disagreements": 99
   },
   "calibration": {
    "links": 264,
@@ -12330,7 +12330,7 @@
    "b": "kural:586",
    "type": "tension",
    "grade": "forced",
-   "graders": 8,
+   "graders": 10,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -12381,6 +12381,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave3/ethics",
      "grader": "g1",
      "model": "opus",
@@ -12422,6 +12440,8 @@
     "Kural 586 speaks of spies in the guise of renunciants (துறந்தார் படிவத்தர்), not of wandering bards, and says nothing about whether travellers should be trusted. Purananuru 47 only says the bard's life is பிறர்க்குத் தீதறிந்தன்றோ? இன்றே; the charge of spying is inferred, not in the poem. The conflict is built from the two topics, not from incompatible claims.",
     "Kural 586 speaks of spies in a renunciant's guise (துறந்தார் படிவத்தர்), not of bards or wanderers in general, and says nothing about whom to trust. 47 says only that the bard's life knows no harm to others (பிறர்க்குத் தீதறிந் தன்றோ? இன்றே). The suspicion of spying that would connect them is in neither text, so the tension is built from an inferred backstory.",
     "47 says the bard's life harms no one (பிறர்க்குத் தீதறிந்தன்றோ இன்றே), and Kural 586 tells the king to use spies in renunciants' guise (துறந்தார் படிவத்தர்). Neither verse says anything about the other's subject; the conflict exists only if we import a suspicion of spying that 47 never names, which comes from the traditional story, not the poem.",
+    "துறந்தார் படிவத்தர் specifies the guise of renunciants for a spy, while பரிசில் வாழ்க்கை is explicitly the livelihood of a singer who seeks gifts and shares them. The bard's denial பிறர்க்குத் தீதறிந் தன்றோ? இன்றே can answer suspicion, but neither verse identifies a bardic disguise or makes a shared class of travellers the subject of conflicting advice about trust.",
+    "The speaker defends “இப் பரிசில் வாழ்க்கை” by asking whether the gift-seeking singer knows harm to others and answering “இன்றே.” The spy assumes “துறந்தார் படிவம்,” the guise of a renunciant, and neither text identifies a bard as that disguise or attributes suspicion of this bard to the state's practice.",
     "Kural 586 says only that a spy goes in துறந்தார் படிவம், the guise of renunciants; it says nothing about wanderers, and nothing about whether travellers should be trusted. Puram 47's பிறர்க்குத் தீது அறிந்தன்றோ? இன்றே defends the bard's பரிசில் வாழ்க்கை. No claim of the one is incompatible with the other, and the 'tension' rests on a suspicion that neither text states.",
     "Puram 47 says the bard's life பிறர்க்குத் தீது அறிந்தன்றோ? இன்றே, but nothing in the poem names a suspicion of spying; that comes from the tradition around the poem. Kural 586 disguises spies as துறந்தார், renunciants, not bards, so the two make no incompatible claims; the conflict is assembled from colophon lore and a widened 'wanderers'.",
     "Kural 586 concerns spies in the guise of renunciants (துறந்தார் படிவத்தர்), not wandering bards, and says nothing about whether wanderers are to be trusted. Puram 47 does deny that the பரிசில் வாழ்க்கை does harm (பிறர்க்குத் தீதறிந்தன்றோ? இன்றே), but the suspicion it answers is not the Kural's claim, so there is no incompatible pair of claims about the same thing.",
@@ -13538,10 +13558,10 @@
    "b": "kural:552",
    "type": "agrees",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Both name a king's levy as begging: 75 குடிபுரவு இரக்கும் and 552 கோலொடு நின்றான் இரவு. 75 adds what the Kural lacks, the petty heir's valuing of rule (எய்தினம் சிறப்பு) against the worthy man for whom it is light as dry kidai (வெண்கிடை ... வறல் போல ... நொய்து).",
    "text_issue": null,
    "chapter": 4,
@@ -13569,11 +13589,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Both name a king's levy as begging: 75 குடிபுரவு இரக்கும் and 552 கோலொடு நின்றான் இரவு. 75 adds what the Kural lacks, the petty heir's valuing of rule (எய்தினம் சிறப்பு) against the worthy man for whom it is light as dry kidai (வெண்கிடை ... வறல் போல ... நொய்து).",
-    "Both name a king's levy on his people with the root இர-: 'குடிபுரவு இரக்கும் கூரில் ஆண்மைச் சிறியோன்' (75) and 'கோலொடு நின்றான் இரவு' (552), and both condemn it. The teaches is specific: 75 sets the petty heir who prizes the throne as revenue against the worthy man to whom kingship is light 'சிறுகோல் வெண்கிடை என்றூழ் வாடுவறல் போல'."
+    "Both name a king's levy on his people with the root இர-: 'குடிபுரவு இரக்கும் கூரில் ஆண்மைச் சிறியோன்' (75) and 'கோலொடு நின்றான் இரவு' (552), and both condemn it. The teaches is specific: 75 sets the petty heir who prizes the throne as revenue against the worthy man to whom kingship is light 'சிறுகோல் வெண்கிடை என்றூழ் வாடுவறல் போல'.",
+    "“குடிபுரவு இரக்கும்” and “கோலொடு நின்றான் இரவு” both expose a king in the posture of asking, and the Kural brings out the coercion through the spearman’s “இடு.” The heir’s thought is “எய்தினம் சிறப்பு,” an exultation in rank, while the worthy man’s lightness follows his strength in battle. The poem gives too little basis for making a view of the throne as extractable wealth the cause of the demand.",
+    "‘குடிபுரவு இரக்கும்’ and ‘கோலொடு நின்றான் இரவு’ both expose the indignity of royal asking, and the Kural's ‘இடு’ makes its coercion audible. The heir boasts ‘எய்தினம் சிறப்பு’, while the worthy ruler's battle strength makes kingship ‘நொய்து’. The poem associates boasting with exaction but does not give the desire to extract wealth as the heir's stated reason for valuing the throne."
    ],
    "within_group": false
   },
@@ -22672,12 +22712,12 @@
    "b": "purananuru:298",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": "develops",
    "teaches_holds": false,
    "reason": "A real shared custom: 290 asks இவற்குஈந்து உண்மதி கள்ளே, and 298 complains of கலங்கல் given while the king drinks the தேறல். But 298 does not limit 290, and the 'order of dying' link rests on reading நீ முந்து என்னானே as a denial of the vanguard, in a verse the marker flags as uncertain. 290 ties the cup to shielding (மறைக்குவன் ... வேலே), not to going first.",
-   "text_issue": "298 uncertain",
+   "text_issue": "In 298.1–3 the value attached to “கலங்கல்” and the force of “மன்” are uncertain. Neither establishes an order of serving the cups. | «கலங்கல்» and «தேறல்» distinguish cloudy and clear drink in 298.1–2. Their relative worth to the warrior is unstated. | 298 uncertain",
    "chapter": 15,
    "book": "purananuru",
    "target_book": "purananuru",
@@ -22705,6 +22745,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
      "run": "wave5/ethics",
      "grader": "g1",
      "model": "opus",
@@ -22726,6 +22784,8 @@
    "reasons": [
     "A real shared custom: 290 asks இவற்குஈந்து உண்மதி கள்ளே, and 298 complains of கலங்கல் given while the king drinks the தேறல். But 298 does not limit 290, and the 'order of dying' link rests on reading நீ முந்து என்னானே as a denial of the vanguard, in a verse the marker flags as uncertain. 290 ties the cup to shielding (மறைக்குவன் ... வேலே), not to going first.",
     "Both tie the king's toddy to the warrior's place in battle: 290 'இவற்குஈந்து உண்மதி, கள்ளே' on the strength of a grandfather who died beside the king's, 298 'கலங்கல் தருமே தானே தேறல் உண்ணும்' set beside 'நீ முந்து? என்னானே'. Nothing in 298 limits 290, so qualifies does not fit, and 298's sense is uncertain (மன்னே may mark a past custom), which the teaches rests on.",
+    "“இவற்குஈந்து உண்மதி” expressly orders the drinking, on the strength of a forebear's death and the promise “மறைக்குவன்” about the present warrior. In 298 “கலங்கல் ... தேறல்” distinguishes what the men and king drink, while “இனியே” introduces the king's failure to say “நீ முந்து.” The warrior never reads his drink as a verdict on his place in battle.",
+    "In 290 «இவற்குஈந்து உண்மதி» honours a family's past sacrifice and the warrior's promise to shield the king from a spear. In 298 «எமக்கே கலங்கல் தருமே» recalls the king's distribution of the cloudy drink, while «இனியே ... ‘நீ முந்து?’ என்னானே» locates the present grievance in the missing command; the warrior never reads an inferior cup as notice that he has lost his place.",
     "The two poems meet on a specific act, the king's order in giving toddy: 290 asks இவற்கு ஈந்து உண்மதி கள்ளே, and 298 complains of கலங்கல் given to the warriors while the king drinks தேறல், and of not being told நீ முந்து. Neither limits or conditions the other, so QUALIFIES does not fit; the pairing is the shared figure of the cup as a measure of the warrior's place.",
     "290 asks the king to give the warrior toddy first (இவற்கு ஈந்து உண்மதி), and 298's warrior complains of dregs and not being sent first (நீ முந்து). The shared toddy and vanguard motif is real, but neither limits the other, so same_image fits better."
    ],
@@ -26122,12 +26182,12 @@
    "b": "thiruppugazh:1326",
    "type": "develops",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The idyll says only that the gods come with Brahma 'pointed to' (நான்முக ஒருவற் சுட்டி) and with a need (உறுகுறை மருங்கின் தம் பெறுமுறை கொண்மார்); it names no imprisonment. The link rests on importing the later story (நான்முகன் குடிமி ... ஒருசிறை விடுத்தனை) back into an obscure line, and the teaches sentence is itself conditional ('If the Thiruppugazh's story is the one behind').",
-   "text_issue": "line 173 was repaired (மருங்கிற்றம்)",
+   "text_issue": "Lines 165 and 173 leave the relation between the four-faced one and the petition unspecified, even with the printed repair in line 173. | Lines 165 and 173 leave the relation between Brahma and the petition unspecified, including with the supplied repair in line 173. | line 173 was repaired (மருங்கிற்றம்)",
    "chapter": 1,
    "book": "pattupattu",
    "target_book": "thiruppugazh",
@@ -26136,6 +26196,24 @@
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave7",
      "grader": "g1",
@@ -26156,6 +26234,8 @@
     }
    ],
    "reasons": [
+    "“நான்முக ஒருவற் சுட்டி” gives a reason to compare the divine assembly with the hymn's “மூவரும் போந்து இருதாள் வேண்ட.” Only the hymn says “ஒருசிறை விடுத்தனை.” The idyll's “உறுகுறை” leaves the need open, so the later scene offers a possible reading without establishing what story the idyll already assumed.",
+    "The three leaders, the reference to the four-faced one in «நான்முக ஒருவற் சுட்டி», and the assembled gods' «உறுகுறை» give the proposed identification some purchase. Only the address to Murugan in 1326 joins the three gods' petition to release from confinement, «மூவரும் போந்து இருதாள் வேண்ட / ஒருசிறை விடுத்தனை»; the idyll leaves the nature of the need open.",
     "The idyll says only that the gods come with Brahma 'pointed to' (நான்முக ஒருவற் சுட்டி) and with a need (உறுகுறை மருங்கின் தம் பெறுமுறை கொண்மார்); it names no imprisonment. The link rests on importing the later story (நான்முகன் குடிமி ... ஒருசிறை விடுத்தனை) back into an obscure line, and the teaches sentence is itself conditional ('If the Thiruppugazh's story is the one behind').",
     "The idyll says only நான்முக ஒருவற் சுட்டி and that the gods come with an உறுகுறை. It says nothing of a prison or a release. The Thiruppugazh's நான்முகன் குடிமி ... பெயர்த்து / மூவரும் போந்து இருதாள் வேண்ட / ஒருசிறை விடுத்தனை supplies the story. The link depends on reading that later story back into an obscure line, and the conditional teaches line ('If ... then the idyll already assumes') is circular."
    ],
@@ -26386,7 +26466,7 @@
    "b": "tirumanthiram:197",
    "type": "tension",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -26400,6 +26480,24 @@
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave7",
      "grader": "g1",
@@ -26420,6 +26518,8 @@
     }
    ],
    "reasons": [
+    "‘குருதியொடு விரைஇய தூவெள் ளரிசி’ belongs to a Murugan rite in which seekers obtain their wish. ‘நற்குரு பூசைக்கும் ... கொல்லாமை ஒண்மலர்’ commends nonkilling in worship of the good guru. The offerings expose a difference in religious valuation, but the recipients and circumstances differ, and neither passage establishes a historical reform of the other’s practice.",
+    "The Murugan rite includes «குருதியொடு விரைஇய தூவெள் ளரிசி» and culminates in seekers obtaining their wish. «நற்குரு பூசைக்கும்» specifies the worship in which non-killing is «ஒண்மலர்». The offerings raise a real ethical tension, but neither text gives a universal ruling on the other rite or establishes a historical reform.",
     "The idyll's rite does mix blood into the offering (கொழுவிடைக் குருதியொடு விரைஇய தூவெள் அரிசி, குருதிச் செந்தினை) and calls it effective (வேண்டுநர் வேண்டியாங்கு எய்தனர்), and Tirumular ranks கொல்லாமை as the ஒண்மலர். But Tirumular's verse is about worship of the guru (நற்குரு பூசை) and turns ritual items inward; it never names blood offering, so the conflict is indirect, and the claim that it is a 'reform' of the Murugan practice is a historical inference the verses do not make.",
     "Read plainly, there is a tension: the idyll's worship uses மாத்தாட் கொழுவிடைக் குருதியொடு விரைஇய தூவெள் அரிசி and குருதிச் செந்தினை and ends வேண்டுநர் வேண்டியாங்கு எய்தினர், while Tirumular calls கொல்லாமை the ஒண்மலர். But Tirumanthiram 197 is about inward guru-worship and never names sacrifice, and அணுக்கள் may mean souls. The teaches line's claim that it is a 'reform of an existing practice' is a historical inference the verses cannot carry."
    ],
@@ -27598,12 +27698,12 @@
    "b": "kural:922",
    "type": "tension",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The idyll promises toddy to the point of staggering (நறும்பிழி தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர்) as part of the road's gift; the couplet bars drink (உண்ணற்க கள்ளை) and ties it to lost esteem. A real conflict of valuation across periods.",
-   "text_issue": "Pattupattu 4.282. தளர்தலும் suggests slackening and can support an intoxicating effect, though it does not specifically describe a staggering gait. | Pattupattu 4.282, தளர்தலும் does not specify staggering unambiguously.",
+   "text_issue": "In line 282 தளர்தலும் can suggest becoming unsteady or relaxing. The stronger claim about prized drunkenness depends on the former sense. | 282. “தளர்தலும்” conveys slackening or giving way. Staggering from intoxication is a stronger specification. | Pattupattu 4.282. தளர்தலும் suggests slackening and can support an intoxicating effect, though it does not specifically describe a staggering gait. | Pattupattu 4.282, தளர்தலும் does not specify staggering unambiguously.",
    "chapter": 5,
    "book": "pattupattu",
    "target_book": "kural",
@@ -27612,6 +27712,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -27650,6 +27768,8 @@
     }
    ],
    "reasons": [
+    "The guide offers நறும்பிழி with தண்மீன் சூட்டொடு as something the travellers will enjoy, whereas உண்ணற்க கள்ளை asks a drinker to reckon with the esteem of the worthy. That difference in valuation is real, but பெறுகுவிர் promises hospitality without pronouncing on honour, ranking the fishers by poverty, or establishing a historical repudiation of the poem.",
+    "The guide's promise of “நறும்பிழி” with “தண்மீன் சூட்டொடு” gives the traveller a welcome occasion to drink, while “உண்ணற்க கள்ளை” gives a reason to decline it for the sake of esteem. The guide neither ranks these hosts as the poorest or best nor discusses a drinker's standing among the worthy, and the pairing cannot establish a historical repudiation of the poem.",
     "The idyll promises toddy to the point of staggering (நறும்பிழி தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர்) as part of the road's gift; the couplet bars drink (உண்ணற்க கள்ளை) and ties it to lost esteem. A real conflict of valuation across periods.",
     "தளர்தலும் பெறுகுவிர் (282) promises drink to the point of staggering as part of the road's hospitality, while உண்ணற்க கள்ளை ... சான்றோரான் எண்ணப் படவேண்டா தார் forbids it outright. The claims about drink are incompatible on a plain reading; 'poorest folk' slightly overstates the net-fishers (வலைஞர் குடி).",
     "The guide’s நறும்பிழி and தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர் present drinking with the fishers as a welcome prospect, whereas உண்ணற்க கள்ளை warns the drinker what esteem it costs. There is a practical clash over accepting the drink, but the guide says nothing about the guests’ standing with the worthy, the hosts’ relative poverty or a historical rejection of this poetry.",

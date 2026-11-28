@@ -15,11 +15,11 @@
   "teaches_failed": 44,
   "agreement": {
    "links_graded_more_than_once": 28,
-   "grade_pairs": 55,
-   "exact": 34,
-   "exact_pct": 61.8,
-   "kappa_sound": 0.352,
-   "disagreements": 9
+   "grade_pairs": 74,
+   "exact": 45,
+   "exact_pct": 60.8,
+   "kappa_sound": 0.31,
+   "disagreements": 10
   },
   "calibration": {
    "links": 180,
@@ -41,11 +41,11 @@
     "teaches_failed": 44,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 55,
-     "exact": 34,
-     "exact_pct": 61.8,
-     "kappa_sound": 0.352,
-     "disagreements": 9
+     "grade_pairs": 74,
+     "exact": 45,
+     "exact_pct": 60.8,
+     "kappa_sound": 0.31,
+     "disagreements": 10
     },
     "calibration": {
      "links": 180,
@@ -60,8 +60,8 @@
     },
     "grader_models": {
      "opus": 152,
-     "sonnet": 5,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 10,
+     "sonnet": 5
     }
    }
   },
@@ -78,11 +78,11 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 12,
-     "grade_pairs": 12,
-     "exact": 12,
-     "exact_pct": 100.0,
+     "grade_pairs": 22,
+     "exact": 18,
+     "exact_pct": 81.8,
      "kappa_sound": 1.0,
-     "disagreements": 0
+     "disagreements": 1
     },
     "calibration": {
      "links": 8,
@@ -104,10 +104,10 @@
     "teaches_failed": 9,
     "agreement": {
      "links_graded_more_than_once": 8,
-     "grade_pairs": 29,
-     "exact": 17,
-     "exact_pct": 58.6,
-     "kappa_sound": 0.275,
+     "grade_pairs": 38,
+     "exact": 22,
+     "exact_pct": 57.9,
+     "kappa_sound": 0.136,
      "disagreements": 3
     },
     "calibration": {
@@ -297,12 +297,12 @@
    "b": "thiruppugazh:1326",
    "type": "develops",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The idyll says only that the gods come with Brahma 'pointed to' (நான்முக ஒருவற் சுட்டி) and with a need (உறுகுறை மருங்கின் தம் பெறுமுறை கொண்மார்); it names no imprisonment. The link rests on importing the later story (நான்முகன் குடிமி ... ஒருசிறை விடுத்தனை) back into an obscure line, and the teaches sentence is itself conditional ('If the Thiruppugazh's story is the one behind').",
-   "text_issue": "line 173 was repaired (மருங்கிற்றம்)",
+   "text_issue": "Lines 165 and 173 leave the relation between the four-faced one and the petition unspecified, even with the printed repair in line 173. | Lines 165 and 173 leave the relation between Brahma and the petition unspecified, including with the supplied repair in line 173. | line 173 was repaired (மருங்கிற்றம்)",
    "chapter": 1,
    "book": "pattupattu",
    "target_book": "thiruppugazh",
@@ -311,6 +311,24 @@
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave7",
      "grader": "g1",
@@ -331,6 +349,8 @@
     }
    ],
    "reasons": [
+    "“நான்முக ஒருவற் சுட்டி” gives a reason to compare the divine assembly with the hymn's “மூவரும் போந்து இருதாள் வேண்ட.” Only the hymn says “ஒருசிறை விடுத்தனை.” The idyll's “உறுகுறை” leaves the need open, so the later scene offers a possible reading without establishing what story the idyll already assumed.",
+    "The three leaders, the reference to the four-faced one in «நான்முக ஒருவற் சுட்டி», and the assembled gods' «உறுகுறை» give the proposed identification some purchase. Only the address to Murugan in 1326 joins the three gods' petition to release from confinement, «மூவரும் போந்து இருதாள் வேண்ட / ஒருசிறை விடுத்தனை»; the idyll leaves the nature of the need open.",
     "The idyll says only that the gods come with Brahma 'pointed to' (நான்முக ஒருவற் சுட்டி) and with a need (உறுகுறை மருங்கின் தம் பெறுமுறை கொண்மார்); it names no imprisonment. The link rests on importing the later story (நான்முகன் குடிமி ... ஒருசிறை விடுத்தனை) back into an obscure line, and the teaches sentence is itself conditional ('If the Thiruppugazh's story is the one behind').",
     "The idyll says only நான்முக ஒருவற் சுட்டி and that the gods come with an உறுகுறை. It says nothing of a prison or a release. The Thiruppugazh's நான்முகன் குடிமி ... பெயர்த்து / மூவரும் போந்து இருதாள் வேண்ட / ஒருசிறை விடுத்தனை supplies the story. The link depends on reading that later story back into an obscure line, and the conditional teaches line ('If ... then the idyll already assumes') is circular."
    ],
@@ -561,7 +581,7 @@
    "b": "tirumanthiram:197",
    "type": "tension",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -575,6 +595,24 @@
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave7",
      "grader": "g1",
@@ -595,6 +633,8 @@
     }
    ],
    "reasons": [
+    "‘குருதியொடு விரைஇய தூவெள் ளரிசி’ belongs to a Murugan rite in which seekers obtain their wish. ‘நற்குரு பூசைக்கும் ... கொல்லாமை ஒண்மலர்’ commends nonkilling in worship of the good guru. The offerings expose a difference in religious valuation, but the recipients and circumstances differ, and neither passage establishes a historical reform of the other’s practice.",
+    "The Murugan rite includes «குருதியொடு விரைஇய தூவெள் ளரிசி» and culminates in seekers obtaining their wish. «நற்குரு பூசைக்கும்» specifies the worship in which non-killing is «ஒண்மலர்». The offerings raise a real ethical tension, but neither text gives a universal ruling on the other rite or establishes a historical reform.",
     "The idyll's rite does mix blood into the offering (கொழுவிடைக் குருதியொடு விரைஇய தூவெள் அரிசி, குருதிச் செந்தினை) and calls it effective (வேண்டுநர் வேண்டியாங்கு எய்தனர்), and Tirumular ranks கொல்லாமை as the ஒண்மலர். But Tirumular's verse is about worship of the guru (நற்குரு பூசை) and turns ritual items inward; it never names blood offering, so the conflict is indirect, and the claim that it is a 'reform' of the Murugan practice is a historical inference the verses do not make.",
     "Read plainly, there is a tension: the idyll's worship uses மாத்தாட் கொழுவிடைக் குருதியொடு விரைஇய தூவெள் அரிசி and குருதிச் செந்தினை and ends வேண்டுநர் வேண்டியாங்கு எய்தினர், while Tirumular calls கொல்லாமை the ஒண்மலர். But Tirumanthiram 197 is about inward guru-worship and never names sacrifice, and அணுக்கள் may mean souls. The teaches line's claim that it is a 'reform of an existing practice' is a historical inference the verses cannot carry."
    ],
@@ -1773,12 +1813,12 @@
    "b": "kural:922",
    "type": "tension",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The idyll promises toddy to the point of staggering (நறும்பிழி தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர்) as part of the road's gift; the couplet bars drink (உண்ணற்க கள்ளை) and ties it to lost esteem. A real conflict of valuation across periods.",
-   "text_issue": "Pattupattu 4.282. தளர்தலும் suggests slackening and can support an intoxicating effect, though it does not specifically describe a staggering gait. | Pattupattu 4.282, தளர்தலும் does not specify staggering unambiguously.",
+   "text_issue": "In line 282 தளர்தலும் can suggest becoming unsteady or relaxing. The stronger claim about prized drunkenness depends on the former sense. | 282. “தளர்தலும்” conveys slackening or giving way. Staggering from intoxication is a stronger specification. | Pattupattu 4.282. தளர்தலும் suggests slackening and can support an intoxicating effect, though it does not specifically describe a staggering gait. | Pattupattu 4.282, தளர்தலும் does not specify staggering unambiguously.",
    "chapter": 5,
    "book": "pattupattu",
    "target_book": "kural",
@@ -1787,6 +1827,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -1825,6 +1883,8 @@
     }
    ],
    "reasons": [
+    "The guide offers நறும்பிழி with தண்மீன் சூட்டொடு as something the travellers will enjoy, whereas உண்ணற்க கள்ளை asks a drinker to reckon with the esteem of the worthy. That difference in valuation is real, but பெறுகுவிர் promises hospitality without pronouncing on honour, ranking the fishers by poverty, or establishing a historical repudiation of the poem.",
+    "The guide's promise of “நறும்பிழி” with “தண்மீன் சூட்டொடு” gives the traveller a welcome occasion to drink, while “உண்ணற்க கள்ளை” gives a reason to decline it for the sake of esteem. The guide neither ranks these hosts as the poorest or best nor discusses a drinker's standing among the worthy, and the pairing cannot establish a historical repudiation of the poem.",
     "The idyll promises toddy to the point of staggering (நறும்பிழி தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர்) as part of the road's gift; the couplet bars drink (உண்ணற்க கள்ளை) and ties it to lost esteem. A real conflict of valuation across periods.",
     "தளர்தலும் பெறுகுவிர் (282) promises drink to the point of staggering as part of the road's hospitality, while உண்ணற்க கள்ளை ... சான்றோரான் எண்ணப் படவேண்டா தார் forbids it outright. The claims about drink are incompatible on a plain reading; 'poorest folk' slightly overstates the net-fishers (வலைஞர் குடி).",
     "The guide’s நறும்பிழி and தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர் present drinking with the fishers as a welcome prospect, whereas உண்ணற்க கள்ளை warns the drinker what esteem it costs. There is a practical clash over accepting the drink, but the guide says nothing about the guests’ standing with the worthy, the hosts’ relative poverty or a historical rejection of this poetry.",

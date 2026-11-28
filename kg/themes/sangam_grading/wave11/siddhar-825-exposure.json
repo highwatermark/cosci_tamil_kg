@@ -1,0 +1,225 @@
+{
+  "scope": "Pre-Wave11 historical input packet paths and blobs reachable from 0afa69b; current checked out copies of the same input paths; original pilot/wave commits; all tracked Atlas payload/page versions and current built devotional shards. No returned grades or current grader material was accessed.",
+  "verse": "siddhar:825",
+  "reading_sha256": "65aa305044e29021f2fcdeae2408424d4ef932f4134b978fad65c4c08365136e",
+  "reading_tokens": 41,
+  "tokenization": "Case-folded English word sequence, normalized apostrophes, eight contiguous tokens. Whole-reading checks use the complete original field.",
+  "fingerprints": [
+    {
+      "sha256": "cec83c9b3eff2f65d3779000846a31f42a4da636b01e75a49aa6ac38f75170a8",
+      "length": 8,
+      "start_positions_in_reading_zero_based": [
+        32
+      ],
+      "matched_witnesses": [
+        {
+          "source": "tiruvasagam.hart",
+          "id": "tiruvasagam:181",
+          "longest_contiguous_match": 9
+        },
+        {
+          "source": "thirumurai.hart",
+          "id": "thirumurai:4.74.7",
+          "longest_contiguous_match": 9
+        },
+        {
+          "source": "thirumurai.hart",
+          "id": "thirumurai:4.75.3",
+          "longest_contiguous_match": 8
+        },
+        {
+          "source": "thirumurai.hart",
+          "id": "thirumurai:4.75.6",
+          "longest_contiguous_match": 8
+        }
+      ]
+    },
+    {
+      "sha256": "66a995da262ad47c845d13864ad99d22a5be552cce978fba6ed66be2848048c1",
+      "length": 8,
+      "start_positions_in_reading_zero_based": [
+        33
+      ],
+      "matched_witnesses": [
+        {
+          "source": "tiruvasagam.hart",
+          "id": "tiruvasagam:181",
+          "longest_contiguous_match": 9
+        },
+        {
+          "source": "thirumurai.hart",
+          "id": "thirumurai:4.74.7",
+          "longest_contiguous_match": 9
+        }
+      ]
+    }
+  ],
+  "primary_or_pd_matches_for_these_fingerprints": 0,
+  "archive_version_counts": {
+    "other": 5,
+    "science": 15,
+    "pilots": 13,
+    "round1": 4,
+    "round2": 27,
+    "wave10": 30,
+    "wave3": 41,
+    "wave4": 79,
+    "wave5": 82,
+    "wave6": 112,
+    "wave7": 2,
+    "wave8-pilot-retry": 3,
+    "wave8-pilot": 3,
+    "wave8": 24,
+    "wave9": 10
+  },
+  "current_repository_input_counts": {
+    "other": 5,
+    "science": 10,
+    "pilots": 8,
+    "round1": 2,
+    "round2": 14,
+    "wave10": 30,
+    "wave3": 21,
+    "wave4": 40,
+    "wave5": 41,
+    "wave6": 57,
+    "wave7": 1,
+    "wave8-pilot-retry": 3,
+    "wave8-pilot": 2,
+    "wave8": 24,
+    "wave9": 10
+  },
+  "historical_packet_summary": {
+    "files_or_versions_with_matches": 0,
+    "whole_field_occurrences": 0,
+    "same_endpoint_occurrences": 0,
+    "other_endpoint_occurrences": 0
+  },
+  "current_packet_summary": {
+    "files_or_versions_with_matches": 0,
+    "whole_field_occurrences": 0,
+    "same_endpoint_occurrences": 0,
+    "other_endpoint_occurrences": 0
+  },
+  "historical_packet_matches": [],
+  "current_packet_matches": [],
+  "historical_packet_id_mentions": [],
+  "original_song_packet_sets": {
+    "wave8-pilot": {
+      "packets": 2,
+      "whole_reading": 0,
+      "matched_fingerprint_occurrences": 0,
+      "same_endpoint_fingerprint_occurrences": 0,
+      "endpoint_id_mentions": 0
+    },
+    "wave8-pilot-retry": {
+      "packets": 3,
+      "whole_reading": 0,
+      "matched_fingerprint_occurrences": 0,
+      "same_endpoint_fingerprint_occurrences": 0,
+      "endpoint_id_mentions": 0
+    },
+    "wave8": {
+      "packets": 22,
+      "whole_reading": 0,
+      "matched_fingerprint_occurrences": 0,
+      "same_endpoint_fingerprint_occurrences": 0,
+      "endpoint_id_mentions": 0
+    },
+    "wave9": {
+      "packets": 10,
+      "whole_reading": 0,
+      "matched_fingerprint_occurrences": 0,
+      "same_endpoint_fingerprint_occurrences": 0,
+      "endpoint_id_mentions": 0
+    },
+    "wave10": {
+      "packets": 28,
+      "whole_reading": 0,
+      "matched_fingerprint_occurrences": 0,
+      "same_endpoint_fingerprint_occurrences": 0,
+      "endpoint_id_mentions": 0
+    }
+  },
+  "historical_atlas_versions_examined": 84,
+  "historical_atlas_same_endpoint": [
+    {
+      "path": "viz/data.js",
+      "blob": "d12e9b12dc28f21643982b86ed19a9f5d1b79f68",
+      "revision": "704682ff4232cc42aa9691db9ba3484d35106337",
+      "endpoint_present": true,
+      "full_field": true,
+      "same_endpoint_fingerprints": [
+        "66a995da262ad47c845d13864ad99d22a5be552cce978fba6ed66be2848048c1",
+        "cec83c9b3eff2f65d3779000846a31f42a4da636b01e75a49aa6ac38f75170a8"
+      ]
+    },
+    {
+      "path": "viz/data.js",
+      "blob": "d1f9dc9978c2e873bb79d02af86c0f89825feda4",
+      "revision": "ebce8df4ff7a5427c5d3895e3b3b23f5eff66197",
+      "endpoint_present": true,
+      "full_field": true,
+      "same_endpoint_fingerprints": [
+        "66a995da262ad47c845d13864ad99d22a5be552cce978fba6ed66be2848048c1",
+        "cec83c9b3eff2f65d3779000846a31f42a4da636b01e75a49aa6ac38f75170a8"
+      ]
+    },
+    {
+      "path": "viz/data_devotional.js",
+      "blob": "35e62711304b8f7d0616ab2d840b556582928f09",
+      "revision": "0afa69b9eb94a467644dba296efc89a950cc4169",
+      "endpoint_present": true,
+      "full_field": true,
+      "same_endpoint_fingerprints": [
+        "66a995da262ad47c845d13864ad99d22a5be552cce978fba6ed66be2848048c1",
+        "cec83c9b3eff2f65d3779000846a31f42a4da636b01e75a49aa6ac38f75170a8"
+      ]
+    },
+    {
+      "path": "viz/data_devotional.js",
+      "blob": "90e814a983fe0553dd0f7d0b69ded84f4b6ba163",
+      "revision": "1efed2bb75d3306dc96b72552b999cfbf8b3d9ee",
+      "endpoint_present": true,
+      "full_field": true,
+      "same_endpoint_fingerprints": [
+        "66a995da262ad47c845d13864ad99d22a5be552cce978fba6ed66be2848048c1",
+        "cec83c9b3eff2f65d3779000846a31f42a4da636b01e75a49aa6ac38f75170a8"
+      ]
+    },
+    {
+      "path": "viz/data_devotional.js",
+      "blob": "c70a4b50e3139f00d74ee564c7cdf2cee49a1ff0",
+      "revision": "c5cd71160d246f002fdd399fcd5d79479c2948d1",
+      "endpoint_present": true,
+      "full_field": true,
+      "same_endpoint_fingerprints": [
+        "66a995da262ad47c845d13864ad99d22a5be552cce978fba6ed66be2848048c1",
+        "cec83c9b3eff2f65d3779000846a31f42a4da636b01e75a49aa6ac38f75170a8"
+      ]
+    }
+  ],
+  "current_atlas_same_endpoint": [
+    {
+      "path": "viz/data_devotional.js",
+      "sha256": "dad3c550e0d6450def19e5a1662f8718f02600ba1609ccdaa11801125a698dc9",
+      "endpoint_present": true,
+      "full_field": true,
+      "same_endpoint_fingerprints": [
+        "66a995da262ad47c845d13864ad99d22a5be552cce978fba6ed66be2848048c1",
+        "cec83c9b3eff2f65d3779000846a31f42a4da636b01e75a49aa6ac38f75170a8"
+      ]
+    },
+    {
+      "path": "public/viz/data_devotional.js",
+      "sha256": "dad3c550e0d6450def19e5a1662f8718f02600ba1609ccdaa11801125a698dc9",
+      "endpoint_present": true,
+      "full_field": true,
+      "same_endpoint_fingerprints": [
+        "66a995da262ad47c845d13864ad99d22a5be552cce978fba6ed66be2848048c1",
+        "cec83c9b3eff2f65d3779000846a31f42a4da636b01e75a49aa6ac38f75170a8"
+      ]
+    }
+  ],
+  "interpretation": "These matches establish the shared wording and the presence or absence of that field on specific checked surfaces. They do not establish the historical annotator’s source, or that the whole reading derived from a translation. Matches elsewhere in packets are classified separately from reproduction of the Siddhar endpoint."
+}

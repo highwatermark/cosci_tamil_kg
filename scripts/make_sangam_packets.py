@@ -49,6 +49,7 @@ import math
 import random
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -574,11 +575,12 @@ def part_b_lines(corpus, q, j):
     return lines + [""]
 
 
-def build(out, chs, rng, corpus, pool, brief, pilot=False):
+def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters):
+    """Render one brief without changing the destination."""
     props, retags, books = [], [], []
     for book, c in chs:
         p = THEMES / book / f"ch{c:03d}.json"
-        d = json.loads(p.read_text(encoding="utf-8"))
+        d = chapters[p]
         books.append(book)
         for l in d.get("links", []):
             a, b = ref(book, l["a"]), ref(book, l["b"])
@@ -600,8 +602,7 @@ def build(out, chs, rng, corpus, pool, brief, pilot=False):
             props.append(item)
         retags += part_b_items(book, c, d)
     if not props and not retags:
-        print(f"[{brief}] nothing to grade")
-        return
+        return {}, [], [f"[{brief}] nothing to grade"]
     rng.shuffle(props)
     rng.shuffle(retags)
     if "pool" not in pool:  # drawn after the first shuffles, so a one-brief run keeps the old random sequence
@@ -630,8 +631,7 @@ def build(out, chs, rng, corpus, pool, brief, pilot=False):
         for j in range(k):
             link_packets.append([])
             b_packets.append(overflow[j::k])
-    out.mkdir(parents=True, exist_ok=True)
-    key, mixi = [], 0
+    files, key, mixi = {}, [], 0
     other_books = sorted({b for b in books if b not in SANGAM})
     used_pairs = {(l["a"], l["b"]) for l in props}
     summary = []
@@ -696,13 +696,12 @@ def build(out, chs, rng, corpus, pool, brief, pilot=False):
             for j, q in enumerate(pp, 1):
                 lines += part_b_lines(corpus, q, j)
                 key.append(q | {"packet": pi, "part": "B", "order": j})
-        (out / f"packet_{pi}.md").write_text("\n".join(lines), encoding="utf-8")
+        files[f"packet_{pi}.md"] = "\n".join(lines)
         npr = sum(1 for l in pk if l["kind"] == "proposal")
-        print(f"[{brief}] packet_{pi}.md: {len(pk)} links ({npr} proposed, {ncal} calibration), "
-              f"{len(pp)} {bkey}" + (f" ({kind})" if kind else ""))
-        summary.append((pi, len(pk), ncal, len(pp), kind))
-    (out / "key.json").write_text(json.dumps(key, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"[{brief}] {len(props)} proposed links and {len(retags)} Part B items in {len(link_packets)} packets -> {out}")
+        summary.append(f"[{brief}] packet_{pi}.md: {len(pk)} links ({npr} proposed, {ncal} calibration), "
+                       f"{len(pp)} {bkey}" + (f" ({kind})" if kind else ""))
+    summary.append(f"[{brief}] {len(props)} proposed links and {len(retags)} Part B items in {len(link_packets)} packets -> {out}")
+    return files, key, summary
 
 
 def main():
@@ -710,19 +709,57 @@ def main():
     pilot = "--pilot" in args
     out, chs, seed = parse_args([arg for arg in args if arg != "--pilot"])
     rng = random.Random(seed)
-    corpus = Corpus()
+    # The external checker uses the packet schema from this module. Load it only after initialization.
+    import check_packet_sources as audit
+
+    chapter_paths = []
+    chapters = {}
+    by_brief = {}
     for book, c in chs:
         p = THEMES / book / f"ch{c:03d}.json"
         if not p.exists():
             usage(f"{p} does not exist")
-    by_brief = {}
-    for book, c in chs:
+        chapter_paths.append(p)
+        chapters[p] = json.loads(p.read_text(encoding="utf-8"))
         by_brief.setdefault(brief_of(book, c), []).append((book, c))
+
+    witness = audit.start_run()
+    expected_a, expected_b = audit.chapter_inputs(chapter_paths, witness, chapters)
+    if audit.issues:
+        audit.report_issues()
+        return 1
+    corpus = Corpus()
     pool = {}  # one calibration pool for all briefs, so no calibration link is used twice
+    pending = []
+    seen_a, seen_b = Counter(), Counter()
     for brief in BRIEF:
         if brief in by_brief:
-            build(out / brief if len(by_brief) > 1 else out, by_brief[brief], rng, corpus, pool, brief, pilot)
+            dest = out / brief if len(by_brief) > 1 else out
+            files, key, summary = assemble(dest, by_brief[brief], rng, corpus, pool, brief, pilot, chapters)
+            other_books = sorted({book for book, _ in by_brief[brief]} - set(SANGAM))
+            audit.check_packet_set(key, files, files.__getitem__, corpus, witness, seen_a, seen_b, other_books)
+            if audit.issues:
+                audit.report_issues()
+                return 1
+            if key:
+                files["key.json"] = json.dumps(key, ensure_ascii=False, indent=1)
+            pending.append((dest, {name: text.encode("utf-8") for name, text in files.items()}, summary))
+    audit.check_coverage(expected_a, expected_b, seen_a, seen_b)
+    if audit.issues:
+        audit.report_issues()
+        return 1
+    for dest, files, summary in pending:
+        if files:
+            dest.mkdir(parents=True, exist_ok=True)
+            for name, content in files.items():
+                (dest / name).write_bytes(content)
+        for message in summary:
+            print(message)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        sys.exit(main())
+    except (ValueError, KeyError, TypeError, IndexError, AttributeError, OSError) as exc:
+        sys.exit(f"FAIL | malformed input or unresolved primary ({type(exc).__name__})")

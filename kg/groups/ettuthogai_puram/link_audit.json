@@ -14,14 +14,14 @@
   },
   "sound_pct": 46.9,
   "sound_or_weak_pct": 94.7,
-  "teaches_failed": 168,
+  "teaches_failed": 169,
   "agreement": {
    "links_graded_more_than_once": 148,
-   "grade_pairs": 775,
-   "exact": 579,
-   "exact_pct": 74.7,
-   "kappa_sound": 0.659,
-   "disagreements": 62
+   "grade_pairs": 806,
+   "exact": 597,
+   "exact_pct": 74.1,
+   "kappa_sound": 0.663,
+   "disagreements": 64
   },
   "calibration": {
    "links": 268,
@@ -76,14 +76,14 @@
     },
     "sound_pct": 45.8,
     "sound_or_weak_pct": 94.5,
-    "teaches_failed": 142,
+    "teaches_failed": 143,
     "agreement": {
      "links_graded_more_than_once": 122,
-     "grade_pairs": 700,
-     "exact": 530,
-     "exact_pct": 75.7,
-     "kappa_sound": 0.682,
-     "disagreements": 51
+     "grade_pairs": 731,
+     "exact": 548,
+     "exact_pct": 75.0,
+     "kappa_sound": 0.686,
+     "disagreements": 53
     },
     "calibration": {
      "links": 84,
@@ -99,7 +99,7 @@
     "grader_models": {
      "opus": 639,
      "sonnet": 25,
-     "gpt-6.2-astra": 6
+     "gpt-6.2-astra": 12
     }
    }
   },
@@ -137,14 +137,14 @@
     },
     "sound_pct": 50.0,
     "sound_or_weak_pct": 93.8,
-    "teaches_failed": 68,
+    "teaches_failed": 69,
     "agreement": {
      "links_graded_more_than_once": 68,
-     "grade_pairs": 415,
-     "exact": 312,
-     "exact_pct": 75.2,
-     "kappa_sound": 0.711,
-     "disagreements": 28
+     "grade_pairs": 437,
+     "exact": 330,
+     "exact_pct": 75.5,
+     "kappa_sound": 0.709,
+     "disagreements": 29
     },
     "calibration": {
      "links": 176,
@@ -193,11 +193,11 @@
     "teaches_failed": 65,
     "agreement": {
      "links_graded_more_than_once": 54,
-     "grade_pairs": 230,
+     "grade_pairs": 239,
      "exact": 177,
-     "exact_pct": 77.0,
-     "kappa_sound": 0.508,
-     "disagreements": 20
+     "exact_pct": 74.1,
+     "kappa_sound": 0.538,
+     "disagreements": 21
     },
     "calibration": {
      "links": 220,
@@ -5359,7 +5359,7 @@
    "b": "kural:586",
    "type": "tension",
    "grade": "forced",
-   "graders": 8,
+   "graders": 10,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -5410,6 +5410,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave3/ethics",
      "grader": "g1",
      "model": "opus",
@@ -5451,6 +5469,8 @@
     "Kural 586 speaks of spies in the guise of renunciants (துறந்தார் படிவத்தர்), not of wandering bards, and says nothing about whether travellers should be trusted. Purananuru 47 only says the bard's life is பிறர்க்குத் தீதறிந்தன்றோ? இன்றே; the charge of spying is inferred, not in the poem. The conflict is built from the two topics, not from incompatible claims.",
     "Kural 586 speaks of spies in a renunciant's guise (துறந்தார் படிவத்தர்), not of bards or wanderers in general, and says nothing about whom to trust. 47 says only that the bard's life knows no harm to others (பிறர்க்குத் தீதறிந் தன்றோ? இன்றே). The suspicion of spying that would connect them is in neither text, so the tension is built from an inferred backstory.",
     "47 says the bard's life harms no one (பிறர்க்குத் தீதறிந்தன்றோ இன்றே), and Kural 586 tells the king to use spies in renunciants' guise (துறந்தார் படிவத்தர்). Neither verse says anything about the other's subject; the conflict exists only if we import a suspicion of spying that 47 never names, which comes from the traditional story, not the poem.",
+    "துறந்தார் படிவத்தர் specifies the guise of renunciants for a spy, while பரிசில் வாழ்க்கை is explicitly the livelihood of a singer who seeks gifts and shares them. The bard's denial பிறர்க்குத் தீதறிந் தன்றோ? இன்றே can answer suspicion, but neither verse identifies a bardic disguise or makes a shared class of travellers the subject of conflicting advice about trust.",
+    "The speaker defends “இப் பரிசில் வாழ்க்கை” by asking whether the gift-seeking singer knows harm to others and answering “இன்றே.” The spy assumes “துறந்தார் படிவம்,” the guise of a renunciant, and neither text identifies a bard as that disguise or attributes suspicion of this bard to the state's practice.",
     "Kural 586 says only that a spy goes in துறந்தார் படிவம், the guise of renunciants; it says nothing about wanderers, and nothing about whether travellers should be trusted. Puram 47's பிறர்க்குத் தீது அறிந்தன்றோ? இன்றே defends the bard's பரிசில் வாழ்க்கை. No claim of the one is incompatible with the other, and the 'tension' rests on a suspicion that neither text states.",
     "Puram 47 says the bard's life பிறர்க்குத் தீது அறிந்தன்றோ? இன்றே, but nothing in the poem names a suspicion of spying; that comes from the tradition around the poem. Kural 586 disguises spies as துறந்தார், renunciants, not bards, so the two make no incompatible claims; the conflict is assembled from colophon lore and a widened 'wanderers'.",
     "Kural 586 concerns spies in the guise of renunciants (துறந்தார் படிவத்தர்), not wandering bards, and says nothing about whether wanderers are to be trusted. Puram 47 does deny that the பரிசில் வாழ்க்கை does harm (பிறர்க்குத் தீதறிந்தன்றோ? இன்றே), but the suspicion it answers is not the Kural's claim, so there is no incompatible pair of claims about the same thing.",
@@ -6567,10 +6587,10 @@
    "b": "kural:552",
    "type": "agrees",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Both name a king's levy as begging: 75 குடிபுரவு இரக்கும் and 552 கோலொடு நின்றான் இரவு. 75 adds what the Kural lacks, the petty heir's valuing of rule (எய்தினம் சிறப்பு) against the worthy man for whom it is light as dry kidai (வெண்கிடை ... வறல் போல ... நொய்து).",
    "text_issue": null,
    "chapter": 4,
@@ -6598,11 +6618,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Both name a king's levy as begging: 75 குடிபுரவு இரக்கும் and 552 கோலொடு நின்றான் இரவு. 75 adds what the Kural lacks, the petty heir's valuing of rule (எய்தினம் சிறப்பு) against the worthy man for whom it is light as dry kidai (வெண்கிடை ... வறல் போல ... நொய்து).",
-    "Both name a king's levy on his people with the root இர-: 'குடிபுரவு இரக்கும் கூரில் ஆண்மைச் சிறியோன்' (75) and 'கோலொடு நின்றான் இரவு' (552), and both condemn it. The teaches is specific: 75 sets the petty heir who prizes the throne as revenue against the worthy man to whom kingship is light 'சிறுகோல் வெண்கிடை என்றூழ் வாடுவறல் போல'."
+    "Both name a king's levy on his people with the root இர-: 'குடிபுரவு இரக்கும் கூரில் ஆண்மைச் சிறியோன்' (75) and 'கோலொடு நின்றான் இரவு' (552), and both condemn it. The teaches is specific: 75 sets the petty heir who prizes the throne as revenue against the worthy man to whom kingship is light 'சிறுகோல் வெண்கிடை என்றூழ் வாடுவறல் போல'.",
+    "“குடிபுரவு இரக்கும்” and “கோலொடு நின்றான் இரவு” both expose a king in the posture of asking, and the Kural brings out the coercion through the spearman’s “இடு.” The heir’s thought is “எய்தினம் சிறப்பு,” an exultation in rank, while the worthy man’s lightness follows his strength in battle. The poem gives too little basis for making a view of the throne as extractable wealth the cause of the demand.",
+    "‘குடிபுரவு இரக்கும்’ and ‘கோலொடு நின்றான் இரவு’ both expose the indignity of royal asking, and the Kural's ‘இடு’ makes its coercion audible. The heir boasts ‘எய்தினம் சிறப்பு’, while the worthy ruler's battle strength makes kingship ‘நொய்து’. The poem associates boasting with exaction but does not give the desire to extract wealth as the heir's stated reason for valuing the throne."
    ],
    "within_group": false
   },
@@ -15701,12 +15741,12 @@
    "b": "purananuru:298",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": "develops",
    "teaches_holds": false,
    "reason": "A real shared custom: 290 asks இவற்குஈந்து உண்மதி கள்ளே, and 298 complains of கலங்கல் given while the king drinks the தேறல். But 298 does not limit 290, and the 'order of dying' link rests on reading நீ முந்து என்னானே as a denial of the vanguard, in a verse the marker flags as uncertain. 290 ties the cup to shielding (மறைக்குவன் ... வேலே), not to going first.",
-   "text_issue": "298 uncertain",
+   "text_issue": "In 298.1–3 the value attached to “கலங்கல்” and the force of “மன்” are uncertain. Neither establishes an order of serving the cups. | «கலங்கல்» and «தேறல்» distinguish cloudy and clear drink in 298.1–2. Their relative worth to the warrior is unstated. | 298 uncertain",
    "chapter": 15,
    "book": "purananuru",
    "target_book": "purananuru",
@@ -15734,6 +15774,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
      "run": "wave5/ethics",
      "grader": "g1",
      "model": "opus",
@@ -15755,6 +15813,8 @@
    "reasons": [
     "A real shared custom: 290 asks இவற்குஈந்து உண்மதி கள்ளே, and 298 complains of கலங்கல் given while the king drinks the தேறல். But 298 does not limit 290, and the 'order of dying' link rests on reading நீ முந்து என்னானே as a denial of the vanguard, in a verse the marker flags as uncertain. 290 ties the cup to shielding (மறைக்குவன் ... வேலே), not to going first.",
     "Both tie the king's toddy to the warrior's place in battle: 290 'இவற்குஈந்து உண்மதி, கள்ளே' on the strength of a grandfather who died beside the king's, 298 'கலங்கல் தருமே தானே தேறல் உண்ணும்' set beside 'நீ முந்து? என்னானே'. Nothing in 298 limits 290, so qualifies does not fit, and 298's sense is uncertain (மன்னே may mark a past custom), which the teaches rests on.",
+    "“இவற்குஈந்து உண்மதி” expressly orders the drinking, on the strength of a forebear's death and the promise “மறைக்குவன்” about the present warrior. In 298 “கலங்கல் ... தேறல்” distinguishes what the men and king drink, while “இனியே” introduces the king's failure to say “நீ முந்து.” The warrior never reads his drink as a verdict on his place in battle.",
+    "In 290 «இவற்குஈந்து உண்மதி» honours a family's past sacrifice and the warrior's promise to shield the king from a spear. In 298 «எமக்கே கலங்கல் தருமே» recalls the king's distribution of the cloudy drink, while «இனியே ... ‘நீ முந்து?’ என்னானே» locates the present grievance in the missing command; the warrior never reads an inferior cup as notice that he has lost his place.",
     "The two poems meet on a specific act, the king's order in giving toddy: 290 asks இவற்கு ஈந்து உண்மதி கள்ளே, and 298 complains of கலங்கல் given to the warriors while the king drinks தேறல், and of not being told நீ முந்து. Neither limits or conditions the other, so QUALIFIES does not fit; the pairing is the shared figure of the cup as a measure of the warrior's place.",
     "290 asks the king to give the warrior toddy first (இவற்கு ஈந்து உண்மதி), and 298's warrior complains of dregs and not being sent first (நீ முந்து). The shared toddy and vanguard motif is real, but neither limits the other, so same_image fits better."
    ],

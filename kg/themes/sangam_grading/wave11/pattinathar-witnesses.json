@@ -1,0 +1,543 @@
+{
+  "scope": "Thirumurai 11 chapters 41–80 (running numbers 554–1266) against the local Siddhar primary collection.",
+  "source_files": {
+    "thirumurai11": {
+      "records": "kg/core/thirumurai.jsonl",
+      "mirror": "data/text/pmuni0127_02.txt",
+      "poet": "பட்டினத்துப் பிள்ளையார்"
+    },
+    "siddhar": {
+      "records": "kg/core/siddhar.jsonl",
+      "mirror": "data/text/pmuni0270.txt",
+      "siddhar": "பட்டினத்தார்",
+      "attribution": "traditional",
+      "volume_heading": "ஸ்ரீ பட்டணத்துப்பிள்ளையார் பாடல்கள்-II"
+    }
+  },
+  "finding": "152 paired stanzas across four titles. All pairs carry matching canonical within-work ordinals. Three works correspond in full. The Kazhumalam work corresponds for 12 stanzas.",
+  "relationship": "Each pair represents one numbered composition in two compilations. Preserve the witness relation and the distinct author labels. The textual alignment establishes neither priority nor biographical identity.",
+  "method": "Compared both primary Tamil arrays, work titles, within-work ordinals, source numbers and the explicit Siddhar thirumurai_11 cross-reference. A search of all Siddhar stanzas for shared Tamil character runs followed by full-stanza alignment independently recovered the same 152 pairs across this wave. Spacing, punctuation, line counts and line breaks were disregarded in that search. Variants below were checked in the unaltered arrays.",
+  "works": [
+    {
+      "thirumurai_title": "திருக்கழுமல மும்மணிக் கோவை",
+      "siddhar_title": "திருக்கழுமல மும்மணிக்கோவை",
+      "thirumurai11": [
+        866,
+        877
+      ],
+      "siddhar": [
+        842,
+        853
+      ],
+      "pair_count": 12,
+      "extent": "Opening 12 of the 30 numbered Thirumurai stanzas. The other 18 have no counterpart in this Siddhar run."
+    },
+    {
+      "thirumurai_title": "திருவிடைமருதூர் மும்மணிக்கோவை",
+      "siddhar_title": "திருவிடைமருதூர் மும்மணிக்கோவை",
+      "thirumurai11": [
+        896,
+        925
+      ],
+      "siddhar": [
+        812,
+        841
+      ],
+      "pair_count": 30,
+      "extent": "All 30"
+    },
+    {
+      "thirumurai_title": "திருஏகம்பமுடையார் திருவந்தாதி",
+      "siddhar_title": "திருவேகம்பமுடையார் திருவந்தாதி",
+      "thirumurai11": [
+        926,
+        1025
+      ],
+      "siddhar": [
+        854,
+        953
+      ],
+      "pair_count": 100,
+      "extent": "All 100"
+    },
+    {
+      "thirumurai_title": "திருவொற்றியூர் ஒருபா ஒருபஃது",
+      "siddhar_title": "திருவொற்றியூர்த்தொகை (ஒருபா ஒருபஃது)",
+      "thirumurai11": [
+        1026,
+        1035
+      ],
+      "siddhar": [
+        954,
+        963
+      ],
+      "pair_count": 10,
+      "extent": "All 10"
+    }
+  ],
+  "chapter_ranges": [
+    {
+      "chapter": 58,
+      "thirumurai11": [
+        866,
+        877
+      ],
+      "siddhar": [
+        842,
+        853
+      ],
+      "within_work": [
+        1,
+        12
+      ],
+      "pair_count": 12
+    },
+    {
+      "chapter": 60,
+      "thirumurai11": [
+        896,
+        910
+      ],
+      "siddhar": [
+        812,
+        826
+      ],
+      "within_work": [
+        1,
+        15
+      ],
+      "pair_count": 15
+    },
+    {
+      "chapter": 61,
+      "thirumurai11": [
+        911,
+        925
+      ],
+      "siddhar": [
+        827,
+        841
+      ],
+      "within_work": [
+        16,
+        30
+      ],
+      "pair_count": 15
+    },
+    {
+      "chapter": 62,
+      "thirumurai11": [
+        926,
+        945
+      ],
+      "siddhar": [
+        854,
+        873
+      ],
+      "within_work": [
+        1,
+        20
+      ],
+      "pair_count": 20
+    },
+    {
+      "chapter": 63,
+      "thirumurai11": [
+        946,
+        965
+      ],
+      "siddhar": [
+        874,
+        893
+      ],
+      "within_work": [
+        21,
+        40
+      ],
+      "pair_count": 20
+    },
+    {
+      "chapter": 64,
+      "thirumurai11": [
+        966,
+        985
+      ],
+      "siddhar": [
+        894,
+        913
+      ],
+      "within_work": [
+        41,
+        60
+      ],
+      "pair_count": 20
+    },
+    {
+      "chapter": 65,
+      "thirumurai11": [
+        986,
+        1005
+      ],
+      "siddhar": [
+        914,
+        933
+      ],
+      "within_work": [
+        61,
+        80
+      ],
+      "pair_count": 20
+    },
+    {
+      "chapter": 66,
+      "thirumurai11": [
+        1006,
+        1025
+      ],
+      "siddhar": [
+        934,
+        953
+      ],
+      "within_work": [
+        81,
+        100
+      ],
+      "pair_count": 20
+    },
+    {
+      "chapter": 67,
+      "thirumurai11": [
+        1026,
+        1035
+      ],
+      "siddhar": [
+        954,
+        963
+      ],
+      "within_work": [
+        1,
+        10
+      ],
+      "pair_count": 10
+    }
+  ],
+  "source_number_exception": {
+    "thirumurai11": 1000,
+    "siddhar": 928,
+    "work_stanza": 75,
+    "siddhar_printed": 758,
+    "printed_at": "data/text/pmuni0270.txt line 1377",
+    "note": "The Siddhar mirror prints 758 in the position between 74 and 76; the parsed ordinal is 75. All 30 Idaimarudur within-work source numbers agree."
+  },
+  "idaimarudur": {
+    "pair_columns": [
+      "within_work",
+      "thirumurai11",
+      "siddhar",
+      "thirumurai_line_count",
+      "siddhar_line_count"
+    ],
+    "pairs_by_chapter": {
+      "60": [
+        [
+          1,
+          896,
+          812,
+          74,
+          75
+        ],
+        [
+          2,
+          897,
+          813,
+          4,
+          4
+        ],
+        [
+          3,
+          898,
+          814,
+          4,
+          4
+        ],
+        [
+          4,
+          899,
+          815,
+          35,
+          35
+        ],
+        [
+          5,
+          900,
+          816,
+          4,
+          4
+        ],
+        [
+          6,
+          901,
+          817,
+          4,
+          4
+        ],
+        [
+          7,
+          902,
+          818,
+          66,
+          66
+        ],
+        [
+          8,
+          903,
+          819,
+          4,
+          4
+        ],
+        [
+          9,
+          904,
+          820,
+          4,
+          4
+        ],
+        [
+          10,
+          905,
+          821,
+          41,
+          43
+        ],
+        [
+          11,
+          906,
+          822,
+          4,
+          4
+        ],
+        [
+          12,
+          907,
+          823,
+          4,
+          4
+        ],
+        [
+          13,
+          908,
+          824,
+          35,
+          36
+        ],
+        [
+          14,
+          909,
+          825,
+          4,
+          4
+        ],
+        [
+          15,
+          910,
+          826,
+          4,
+          4
+        ]
+      ],
+      "61": [
+        [
+          16,
+          911,
+          827,
+          43,
+          42
+        ],
+        [
+          17,
+          912,
+          828,
+          4,
+          4
+        ],
+        [
+          18,
+          913,
+          829,
+          4,
+          4
+        ],
+        [
+          19,
+          914,
+          830,
+          81,
+          81
+        ],
+        [
+          20,
+          915,
+          831,
+          4,
+          4
+        ],
+        [
+          21,
+          916,
+          832,
+          4,
+          4
+        ],
+        [
+          22,
+          917,
+          833,
+          55,
+          55
+        ],
+        [
+          23,
+          918,
+          834,
+          4,
+          4
+        ],
+        [
+          24,
+          919,
+          835,
+          4,
+          4
+        ],
+        [
+          25,
+          920,
+          836,
+          34,
+          33
+        ],
+        [
+          26,
+          921,
+          837,
+          4,
+          4
+        ],
+        [
+          27,
+          922,
+          838,
+          4,
+          4
+        ],
+        [
+          28,
+          923,
+          839,
+          65,
+          66
+        ],
+        [
+          29,
+          924,
+          840,
+          4,
+          4
+        ],
+        [
+          30,
+          925,
+          841,
+          4,
+          4
+        ]
+      ]
+    },
+    "conclusion": "All 30 are same-stanza witnesses; all 15 in chapter 61 have direct counterparts. The 14 echo fields reported by the owner describe material within these corresponding stanzas. Most local differences concern joined spellings, sound changes or line division; the array of Tamil letters also differs for all 30. The examples below show several readings that can affect sense.",
+    "layout_example": {
+      "thirumurai11": 896,
+      "lines_a": [
+        56
+      ],
+      "siddhar": 812,
+      "lines_b": [
+        56,
+        57
+      ],
+      "difference": "The last word of one Thirumurai line occupies a separate line in Siddhar, adding to the displayed line count."
+    },
+    "substantive_examples": [
+      {
+        "thirumurai11": 898,
+        "lines_a": [
+          2
+        ],
+        "siddhar": 814,
+        "lines_b": [
+          2
+        ],
+        "difference": "Thirumurai explicitly names hell. The printed Siddhar wording lacks that noun and its alternative construction is uncertain."
+      },
+      {
+        "thirumurai11": 908,
+        "lines_a": [
+          30
+        ],
+        "siddhar": 824,
+        "lines_b": [
+          31
+        ],
+        "difference": "Thirumurai moves from a temporal clause about acquiring the eye of knowledge to an explicit first-person pronoun. Siddhar first gives the verb of acquisition in the first person, then repeats it in a temporal clause."
+      },
+      {
+        "thirumurai11": 911,
+        "lines_a": [
+          24,
+          25
+        ],
+        "siddhar": 827,
+        "lines_b": [
+          24
+        ],
+        "difference": "The Thirumurai invocation gives the Ponni river a role in sustaining merit before the address to the resident lord. The Siddhar witness compresses the address to one line, with the river and merit absent there."
+      },
+      {
+        "thirumurai11": 913,
+        "lines_a": [
+          4
+        ],
+        "siddhar": 829,
+        "lines_b": [
+          4
+        ],
+        "difference": "The Thirumurai spelling can qualify the Ponni as lofty. The Siddhar spelling supplies the word for life after the verb concerning Jalandhara, changing the plausible division and object."
+      },
+      {
+        "thirumurai11": 920,
+        "lines_a": [
+          10,
+          11,
+          12
+        ],
+        "siddhar": 836,
+        "lines_b": [
+          10,
+          11
+        ],
+        "difference": "Thirumurai places the severing of Brahma’s head between Jalandhara and the trampling of the demon. In Siddhar the two surrounding exploits are consecutive."
+      },
+      {
+        "thirumurai11": 923,
+        "lines_a": [
+          10
+        ],
+        "siddhar": 839,
+        "lines_b": [
+          10
+        ],
+        "difference": "Thirumurai joins the outpouring of divine grace to bowing at the golden feet. Siddhar names two devotional actions, worshipping the lord and praising the golden feet."
+      }
+    ],
+    "cross_stanza_comparison": "Thirumurai 924 (work stanza 29) aligns directly with Siddhar 840. Siddhar 825 is work stanza 14 and aligns directly with Thirumurai 909. Comparing 924 with 825 compares two different stanzas of one work."
+  }
+}

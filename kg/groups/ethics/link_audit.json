@@ -24,10 +24,10 @@
   "teaches_failed": 306,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 636,
-   "exact": 419,
-   "exact_pct": 65.9,
-   "kappa_sound": 0.436,
+   "grade_pairs": 641,
+   "exact": 424,
+   "exact_pct": 66.1,
+   "kappa_sound": 0.44,
    "disagreements": 105
   },
   "calibration": {
@@ -327,10 +327,10 @@
     "teaches_failed": 34,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 101,
-     "exact": 64,
-     "exact_pct": 63.4,
-     "kappa_sound": 0.298,
+     "grade_pairs": 106,
+     "exact": 69,
+     "exact_pct": 65.1,
+     "kappa_sound": 0.317,
      "disagreements": 15
     },
     "calibration": {
@@ -346,7 +346,8 @@
     },
     "grader_models": {
      "opus": 206,
-     "sonnet": 6
+     "sonnet": 6,
+     "gpt-6.2-astra": 2
     }
    }
   },
@@ -414,10 +415,10 @@
     "teaches_failed": 292,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 611,
-     "exact": 403,
-     "exact_pct": 66.0,
-     "kappa_sound": 0.441,
+     "grade_pairs": 616,
+     "exact": 408,
+     "exact_pct": 66.2,
+     "kappa_sound": 0.445,
      "disagreements": 99
     },
     "calibration": {
@@ -48107,12 +48108,12 @@
    "b": "kural:112",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The two meet on the word செப்பம் உடையார் / உடையவன் and little more: K112 says the upright man's wealth does not decay (சிதைவின்றி) and serves his line (எச்சத்திற் கேமாப்பு), while the verse says only மழையனையர. The contrast of 'within his line' with 'outward to all' reads a sense into the rain simile that the verse, whose closing predicate (செப்பநெறி தூரா வாறு) is unclear, does not state.",
-   "text_issue": "the closing predicate of thirikadugam:83 is uncertain",
+   "text_issue": "Thirikadugam 83.3–4 leaves the ground of the rain comparison implicit, even in the conclusion about செப்பநெறி. | the closing predicate of thirikadugam:83 is uncertain",
    "chapter": 5,
    "book": "thirikadugam",
    "target_book": "kural",
@@ -48121,6 +48122,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -48141,6 +48160,8 @@
     }
    ],
    "reasons": [
+    "The Kural specifies what endures and whom it protects in “ஆக்கஞ் சிதைவின்றி / எச்சத்திற் கேமாப்பு.” “செப்பம் உடையார் மழையனையர்” makes a wider benefit imaginable, but leaves the respect in which upright people resemble rain unstated. The move from posterity to everyone depends on supplying that respect.",
+    "The Kural expressly names what lasts, ‘ஆக்கஞ் சிதைவின்றி’, and whom it protects, ‘எச்சத்திற் கேமாப்பு’. ‘செப்பம் உடையார் மழையனையர்’ invites a reading of wider beneficence, but the simile leaves both the benefit and its recipients unstated. A move from posterity to everyone is possible rather than established.",
     "The two meet on the word செப்பம் உடையார் / உடையவன் and little more: K112 says the upright man's wealth does not decay (சிதைவின்றி) and serves his line (எச்சத்திற் கேமாப்பு), while the verse says only மழையனையர. The contrast of 'within his line' with 'outward to all' reads a sense into the rain simile that the verse, whose closing predicate (செப்பநெறி தூரா வாறு) is unclear, does not state.",
     "The link stands on the shared phrase செப்பம் உடையார் / உடையவன். The Kural's ஆக்கம் lasting to the எச்சம் against மழையனையர் is a real difference in scope, but 'giving to all' is a gloss on the rain image, and the list's frame (செப்பநெறி தூரா ஆறு) is uncertain. This is a thin pairing on a shared virtue word."
    ],

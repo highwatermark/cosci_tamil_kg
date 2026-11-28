@@ -17,14 +17,14 @@
   },
   "sound_pct": 29.4,
   "sound_or_weak_pct": 89.8,
-  "teaches_failed": 923,
+  "teaches_failed": 924,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 391,
-   "exact": 270,
-   "exact_pct": 69.1,
-   "kappa_sound": 0.549,
-   "disagreements": 78
+   "grade_pairs": 412,
+   "exact": 285,
+   "exact_pct": 69.2,
+   "kappa_sound": 0.547,
+   "disagreements": 79
   },
   "calibration": {
    "links": 388,
@@ -47,10 +47,10 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 89,
-     "exact": 57,
-     "exact_pct": 64.0,
-     "kappa_sound": 0.238,
+     "grade_pairs": 98,
+     "exact": 66,
+     "exact_pct": 67.3,
+     "kappa_sound": 0.252,
      "disagreements": 27
     },
     "calibration": {
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 6
+     "gpt-6.2-astra": 8
     }
    },
    "kundalakesi": {
@@ -149,14 +149,14 @@
     },
     "sound_pct": 44.4,
     "sound_or_weak_pct": 93.6,
-    "teaches_failed": 104,
+    "teaches_failed": 105,
     "agreement": {
      "links_graded_more_than_once": 63,
-     "grade_pairs": 111,
-     "exact": 87,
-     "exact_pct": 78.4,
-     "kappa_sound": 0.676,
-     "disagreements": 18
+     "grade_pairs": 123,
+     "exact": 93,
+     "exact_pct": 75.6,
+     "kappa_sound": 0.637,
+     "disagreements": 19
     },
     "calibration": {
      "links": 132,
@@ -171,7 +171,8 @@
     },
     "grader_models": {
      "opus": 448,
-     "sonnet": 7
+     "sonnet": 7,
+     "gpt-6.2-astra": 4
     }
    },
    "valayapathi": {
@@ -223,10 +224,10 @@
     "teaches_failed": 91,
     "agreement": {
      "links_graded_more_than_once": 21,
-     "grade_pairs": 40,
-     "exact": 26,
-     "exact_pct": 65.0,
-     "kappa_sound": 0.329,
+     "grade_pairs": 49,
+     "exact": 35,
+     "exact_pct": 71.4,
+     "kappa_sound": 0.375,
      "disagreements": 9
     },
     "calibration": {
@@ -247,14 +248,14 @@
     },
     "sound_pct": 35.9,
     "sound_or_weak_pct": 92.0,
-    "teaches_failed": 424,
+    "teaches_failed": 425,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 170,
-     "exact": 123,
-     "exact_pct": 72.4,
-     "kappa_sound": 0.667,
-     "disagreements": 34
+     "grade_pairs": 175,
+     "exact": 124,
+     "exact_pct": 70.9,
+     "kappa_sound": 0.631,
+     "disagreements": 35
     },
     "calibration": {
      "links": 388,
@@ -303,10 +304,10 @@
     "teaches_failed": 341,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 138,
-     "exact": 92,
-     "exact_pct": 66.7,
-     "kappa_sound": 0.428,
+     "grade_pairs": 145,
+     "exact": 97,
+     "exact_pct": 66.9,
+     "kappa_sound": 0.441,
      "disagreements": 27
     },
     "calibration": {
@@ -39249,12 +39250,12 @@
    "b": "tirumanthiram:219",
    "type": "tension",
    "grade": "forced",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "3081 'எரி முழக்கம் அன்ன சுக்கிலத் தியானம் என்னும் கணை' uses fire only as a simile for an arrow of meditation; Tirumanthiram 219 'அங்கி வினை சுடுமாமே' is a claim about a worshipped fire. The shared word is fire, and 'disagree on where the fire is' makes a simile into a doctrine.",
-   "text_issue": "Civaka 3081.2–4 leaves the precise identity of the obstructing kings implicit. Tirumanthiram 219's வீழிசெய்து is obscure and supplies no secure detail about feeding the fire. | Civaka Cintamani 3081.2–4 does not explicitly identify each foe as a karma. Tirumanthiram 219’s வீழிசெய்து is obscure and cannot establish an offering of ghee. | both verses flagged uncertain | tirumanthiram:219 வீழிசெய்து is obscure.",
+   "text_issue": "Civaka 3081.2–4 leaves the precise identity of the obstructing kings implicit. Tirumanthiram 219's வீழிசெய்து is obscure and supplies no secure detail about feeding the fire. | Civaka Cintamani 3081.2–4 does not explicitly identify each foe as a karma. Tirumanthiram 219’s வீழிசெய்து is obscure and cannot establish an offering of ghee. | Cintamani lines 2–4 leave the identification of the falling rulers with particular karmas implicit. Tirumanthiram’s final ‘வீழிசெய்து’ is obscure. | 3081, lines 2–4 leave the foes’ precise karmic identities implicit. In 219, «வீழிசெய்து» is unclear. | both verses flagged uncertain | tirumanthiram:219 வீழிசெய்து is obscure.",
    "chapter": 131,
    "book": "civaka_cintamani",
    "target_book": "tirumanthiram",
@@ -39274,6 +39275,24 @@
     },
     {
      "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "parallel_domain",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -39303,6 +39322,8 @@
    "reasons": [
     "The narrator names the projectile சுக்கிலத் தியான மென்னுங் கணை, and எரி முழக்க மன்ன likens it to the roar of fire as the foes fall. அங்கி வினைசுடும் expressly gives fire the burning of deeds, but the verse mentions a wick and supplies no ghee. One can compare the overcoming of obstacles in battle imagery and fire worship without making either text assert an exclusive location for fire.",
     "The epic narrator names an arrow சுக்கிலத் தியானம் and likens it to எரி முழக்கம் as the foes fall. அங்கி வினைசுடும் attributes the burning of deeds to fire, without specifying ghee or disputing the efficacy of meditation. Defeat and burning can illustrate the removal of obstacles without committing either speaker to an exclusive location for fire.",
+    "The narrator calls meditation a ‘கணை’ and compares it to the roar of fire, ‘எரி முழக்க மன்ன’. Tirumantiram says ‘அங்கி வினைசுடு’, but neither speaker makes an exclusive claim about where deeds can be destroyed. The verse about the wick also supplies no ghee.",
+    "The narrator calls meditation a missile, «சுக்கிலத் தியான மென்னுங் கணை», and compares it to the roar of fire. In «அங்கி வினைசுடு» fire itself burns deeds. The fall of enemies and the fall of karmic ills can be compared, but neither text disputes the other’s account of where fire must be, and 219 does not specify ghee.",
     "3081 'எரி முழக்கம் அன்ன சுக்கிலத் தியானம் என்னும் கணை' uses fire only as a simile for an arrow of meditation; Tirumanthiram 219 'அங்கி வினை சுடுமாமே' is a claim about a worshipped fire. The shared word is fire, and 'disagree on where the fire is' makes a simile into a doctrine.",
     "In 3081 the fire is only a simile for the arrow of white meditation (இணர் எரி முழக்கம் அன்ன சுக்கிலத் தியானம் என்னுங் கணை); Tirumanthiram 219 has the kindled fire burn deeds (அங்கி வினைசுடும்). Both have deeds destroyed, and a difference in means of burning is not an incompatible claim about release; the 'Jain fire' of the gains clause is a figure of speech."
    ],
@@ -63040,12 +63061,12 @@
    "b": "kural:380",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The teaches says Kannaki 'keeps the burning of Madurai as her own act', but the unit says only that she lost her husband when வல்வினை வந்து உருத்தகாலை and that Madurai and its kingship came to ruin. கடுவினையேன் is most naturally the common self-description 'I of harsh fate', not a claim of agency. The 'fate and agent together' reading stretches one word.",
-   "text_issue": null,
+   "text_issue": "Silappathikaram line 6 leaves the force of கடுவினையேன் open. No verb in her answer assigns the city's destruction to her.",
    "chapter": 31,
    "book": "silappathikaram",
    "target_book": "kural",
@@ -63054,6 +63075,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -63083,6 +63122,8 @@
     }
    ],
    "reasons": [
+    "The couplet says fate arrives first even when someone devises another course, «சூழினுந் தான்முந் துறும்». In the hill women's account Kannaki says «வல்வினைவந் துருத்தகாலைக் கணவனையங்கு இழந்து» and calls herself «கடுவினையேன்». Neither phrase claims the burning as her own act or supplies an exception to fate's priority.",
+    "Asked who she is, Kannaki says வல்வினைவந் துருத்தகாலைக் கணவனையங்கு இழந்துபோந்த and calls herself கடுவினையேன். This associates her with grievous deeds or their burden, but supplies no assertion that she burned Madurai, and no case in which a human device limits the couplet's தான்முந் துறும்.",
     "The teaches says Kannaki 'keeps the burning of Madurai as her own act', but the unit says only that she lost her husband when வல்வினை வந்து உருத்தகாலை and that Madurai and its kingship came to ruin. கடுவினையேன் is most naturally the common self-description 'I of harsh fate', not a claim of agency. The 'fate and agent together' reading stretches one word.",
     "The link turns on கடுவினையேன் as 'the woman of cruel deeds' who owns the burning. In வல்வினைவந் துருத்தகாலைக் கணவனையங்கு இழந்துபோந்த கடுவினையேன் the word reads at least as naturally as 'I, of harsh fate', the one the strong deed struck. The claim that she 'keeps the burning as her own act' and 'does not hide behind' fate stretches one word.",
     "Kannaki blames strong karma (வல்வினை வந்துருத்த) and calls herself கடுவினையேன், which agrees with the couplet's ஊழ் priority. Her burning of Madurai is not in these lines, so the claim that she keeps it as her own deed is unsupported."
@@ -66498,12 +66539,12 @@
    "b": "manimekalai:27:277-283",
    "type": "tension",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The materialist dismisses knowledge of a former birth as the product of தெய்வ மயக்கு or dreams (27:281-283). In Silap. 30 the former births return after a god appears on the brahmin woman (மறையோள் தன்மேல் தோன்றி) and the water is sprinkled (ஒளித்த பிறப்புவந் துற்றது), before the court. The claims are incompatible on the same means of knowledge, and the teaches rightly treats the Manimekalai's line as a sceptic's view rather than the sister epic's own.",
-   "text_issue": null,
+   "text_issue": "Manimekalai 27.277–283 leaves the interlocutors unnamed. The question and rejoinder are distinguishable from their wording. | Manimekalai 277–283 distinguishes the question and reply without naming their speakers. The division of the laments in Silappathikaram 98–111 does not affect the distinction between instruction and recollection.",
    "chapter": 38,
    "book": "silappathikaram",
    "target_book": "manimekalai",
@@ -66512,6 +66553,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -66532,6 +66591,8 @@
     }
    ],
    "reasons": [
+    "Before the king, «தெளிப்ப» leads to the narrator's «ஒளித்த பிறப்புவந் துற்றதை», whereas the rejoinder to the question about prior birth treats «தெய்வ மயக்கினும்» and dreams as grounds for doubt. The evidentiary conflict is real, but the deity issues the instruction through one woman and the sprinkled girls remember. Calling possession the exact means of their recollection conflates those roles.",
+    "The narrator affirms ஒளித்த பிறப்புவந் துற்றதை after the sprinkling, whereas the reply to the question about knowing a previous birth invokes தெய்வ மயக்கினும் and ends in ஐயம். The disagreement over the credibility of such knowledge holds, but அந்நீர் தெளியென்று is an instruction through one person and மடந்தையர் தம்மேல் identifies others who receive the water and remember. The sceptic does not describe that exact procedure.",
     "The materialist dismisses knowledge of a former birth as the product of தெய்வ மயக்கு or dreams (27:281-283). In Silap. 30 the former births return after a god appears on the brahmin woman (மறையோள் தன்மேல் தோன்றி) and the water is sprinkled (ஒளித்த பிறப்புவந் துற்றது), before the court. The claims are incompatible on the same means of knowledge, and the teaches rightly treats the Manimekalai's line as a sceptic's view rather than the sister epic's own.",
     "The materialist dismisses knowledge of former birth as தெய்வ மயக்கினும் கனா உறு திறத்தினும் மையல் உறுவார் மனம் வேறு ஆம் வகை ஐயம். In Silappathikaram 30 the knowing god appears on the Brahmin woman (இம் மறையோ டன்மேற் றோன்றி) and the hidden births return before the court (ஒளித்த பிறப்புவந் துற்றதை). The note gives the sceptic's view as the materialist's, not the work's, and the conflict is a defensible one; strictly the god possesses the Brahmin woman and the girls recall through the water."
    ],

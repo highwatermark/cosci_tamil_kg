@@ -1,9 +1,13 @@
 """Run with python3 -I scripts/test_check_packet_sources.py. All reference probes are synthetic."""
 from collections import defaultdict
+from contextlib import redirect_stdout
+from io import StringIO
 import json
 from pathlib import Path
 import sys
 import unittest
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_packet_sources as audit
@@ -75,8 +79,79 @@ class PacketSourceTest(unittest.TestCase):
         row = {"id": "tiruvasagam:219", "book": "tiruvasagam", "fieldset": "song", "order": 1}
         blind = audit.packets.part_b_lines(corpus, row, 1)[:-1]
         blind.insert(1, "Marked reading: QA")
-        audit.check_blind(row, blind, corpus, "song", set())
+        audit.check_blind(row, blind, corpus, "song", set(), self.witness)
         self.assertIn("ineligible Part B line", self.reasons())
+
+
+    def test_mixed_brief_generation_checks_before_writing(self):
+        packets = audit.packets
+        corpus = packets.Corpus()
+        probe = "twelve paper lanterns hover above seven blue wooden shipping crates"
+        self.witness.add(probe, "synthetic")
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            themes, dest = root / "chapters", root / "destination"
+            chapters = {"thirikadugam": {"verses": {"1": {"domain": "virtue"}}, "links": []},
+                        "tiruvasagam": {"verses": {"2": {"voice": "poet"}},
+                                       "links": [{"a": "1", "b": "kural:1", "type": "echo",
+                                                  "note": "Independent note.", "teaches": "Independent contrast."}]}}
+            paths = []
+            for book, obj in chapters.items():
+                path = themes / book / "ch001.json"
+                path.parent.mkdir(parents=True)
+                path.write_text(json.dumps(obj))
+                paths.append(path)
+            (dest / "ethics").mkdir(parents=True)
+            sentinel = dest / "ethics" / "packet_1.md"
+            sentinel.write_bytes(b"existing packet")
+            (dest / "ethics" / "key.json").write_bytes(b"existing key")
+
+            def snapshot():
+                return {p.relative_to(dest): p.read_bytes() for p in dest.rglob("*") if p.is_file()}
+
+            before = snapshot()
+            original_block = corpus.block
+
+            def contaminated(vid):
+                lines = original_block(vid)
+                return lines + ["Marker's nuance: " + probe] if vid == "kural:1" else lines
+
+            args = ["make_sangam_packets", str(dest), *(book + ":1" for book in chapters)]
+            with (patch.object(packets, "THEMES", themes), patch.object(packets, "Corpus", return_value=corpus),
+                  patch.object(packets, "calibration_pool", return_value={}), patch.object(packets, "CAL_PER_40", 0),
+                  patch.object(audit, "WitnessIndex", return_value=self.witness), patch.object(sys, "argv", args)):
+                output = StringIO()
+                with (patch.object(corpus, "block", side_effect=contaminated), redirect_stdout(output),
+                      patch.object(Path, "write_text", side_effect=AssertionError("write before source approval")),
+                      patch.object(Path, "write_bytes", side_effect=AssertionError("write before source approval"))):
+                    self.assertEqual(packets.main(), 1)
+                self.assertIn("exclusive overlap synthetic", output.getvalue())
+                self.assertNotIn(probe, output.getvalue())
+                self.assertEqual(snapshot(), before)
+
+                original_blind = packets.part_b_lines
+
+                def contaminated_blind(corpus, row, order):
+                    lines = original_blind(corpus, row, order)
+                    if row["fieldset"] == "song":
+                        lines.insert(1, "HEADING: " + probe)
+                    return lines
+
+                with (patch.object(packets, "part_b_lines", side_effect=contaminated_blind),
+                      redirect_stdout(StringIO()) as blind_output):
+                    self.assertEqual(packets.main(), 1)
+                    self.assertIn("exclusive overlap synthetic", blind_output.getvalue())
+                    self.assertNotIn(probe, blind_output.getvalue())
+                    self.assertEqual(snapshot(), before)
+
+                with redirect_stdout(StringIO()):
+                    self.assertEqual(packets.main(), 0)
+                    clean = snapshot()
+                    self.assertEqual(len(clean), 4)
+                    self.assertEqual(packets.main(), 0)
+                    self.assertEqual(snapshot(), clean)
+                    with patch.object(sys, "argv", ["check_packet_sources", str(dest), *map(str, paths)]):
+                        self.assertFalse(audit.main())
 
 
 if __name__ == "__main__":

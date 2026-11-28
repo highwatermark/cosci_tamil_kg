@@ -17,14 +17,14 @@
   },
   "sound_pct": 15.7,
   "sound_or_weak_pct": 82.9,
-  "teaches_failed": 959,
+  "teaches_failed": 960,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 265,
-   "exact": 183,
-   "exact_pct": 69.1,
-   "kappa_sound": 0.678,
-   "disagreements": 58
+   "grade_pairs": 293,
+   "exact": 202,
+   "exact_pct": 68.9,
+   "kappa_sound": 0.689,
+   "disagreements": 59
   },
   "calibration": {
    "links": 376,
@@ -114,14 +114,14 @@
     },
     "sound_pct": 9.0,
     "sound_or_weak_pct": 78.3,
-    "teaches_failed": 543,
+    "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 66,
-     "exact": 36,
-     "exact_pct": 54.5,
-     "kappa_sound": 0.166,
-     "disagreements": 25
+     "grade_pairs": 81,
+     "exact": 48,
+     "exact_pct": 59.3,
+     "kappa_sound": 0.177,
+     "disagreements": 26
     },
     "calibration": {
      "links": 244,
@@ -137,7 +137,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 6
+     "gpt-6.2-astra": 12
     }
    },
    "udayana_kumara_kaviyam": {
@@ -188,10 +188,10 @@
     "teaches_failed": 113,
     "agreement": {
      "links_graded_more_than_once": 14,
-     "grade_pairs": 28,
-     "exact": 14,
-     "exact_pct": 50.0,
-     "kappa_sound": 0.462,
+     "grade_pairs": 41,
+     "exact": 21,
+     "exact_pct": 51.2,
+     "kappa_sound": 0.474,
      "disagreements": 6
     },
     "calibration": {
@@ -207,8 +207,8 @@
     },
     "grader_models": {
      "sonnet": 170,
-     "opus": 14,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 6,
+     "opus": 14
     }
    }
   },
@@ -223,14 +223,14 @@
     },
     "sound_pct": 6.6,
     "sound_or_weak_pct": 63.9,
-    "teaches_failed": 128,
+    "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 33,
-     "exact": 27,
-     "exact_pct": 81.8,
-     "kappa_sound": 0.921,
-     "disagreements": 6
+     "grade_pairs": 43,
+     "exact": 34,
+     "exact_pct": 79.1,
+     "kappa_sound": 0.927,
+     "disagreements": 7
     },
     "calibration": {
      "links": 316,
@@ -306,10 +306,10 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 113,
-     "exact": 78,
-     "exact_pct": 69.0,
-     "kappa_sound": 0.655,
+     "grade_pairs": 131,
+     "exact": 90,
+     "exact_pct": 68.7,
+     "kappa_sound": 0.663,
      "disagreements": 19
     },
     "calibration": {
@@ -23326,12 +23326,12 @@
    "b": "tirumanthiram:494",
    "type": "tension",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "கேவலம் here is one word with two doctrines: the Jain full knowledge as bride (கேவலப் பெண்) and Saiva kevala as the soul's first bound state (கேவலத்தாரது விட்டவர்). Different schools, same word, no claim about one thing; this is not a tension, and 'gains' on the epic side names nothing a Jain verse lacks.",
-   "text_issue": "both verses flagged uncertain; TM 494 reading is loose",
+   "text_issue": "Tirumanthiram 494.1 compresses the classification in கேவலத் தாரது விட்டவர் and supplies no explicit sequence of stages. | Tirumanthiram 494, first line. How ‘அது விட்டவர்’ attaches to ‘கேவலத் தார்’ affects the proposed account of what the knowers have left. | both verses flagged uncertain; TM 494 reading is loose",
    "chapter": 26,
    "book": "soolamani",
    "target_book": "tirumanthiram",
@@ -23340,6 +23340,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -23360,6 +23378,8 @@
     }
    ],
    "reasons": [
+    "The radiant “கேவலப் பெண்” is received “ஆவியுள்,” whereas “கேவலத் தாரது விட்டவர்” classifies knowers by a departure. This is a real difference in the word’s use, but nothing identifies the bride with the condition left behind or establishes that the latter is the soul’s first state.",
+    "The wedding story makes ‘கேவலப் பெண்’ a luminous bride received ‘ஆவியுள்’, whereas the classification associates ‘கேவலத் தார்’ with ‘விட்டவர்’. The different uses of the word are worth distinguishing, but they do not establish opposed judgments about the same state. Nor does the classification explicitly number kevala as the soul's first state.",
     "கேவலம் here is one word with two doctrines: the Jain full knowledge as bride (கேவலப் பெண்) and Saiva kevala as the soul's first bound state (கேவலத்தாரது விட்டவர்). Different schools, same word, no claim about one thing; this is not a tension, and 'gains' on the epic side names nothing a Jain verse lacks.",
     "The tension is one of words only: Soolamani 560's கேவலப் பெண் is the Jain kevala knowledge, while Tirumanthiram 494's கேவலத்து ஆரது விட்டவர் uses the Siddhanta term for the soul's state under anava alone. The two texts make no claims about the same thing, so this is a homonym across schools, not an incompatible claim. The Tirumanthiram gains nothing about its own doctrine."
    ],
@@ -24782,12 +24802,12 @@
    "b": "kural:871",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "647 'பகை அல்லாதவரைப் பகை ஆக்கலும் ... வெதுப்புமே' partly matches Kural 871 'பகை என்னும் பண்பிலதனை ... வேண்டற்பாற்று அன்று', and adds a second warning about the ill-hearted. The teaches line cites 'Kural 879' and 'rival counsel' of 643-644, neither in the packet, so it misdescribes the pair.",
-   "text_issue": "line 2 of 647 corrupt | soolamani:647 line 2 word for the ill-hearted is corrupt.",
+   "text_issue": "647.2 is insecure in its description of the person mistakenly befriended. The warning about manufacturing enemies is clear in line 1. | 647.2. The wording around “தீமனத் தாமரை” is uncertain, independently of the clear warning about manufacturing enemies. | line 2 of 647 corrupt | soolamani:647 line 2 word for the ill-hearted is corrupt.",
    "chapter": 30,
    "book": "soolamani",
    "target_book": "kural",
@@ -24796,6 +24816,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -24816,6 +24854,8 @@
     }
    ],
    "reasons": [
+    "பகைய லாதவ ரைப்பகை யாக்கலும் gives a particular instance of the enmity the couplet says one should never desire, நகையேயும், and பின்னை வெதுப்புமே supplies a consequence. The counsellor gives no exception to that rule, and these lines supply neither the rival speech nor words identifying a second Kural.",
+    "The warning that “பகைய லாதவ ரைப்பகை யாக்கலும்” will bring later pain supports the Kural's refusal to desire enmity “நகையேயும்.” Warning against mistaken friendship adds a second danger without creating an exception to the first rule, and these lines supply neither Kural 879 nor the alleged rival interpretations.",
     "647 'பகை அல்லாதவரைப் பகை ஆக்கலும் ... வெதுப்புமே' partly matches Kural 871 'பகை என்னும் பண்பிலதனை ... வேண்டற்பாற்று அன்று', and adds a second warning about the ill-hearted. The teaches line cites 'Kural 879' and 'rival counsel' of 643-644, neither in the packet, so it misdescribes the pair.",
     "647's first clause, not making foes of those who are not foes (பகையலாதவரைப் பகையாக்கலும்), agrees with Kural 871's refusal of enmity even in jest (நகையேயும் வேண்டற்பாற்று அன்று); the verse adds befriending the ill-hearted. This is agreement with an added item, not a limit, and the teaches sentence's 'two readings of Kural 879 and 871 as rival counsel' rests on a couplet and on counsel not in the packet."
    ],
@@ -40370,7 +40410,7 @@
    "b": "tirumanthiram:505",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -40384,6 +40424,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -40404,6 +40462,8 @@
     }
    ],
    "reasons": [
+    "The sage names three grades, ‘தலையு மிடையுங் கடையுமா’, and includes the recipient among the factors in giving. The Tirumanthiram supplies a concrete judgment on ‘சீலமும் நோன்பும் இலாதவர்க்கு ஈந்தது’, comparing its yield to a barren cow’s. This develops the importance of the recipient, but the sage never promises a positive yield for every grade that would require an exception.",
+    "The sage names “தலையு மிடையுங் கடையுமா” and includes the receiver among the factors in grading a gift, without stating what fruit the lowest grade yields. The Tirumanthiram calls what is given to people lacking “சீலமும் நோன்பும்” a “காலங் கழிந்த பயிர்.” It illustrates fruitless giving through a particular receiver, but no promised minimum return in the sage's classification requires an exception.",
     "1992 grades giving as தலை, இடை, கடை by receiver, giver and gift; Tirumanthiram 505 says a gift to those without சீலம் and நோன்பு is a 'காலங் கழிந்த பயிர்'. Both turn on the worth of the receiver, but the teaches line ('the lowest grade may still be a gift') is not in 1992 and is vague.",
     "1992 already ties the worth of a gift to a faultless receiver (உலைவில் ஏற்போன்), and Tirumanthiram 505 says giving to those without சீலமும் நோன்பும் is wasted. The two agree that the receiver's worth counts; the epic gaining 'a limit it does not name' is untrue, since உலைவில் ஏற்போன் already names it."
    ],
@@ -48129,7 +48189,7 @@
    "b": "naladiyar:16",
    "type": "same_image",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -48143,6 +48203,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -48199,6 +48277,8 @@
     }
    ],
    "reasons": [
+    "The Naladiyar’s ‘மறிகுள குண்டன்ன’ depends on the kid contentedly eating what hangs before it in the ritual ground. The epic narrator sees ‘விலங்கி லிரட்டைகள்’ assembled at the king’s command, including goats, but gives them no such action or awareness. Even granting a sacrificial destination, the gathering alone does little to illuminate the quatrain’s account of fleeting pleasure.",
+    "Naladiyar singles out the lamb cropping what hangs before it, “மறிகுள குண்டன்ன,” to explain a precarious pleasure the wise avoid. The epic observer sees “விலங்கி லிரட்டைகள்” gathered at the king's command. Even allowing the sacrificial setting, the gathering gives no comparable glimpse of an animal enjoying what brings it close to death.",
     "ND 16 has a lamb nibbling the garland in the slaughter ground (மறிகுளகுண்டன்ன); YK 20 only lists pairs of peacocks, cocks, pigs, goats and buffaloes brought together. No sacrifice, garland or unawareness is said, so there is no shared image.",
     "Naladiyar 16's image is the lamb nibbling the garland in the slaughter-ground (மறி குளகு உண்டன்ன). Yasodhara 20 only lists pairs of peacocks, cocks, pigs, goats and buffalo brought by the king's order (மன்னன் ஆணையின் ... இரட்டைகள்). There is no garland, no grazing and no unawareness, so the shared image is only 'sacrificial animal'. The epic-side gain admits it adds what the verse does not say.",
     "In the quatrain மறிகுள குண்டன்ன makes the lamb's enjoyment of what hangs before it the point of comparison with மன்னா மகிழ்ச்சி, short-lived pleasure. The epic observer sees விலங்கி லிரட்டைகள் gathered at royal command, but the stanza depicts neither a victim enjoying itself nor its ignorance of danger. The sacrificial setting suggested by the note supplies an association without repeating the quatrain's figure.",

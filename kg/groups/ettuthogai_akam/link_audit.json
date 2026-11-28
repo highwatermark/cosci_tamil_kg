@@ -17,14 +17,14 @@
   },
   "sound_pct": 45.2,
   "sound_or_weak_pct": 95.7,
-  "teaches_failed": 423,
+  "teaches_failed": 424,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 845,
-   "exact": 626,
-   "exact_pct": 74.1,
-   "kappa_sound": 0.585,
-   "disagreements": 101
+   "grade_pairs": 862,
+   "exact": 635,
+   "exact_pct": 73.7,
+   "kappa_sound": 0.574,
+   "disagreements": 102
   },
   "calibration": {
    "links": 280,
@@ -118,10 +118,10 @@
     "teaches_failed": 34,
     "agreement": {
      "links_graded_more_than_once": 38,
-     "grade_pairs": 107,
-     "exact": 75,
-     "exact_pct": 70.1,
-     "kappa_sound": 0.357,
+     "grade_pairs": 112,
+     "exact": 80,
+     "exact_pct": 71.4,
+     "kappa_sound": 0.371,
      "disagreements": 18
     },
     "calibration": {
@@ -137,7 +137,8 @@
     },
     "grader_models": {
      "opus": 184,
-     "sonnet": 11
+     "sonnet": 11,
+     "gpt-6.2-astra": 2
     }
    },
    "kuruntokai": {
@@ -153,10 +154,10 @@
     "teaches_failed": 77,
     "agreement": {
      "links_graded_more_than_once": 34,
-     "grade_pairs": 67,
-     "exact": 42,
-     "exact_pct": 62.7,
-     "kappa_sound": 0.249,
+     "grade_pairs": 74,
+     "exact": 45,
+     "exact_pct": 60.8,
+     "kappa_sound": 0.18,
      "disagreements": 15
     },
     "calibration": {
@@ -172,6 +173,7 @@
     },
     "grader_models": {
      "opus": 276,
+     "gpt-6.2-astra": 2,
      "sonnet": 11
     }
    },
@@ -185,14 +187,14 @@
     },
     "sound_pct": 54.2,
     "sound_or_weak_pct": 96.8,
-    "teaches_failed": 61,
+    "teaches_failed": 62,
     "agreement": {
      "links_graded_more_than_once": 29,
-     "grade_pairs": 54,
-     "exact": 30,
-     "exact_pct": 55.6,
-     "kappa_sound": 0.179,
-     "disagreements": 13
+     "grade_pairs": 59,
+     "exact": 31,
+     "exact_pct": 52.5,
+     "kappa_sound": 0.086,
+     "disagreements": 14
     },
     "calibration": {
      "links": 184,
@@ -207,7 +209,8 @@
     },
     "grader_models": {
      "opus": 283,
-     "sonnet": 6
+     "sonnet": 6,
+     "gpt-6.2-astra": 2
     }
    }
   },
@@ -250,10 +253,10 @@
     "teaches_failed": 160,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 312,
-     "exact": 225,
-     "exact_pct": 72.1,
-     "kappa_sound": 0.5,
+     "grade_pairs": 317,
+     "exact": 230,
+     "exact_pct": 72.6,
+     "kappa_sound": 0.512,
      "disagreements": 39
     },
     "calibration": {
@@ -277,10 +280,10 @@
     "teaches_failed": 206,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 366,
-     "exact": 264,
-     "exact_pct": 72.1,
-     "kappa_sound": 0.514,
+     "grade_pairs": 373,
+     "exact": 267,
+     "exact_pct": 71.6,
+     "kappa_sound": 0.502,
      "disagreements": 51
     },
     "calibration": {
@@ -325,14 +328,14 @@
     },
     "sound_pct": 46.6,
     "sound_or_weak_pct": 94.0,
-    "teaches_failed": 45,
+    "teaches_failed": 46,
     "agreement": {
      "links_graded_more_than_once": 34,
-     "grade_pairs": 154,
-     "exact": 127,
-     "exact_pct": 82.5,
-     "kappa_sound": 0.87,
-     "disagreements": 9
+     "grade_pairs": 159,
+     "exact": 128,
+     "exact_pct": 80.5,
+     "kappa_sound": 0.824,
+     "disagreements": 10
     },
     "calibration": {
      "links": 238,
@@ -24374,7 +24377,7 @@
    "b": "kural:55",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -24405,11 +24408,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Kural 55 'பெய்யெனப் பெய்யும் மழை' states the chaste wife's power over rain. Kalittokai 16.20-22 turns it into a reason: 'வான் தரும் கற்பினாள் நிறன் ஓடிப் பசப்பு ஊர்தல் உண்டு' so 'அறன் ஓடி விலங்கின்று' his venture. The belief here works on the husband, which is specific and true.",
-    "Kali 16.20-22 'வறன் ஓடின் வையகத்து வான் தரும் கற்பினாள் ... அறன் ஓடி விலங்கின்று அவர் ஆள்வினை திறத்தே' uses the rain-bringing wife of Kural 55 'பெய்யெனப் பெய்யும் மழை' as the ground on which virtue blocks his journey. The marvel used as an argument against leaving is specific; the Kural's condition is husband-worship, the Kali's word கற்பு, a close but not identical term."
+    "Kali 16.20-22 'வறன் ஓடின் வையகத்து வான் தரும் கற்பினாள் ... அறன் ஓடி விலங்கின்று அவர் ஆள்வினை திறத்தே' uses the rain-bringing wife of Kural 55 'பெய்யெனப் பெய்யும் மழை' as the ground on which virtue blocks his journey. The marvel used as an argument against leaving is specific; the Kural's condition is husband-worship, the Kali's word கற்பு, a close but not identical term.",
+    "கொழுநன் தொழுதெழுவாள் is the woman whose பெய்யென makes the rain fall. In the friend's address to தேமொழி, வான் தரும் கற்பினாள் becomes the reason her pallor matters to virtue itself, which intervenes in அவர் ஆள்வினை, the departing man's undertaking.",
+    "“கொழுநன் தொழுதெழுவாள்” introduces the wife whose “பெய்யென” brings rain. The friend calls her hearer a “வான் தரும் கற்பினாள்” and makes the prospect of her losing colour the reason virtue runs to intervene in “அவர் ஆள்வினை,” bringing the departing man's undertaking within the argument."
    ],
    "within_group": false
   },
@@ -29448,12 +29471,12 @@
    "b": "kuruntokai:10",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Both open யாயாகியளே, and both have the friend tell of the wife concealing the man's கொடுமை out of shame (நம்முன் நாணிக் கரப்பாடும்; கரந்தனள் ஆகலின் நாணிய வருமே). 9 gives the private cost (பெய்யாப் பூவின் மெய்சாயினள்) and 10 the public one (விழவு முதலாட்டி ... நாணிய). The pairing is exact and teaches something neither poem shows alone.",
-   "text_issue": null,
+   "text_issue": "The close of 10.5 leaves the occasion and witness of the shame implicit.",
    "chapter": 1,
    "book": "kuruntokai",
    "target_book": "kuruntokai",
@@ -29462,6 +29485,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -29491,6 +29532,8 @@
     }
    ],
    "reasons": [
+    "“யாயா கியளே” and “கொடுமை” recur, and both companions speak about concealment, expressly “நம்மு னாணிக்” in 9. The unworn flower measures a bodily change, but “விழவுமுத லாட்டி” identifies the woman in 10 without placing the final “நாணிய வருமே” before a festival audience. The asserted move from private wasting to public shame goes beyond that wording.",
+    "The friends share a striking opening and disclose the cruelty the woman hides, «கொடுமை ... கரப்பாள்» in 9 and «கொடுமை கரந்தனள்» in 10. The unworn flower gives 9 a bodily consequence, but «விழவுமுத லாட்டி» identifies the woman's standing and does not locate the closing «நாணிய வருமே» at a public festival; even 9 places shame «நம்முன்», before others.",
     "Both open யாயாகியளே, and both have the friend tell of the wife concealing the man's கொடுமை out of shame (நம்முன் நாணிக் கரப்பாடும்; கரந்தனள் ஆகலின் நாணிய வருமே). 9 gives the private cost (பெய்யாப் பூவின் மெய்சாயினள்) and 10 the public one (விழவு முதலாட்டி ... நாணிய). The pairing is exact and teaches something neither poem shows alone.",
     "Both open யாயாகியளே and both have the friend tell how the wife hides the man's கொடுமை (நம்மு னாணிக் கரப்பாடும்மே; கரந்தனள் ஆகலின் நாணிய வருமே). The two costs, the wasted body of the unworn flower (பெய்யாப் பூவின் மெய்சாயினளே) and shame at the festival she leads (விழவுமுதலாட்டி), are in the Tamil and specific to the pair.",
     "Both open யாயாகியளே and have the friend say the wife hides the lord's கொடுமை out of shame. The poems are parallel, not one extending the other, and 10 has no wasting of the body, so the 'two costs' reading is built across two different poems."
@@ -38858,10 +38901,10 @@
    "b": "purananuru:108",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Puram 108's sandal used as firewood (குறத்தி மாட்டிய ... கொள்ளி ஆரம் ஆதலின்) is the fact that makes the friend's excuse in Natrinai 55 plausible (சாந்த ஞெகிழி காட்டி ஈங்கு ஆயினவால்). A distinctive shared image used meaningfully.",
    "text_issue": null,
    "chapter": 3,
@@ -38872,6 +38915,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave11",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -38892,6 +38953,8 @@
     }
    ],
    "reasons": [
+    "In the puram poem ‘குறத்தி மாட்டிய … கொள்ளி’ proves to be sandal, and its smoke reaches the neighbouring flowering tree. In the akam poem the friend tells the hill lover how she pointed to ‘சாந்த ஞெகிழி’ when the mother questioned the bees. The first scene makes the excuse intelligible, but one woman’s fire does not establish how routinely households used sandal or that the mother believed the friend.",
+    "The friend tells the hill man how she pointed to “சாந்த ஞெகிழி” when the mother noticed the swarm. In Parambu a hill woman's brand is sandal, “ஆரம் ஆதலின்,” and its smoke visibly reaches the neighbouring tree. This makes the friend's explanation imaginable, but one poetic fire establishes neither a general household practice nor the mother's acceptance of the explanation on that basis.",
     "Puram 108's sandal used as firewood (குறத்தி மாட்டிய ... கொள்ளி ஆரம் ஆதலின்) is the fact that makes the friend's excuse in Natrinai 55 plausible (சாந்த ஞெகிழி காட்டி ஈங்கு ஆயினவால்). A distinctive shared image used meaningfully.",
     "The image is distinctive and shared: குறத்தி மாட்டிய ... கொள்ளி ஆரம் (Purananuru 108) and சாந்த ஞெகிழி காட்டி (Natrinai 55). That sandal is hearth fuel in the hills is what makes the friend's excuse to the mother credible, a specific gain from the pair."
    ],

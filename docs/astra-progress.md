@@ -2,7 +2,7 @@
 
 ## Resume
 
-Wave 10 completes Thirumurai 11 chapters 1–40 (553 of 1,419 units). Begin Wave 11 with chapters 41–80. Freeze a fresh reading index of the 21,820 accepted units, then assign the 40 chapters to disjoint workers. Chapters 81–92 complete this book, followed by Thiruvisaippa and Thiruppallandu. The completed Atlas has 42 books, 15,386 links and 2,220 sound cross-group bridges.
+Wave 11 completes Thirumurai 11 chapters 41–80. This book now has 1,266 of 1,419 units marked. Begin Wave 12 with chapters 81–92 (153 units), using a newly frozen index of the 22,533 accepted units. Thiruvisaippa and Thiruppallandu follow. The rebuilt Atlas contains 42 books, 15,595 links and 2,342 sound cross-group bridges.
 
 ## Book ledger
 
@@ -11,7 +11,7 @@ Wave 10 completes Thirumurai 11 chapters 1–40 (553 of 1,419 units). Begin Wave
 | Book | Units | Marked | Chapters done / total | Proposals | Sound | Last wave |
 |---|---:|---:|---:|---:|---:|---|
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
-| Thirumurai 11 | 1,419 | 553 | 40 / 92 | 184 | 91.8% | wave10 |
+| Thirumurai 11 | 1,419 | 1,266 | 80 / 92 | 393 | 91.3% | wave11 |
 | Thiruvisaippa and Thiruppallandu | 301 | 0 | 0 / 29 | 0 | — | — |
 | Prabandham | 1,341 | 0 | 0 / 90 | 0 | — | — |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
@@ -206,3 +206,52 @@ A separate witness review identified 39 old verse nuances, nine chapter source i
 The rebuilt Atlas and its public copy carry both corrected verse arrays and still show the 1887 annotation on Siddhar 866. The audit found no affected modern field on the 34 rebuilt or published surfaces checked. All 11 Atlas data files were byte-identical to their published copies. The 120 Research Atlas assets matched their source bytes, and its index matched the documented publication transformation. The witness review, packet exposure check, public comparison and original archive hashes accompany the wave.
 
 The first Chrome screenshot showed the new book’s 27 dots while its label was hidden by a neighbouring label. Nilai now tries nearby positions for crowded book names. On the final screenshot 50 labels were visible without overlap, including Thirumurai 11. Both Kural quotation links opened their own target. All 36 browser checks passed.
+
+### wave11 · thirumurai11 chapters 41–80
+
+713 units marked (288 uncertain), 209 links proposed.
+Grades (strictest): 190 sound, 19 weak, 0 forced, 0 wrong (90.9% sound).
+Calibration: g1 14/24, g2 16/24. Agreement: kappa 0.836 on grade, 0.836 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: maathorupaagan, mutharkurippu, oviyam, pathikam, sappaani, senkeerai, valam. Text problems: 89 (see chapter source_issues).
+
+21 markers and 72 independent graders across 36 packets. Elapsed through publication checks 41 min 37 s.
+
+#### Ten readings
+
+- **thirumurai11:554** (chapter 41). At Valañcuḻi the father’s feet stir honey in the fresh flowers on the gods’ crowns and show the colour of a red lotus. Will the sweet flowers his servants hurry up and put down reach those feet too?
+- **thirumurai11:633** (chapter 45). Elephants, chariots and fighting horses are there for those who have become his servants to ride. The master himself rides the bull, and the verse turns from these mounts to the pleasure of dancing out the trusted one's sacred name.
+- **thirumurai11:712** (chapter 49, uncertain). The First puts on fragrant datura and white bones and takes poison into himself. What wellbeing can there be for those who never reach the good ankleted feet of this poison-drinker, the poet asks.
+- **thirumurai11:791** (chapter 54, uncertain). The husband of the female among the old burning ground's troop of spirits is addressed at his feet. Those who reach the water where a bright-petalled garland trails about his straight anklets, the singer says, will never sink in the great sea of grief.
+- **thirumurai11:870** (chapter 58). The light in the speaker’s heart bears a deer, an axe, the darkness in its throat and a crescent. The speaker follows that same light from its appearing to the gods in the flood to its seat at Kazhumalam and its standing within him.
+- **thirumurai11:950** (chapter 63, uncertain). The lover addresses the cool field where he delighted in the dark-eyed girl. He asks whether the creeper-like one came there with instructions to leave him prey to care, on the very mountain of the three-eyed god praised for carrying worshippers across the sea of birth.
+- **thirumurai11:1029** (chapter 67). From the lotus-born one down, embodied lives differ in their tasks, powers and fortunes, each inseparable from its deeds. The poet watches their several courses rise and change like great waves in one enduring sea, then asks who could know how the lord mingles with them all and still stands apart unless he grants that knowledge.
+- **thirumurai11:1108** (chapter 71). The singer fills out the figure of Tillai’s king, down to the eight shoulders and elephant-hide covering, before saying who can house him in a temple inside the mind. He challenges the ‘book-ghosts’ to say where they could find Hara’s golden feet.
+- **thirumurai11:1187** (chapter 76). Vayilar of Mayilai seated Hara in the temple of his mind and lit it with a knowledge that never goes out. The flower he gave was his own inward blossoming, and the nectar he offered was love.
+- **thirumurai11:1266** (chapter 80, uncertain). Recalling Sambandar who grants grace to those who think of him, a man reassures a parrot-voiced woman of Sanbai. He boasts of making a row of stakes of the approaching bodies, but if this is her kin’s war band he will climb into the thick branches of a marutam tree and hide.
+
+Between the two blind graders, 713 song re-tags gave κ 0.923 for voice, 0.934 for thinai and 0.937 for claim presence. School-tag Jaccard was 0.926.
+
+The rebuilt Atlas contains 42 books and 22,533 marked units. Chrome loaded all 10 group shards in 0.54 s. Nilai’s first graph beat displayed 909 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** Markers began with the song brief from Wave 10. Before grading, both song briefs were clarified to distinguish a second witness of the same poem from an echo of a different text.
+
+A marker compared Thirumurai 11 verses 896–910 with the parallel sequence in Siddhar 812–826. The two collections keep their own IDs and attributions. The shoulder count in verse 905 and the damaged phrase about poison in 908 illustrate differences between the witnesses. Their shared text alone was not used as evidence for borrowing. Before grading, an independent reader rewrote verse 909 directly from its four Tamil lines after the source screen flagged wording in its original mark.
+
+The comparison of Thirumurai 11.924 with Siddhar 825 was independently reworded from both primary texts before packet assembly. The first speaker makes silent recollection sufficient for the faults to depart. The second speaker questions the expectation of reaching the feet when recollection and offerings alike have been neglected.
+
+Earlier working readings at 1082 and 1217 were also independently rewritten from the Tamil after the wording screen found an overlap. The readers documented the four lines of 1082 and the five phrase anchors in 1217.
+
+The primary concordance identified 152 stanzas shared across four works and their separate Siddhar records. The 14 identical-poem references initially entered as echoes were replaced by source notes. Nine chapter entries now identify the corresponding witness ranges. The original 209 proposals still include the specific comparison at 919 with Siddhar 835, where the wording affects the reading.
+
+Eight concept IDs were proposed and seven were registered. At 1113 the title of a kovai is cited to ask whether its reader understood it. The existing concept `arivu` covers that question. At 966–969 the contrasted sides of one body have different burdens, dress and actions. The definition of `maathorupaagan` now specifies this use. The infant’s clapping at 804 and swaying dance at 816 have separate terms. Verse 1214 recalls an eleven-stanza hymn through its line openings, each checked against the corresponding Thevaram stanza.
+
+The last preflight held a candidate after a historical reading at Siddhar 825 shared wording with Hart. A reader who saw only that Siddhar witness supplied a replacement. It was used in packet 4 before either grader saw the packet. The final 36 sealed packets passed all 466 endpoint and 713 source-only re-tag checks.
+
+The legacy Siddhar 825 reading had a nine-word sequence also present in Hart. Its source history establishes the overlap, while the rest of the reading has no such established derivation. Five historical Atlas payloads and the two pre-rebuild Atlas files contained the complete old reading. A separate search found neither the reading nor its two eight-word fingerprints in 450 historical packet path-versions or 268 current earlier packet inputs. Its four-line primary remains the Siddhar witness’s own text.
+
+The packet generator now validates the rendered primary, editorial and blind re-tag fields in memory for every brief before it writes any packet or key. A replay of all 36 packets and the key reproduced the exact 37 files used for this wave. A mixed-brief regression rejected a synthetic restricted field in the second brief before it wrote any file.
+
+The graders agreed exactly on 204 of 209 proposals. Both accepted the variant comparison between 919 and Siddhar 835. On 924 and Siddhar 825 they agreed that the comparison teaches something. One grader preferred `develops` because remembrance has a consequence in 924 which 825 does not specify. The proposed `qualifies` link therefore carries a strictest grade of weak. The 89 chapter source entries include nine cross-references to parallel witnesses and two additional specific notes on the wording and numbering differences.
+
+All 713 new verse rows, their 4,465 primary lines and every strictest proposal grade matched the published data. All 36 Chrome checks passed. The corrected Siddhar 825 reading also matched in both Atlas copies.
