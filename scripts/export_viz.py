@@ -346,10 +346,13 @@ def concept_taxonomy(parts, concepts):
                 ids.setdefault(c, []).extend([cat["id"], sub["id"]])
     cat_groups = defaultdict(Counter)
     for vid, cs in vcon.items():
-        for k in {k for c in cs for k in ids.get(c, ())}:
+        for k in dict.fromkeys(k for c in cs for k in ids.get(c, ())):
             cat_groups[k][group_of_verse[vid]] += 1
+    # Preserve the published serialization order. Formerly a set made equal
+    # builds differ with Python's hash seed. New summaries follow first use.
+    order = dict.fromkeys([*tax["atlas_group_summary_order"], *cat_groups])
     return {"categories": tax["categories"], "placement": placed,
-            "groups": {k: dict(v) for k, v in cat_groups.items()}}, stats
+            "groups": {k: dict(cat_groups[k]) for k in order if k in cat_groups}}, stats
 
 
 def science_links():
