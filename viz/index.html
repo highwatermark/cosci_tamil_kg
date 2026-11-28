@@ -420,10 +420,11 @@ for (const p of window.KG_PARTS || []) {
 }
 const BOOKS = KG.books;
 const GROUP_ORDER = ["ettuthogai_akam", "kilkanakku_akam", "ettuthogai_puram", "pattupattu", "ettuthogai_devotional",
-  "ethics", "devotional", "epics_great", "epics_minor"].filter(g => Object.values(BOOKS).some(m => m.group === g));
+  "ethics", "devotional", "thirumurai", "prabandham", "epics_great", "epics_minor", "modern"].filter(g => Object.values(BOOKS).some(m => m.group === g));
 const GROUP_SHORT = { ettuthogai_akam: "Ettuthogai akam", kilkanakku_akam: "Kilkanakku akam", ettuthogai_puram: "Ettuthogai puram",
   pattupattu: "Pattupattu", ettuthogai_devotional: "Paripadal", ethics: "Ethics", devotional: "Devotional, mystic",
-  epics_great: "Great epics", epics_minor: "Minor epics" };
+  epics_great: "Great epics", epics_minor: "Minor epics", thirumurai: "Thirumurai",
+  prabandham: "Prabandham", modern: "Vallalar and Bharathiyar" };
 const groupName = g => KG.groups[g]?.name || g;
 // Books in group order, then in the registry's order within a group.
 const BOOK_ORDER = Object.keys(BOOKS).sort((a, b) => GROUP_ORDER.indexOf(BOOKS[a].group) - GROUP_ORDER.indexOf(BOOKS[b].group));
@@ -650,6 +651,7 @@ const order = () => ORDER ??= Object.keys(verses).sort((a, b) => BOOK_IDX[bookOf
 // Pivots: every verse sharing a poet, patron, epic person (speaker, addressee or agent), doctrinal school,
 // karu stem, named person or place, or thinai. Extra words (karu senses, entity kinds) help the search find them.
 const PIV_KINDS = { poet: ["Poet", "Poets"], patron: ["Patron", "Patrons"], person: ["Person in an epic", "People in the epics"],
+  deity: ["Deity", "Deities"], place: ["Place", "Places"], voice: ["Song voice", "Song voices"],
   school: ["School of a doctrinal claim", "Schools of doctrinal claims"], karu: ["Karu, a native thing", "Karu"],
   entity: ["Named person or place", "Named people and places"], thinai: ["Thinai", "Thinai"] };
 let PIV = null;
@@ -665,6 +667,8 @@ function pivots() {
   for (const id of order()) {
     const v = verses[id];
     add("poet", v.poet || v.who, id); add("patron", v.pat, id);
+    add("deity", v.dy, id); add("place", v.pl, id); add("voice", v.vo, id);
+    if (v.af) add("thinai", v.af.thinai, id);
     if (v.spk) { add("person", v.spk[0], id); add("person", v.spk[1], id); }
     (v.ag || []).forEach(a => add("person", a, id));
     (v.cl || []).forEach(c => add("school", c[1], id));
@@ -679,7 +683,8 @@ const pv = (kind, key) => `<button class="pv${isTamil(key) ? " ta" : ""}" data-p
 // Full text: every word must occur; a Latin word must start a word ("war" finds "warrior", not "toward"),
 // a Tamil word may occur anywhere (sandhi joins words). "Quotes" keep a phrase together.
 let HAY = null;
-const FIELDS = v => [v.r, v.n, v.p, v.t.join(" "), v.ev, (v.cl || []).map(c => c[0]).join(" ")];
+const FIELDS = v => [v.r, v.n, v.p, v.t.join(" "), v.ev, (v.cl || []).map(c => c[0]).join(" "),
+  v.dy, v.pl, v.vo, v.af?.situation, v.pm?.[0]];
 const hay = () => HAY ??= order().map(id => [id, norm(FIELDS(verses[id]).filter(Boolean).join("   "))]);
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 function textMatcher(q) {
@@ -708,6 +713,7 @@ function runSearch(raw, textOnly) {
     const ref = resolveRef(q);
     if (typeof ref === "string") return selectVerse(ref, true);
     if (ref) { searchNote.textContent = `No ${BOOK_NAMES[ref.book]} verse ${ref.rest}.`; return; }
+    if (resolveBook(q)) return showResults(q);
     const ql = norm(q), hit = Object.keys(KG.concepts).find(id => id === ql || norm(KG.concepts[id].tamil) === ql);
     if (hit) {
       selectConcept(hit, true);
@@ -728,7 +734,8 @@ function showResults(q, keep) {
   const tm = textMatcher(q); if (!tm.terms.length) return;
   if (state.rq !== q) state.rshow = 50;
   state.rq = q;
-  const hits = hay().filter(([, h]) => tm.find(h)).map(([id]) => id);
+  const namedBook = resolveBook(q);
+  const hits = namedBook ? order().filter(id => bookOf(id) === namedBook) : hay().filter(([, h]) => tm.find(h)).map(([id]) => id);
   state.rhits = hits;
   const nq = norm(q), lq = loose(q), piv = [];
   for (const [k, M] of Object.entries(pivots())) for (const [key, e] of M) {
@@ -744,13 +751,13 @@ function showResults(q, keep) {
   const byKind = {}; for (const p of piv) (byKind[p[1]] = byKind[p[1]] || []).push(p);
   const top = detail.scrollTop;
   const shown = hits.slice(0, state.rshow);
-  detail.innerHTML = `<div><h2>“${esc(q)}”</h2><div class="sub">${fmt(hits.length)} verse${hits.length === 1 ? "" : "s"} whose reading, nuance, translation, claims or Tamil text hold ${tm.terms.length > 1 ? "every word" : "it"}${piv.length ? `; ${fmt(piv.length)} poet${piv.length === 1 ? "" : "s"}, people, places or things` : ""}${concepts.length ? `; ${concepts.length} concept${concepts.length === 1 ? "" : "s"}` : ""}</div></div>
+  detail.innerHTML = `<div><h2>“${esc(q)}”</h2><div class="sub">${fmt(hits.length)} verse${hits.length === 1 ? "" : "s"} ${namedBook ? `in ${esc(BOOK_NAMES[namedBook])}` : `whose reading, nuance, translation, claims or Tamil text hold ${tm.terms.length > 1 ? "every word" : "it"}`}${piv.length ? `; ${fmt(piv.length)} poet${piv.length === 1 ? "" : "s"}, people, places or things` : ""}${concepts.length ? `; ${concepts.length} concept${concepts.length === 1 ? "" : "s"}` : ""}</div></div>
     ${nodes.length ? `<div class="block"><div class="k">Themes</div><div class="rgroup">${nodes.slice(0, 10).map(n => `<button class="chip" data-node="${esc(n.id)}"><span class="tm" style="margin:0 4px 0 0">${esc(n.tamil)}</span>${esc(n.name)}</button>`).join("")}</div></div>` : ""}
     ${concepts.length ? `<div class="block"><div class="k">Concepts (${concepts.length})</div><div class="rgroup">${concepts.slice(0, 18).map(conceptChip).join("")}</div></div>` : ""}
     ${Object.keys(PIV_KINDS).filter(k => byKind[k]).map(k => `<div class="block"><div class="k">${PIV_KINDS[k][1]} (${byKind[k].length})</div><div class="rgroup">${byKind[k].slice(0, 16).map(([, , key, n]) =>
       `<button class="chip" data-pivot="${k}|${esc(key)}"><span class="${isTamil(key) ? "ta" : ""}">${esc(key)}</span><span class="tm">${fmt(n)}</span></button>`).join("")}${byKind[k].length > 16 ? `<span class="legend-note">and ${byKind[k].length - 16} more: narrow the search</span>` : ""}</div></div>`).join("")}
     <div class="block"><div class="vhead"><div class="k" style="margin:0">Verses (${fmt(hits.length)})</div>${hits.length ? `<button class="chip" data-hlset="1">Light them up in All verses</button>` : ""}</div></div>
-    <div class="list">${shown.map(id => verseRow(id, snippet(id, tm))).join("") || '<p class="empty">No verse holds every word. Try fewer words, or a Tamil stem.</p>'}${hits.length > shown.length ? `<button class="more" data-rmore="1">Show ${Math.min(50, hits.length - shown.length)} more of ${fmt(hits.length - shown.length)}</button>` : ""}</div>`;
+    <div class="list">${shown.map(id => verseRow(id, namedBook ? esc(verses[id].r) : snippet(id, tm))).join("") || '<p class="empty">No verse holds every word. Try fewer words, or a Tamil stem.</p>'}${hits.length > shown.length ? `<button class="more" data-rmore="1">Show ${Math.min(50, hits.length - shown.length)} more of ${fmt(hits.length - shown.length)}</button>` : ""}</div>`;
   detail.scrollTop = keep ? top : 0;
   if (!keep) { setHash("q-" + encodeURIComponent(q)); revealDetail(); }
   searchNote.textContent = `${fmt(hits.length)} verses, ${fmt(piv.length + concepts.length + nodes.length)} other matches: listed ${matchMedia("(max-width: 720px)").matches ? "below" : "on the right"}.`;
@@ -1145,19 +1152,33 @@ function ethicsFrame(v) {
     ${items ? `<div class="block"><div class="k">Things counted (${v.it.length})</div><div class="karu">${items}</div></div>` : ""}${pz}`;
 }
 // The narrative field set: who speaks and acts, the event, doctrinal claims (school, stance) and echoes of the Kural or Naladiyar.
-function narrativeFrame(v) {
+function claimsAndEchoes(v) {
   const claims = (v.cl || []).map(([claim, school, stance, line, by]) => `<div>${pill(stance === "refuted" ? "forced" : stance === "reported" ? "weak" : "sound", stance)} <button class="chip" data-pivot="school|${esc(school)}" title="every claim of this school">${esc(school)}</button> ${esc(claim)} <small style="color:var(--muted)">line ${esc(line)}${by && by !== "narrator" ? `, voiced by ${esc(by)}` : ""}</small></div>`).join("");
-  const echoes = (v.ec || []).filter(([b]) => verses[b]).map(([b, kind]) => `<button class="chip" data-verse="${b}">${esc(fullName(b))}<span class="tm">${esc(kind)}</span></button>`).join("");
+  const echoes = (v.ec || []).filter(([b]) => verses[b]).map(([b, kind, words, line]) => `<a class="chip" href="#verse-${esc(b)}" data-verse="${esc(b)}">${esc(fullName(b))}<span class="tm">${esc(kind)}${line ? " · line " + esc(line) : ""}</span>${words ? ' <span class="ta">' + esc(words) + "</span>" : ""}</a>`).join("");
+  return `${claims ? `<div class="block"><div class="k">Claims by school and stance (${v.cl.length})</div><div class="list">${claims}</div></div>` : ""}
+    ${echoes ? `<div class="block"><div class="k">Echoes</div><div class="pills">${echoes}</div></div>` : ""}`;
+}
+function songFrame(v) {
+  const akam = v.af ? `${v.af.thinai ? pv("thinai", v.af.thinai) + " · " : ""}${esc(v.af.situation)} (line ${esc(v.af.line)})` : "";
+  return `<div class="block"><div class="k">Song frame</div><dl class="frame">
+    ${row("Voice", pv("voice", v.vo) + (v.vn ? " · " + esc(v.vn) : ""))}
+    ${row("Akam situation", akam)}
+    ${row("Deity", v.dy ? pv("deity", v.dy) : "")}
+    ${row("Place", v.pl ? pv("place", v.pl) : "")}
+    ${row("Polemic against", v.pm ? esc(v.pm[0]) + " (line " + esc(v.pm[1]) + ")" : "")}
+    </dl></div>${claimsAndEchoes(v)}`;
+}
+function narrativeFrame(v) {
   return `<div class="block"><div class="k">Narrative frame (interpretation)</div><dl class="frame">
       ${row("Speaker", v.spk ? `${pv("person", v.spk[0])}${v.spk[1] ? ` to ${pv("person", v.spk[1])}` : ""}` : "the narrator")}
       ${row("Who acts", (v.ag || []).length ? (v.ag || []).map(a => pv("person", a)).join(", ") : "")}
       ${row("Event", esc(v.ev))}
     </dl></div>
-    ${claims ? `<div class="block"><div class="k">Claims: school and stance (${v.cl.length})</div><div class="list">${claims}</div></div>` : ""}
-    ${echoes ? `<div class="block"><div class="k">Echoes</div><div class="pills">${echoes}</div></div>` : ""}`;
+    ${claimsAndEchoes(v)}`;
 }
 function frameOf(v) {
-  const fs = BOOKS[v.book].fs;
+  const fs = v.fs || BOOKS[v.book].fs;
+  if (fs === "song") return songFrame(v);
   if (fs === "akam" || fs === "puram" || fs === "devotional") return sangamFrame(v);
   if (fs === "ethics") return ethicsFrame(v);
   if (fs === "narrative") return narrativeFrame(v);

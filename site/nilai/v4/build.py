@@ -141,13 +141,18 @@ N_CH_CROSS = sum(1 for ch in CH for L in ch['links'] if _VG[L['from']] != _VG[L[
 # 3. Constellation layout: the books as clusters of dots, grouped as the graph groups them.
 # ---------------------------------------------------------------------------------------------------------
 GROUP_ORDER = ['epics_great', 'epics_minor', 'pattupattu', 'ettuthogai_puram', 'devotional',
-               'ettuthogai_devotional', 'ettuthogai_akam', 'kilkanakku_akam', 'ethics']
+               'ettuthogai_devotional', 'ettuthogai_akam', 'kilkanakku_akam', 'ethics',
+               'thirumurai', 'prabandham', 'modern']
+active_groups = {g for g, _, _ in BOOKS}
+GROUP_ORDER = [g for g in GROUP_ORDER if g in active_groups]
 TA = json.loads((HERE / 'story_ta.json').read_text(encoding='utf-8'))
 UI = TA['ui']
 GROUP_LABEL = {'devotional': 'devotional', 'ethics': 'ethics', 'kilkanakku_akam': 'Kilkanakku akam',
                'ettuthogai_akam': 'Ettuthogai akam', 'ettuthogai_puram': 'Ettuthogai puram',
                'ettuthogai_devotional': 'Paripadal', 'pattupattu': 'Pattuppattu', 'epics_minor': 'minor epics',
-               'epics_great': 'great epics'}
+               'epics_great': 'great epics', 'thirumurai': 'Thirumurai', 'prabandham': 'Divya Prabandham',
+               'modern': 'Vallalar and Bharathiyar'}
+GROUP_INK = {'thirumurai': '#613d63', 'prabandham': '#2c5369', 'modern': '#705025'}
 book_list = []
 for g in GROUP_ORDER:
     for (gg, b, n) in BOOKS:
@@ -196,6 +201,8 @@ for g in GROUP_ORDER:
     labels.append({'t': GROUP_LABEL[g], 'tt': TA['groups'][g], 'x': round(500 + rr * math.cos(a), 1), 'y': round(500 + rr * math.sin(a), 1),
                    'a': round(a, 4), 'r': round(rr, 1),
                    'anchor': 'start' if math.cos(a) > 0.25 else ('end' if math.cos(a) < -0.25 else 'middle')})
+    if g in GROUP_INK:
+        labels[-1]['ink'] = GROUP_INK[g]
 # every book named, small, just inside its cluster (toward the centre), for the first look at the graph
 BOOK_NAME = {
     'ainkurunuru': 'Ainkurunuru', 'akananuru': 'Akananuru', 'kalittokai': 'Kalittokai', 'kuruntokai': 'Kuruntokai',
@@ -211,7 +218,10 @@ BOOK_NAME = {
     'naga_kumara_kaviyam': 'Naga Kumara Kaviyam', 'neelakesi': 'Neelakesi', 'soolamani': 'Soolamani',
     'udayana_kumara_kaviyam': 'Udayana Kumara Kaviyam', 'yasodhara_kaviyam': 'Yasodhara Kaviyam',
     'siddhar': 'Siddhar songs', 'thiruppugazh': 'Thiruppugazh', 'tirumanthiram': 'Tirumanthiram',
-    'tholkappiyam': 'Tholkappiyam'}
+    'tholkappiyam': 'Tholkappiyam', 'tiruvasagam': 'Tiruvasagam', 'thiruvisaippa': 'Thiruvisaippa',
+    'thirumurai11': 'Thirumurai 11', 'thirukkovaiyar': 'Thirukkovaiyar', 'thevaram': 'Thevaram',
+    'periya_puranam': 'Periya Puranam', 'prabandham': 'Divya Prabandham', 'avvaiyar': 'Avvaiyar',
+    'arutpa': 'Thiruvarutpa', 'bharathi': 'Bharathiyar'}
 for b in BOOK_NAME:
     if b not in TA['books']:
         fail('no Tamil name for book %s' % b)
@@ -562,6 +572,10 @@ for fg in ('ink', 'ink2', 'accent'):
         CONTRAST['%s/%s' % (fg, bg)] = round(c, 2)
         if c < 4.5:
             fail('contrast %s on %s is %.2f' % (fg, bg, c))
+for group, ink in GROUP_INK.items():
+    for bg in (PAL['wall'], PAL['floor'], FUT['wall'], FUT['floor']):
+        if contrast(ink, bg) < 4.5:
+            fail('constellation colour for %s has insufficient contrast on %s' % (group, bg))
 for c in chapters_js:
     acc = c['acc']
     while min(contrast(acc, PAL['col']), contrast(acc, PAL['wall'])) < 4.6:

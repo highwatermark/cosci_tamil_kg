@@ -84,9 +84,9 @@ var edgeEls=D.edges.map(function(e,i){
   p._o=0.10+0.38*w; p._rank=(NE-1-i)/Math.max(1,NE-1);   // heaviest first
   return p;
 });
-var NG=9, groupEls=[];
-for(var gi=0;gi<NG;gi++) groupEls.push(svg('g',{},GD));
-D.dots.forEach(function(d){ svg('circle',{cx:d[0],cy:d[1],r:'2.6',fill:'var(--ink2)'},groupEls[d[2]]); });
+var NG=D.labels.length;
+var groupEls=D.labels.map(function(l){ return svg('g',{fill:l.ink||'var(--ink2)'},GD); });
+D.dots.forEach(function(d){ svg('circle',{cx:d[0],cy:d[1],r:'2.6'},groupEls[d[2]]); });
 var labEls=D.labels.map(function(l){ var t=svg('text',{'class':'gl','text-anchor':l.anchor,'dominant-baseline':'middle'},GL); t.textContent=tx(l.t,l.tt); return t; });
 /* every book named, small, beside its cluster: the first look at the graph should say what is in it */
 var bookEls=D.books.map(function(b){ var t=svg('text',{'class':'bl','text-anchor':b.anchor,'dominant-baseline':'middle',x:b.x,y:b.y},GL); t.textContent=tx(b.t,b.tt); return t; });
@@ -336,17 +336,17 @@ function renderGraph(T,W,H,bt){
   gsvg.setAttribute('viewBox',(ccx-cw/2).toFixed(1)+' '+(ccy-chh/2).toFixed(1)+' '+cw.toFixed(1)+' '+chh.toFixed(1));
   var ppu=W/cw, fs=13/ppu;
   // the opening builds: groups of books appear one after another, then the bridges, heaviest first
-  var dIn=G.dots, span=(dIn[1]-dIn[0]);
-  groupEls.forEach(function(g,i){ var a=dIn[0]+i*span/12; g.style.opacity=seg(T,a,a+span/4).toFixed(3); });
+  var dIn=G.dots, span=(dIn[1]-dIn[0]), groupGap=span/(NG+3);
+  groupEls.forEach(function(g,i){ var a=dIn[0]+i*groupGap; g.style.opacity=seg(T,a,a+span/4).toFixed(3); });
   var ein=seg(T,G.edges[0],G.edges[1]), intro=T<C[0].start;
   edgeEls.forEach(function(p){ var f=intro?seg(ein,p._rank*.7,p._rank*.7+.3):1; p.setAttribute('stroke-opacity',(p._o*f).toFixed(3)); });
   GE.style.opacity=(intro?1:.5*(1-.5*z)).toFixed(3);
   GD.style.opacity=(1-.62*z).toFixed(3);
-  labEls.forEach(function(t,i){ var l=D.labels[i], gi=i, a=dIn[0]+gi*span/12, rr=l.r+fs*.9*Math.abs(Math.sin(l.a))+fs*.3;
+  labEls.forEach(function(t,i){ var l=D.labels[i], gi=i, a=dIn[0]+gi*groupGap, rr=l.r+fs*.9*Math.abs(Math.sin(l.a))+fs*.3;
     t.setAttribute('x',(500+rr*Math.cos(l.a)).toFixed(1)); t.setAttribute('y',(500+rr*Math.sin(l.a)).toFixed(1)); t.setAttribute('font-size',fs.toFixed(2));
     t.style.opacity=((1-z)*seg(T,a,a+span/4)).toFixed(3); });
   var bo=(T<C[0].start||T>=G.close[0])?1:.8;
-  bookEls.forEach(function(t,i){ var b=D.books[i], a=dIn[0]+b.g*span/12; t.setAttribute('font-size',(fs*.8).toFixed(2));
+  bookEls.forEach(function(t,i){ var b=D.books[i], a=dIn[0]+b.g*groupGap; t.setAttribute('font-size',(fs*.8).toFixed(2));
     t.style.opacity=(bo*seg(T,a+span/8,a+span/3)).toFixed(3); });
   hideOverlaps(labEls,bookEls);
   // routes: all thirteen in the G2 flash and the close; one chapter's in its title beat

@@ -74,6 +74,17 @@ BOOKS = {
     "naga_kumara_kaviyam": ("ng", "Naga Kumara Kaviyam", "நாககுமார காவியம்", 12, "verses"),
     "udayana_kumara_kaviyam": ("ud", "Udayana Kumara Kaviyam", "உதயணகுமார காவியம்", 52, "verses"),
     "yasodhara_kaviyam": ("ya", "Yasodhara Kaviyam", "யசோதர காவியம்", 4, "verses"),
+    "tiruvasagam": ("tvs", "Tiruvasagam", "திருவாசகம்", 286, "stanzas"),
+    "thiruvisaippa": ("tvi", "Thiruvisaippa", "திருவிசைப்பா", 272, "stanzas"),
+    "thirumurai11": ("t11", "Thirumurai 11", "பதினோராம் திருமுறை", 257, "stanzas"),
+    "thirukkovaiyar": ("tko", "Thirukkovaiyar", "திருக்கோவையார்", 145, "stanzas"),
+    "thevaram": ("tvr", "Thevaram", "தேவாரம்", 225, "pathigams"),
+    "periya_puranam": ("ppr", "Periya Puranam", "பெரியபுராணம்", 295, "stanzas"),
+    "prabandham": ("dp", "Divya Prabandham", "நாலாயிர திவ்வியப் பிரபந்தம்", 209, "units"),
+    "avvaiyar": ("av", "Avvaiyar", "ஔவையார்", 88, "sayings"),
+    "arutpa": ("ar", "Thiruvarutpa", "திருவருட்பா", 39, "units"),
+    "bharathi": ("bh", "Bharathiyar", "பாரதியார் பாடல்கள்", 355, "units"),
+    "tholkappiyam": ("tol", "Tholkappiyam", "தொல்காப்பியம்", 112, "nurpas"),
 }
 PREFIX = {b: v[0] for b, v in BOOKS.items()}
 assert len(set(PREFIX.values())) == len(PREFIX), "prefixes must be unique"
@@ -88,8 +99,10 @@ def shapes():
                 out.append({"kind": "star", "n": n, "inner": inner})
     for n, turn in ((5, 0.5), (7, 0.5), (8, 0.0), (8, 0.125), (5, 0.0), (9, 0.5)):
         out.append({"kind": "poly", "n": n, "turn": turn})
-    for n in (10, 12, 3, 4, 6, 8, 10, 12):
+    for n in (10, 12, 3, 4, 6, 8):
         out.append({"kind": "star", "n": n, "inner": 0.58 if n in (3, 4, 6, 8) or len(out) % 2 else 0.8})
+    out.extend({"kind": "star", "n": n, "inner": inner} for inner in (0.36, 0.64)
+               for n in (3, 4, 5, 6, 7, 8, 9))
     return out
 
 
@@ -188,6 +201,8 @@ def verse_name(n):
     rest = n["id"].split(":", 1)[1]
     if book == "pattupattu":
         return f"{n['idyll_name']} {n['start']}-{n['end']}", f"PP{n['idyll']}:{n['start']}-{n['end']}"
+    if book in ("avvaiyar", "bharathi", "arutpa", "prabandham", "thevaram"):
+        return f"{name} {rest}", f"{pre} {rest}"
     if ":" in rest or (not n["whole"]):
         rec = rest.split(":")[0]
         return f"{name} {rec}, lines {n['start']}-{n['end']}", f"{pre}{rec}:{n['start']}-{n['end']}"
@@ -222,6 +237,8 @@ def group_book_verses(group, part, bm, marker, field_sets):
                 v["poet"] = n["poet"]
             fs = n["field_set"]
             field_sets[b][fs] += 1
+            if b == "bharathi":
+                v["fs"] = fs
             if fs in ("akam", "puram", "devotional"):
                 col = n.get("colophon") or {}
                 v |= {"pat": n.get("patron") or "", "ap": n.get("akam_puram") or "", "th": n.get("thinai") or "",
@@ -253,6 +270,11 @@ def group_book_verses(group, part, bm, marker, field_sets):
                 nr = n.get("norm")
                 if isinstance(nr, dict):
                     v["nr"] = [nr.get("kinds") or [], nr.get("note") or ""]
+            elif fs == "song":
+                v.update({"vo": n["voice"], "cl": [], "ec": []})
+                for field, key in (("voice_note", "vn"), ("akam_frame", "af"), ("deity", "dy"), ("place", "pl")):
+                    if n.get(field):
+                        v[key] = n[field]
             else:
                 sp = n.get("speaker") or {}
                 v |= {"ev": n.get("event") or "", "cl": [], "ag": [], "ec": []}
@@ -273,7 +295,10 @@ def group_book_verses(group, part, bm, marker, field_sets):
                                                        e.get("role"), e.get("sense") or ""])
         elif p == "NAMES":
             v = part["verses"][short(e["s"])]
-            v.setdefault("en", []).append([e["entity_type"], e["o"].split(":", 2)[2], e.get("line")])
+            if e["entity_type"] not in ("place", "deity") or "vo" not in v:
+                v.setdefault("en", []).append([e["entity_type"], e["o"].split(":", 2)[2], e.get("line")])
+        elif p == "POLEMIC":
+            part["verses"][short(e["s"])]["pm"] = [e["o"].split(":", 2)[2], e["line"]]
         elif p == "LISTS":
             part["verses"][short(e["s"])]["it"].append([e.get("form"), e.get("claim"), e.get("line")])
         elif p == "CLAIMS":
@@ -282,7 +307,11 @@ def group_book_verses(group, part, bm, marker, field_sets):
         elif p == "ACTS":
             part["verses"][short(e["o"])]["ag"].append(persons.get(e["s"], {}).get("tamil") or e["s"].rsplit(":", 1)[1])
         elif p == "ECHOES":
-            part["verses"][short(e["s"])]["ec"].append([short(e["o"]), e.get("kind")])
+            v = part["verses"][short(e["s"])]
+            echo = [short(e["o"]), e.get("kind")]
+            if "vo" in v:
+                echo.extend([e["words"], e["line"]])
+            v["ec"].append(echo)
         elif "teaches" in e:
             links.append(e)
     return links
@@ -421,10 +450,11 @@ def main():
     counts = Counter(v["book"] for p in parts.values() for v in p["verses"].values())
     books = {}
     for b, (prefix, name, tamil, hue, unit) in BOOKS.items():
+        shape = old_shape.get(b) or next(shape_pool)
         if not counts[b]:
             continue
         books[b] = {"prefix": prefix, "name": name, "tamil": tamil, "group": group_of[b], "unit": unit,
-                    "hue": hue, "shape": old_shape.get(b) or next(shape_pool), "verses": counts[b],
+                    "hue": hue, "shape": shape, "verses": counts[b],
                     # the field set the verses were marked with (akam, puram, devotional, ethics, narrative):
                     # the Purananuru and Pattupattu are puram, though book_marks.py lists them under SANGAM
                     "fs": "kept" if b in KEPT else field_sets[b].most_common(1)[0][0],
