@@ -16,9 +16,9 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 993,
-   "exact": 969,
-   "exact_pct": 97.6,
+   "grade_pairs": 1022,
+   "exact": 998,
+   "exact_pct": 97.7,
    "kappa_sound": 0.839,
    "disagreements": 21
   },
@@ -41,9 +41,9 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 536,
-     "exact": 522,
-     "exact_pct": 97.4,
+     "grade_pairs": 550,
+     "exact": 536,
+     "exact_pct": 97.5,
      "kappa_sound": 0.834,
      "disagreements": 14
     },
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 984
+     "gpt-6.2-astra": 988
     }
    },
    "thiruvisaippa": {
@@ -105,10 +105,10 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 255,
-     "grade_pairs": 324,
-     "exact": 317,
-     "exact_pct": 97.8,
-     "kappa_sound": 0.851,
+     "grade_pairs": 339,
+     "exact": 332,
+     "exact_pct": 97.9,
+     "kappa_sound": 0.852,
      "disagreements": 4
     },
     "calibration": {
@@ -123,7 +123,7 @@
      "gpt-6.2-astra": 255
     },
     "grader_models": {
-     "gpt-6.2-astra": 536
+     "gpt-6.2-astra": 542
     }
    }
   },
@@ -214,10 +214,10 @@
     "teaches_failed": 1,
     "agreement": {
      "links_graded_more_than_once": 116,
-     "grade_pairs": 126,
-     "exact": 124,
-     "exact_pct": 98.4,
-     "kappa_sound": 0.849,
+     "grade_pairs": 136,
+     "exact": 134,
+     "exact_pct": 98.5,
+     "kappa_sound": 0.85,
      "disagreements": 2
     },
     "calibration": {
@@ -239,10 +239,10 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 105,
-     "exact": 102,
-     "exact_pct": 97.1,
-     "kappa_sound": 0.785,
+     "grade_pairs": 110,
+     "exact": 107,
+     "exact_pct": 97.3,
+     "kappa_sound": 0.786,
      "disagreements": 3
     },
     "calibration": {
@@ -364,9 +364,9 @@
     "teaches_failed": 9,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 305,
-     "exact": 298,
-     "exact_pct": 97.7,
+     "grade_pairs": 319,
+     "exact": 312,
+     "exact_pct": 97.8,
      "kappa_sound": 0.845,
      "disagreements": 7
     },
@@ -3790,12 +3790,12 @@
    "b": "akananuru:264",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "In 273 the sky shoots rain as «மின்சரம்» before «அவரே» locates the absent lover in the king’s camp and «யானே» returns us to the sleepless speaker. In 264 the rain and the returning herds are visible at home, while «தம்நிலை அறிந்தனர் கொல்லோ» makes even the campers’ knowledge of their own elephant-ringed watch a question.",
-   "text_issue": null,
+   "text_issue": "Akananuru 264, colophon and lines 10–15. The colophon allows the woman speaking to her friend or the reverse, and ‘நம்நிலை’ leaves both readings possible.",
    "chapter": 18,
    "book": "thirumurai11",
    "target_book": "akananuru",
@@ -3821,11 +3821,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "In 273 the sky shoots rain as «மின்சரம்» before «அவரே» locates the absent lover in the king’s camp and «யானே» returns us to the sleepless speaker. In 264 the rain and the returning herds are visible at home, while «தம்நிலை அறிந்தனர் கொல்லோ» makes even the campers’ knowledge of their own elephant-ringed watch a question.",
-    "In 273 the sky shoots its drops as “மின்சரம்”, while “அவரே” and “யானே” distinguish the lover keeping watch from the woman lying awake. In 264 the rain brings the herdsmen home, but “தம்நிலை அறிந்தனர் கொல்லோ” leaves knowledge on the far side of the separation in doubt. The question works whether the woman or her companion voices it."
+    "In 273 the sky shoots its drops as “மின்சரம்”, while “அவரே” and “யானே” distinguish the lover keeping watch from the woman lying awake. In 264 the rain brings the herdsmen home, but “தம்நிலை அறிந்தனர் கொல்லோ” leaves knowledge on the far side of the separation in doubt. The question works whether the woman or her companion voices it.",
+    "In 273 the waiting speaker's sky shoots “விரிதுளி என்னும் மின்சரம்” while her lover remains among the “வேந்தன் பாசறை யோரே”. Akananuru uses the same camp phrase after the rains but asks “நம்நிலை அறியார் ஆயினும், தம்நிலை அறிந்தனர் கொல்லோ”. Whether the woman or her friend asks it, the question measures what those at home and in camp can know of each other.",
+    "In 273 the sky sends ‘விரிதுளி என்னும் மின்சரந்’ while the beloved is among the ‘வேந்தன் பாசறை யோரே’, so the distant fighting enters the waiting woman's weather. In 264 the rain brings the cattle home, but ‘நம்நிலை அறியார் ஆயினும், தம்நிலை அறிந்தனர் கொல்லோ’ preserves the distance to the camp encircled by elephants. The question works whether the lover or her companion voices it."
    ],
    "within_group": false
   },
@@ -10382,7 +10402,7 @@
    "b": "tiruvasagam:324",
    "type": "same_image",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -10431,13 +10451,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "In the dance-song “ஓர் பூக்குறையத்” explains why Māl puts his own eye “சேவடிமேல்” before receiving the discus. The address to the giver brings “மால்நயனம்” against the repeated “மலர்” and joins the floral language to “உன் பாத,” making the offering resemble its resting place.",
     "The dance-song gives the sequence ‘ஓர் பூக்குறையத்’, ‘தங்கண் இடந்தான்’ and ‘சேவடிமேல் சாத்தலுமே’ before the award of the discus. In the address to the giver, ‘உன் பாத மலர்’ and ‘மால்நயனம்’ meet within the repetitions of ‘மலரணைந்து’. The missing flower accounts for the substitution, while the flower-foot makes offering and recipient resemble one another.",
     "Addressing the giver of the discus, the first singer runs «உன் பாத மலர்» into «மால்நயன» through the recurrence of «மலரணைந்து». The dance singers supply the occasion, «ஓர் பூக்குறையத்», and the substitution, «தங்கண் இடந்தான் சேவடிமேல் சாத்தலுமே», that illuminate the first singer’s convergence of foot, flower and eye.",
-    "The singers' ‘பங்கயம் ஆயிரம் பூவினிலோர் பூக்குறையத்’ gives the occasion for placing the eye ‘சேவடிமேல்’ before the gift of the discus. In the address to the supreme one, ‘உன் பாத மலரணைந்து மால்நயன மாகும்’ brings foot, flower and eye together. The repeated ‘மலர்’ makes the offering resemble the place it reaches."
+    "The singers' ‘பங்கயம் ஆயிரம் பூவினிலோர் பூக்குறையத்’ gives the occasion for placing the eye ‘சேவடிமேல்’ before the gift of the discus. In the address to the supreme one, ‘உன் பாத மலரணைந்து மால்நயன மாகும்’ brings foot, flower and eye together. The repeated ‘மலர்’ makes the offering resemble the place it reaches.",
+    "The dancers supply the occasion in “பூவினிலோர் பூக்குறையத்” and the substitution in “தங்கண் இடந்தான் சேவடிமேல் சாத்தலுமே”, immediately followed by the granting of the discus. The address to the giver in 703 binds “உன் பாத மலர்” to “மால்நயன” through successive repetitions of “மலரணைந்து”. The flower thus belongs to the description of both the offering and its destination.",
+    "‘பாத மலரணைந்து மால்நயன மாகும்’ brings the flower of the foot, the approaching offering and Mal's eye together before the gift of the discus. The dancers supply the missing numerical detail, ‘ஆயிரம் பூவினிலோர் பூக்குறையத்’, and follow the eye onto the red foot. That detail explains the substitution, while the repeated ‘மலர்’ in 703 draws attention to the likeness between gift and recipient's foot."
    ],
    "within_group": true
   },
@@ -30014,7 +30054,7 @@
    "b": "tiruvasagam:264",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -30028,6 +30068,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave8",
    "grades": [
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave8",
      "grader": "g1",
@@ -30048,6 +30106,8 @@
     }
    ],
    "reasons": [
+    "«கடலினுள் நாய் நக்கி» measures the petitioner's small capacity against the sea of the lord's compassion. In the testimony to the companion, «தனையடைந்த நாயேனை» becomes the object of «ஆனந்த வெள்ளத் தழுத்துவித்தான்». The depth of immersion now depends on what the lord does to the one who approached him.",
+    "«கடலினுள் நாய் நக்கி» lets the petitioner measure his own capacity against «உன் கருணைக் கடல்». In the testimony to the companion, «தனையடைந்த நாயேனை» identifies the lowly recipient, while «ஆனந்த வெள்ளத் தழுத்துவித்தான்» makes the lord responsible for the depth of her immersion.",
     "கடலினுள் நாய் நக்கி measures the petitioner's capacity by the dog's own action amid an ocean of compassion. In the woman's testimony, நாயேனை is the object of ஆனந்த வெள்ளத் தழுத்துவித்தான்: having approached him, she experiences the immersion he gives her.",
     "The petitioner likens his difficulty with the sea of mercy to ‘கடலினுள் நாய் நக்கி’, where the dog controls the size of the lick. The woman who calls herself ‘தனையடைந்த நாயேனை’ tells her companion ‘ஆனந்த வெள்ளத் தழுத்துவித்தான்’. There the lord determines the depth of the dog's experience."
    ],
@@ -38050,7 +38110,7 @@
    "b": "kural:761",
    "type": "parallel_domain",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -38064,6 +38124,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave9",
    "grades": [
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave9",
      "grader": "g1",
@@ -38084,6 +38162,8 @@
     }
    ],
    "reasons": [
+    "‘உறுப்பமைந்து ஊறஞ்சா வெல்படை’ makes the assembly of a victorious army's parts one reason it is precious to a king. The singer assigns front, surround, main force and rear through commands from ‘தூசிசெல்லீர்’ to ‘கடைக்கூழை செல்மின்கள்’, so that ‘ஆள்வோம் நாம்’ can be spoken by a whole host against affliction.",
+    "The Kural calls the victorious army ‘உறுப்பமைந்து ஊறஞ்சா’, valuing its constitution as well as its courage. ‘தொண்டர்காள் தூசிசெல்லீர்’ through ‘சித்தர்களே கடைக்கூழை செல்மின்கள்’ assigns the worshippers front, rear and intervening duties, giving collective force to the final ‘ஆள்வோம் நாம்’.",
     "The couplet values the victorious royal army as “உறுப்பமைந்து,” complete in its parts. The hymn makes that organization audible by sending the servants ahead, “தூசிசெல்லீர்,” and the siddhas to the rear, “கடைக்கூழை செல்மின்கள்,” before joining the ranks in “ஆள்வோம் நாம்.”",
     "‘உறுப்பமைந்து’ makes the disposition of an army's parts one source of its worth to the king. The singer gives such parts to a devotional host by ordering ‘தொண்டர்காள் தூசிசெல்லீர்’ at the front and ‘சித்தர்களே கடைக்கூழை செல்மின்கள்’ at the rear, before speaking for all as ‘நாம்’."
    ],
@@ -38270,7 +38350,7 @@
    "b": "kural:211",
    "type": "parallel_domain",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -38284,6 +38364,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave9",
    "grades": [
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave9",
      "grader": "g1",
@@ -38304,6 +38402,8 @@
     }
    ],
    "reasons": [
+    "The Kural asks what the world could give the rain to explain «கைம்மாறு வேண்டா கடப்பாடு», the giver's obligation without expectation of return. In «தொண்டாகக் கொண்டருளும்» the servant counts his acceptance itself as grace, then asks his heart «உண்டாமோ கைம்மாறு» from the recipient's side.",
+    "The Kural asks what the world could render to the rain to explain «கைம்மாறு வேண்டா கடப்பாடு», the giver's obligation. In «கடையேனைத் தொண்டாகக் கொண்டருளும்», acceptance into service is itself the favour, so the recipient asks his heart «உண்டாமோ கைம்மா றுரை».",
     "The Kural supports “கைம்மாறு வேண்டா கடப்பாடு” by asking what the world could do for the rain. The singer, accepted as a servant in “கடையேனைத் தொண்டாகக் கொண்டருளும்,” asks his heart “உண்டாமோ கைம்மா றுரை,” putting the beneficiary in a position to voice that same impossibility.",
     "The world's inability to reciprocate the rain in ‘மாரிமாட்டு என் ஆற்றுங் கொல்லோ உலகு’ explains ‘கைம்மாறு வேண்டா கடப்பாடு’ from the side of someone obliged to give. Accepted into service himself, ‘கடையேனைத் தொண்டாகக் கொண்டருளும்’, the singer turns the same question on his own heart, ‘நெஞ்சமே உண்டாமோ கைம்மாறு’."
    ],

@@ -626,8 +626,23 @@ function resolveBook(name) {
 function findVerse(book, rest) {
   const p = PREFIX[book];
   if (verses[`${p}:${rest}`]) return `${p}:${rest}`;
-  const unitsOf = rec => Object.keys(verses).filter(id => id.startsWith(`${p}:${rec}:`)).map(id => {
-    const r = id.slice(p.length + rec.length + 2).match(/^(\d+)-(\d+)$/); return r ? [id, +r[1], +r[2]] : null; }).filter(Boolean).sort((x, y) => x[1] - y[1]);
+  const unitsOf = rec => {
+    const prefix = rec ? `${p}:${rec}:` : `${p}:`;
+    return Object.keys(verses).filter(id => id.startsWith(prefix)).map(id => {
+      const key = id.slice(prefix.length);
+      if (!rec && verses[id].ne) return [id, Number(key), verses[id].ne];
+      const range = key.match(/^(\d+)-(\d+)$/);
+      return range ? [id, Number(range[1]), Number(range[2])] : null;
+    }).filter(Boolean).sort((x, y) => x[1] - y[1]);
+  };
+  if (book === "prabandham") {
+    const printed = rest.match(/^(\d+)(?:[-–](\d+))?$/);
+    if (printed) {
+      const first = Number(printed[1]);
+      const contains = ([, a, z]) => printed[2] ? a === first && z === Number(printed[2]) : a <= first && first <= z;
+      return unitsOf("").find(contains)?.[0] || null;
+    }
+  }
   const whole = unitsOf(rest); if (whole.length) return whole[0][0];
   const m = rest.match(/^(.+):(\d+)(?:-\d+)?$/); if (!m) return null;
   const line = +m[2];

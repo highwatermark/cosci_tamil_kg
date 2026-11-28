@@ -222,6 +222,8 @@ def verse_name(n):
     book = n["book"]
     name, pre = BOOKS[book][1], PREFIX[book].upper()
     rest = n["id"].split(":", 1)[1]
+    if n.get("number_end"):
+        return f"{name} {rest}–{n['number_end']}", f"{pre} {rest}–{n['number_end']}"
     if book == "pattupattu":
         return f"{n['idyll_name']} {n['start']}-{n['end']}", f"PP{n['idyll']}:{n['start']}-{n['end']}"
     if book in ("avvaiyar", "bharathi", "arutpa", "prabandham", "thevaram"):
@@ -254,6 +256,8 @@ def group_book_verses(group, part, bm, marker, field_sets):
                  "n": rights.public_nuance(n["id"], n["nuance"] or ""),
                  "x": 0, "u": int(n["uncertain"]), "f": int(n["text_needs_review"]), "c": [], "pos": [],
                  "nm": nm, "lb": lb}
+            if n.get("number_end"):
+                v["ne"] = n["number_end"]
             model = n["marker_model"]
             if model != "opus":
                 v["mm"] = 1 if model == "sonnet" else model

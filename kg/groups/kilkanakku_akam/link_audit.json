@@ -19,13 +19,13 @@
   },
   "sound_pct": 36.7,
   "sound_or_weak_pct": 91.7,
-  "teaches_failed": 142,
+  "teaches_failed": 143,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 253,
-   "exact": 169,
-   "exact_pct": 66.8,
-   "kappa_sound": 0.587,
+   "grade_pairs": 271,
+   "exact": 185,
+   "exact_pct": 68.3,
+   "kappa_sound": 0.588,
    "disagreements": 23
   },
   "calibration": {
@@ -147,11 +147,11 @@
     },
     "sound_pct": 23.1,
     "sound_or_weak_pct": 69.2,
-    "teaches_failed": 7,
+    "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 3,
-     "grade_pairs": 5,
-     "exact": 5,
+     "grade_pairs": 10,
+     "exact": 10,
      "exact_pct": 100.0,
      "kappa_sound": 1.0,
      "disagreements": 0
@@ -169,7 +169,8 @@
     },
     "grader_models": {
      "opus": 16,
-     "sonnet": 1
+     "sonnet": 1,
+     "gpt-6.2-astra": 2
     }
    },
    "kar_narpathu": {
@@ -185,10 +186,10 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 16,
-     "grade_pairs": 115,
-     "exact": 75,
-     "exact_pct": 65.2,
-     "kappa_sound": 0.621,
+     "grade_pairs": 128,
+     "exact": 86,
+     "exact_pct": 67.2,
+     "kappa_sound": 0.611,
      "disagreements": 7
     },
     "calibration": {
@@ -204,7 +205,7 @@
     },
     "grader_models": {
      "opus": 64,
-     "gpt-6.2-astra": 6,
+     "gpt-6.2-astra": 8,
      "sonnet": 2
     }
    },
@@ -314,13 +315,13 @@
     },
     "sound_pct": 38.5,
     "sound_or_weak_pct": 90.8,
-    "teaches_failed": 70,
+    "teaches_failed": 71,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 116,
-     "exact": 80,
-     "exact_pct": 69.0,
-     "kappa_sound": 0.532,
+     "grade_pairs": 121,
+     "exact": 85,
+     "exact_pct": 70.2,
+     "kappa_sound": 0.546,
      "disagreements": 13
     },
     "calibration": {
@@ -369,10 +370,10 @@
     "teaches_failed": 26,
     "agreement": {
      "links_graded_more_than_once": 7,
-     "grade_pairs": 33,
-     "exact": 22,
-     "exact_pct": 66.7,
-     "kappa_sound": 0.353,
+     "grade_pairs": 46,
+     "exact": 33,
+     "exact_pct": 71.7,
+     "kappa_sound": 0.394,
      "disagreements": 3
     },
     "calibration": {
@@ -5959,12 +5960,12 @@
    "b": "akananuru:44",
    "type": "same_image",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Both name the taking of Kalumalam (கழுமலங் கொண்டநாள்; கணையன் அகப்படக் கழுமலம் தந்த), a real puram link, but it is a shared battle, not a shared image. The note slips: the heroine is likened to Kudavayil, which is itself likened to Chenni's Azhumbil (அழும்பில் அன்ன ... தண்குட வாயில் அன்னோள்), not to 'that king's town'.",
-   "text_issue": null,
+   "text_issue": "Akananuru 44.13–18. The sequence from Senni through Azhumbil to Kudavayil does not securely identify Kudavayil as the conqueror's own town.",
    "chapter": 2,
    "book": "kalavazhi_narpathu",
    "target_book": "akananuru",
@@ -5973,6 +5974,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -5993,6 +6012,8 @@
     }
    ],
    "reasons": [
+    "“கழுமலங் கொண்டநாள்” and “கணையன் அகப்படக் கழுமலம் தந்த” identify a shared conquest, but the kicked mushrooms that figure the overturned umbrellas occur only in Kalavazhi. The returning man tells his driver of Senni and the capture before comparing the woman to a town, “தண்குட வாயில் அன்னோள்”. The victory helps identify the king in that chain of comparisons, while Kudavayil supplies the image of prosperity.",
+    "‘கழுமலங் கொண்டநாள்’ and ‘கணையன் அகப்படக் கழுமலம் தந்த’ give the poems a shared conquest, but the kicked-mushroom likeness of the overturned umbrellas occurs only in Kalavazhi. The returning man's comparison reaches the woman through ‘அழும்பில் அன்ன’ and ‘தண்குட வாயில் அன்னோள்’. The victory identifies Senni within that chain, which is too indirect to make the battle itself a byword for prosperous land.",
     "Both name the taking of Kalumalam (கழுமலங் கொண்டநாள்; கணையன் அகப்படக் கழுமலம் தந்த), a real puram link, but it is a shared battle, not a shared image. The note slips: the heroine is likened to Kudavayil, which is itself likened to Chenni's Azhumbil (அழும்பில் அன்ன ... தண்குட வாயில் அன்னோள்), not to 'that king's town'.",
     "Kalumalam is named in both (கழுமலங் கொண்டநாள்; கணையன் அகப்படக் கழுமலம் தந்த ... சென்னி), a real puram name taken into akam, and the note says what the akam poet does with it (தண்குட வாயில் அன்னோள்). But this is a shared battle, not a shared image; the pairing is war versus love use of one event, so same_image misfits."
    ],
@@ -6897,12 +6918,12 @@
    "b": "kar_narpathu:7",
    "type": "develops",
    "grade": "weak",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Verse 7 names 'நச்சியார்க் கீதலு நண்ணார்த் தெறுதலும்' and verse 8 'மன்னும் புகழ்வேண்டி', so the motive does vary. But 7 already ties his aim to புகழ் (புகழ்வேள்வித் தீ), giving is itself the road to fame, and the sign is not the same (flashing rain in 7, kaayaa in the woodland in 8); the 'others to himself' arc and the 'fixed cure' are imposed on the series.",
-   "text_issue": null,
+   "text_issue": "Kar Narpathu 8.2 has the compressed ‘வால்கூறும்’, making the precise wording of the woodland's announcement less certain than the motive in line 1.",
    "chapter": 1,
    "book": "kar_narpathu",
    "target_book": "kar_narpathu",
@@ -6948,6 +6969,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
      "run": "wave3/ethics",
      "grader": "g1",
      "model": "opus",
@@ -6971,6 +7010,8 @@
     "Verse 7 gives the aim as 'நச்சியார்க்கு ஈதலும் நண்ணார்த் தெறுதலும்', verse 8 as 'மன்னும் புகழ் வேண்டி'; the variation is real. But it is sequence in a series by one poet, not one verse extending the other, and the season sign is not the same (lightning in 7, kaayaa buds in 8).",
     "The friend in 7 gives «நச்சியார்க் கீதலு நண்ணார்த் தெறுதலும்» as purposes of departure, while 8 takes the account of motive to the lasting reputation he seeks, «மன்னும் புகழ்வேண்டி». Her reassurance still comes from reading the season for the waiting woman, through lightning in 7 and the opening kaya in 8.",
     "The companion in 7 names ஈதலும் and தெறுதலும் and points to எச்சாரு மின்னு மழை, while in 8 she names மன்னும் புகழ்வேண்டி and points to the flowering காயா. The recurring reassurance and the change of motive hold, but the second explanation stands alongside the first without making fame a further consequence of those duties.",
+    "The friend comforts one listener with flashing ‘மழை’ after ‘ஈதலு ... தெறுதலும்’ and another with the flowering ‘காயாவும்’ after ‘மன்னும் புகழ்வேண்டிப்’. The recurring assurance comes from the same season through different signs, but neither speech makes the pursuit of lasting fame a further step in the other man's undertaking.",
+    "The companion gives ‘ஈதலும் ... தெறுதலும்’ as the absent man's aims in 7 and ‘மன்னும் புகழ்வேண்டி’ in 8. These are variations in how she consoles the woman, with ‘மின்னு மழை’ and the budding ‘காயா’ both marking the season. Neither speech makes fame a further result of the two duties.",
     "The two verses do give different motives for the journey (நச்சியார்க் கீதலு நண்ணார்த் தெறுதலும் against மன்னும் புகழ்வேண்டி), but 7 already has தற்செய்வான் and a புகழ்வேள்வி image, so the move 'from others to himself' is overstated. The 'same rain-season sign' is also false: 7 offers lightning-flashing rain (மின்னு மழை), 8 the kaayaa buds of the woodland (காயாவும் ... புறவு).",
     "The two verses do give different purposes for the journey: ஈதல், தெறுதல் in 7 and மன்னும் புகழ் in 8. But 7 already frames them as தற்செய்வான், making himself, so 'from duties toward others to fame for himself' overstates the contrast. Two motive formulas in a series of the same thurai vary the motive; they do not develop it."
    ],

@@ -20,11 +20,11 @@
   "teaches_failed": 961,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 328,
-   "exact": 219,
-   "exact_pct": 66.8,
-   "kappa_sound": 0.669,
-   "disagreements": 62
+   "grade_pairs": 347,
+   "exact": 230,
+   "exact_pct": 66.3,
+   "kappa_sound": 0.65,
+   "disagreements": 63
   },
   "calibration": {
    "links": 376,
@@ -117,11 +117,11 @@
     "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 90,
-     "exact": 51,
-     "exact_pct": 56.7,
-     "kappa_sound": 0.182,
-     "disagreements": 26
+     "grade_pairs": 109,
+     "exact": 62,
+     "exact_pct": 56.9,
+     "kappa_sound": 0.219,
+     "disagreements": 27
     },
     "calibration": {
      "links": 244,
@@ -137,7 +137,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 14
+     "gpt-6.2-astra": 20
     }
    },
    "udayana_kumara_kaviyam": {
@@ -226,10 +226,10 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 57,
-     "exact": 38,
-     "exact_pct": 66.7,
-     "kappa_sound": 0.931,
+     "grade_pairs": 62,
+     "exact": 43,
+     "exact_pct": 69.4,
+     "kappa_sound": 0.932,
      "disagreements": 8
     },
     "calibration": {
@@ -252,10 +252,10 @@
     "teaches_failed": 66,
     "agreement": {
      "links_graded_more_than_once": 22,
-     "grade_pairs": 47,
-     "exact": 31,
-     "exact_pct": 66.0,
-     "kappa_sound": 0.501,
+     "grade_pairs": 56,
+     "exact": 36,
+     "exact_pct": 64.3,
+     "kappa_sound": 0.531,
      "disagreements": 8
     },
     "calibration": {
@@ -279,11 +279,11 @@
     "teaches_failed": 364,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 74,
-     "exact": 46,
-     "exact_pct": 62.2,
-     "kappa_sound": 0.561,
-     "disagreements": 25
+     "grade_pairs": 79,
+     "exact": 47,
+     "exact_pct": 59.5,
+     "kappa_sound": 0.492,
+     "disagreements": 26
     },
     "calibration": {
      "links": 376,
@@ -20008,7 +20008,7 @@
    "b": "civaka_cintamani:206",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -20022,6 +20022,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -20060,6 +20078,8 @@
     }
    ],
    "reasons": [
+    "The king's «என்னைநீர் இறைவனாக்கி யிராப்பகல் இயற்ற» credits the ministers' sustained work with his kingship, without identifying an occasion when he welcomed unwelcome advice. «குறிப்பு அன்றேனும் ... கேண்மோ» shows a counsellor asking for a hearing despite possible reluctance. The king's response is still open, and the first king's acknowledgment supplies no rule about listening for the second speech to limit.",
+    "The king's «என்னைநீர் இறைவனாக்கி» credits the ministers' day-and-night work with his kingship, but the scene gives no particular advice for him to accept. «குறிப்பு அன்றேனும் … கேண்மோ» does show a counsellor pressing for a hearing, and «சொல் கொண்டார்க்கு» makes taking advice consequential. This brings out two attitudes within a council without establishing willingness to listen as a condition on the first king's claim.",
     "254 has the king thank his ministers for his kingship (என்னை நீர் இறைவன் ஆக்கி), not welcome unwanted counsel; 206 is a counsellor urging a king bent on pleasure. Two kings of different epics and different scenes are joined by the word 'counsel', and 'the ideal depends on a willing king' is not in 254.",
     "Soolamani 254 is a king thanking ministers for their service (என்னைநீர் இறைவனாக்கி), and CC 206 is a counsellor pressing an absorbed king (காவல குறிப்பு அன்றேனும் ... கேண்மோ). These are different situations sharing only the theme of king and counsel. Neither limits the other, and the 'willing king' moral is read into the pair.",
     "என்னைநீர் இறைவனாக்கி credits the ministers’ day-and-night work with sustaining the king’s rule, without showing him accepting a particular piece of advice. குறிப்பு அன்றேனும் and அருளிக் கேண்மோ show the counsellor asking a hearing for unwelcome words, but the king’s refusal to listen is never given.",
@@ -21529,12 +21549,12 @@
    "b": "tirumanthiram:349",
    "type": "tension",
    "grade": "forced",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "395 has the world take refuge at the feet of the first lord (ஆழிக் காதியாம் பிரான்றன் சேவடி); 349 says the First gave the discus (ஆழி கொடுத்தனன்) to Achyuta. The only link is the word ஆழி, which may mean ocean or wheel in either verse, and 395 says nothing of bearing a wheel or of not passing it on. The 'rival firsts' claim is built on a doubtful word.",
-   "text_issue": "ஆழி uncertain in both verses | Tirumanthiram 349 lines 1-2 are uncertain.",
+   "text_issue": "Soolamani 395.1, “டழழுவிய வாழிக் காதியாம்”, is difficult to divide. The identification as a dharma-wheel depends on this line, and the proposed rivalry requires still more than that reading. | Soolamani 395.1, ‘டழழுவிய வாழிக் காதியாம்’, has an insecure division and sense. Tirumanthiram 349 also uses ‘ஆழி’ more than once, though the gift to Achyuta is comparatively clear. | ஆழி uncertain in both verses | Tirumanthiram 349 lines 1-2 are uncertain.",
    "chapter": 19,
    "book": "soolamani",
    "target_book": "tirumanthiram",
@@ -21543,6 +21563,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -21563,6 +21601,8 @@
     }
    ],
    "reasons": [
+    "The clear movement in 395 is toward the lord's feet and grace, “சீரருள் சரணென வுலகஞ் சேர்ந்ததே”. Tirumanthiram explicitly assigns giver and recipient in “ஆழி கொடுத்தனன் அச்சுதற்கு”. Even a wheel reading in 395 supplies neither an account of its origin nor grounds for identifying it with the object given to Achyuta.",
+    "The clear outcome in 395 is ‘சீரருள் சரணென வுலகஞ் சேர்ந்ததே’, the world's recourse to grace. Even a wheel reading of ‘வாழிக் காதியாம்’ supplies no account of the origin of Achyuta's weapon. ‘ஆழி கொடுத்தனன் அச்சுதற்க்’ does identify a giver and recipient, but there is no common wheel whose provenance the two speakers dispute.",
     "395 has the world take refuge at the feet of the first lord (ஆழிக் காதியாம் பிரான்றன் சேவடி); 349 says the First gave the discus (ஆழி கொடுத்தனன்) to Achyuta. The only link is the word ஆழி, which may mean ocean or wheel in either verse, and 395 says nothing of bearing a wheel or of not passing it on. The 'rival firsts' claim is built on a doubtful word.",
     "Soolamani 395's ஆழிக் காதி is the Jina's dharma-wheel emblem, while Tirumanthiram 349's ஆழி கொடுத்தனன் அச்சுதற்கு is Vishnu's discus, and 349's first ஆழி may be the sea. The shared word names two different things, so there is no claim about one wheel's source to disagree over."
    ],
@@ -23680,8 +23720,8 @@
    "b": "soolamani:427",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "427 gives the ministers' reason for choosing Marusi (சுற்றமுங் கருமமுஞ் சொல்ல வல்லன்) and 578 has him promise a full report (இழிந்த சூழலும் ... புகன்ற மாற்றமும் சொல்லுகேன்). The second follows from the first in the plot; a promise to tell is not a test of his skill, so 'tested by his first act' overstates a sequence.",
@@ -23694,6 +23734,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -23714,6 +23772,8 @@
     }
    ],
    "reasons": [
+    "The ministers' «சுற்றமுங் கருமமுஞ் சொல்ல வல்லனே» makes command of the subject in speech a reason to send Marusi. In his «சொல்லு கேன்» to the king he demonstrates that ability even before giving the details, distinguishing his descent, his access to the king there, and «புகன்ற மாற்றமும்», what that king said.",
+    "Those proposing to send Marusi single him out as «சுற்றமுங் கருமமுஞ் சொல்ல வல்லனே». In his address to the king, «இங்கு நின்றுபோய்», «வேந்தனை யணைந்த» and «புகன்ற மாற்றமும்» put travel, audience and royal speech in sequence before «சொல்லு கேன்». The outline already demonstrates the fitness for reporting that the ministers valued.",
     "427 gives the ministers' reason for choosing Marusi (சுற்றமுங் கருமமுஞ் சொல்ல வல்லன்) and 578 has him promise a full report (இழிந்த சூழலும் ... புகன்ற மாற்றமும் சொல்லுகேன்). The second follows from the first in the plot; a promise to tell is not a test of his skill, so 'tested by his first act' overstates a sequence.",
     "427 recommends Marusi as one who can say சுற்றமும் கருமமும், and 578 only has him promise to tell the descent, the entry and the king's words. A promise to report is not a test of the ministers' reason; the link is story sequence with a generic trait."
    ],

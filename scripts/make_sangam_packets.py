@@ -237,6 +237,10 @@ class Corpus:
         book = book_of(vid)
         name = BOOK_NAME[book]
         scheme = NEW[book][1][0]
+        if scheme == "decades":
+            key = bm.key_of(book, rec)
+            printed = f"{key}–{rec['number_end']}" if rec.get("number_end") else key
+            return f"{name} {printed}, {rec['work_ta']}"
         if scheme == "units":
             return f"{name}, {rec.get('title')}" + ("" if whole else f", lines {a}-{z}")
         if scheme == "songs":

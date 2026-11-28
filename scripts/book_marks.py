@@ -811,7 +811,7 @@ CANON_FIELDS = {
     "thirumurai11": "work_no verse",
     "thirukkovaiyar": "iyal athikaram athikaram_title turai_no turai",
     "periya_puranam": "sarukkam sarukkam_title purana purana_title verse",
-    "prabandham": "ayiram work_ta alvar alvar_ta pathu decade decade_title verse verse_in_work",
+    "prabandham": "number_end ayiram work_ta alvar alvar_ta pathu decade decade_title verse verse_in_work",
     "arutpa": "collection pathigam pathigam_title",
     "bharathi": "collection collection_title poem poem_title field_set",
     "avvaiyar": "work_tamil invocation seq",

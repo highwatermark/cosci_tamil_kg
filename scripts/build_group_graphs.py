@@ -226,6 +226,8 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
                         "concepts": mark.get("concepts", []), "uncertain": bool(mark.get("uncertain")),
                         "text_needs_review": bool(review), "text_flags": review,
                         "marker_model": merge.marker_model(book, number), "status": "proposed"}
+                if rec.get("number_end"):
+                    node["number_end"] = rec["number_end"]
                 if book == "pattupattu":
                     node |= {"idyll": rec["number"], "idyll_title": rec["title"],
                              "idyll_name": rec["short_name"].replace("_", " ").title(), "unit_note": mark.get("unit_note")}

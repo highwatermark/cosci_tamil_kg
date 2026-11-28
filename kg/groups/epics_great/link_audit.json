@@ -20,11 +20,11 @@
   "teaches_failed": 924,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 422,
-   "exact": 288,
-   "exact_pct": 68.2,
-   "kappa_sound": 0.555,
-   "disagreements": 81
+   "grade_pairs": 427,
+   "exact": 289,
+   "exact_pct": 67.7,
+   "kappa_sound": 0.558,
+   "disagreements": 82
   },
   "calibration": {
    "links": 388,
@@ -47,11 +47,11 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 108,
-     "exact": 69,
-     "exact_pct": 63.9,
-     "kappa_sound": 0.264,
-     "disagreements": 29
+     "grade_pairs": 113,
+     "exact": 70,
+     "exact_pct": 61.9,
+     "kappa_sound": 0.269,
+     "disagreements": 30
     },
     "calibration": {
      "links": 244,
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 12
+     "gpt-6.2-astra": 14
     }
    },
    "kundalakesi": {
@@ -304,11 +304,11 @@
     "teaches_failed": 341,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 155,
-     "exact": 100,
-     "exact_pct": 64.5,
-     "kappa_sound": 0.457,
-     "disagreements": 29
+     "grade_pairs": 160,
+     "exact": 101,
+     "exact_pct": 63.1,
+     "kappa_sound": 0.464,
+     "disagreements": 30
     },
     "calibration": {
      "links": 388,
@@ -33383,8 +33383,8 @@
    "b": "naladiyar:17",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "2701 shows women pale-lipped and thin-shouldered after play (செவ்வாய் விளர்த்துத் தோண்மெலிந்து) and sinking onto the bed; ND 17 warns that the spear-eyed beauty will stoop with a staff. Weariness after love is not an 'early decline', so the Naladiyar's argument from age is not touched.",
@@ -33397,6 +33397,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave14",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -33417,6 +33435,8 @@
     }
    ],
    "reasons": [
+    "The narrator's ‘செவ்வாய் விளர்த்துத் தோண்மெலிந்து’ describes the bodily effects of erotic play as the women sink onto the bed, still likened to golden creepers. ‘வேல்கண்ணள் ... வெஃகன்மின்’ draws its admonition from the lasting change into ‘கோல்கண்ணள்’, and nothing in that argument requires beauty to remain untouched by passing fatigue until old age.",
+    "The narrator's ‘செவ்வாய் விளர்த்துத் தோண்மெலிந்து’ and ‘மெல்லணைமேல் அசைந்தார்’ describe the immediate bodily effects of erotic play. The admonition ‘வெஃகன்மின்’ rests on the spear-eyed woman's eventual dependence on a staff, ‘கோல்கண்ணளாகும்’. Present exhaustion supplies a second scene of altered appearance, but the claim that the moralist makes beauty wait for age to suffer any change has no basis in the admonition.",
     "2701 shows women pale-lipped and thin-shouldered after play (செவ்வாய் விளர்த்துத் தோண்மெலிந்து) and sinking onto the bed; ND 17 warns that the spear-eyed beauty will stoop with a staff. Weariness after love is not an 'early decline', so the Naladiyar's argument from age is not touched.",
     "2701 is the conventional picture of women spent after love-play (செவ்வாய் விளர்த்துத் தோண்மெலிந்து ... அசைந்தார்), with no hint of decline. Naladiyar 17 is about age bending the spear-eyed woman (கோல்கண்ணள் ஆகும் குனிந்து). Reading the pallor of love as 'early decline' stretches the verse to meet the quatrain."
    ],

@@ -2,7 +2,7 @@
 
 ## Resume
 
-Thiruvisaippa and Thiruppallandu are complete. Begin Wave 14 with Thiruvaimozhi, Prabandham chapters 1–10. The 100 registered decades contain 1,102 pasurams. Freeze the index from the accepted Wave 13 graph.
+Thiruvaimozhi is complete. Begin Wave 15 with Prabandham chapters 11–25, the 300 pasurams of the three Mudhal Alvars’ andadhis. Freeze the index from the accepted Wave 14 graph. Thiruppavai, Nachiyar Thirumozhi, Periyalvar Thirumozhi and Periya Thirumozhi follow in the registered order.
 
 ## Book ledger
 
@@ -13,7 +13,7 @@ Thiruvisaippa and Thiruppallandu are complete. Begin Wave 14 with Thiruvaimozhi,
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
-| Prabandham | 1,341 | 0 | 0 / 90 | 0 | — | — |
+| Prabandham | 1,341 | 100 | 10 / 90 | 102 | 98.0% | wave14 |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
@@ -341,3 +341,44 @@ The graders agreed exactly on 130 of 133 proposals. They matched the historical 
 The markers and graders disagreed more about thinai than about who speaks. The markers supplied a named thinai on four stanzas. Both graders supplied `kaikkilai` on five additional stanzas and `perunthinai` on one. Both left the thinai open at 126, where the marker chose `kaikkilai`. Marker-to-grader κ for thinai was 0.455 and 0.257. The published tags and both blind judgments are retained.
 
 All 301 published stanzas, 1,900 primary lines and 133 strictest proposal grades matched the run. The Atlas has 15,816 links and 2,452 sound cross-group bridges. Chrome passed 63 checks. The ninth volume had no marked verbal echo to open, so the same browser run exercised both attested quotations in Thirumurai 11 stanza 300. The new book’s 20 representative dots and its label were visible on the Nilai screenshot.
+
+### wave14 · prabandham chapters 1–10
+
+100 units marked (28 uncertain), 102 links proposed.
+Grades (strictest): 100 sound, 2 weak, 0 forced, 0 wrong (98.0% sound).
+Calibration: g1 9/12, g2 9/12. Agreement: kappa 1.000 on grade, 1.000 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: avathaaram, maayappiravi, sonmaalai, theivameruthal, vaikuntham. Text problems: 41 (see chapter source_issues).
+
+10 markers and 10 independent graders across 5 packets. Elapsed through publication checks 20 min 35 s.
+
+#### Ten readings
+
+- **prabandham:2791-2801** (chapter 1). The poet tells his mind to bow and rise at the feet of the one who first cleared its bewilderment. He points to people and things here, there and yonder, names movement and its absence, and tries out both saying that the lord exists and denying it. In the end he finds him hidden in each stretch of sea water and in each thing that occupies even the smallest space.
+- **prabandham:2912-2922** (chapter 2). The poet asks who could stand above Mal when he holds the bull-rider, the lotus-born one and the flower-lady within himself. Even the four-faced maker of the gods had first to be made on a flower. In member 10 the gods themselves bow and address the bird-rider as the one in whom they and the seven worlds came into being.
+- **prabandham:3035-3045** (chapter 3). At the hill loud with waterfalls the singer asks that we stay beside the father of our fathers and serve him without a fault or a break. Calling him lord of heaven seems scant praise in member 4, where the wonder is that he set his affection on someone who says he has nothing to offer. The hill itself gives release in 7, and by 10 the singer is urging his listeners to reach its wooded lower slopes before their strength gives out.
+- **prabandham:3156-3166** (chapter 4). A mother tells the bangled women how her daughter fingers the earth and calls it Vamana's land, then looks up and points out his Vaikuntha. A calf draws her embrace because Govindan tended cattle, and a moving snake draws her after it because it is his bed. After so many cries of recognition the girl looks all around and calls to Kannan to come.
+- **prabandham:3277-3287** (chapter 5). Scolded for her tears and her fixed gaze, the daughter asks the mothers to look with her heart and see what has filled it since she saw Nambi of Tirukkurungudi. His ornaments stand before her wherever she turns, his weapons stay in her eyes and heart, and his mouth and eyebrows seem to rest upon her very life. Her mother forbids another look for fear of disgrace, but in member 10 the form rising from a flood of light rises within the daughter herself.
+- **prabandham:3398-3408** (chapter 6). A mother reckons what her daughter has lost to Māl, beginning with a shell bangle, then her colour and bearing, and reaching her chastity in member 5. Each loss supplies a word for the next description of him. The mother still calls her a chaste girl in member 10, even as she says the last thing the girl has lost is her restraint.
+- **prabandham:3519-3529** (chapter 7). Are these two deaths that eat women's lives, the girl asks her friends and mothers, or Kannan's two eyes? Each feature appears by itself until stanza 8 gathers the lotus, coral, bow, pearls and crescent into one radiant face that takes her life. The mothers can ring her round and tell her to stay in the courtyard, but her heart has already joined the crown whose light spreads over the three worlds.
+- **prabandham:3640-3650** (chapter 8, uncertain). The singer lodges the red-eyed lord in his awareness and immediately credits even that act to the lord's grace. He asks what release can mean when pleasure, pain and the very grip of attachment fall away, then pictures a dying person's kin crying out while love wells up and the heart may join the lord. He ends with someone dwelling inside him, able to put both bewilderment and clarity to rest.
+- **prabandham:3761-3771** (chapter 9). Evening brings jasmine on the wind, music and red clouds to the cowherd woman whose lover Kannan has left. When the cattle come in, his flute cuts her and even her companions are failing for him, so she turns to the mothers to ask whom she can tell. Evening has arrived and he still has not, and the closing singer asks devotees themselves to cry the cowherd women's evening lament aloud.
+- **prabandham:3882-3892** (chapter 10, uncertain). The solitary singer swears by the woman on the lord's chest and asks the one who has already taken him as one life with himself to come and call him. He asks what ‘I’ and ‘mine’ could mean if the lord sent him away, then bids him drink his life as iron drinks water. In 10 it is the lord who surrounds him until longing comes to an end, and in 11 Satakopan's release coincides with the close of the thousand.
+
+Between the two blind graders, 100 song re-tags gave κ 1.000 for voice, 0.949 for thinai and 1.000 for claim presence. School-tag Jaccard was 1.000.
+
+The rebuilt Atlas contains 44 books and 23,087 marked units. Chrome loaded all 11 group shards in 0.52 s. Nilai’s first graph beat displayed 943 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for prabandham echo example.
+
+**Brief changes.** Markers and graders used the song briefs clarified in Wave 11.
+
+All 1,102 pasurams of Thiruvaimozhi, numbered 2,791–3,892, are present once in the 100 decades. A packet line represents one member pasuram. Packet headings now show the whole decade range and the Tamil work title. Readers can also look up a single printed pasuram number and open its containing decade in the Atlas. The source supplies 3,961 records covering all 4,000 traditional numbers. Siriya Thirumadal is one continuous poem spanning 2,673–2,712. A lookup of any of those 40 numbers opens the single poem when it is marked. The resolver was checked against all 4,000 numbers with both the full register and only Thiruvaimozhi marked.
+
+Two chapter markers proposed `avathaaram`, an editorial name for the god taking a body to act in the world. Pasuram 3,062 makes a more specific claim. It calls the one born in many forms birthless in the same line, and calls this his `maayappiravi`. At 3,117 the singer says the god’s earlier radiance continues through his birth among people. Both distinctions are searchable. In 5.6, a mother hears her daughter claim to have made and swallowed the world. The mother’s question about the god coming upon her grounds `theivameruthal`.
+
+All 102 proposals cross group boundaries. Both graders accepted 22 of the 23 pairings with the Thirumurai. At 3,464–3,474, the mother repeats her daughter’s words and then asks the lord at Arangam what she herself can do. The mother in Thiruvisaippa 69 preserves her daughter’s intimate name for Murugan. Both graders accepted the shift from reporting a lover’s speech to questioning its addressee.
+
+The independent returns agree on all 102 grades. Both graders accepted what the comparison with Tiruvasagam 397 teaches about repayment, but questioned the proposed `parallel_domain` relation. Both judged the word-garland comparison with Thiruppugazh 299 weak on what the pairing adds. Their five pairs of return files have distinct contents. Both matched nine of twelve calibration grades. They each graded two historical forced controls weak and one historical weak control sound. All 100 decade readings, 1,102 member pasurams and 102 strictest grades matched the published shards.
+
+In the first browser run the local HTTP server reported that it had exhausted its socket buffer and truncated several shard responses. Atlas initialization failed. With the same published files and a fresh server and Chrome process, 65 checks passed. The new corpus contained no marked verbal echo, so the browser also exercised the two quotations in Thirumurai 11 stanza 300. Pasurams 2,791, 2,796 and 2,801 each opened the first decade. Chrome displayed the new Prabandham group and loaded all eleven shards in 0.52 s. The graph has 15,918 links and 2,552 sound cross-group bridges. Both browser results are retained.

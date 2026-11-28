@@ -1,0 +1,87 @@
+{
+ "attempt": 1,
+ "source": "/Users/harilakshmanan/Cursor/cosci_knowledge_graph/public",
+ "asset_mode": "normal",
+ "checks": [
+  {
+   "name": "Atlas initialized",
+   "passed": false,
+   "detail": "Page condition timed out: Boolean(window.KG?.verses && document.querySelector('#books .bk') &&\n  document.querySelector('#grid"
+  },
+  {
+   "name": "Nilai first graph beat labels do not collide",
+   "passed": true,
+   "detail": {
+    "visible": 53,
+    "collisions": [],
+    "groups": 11,
+    "dots": 943,
+    "renderedDots": 943,
+    "circles": 982,
+    "step": "8 / 105",
+    "scrollUnits": 14.21
+   }
+  },
+  {
+   "name": "Nilai first graph beat displays every representative dot",
+   "passed": true,
+   "detail": [
+    943,
+    943
+   ]
+  },
+  {
+   "name": "Browser console and resource requests",
+   "passed": false,
+   "detail": [
+    {
+     "page": "Atlas",
+     "kind": "network",
+     "url": "http://localhost:53699/viz/data_thirumurai.js",
+     "message": "net::ERR_CONTENT_LENGTH_MISMATCH"
+    },
+    {
+     "page": "Atlas",
+     "kind": "network",
+     "message": "Failed to load resource: net::ERR_CONTENT_LENGTH_MISMATCH",
+     "url": "http://localhost:53699/viz/data_thirumurai.js"
+    },
+    {
+     "page": "Atlas",
+     "kind": "network",
+     "url": "http://localhost:53699/viz/data_devotional.js",
+     "message": "net::ERR_CONTENT_LENGTH_MISMATCH"
+    },
+    {
+     "page": "Atlas",
+     "kind": "network",
+     "message": "Failed to load resource: net::ERR_CONTENT_LENGTH_MISMATCH",
+     "url": "http://localhost:53699/viz/data_devotional.js"
+    },
+    {
+     "page": "Atlas",
+     "kind": "network",
+     "url": "http://localhost:53699/viz/data_epics_minor.js",
+     "message": "net::ERR_CONTENT_LENGTH_MISMATCH"
+    },
+    {
+     "page": "Atlas",
+     "kind": "network",
+     "message": "Failed to load resource: net::ERR_CONTENT_LENGTH_MISMATCH",
+     "url": "http://localhost:53699/viz/data_epics_minor.js"
+    },
+    {
+     "page": "Atlas",
+     "kind": "console",
+     "message": "TypeError: Cannot read properties of undefined (reading 'book')\n    at groupOf (http://localhost:53699/viz/index.html:498:43)\n    at http://localhost:53699/viz/index.html:515:50\n    at Array.filter (<anonymous>)\n    at http://localhost:53699/viz/index.html:515:21\n    at init (http://localhost:53699/viz/index.html:530:3)\n    at HTMLScriptElement.step (http://localhost:53699/viz/index.html:399:13)"
+    },
+    {
+     "page": "Atlas",
+     "kind": "exception",
+     "message": "TypeError: Cannot set properties of null (setting 'innerHTML')\n    at fail (http://localhost:53699/viz/index.html:390:70)\n    at HTMLScriptElement.step (http://localhost:53699/viz/index.html:400:41)"
+    }
+   ]
+  }
+ ],
+ "server_error": "OSError 55: no buffer space available while sending local HTTP responses; Chrome reported truncated Content-Length."
+}
