@@ -2,7 +2,7 @@
 
 ## Resume
 
-Nachiyar Thirumozhi is complete. Begin Wave 18 with Prabandham chapters 30–34, the full Periyalvar Thirumozhi. Its 43 decades contain 461 pasurams, numbered 13–473. Freeze the new accepted index before dispatch. Periya Thirumozhi begins at chapter 35.
+Periyalvar Thirumozhi is complete. Begin Wave 19 with Prabandham chapters 35–45, the full Periya Thirumozhi. Its 108 decades contain 1,084 printed pasurams numbered 948–2,031. Freeze the newly accepted index before dispatch. The remaining Prabandham works begin at chapter 46.
 
 ## Book ledger
 
@@ -13,7 +13,7 @@ Nachiyar Thirumozhi is complete. Begin Wave 18 with Prabandham chapters 30–34,
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
-| Prabandham | 1,341 | 444 | 29 / 90 | 292 | 95.2% | wave17 |
+| Prabandham | 1,341 | 487 | 34 / 90 | 325 | 95.7% | wave18 |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
@@ -531,3 +531,50 @@ The sand house in Kalittokai 51 identifies the boy in a girl’s account to her 
 The graders agreed on the framing voice in all fourteen decades and on claim presence throughout. They chose different thinai for 627–636, one reading unreturned love (kaikkilai) and the other excessive love (perunthinai). Their agreement on thinai was κ 0.859, but each grader’s agreement with the markers was κ 0.286. Both left the cuckoo and conch decades without the specific landscapes assigned by the marker, and both heard mullai in the final witnesses’ account.
 
 Chrome opened the wedding dream on desktop and at 375px. Searches for 556, 561 and 566 all opened the same complete decade. The Tamil work heading led to ஆண்டாள் and back to its opening stanza. Seventy-seven browser checks passed. Prabandham has no marked verbal echo, so the echo check followed both of the published Kural quotations in Thirumurai 11 stanza 300. All 44 book labels remained visible on desktop, with zero overlaps in either language on desktop and mobile. The independent public-file check found zero twelve-word English matches to Hart’s Prabandham across 333 packet files and all twelve rebuilt Atlas data files. The graph has 16,108 links and 2,674 sound cross-group bridges.
+
+### wave18 · prabandham chapters 30–34
+
+43 units marked (11 uncertain), 33 links proposed.
+Grades (strictest): 33 sound, 0 weak, 0 forced, 0 wrong (100.0% sound).
+Calibration: g1 2/4, g2 2/4. Agreement: kappa undefined on grade, undefined on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: aaniraimeyththal, aappoochi, adaiyaalam, ambuli, ilachchinai, kaathukuththuthal, manjanam, mulaiyoottal, thaalaattu, thalarnadai, thirukkaappu, unthiparaththal. Text problems: 10 (see chapter source_issues).
+
+5 markers and 6 independent graders across 3 packets. Elapsed through publication checks 17 min 24 s.
+
+#### Ten readings
+
+- **prabandham:13-22** (chapter 30). Oil and powder turn Kannan's courtyard to mud. Among the people hurrying to see the newborn, a woman cleaning his tongue sees seven worlds when he opens his mouth, and the women call him a rare divinity. After the herders celebrate his twelfth day, one woman tells another how he kicks through his cradle and wears her out whenever she picks him up.
+- **prabandham:75-85** (chapter 30, uncertain). The adult holding Kannan asks him to climb down from her hip and clap on the cowherd chief's hip. As the calls go on, the hands she wants to see clap are the hands that drove the chariot for the five, drew the bow against the sea, tore Iraniyan's chest and churned the ocean. In the last member the desire with which the poet made these songs becomes the desire asked of those who repeat them.
+- **prabandham:118-127** (chapter 31). The envoy who failed to win ten towns and then stood at the front of Arjuna’s chariot comes up to play at giving someone a fright. A cowherd voice remembers how Nanda’s wife tied him for stealing ghee, wonders whether Yasoda took her little lion in or bore him herself, and recognizes in the same playmate the rescuer who flew to the elephant’s cry.
+- **prabandham:172-181** (chapter 31). A mother wants a staff that fits her son’s conch-bearing hand when he goes behind the cattle. Even the envoy who drove Arjuna’s chariot needs a stick to herd his calves. At Chitrakuta he once took an eye, she reminds her listener, so the crow had better hurry with the staff while it still has the other one.
+- **prabandham:223-233** (chapter 32). The cowherd mother tells the boy she has seen through his crawling and sobbing. The mouth that asks for milk has sucked the life from a deceitful woman, and the child whom others call her son now draws the village girls after him. By 232 he has spent much of the night with one of them and she admits she can scarcely scold him, though she can still refuse him the breast.
+- **prabandham:264-274** (chapter 32). When the king of the gods sends seven days of rain, herders, women and cattle cry to the discus-bearer for shelter. He lifts Govardhana into a royal parasol, with five fingers for its supports and his long arm for its shaft. Life goes on upon the hill itself, where a cow elephant stands over her calf to face a young lion and monkeys cradle their young to songs about Hanuman.
+- **prabandham:318-327** (chapter 32). Hanuman asks Vaidehi to hear the signs he brings, from the breaking of Janaka's bow and a jasmine garland tied one evening to the order that sent Rama into exile with Lakshmana. He recalls Guhan's friendship on the Ganges, Bharata bowing at Chitrakuta, the crow and the pursuit of the golden deer before he names the king of Ayodhya as his source and produces his ring. Sita says the sign agrees and joyfully raises it to her head.
+- **prabandham:371-380** (chapter 33). The poet asks his listeners to picture a household pressing a dying person to say where the valuables are hidden, when the mouth can no longer answer. Before that hour, they can make a temple of the breast, install Madhava and offer eagerness as its flower. As the scene moves on to the bier and the fire, even kinship changes meaning in member 9, where one can stand as kin to the red-eyed lord.
+- **prabandham:412-422** (chapter 33). Rama leaves his brother wooden sandals as a pledge and returns to rule. At Arangam his gaze toward Lanka for Vibhishana prompts the poet to imagine him answering even the lotus lady herself if she accuses a devotee. By member 10 the lord of night, day and seven worlds is ‘the one who rules me’, asleep in the shrine where the poet says those who can speak these verses will stay at his feet.
+- **prabandham:463-473** (chapter 34, uncertain). The singer of Vengadam offers himself and all he owns under the discus seal and asks what the lord now intends. As gold leaves its colour on a touchstone, so speaking the lord leaves a trace on his tongue, and when he has written the lord's exploits along the walls of his heart he asks where his guest could go. The sleeper leaves the cool sea for the sea of his mind, and the closing verse extends the cowherd's intimacy to those who can sing of him.
+
+Between the two blind graders, 43 song re-tags gave κ 0.966 for voice, 1.000 for thinai and 1.000 for claim presence. School-tag Jaccard was 0.977.
+
+The rebuilt Atlas contains 44 books and 23,474 marked units. Chrome loaded all 11 group shards in 0.52 s. Nilai’s first graph beat displayed 956 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for prabandham echo example.
+
+**Brief changes.** Periyalvar Thirumozhi used the song marking and grading briefs that governed the preceding Prabandham works.
+
+All 461 printed stanzas matched the local HTML and the text mirror. They occupy 2,380 physical verse lines. Of the 43 marking units, 24 have ten stanzas and 17 have eleven. In 23–43 the final stanza explicitly counts twenty plus one, and the edition numbers it 21. In 139–151 the signature calls the preceding chain twelve and the edition numbers the closing stanza 13. Both complete sequences are preserved.
+
+The one underscore within the printed Tamil occurs in 324. The first line addresses a woman, with a gap inside the description of her waist. The next three lines still identify the scene with the golden deer, the bow and Lakshmana leaving. The printed HTML and its text mirror carry the same gap. A blank follows the stanza numbers in 118 and 328, and the printer left a space before the final period in 14.
+
+The lullaby, the address to the moon and the invitation to walk belong to a run of songs about the child at successive ages. The clapping song asks Kannan to leave one hip for the cowherd chief’s hip. It leaves his first caregiver unnamed. In 80 the refrain has சப்பாணி and சப்பானி in the same stanza. At 95 the image of droplets has a difficult word division. The marker preserved that uncertainty even though the comparison with the Ganges is clear.
+
+The fourth chapter of the wave holds a different kind of household scene. People press a dying relative to say where the valuables are. Decade 371–380 asks its hearers to make a temple in the breast while they can still speak. In the final chapter the southern king’s seal gives way to the lord’s authority, and the singer offers himself and his possessions under the discus seal. The new இலச்சினை entry records an impressed mark of authority, distinct from the existing முத்திரை entry for a gesture used in worship and yoga.
+
+All 33 proposals received two sound grades, with 19/19 sound across groups and 14/14 within Prabandham. The three Thirumurai comparisons therefore matched the within-group rate. Exact agreement was 33/33. Grade and sound κ are undefined because each grader used a single grade for these proposals. Calibration was 2/4 each. Both judged the elephant comparison between Naga Kumara Kaviyam 57 and Tirumanthiram 2023 weak against its historical forced grade. Both also judged the trees in Purananuru 119 and Kural 216 weak against the historical sound grade. They recognized the relief afforded by Pari’s solitary tree and found insufficient evidence that the giver’s worth depends on how many other givers exist.
+
+Both graders accepted the pairing of the nursing song and Kural 70. Bystanders ask what the Kural’s father did to deserve such a son. In Periyalvar they ask it of the mother, and she tells the child what his gift has meant to her as she offers to nurse him. Both readers also accepted the lifted Govardhana hill beside the king’s parasol in Purananuru 35. The older poet describes the ruler’s duty to his suffering subjects. In Periyalvar the cattle cry out alongside their keepers and receive shelter too.
+
+The two graders differed on the speaker of one decade, the lullaby (44–53). Its signature calls the singer a cowherd woman. One grader chose “other”, while the second and the marker chose “mother”. The markers found a claim in all 43 decades, including the last stanza of 349–359, which identifies the hill’s lord with the nectar of the four Vedas. Both graders left that decade without a claim. Their agreement on claim presence is κ 1.000, and each has κ 0.000 against the markers.
+
+The new Tamil work heading led to பெரியாழ்வார் and back to his opening decade. Searches for pasurams 23, 33 and 43 all opened the full feet-to-hair description of the child. Chrome passed 78 checks. Prabandham had no marked verbal echo to open, so the echo check used the two published Kural quotations at Thirumurai 11 stanza 300. All 43 readings, 461 stanza texts and 33 strictest grades matched the published files. The Atlas has 16,141 links and 2,693 sound cross-group bridges. Desktop and mobile label checks found no overlaps in either language.

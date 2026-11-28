@@ -20,11 +20,11 @@
   "teaches_failed": 961,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 374,
-   "exact": 239,
-   "exact_pct": 63.9,
-   "kappa_sound": 0.656,
-   "disagreements": 65
+   "grade_pairs": 379,
+   "exact": 240,
+   "exact_pct": 63.3,
+   "kappa_sound": 0.658,
+   "disagreements": 66
   },
   "calibration": {
    "links": 376,
@@ -47,11 +47,11 @@
     "teaches_failed": 55,
     "agreement": {
      "links_graded_more_than_once": 5,
-     "grade_pairs": 5,
-     "exact": 4,
-     "exact_pct": 80.0,
+     "grade_pairs": 10,
+     "exact": 5,
+     "exact_pct": 50.0,
      "kappa_sound": 1.0,
-     "disagreements": 1
+     "disagreements": 2
     },
     "calibration": {
      "links": 184,
@@ -66,6 +66,7 @@
     },
     "grader_models": {
      "sonnet": 70,
+     "gpt-6.2-astra": 2,
      "opus": 5
     }
    },
@@ -226,11 +227,11 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 75,
-     "exact": 50,
-     "exact_pct": 66.7,
+     "grade_pairs": 80,
+     "exact": 51,
+     "exact_pct": 63.8,
      "kappa_sound": 0.934,
-     "disagreements": 8
+     "disagreements": 9
     },
     "calibration": {
      "links": 316,
@@ -1267,12 +1268,12 @@
    "b": "tirumanthiram:2023",
    "type": "same_image",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "57 'நாகம் மிக் கதங்கொண்டு' is a plain tale of a prince subduing a raging elephant; nothing in it makes the elephant a figure for the senses, and the word மதம் is not in it. Tirumanthiram 2023 'ஆக மதத்தன ஐந்து களிறு' is an allegory; joining them reads the allegory into the story.",
-   "text_issue": null,
+   "text_issue": "Kaviyam 57.1 prints ‘நாகமிக் கதங்கொண் டோடி’. The proposed lexical double meaning depends on reading ‘மதம்’ into that wording. | Naga Kumara Kaviyam 57.1 prints “நாகமிக் கதங்கொண் டோடி”. Tirumanthiram 2023 has the compact “ஆக மதத்தறி”, whose division affects the interpretation of the post.",
    "chapter": 4,
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
@@ -1281,6 +1282,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave18",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave18",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -1301,6 +1320,8 @@
     }
    ],
    "reasons": [
+    "The narrator’s ‘நாகத்தை யடக்கிக் கொண்டு’ gives the prince a success that throws the five elephants’ refusal, ‘அணை கின்றில’, into relief. Tirumular’s ‘மதத்தன ஐந்து களிறுள’ supports the interior comparison, but the printed epic line gives no secure shared word ‘மதம்’, and neither passage says that the senses breed pride.",
+    "The prince succeeds in “நாகத்தை யடக்கிக் கொண்டு”, whereas the inward “ஐந்து களிறு” resist the post until the driver too is exhausted. That comparison holds, but the epic’s printed line does not supply the alleged word மதம், and the yoga speaker does not say the senses produce pride.",
     "57 'நாகம் மிக் கதங்கொண்டு' is a plain tale of a prince subduing a raging elephant; nothing in it makes the elephant a figure for the senses, and the word மதம் is not in it. Tirumanthiram 2023 'ஆக மதத்தன ஐந்து களிறு' is an allegory; joining them reads the allegory into the story.",
     "57's elephant is maddened with anger (நாகம் மிக்க கதம் கொண்டு), not rut; the word மதம் on which the teaches sentence builds its double sense does not appear in the verse. The pairing with Tirumanthiram 2023's five rutting elephants of the senses (ஆக மதத்தன ஐந்து களிறு) rests only on the elephant."
    ],

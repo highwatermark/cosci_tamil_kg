@@ -20,10 +20,10 @@
   "teaches_failed": 924,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 432,
-   "exact": 294,
-   "exact_pct": 68.1,
-   "kappa_sound": 0.562,
+   "grade_pairs": 441,
+   "exact": 301,
+   "exact_pct": 68.3,
+   "kappa_sound": 0.559,
    "disagreements": 82
   },
   "calibration": {
@@ -117,10 +117,10 @@
     "teaches_failed": 82,
     "agreement": {
      "links_graded_more_than_once": 49,
-     "grade_pairs": 102,
-     "exact": 83,
-     "exact_pct": 81.4,
-     "kappa_sound": 0.796,
+     "grade_pairs": 111,
+     "exact": 90,
+     "exact_pct": 81.1,
+     "kappa_sound": 0.781,
      "disagreements": 11
     },
     "calibration": {
@@ -137,7 +137,7 @@
     "grader_models": {
      "opus": 388,
      "sonnet": 8,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 6
     }
    },
    "silappathikaram": {
@@ -224,10 +224,10 @@
     "teaches_failed": 91,
     "agreement": {
      "links_graded_more_than_once": 21,
-     "grade_pairs": 49,
-     "exact": 35,
-     "exact_pct": 71.4,
-     "kappa_sound": 0.375,
+     "grade_pairs": 58,
+     "exact": 42,
+     "exact_pct": 72.4,
+     "kappa_sound": 0.337,
      "disagreements": 9
     },
     "calibration": {
@@ -51095,7 +51095,7 @@
    "b": "siddhar:959",
    "type": "develops",
    "grade": "weak",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -51144,13 +51144,33 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave18",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave18",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The eight forms are shared (இரு சுடரோடு இயமானன் ஐம் பூதம், and எண்வகைமூர்த்தி ... நிலநீர்தீவளி அகல்வான்), and Pattinathar does read them as signs. But his scorn is aimed at the அறுதொழிலாளர் and the word-meaning scholars of Otriyur. The Manimekalai's Saiva only states his creed and shows no சொற்பொருள் வண்மை, so the other-side gain does not hold.",
     "The eight forms are shared (இரு சுடரோடு இயமானன் ஐம் பூதம் / எண்வகைமூர்த்தி, நிலநீர்தீவளி அகல்வான்). But Pattinathar scorns the அறுதொழிலாளர் and those whirling in சொற்பொருள் வண்மை who fail to read the signs, not Saiva debaters; the epic's Saiva disputant is not 'such disputants at work', so the other-side gain fails.",
     "Asked what his god is like, the Saiva debater enumerates இரு சுடரோடு இயமானன் ஐம் பூதம் and calls this being இறைவன். Pattinathar goes on to ask what the designation communicates: எண்வகைமூர்த்தி teaches உண்மையானென, even to people who go on circling in சொற்பொருள். The criticism belongs to Pattinathar's address, while the epic passage gives the debater his answer in full.",
-    "The Saiva answers a question about his god with ‘இரு சுடரோடு இயமானன் ஐம் பூதம்’, and Pattinathar does take an interpretive step with ‘எண்வகைமூர்த்தி ... உண்மையானென வுணர்த்தியவாறே’. His reproach concerns people absorbed in ‘சொற்பொருள்வண்மையிற் சுழலு’ம் activity. The epic gives no grounds to count its respondent among those who have missed the teaching or to infer a change in the creed's use by Saiva poets generally."
+    "The Saiva answers a question about his god with ‘இரு சுடரோடு இயமானன் ஐம் பூதம்’, and Pattinathar does take an interpretive step with ‘எண்வகைமூர்த்தி ... உண்மையானென வுணர்த்தியவாறே’. His reproach concerns people absorbed in ‘சொற்பொருள்வண்மையிற் சுழலு’ம் activity. The epic gives no grounds to count its respondent among those who have missed the teaching or to infer a change in the creed's use by Saiva poets generally.",
+    "The Saiva answers a question about his god by enumerating ‘இரு சுடரோடு இயமானன் ஐம் பூதம்’, while Pattinathar interprets ‘எண்வகைமூர்த்தி’ as teaching ‘உண்மையானென’. That interpretive step is present, but the epic closes with ‘என்று உரைத்தனன்’ and gives no sign that this respondent misunderstands his own account. Pattinathar directs his criticism at ‘சொற்பொருள்வண்மையிற் சுழலுமாந்தர்’, without identifying them with the debater.",
+    "The Saiva answers a question by enumerating “இரு சுடரோடு இயமானன் ஐம் பூதம்”, and Pattinathar takes a further interpretive step when “எண்வகைமூர்த்தி” teaches “இவ்வுலகினில் உண்மையானென”. The latter criticizes people who “சொற்பொருள்வண்மையிற் சுழலும்”, but nothing identifies the epic debater as one of those who failed to understand, and his answer receives no refutation in this span."
    ],
    "within_group": false,
    "gains_holds": false

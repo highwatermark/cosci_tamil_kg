@@ -14,13 +14,13 @@
   },
   "sound_pct": 46.9,
   "sound_or_weak_pct": 94.7,
-  "teaches_failed": 169,
+  "teaches_failed": 170,
   "agreement": {
    "links_graded_more_than_once": 148,
-   "grade_pairs": 821,
-   "exact": 606,
-   "exact_pct": 73.8,
-   "kappa_sound": 0.655,
+   "grade_pairs": 828,
+   "exact": 609,
+   "exact_pct": 73.6,
+   "kappa_sound": 0.648,
    "disagreements": 64
   },
   "calibration": {
@@ -76,13 +76,13 @@
     },
     "sound_pct": 45.8,
     "sound_or_weak_pct": 94.5,
-    "teaches_failed": 143,
+    "teaches_failed": 144,
     "agreement": {
      "links_graded_more_than_once": 122,
-     "grade_pairs": 746,
-     "exact": 557,
-     "exact_pct": 74.7,
-     "kappa_sound": 0.675,
+     "grade_pairs": 753,
+     "exact": 560,
+     "exact_pct": 74.4,
+     "kappa_sound": 0.668,
      "disagreements": 53
     },
     "calibration": {
@@ -99,7 +99,7 @@
     "grader_models": {
      "opus": 639,
      "sonnet": 25,
-     "gpt-6.2-astra": 14
+     "gpt-6.2-astra": 16
     }
    }
   },
@@ -137,13 +137,13 @@
     },
     "sound_pct": 50.0,
     "sound_or_weak_pct": 93.8,
-    "teaches_failed": 69,
+    "teaches_failed": 70,
     "agreement": {
      "links_graded_more_than_once": 68,
-     "grade_pairs": 452,
-     "exact": 339,
-     "exact_pct": 75.0,
-     "kappa_sound": 0.691,
+     "grade_pairs": 459,
+     "exact": 342,
+     "exact_pct": 74.5,
+     "kappa_sound": 0.679,
      "disagreements": 29
     },
     "calibration": {
@@ -8211,10 +8211,10 @@
    "b": "kural:216",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The two trees are placed differently: the Kural's fruit tree is in the town's heart (உள்ளூர்ப் பழுத்தற்றால்), and 119's is the lone tree on a shadeless road (நிழலில் நீளிடைத் தனிமரம்) for one who gave beyond the kings (வேந்தரை இறந்தும்). The added sense, that worth is measured by the absence of other givers, is a specific gain from the pair.",
    "text_issue": null,
    "chapter": 6,
@@ -8244,6 +8244,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave18",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave18",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -8256,6 +8274,8 @@
    "reasons": [
     "The two trees are placed differently: the Kural's fruit tree is in the town's heart (உள்ளூர்ப் பழுத்தற்றால்), and 119's is the lone tree on a shadeless road (நிழலில் நீளிடைத் தனிமரம்) for one who gave beyond the kings (வேந்தரை இறந்தும்). The added sense, that worth is measured by the absence of other givers, is a specific gain from the pair.",
     "216 puts the fruit tree in the heart of town (உள்ளூர்ப் பழுத்தற்றால்), reachable by all; 119 puts the giver as a lone tree on a long shadeless road (நிழலில் நீளிடைத் தனிமரம் போல), giving beyond drum-rich kings (பணைகெழு வேந்தரை இறந்தும்). Placement turns the figure from accessibility to scarcity. The poem itself does not name Pari; that is from the poet and context.",
+    "‘பயன்மரம் உள்ளூர்ப் பழுத்தற்றால்’ pictures the availability of a kindly person’s wealth, while ‘நிழலில் நீளிடைத் தனிமரம்’ pictures the relief Pari affords supplicants. ‘வேந்தரை இறந்தும்’ distinguishes his generosity even among kings. The lonely tree conveys the force of encountering this giver without establishing a rule that his worth varies with the number of other givers.",
+    "“பயன்மரம் உள்ளூர்ப் பழுத்தற்றால்” imagines benevolent wealth as accessible ripe fruit, while “நிழலில் நீளிடைத் தனிமரம்” conveys the relief one outstanding giver affords petitioners. “வேந்தரை இறந்தும்” distinguishes him even among kings, but this praise supplies no rule that a giver’s worth is measured by the number of other givers.",
     "Purananuru 119 compares the giver to நிழலில் நீளிடைத் தனிமரம்; Kural 216 to பயன்மரம் உள்ளூர்ப் பழுத்தற்றால். The tree-as-giver image is shared and the placement contrast (town centre, shadeless road) is real, but the poem does not extend the couplet; it is a same_image pair."
    ],
    "within_group": false

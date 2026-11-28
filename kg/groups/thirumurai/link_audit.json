@@ -16,8 +16,8 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1052,
-   "exact": 1028,
+   "grade_pairs": 1057,
+   "exact": 1033,
    "exact_pct": 97.7,
    "kappa_sound": 0.848,
    "disagreements": 21
@@ -41,10 +41,10 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 575,
-     "exact": 561,
+     "grade_pairs": 580,
+     "exact": 566,
      "exact_pct": 97.6,
-     "kappa_sound": 0.849,
+     "kappa_sound": 0.85,
      "disagreements": 14
     },
     "calibration": {
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 998
+     "gpt-6.2-astra": 1000
     }
    },
    "thiruvisaippa": {
@@ -239,9 +239,9 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 115,
-     "exact": 112,
-     "exact_pct": 97.4,
+     "grade_pairs": 120,
+     "exact": 117,
+     "exact_pct": 97.5,
      "kappa_sound": 0.787,
      "disagreements": 3
     },
@@ -5698,7 +5698,7 @@
    "b": "akananuru:82",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -5729,11 +5729,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave18",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave18",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "At Eengoi the bees' ‘யாழ்முரல’ draws the watching ‘மாமயில்கள்’ into dancing and approaching. The lover addressing ‘தோழி’ gives ‘வண்டுயாழ்’ a place in a hill ensemble with watching monkeys and a dancer-like peacock, then distinguishes the many who saw the man, ‘கண்டோர் பலர்’, from the suffering ‘ஓர்யான்’.",
-    "At Eengoi ‘யாழ்முரல’ leads into ‘கண்டிருந்த மாமயில்கள் ஆடி’, turning watchers into dancers. The woman speaking to ‘தோழி’ gives the bee-lute a peacock dancer and monkey audience, then contrasts the many who saw the man, ‘கண்டோர் பலர்’, with her own tearful ‘ஓர்யான்’."
+    "At Eengoi ‘யாழ்முரல’ leads into ‘கண்டிருந்த மாமயில்கள் ஆடி’, turning watchers into dancers. The woman speaking to ‘தோழி’ gives the bee-lute a peacock dancer and monkey audience, then contrasts the many who saw the man, ‘கண்டோர் பலர்’, with her own tearful ‘ஓர்யான்’.",
+    "At Eengoi the watching peacocks respond to ‘யாழ்முரல’ by dancing and coming closer, ‘ஆடி மருங்குவரும்’. In the woman’s account to her friend, ‘வண்டுயாழ் ஆக’ accompanies a peacock that looks like a dancer to the monkeys. That audience has a human counterpart in the many who saw the hill man, among whom she singles herself out with ‘ஓர்யான்’ and tearful eyes.",
+    "At Eengoi, “யாழ்முரல” leads into “கண்டிருந்த மாமயில்கள் ஆடி”, so the watching birds join the music by dancing. The woman tells her friend that where “வண்டுயாழ் ஆக” the monkeys watch a peacock like a dancer, then sets the many who saw the man against “ஓர்யான்”, the one left weeping at night."
    ],
    "within_group": false
   },
