@@ -12,13 +12,13 @@
   },
   "sound_pct": 51.6,
   "sound_or_weak_pct": 95.1,
-  "teaches_failed": 44,
+  "teaches_failed": 45,
   "agreement": {
    "links_graded_more_than_once": 28,
-   "grade_pairs": 74,
-   "exact": 45,
-   "exact_pct": 60.8,
-   "kappa_sound": 0.31,
+   "grade_pairs": 81,
+   "exact": 48,
+   "exact_pct": 59.3,
+   "kappa_sound": 0.282,
    "disagreements": 10
   },
   "calibration": {
@@ -38,13 +38,13 @@
     },
     "sound_pct": 51.6,
     "sound_or_weak_pct": 95.1,
-    "teaches_failed": 44,
+    "teaches_failed": 45,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 74,
-     "exact": 45,
-     "exact_pct": 60.8,
-     "kappa_sound": 0.31,
+     "grade_pairs": 81,
+     "exact": 48,
+     "exact_pct": 59.3,
+     "kappa_sound": 0.282,
      "disagreements": 10
     },
     "calibration": {
@@ -60,7 +60,7 @@
     },
     "grader_models": {
      "opus": 152,
-     "gpt-6.2-astra": 10,
+     "gpt-6.2-astra": 12,
      "sonnet": 5
     }
    }
@@ -228,13 +228,13 @@
     },
     "sound_pct": 50.0,
     "sound_or_weak_pct": 92.9,
-    "teaches_failed": 5,
+    "teaches_failed": 6,
     "agreement": {
      "links_graded_more_than_once": 2,
-     "grade_pairs": 4,
-     "exact": 2,
-     "exact_pct": 50.0,
-     "kappa_sound": 0.0,
+     "grade_pairs": 11,
+     "exact": 5,
+     "exact_pct": 45.5,
+     "kappa_sound": -0.138,
      "disagreements": 1
     },
     "calibration": {
@@ -3723,10 +3723,10 @@
    "b": "pattupattu:5:59-79",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The parallel is close. Mullaippattu's king lies awake (கண்படை பெறாஅது) thinking of the wounded elephants and of those who fell repaying their food (சோறுவாய்த்து ஒழிந்தோர் உள்ளியும்). Nedunalvadai's king, not taking to bed at midnight (நள்ளென் யாமத்தும் பள்ளி கொள்ளான்), goes out to see the wounds (விழுப்புண் காணிய புறம்போந்து). The pair shows one care in two forms, thought in one poem and action in the other.",
    "text_issue": null,
    "chapter": 9,
@@ -3737,6 +3737,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave12",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave12",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -3766,6 +3784,8 @@
     }
    ],
    "reasons": [
+    "In Mullaippattu “கண்படை பெறாஅ” introduces a king who thinks in bed of stricken animals and fallen men, “உள்ளியும் ... நெடிதுநினைந்து”. Nedunalvadai gives that wakefulness a public action as the king goes out “விழுப்புண் காணிய” and a leader shows him the men “முறைமுறை” at midnight. These two portraits support the observation about royal care within the idylls compared.",
+    "உள்ளியும் and நெடிதுநினைந்து keep the Mullaippattu king's attention on the injured animals and fallen men while he lies awake, though மண்டமர் நசையொடு also gives him an appetite for battle. விழுப்புண் காணிய புறம்போந்து takes the other king outside to see individual men's wounds. That movement from recollection to a visit is persuasive, but the poets do not make sleepless concern a fixed criterion of good kingship.",
     "The parallel is close. Mullaippattu's king lies awake (கண்படை பெறாஅது) thinking of the wounded elephants and of those who fell repaying their food (சோறுவாய்த்து ஒழிந்தோர் உள்ளியும்). Nedunalvadai's king, not taking to bed at midnight (நள்ளென் யாமத்தும் பள்ளி கொள்ளான்), goes out to see the wounds (விழுப்புண் காணிய புறம்போந்து). The pair shows one care in two forms, thought in one poem and action in the other.",
     "A specific shared motif of the two camp idylls: Mullaippattu's king lies sleepless thinking of the elephant whose trunk was cut, of men who died repaying their food (சோறுவாய்த்து ஒழிந்தோர் உள்ளியும்) and the wounded horses (செவிசாய்த்து உண்ணாது உயங்கும் மா சிந்தித்தும்), while Nedunalvadai's king goes out at midnight to see the wounds (விழுப்புண் காணிய புறம்போந்து ... நள்ளென் யாமத்தும் பள்ளி கொள்ளான்). Thought versus deed is accurate.",
     "Nedunalvadai 186-187 has the king sleepless at midnight walking (பள்ளி கொள்ளான் சிலரொடு திரிதரும்) to see wounds; Mullaippattu 67-76 has him sleepless (கண்படை பெறாது) thinking of wounded elephants and fallen men. The shared care is real, but one does not extend the other, so 'develops' is the wrong type."

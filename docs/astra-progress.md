@@ -2,7 +2,7 @@
 
 ## Resume
 
-Wave 11 completes Thirumurai 11 chapters 41–80. This book now has 1,266 of 1,419 units marked. Begin Wave 12 with chapters 81–92 (153 units), using a newly frozen index of the 22,533 accepted units. Thiruvisaippa and Thiruppallandu follow. The rebuilt Atlas contains 42 books, 15,595 links and 2,342 sound cross-group bridges.
+Thirumurai 11 is complete. Begin Wave 13 with the 29 registered chapters of Thiruvisaippa and Thiruppallandu (301 units), then Prabandham with Thiruvaimozhi first. Freeze the target index from the accepted Wave 12 graph.
 
 ## Book ledger
 
@@ -11,7 +11,7 @@ Wave 11 completes Thirumurai 11 chapters 41–80. This book now has 1,266 of 1,4
 | Book | Units | Marked | Chapters done / total | Proposals | Sound | Last wave |
 |---|---:|---:|---:|---:|---:|---|
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
-| Thirumurai 11 | 1,419 | 1,266 | 80 / 92 | 393 | 91.3% | wave11 |
+| Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 0 | 0 / 29 | 0 | — | — |
 | Prabandham | 1,341 | 0 | 0 / 90 | 0 | — | — |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
@@ -255,3 +255,44 @@ The packet generator now validates the rendered primary, editorial and blind re-
 The graders agreed exactly on 204 of 209 proposals. Both accepted the variant comparison between 919 and Siddhar 835. On 924 and Siddhar 825 they agreed that the comparison teaches something. One grader preferred `develops` because remembrance has a consequence in 924 which 825 does not specify. The proposed `qualifies` link therefore carries a strictest grade of weak. The 89 chapter source entries include nine cross-references to parallel witnesses and two additional specific notes on the wording and numbering differences.
 
 All 713 new verse rows, their 4,465 primary lines and every strictest proposal grade matched the published data. All 36 Chrome checks passed. The corrected Siddhar 825 reading also matched in both Atlas copies.
+
+### wave12 · thirumurai11 chapters 81–92
+
+153 units marked (64 uncertain), 88 links proposed.
+Grades (strictest): 79 sound, 9 weak, 0 forced, 0 wrong (89.8% sound).
+Calibration: g1 5/9, g2 3/9. Agreement: kappa 0.586 on grade, 0.586 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: kalambakam, sambiratham, ulaa. Text problems: 20 (see chapter source_issues).
+
+10 markers and 16 independent graders across 8 packets. Elapsed through publication checks 20 min 9 s.
+
+#### Ten readings
+
+- **thirumurai11:1267** (chapter 81, uncertain). At Pukali the Veda sounds and the field workers beat their drums. The speaker warns a visitor about a different uproar on his way here, where an elephant bellows at the water and a lion makes the bright rock ring. If he comes by that way, he will bring grave blame.
+- **thirumurai11:1284** (chapter 82, uncertain). The Vedas praise the lord of the long fields of Kāḻi with a promise of wealth, virtue, pleasure and release. A woman languishes like those who fail to worship him, then bows at the feet of the man she associates with river water sprinkled and the words ‘fear nothing’.
+- **thirumurai11:1301** (chapter 83, uncertain). At Sanbai the tide carries conches up to the open lotus petals and they spill white pearls. Thinking of a very different stretch of country, the speaker wonders whether their earringed girl will drink the brackish seepage from a hole hunters scraped out for drinking water.
+- **thirumurai11:1318** (chapter 84). Sambandan received the grace of the woman who shares the mountain-bowman’s body when he was still too young for the fragrant dressing of his hair. The swelling sea reaches the freshly fragrant punnai, and a conch rests beneath it in the fields of the people he guards.
+- **thirumurai11:1335** (chapter 85). Nampi pictures Jain ascetics going idly about with mats tucked under their arms and no thought of blame. He tells his own heart to go on remembering the bee-loud feet of the one he says drove those ascetics to ruin.
+- **thirumurai11:1351** (chapter 86). The chariot with green horses has disappeared from the bright sky. Darkness deepens, even the fowl are wakeful, and nobody understands the woman's plight. Gnanasambandar gives her no lotus garland either, and she asks how she can keep her conch bangles on.
+- **thirumurai11:1368** (chapter 88). Alone on earth, the speaker praises the two resounding anklets of Sambandar, lord of Kochchai, and grows faint thinking of his grace. Dusk has brought the whole night with it, and the speaker can no longer tell when it will be light.
+- **thirumurai11:1385** (chapter 89, uncertain). The speaker belongs in true service to the Tamil master of Kochai. From that declaration the verse turns to a furious bull, the men who can claim the young woman’s embrace, and the thunder of a great drum announcing the taking of the bull.
+- **thirumurai11:1402** (chapter 90). Who has received grace as we have, the singer asks. He counts as grace the chance he has been given to serve at the ringing anklets of the lotus-garlanded Tamil master of Kochai.
+- **thirumurai11:1419** (chapter 92, uncertain). Speaking as ‘we’, the poet has found only one means of surviving, to cherish the lotus feet of the king of the tongue. The singers want none of the other means and refuse the round in which people enter and perish between this world and the next. Even if they enter it, the closing proviso questions what purchase the senses still have on them.
+
+Between the two blind graders, 153 song re-tags gave κ 0.951 for voice, 0.975 for thinai and 0.946 for claim presence. School-tag Jaccard was 0.887.
+
+The rebuilt Atlas contains 42 books and 22,686 marked units. Chrome loaded all 10 group shards in 0.52 s. Nilai’s first graph beat displayed 911 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** Markers and graders used the song briefs clarified in Wave 11.
+
+The 286-line procession at 1358 counts as one stanza. Nampi follows Sambandar through Pukali and lets several women give different reasons for wanting his garland. This poem supplies the term `ulaa`. The changing metres and speakers beginning at 1359 supply `kalambakam`. At 1375 the rubric names `sambiratham`, the performer's boast about the marvels they can accomplish.
+
+The 20 source notes include missing text at 1394.7, 1408.23 and 1414.6. At 1414 the damaged phrase still mentions a stone. A parallel elsewhere in the book supports the allusion to Appar without supplying the missing words. The single Tamil numeral at 1358.170 remains in the primary witness.
+
+Before dispatch the eight packets passed checks on 194 primary endpoint occurrences and 153 blind re-tags. Each proposed link points to one of the 22,533 units in the frozen pre-wave index.
+
+Both graders accepted all three comparisons proposed for 1358. In Ainthinai Aimpathu 33 a watcher sees a girl give up her doll, ball and parrot and wonders whether she will leave with her lover. In Nampi's procession a woman teaches words to a doll as if it were a parrot, and another puts her ball at her waist. The confusion makes desire visible in a crowd. In 1358 the women also ask whether losing their bangles after bowing to the saint is just government. The parallel in Thirumurai 11 stanza 300 gives the complaint to an individual addressing Siva.
+
+The graders agreed exactly on 83 of 88 proposals. Calibration was lower. Of five controls historically graded sound, the first grader called three weak and the second called four weak. On the distinct question of what each pairing teaches, both said yes on 84 proposals. Each grader said no twice, on different proposals, giving κ −0.023 for that question.
+
+Thirumurai 11 closes at 1,419 stanzas in 92 chapters. Its three waves produced 481 links, of which 438 are sound (91.1%). In the closing wave, 52 of 60 cross-group links and 27 of 28 within-group links were sound. The published shards matched every new stanza, all 1,385 primary lines and all 88 strictest grades. The rebuilt graph has 15,683 links, including 2,394 sound bridges. All 35 Chrome checks passed, including the two Kural quotation links in stanza 300 and the mobile deep link to the procession in stanza 1358.

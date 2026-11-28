@@ -17,14 +17,14 @@
   },
   "sound_pct": 15.7,
   "sound_or_weak_pct": 82.9,
-  "teaches_failed": 960,
+  "teaches_failed": 961,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 293,
-   "exact": 202,
-   "exact_pct": 68.9,
-   "kappa_sound": 0.689,
-   "disagreements": 59
+   "grade_pairs": 314,
+   "exact": 215,
+   "exact_pct": 68.5,
+   "kappa_sound": 0.665,
+   "disagreements": 61
   },
   "calibration": {
    "links": 376,
@@ -78,14 +78,14 @@
     },
     "sound_pct": 34.6,
     "sound_or_weak_pct": 89.7,
-    "teaches_failed": 131,
+    "teaches_failed": 132,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 148,
-     "exact": 119,
-     "exact_pct": 80.4,
-     "kappa_sound": 0.68,
-     "disagreements": 21
+     "grade_pairs": 164,
+     "exact": 131,
+     "exact_pct": 79.9,
+     "kappa_sound": 0.654,
+     "disagreements": 22
     },
     "calibration": {
      "links": 132,
@@ -101,7 +101,7 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 6
+     "gpt-6.2-astra": 10
     }
    },
    "soolamani": {
@@ -152,11 +152,11 @@
     "teaches_failed": 117,
     "agreement": {
      "links_graded_more_than_once": 13,
-     "grade_pairs": 18,
-     "exact": 10,
-     "exact_pct": 55.6,
-     "kappa_sound": 0.64,
-     "disagreements": 5
+     "grade_pairs": 23,
+     "exact": 11,
+     "exact_pct": 47.8,
+     "kappa_sound": 0.646,
+     "disagreements": 6
     },
     "calibration": {
      "links": 232,
@@ -172,7 +172,7 @@
     "grader_models": {
      "sonnet": 152,
      "opus": 13,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 4
     }
    },
    "yasodhara_kaviyam": {
@@ -226,11 +226,11 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 43,
-     "exact": 34,
-     "exact_pct": 79.1,
-     "kappa_sound": 0.927,
-     "disagreements": 7
+     "grade_pairs": 48,
+     "exact": 35,
+     "exact_pct": 72.9,
+     "kappa_sound": 0.929,
+     "disagreements": 8
     },
     "calibration": {
      "links": 316,
@@ -249,14 +249,14 @@
     },
     "sound_pct": 32.0,
     "sound_or_weak_pct": 92.2,
-    "teaches_failed": 65,
+    "teaches_failed": 66,
     "agreement": {
      "links_graded_more_than_once": 22,
-     "grade_pairs": 42,
-     "exact": 30,
-     "exact_pct": 71.4,
-     "kappa_sound": 0.651,
-     "disagreements": 7
+     "grade_pairs": 47,
+     "exact": 31,
+     "exact_pct": 66.0,
+     "kappa_sound": 0.501,
+     "disagreements": 8
     },
     "calibration": {
      "links": 268,
@@ -306,10 +306,10 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 131,
-     "exact": 90,
-     "exact_pct": 68.7,
-     "kappa_sound": 0.663,
+     "grade_pairs": 142,
+     "exact": 101,
+     "exact_pct": 71.1,
+     "kappa_sound": 0.667,
      "disagreements": 19
     },
     "calibration": {
@@ -6455,10 +6455,10 @@
    "b": "manimekalai:30:34-58",
    "type": "tension",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The two texts conflict on a defensible reading. Manimekalai 30:40 (யானும் இன்றி என்னதும் இன்றி) denies an I in the chain, while Neelakesi argues that whatever carries the traces across moments is a soul, like the thread in a garland (பெருந்தாமத்து உண்ணூல்போல் ... உயிர்). The teaches is accurate that the Manimekalai also grants continuity (பின்போக்கு அல்லது பொன்றக் கெடாதாய், 38) and that the quarrel is over a thread.",
    "text_issue": null,
    "chapter": 10,
@@ -6469,6 +6469,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave12",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave12",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -6489,6 +6507,8 @@
     }
    ],
    "reasons": [
+    "Neelakesi challenges her interlocutor with உளதெனினும் and asks whether persistence would amount to ஓர் உயிர் like the நூல் in a garland. The teacher’s யானும் இன்றி என்னதும் இன்றி denies self and ownership within a sequence of conditions. This creates a dispute about construing continuity as a self, but the teacher never grants a persisting bearer of traces or confines the disagreement to its name.",
+    "Neelakesi's உளதெனினும் is a challenge to her opponent: granting something persists would amount to positing an உயிர் like the thread in a garland. The teacher in Manimekalai describes a sequence of conditions as யானும் இன்றி என்னதும் இன்றி. This supports a dispute over selfhood, but supplies no common admission of a persisting something or argument that this is their only difference.",
     "The two texts conflict on a defensible reading. Manimekalai 30:40 (யானும் இன்றி என்னதும் இன்றி) denies an I in the chain, while Neelakesi argues that whatever carries the traces across moments is a soul, like the thread in a garland (பெருந்தாமத்து உண்ணூல்போல் ... உயிர்). The teaches is accurate that the Manimekalai also grants continuity (பின்போக்கு அல்லது பொன்றக் கெடாதாய், 38) and that the quarrel is over a thread.",
     "Manimekalai 30:40-41 (யானும் இன்றி என்னதும் இன்றி போனதும் இன்றி வந்ததும் இன்றி) denies a self in the chain, while granting that it goes on and does not wholly perish (பின்போக்கு அல்லது பொன்றக் கெடாதாய், 38). Neelakesi 201 argues that whatever carries over is a soul, like the thread in a garland (பெருந்தாமத்து உண்ணூல்போல் ... உயிர்). They are incompatible, and the shared ground teaches names is in the Tamil."
    ],
@@ -9228,12 +9248,12 @@
    "b": "kural:331",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 5,
+   "graders": 7,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Kural 331 warns against நில்லாத வற்றை நிலையின என்றுணரும் புல்லறிவு, a moral error about wealth and life. Mokkalan's dilemma (நிலையுதல் ... நாசத்தவமெனில் ... நவநவமாம்) is an ontological argument about whether a thing can act if it lasts. The pairing rests on the shared idea of lasting, and the couplet assumes no metaphysical division.",
-   "text_issue": "Neelakesi 377.2, ‘காயத்தின் றன்மைய’ is difficult to construe. The closing address and reporting verb still identify the stanza as the objection. | Neelakesi 377.2. ‘காயத்தின் றன்மைய’ is difficult, but line 4 still presents the argument as an objection to the addressee. | The detail of Neelakesi 377 line 2 is unclear. | Neelakesi 377 line 2 காயத்தின் றன்மைய is unclear. | 377 flagged uncertain",
+   "text_issue": "Neelakesi 377.2, ‘காயத்தின் றன்மைய’ is difficult to construe. The closing address and reporting verb still identify the stanza as the objection. | Neelakesi 377.2. ‘காயத்தின் றன்மைய’ is difficult, but line 4 still presents the argument as an objection to the addressee. | 377 line 2, especially “காயத்தின் றன்மைய”, makes the first limb of the objection difficult to construe precisely. | 377 line 2, காயத்தின் றன்மைய, leaves the exact premise about action uncertain. The speaker's objection is identifiable through line 4. | The detail of Neelakesi 377 line 2 is unclear. | Neelakesi 377 line 2 காயத்தின் றன்மைய is unclear. | 377 flagged uncertain",
    "chapter": 18,
    "book": "neelakesi",
    "target_book": "kural",
@@ -9253,6 +9273,24 @@
     },
     {
      "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave12",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave12",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -9291,6 +9329,8 @@
    "reasons": [
     "‘நில்லாத வற்றை நிலையின என்றுணரும்’ condemns a mistaken judgment without requiring everything to belong exclusively to one of two classes. Mokkalan raises an objection about persistence and successive novelty, ‘நவநவமாம் ... தோசத்தவா நின் பொருள்’. His addressee's distinction between substance and modes, essential to the proposed qualification, has no statement in this stanza.",
     "The Kural censures a particular misjudgment, ‘நில்லாத வற்றை நிலையின என்றுணரும்’, without laying down an exhaustive division of things. Mokkalan presses the woman with the difficulty of action under permanence and of ‘நவநவமாம்’ under destruction. Her proposed distinction between substance and modes is missing from this speech, as is any exception to the Kural’s warning.",
+    "“நில்லாத வற்றை நிலையின என்றுணரும்” condemns a mistaken judgment about things that pass. It requires no exhaustive division of things into two classes. Mokkalan addresses the woman and presses an objection about action and successive novelty, “நவநவமாம்”, but her distinction between substance and modes receives no statement in this verse.",
+    "நில்லாத வற்றை நிலையின என்றுணரும் condemns a particular error of judgment and leaves open whether a thing can endure in one respect and change in another. Mokkalan's நவநவமாம் and நின் பொருள் press an objection against his interlocutor. Her proposed distinction between substance and modes receives no statement in this unit, so it cannot supply the claimed qualification.",
     "Kural 331 warns against நில்லாத வற்றை நிலையின என்றுணரும் புல்லறிவு, a moral error about wealth and life. Mokkalan's dilemma (நிலையுதல் ... நாசத்தவமெனில் ... நவநவமாம்) is an ontological argument about whether a thing can act if it lasts. The pairing rests on the shared idea of lasting, and the couplet assumes no metaphysical division.",
     "Kural 331 (நில்லாதவற்றை நிலையின என்றுணரும் புல்லறிவு) is a moral warning against trusting passing things. Neelakesi 377 is Mokkalan's technical dilemma about whether a lasting thing can act (நிலையுதல் ... கருமமும் காண்பரிது). The link joins them on the word நிலை and credits the couplet with a metaphysical assumption it does not make.",
     "377 is Mokkalan's objection that what stays cannot act (the reply is in the next verse); Kural 331 is the moral error of taking what passes for what lasts. Joining them by நிலை, and the Jain doctrine of substance and mode, is supplied from outside."
@@ -47936,12 +47976,12 @@
    "b": "tirumanthiram:219",
    "type": "tension",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": "parallel_domain",
    "teaches_holds": false,
    "reason": "365 says meditation burns the two deeds (தியானத்தின் இருவினை எரித்து); 219 says the fire, worshipped and risen, burns the deeds (அங்கி வினைசுடு). The epic's 'burn' is a figure for meditation, while 219 is a fire rite, so the clash is between a metaphor and a ritual, and the note's 'the Lord's fire' is not in 219. The Tirumanthiram line is obscure (வீழிசெய்து), and the 365 stanza has five lines.",
-   "text_issue": "365 has five lines; 219 line 4 obscure | Udayana 365 has five lines; 219 line 4 வீழிசெய்து is obscure.",
+   "text_issue": "Tirumanthiram 219, ‘வீழிசெய்து’ is obscure. The final attribution of burning to ‘அங்கி’ is clear enough for the comparison of images. | Tirumanthiram 219, ‘வீழிசெய்து’ is obscure, though the following words clearly ascribe the burning of deeds to fire. | 365 has five lines; 219 line 4 obscure | Udayana 365 has five lines; 219 line 4 வீழிசெய்து is obscure.",
    "chapter": 19,
    "book": "udayana_kumara_kaviyam",
    "target_book": "tirumanthiram",
@@ -47950,6 +47990,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave12",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave12",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -47970,6 +48028,8 @@
     }
    ],
    "reasons": [
+    "The narrator says Udayanan burned the two deeds ‘தியானத்தி னிருவினை யெரித்து’ and attained perfection. Tirumular pictures a burning wick and says ‘அங்கி வினைசுடு’. Neither excludes the other's account, and the printed words do not identify the fire as the Lord's possession or establish a doctrinal division over release.",
+    "The narrator says Udayanan ‘தியானத்தி னிருவினை யெரித்து’, while 219 uses a burning wick and ‘அங்கி வினைசுடு’ to describe the disappearance of karmic ills. Neither excludes the other's account, and 219 does not expressly identify the fire as the Lord's exclusive means of release. The common figure supports comparison without establishing a sectarian disagreement.",
     "365 says meditation burns the two deeds (தியானத்தின் இருவினை எரித்து); 219 says the fire, worshipped and risen, burns the deeds (அங்கி வினைசுடு). The epic's 'burn' is a figure for meditation, while 219 is a fire rite, so the clash is between a metaphor and a ritual, and the note's 'the Lord's fire' is not in 219. The Tirumanthiram line is obscure (வீழிசெய்து), and the 365 stanza has five lines.",
     "Udayana 365 burns இருவினை by தியானம், and Tirumanthiram 219 has deeds fall when அங்கி is worshipped and rises (அங்கி வினைசுடும்). 219 names a ritual fire, not the Lord's, so the teaches and gains that cast it as divine grace against self-effort misstate the Saiva side; the real contrast is ritual against meditation."
    ],

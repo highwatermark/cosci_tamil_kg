@@ -1,0 +1,559 @@
+{
+  "assetMode": "normal",
+  "public": "/Users/harilakshmanan/Cursor/cosci_knowledge_graph/public",
+  "chrome": "Chrome/158.0.8127.89",
+  "fallbackAssets": [],
+  "checks": [
+    {
+      "name": "Atlas initialized",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "All Atlas shards reached final progress count",
+      "passed": true,
+      "detail": {
+        "files": 10,
+        "parts": 10,
+        "missing": [],
+        "messages": [
+          "Loading the books…",
+          "Loading the books… 0 of 10 files",
+          "Loading the books… 1 of 10 files",
+          "Loading the books… 2 of 10 files",
+          "Loading the books… 3 of 10 files",
+          "Loading the books… 4 of 10 files",
+          "Loading the books… 5 of 10 files",
+          "Loading the books… 6 of 10 files",
+          "Loading the books… 7 of 10 files",
+          "Loading the books… 8 of 10 files",
+          "Loading the books… 9 of 10 files",
+          "Loading the books… 10 of 10 files"
+        ],
+        "readyMs": 520.0999984741211,
+        "books": 42,
+        "verses": 22686,
+        "d3": "7.9.0"
+      }
+    },
+    {
+      "name": "thirumurai11 registered book",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "thirumurai11 English and Tamil names and shape in book list",
+      "passed": true,
+      "detail": "Thirumurai 11 பதினோராம் திருமுறை t11 "
+    },
+    {
+      "name": "thirumurai11 marked count equals published verse rows",
+      "passed": true,
+      "detail": [
+        1419,
+        1419,
+        1419
+      ]
+    },
+    {
+      "name": "thirumurai11 total count provided",
+      "passed": true,
+      "detail": 1419
+    },
+    {
+      "name": "thirumurai11 grid click sets verse hash and opens Tamil",
+      "passed": true,
+      "detail": {
+        "hash": "#verse-t11:1358",
+        "head": "Thirumurai 11 1358"
+      }
+    },
+    {
+      "name": "thirumurai11 wave verse displays its field set",
+      "passed": true,
+      "detail": {
+        "fs": "song",
+        "expected": "Song frame",
+        "present": true,
+        "visibleEvidence": true
+      }
+    },
+    {
+      "name": "thirumurai11 reference search Thirumurai 11",
+      "passed": true,
+      "detail": [
+        "Thirumurai 11",
+        "1358",
+        "Thirumurai 11 1358"
+      ]
+    },
+    {
+      "name": "thirumurai11 bare name search Thirumurai 11",
+      "passed": true,
+      "detail": {
+        "head": "“Thirumurai 11”",
+        "bookMatch": true,
+        "note": "1,419 verses, 0 other matches: listed on the right."
+      }
+    },
+    {
+      "name": "thirumurai11 reference search பதினோராம் திருமுறை",
+      "passed": true,
+      "detail": [
+        "பதினோராம் திருமுறை",
+        "1358",
+        "Thirumurai 11 1358"
+      ]
+    },
+    {
+      "name": "thirumurai11 bare name search பதினோராம் திருமுறை",
+      "passed": true,
+      "detail": {
+        "head": "“பதினோராம் திருமுறை”",
+        "bookMatch": true,
+        "note": "1,419 verses, 0 other matches: listed on the right."
+      }
+    },
+    {
+      "name": "thirumurai11 distinctive Tamil word finds the wave verse",
+      "passed": true,
+      "detail": [
+        "புகழ்ச்சிறுத்தொண்",
+        "1 verses, 0 other matches: listed on the right."
+      ]
+    },
+    {
+      "name": "thirumurai11 Song frame heading",
+      "passed": true,
+      "detail": "t11:1358"
+    },
+    {
+      "name": "thirumurai11 frame and clickable voice",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "poet",
+        24
+      ]
+    },
+    {
+      "name": "thirumurai11 full-text pivot voice",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "poet"
+      ]
+    },
+    {
+      "name": "thirumurai11 frame and clickable deity",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "திருஞான சம்பந்தன்",
+        1
+      ]
+    },
+    {
+      "name": "thirumurai11 full-text pivot deity",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "திருஞான சம்பந்தன்"
+      ]
+    },
+    {
+      "name": "thirumurai11 frame and clickable place",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "புகலி",
+        12
+      ]
+    },
+    {
+      "name": "thirumurai11 full-text pivot place",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "புகலி"
+      ]
+    },
+    {
+      "name": "thirumurai11 frame and clickable school",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "general",
+        136
+      ]
+    },
+    {
+      "name": "thirumurai11 full-text pivot school",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "general"
+      ]
+    },
+    {
+      "name": "thirumurai11 echo opens its target",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "k:752"
+      ]
+    },
+    {
+      "name": "thirumurai11 echo opens its target",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "k:1101"
+      ]
+    },
+    {
+      "name": "thirumurai11 akam frame visible",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "Women ask the elephant to walk slowly. One tells her companions that he looked at her alone, while others still hope to obtain his garland. The claim to his gaze comes from a woman in the crowd, and the rider passes on without answering."
+      ]
+    },
+    {
+      "name": "thirumurai11 polemic visible",
+      "passed": true,
+      "detail": [
+        "t11:1358",
+        "The Jain disputants at Kudal, whose defeat and impalement Nambi celebrates"
+      ]
+    },
+    {
+      "name": "thirumurai11 Bridges matrix sound percentages and zero ungraded",
+      "passed": true,
+      "detail": {
+        "pairs": {
+          "devotional|thirumurai": [
+            246,
+            223
+          ],
+          "epics_great|thirumurai": [
+            31,
+            30
+          ],
+          "ettuthogai_puram|thirumurai": [
+            13,
+            12
+          ],
+          "thirumurai|thirumurai": [
+            209,
+            193
+          ],
+          "ethics|thirumurai": [
+            103,
+            95
+          ],
+          "ettuthogai_akam|thirumurai": [
+            91,
+            83
+          ],
+          "kilkanakku_akam|thirumurai": [
+            14,
+            12
+          ],
+          "pattupattu|thirumurai": [
+            11,
+            10
+          ],
+          "ettuthogai_devotional|thirumurai": [
+            15,
+            13
+          ],
+          "epics_minor|thirumurai": [
+            3,
+            2
+          ]
+        },
+        "errors": [],
+        "ungraded": 0,
+        "matrix": true,
+        "heads": [
+          "",
+          "Ettuthogai akam",
+          "Kilkanakku akam",
+          "Ettuthogai puram",
+          "Pattupattu",
+          "Paripadal",
+          "Ethics",
+          "Devotional, mystic",
+          "Thirumurai",
+          "Great epics",
+          "Minor epics"
+        ]
+      }
+    },
+    {
+      "name": "375px Bridges document width",
+      "passed": true,
+      "detail": {
+        "width": 375,
+        "doc": 360,
+        "body": 360,
+        "overflow": []
+      }
+    },
+    {
+      "name": "375px grid document width",
+      "passed": true,
+      "detail": {
+        "width": 375,
+        "doc": 360,
+        "body": 360,
+        "overflow": []
+      }
+    },
+    {
+      "name": "thirumurai11 fresh verse URL opens at 375px",
+      "passed": true,
+      "detail": {
+        "width": 375,
+        "doc": 360,
+        "body": 360,
+        "overflow": [],
+        "hash": "#verse-t11:1358",
+        "head": "Thirumurai 11 1358"
+      }
+    },
+    {
+      "name": "Nilai first graph beat labels do not collide",
+      "passed": true,
+      "detail": {
+        "visible": 50,
+        "collisions": [],
+        "groups": 10,
+        "dots": 911,
+        "renderedDots": 911,
+        "circles": 950,
+        "step": "8 / 105",
+        "scrollUnits": 14.21
+      }
+    },
+    {
+      "name": "Nilai first graph beat displays every representative dot",
+      "passed": true,
+      "detail": [
+        911,
+        911
+      ]
+    },
+    {
+      "name": "thirumurai11 Nilai constellation includes marked units",
+      "passed": true,
+      "detail": [
+        {
+          "t": "Thirumurai 11",
+          "tt": "பதினோராம் திருமுறை",
+          "g": 9,
+          "n": 1419,
+          "dots": 43,
+          "angle": -1.471375359985533,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "thirumurai11 Nilai book label is visible beside its cluster",
+      "passed": true,
+      "detail": [
+        {
+          "t": "Thirumurai 11",
+          "tt": "பதினோராம் திருமுறை",
+          "g": 9,
+          "n": 1419,
+          "dots": 43,
+          "angle": -1.471375359985533,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Browser console and resource requests",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "externalRequests": [
+    {
+      "page": "Atlas",
+      "url": "https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600&family=Noto+Serif+Tamil:wght@400;600&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js",
+      "kind": "Script",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX9ocCU-MkOA.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfKaMXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX4IcCU-MkOKQC.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfBaQXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX-IcCU-MkOKQC.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfKaMXaMEpEp4L_wx2.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600&family=Noto+Serif+Tamil:wght@400;600&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js",
+      "kind": "Script",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX9ocCU-MkOA.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfKaMXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX4IcCU-MkOKQC.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfBaQXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX-IcCU-MkOKQC.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4Y3qwzQ.woff2",
+      "kind": "Font"
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tDMQCjDDUXmAz.woff2",
+      "kind": "Font"
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4Y3qwzQ.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tDMQCjDDUXmAz.woff2",
+      "kind": "Font",
+      "status": 200
+    }
+  ],
+  "elapsedSeconds": 3.26
+}

@@ -14,12 +14,12 @@
   },
   "sound_pct": 45.5,
   "sound_or_weak_pct": 95.1,
-  "teaches_failed": 299,
+  "teaches_failed": 300,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1318,
-   "exact": 995,
-   "exact_pct": 75.5,
+   "grade_pairs": 1342,
+   "exact": 1006,
+   "exact_pct": 75.0,
    "kappa_sound": 0.672,
    "disagreements": 99
   },
@@ -9308,7 +9308,7 @@
    "b": "purananuru:92",
    "type": "same_image",
    "grade": "forced",
-   "graders": 8,
+   "graders": 10,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -9359,6 +9359,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave12",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave12",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave3/ethics",
      "grader": "g1",
      "model": "opus",
@@ -9400,6 +9418,8 @@
     "352 credits the new mode to an உரைசால் பாண்மகன் who set Anji's praise (lines 12-16); nothing names Avvai, and 92's image is a child's மழலை that does not fit the யாழ், not a celebrated tune. The only shared element is the patron அஞ்சி; the teaches rests on identifying the bard's song with Avvai's, which the verse does not make.",
     "352's measure is a famous bard's new mode for Anji's song (அஞ்சி நல்லிசை நிறுத்த ... உரைசால் பாண்மகன் ... புதுவது புனைந்த திறத்தினும்). Nothing ties it to Avvai or to 92's child-prattle image (புதல்வர்தம் மழலை). The two share only Anji's name, so no image is shared and teaches is unsupported.",
     "352 l.12-16 measures sweetness by a new mode composed by a famed பாண்மகன் for Anji's praise; it says nothing of Avvai or of babble. Purananuru 92's மழலை is Avvai's modest self-description. Only Anji's name links them, and teaches merges the bard's tune with Avvai's poems.",
+    "The bride addressing ‘காதல் அம்தோழீஇ’ measures sweetness against a bard's musical invention, ‘புதுவது புனைந்த திறத்தினும்’. Avvai tells Anji ‘புதல்வர்தம் மழலை; என்வாய்ச் சொல்லும் அன்ன’, comparing his gracious hearing to a father's delight in babble that fails to accord with the lute. Anji connects the settings, but neither poem identifies Avvai's offering with the music celebrated in 352 or establishes its later reception.",
+    "Anji and the value of praise connect the poems, but 352 invokes a bard's ‘புதுவது புனைந்த திறம்’ to measure sweetness, whereas the singer of 92 compares her words to ‘புதல்வர்தம் மழலை’ to explain the patron's ‘அருளல்’. The akam poem identifies neither that singer nor that performance, so the pair cannot establish that her song became the musical benchmark.",
     "352's பாண்மகன் composes a new mode for the பனுவல் that set Anji's fame (அஞ்சி நல்லிசை நிறுத்த நயம்வரு பனுவல்). Nothing makes that Avvai's song, still less 92's மழலை. Both name Anji, but no image is shared and the identification is supplied.",
     "Anji is a real shared name (Akam 352 நெடுந்தேர் அஞ்சி நல்லிசை நிறுத்த நயம்வரு பனுவல்; Pura 92 நெடுமான் அஞ்சி). But the tune praised in Akam 352 is a bard's new mode (பாண்மகன் ... புதுவது புனைந்த திறத்தினும்), not Avvai's self-styled babble (யாழொடும் கொள்ளா); the teaches conflates the two.",
     "There is no shared image: Purananuru 92 likens Avvai's words to a child's மழலை, while Akananuru 352 measures the friend's sweetness against a bard's new mode (பாண்மகன் ... புதுவது புனைந்த திறத்தினும்) for Anji's praise. The teaches conflates the bard's composition with Avvai's songs and leans on taking 352's நெடுந்தேர் அஞ்சி as Avvai's patron, which the verse does not state.",
@@ -29608,10 +29628,10 @@
    "b": "pattupattu:5:59-79",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The parallel is close. Mullaippattu's king lies awake (கண்படை பெறாஅது) thinking of the wounded elephants and of those who fell repaying their food (சோறுவாய்த்து ஒழிந்தோர் உள்ளியும்). Nedunalvadai's king, not taking to bed at midnight (நள்ளென் யாமத்தும் பள்ளி கொள்ளான்), goes out to see the wounds (விழுப்புண் காணிய புறம்போந்து). The pair shows one care in two forms, thought in one poem and action in the other.",
    "text_issue": null,
    "chapter": 9,
@@ -29622,6 +29642,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave12",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave12",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -29651,6 +29689,8 @@
     }
    ],
    "reasons": [
+    "In Mullaippattu “கண்படை பெறாஅ” introduces a king who thinks in bed of stricken animals and fallen men, “உள்ளியும் ... நெடிதுநினைந்து”. Nedunalvadai gives that wakefulness a public action as the king goes out “விழுப்புண் காணிய” and a leader shows him the men “முறைமுறை” at midnight. These two portraits support the observation about royal care within the idylls compared.",
+    "உள்ளியும் and நெடிதுநினைந்து keep the Mullaippattu king's attention on the injured animals and fallen men while he lies awake, though மண்டமர் நசையொடு also gives him an appetite for battle. விழுப்புண் காணிய புறம்போந்து takes the other king outside to see individual men's wounds. That movement from recollection to a visit is persuasive, but the poets do not make sleepless concern a fixed criterion of good kingship.",
     "The parallel is close. Mullaippattu's king lies awake (கண்படை பெறாஅது) thinking of the wounded elephants and of those who fell repaying their food (சோறுவாய்த்து ஒழிந்தோர் உள்ளியும்). Nedunalvadai's king, not taking to bed at midnight (நள்ளென் யாமத்தும் பள்ளி கொள்ளான்), goes out to see the wounds (விழுப்புண் காணிய புறம்போந்து). The pair shows one care in two forms, thought in one poem and action in the other.",
     "A specific shared motif of the two camp idylls: Mullaippattu's king lies sleepless thinking of the elephant whose trunk was cut, of men who died repaying their food (சோறுவாய்த்து ஒழிந்தோர் உள்ளியும்) and the wounded horses (செவிசாய்த்து உண்ணாது உயங்கும் மா சிந்தித்தும்), while Nedunalvadai's king goes out at midnight to see the wounds (விழுப்புண் காணிய புறம்போந்து ... நள்ளென் யாமத்தும் பள்ளி கொள்ளான்). Thought versus deed is accurate.",
     "Nedunalvadai 186-187 has the king sleepless at midnight walking (பள்ளி கொள்ளான் சிலரொடு திரிதரும்) to see wounds; Mullaippattu 67-76 has him sleepless (கண்படை பெறாது) thinking of wounded elephants and fallen men. The shared care is real, but one does not extend the other, so 'develops' is the wrong type."
