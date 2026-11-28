@@ -25,6 +25,7 @@ Modern commentaries are in copyright, so the repository does not carry them: Kal
 (M. Karunanidhi) on the Kural, and V. Mahadeva Mudaliar and Sundara Shanmuganar on the
 Naladiyar, Nalvazhi and Thirumurugaatruppadai. Parimelazhagar, Manakkudavar, Arumuga Navalar
 and Pope are public domain and stay.
+The clean filter empties private editorial gloss lists in committed Siddhar core records and preserves the Tamil verse, source locators and public-domain 1887 variant notes.
 
 - **Source files** (`pmuni0612`, `0518`, `0774`, `0777`, `0778` in `data/raw/utf8/`,
   `data/text/` and `data/raw/pdf/`) are listed in `.gitignore` and live only on this machine.

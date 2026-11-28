@@ -15,6 +15,9 @@ Stdlib only.
 import argparse, json, math, os, random, re, sys
 from collections import Counter, defaultdict
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import witness_rights as rights
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCI = os.path.join(ROOT, "kg", "science")
 RANK_W = {1: 1.0, 2: 0.8}
@@ -79,6 +82,17 @@ def score(v, f, cmap):
             total += s
             hits.append(k)
     return round(total / math.sqrt(len(f["keywords"])), 4), hits
+
+
+def packet_verse(v):
+    vid = v["id"]
+    return {
+        "id": vid, "unit_id": v.get("unit_id"), "poet": v.get("siddhar", "திருமூலர்"),
+        "work": v.get("work_title", v.get("book")),
+        "tamil": rights.public_tamil(vid, v["tamil"]),
+        "reading": rights.public_reading(vid, v.get("reading")),
+        "nuance": rights.public_nuance(vid, v.get("nuance")),
+    }
 
 
 def main():
@@ -147,6 +161,10 @@ def main():
         s, h = score(vby[v], fby[f], cmap)
         controls.append({"kind": "control_b_random_finding", "verse": v, "finding": f, "overlap_score": s, "matched_keywords": h})
 
+    # Validate the selected endpoints before replacing any outputs from an earlier run.
+    selected_verses = dict.fromkeys(it["verse"] for it in cands + controls)
+    packet_verses = {vid: packet_verse(vby[vid]) for vid in selected_verses}
+
     with open(os.path.join(SCI, "candidates.jsonl"), "w", encoding="utf-8") as o:
         for c in cands: o.write(json.dumps(c, ensure_ascii=False) + "\n")
     with open(os.path.join(SCI, "controls.jsonl"), "w", encoding="utf-8") as o:
@@ -181,13 +199,11 @@ def main():
         out = []
         for j, it in enumerate(items[p * a.packet_size:(p + 1) * a.packet_size]):
             iid = "P%02d-%02d" % (p + 1, j + 1)
-            v, f = vby[it["verse"]], fby[it["finding"]]
+            f = fby[it["finding"]]
             key[iid] = {k: it[k] for k in ("kind", "verse", "finding", "overlap_score")}
             out.append({
                 "item": iid,
-                "verse": {"id": v["id"], "unit_id": v.get("unit_id"), "poet": v.get("siddhar", "திருமூலர்"),
-                          "work": v.get("work_title", v.get("book")), "tamil": v.get("tamil"),
-                          "reading": v.get("reading"), "nuance": v.get("nuance")},
+                "verse": packet_verses[it["verse"]],
                 "finding": {"id": f["id"], "domain": f["domain"], "claim": f["claim"], "strength": f["strength"]},
             })
         json.dump({"packet": p + 1, "brief": "docs/science-grader-brief.md",

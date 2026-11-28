@@ -17,14 +17,14 @@
   },
   "sound_pct": 29.4,
   "sound_or_weak_pct": 89.8,
-  "teaches_failed": 921,
+  "teaches_failed": 923,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 371,
-   "exact": 260,
-   "exact_pct": 70.1,
-   "kappa_sound": 0.566,
-   "disagreements": 75
+   "grade_pairs": 391,
+   "exact": 270,
+   "exact_pct": 69.1,
+   "kappa_sound": 0.549,
+   "disagreements": 78
   },
   "calibration": {
    "links": 388,
@@ -44,14 +44,14 @@
     },
     "sound_pct": 16.8,
     "sound_or_weak_pct": 86.7,
-    "teaches_failed": 717,
+    "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 74,
-     "exact": 49,
-     "exact_pct": 66.2,
-     "kappa_sound": 0.281,
-     "disagreements": 25
+     "grade_pairs": 89,
+     "exact": 57,
+     "exact_pct": 64.0,
+     "kappa_sound": 0.238,
+     "disagreements": 27
     },
     "calibration": {
      "links": 244,
@@ -67,7 +67,8 @@
     },
     "grader_models": {
      "sonnet": 1128,
-     "opus": 74
+     "opus": 74,
+     "gpt-6.2-astra": 6
     }
    },
    "kundalakesi": {
@@ -113,14 +114,14 @@
     },
     "sound_pct": 53.8,
     "sound_or_weak_pct": 94.8,
-    "teaches_failed": 81,
+    "teaches_failed": 82,
     "agreement": {
      "links_graded_more_than_once": 49,
-     "grade_pairs": 97,
-     "exact": 81,
-     "exact_pct": 83.5,
-     "kappa_sound": 0.848,
-     "disagreements": 10
+     "grade_pairs": 102,
+     "exact": 83,
+     "exact_pct": 81.4,
+     "kappa_sound": 0.796,
+     "disagreements": 11
     },
     "calibration": {
      "links": 132,
@@ -136,7 +137,7 @@
     "grader_models": {
      "opus": 388,
      "sonnet": 8,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 4
     }
    },
    "silappathikaram": {
@@ -219,14 +220,14 @@
     },
     "sound_pct": 15.4,
     "sound_or_weak_pct": 78.5,
-    "teaches_failed": 90,
+    "teaches_failed": 91,
     "agreement": {
      "links_graded_more_than_once": 21,
-     "grade_pairs": 30,
-     "exact": 19,
-     "exact_pct": 63.3,
-     "kappa_sound": 0.4,
-     "disagreements": 8
+     "grade_pairs": 40,
+     "exact": 26,
+     "exact_pct": 65.0,
+     "kappa_sound": 0.329,
+     "disagreements": 9
     },
     "calibration": {
      "links": 308,
@@ -246,14 +247,14 @@
     },
     "sound_pct": 35.9,
     "sound_or_weak_pct": 92.0,
-    "teaches_failed": 423,
+    "teaches_failed": 424,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 160,
-     "exact": 120,
-     "exact_pct": 75.0,
-     "kappa_sound": 0.694,
-     "disagreements": 32
+     "grade_pairs": 170,
+     "exact": 123,
+     "exact_pct": 72.4,
+     "kappa_sound": 0.667,
+     "disagreements": 34
     },
     "calibration": {
      "links": 388,
@@ -15588,12 +15589,12 @@
    "b": "civaka_cintamani:945",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "1217 names Civakan by the earlier act (செல்கதி மந்திரம் செவியிற் செப்பிய) and 945 shows him whispering the mantras into the dog's ear (செவிச் செப்புகின்றான்), so the later gift answers the earlier compassion. That the dog became the god is not in either verse but is what 1217's வாழ நாட்டவே implies.",
-   "text_issue": "945 line 4 குதற்செய்கை unclear | 945 line 4 குதற்செய்கை is unclear",
+   "text_issue": "945.4 ‘குதற்செய்கை’ is obscure and ‘அதன்’ refers back beyond the stanza. In 1217.3 the giver is called ‘வல்லவன்’. | 945.4 ‘குதற்செய்கை’ is obscure. The act of whispering survives clearly, but identifying the recipient and its subsequent birth requires intervening narrative. | 945 line 4 குதற்செய்கை unclear | 945 line 4 குதற்செய்கை is unclear",
    "chapter": 53,
    "book": "civaka_cintamani",
    "target_book": "civaka_cintamani",
@@ -15602,6 +15603,24 @@
    "marker_model": "opus",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -15622,6 +15641,8 @@
     }
    ],
    "reasons": [
+    "‘மந்திர மைந்து’ and ‘அதன்செவிச் செப்பு கின்றான்’ give a precise verbal antecedent for the prince identified by ‘மந்திரஞ் செவியிற் செப்பிய’ when he is offered three mantras. That supports a return gift, but the two stanzas leave the creature's identity and its intervening rebirth as a god unstated. The claimed fruit of compassion depends on those identifications.",
+    "The ear-whisper ‘அதன்செவிச் செப்புகின்றான்’ recurs in ‘செவியிற் செப்பிய’ as the narrator identifies the prince now offered three mantras, making the reversal of giving persuasive. The first recipient is only ‘அதன்’ here, and the later giver is ‘வல்லவன்’. The printed stanzas do not themselves narrate the dog's rebirth as that god.",
     "1217 names Civakan by the earlier act (செல்கதி மந்திரம் செவியிற் செப்பிய) and 945 shows him whispering the mantras into the dog's ear (செவிச் செப்புகின்றான்), so the later gift answers the earlier compassion. That the dog became the god is not in either verse but is what 1217's வாழ நாட்டவே implies.",
     "1217 names Civakan by the earlier act itself (செல்கதி மந்திரஞ் செவியிற் செப்பிய), which is 945's whispering of the five mantras into the dying dog's ear (மந்திரம் ஐந்தும் ... செவிச் செப்புகின்றான்). The god's gift of three mantras repays it, so this is a deed and its fruit, signalled in the words. Teaches is accurate."
    ],
@@ -26804,12 +26825,12 @@
    "b": "civaka_cintamani:294",
    "type": "same_image",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": "develops",
    "teaches_holds": false,
    "reason": "294 shows Kattiyankaran weeping and joining hands (கைதொழுதான் கண்ணீர்) over the king; 2144 has his letter protest false blame (பொய்ப்பழி). The pair is a real contrast but not a shared image, and 'Govindan sees through the letter at once' is not in either verse.",
-   "text_issue": "294 sense flagged uncertain (who pours ghee/wails)",
+   "text_issue": "294.2–4 distinguishes the initial singular mourner from the final plural «அலறுவார்». The intervening pyre actions are harder to assign. | 294.3–4, the move to plural “அலறுவார்” makes attribution of the later pyre lament uncertain. The man's initial tears are clear in line 2. | 294 sense flagged uncertain (who pours ghee/wails)",
    "chapter": 92,
    "book": "civaka_cintamani",
    "target_book": "civaka_cintamani",
@@ -26818,6 +26839,24 @@
    "marker_model": "opus",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -26838,6 +26877,8 @@
     }
    ],
    "reasons": [
+    "The narrator’s «கரிமாலை நெஞ்சினான்» gives the reader reason to distrust the man even as he joins his hands and weeps. The letter develops that public show into an explicit defence, «பொய்ப்பழி … என்மேற்», rather than repeating the image of tears. «விதையத்தார் வேந்தன் காண்க» names the intended reader but gives no response from him, much less immediate disbelief.",
+    "The narrator's “கரிமாலை நெஞ்சினான்” casts suspicion on the hands joined and tears shed over the king. In the letter the writer calls the charge “பொய்ப்பழி” and imagines splitting his heart to convince someone. These are comparable displays of feeling, but the letter supplies neither the same physical image nor Govindan's response on reading it.",
     "294 shows Kattiyankaran weeping and joining hands (கைதொழுதான் கண்ணீர்) over the king; 2144 has his letter protest false blame (பொய்ப்பழி). The pair is a real contrast but not a shared image, and 'Govindan sees through the letter at once' is not in either verse.",
     "The two verses share no image. What joins them is the usurper's hypocrisy: the false tears at the pyre (கரிமாலை நெஞ்சினான் ... கைதொழுதான் கண்ணீர் கலுழ்ந்து) and the letter's protest of false blame (பொய்ப்பழி பரந்தது என்மேல்). That is a real link, and it is better typed as develops: a lie the narration has already exposed. The claim that Govindan sees through it 'at once' goes beyond 2144."
    ],
@@ -39208,12 +39249,12 @@
    "b": "tirumanthiram:219",
    "type": "tension",
    "grade": "forced",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "3081 'எரி முழக்கம் அன்ன சுக்கிலத் தியானம் என்னும் கணை' uses fire only as a simile for an arrow of meditation; Tirumanthiram 219 'அங்கி வினை சுடுமாமே' is a claim about a worshipped fire. The shared word is fire, and 'disagree on where the fire is' makes a simile into a doctrine.",
-   "text_issue": "both verses flagged uncertain | tirumanthiram:219 வீழிசெய்து is obscure.",
+   "text_issue": "Civaka 3081.2–4 leaves the precise identity of the obstructing kings implicit. Tirumanthiram 219's வீழிசெய்து is obscure and supplies no secure detail about feeding the fire. | Civaka Cintamani 3081.2–4 does not explicitly identify each foe as a karma. Tirumanthiram 219’s வீழிசெய்து is obscure and cannot establish an offering of ghee. | both verses flagged uncertain | tirumanthiram:219 வீழிசெய்து is obscure.",
    "chapter": 131,
    "book": "civaka_cintamani",
    "target_book": "tirumanthiram",
@@ -39222,6 +39263,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "parallel_domain",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "parallel_domain",
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -39242,6 +39301,8 @@
     }
    ],
    "reasons": [
+    "The narrator names the projectile சுக்கிலத் தியான மென்னுங் கணை, and எரி முழக்க மன்ன likens it to the roar of fire as the foes fall. அங்கி வினைசுடும் expressly gives fire the burning of deeds, but the verse mentions a wick and supplies no ghee. One can compare the overcoming of obstacles in battle imagery and fire worship without making either text assert an exclusive location for fire.",
+    "The epic narrator names an arrow சுக்கிலத் தியானம் and likens it to எரி முழக்கம் as the foes fall. அங்கி வினைசுடும் attributes the burning of deeds to fire, without specifying ghee or disputing the efficacy of meditation. Defeat and burning can illustrate the removal of obstacles without committing either speaker to an exclusive location for fire.",
     "3081 'எரி முழக்கம் அன்ன சுக்கிலத் தியானம் என்னும் கணை' uses fire only as a simile for an arrow of meditation; Tirumanthiram 219 'அங்கி வினை சுடுமாமே' is a claim about a worshipped fire. The shared word is fire, and 'disagree on where the fire is' makes a simile into a doctrine.",
     "In 3081 the fire is only a simile for the arrow of white meditation (இணர் எரி முழக்கம் அன்ன சுக்கிலத் தியானம் என்னுங் கணை); Tirumanthiram 219 has the kindled fire burn deeds (அங்கி வினைசுடும்). Both have deeds destroyed, and a difference in means of burning is not an incompatible claim about release; the 'Jain fire' of the gains clause is a figure of speech."
    ],
@@ -50933,10 +50994,10 @@
    "b": "siddhar:959",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The eight forms are shared (இரு சுடரோடு இயமானன் ஐம் பூதம், and எண்வகைமூர்த்தி ... நிலநீர்தீவளி அகல்வான்), and Pattinathar does read them as signs. But his scorn is aimed at the அறுதொழிலாளர் and the word-meaning scholars of Otriyur. The Manimekalai's Saiva only states his creed and shows no சொற்பொருள் வண்மை, so the other-side gain does not hold.",
    "text_issue": null,
    "chapter": 28,
@@ -50964,11 +51025,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The eight forms are shared (இரு சுடரோடு இயமானன் ஐம் பூதம், and எண்வகைமூர்த்தி ... நிலநீர்தீவளி அகல்வான்), and Pattinathar does read them as signs. But his scorn is aimed at the அறுதொழிலாளர் and the word-meaning scholars of Otriyur. The Manimekalai's Saiva only states his creed and shows no சொற்பொருள் வண்மை, so the other-side gain does not hold.",
-    "The eight forms are shared (இரு சுடரோடு இயமானன் ஐம் பூதம் / எண்வகைமூர்த்தி, நிலநீர்தீவளி அகல்வான்). But Pattinathar scorns the அறுதொழிலாளர் and those whirling in சொற்பொருள் வண்மை who fail to read the signs, not Saiva debaters; the epic's Saiva disputant is not 'such disputants at work', so the other-side gain fails."
+    "The eight forms are shared (இரு சுடரோடு இயமானன் ஐம் பூதம் / எண்வகைமூர்த்தி, நிலநீர்தீவளி அகல்வான்). But Pattinathar scorns the அறுதொழிலாளர் and those whirling in சொற்பொருள் வண்மை who fail to read the signs, not Saiva debaters; the epic's Saiva disputant is not 'such disputants at work', so the other-side gain fails.",
+    "Asked what his god is like, the Saiva debater enumerates இரு சுடரோடு இயமானன் ஐம் பூதம் and calls this being இறைவன். Pattinathar goes on to ask what the designation communicates: எண்வகைமூர்த்தி teaches உண்மையானென, even to people who go on circling in சொற்பொருள். The criticism belongs to Pattinathar's address, while the epic passage gives the debater his answer in full.",
+    "The Saiva answers a question about his god with ‘இரு சுடரோடு இயமானன் ஐம் பூதம்’, and Pattinathar does take an interpretive step with ‘எண்வகைமூர்த்தி ... உண்மையானென வுணர்த்தியவாறே’. His reproach concerns people absorbed in ‘சொற்பொருள்வண்மையிற் சுழலு’ம் activity. The epic gives no grounds to count its respondent among those who have missed the teaching or to infer a change in the creed's use by Saiva poets generally."
    ],
    "within_group": false,
    "gains_holds": false

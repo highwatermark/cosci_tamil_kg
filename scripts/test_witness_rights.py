@@ -35,6 +35,26 @@ class WitnessRightsTest(unittest.TestCase):
         self.assertFalse(packets.public_link_field(field, "naladiyar:319", "tiruvasagam:1"))
         self.assertTrue(packets.public_link_field("Both speakers address the hills.", "naladiyar:319", "tiruvasagam:1"))
 
+    def test_reviewed_anonymous_editorial_fields(self):
+        corpus = packets.Corpus()
+        for verse in ("siddhar:244", "siddhar:297", "siddhar:1170", "siddhar:1710", "siddhar:1741", "siddhar:1815"):
+            value = corpus.nodes[verse]["nuance"]
+            self.assertTrue(rights.reviewed_private_passage(value), verse)
+            self.assertFalse(any(line.startswith("Marker's nuance:") for line in corpus.block(verse)), verse)
+        self.assertTrue(any(line.startswith("Marker's nuance:") for line in corpus.block("siddhar:866")))
+
+    def test_editorial_lines_in_old_verses(self):
+        corpus = packets.Corpus()
+        for verse, length in (("siddhar:851", 34), ("siddhar:1469", 4)):
+            with self.subTest(verse=verse):
+                legacy = corpus.nodes[verse]["tamil"]
+                repaired = rights.public_tamil(verse, legacy)
+                self.assertTrue(repaired == legacy[:length])
+                self.assertTrue(rights.public_tamil(verse, repaired) == repaired)
+                self.assertTrue("Tamil: " + " / ".join(repaired) in corpus.block(verse))
+                with self.assertRaises(ValueError):
+                    rights.public_tamil(verse, repaired + ["unverified text"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -80,10 +80,11 @@ Two other attribution notes, not flagged in the field:
 ## Translations and commentaries aligned
 
 The corpus has no translations of any Siddhar work. Three kinds of editorial apparatus are aligned:
-- **`glosses`, on 68 units:**
-  - Sivavakkiyam word glosses, 31 units. They are printed as bracketed lines or as gloss lines after a verse; "481. ஏகன்" is attached to verse 481 by its own number.
+- **`glosses` holds 70 entries on 69 units.**
+  - Sivavakkiyam has 33 gloss entries on 32 units. The note at pmuni0269.txt line 2551 explicitly names verse 481. At lines 2184 and 2650, the notes introduce words in the following quatrains, verses 419 and 506. Most other standalone notes refer back to the preceding verse.
+  - All 525 Sivavakkiyam units have four primary lines. Verse 505 occupies pmuni0269.txt lines 2644–2647. Line 2648 combines its editorial gloss with its closing number. The HTML mirror places the gloss and the number in adjoining table cells at pmuni0269.html line 2692. The next note at HTML line 2694 belongs to verse 506.
   - pmuni0212 end-note glosses on Agappei (19 units) and Idaikkadar (18 units), matched by verse number.
-- **`variant_notes`, on 22 units:** A. Ramaswamy's variant readings ("… என்றும் பாடம்") and two word notes, from the 1887 edition (pmuni0270), in the Thirumurai-11 works.
+- **`variant_notes` holds 35 entries on 23 units.** These are A. Ramaswamy’s variant readings and word notes in the 1887 pmuni0270 edition of the Thirumurai-11 works. Thirukkazhumala mummanikkovai 10 (seq 851) has 34 primary lines at pmuni0270.txt lines 933–966. A footnote marker in line 945 refers to the variant at line 968. The HTML mirror separates this note from the poem with a blank line and places the verse number in the next table cell (pmuni0270.html lines 1014–1017).
 - **Second sources, on 449 units, each with a match score:**
   - Ekkalak kanni: 197
   - pmuni0276_01 against pmuni0083 (Arutpulambal 1 and 2): 120
@@ -91,11 +92,11 @@ The corpus has no translations of any Siddhar work. Three kinds of editorial app
   - pmuni0270 against pmuni0083 (verses on shrines): 21
 - **`parallels`, on 18 units:** eight Azhuganni stanzas (33–39) repeat kannis of Pattinathar's Arutpulambal 2 (1–4, 8, 43–45 and 0276_01-81), recast with the "ஆத்தாடி" refrain. Sivavakkiyam 124 shares a couplet with Pulambal 177. Because the poets differ, these are cross-linked, not merged.
 
-Dedupe method: letter-trigram Jaccard. A match is the best candidate by the same poet in a different file, scoring at least 0.25 (0.20 within the same work, which the sandhi-joined 1887 text and the Ekkalak kanni recension need). A Thirumurai-11 work only cross-links. Different poets need a score of at least 0.3 and are only linked. Ranking candidates by rare trigrams caused false merges through shared refrains, so it was dropped.
+Dedupe method: letter-trigram Jaccard. A match is the best candidate by the same poet in a different file, scoring at least 0.25 (0.20 within the same work, which the sandhi-joined 1887 text and the Ekkalak kanni recension need). A Thirumurai-11 work only cross-links. Different poets need a score of at least 0.3 and are only linked. Ranking candidates by rare trigrams caused false merges through shared refrains, so it was dropped. Equal trigram counts use later base-unit order as a stable tie breaker. The identical Pulambal 47 and 127 thus retain the existing assignment of the pmuni0155 verse 47 witness to base verse 127. Text similarity alone cannot distinguish these two base readings.
 
 ### Five spot checks (read)
-1. `sivavakkiyam:358`: the gloss "திவாகரம் - சூரிய ஒளி" fits line 1, "திவாகரத்தின் கழியிலே". Correct.
-2. `agappei:69`: the end note "மரக்கா - மரச்சோலை; வேழம் - …" fits "சுற்றி மரக்காவில் / வேழம் உண்டகனி". Correct.
+1. The headword in the note at pmuni0269.txt line 1878 occurs in inflected form in the first line of `sivavakkiyam:358`.
+2. The numbered end note at pmuni0212.txt line 507 identifies words in `agappei:69`.
 3. `thiruppadal-thirattu:3.3` (Kalathi, "வாளால் மகவரிந்து ஊட்டவல்லேன் அல்லேன்"): pmuni0083:671 and pmuni0270:1861 at 0.59 are the same verse, the second with its words run together. Correct.
 4. `valaik-kummi:84` ("திருப்பணி களைமுடித் தோரும்"): pmuni0212 verse 84 and pmuni0701 verse 83 are the same kummi, numbered one apart. Correct.
 5. `thiruvidaimaruthur-mummanikkovai:13` ("மேவிய புன்மயிர்த் தொகையோ"): `thirumurai_11` is 908, and pmuni0127_02 line 1645 has "908 மேவிய புன்மயிர்த் தொகையோ". Correct. All 100 Anthathi verses map to 926–1025 in order.
@@ -124,7 +125,7 @@ Sidecar rights map:
 }
 ```
 
-All 68 `glosses` come from those two modern sources, so later stages should quote at most a few words of them.
+All 70 gloss entries are modern editorial apparatus held for private reference.
 
 ## Text problems (all printed by the script)
 

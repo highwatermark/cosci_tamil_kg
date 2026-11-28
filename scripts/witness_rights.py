@@ -5,6 +5,7 @@ Public readings can replace a legacy reading that depended on a restricted witne
 The source records and the historians' original grading decisions stay available locally.
 """
 from functools import lru_cache
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -65,6 +66,8 @@ def public_passage(value, book=None):
     """Whether editorial text can be printed. Catalogue references and primary lines are separate."""
     if not value:
         return True
+    if reviewed_private_passage(value):
+        return False
     normalized = unicodedata.normalize("NFKC", value)
     if COMMENTATOR.search(normalized) or HART.search(normalized):
         return False
@@ -82,6 +85,30 @@ def public_note(value, book=None):
 @lru_cache(None)
 def public_annotations():
     return json.loads((ROOT / "kg/themes/public_annotations.json").read_text(encoding="utf-8"))
+
+
+@lru_cache(None)
+def private_field_digests():
+    """Verbatim field values traced to private witnesses in the provenance review."""
+    return frozenset(digest for entry in public_annotations().values()
+                     for digest in entry.get("withhold_sha256", {}).values())
+
+
+def reviewed_private_passage(value):
+    return hashlib.sha256(value.encode("utf-8")).hexdigest() in private_field_digests()
+
+
+def public_tamil(verse_id, lines):
+    """Apply verified source repairs to the preserved historical graph at publication or packet assembly."""
+    correction = public_annotations().get(verse_id, {}).get("primary_correction")
+    if not correction:
+        return lines
+    apparatus = correction["apparatus_lines"]
+    result = [line for i, line in enumerate(lines, 1)
+              if str(i) not in apparatus or hashlib.sha256(line.encode()).hexdigest() != apparatus[str(i)]]
+    if hashlib.sha256("\n".join(result).encode()).hexdigest() != correction["tamil_sha256"]:
+        raise ValueError(f"{verse_id} differs from its verified primary correction")
+    return result
 
 
 def public_reading(verse_id, reading):

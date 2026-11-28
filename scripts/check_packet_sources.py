@@ -58,6 +58,11 @@ QUOTED = re.compile(r'“([^”\n]+)”|‘([^’\n]+)’|"([^"\n]+)"|(?<!\w)\'(
 # Independently adjudicated field and exact originating text. Only this overlap source is exempt.
 REVIEWED = {("tiruvasagam:219", "5a7ee0f203ff2c42fb2e1f4ffbbb5df226cda0975db796d2cefc80dcc9f4763a",
              "tiruvasagam.hart"): "common English formula shared with a different verse"}
+# This note discusses the word note at pmuni0270:1056. The edition and its apparatus
+# are identified in docs/ingest/siddhar.md as A. Ramaswamy's public-domain 1887 text.
+REVIEWED_PUBLIC_EDITORIAL = {
+    ("siddhar:866", "0ff8298a366fa66f499c289ba6958ffc480377c2e38292f8eaaa214802cd7148")
+}
 ID = re.compile(r"[a-z][a-z0-9_]*:[a-zA-Z0-9_:.~-]+")
 PRIMARY_LINE = re.compile(r"^\s*\d+\s")
 counts = Counter()
@@ -138,9 +143,12 @@ class WitnessIndex:
                 self.add(paragraph, "bharathi.tn_ramachandran")
         before = len(self.sources)
         for path in CORE.glob("*.jsonl"):
+            public_fields = ("tamil", "pope", "navalar", "manakkudavar.text", "parimelazhagar.text",
+                             "duraisamy_pillai.tamil", "colophon_raw", "santham")
+            if path.stem == "siddhar":
+                public_fields += ("variant_notes",)
             for rec in records(path):
-                for key in ("tamil", "pope", "navalar", "manakkudavar.text",
-                            "parimelazhagar.text", "duraisamy_pillai.tamil", "colophon_raw", "santham"):
+                for key in public_fields:
                     value = lookup(rec, key)
                     for s in rights.strings(value):
                         self.remove(s)
@@ -199,6 +207,7 @@ class WitnessIndex:
         books = {i.partition(":")[0] for i in ids}
         if not isinstance(value, str) or not value:
             return
+        require(not rights.reviewed_private_passage(value), "reviewed private field", where)
         # An entire neutral status message may mention "commentary"; an attributed
         # interpretation appended to such a message must pass the ordinary checks.
         neutral_label = re.sub(r"^(?:(?:Hart|Shanmuganar|Mudaliar|Kalaignar|Ramabharathi)"
@@ -211,8 +220,12 @@ class WitnessIndex:
                 "named-witness", where)
         if not neutral and "naladiyar" in books:
             require(not GENERIC.search(value), "unnamed-Naladiyar-attribution", where)
-        if not neutral and "siddhar" in books:
-            require(not GENERIC.search(value), "unnamed-Siddhar-editorial-attribution", where)
+        if not neutral and "siddhar" in books and GENERIC.search(value):
+            fingerprint = hashlib.sha256(value.encode()).hexdigest()
+            reviewed = any((vid, fingerprint) in REVIEWED_PUBLIC_EDITORIAL for vid in ids)
+            require(reviewed, "unnamed-Siddhar-editorial-attribution", where)
+            if reviewed:
+                counts["reviewed public-domain editor annotations"] += 1
         if not neutral:
             require(not MODERN_ATTRIBUTION.search(value), "unnamed modern interpretation", where)
         for source in self.hits(value):

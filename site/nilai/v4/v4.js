@@ -348,7 +348,7 @@ function renderGraph(T,W,H,bt){
   var bo=(T<C[0].start||T>=G.close[0])?1:.8;
   bookEls.forEach(function(t,i){ var b=D.books[i], a=dIn[0]+b.g*groupGap; t.setAttribute('font-size',(fs*.8).toFixed(2));
     t.style.opacity=(bo*seg(T,a+span/8,a+span/3)).toFixed(3); });
-  hideOverlaps(labEls,bookEls);
+  hideOverlaps(labEls,bookEls,ppu);
   // routes: all thirteen in the G2 flash and the close; one chapter's in its title beat
   var flash=seg(T,G.flash[0],G.flash[1])*(T<C[0].start?1:0), close=seg(T,G.close_route[0],G.close_route[1])*(T>=G.close[0]?1:0);
   CHG.forEach(function(o,k){
@@ -448,16 +448,37 @@ function renderFuture(T,W,H){
   else vis(sceneEl,0);
 }
 var ovKey='';
-function hideOverlaps(els,more){
-  var k=L.W+'x'+L.H+':'+els[0].getAttribute('font-size')+':'+gsvg.getAttribute('viewBox'); if(k===ovKey) return; ovKey=k;
+function hideOverlaps(groups,books,ppu){
+  var k=L.W+'x'+L.H+':'+groups[0].getAttribute('font-size')+':'+gsvg.getAttribute('viewBox'); if(k===ovKey) return; ovKey=k;
   var boxes=[], s=stage.getBoundingClientRect();
-  els=els.concat(more||[]);
-  els.forEach(function(t){ t.style.display=''; });
-  els.forEach(function(t){
-    var r=t.getBoundingClientRect(), hit=false;
-    if(r.left<s.left+4||r.right>s.right-4||r.top<s.top+4||r.bottom>s.bottom-4) hit=true;
-    boxes.forEach(function(b){ if(!(r.right<b.left-6||r.left>b.right+6||r.bottom<b.top-2||r.top>b.bottom+2)) hit=true; });
-    if(hit) t.style.display='none'; else boxes.push(r);
+  var labels=groups.concat(books);
+  books.forEach(function(t){ t.removeAttribute('transform'); });
+  labels.forEach(function(t){ t.style.display=''; });
+  var natural=labels.map(function(t){ return t.getBoundingClientRect(); });
+  labels.forEach(function(t,i){
+    var r=natural[i], step=Math.ceil(r.height)+3;
+    var offsets=[[0,0]];
+    if(i>=groups.length){
+      // Keep a book near its cluster, trying the rows above and below its original anchor.
+      var inward=Math.max(s.left+4-r.left,Math.min(0,s.right-4-r.right));
+      if(Math.abs(inward)<=24){
+        [0,-step,step,-2*step,2*step].forEach(function(dy){
+          [inward,inward-14,inward+14].forEach(function(dx){ offsets.push([dx,dy]); });
+        });
+      }
+    }
+    var placed=offsets.some(function(d){
+      var b={left:r.left+d[0],right:r.right+d[0],top:r.top+d[1],bottom:r.bottom+d[1]};
+      if(b.left<s.left+4||b.right>s.right-4||b.top<s.top+4||b.bottom>s.bottom-4) return false;
+      var crowded=boxes.some(function(a){
+        return b.right>=a.left-6 && b.left<=a.right+6 && b.bottom>=a.top-2 && b.top<=a.bottom+2;
+      });
+      if(crowded) return false;
+      boxes.push(b);
+      if(d[0]||d[1]) t.setAttribute('transform','translate('+d[0]/ppu+' '+d[1]/ppu+')');
+      return true;
+    });
+    if(!placed) t.style.display='none';
   });
 }
 var byId={}; D.beats.forEach(function(b,i){byId[b.id]=b; b._i=i;});

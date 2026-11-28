@@ -22,10 +22,10 @@
   "teaches_failed": 141,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 206,
-   "exact": 145,
-   "exact_pct": 70.4,
-   "kappa_sound": 0.623,
+   "grade_pairs": 237,
+   "exact": 162,
+   "exact_pct": 68.4,
+   "kappa_sound": 0.645,
    "disagreements": 22
   },
   "calibration": {
@@ -47,10 +47,10 @@
     "teaches_failed": 10,
     "agreement": {
      "links_graded_more_than_once": 8,
-     "grade_pairs": 16,
-     "exact": 10,
-     "exact_pct": 62.5,
-     "kappa_sound": 0.342,
+     "grade_pairs": 23,
+     "exact": 15,
+     "exact_pct": 65.2,
+     "kappa_sound": 0.352,
      "disagreements": 3
     },
     "calibration": {
@@ -66,6 +66,7 @@
     },
     "grader_models": {
      "opus": 64,
+     "gpt-6.2-astra": 2,
      "sonnet": 1
     }
    },
@@ -114,9 +115,9 @@
     "teaches_failed": 26,
     "agreement": {
      "links_graded_more_than_once": 7,
-     "grade_pairs": 12,
-     "exact": 8,
-     "exact_pct": 66.7,
+     "grade_pairs": 21,
+     "exact": 13,
+     "exact_pct": 61.9,
      "kappa_sound": 1.0,
      "disagreements": 1
     },
@@ -133,6 +134,7 @@
     },
     "grader_models": {
      "opus": 56,
+     "gpt-6.2-astra": 2,
      "sonnet": 1
     }
    },
@@ -183,10 +185,10 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 16,
-     "grade_pairs": 91,
-     "exact": 64,
-     "exact_pct": 70.3,
-     "kappa_sound": 0.665,
+     "grade_pairs": 106,
+     "exact": 71,
+     "exact_pct": 67.0,
+     "kappa_sound": 0.694,
      "disagreements": 6
     },
     "calibration": {
@@ -202,7 +204,7 @@
     },
     "grader_models": {
      "opus": 64,
-     "gpt-6.2-astra": 2,
+     "gpt-6.2-astra": 4,
      "sonnet": 2
     }
    },
@@ -288,10 +290,10 @@
     "teaches_failed": 41,
     "agreement": {
      "links_graded_more_than_once": 18,
-     "grade_pairs": 68,
-     "exact": 43,
-     "exact_pct": 63.2,
-     "kappa_sound": 0.577,
+     "grade_pairs": 83,
+     "exact": 50,
+     "exact_pct": 60.2,
+     "kappa_sound": 0.588,
      "disagreements": 6
     },
     "calibration": {
@@ -315,10 +317,10 @@
     "teaches_failed": 69,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 93,
-     "exact": 67,
-     "exact_pct": 72.0,
-     "kappa_sound": 0.558,
+     "grade_pairs": 109,
+     "exact": 77,
+     "exact_pct": 70.6,
+     "kappa_sound": 0.584,
      "disagreements": 13
     },
     "calibration": {
@@ -807,12 +809,12 @@
    "b": "akananuru:38",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Akananuru 38 ends with the friend's regret 'அவ்வெள் அருவிசூடிய உயர்வரைக் கூஉம் கணஃது எம்ஊர்' எனத் ... அறிவுறல் மறந்திசின், and Aimpathu 12 is that telling: காவல் இயற்கை ஒழிந்தேம், தூஅருவி ... பாக்கம் இதுஎம் இடம். Same end of guarding, same waterfall-marked village, so the pair shows the pointing out of the home as the friend's move at harvest.",
-   "text_issue": null,
+   "text_issue": "Akananuru 38.15, ‘ஐ.தேங்கு’ appears damaged. The directions and the speaker's professed omission follow in lines 16–18. | Akananuru 38.15 has the broken-looking ‘ஐ.தேங்கு’. The village directions and the report of forgetting them follow in lines 16–18.",
    "chapter": 2,
    "book": "ainthinai_aimpathu",
    "target_book": "akananuru",
@@ -821,6 +823,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -850,6 +870,8 @@
     }
    ],
    "reasons": [
+    "After imagining the man looking at ‘கொய்துஒழி புனமும்’, the Akananuru speaker quotes the waterfall directions she says she forgot to give, ‘எம்ஊர் ... அறிவுறல் மறந்திசின்’. The quatrain performs that speech directly to ‘வெற்ப’, moving from ‘காவல் இயற்கை ஒழிந்தேம்’ to the pointed ‘பாக்கம் இதுஎம் இடம்’. The move toward the village holds even if the longer speech is meant to be overheard.",
+    "The harvested ‘கொய்துஒழி புனமும்’ leads to the imagined visitor’s distress and ‘எம்ஊர் ... அறிவுறல் மறந்திசின்’, a regret that itself gives directions if he overhears. The quatrain addresses the hill man outright, moving from ‘காவல் இயற்கை ஒழிந்தேம்’ to the waterfall and ‘பாக்கம் இதுஎம் இடம்’. Both make locating the village matter when field meetings end.",
     "Akananuru 38 ends with the friend's regret 'அவ்வெள் அருவிசூடிய உயர்வரைக் கூஉம் கணஃது எம்ஊர்' எனத் ... அறிவுறல் மறந்திசின், and Aimpathu 12 is that telling: காவல் இயற்கை ஒழிந்தேம், தூஅருவி ... பாக்கம் இதுஎம் இடம். Same end of guarding, same waterfall-marked village, so the pair shows the pointing out of the home as the friend's move at harvest.",
     "Akananuru 38's friend forgot to say அவ்வெள் அருவிசூடிய உயர்வரைக் கூஉம் கணஃது எம்ஊர்; Aimpathu 12 says it: காவல் இயற்கை ஒழிந்தேம் ... தூஅருவி ... பாக்கம் இது எம் இடம். Pointing out the village by its waterfall when the guarding ends is shown as one move in both, which is specific.",
     "Both have the friend point the hill-man to the waterfall village (அருவிசூடிய உயர்வரை எம்ஊர் / தூஅருவி ... பாக்கம் இது எம் இடம்); AA 12 is not a fulfilment of AN 38 but another poem using the same convention, so 'develops' misfits."
@@ -5293,7 +5315,7 @@
    "b": "kuruntokai:320",
    "type": "tension",
    "grade": "forced",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": "same_image",
    "teaches_holds": false,
@@ -5307,6 +5329,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -5345,6 +5385,8 @@
     }
    ],
    "reasons": [
+    "One woman recalls guarding «இறவுணங்கல்» when the lover «நலனுண்ட», while the other describes «இறவின் வாடல்» on his shore and denies even «ஒருநாள் நக்கதோர் பழி». Their accounts concern different relationships, so both can be true. The drying catch does serve two distinct utterances, an accusation against a lover and a defence against gossip.",
+    "The woman guarding “இறவுணங்கல்” remembers a lover who lied and “நலனுண்ட”. The woman describing fish and prawns spread over the dunes denies even “ஒருநாள் நக்கதோர் பழி” despite the town's gossip. The drying catch gives the two women a common coastal setting, but their statements concern different encounters and can both be true.",
     "Kuruntokai 320 says நக்கதோர் பழியு மிலமே of a different heroine, and its drying fish and prawns (மீன் உணங்கல், இறவின் வாடல்) are only the epithet of the துறைவன், not a place where she sat; Kainnilai 54's இறவுணங்கல் is where she guarded the catch. Two speakers in two situations are not incompatible claims, and the drying ground is not 'the scene of an innocence' in 320.",
     "In Kuruntokai 320 the drying catch (கொண்மீன் உணங்கல் ... இறவின் வாடலொடு) only describes the துறைவன்'s shore; it is not the place of any meeting, and the denial (நக்கதோர் பழியு மிலமே) is about the town's gossip. Kainnilai 54's heroine guarding prawns (இறவுணங்கல் யாம்கடிந்து) was deceived (பொய்த்து ... நலனுண்ட). Two different heroines in different situations are not incompatible claims about one thing; the link is a shared shore detail dressed up as a tension.",
     "These are different heroines in different poems. Kuruntokai 320 (நக்கதோர் பழியும் இலமே) and Kainnilai 54 (பொய்த்தெம்மை ... நலனுண்ட சேர்ப்பனை) make no incompatible claim about the same case. What they share is the prawn-drying shore (இறவுணங்கல்; இறவின் வாடல்), which the teaches sentence uses well as a same_image link.",
@@ -6721,7 +6763,7 @@
    "b": "kural:1263",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 7,
+   "graders": 9,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -6749,6 +6791,24 @@
      "grader": "g2",
      "model": "opus",
      "role": "proposal",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
      "grade": "forced",
      "better_type": null,
      "teaches_holds": false
@@ -6802,6 +6862,8 @@
    "reasons": [
     "Kural 1263's man went 'உரன்நசைஇ உள்ளம் துணையாக', and she lives 'வரல்நசைஇ'. Nothing in the couplet makes his aim a grievance or a rival; that reading of துணை comes from outside the verse. 'உரன்' (strength, resolve) is also not Kar Narpathu 7's 'ஈதலும் ... தெறுதலும', so 'the same aim' is stretched.",
     "Both name a heroic aim for his going (Kural 'உரன் நசைஇ', Kar 7 'ஈதலும் ... தெறுதலும் தற்செய்வான்'), but that is the shared situation. In Kar 7 the guarantee of return is the rain ('தரூஉம் ... மழை'), not the aim, and Kural 1263's woman says she lives on longing ('வரல் நசைஇ இன்னும் உளேன்'); the 'rival' and 'grievance' come from reading துணை through commentary, not from the line.",
+    "The Kural balances his ‘உரன்நசைஇ’ against her ‘வரல்நசைஇ இன்னும் உளேன்’, which supports unequal longings more directly than an accusation. The companion gives ‘ஈதலும் … தெறுதலும்’ as his purposes in leaving, but the subject of ‘தரூஉம்’ is ‘மழை’. Her seasonal reassurance neither makes conquest a guarantee nor limits the woman's account of why she lives.",
+    "In the friend's address ‘ஈதலு ... தெறுதலும்’ explains the departure, while ‘தரூஉம் ... மழை’ gives the rain the power to bring him back. The woman's ‘வரல்நசைஇ இன்னும் உளேன்’ explains what sustains her, and neither speaker makes the man's motive a condition on the other's claim.",
     "In Kar Narpathu 7 the rain brings him back (தரூஉம் ... மழை). His aim (நச்சியார்க்கு ஈதலும் நண்ணார்த் தெறுதலும்) is only why he went, not offered as a guarantee. Kural 1263 says only that she lives on longing (வரல் நசைஇ இன்னும் உளேன்); reading உள்ளம் துணையாக as a grievance against a rival comes from commentary. Both sides of the contrast are stretched.",
     "Both name the man's heroic motive (Kural உரன்நசைஇ; Kar Narpathu நச்சியார்க்கு ஈதலும் நண்ணார்த் தெறுதலும்). But the Kural verse states her living on longing (வரல்நசைஇ இன்னும் உளேன்), not a grievance, and in Kar Narpathu the guarantee is the rain (தரூஉம் ... மழை), not the motive.",
     "Kar Narpathu 7 does not offer his aim of giving and crushing (ஈதலும் ... தெறுதலும்) as the guarantee of return; it is the rain (மழை ... தரூஉம்) that will bring him. The 'grievance' in Kural 1263 comes from the commentator's reading of துணை, so the teaches' contrast overstates both verses, and qualifies does not describe the relation.",

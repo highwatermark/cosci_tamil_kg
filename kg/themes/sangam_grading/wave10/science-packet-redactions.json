@@ -1,0 +1,130 @@
+{
+  "original_commit": "4d72e4cf34132b13cad3fcdaf244724076ea0c80",
+  "field_hash_scope": "SHA-256 of original UTF-8 field value",
+  "totals": {
+    "packets_scanned": 10,
+    "packets_changed": 5,
+    "items_verified": 400,
+    "fields_redacted": 5,
+    "distinct_verses_redacted": 4,
+    "primary_tamil_lines_verified": 2332,
+    "readings_preserved": 400,
+    "findings_preserved": 400,
+    "keys_verified": 1,
+    "grader_return_files_verified": 20
+  },
+  "packets": [
+    {
+      "packet": "kg/science/grading/packet_01.json",
+      "items": 40,
+      "redacted_fields": 1,
+      "original_sha256": "f44e0477e654e74186b5b3bb018f5405ec25225319ac6ac8a7f270bcaa229952",
+      "archive_sha256": "003b7fabf4ab5abcf8404788e43d4769ccf873742d071b4b157799e0e777ef90"
+    },
+    {
+      "packet": "kg/science/grading/packet_02.json",
+      "items": 40,
+      "redacted_fields": 1,
+      "original_sha256": "e826c7329913cbe13521bf4ffedb9dcdbaca9376ca9240d28c98c30f7401822e",
+      "archive_sha256": "defdcc2376d2dbcb090e66abca4f048ca0ca5c3d27bb57b2c8ba872c90847186"
+    },
+    {
+      "packet": "kg/science/grading/packet_03.json",
+      "items": 40,
+      "redacted_fields": 0,
+      "original_sha256": "efbd04f9a06a17c75e28d10dbc475bc2b74e394f5b444a2c864b780cccae17de",
+      "archive_sha256": "efbd04f9a06a17c75e28d10dbc475bc2b74e394f5b444a2c864b780cccae17de"
+    },
+    {
+      "packet": "kg/science/grading/packet_04.json",
+      "items": 40,
+      "redacted_fields": 0,
+      "original_sha256": "a87e3b051a7e480a500be2860274cb45f15eb05d1efab46aded2f653a27b6ac0",
+      "archive_sha256": "a87e3b051a7e480a500be2860274cb45f15eb05d1efab46aded2f653a27b6ac0"
+    },
+    {
+      "packet": "kg/science/grading/packet_05.json",
+      "items": 40,
+      "redacted_fields": 1,
+      "original_sha256": "1d3083f12ccef0b5d4b1051f9511ebf39f00d53b6af0b198f0a92dfa61d95441",
+      "archive_sha256": "a4323af49a08e4476cd7d7f7679677e92bc1f0e156c32ddc9370ffdde88e4d6b"
+    },
+    {
+      "packet": "kg/science/grading/packet_06.json",
+      "items": 40,
+      "redacted_fields": 0,
+      "original_sha256": "161bbbc73913144df2655e9e712fe1d7db6f48d1abc36e0c60c1740e834c097d",
+      "archive_sha256": "161bbbc73913144df2655e9e712fe1d7db6f48d1abc36e0c60c1740e834c097d"
+    },
+    {
+      "packet": "kg/science/grading/packet_07.json",
+      "items": 40,
+      "redacted_fields": 1,
+      "original_sha256": "009cc5f3a8795d85c247d1aea0d83c0df5b58087cb650acfbd7ef225fdbfe771",
+      "archive_sha256": "9fc3fd3739b1cda8f0f07f4db3116721544023621c9baf0714230ee2b049991e"
+    },
+    {
+      "packet": "kg/science/grading/packet_08.json",
+      "items": 40,
+      "redacted_fields": 1,
+      "original_sha256": "ff28fdf19e205360dd5a9c62728b8b3a418e37e02303335ccca3342b0c53e2e5",
+      "archive_sha256": "89a7c79cd9d0328764502c87809ebc54718fea1bfc1be9b51e1e578cf371e09a"
+    },
+    {
+      "packet": "kg/science/grading/packet_09.json",
+      "items": 40,
+      "redacted_fields": 0,
+      "original_sha256": "74bbd1ab0301524c7904003e2882745daf9f1c828446ff32013e40f675bcc616",
+      "archive_sha256": "74bbd1ab0301524c7904003e2882745daf9f1c828446ff32013e40f675bcc616"
+    },
+    {
+      "packet": "kg/science/grading/packet_10.json",
+      "items": 40,
+      "redacted_fields": 0,
+      "original_sha256": "3366b40c4d3391b7b07a643bbeda835d54bd749622f29b6d3a30e8b37af3b0ca",
+      "archive_sha256": "3366b40c4d3391b7b07a643bbeda835d54bd749622f29b6d3a30e8b37af3b0ca"
+    }
+  ],
+  "redactions": [
+    {
+      "packet": "kg/science/grading/packet_01.json",
+      "item": "P01-18",
+      "verse": "siddhar:1710",
+      "field": "/items/17/verse/nuance",
+      "reason": "interpretation attributed to a restricted modern Siddhar gloss",
+      "original_sha256": "41de8561c9129f04736db22952e5849e9a0489e13f275b06dbb66681d7676778"
+    },
+    {
+      "packet": "kg/science/grading/packet_02.json",
+      "item": "P02-35",
+      "verse": "siddhar:1741",
+      "field": "/items/34/verse/nuance",
+      "reason": "interpretation attributed to a restricted modern Siddhar gloss",
+      "original_sha256": "c90e078334bbe5d244575fdae04846c18ebebb2d84309c5314db7490100ffa3a"
+    },
+    {
+      "packet": "kg/science/grading/packet_05.json",
+      "item": "P05-27",
+      "verse": "siddhar:1170",
+      "field": "/items/26/verse/nuance",
+      "reason": "interpretation attributed to a restricted modern Siddhar gloss",
+      "original_sha256": "0831fba9454f5238c128a5697e0d9d68dc61755502697e01cc40a4973c205c43"
+    },
+    {
+      "packet": "kg/science/grading/packet_07.json",
+      "item": "P07-39",
+      "verse": "siddhar:1170",
+      "field": "/items/38/verse/nuance",
+      "reason": "interpretation attributed to a restricted modern Siddhar gloss",
+      "original_sha256": "0831fba9454f5238c128a5697e0d9d68dc61755502697e01cc40a4973c205c43"
+    },
+    {
+      "packet": "kg/science/grading/packet_08.json",
+      "item": "P08-32",
+      "verse": "siddhar:1815",
+      "field": "/items/31/verse/nuance",
+      "reason": "interpretation attributed to a restricted modern Siddhar gloss",
+      "original_sha256": "2bd3343648292d6157fbcaf71ed7af76431b132bac1348559a723b1bb7fdd363"
+    }
+  ]
+}

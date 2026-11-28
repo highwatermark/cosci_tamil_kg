@@ -24,10 +24,10 @@
   "teaches_failed": 306,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 615,
-   "exact": 398,
-   "exact_pct": 64.7,
-   "kappa_sound": 0.414,
+   "grade_pairs": 636,
+   "exact": 419,
+   "exact_pct": 65.9,
+   "kappa_sound": 0.436,
    "disagreements": 105
   },
   "calibration": {
@@ -257,10 +257,10 @@
     "teaches_failed": 72,
     "agreement": {
      "links_graded_more_than_once": 81,
-     "grade_pairs": 148,
-     "exact": 96,
-     "exact_pct": 64.9,
-     "kappa_sound": 0.36,
+     "grade_pairs": 158,
+     "exact": 106,
+     "exact_pct": 67.1,
+     "kappa_sound": 0.381,
      "disagreements": 33
     },
     "calibration": {
@@ -277,7 +277,7 @@
     "grader_models": {
      "opus": 577,
      "sonnet": 21,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 6
     }
    },
    "sirupanchamoolam": {
@@ -292,10 +292,10 @@
     "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 90,
-     "exact": 58,
-     "exact_pct": 64.4,
-     "kappa_sound": 0.567,
+     "grade_pairs": 101,
+     "exact": 69,
+     "exact_pct": 68.3,
+     "kappa_sound": 0.648,
      "disagreements": 9
     },
     "calibration": {
@@ -311,8 +311,8 @@
     },
     "grader_models": {
      "opus": 147,
-     "sonnet": 5,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 6,
+     "sonnet": 5
     }
    },
    "thirikadugam": {
@@ -414,10 +414,10 @@
     "teaches_failed": 292,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 595,
-     "exact": 387,
-     "exact_pct": 65.0,
-     "kappa_sound": 0.424,
+     "grade_pairs": 611,
+     "exact": 403,
+     "exact_pct": 66.0,
+     "kappa_sound": 0.441,
      "disagreements": 99
     },
     "calibration": {
@@ -464,10 +464,10 @@
     "teaches_failed": 9,
     "agreement": {
      "links_graded_more_than_once": 6,
-     "grade_pairs": 10,
-     "exact": 6,
-     "exact_pct": 60.0,
-     "kappa_sound": 0.2,
+     "grade_pairs": 15,
+     "exact": 11,
+     "exact_pct": 73.3,
+     "kappa_sound": 0.455,
      "disagreements": 3
     },
     "calibration": {
@@ -24918,7 +24918,7 @@
    "b": "purananuru:200",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -24932,6 +24932,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/ethics",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/ethics",
      "grader": "g1",
@@ -24952,6 +24970,8 @@
     }
    ],
    "reasons": [
+    "The bard identifies the women as «பாரி மகளிர்» through their father’s gift of a ringing chariot even to a creeper that did not sing, then urges the king «கொடுப்பக் கொண்மதி». The speaker addressing the shore lord pairs «முல்லைக்குத் தேரும்» with the peacock’s mantle as old gifts known by report, and draws the general judgment «அறிமடமும் சான்றோர்க்கு அணி».",
+    "The suppliant identifies “பாரி மகளிர்” by the belled chariot their father gave a creeper “பாடா தாயினும்”, then asks the king “கொடுப்பக் கொண்மதி”. The maxim takes “முல்லைக்குத் தேரும்” as one of two gifts known by report and draws the general judgment “அறிமடமும் சான்றோர்க்(கு) அணி”.",
     "They meet on a specific act: முல்லைக்குத் தேரும் (Pazhamozhi 74) is the gift Puram 200 tells as Pari's (புனைகொடி முல்லை ... நெடுந்தேர் கொள்கெனக் கொடுத்த). The Pazhamozhi names no giver, and the note says so, but it judges the act knowing folly (அறிமடமும் சான்றோர்க்கு அணி), which the bardic poem does not.",
     "Both name the chariot to the jasmine (முல்லைக்குத் தேரும் / முல்லை ... நெடுந்தேர் கொள்கெனக் கொடுத்த). Pazhamozhi 74 judges such gifts as அறிமடம், knowing folly that adorns, a judgement Purananuru 200 never makes. Pazhamozhi names no giver, and 'Pari's chariot' rests on the plain allusion, not on a name in the verse."
    ],
@@ -28545,7 +28565,7 @@
    "b": "kural:959",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -28559,6 +28579,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/ethics",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/ethics",
      "grader": "g1",
@@ -28579,6 +28617,8 @@
     }
    ],
    "reasons": [
+    "காட்டும் குலத்தில் பிறந்தார்வாய்ச் சொல் makes a person's utterance evidence about birth, as the shoot discloses the ground. Addressing தேமொழி, the proverb starts with the difficulty of knowing உள்ளத்தை and offers குலக்குல வண்ணத்தர் as a way to judge. What one speaker infers becomes what the other speaker reasons from.",
+    "In குலத்தில் பிறந்தார்வாய்ச் சொல், speech does the showing, as the sprout does for the soil. Addressing தேமொழி about the difficulty of discerning உள்ளம், the proverb offers குலக்குல வண்ணத்தர் as a clue to character, making the lineage inferred in the couplet a basis for a further inference.",
     "Kural 959 infers lineage from speech (காட்டும் குலத்தில் பிறந்தார்வாய்ச் சொல்); Pazhamozhi 146 infers the hard-to-read mind from kin colour (குலக்குல வண்ணத்தர் ... புலப்பல வண்ணத்த புள்). Both use land (நிலம் / புலம்), and the reversal of sign and signified is real. The note states the birth-group claim as the text's, not as advice.",
     "Kural 959 infers lineage from speech (காட்டும் குலத்தில் பிறந்தார்வாய்ச் சொல்), and Pazhamozhi 146 infers the hard-to-read mind from lineage (குலக்குல வண்ணத்தர்). The land images match (நிலத்தில் / புலப்பல வண்ணத்த புள்). The note describes the birth-group claim as the verse's own, not as advice."
    ],
@@ -40064,7 +40104,7 @@
    "b": "kural:261",
    "type": "develops",
    "grade": "sound",
-   "graders": 5,
+   "graders": 7,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -40078,6 +40118,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -40125,6 +40183,8 @@
     }
    ],
    "reasons": [
+    "உற்றநோய் நோன்றல் and உயிர்க்குறுகண் செய்யாமை pair one's response to pain with the care one owes other lives. The longer verse changes endurance to உறுநோய் மறத்தல், specifies conduct toward another, and adds relinquishing விழைவு வெகுளி. Its இழிவன்(று) இனிது தவம் also evaluates a penance so practised, where the couplet defined its form.",
+    "உற்றநோய் நோன்றல் and உயிர்க்குறுகண் செய்யாமை define tapas through the sufferer’s response to pain and treatment of other lives. The longer verse changes endurance to உறுநோய் மறத்தல், adds restraint toward others and the relinquishing of விழைவு வெகுளி, and explicitly evaluates such penance as இழிவன்று இனிது.",
     "உயிர்நோய் செய்யாமை and உறுநோய் மறத்தல் take up Kural 261's உயிர்க்கு உறுகண் செய்யாமை and உற்றநோய் நோன்றல், with மறத்தல் going beyond நோன்றல். The verse adds three more marks and closes with இழிவன்று இனிது தவம், so the development is concrete.",
     "உயிர்நோய்செய்யாமை and உறுநோய் மறத்தல் answer the couplet's உயிர்க்குறுகண் செய்யாமை and உற்றநோய் நோன்றல. The verse goes from bearing (நோன்றல்) to forgetting (மறத்தல்), adds பிறன்கண் செய்யாமை, விழைவு and வெகுளி, and closes with இழிவன்று இனிது தவம், as teaches and list_adds say.",
     "உயிர்நோய்செய்யாமை and உறுநோய் மறத்தல் answer the couplet's உயிர்க்குறுகண் செய்யாமை and உற்றநோய் நோன்றல; the verse adds three more and closes இழிவன்று இனிது தவம், a reply the couplet does not make.",

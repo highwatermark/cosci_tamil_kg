@@ -17,14 +17,14 @@
   },
   "sound_pct": 15.7,
   "sound_or_weak_pct": 82.9,
-  "teaches_failed": 958,
+  "teaches_failed": 959,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 238,
-   "exact": 163,
-   "exact_pct": 68.5,
-   "kappa_sound": 0.665,
-   "disagreements": 56
+   "grade_pairs": 265,
+   "exact": 183,
+   "exact_pct": 69.1,
+   "kappa_sound": 0.678,
+   "disagreements": 58
   },
   "calibration": {
    "links": 376,
@@ -78,13 +78,13 @@
     },
     "sound_pct": 34.6,
     "sound_or_weak_pct": 89.7,
-    "teaches_failed": 130,
+    "teaches_failed": 131,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 136,
-     "exact": 107,
-     "exact_pct": 78.7,
-     "kappa_sound": 0.659,
+     "grade_pairs": 148,
+     "exact": 119,
+     "exact_pct": 80.4,
+     "kappa_sound": 0.68,
      "disagreements": 21
     },
     "calibration": {
@@ -101,7 +101,7 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 6
     }
    },
    "soolamani": {
@@ -117,11 +117,11 @@
     "teaches_failed": 543,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 56,
-     "exact": 29,
-     "exact_pct": 51.8,
-     "kappa_sound": 0.155,
-     "disagreements": 24
+     "grade_pairs": 66,
+     "exact": 36,
+     "exact_pct": 54.5,
+     "kappa_sound": 0.166,
+     "disagreements": 25
     },
     "calibration": {
      "links": 244,
@@ -137,7 +137,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 6
     }
    },
    "udayana_kumara_kaviyam": {
@@ -152,11 +152,11 @@
     "teaches_failed": 117,
     "agreement": {
      "links_graded_more_than_once": 13,
-     "grade_pairs": 13,
-     "exact": 9,
-     "exact_pct": 69.2,
-     "kappa_sound": 0.629,
-     "disagreements": 4
+     "grade_pairs": 18,
+     "exact": 10,
+     "exact_pct": 55.6,
+     "kappa_sound": 0.64,
+     "disagreements": 5
     },
     "calibration": {
      "links": 232,
@@ -171,7 +171,8 @@
     },
     "grader_models": {
      "sonnet": 152,
-     "opus": 13
+     "opus": 13,
+     "gpt-6.2-astra": 2
     }
    },
    "yasodhara_kaviyam": {
@@ -248,13 +249,13 @@
     },
     "sound_pct": 32.0,
     "sound_or_weak_pct": 92.2,
-    "teaches_failed": 64,
+    "teaches_failed": 65,
     "agreement": {
      "links_graded_more_than_once": 22,
-     "grade_pairs": 37,
-     "exact": 25,
-     "exact_pct": 67.6,
-     "kappa_sound": 0.631,
+     "grade_pairs": 42,
+     "exact": 30,
+     "exact_pct": 71.4,
+     "kappa_sound": 0.651,
      "disagreements": 7
     },
     "calibration": {
@@ -305,11 +306,11 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 91,
-     "exact": 63,
-     "exact_pct": 69.2,
-     "kappa_sound": 0.639,
-     "disagreements": 17
+     "grade_pairs": 113,
+     "exact": 78,
+     "exact_pct": 69.0,
+     "kappa_sound": 0.655,
+     "disagreements": 19
     },
     "calibration": {
      "links": 376,
@@ -9227,12 +9228,12 @@
    "b": "kural:331",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Kural 331 warns against நில்லாத வற்றை நிலையின என்றுணரும் புல்லறிவு, a moral error about wealth and life. Mokkalan's dilemma (நிலையுதல் ... நாசத்தவமெனில் ... நவநவமாம்) is an ontological argument about whether a thing can act if it lasts. The pairing rests on the shared idea of lasting, and the couplet assumes no metaphysical division.",
-   "text_issue": "The detail of Neelakesi 377 line 2 is unclear. | Neelakesi 377 line 2 காயத்தின் றன்மைய is unclear. | 377 flagged uncertain",
+   "text_issue": "Neelakesi 377.2, ‘காயத்தின் றன்மைய’ is difficult to construe. The closing address and reporting verb still identify the stanza as the objection. | Neelakesi 377.2. ‘காயத்தின் றன்மைய’ is difficult, but line 4 still presents the argument as an objection to the addressee. | The detail of Neelakesi 377 line 2 is unclear. | Neelakesi 377 line 2 காயத்தின் றன்மைய is unclear. | 377 flagged uncertain",
    "chapter": 18,
    "book": "neelakesi",
    "target_book": "kural",
@@ -9241,6 +9242,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -9270,6 +9289,8 @@
     }
    ],
    "reasons": [
+    "‘நில்லாத வற்றை நிலையின என்றுணரும்’ condemns a mistaken judgment without requiring everything to belong exclusively to one of two classes. Mokkalan raises an objection about persistence and successive novelty, ‘நவநவமாம் ... தோசத்தவா நின் பொருள்’. His addressee's distinction between substance and modes, essential to the proposed qualification, has no statement in this stanza.",
+    "The Kural censures a particular misjudgment, ‘நில்லாத வற்றை நிலையின என்றுணரும்’, without laying down an exhaustive division of things. Mokkalan presses the woman with the difficulty of action under permanence and of ‘நவநவமாம்’ under destruction. Her proposed distinction between substance and modes is missing from this speech, as is any exception to the Kural’s warning.",
     "Kural 331 warns against நில்லாத வற்றை நிலையின என்றுணரும் புல்லறிவு, a moral error about wealth and life. Mokkalan's dilemma (நிலையுதல் ... நாசத்தவமெனில் ... நவநவமாம்) is an ontological argument about whether a thing can act if it lasts. The pairing rests on the shared idea of lasting, and the couplet assumes no metaphysical division.",
     "Kural 331 (நில்லாதவற்றை நிலையின என்றுணரும் புல்லறிவு) is a moral warning against trusting passing things. Neelakesi 377 is Mokkalan's technical dilemma about whether a lasting thing can act (நிலையுதல் ... கருமமும் காண்பரிது). The link joins them on the word நிலை and credits the couplet with a metaphysical assumption it does not make.",
     "377 is Mokkalan's objection that what stays cannot act (the reply is in the next verse); Kural 331 is the moral error of taking what passes for what lasts. Joining them by நிலை, and the Jain doctrine of substance and mode, is supplied from outside."
@@ -9662,12 +9683,12 @@
    "b": "manimekalai:30:214-229",
    "type": "agrees",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Mokkalan's கன்று முயலுங் கழுதை ... கோடு ... எழலில்லை and the Manimekalai's முயற்கோடு இன்மையின் தோற்றமும் இல் (216) use the same example for a non-thing, so agrees fits. But the hare's horn is the stock non-existent of every school, so the pairing shows little beyond the shared example.",
-   "text_issue": "Why கன்று appears in Neelakesi 404 line 1 is unclear. | Neelakesi 404 line 1 lists கன்று, which is unexplained.",
+   "text_issue": "Neelakesi 404.1–2, the construction including ‘கன்று’ is difficult. The hare and the qualification in line 4 are legible independently. | Neelakesi 404.1–3. The place of ‘கன்று’ in the horn list is uncertain. The qualified conclusion in line 4 is legible. | Why கன்று appears in Neelakesi 404 line 1 is unclear. | Neelakesi 404 line 1 lists கன்று, which is unexplained.",
    "chapter": 19,
    "book": "neelakesi",
    "target_book": "manimekalai",
@@ -9676,6 +9697,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -9696,6 +9735,8 @@
     }
    ],
    "reasons": [
+    "Aravanar's ‘முயற்கோடு இன்மையின் தோற்றமும் இல்’ and Mokkalan's ‘முயலும் ... கோடு ... எழலில்லை’ agree that a hare never grows a horn. Aravanar uses this to illustrate a mode of denial, while Mokkalan concludes ‘சிலவிற் சிலவின்மையு மாகும்’, absence of certain things in certain others. The shared example establishes less than the proposed agreement about outright nonexistence.",
+    "The teacher’s ‘முயற்கோடு இன்மையின் தோற்றமும் இல்’ illustrates denial in a discussion of cause and effect. Mokkalan likewise denies the arising of a horn, but specifies ‘தலையுட் ... கோடு றுப்பா’ and concludes ‘சிலவிற் சிலவின்மையும்’, absence of certain things in certain others. The shared example is clear, while the claim of outright nonexistence and doctrinal fidelity goes beyond that agreement.",
     "Mokkalan's கன்று முயலுங் கழுதை ... கோடு ... எழலில்லை and the Manimekalai's முயற்கோடு இன்மையின் தோற்றமும் இல் (216) use the same example for a non-thing, so agrees fits. But the hare's horn is the stock non-existent of every school, so the pairing shows little beyond the shared example.",
     "Manimekalai's முயற்கோடு இன்மையின் தோற்றமும் இல் (30:216) and Mokkalan's hare and donkey with no horn (முயலும் கழுதைப் பெயர் பெற்றனவும் ... கோடு ... எழல் இல்லை) do share the example and its use for non-arising. But the hare's horn is a stock example of all the schools, and 'fairly reproduces Buddhist doctrine' rests on that single shared example."
    ],
@@ -24493,7 +24534,7 @@
    "b": "naladiyar:3",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "parallel_domain",
    "teaches_holds": false,
@@ -24507,6 +24548,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -24527,6 +24586,8 @@
     }
    ],
    "reasons": [
+    "The king asks whether மானிடப் பேதைகளாற்றலால் his shoulders could so much as move. வினைஉலப்ப வேறாகி வீழ்வர் gives a circumstance in which even apparently secure rulers fall, so it can limit the reassurance a listener takes from his boast. The moralist describes their former splendour without attributing the boaster's certainty to them.",
+    "மானிடப் பேதைகள் ஆற்றலால் … அசை வெய்துமோ boasts specifically of bodily strength against human opponents. வினைஉலப்ப வேறாகி வீழ்வர் limits any broader confidence in royal power, but the moralist describes the rulers’ earlier splendour without attributing such a boast or certainty to them.",
     "635 is the king's boast (மேருத் துளங்குமோ ... மானிடப் பேதைகள் ஆற்றலால்); NL 3 says kings who rode elephants fall when their deeds turn (ஏனை வினை உலப்ப வேறாகி வீழ்வர்). The quatrain says nothing of boasting, so that the boast precedes the fall is the note's inference, and the epic is not shown to fall here.",
     "Acuvakanthan's boast (மேருத் துளங்குமோ ... மானிடப் பேதைகள் ஆற்றலால்) and Naladiyar 3's mighty kings who fall when deeds turn (வினைஉலப்ப வேறாகி வீழ்வர்) share only the theme of pride before a fall. The verse does not limit the quatrain, and teaches reads the later fall into the boast. Neither gain names more than the shared theme."
    ],
@@ -34710,8 +34771,8 @@
    "b": "naladiyar:93",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "1552 'செருக்கிய களியன் ஆனான்' says nothing of the source of his fortune, and the teaches line concedes 'the verse says no such thing'. Naladiyar 93 (செல்வம் ... விடுக்கும் வினை உலந்தக் கால்) is brought in as a karmic gloss the epic does not offer, which is a shared theme, not a qualification.",
@@ -34724,6 +34785,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -34744,6 +34823,8 @@
     }
    ],
    "reasons": [
+    "The narrator supplies several reasons for the prince's elation, from இன்மை யாலும் to திருவினாலும், and makes no claim about how long his prosperity will last. விடுக்கும் வினையுலந்தக் கால் gives the moralist's account of why wealth leaves even someone who clings to it. Applying that account to this prince imports an explanation without limiting anything the narrator asserted.",
+    "The narrator gives several grounds for the prince's delight, from ‘தெவ்வரங் கின்மை யாலுந்’ to ‘திருவினாலுஞ்’, without claiming that his prosperity must last. ‘விடுக்கும் வினையுலந்தக் கால்’ explains when wealth slips away in the maxim, but applying that account to this prince supplies a premise and leaves no assertion in the epic whose scope it limits.",
     "1552 'செருக்கிய களியன் ஆனான்' says nothing of the source of his fortune, and the teaches line concedes 'the verse says no such thing'. Naladiyar 93 (செல்வம் ... விடுக்கும் வினை உலந்தக் கால்) is brought in as a karmic gloss the epic does not offer, which is a shared theme, not a qualification.",
     "1552 states only the prince's elation with no foe, wife, earth and Fortune (செருக்கிய களியன் ஆனான்); the teaches sentence itself concedes 'the verse says no such thing' about karma. Naladiyar 93's claim (விடுக்கும் வினையுலந்தக் கால்) is imported onto a verse that neither tests nor illustrates it."
    ],
@@ -43570,8 +43651,8 @@
    "b": "kural:678",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "678 is about using an elephant to bind an elephant (யானையால் யானையாத்தற்று); in 85 Yugi whispers to the king's elephant and it breaks its chain. The elephant is the tool, not a captor of another elephant, and the note's 'price in lives' is only the mantra's command to destroy the army and city.",
@@ -43584,6 +43665,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave10",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave10",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -43604,6 +43703,8 @@
     }
    ],
    "reasons": [
+    "‘யானையால் யானையாத் தற்று’ requires two elephants, one used to bind the other, to illustrate the relation between two undertakings. Yugi addresses one elephant about freeing a captive, and the narrated outcome is ‘அருந்தளை யுதறிற்’, its breaking its own fetter. The command to destroy the city establishes neither deaths nor a limit on the maxim.",
+    "‘யானையால் யானை’ gives the couplet two elephants to illustrate one undertaking accomplishing another. Yugi addresses one elephant, which shakes off ‘அருந்தளை’. ‘நகரழித்துச்’ belongs to the task set before it, and the narrator reports neither deaths nor a limit on the couplet's principle.",
     "678 is about using an elephant to bind an elephant (யானையால் யானையாத்தற்று); in 85 Yugi whispers to the king's elephant and it breaks its chain. The elephant is the tool, not a captor of another elephant, and the note's 'price in lives' is only the mantra's command to destroy the army and city.",
     "Yugi's use of the enemy king's own elephant to free the captive fits the couplet's 'one deed made the means of another' (வினையான் வினையாக்கிக் கோடல்), and the verse does order the destruction of army and city (சேனைமன் நகர் அழித்து). But the elephant here shakes off its chain (அருந்தளை உதறிற்று) rather than binding another elephant. So the other-side gain, the couplet's image 'acted out', is false."
    ],

@@ -75,7 +75,8 @@ SEGMENTS = [
     ("pmuni0270", 785, 988, "பட்டினத்தார்", "thirukkazhumala-mummanikkovai", "திருக்கழுமல மும்மணிக்கோவை", {"thirumurai": True, "carry": True}),
     ("pmuni0270", 988, 1509, "பட்டினத்தார்", "thiruvekambamudaiyar-thiruvandhadhi", "திருவேகம்பமுடையார் திருவந்தாதி", {"thirumurai": True}),
     ("pmuni0270", 1509, 1786, "பட்டினத்தார்", "thiruvotriyur-oru-pa-oru-pahdu", "திருவொற்றியூர்த்தொகை (ஒருபா ஒருபஃது)", {"thirumurai": True, "carry": True}),
-    ("pmuni0269", 27, 2747, "சிவவாக்கியர்", "sivavakkiyam", "சிவவாக்கியம்", {"gloss_dash": True, "hold": {1356}}),
+    ("pmuni0269", 27, 2747, "சிவவாக்கியர்", "sivavakkiyam", "சிவவாக்கியம்",
+     {"gloss_dash": True, "hold": {1356}, "gloss_targets": {2184: 419, 2650: 506}}),
     ("pmuni0076", 38, 280, "அழுகணிச் சித்தர்", "azhuganni", "அழுகணிச் சித்தர் பாடல்கள்", {}),
     ("pmuni0076", 280, 375, "இராமதேவர்", "ramadevar-pujavidhi", "இராமதேவர் பூஜாவிதி", {}),
     ("pmuni0076", 375, 558, "கடுவெளிச் சித்தர்", "kaduveli-anandakkalippu", "கடுவெளிச் சித்தர் ஆனந்தக் களிப்பு", {}),
@@ -133,6 +134,7 @@ def subheading(heading, line):
 def parse_segment(lines, seg, problems):
     name, start, end, poet, key, title, opt = seg
     units, heading, pending, in_notes, last_gloss = [], [], None, False, None
+    numbered_glosses = []
 
     def nonblank_after(i):
         for j in range(i + 1, end - 1):
@@ -223,7 +225,8 @@ def parse_segment(lines, seg, problems):
         m = SPLIT_NO.match(line) or TRAILING_NO.match(line)
         # '[n] reading ... என்றும் பாடம்' is a variant note; '[n] verse text' is a verse line that
         # carries a note marker; '[word - meaning]' in Sivavakkiyam is a gloss.
-        marker_verse = re.match(r"^\[\d+\]", line) and not in_notes and not re.search(r"பாடம்|=| - ", line)
+        marker_verse = re.match(r"^\[\d+\]", line) and not in_notes and not re.search(
+            r"பாடம்|பாடாமோதுவர்|=| - ", line)
         if line.startswith("[") and (pending or opt.get("gloss_dash")) and not marker_verse:
             text = (m.group(1) if m else line).strip()
             if opt.get("gloss_dash"):
@@ -242,10 +245,16 @@ def parse_segment(lines, seg, problems):
             if m:
                 close(int(m.group(2)))
             continue
+        if opt.get("gloss_dash") and pending and len(pending.tamil) == 4 and m and " - " in m.group(1):
+            # The HTML table's number cell follows an unbracketed gloss after the quatrain.
+            pending.glosses.append(m.group(1).strip())
+            close(int(m.group(2)))
+            continue
         if pending is None and opt.get("gloss_dash") and " - " in line and len(line) <= 80 and units:
             gm = re.match(r"^(\d+)\.\s*(.+)$", line)
-            target = [u for u in units if gm and u.number == int(gm.group(1))] or units[-1:]
-            target[-1].glosses.append(gm.group(2) if gm else line)
+            # Most standalone notes look back. Two introduce a word in the next quatrain.
+            number = int(gm.group(1)) if gm else opt.get("gloss_targets", {}).get(ln, units[-1].number)
+            numbered_glosses.append((ln, number, gm.group(2) if gm else line))
             continue
         if ln in opt.get("hold", ()):
             pending = Unit(seg, ln, heading)
@@ -253,12 +262,7 @@ def parse_segment(lines, seg, problems):
             continue
         if pending is None and len(line) <= 45 and not m and (
                 not nonblank_after(i) or not lines[i + 1].strip() or HEADWORDS.search(line)):
-            if opt.get("gloss_dash") and " - " in line:
-                gm = re.match(r"^(\d+)\.\s*(.+)$", line)
-                target = [u for u in units if gm and u.number == int(gm.group(1))] or units[-1:]
-                target[-1].glosses.append(gm.group(2) if gm else line)
-            else:
-                heading = subheading(heading, line.rstrip(".").strip())
+            heading = subheading(heading, line.rstrip(".").strip())
             continue
         if pending is None and m and len(m.group(1)) <= 15:  # 'ஞானம் - 2': a numbered heading
             heading = subheading(heading, line)
@@ -288,6 +292,12 @@ def parse_segment(lines, seg, problems):
     if opt.get("poem") and pending:
         close(1)
     flush(end)
+    if numbered_glosses:
+        by_number = {unit.number: unit for unit in units}
+        for ln, number, gloss in numbered_glosses:
+            if number not in by_number:
+                raise ValueError(f"{name}:{ln} [{key}] gloss for missing verse {number}")
+            by_number[number].glosses.append(gloss)
     return units
 
 
@@ -342,7 +352,9 @@ def main():
     for u in units:
         cands = Counter(k for g in u.grams for k in index[g])
         best, score, cross = None, 0.0, []
-        for k, _ in cands.most_common(60):
+        # Equal counts inherit the hash order of the trigram sets in Counter.most_common.
+        # Prefer the later base unit on ties, preserving the existing witness on Pulambal 127.
+        for k in sorted(cands, key=lambda k: (-cands[k], -k))[:60]:
             other = kept[k]
             if u.seg[0] in {s["file"] for s in other.sources}:
                 continue

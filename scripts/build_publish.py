@@ -133,6 +133,7 @@ def public_unarvu(page):
     if not page[end:].lstrip().startswith(";"):
         raise ValueError("Unarvu GRAPH must be a JSON literal")
     for vid, verse in graph["verses"].items():
+        verse["tamil"] = rights.public_tamil(vid, verse["tamil"])
         verse["reading"] = rights.public_reading(vid, verse["reading"])
     for link in graph["dialectics"]:
         books = {link[key].partition(":")[0] for key in ("a", "b")}

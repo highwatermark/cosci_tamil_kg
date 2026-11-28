@@ -1,5 +1,6 @@
 """Run with python3 -I scripts/test_check_packet_sources.py. All reference probes are synthetic."""
 from collections import defaultdict
+import json
 from pathlib import Path
 import sys
 import unittest
@@ -28,6 +29,14 @@ class PacketSourceTest(unittest.TestCase):
     def test_neutral_editorial_status(self):
         self.witness.check("Mudaliar’s commentary is unavailable.", self.ids, "flag", True)
         self.assertFalse(audit.issues)
+
+    def test_verified_public_domain_editor(self):
+        with (audit.ROOT / "kg/siddhar/nodes.jsonl").open() as rows:
+            note = next(row["nuance"] for line in rows if (row := json.loads(line))["id"] == "siddhar:866")
+        self.witness.check(note, ("siddhar:866",), "nuance")
+        self.assertFalse(audit.issues)
+        self.witness.check(note + " An additional editorial claim follows.", ("siddhar:866",), "nuance")
+        self.assertIn("unnamed-Siddhar-editorial-attribution", self.reasons())
 
     def test_appended_attribution_after_neutral_status(self):
         self.witness.check("Mudaliar’s commentary is unavailable. The commentators explain the verb.",

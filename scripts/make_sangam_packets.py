@@ -391,7 +391,7 @@ class Corpus:
             head = f"Thiruppugazh {num} ({self.tp.get(num, {}).get('heading')})"
         else:
             head = f"Siddhar {num} ({n.get('siddhar')}, {n.get('work_title')})"
-        out = [f"### {vid}: {head}", "Tamil: " + " / ".join(n["tamil"])]
+        out = [f"### {vid}: {head}", "Tamil: " + " / ".join(rights.public_tamil(vid, n["tamil"]))]
         if b in ("kural", "naladiyar") and n.get("pope"):
             p = n["pope"]
             out.append("Pope: " + (p.get("gloss") or " / ".join(p.get("couplet", [])) if isinstance(p, dict) else p))

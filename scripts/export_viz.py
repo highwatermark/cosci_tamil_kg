@@ -159,7 +159,8 @@ def kept_book(book, folder, part):
                 "tamil": n.get("tamil", ""), "gloss": public_note(n.get("gloss", ""), book)}
         elif n["type"] == "Verse":
             pope = n["pope"]["gloss"] if isinstance(n["pope"], dict) else n["pope"]
-            v = {"book": book, "num": n["number"], "t": n["tamil"], "p": pope, "r": rights.public_reading(n["id"], n["reading"]),
+            v = {"book": book, "num": n["number"], "t": rights.public_tamil(n["id"], n["tamil"]),
+                 "p": pope, "r": rights.public_reading(n["id"], n["reading"]),
                  "n": rights.public_nuance(n["id"], n["nuance"]), "x": int(n["contested"]), "u": int(n["uncertain"]),
                  "f": int(n.get("text_needs_review", False)), "c": [], "pos": []}
             if book == "siddhar":

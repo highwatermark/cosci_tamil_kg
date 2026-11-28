@@ -2,7 +2,7 @@
 
 ## Resume
 
-Tiruvasagam is complete, with 661 stanzas across all 64 chapters. Wave 9 covered chapters 44–64. Begin Wave 10 with Thirumurai 11 chapters 1–40, using a fresh index of 21,267 accepted units. Thirumurai 11 has 1,419 units in 92 chapters. Thiruvisaippa follows completion of that book.
+Wave 10 completes Thirumurai 11 chapters 1–40 (553 of 1,419 units). Begin Wave 11 with chapters 41–80. Freeze a fresh reading index of the 21,820 accepted units, then assign the 40 chapters to disjoint workers. Chapters 81–92 complete this book, followed by Thiruvisaippa and Thiruppallandu. The completed Atlas has 42 books, 15,386 links and 2,220 sound cross-group bridges.
 
 ## Book ledger
 
@@ -11,7 +11,7 @@ Tiruvasagam is complete, with 661 stanzas across all 64 chapters. Wave 9 covered
 | Book | Units | Marked | Chapters done / total | Proposals | Sound | Last wave |
 |---|---:|---:|---:|---:|---:|---|
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
-| Thirumurai 11 | 1,419 | 0 | 0 / 92 | 0 | — | — |
+| Thirumurai 11 | 1,419 | 553 | 40 / 92 | 184 | 91.8% | wave10 |
 | Thiruvisaippa and Thiruppallandu | 301 | 0 | 0 / 29 | 0 | — | — |
 | Prabandham | 1,341 | 0 | 0 / 90 | 0 | — | — |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
@@ -163,3 +163,46 @@ The published material provided no example for tiruvasagam echo example.
 The graders agreed on the grade of every new proposal, including the same three weak links. Against eight historical controls, g1 matched four exact grades and g2 matched five. Each matched six on sound versus other grades. All twenty responses parsed as returned. Across Tiruvasagam’s accepted pilot and two waves, the stricter grade was sound for 235 of 255 proposals (92.2%).
 
 The full book has no marked verbal echo. A separate Chrome test again followed the attested Manimekalai quotation through the song frame and landed on Kural 55. The Atlas now has 15,202 links and dropped zero targets. All ten group shards and the core file occupy 40.18 MB.
+
+### wave10 · thirumurai11 chapters 1–40
+
+553 units marked (168 uncertain), 184 links proposed.
+Grades (strictest): 169 sound, 15 weak, 0 forced, 0 wrong (91.8% sound).
+Calibration: g1 14/20, g2 16/20. Agreement: kappa 0.834 on grade, 0.834 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: anthaathi, aravam, attamurthi, ezhukootrirukkai, marul, minnal, pey, pirai, poothappadai, sankaranaaraayanan, siledai, thiruvuruvam, thuyilaamai, uvamai, vannam, venpaa, vettai. Text problems: 55 (see chapter source_issues).
+
+18 markers and 56 independent graders across 28 packets. Elapsed through publication checks 36 min 57 s.
+
+#### Ten readings
+
+- **thirumurai11:1** (chapter 1). Siva identifies himself at Alavay in the towered city of Kudal and bids the Chera read his words. Panapattiran, a player of the yal who loves Siva as the king himself does, has come to see the king. Siva asks the king to give him wealth worthy of the visit and send him back.
+- **thirumurai11:62** (chapter 6, uncertain). What Mal and the four-faced one could never measure then is easy for us to see today. What has become easy is the knowing by which one sees the lord who wears the unaging moon and becomes all three times seven worlds.
+- **thirumurai11:124** (chapter 9). We have beaten Death, slipped clear of cruel hell and cut both sorts of deed off at the root, the speakers declare. They say how only at the end, by holding to the lotus feet of the archer who burned down the fortresses.
+- **thirumurai11:185** (chapter 12). Sitting, standing, roaming, lying down and wandering have all been ways of wearing out this life. The poet urges his heart to leave that suffering behind. When the heart turns aright, the trident-bearing lord who shares his side with the woman will himself uproot their evil deeds.
+- **thirumurai11:246** (chapter 16). The highest one lives inside those who clear out deceit and learn to serve. Now attend to his tall crown, says the speaker. White foam gathers in the flood there and a serpent reaches out to seize the great crescent.
+- **thirumurai11:308** (chapter 21). The one takes many forms and remains hard to apprehend. Yet the poet can name a place where he sits, the mountain called great Kailai, where the celestials keep coming to bow with flowers in their hands.
+- **thirumurai11:369** (chapter 24). Anangan strings flower shafts and aims at the dancer of Kalatti. A single look in answer sets anger's fire about the archer until, with nothing to hold on to, he drops as white powder.
+- **thirumurai11:430** (chapter 27). One untaught monkey shows fruit in a crystal. All the monkeys crowd together and at once scrape at the stone with their strong claws, on the mountain of the lord who wears a snake against his body.
+- **thirumurai11:492** (chapter 34). Lightning spreads and rises everywhere like the locks of the lord who has tied a serpent at his waist. The snakes below run for shelter in fear as the raincloud booms like a conch sounded in the hand.
+- **thirumurai11:553** (chapter 40). Will the alms you collected suffice for you, the garlanded Kumara and the lotus lady, the poet asks. He makes the god’s provision for a household depend on what comes into the mouth of a bald white skull, in the ground of the dead where a jackal tugs with its mouth.
+
+Between the two blind graders, 553 song re-tags gave κ 0.936 for voice, 0.929 for thinai and 0.967 for claim presence. School-tag Jaccard was 0.902.
+
+The rebuilt Atlas contains 42 books and 21,820 marked units. Chrome loaded all 10 group shards in 0.46 s. Nilai’s first graph beat displayed 895 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** The accepted song briefs were used throughout. In the Kailaya procession (Thirumurai 11.300), the fifth portrait cites Kural 752 on the honour paid to wealth and the seventh cites Kural 1101 on the five senses in the beloved. The Tamil anchors occur at lines 277 and 354 of the local source. The spelling in the second citation limits the exact shared anchor. The guide poem at 501 is also preserved in Pattupattu. Its presence in two collections is recorded as a shared text. The later venbas in the chapter can be compared on how they use its mountain and six-face imagery.
+
+One terminology reviewer compared the independently proposed concepts across all 40 chapters. The 19 proposed IDs yielded 17 new concepts. Eight stanza tags for snakes worn as an ornament were consolidated under `aravam`. Four tags for mistaking one perceived thing for another were consolidated under `marul`. Verses 415 and 456 both show observers responding to gems as though they were fire. The description of land and its work now includes hunting in the hill country. The metre `venpaa` and the chain structure `anthaathi` remain distinct, both named in verse 144.
+
+The claim at 489.33 about the heart as Siva’s dwelling was reworded from the Tamil after a wording match. A separate review of an anonymous editorial reference on Siddhar 866 established its source in A. Ramaswamy’s 1887 edition, pmuni0270, line 1056. The ingest record identifies that edition’s apparatus as public domain. The optional note was retained, and the checker recognizes its exact verified wording. The final 28 inputs included 20 hidden controls, 408 verified source endpoints and 553 source-only re-tags.
+
+The two graders agreed exactly on 180 of 184 proposed links. Both marked 169 sound, each marked two additional links sound that the other graded weak, and both marked the remaining 11 weak. The 20 historical calibration links gained fresh review metadata without changing their merged strictest grades.
+
+**Siddhar source corrections.** Comparison with the local witnesses corrected five core records. Sivavakkiyam 505 (Siddhar 1469) has four verse lines. Its former fifth line belongs to the modern editorial apparatus. The neighbouring notes were assigned to their proper verses. The 1887 Pattinathar text at Siddhar 851 has 34 verse lines. A note to its thirteenth line is now recorded separately as a public-domain variant. Two full parses agreed byte for byte. The corrected local core has 2,702 records, 11,321 verse lines, 35 public-domain variant notes and 70 private glosses. Git’s existing clean filter removes those 70 glosses from the new core blob. The preserved historical graphs are projected through the same two verified primary repairs for publication and packet preparation.
+
+A separate witness review identified 39 old verse nuances, nine chapter source issues and one link note that use modern Siddhar glosses, and two additional nuances credited to editors whose dates could not be established. The export and packet guard now withholds the 51 field values. The earlier Atlas shard and its published copy carried 41 confirmed affected fields each, counting the misparsed modern line. Five fields in five historical science packets also contained four of the affected nuances. The archive now records those redactions, with its 400 original readings, findings and sampling key and all 20 returns preserved. The historical science graders saw the earlier copies. Replaying the generator reproduced the original sampling key and withheld all five fields. An independent comparison checked 53 entire fields in 398 packet, brief and key copies spanning both song pilots and Waves 8–10. It found zero occurrences of these Siddhar fields, including on the failed pilot. The separate Naladiyar exposure in that pilot remains on its record.
+
+The rebuilt Atlas and its public copy carry both corrected verse arrays and still show the 1887 annotation on Siddhar 866. The audit found no affected modern field on the 34 rebuilt or published surfaces checked. All 11 Atlas data files were byte-identical to their published copies. The 120 Research Atlas assets matched their source bytes, and its index matched the documented publication transformation. The witness review, packet exposure check, public comparison and original archive hashes accompany the wave.
+
+The first Chrome screenshot showed the new book’s 27 dots while its label was hidden by a neighbouring label. Nilai now tries nearby positions for crowded book names. On the final screenshot 50 labels were visible without overlap, including Thirumurai 11. Both Kural quotation links opened their own target. All 36 browser checks passed.

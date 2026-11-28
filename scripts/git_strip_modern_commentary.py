@@ -18,6 +18,7 @@ Reads stdin, writes stdout, deterministic and idempotent. The format is sniffed:
   JSON        re-dumped with the file's own indentation
   text / .md  bullet quotations credited to a modern commentator are replaced
 What is blanked:
+  - the private editorial glosses list on Siddhar core verse records
   - a field named after a modern commentator (kalaignar, mudaliar, shanmuganar,
     sundara_shanmuganar): a string becomes "", a dict has its text/quote fields blanked
   - in any dict whose identity fields (s, by, id, author, doc, source, work, commentator)
@@ -136,6 +137,12 @@ def clean_json_text(original, styles):
         obj = json.loads(original)
     except ValueError:
         return None
+    if (isinstance(obj, dict) and isinstance(obj.get("seq"), int)
+            and str(obj.get("id", "")).startswith("siddhar:")):
+        if not isinstance(obj.get("glosses"), list) or not obj["glosses"]:
+            return original
+        obj["glosses"] = []
+        return dump_like(obj, original, styles) or json.dumps(obj, ensure_ascii=False)
     before = json.loads(original)
     after = strip(obj)
     if after == before:
