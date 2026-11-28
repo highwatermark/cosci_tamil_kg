@@ -398,7 +398,7 @@ Marker's event: None
 Tamil: நறுமலர்த் தண்கோதாய் நட்டார்க்கு நட்டார் / மறுமையும் செய்வதொன் றுண்டோ - இறுமளவும் / இன்புறுவ இன்புற் றெழீஇ அவரோடு / துன்புறுவ துன்புறாக் கால்.
 Pope: O maid adorned with fresh garlands of fragrant flowers! is there one thing that even in other world, friends may perform for friends, if till they die, their joys they share, but shun to share their griefs ?
 Marked reading: Maiden with the cool garland of fragrant flowers, if friends share their friends' joys until death but not their sorrows, is there anything they could do for them even in the next world?
-Marker's nuance: The claim is negative: sharing only joys makes no bond at all. Mudaliar again glosses நட்டார் as kin, where Shanmuganar has friends. The verse is addressed to a woman, which Mudaliar notes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1814 -> purananuru:3 type=SAME_IMAGE
 Note: 1814 puts a moon-line king under a tall umbrella with cloud-like elephants; Purananuru 3 puts the Pandya under a white umbrella like the full moon.
@@ -875,7 +875,7 @@ Marker's event: The gods stand amazed at the killing of the lion.
 Tamil: ஈனமாய் இல்லிருந் தின்றி விளியினும் / மானும் தலைவருவ செய்பவோ? - யானை / வரிமுகம் புண்படுக்கும் வள்ளுகிர் நோன்றாள் / அரிமா மதுகை யவர்.
 Pope: The lion's pointed claw and mighty foot will wound the spotted face of an elephant; those who have power like his , — though bereft of all, they die in want within their home, — will they do deeds that bring disgrace?
 Marked reading: Those with the strength of a lion, whose sharp claws and mighty paws wound an elephant's spotted face, would sooner die in want and low estate at home than do anything that brings disgrace.
-Marker's nuance: Mudaliar reads மானம் here as dishonour (அவமானம்) and maps the lion's claws onto keen intelligence and resourceful effort.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1844 -> soolamani:1851 type=SAME_IMAGE
 Note: 1844 calls those who destroy the root of good deeds base; 1851 shows them leaving the root that feeds them sweetly.
@@ -1121,7 +1121,7 @@ Marker's event: The city's women, seeing Civakan, cry out that they cannot tell 
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of claims and echoes (108 units)
 

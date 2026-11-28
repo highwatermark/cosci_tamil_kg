@@ -249,7 +249,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: கருங்கொள்ளும் செங்கொள்ளும் தூணிப் பதக்கென்று / ஒருங்கொப்பக் கொண்டானாம் ஊரன் - ஒருங்கொவ்வா / நன்னுதலார்த் தோய்ந்த வரைமார்பன் நீராடாது / என்னையும் தோய வரும்.
 Pope: 'The lord of the town has bought, it seems, black gram and red gram, a tuni and a pathakku, as if they were all the same! He, whose chest is broad as a mountain, having associated with the beautiful browed ones , — inferior to me! — unpurified, seeks my society too!'
 Marked reading: The lord of the town has bought, it seems, black gram and red gram, a tuni and a pathakku, all as one; the mountain-chested man who embraced bright-browed women unlike me comes, without bathing, to embrace me too.
-Marker's nuance: The grain proverb is the wife's charge of indiscrimination: he treats the courtesans and his wife as one measure. Mudaliar says the verse shows the wife's own purity.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:102 -> kuruntokai:141 type=DEVELOPS
 Note: In both the heroine sends the hill lord word that she has been set to guard the millet against parrots: in Kuruntokai 141 through the friend, with a warning not to come at midnight, in Natrinai 102 through a parrot itself.
@@ -301,7 +301,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK ainkurunuru:134 -> kural:1265 type=DEVELOPS
@@ -620,7 +620,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK patitruppattu:29 -> patitruppattu:23 type=DEVELOPS

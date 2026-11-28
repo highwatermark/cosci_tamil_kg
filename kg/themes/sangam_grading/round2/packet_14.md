@@ -326,7 +326,7 @@ Marker's nuance: The verse redefines possession of eyes by function. The second 
 Tamil: கண்ணுடையர் என்பவர் கற்றோர் முகத்திரண்டு / புண்ணுடையர் கல்லா தவர்
 Pope: The learned are said to have eyes, but the unlearned have (merely) two sores in their face.
 Marked reading: Those called people with eyes are the learned; the unlearned have two sores on their face.
-Marker's nuance: The insult works because the sore is in the same place and looks similar. Parimelazhagar adds that a merely physical eye gives pain through disease. Kalaignar draws an inference absent from the verse, that a blind person who is learned counts as having eyes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:141 -> purananuru:145 type=DEVELOPS
 Note: 141 cites the cloak given to the peacock as proof that Pekan gives without calculation; 145 cites the same cloak (படாஅம் ஈத்த) to plead for his abandoned wife.
@@ -553,7 +553,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: முட்டுற்ற போழ்தின் முடுகியென் னாருயிரை / நட்டா னொருவன்கை நீட்டேனேல் - நட்டான் / கடிமனை கட்டழித்தான் செல்வுழிச் செல்க / நெடுமொழி வையம் நக.
 Pope: If I hasten not to put forth my hand and offer my precious life to my friend when in distress, may I depart whither he goes who has violated the sanctity of his friend's wedded wife, while the far-famed world laughs!
 Marked reading: If, when my friend is in distress, I do not hurry to put my precious life in his hands, may I go where the man who violated his friend's guarded wife goes, while the world of lasting words laughs.
-Marker's nuance: The chapter on unfit friendship includes this vow of what a fit friend owes. Mudaliar names the destination as hell and gives three readings of நெடுமொழி வையம்.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kural:13 -> kural:225 type=DEVELOPS
 Note: Hunger is here the world's worst consequence of drought, a natural evil.
@@ -1101,7 +1101,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: வாளற்றுப் புற்கென்ற கண்ணும் அவர்சென்ற / நாளொற்றித் தேய்ந்த விரல்
 Pope: My finger has worn away by marking (on the wall) the days he has been absent while my eyes have lost their lustre and begin to fail.
 Marked reading: The woman says her eyes have lost their light and her fingers have worn down from marking the days since he left.
-Marker's nuance: Fingers wear down from touching marks on a wall, in Parimelazhagar's and Kalaignar's picture, and from folding to count, in Manakkudavar's. The verse itself just says they marked the days. Either way, this is the book's most concrete image of waiting.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:97 -> purananuru:98 type=DEVELOPS
 Note: 97 lists Anji's swords, spears, elephants and horses worn by war and tells enemies to pay tribute; 98 lists what his enemies do on seeing his elephants, horses, spear and warriors, and ends in pity for their doomed land.
@@ -1387,7 +1387,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK purananuru:382 -> purananuru:400 type=DEVELOPS
@@ -1582,7 +1582,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK akananuru:259 -> akananuru:55 type=QUALIFIES
@@ -1694,7 +1694,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: மறுமையும் இம்மையும் நோக்கி ஒருவற்கு / உறுமா றியைவ கொடுத்தல் - வறுமையால் / ஈதல் இசையா தெனினும் இரவாமை / ஈதல் இரட்டி யுறும்.
 Pope: Regarding the other world and this world, give to any suppliant, in fitting way, according to your ability. And if on account of poverty giving is not possible, yet refraining from begging is twice as meritorious as giving.
 Marked reading: With an eye to the next world and this one, give what you can in a fitting way; and if poverty makes giving impossible, not begging is worth twice as much as giving.
-Marker's nuance: Mudaliar names the two rewards: heavenly joy in the next world and renown in this one. The last line keeps the poor inside the economy of giving: they give by not taking.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of ullurai and iraicchi (26 poems)
 

@@ -1061,7 +1061,7 @@ Teaches: Their conduct looks alike and differs in its source.
 Tamil: அச்சமே கீழ்களது ஆசாரம் எச்சம் / அவாவுண்டேல் உண்டாம் சிறிது
 Pope: (The principle of) behaviour in the mean is chiefly fear; if not, hope of gain, to some extent.
 Marked reading: Fear is the conduct of the base, and beyond that there's some, if there's desire.
-Marker's nuance: A theory of external motivation: there's no inner source of good conduct in them, so it can only come from fear of punishment and hope of gain. Parimelazhagar names the king as what they fear, and Kalaignar reverses the order and makes it pretence.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:1018: Kural 1018
 Tamil: பிறர்நாணத் தக்கது தான்நாணா னாயின் / அறம்நாணத் தக்கது உடைத்து
@@ -1251,7 +1251,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 Tamil: தொடியொடு தோள்நெகிழ நோவல் அவரைக் / கொடியர் எனக்கூறல் நொந்து
 Pope: I am greatly pained to hear you call him a cruel man, just because your shoulders are reduced and your bracelets loosened.
 Marked reading: The woman tells her friend that with bangles and shoulders slackening, what hurts is hearing him called cruel.
-Marker's nuance: The friend's strategy has backfired. Parimelazhagar spells out the claim: it's not his absence I can't bear, but what you say. Kalaignar widens the accusers from the friend to anyone who sees her. It's the same defence as in 1190.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:8:1-22 -> kural:964 type=DEVELOPS
 Note: The Kural likens those fallen from their station to hair fallen from the head; the friend says broken jewels can be rejoined but lost worth and fame cannot be washed clean even by sages.
@@ -1372,7 +1372,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: நெடுங்கடலும் தன்நீர்மை குன்றும் தடிந்தெழிலி / தான்நல்கா தாகி விடின்
 Pope: Even the wealth of the wide sea will be diminished, if the cloud that has drawn (its waters) up gives them not back again (in rain).
 Marked reading: Even the vast sea would lose its nature if the cloud held back after taking from it.
-Marker's nuance: The source of rain needs rain, so the dependence runs in a circle. Parimelazhagar makes this the point, and Kalaignar turns the same cycle into a social lesson.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:335 -> kural:1167 type=DEVELOPS
 Note: Both have a woman awake at midnight with a love too great to get past: the Kural's flood with no shore and only herself awake, Natrinai 335's great love with no one to clear it while moon, surf, wind, anril and lute keep the night going.

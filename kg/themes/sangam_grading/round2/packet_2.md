@@ -813,7 +813,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: அருங்கேடன் என்பது அறிக மருங்கோடித் / தீவினை செய்யான் எனின்
 Pope: Know ye that he is freed from destruction who commits no evil, going to neither side of the right path.
 Marked reading: Know that one who doesn't stray aside and do evil is a person for whom ruin is rare.
-Marker's nuance: அருங்கேடன் on its face says ruin is 'rare' or 'hard'. Parimelazhagar argues that அருமை here means absence, which turns a strong probability into a guarantee. Kalaignar also says no ruin at all.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:40 -> kural:386 type=AGREES
 Note: 40 asks the conqueror to be sweet of speech and easy of access (இன்சொல் எண்பதத்தை); Kural 386 says the land of a king easy to see and not harsh of speech is praised above others.
@@ -1117,7 +1117,7 @@ Marker's fields: akam/puram: puram; marker's thinai: kaanchi
 Tamil: அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே / செல்வத்தைத் தேய்க்கும் படை
 Pope: Will not the tears, shed by a people who cannot endure the oppression which they suffer (from their king), become a saw to waste away his wealth ?
 Marked reading: Are not the tears shed by those who can't bear their affliction the weapon that wears away wealth?
-Marker's nuance: தேய்க்கும் is slow wearing: tears work like an abrasive. Parimelazhagar sees a saw and a tree in it, and says the real agent is the sin of causing affliction, shifted onto the tears. So he supplies a moral mechanism the verse leaves unstated. Kalaignar has the tears destroy the regime, though the verse says wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:388 -> akananuru:54 type=SAME_IMAGE
 Note: Akananuru 54 calls Pannan of Sirukudi one who does not live for himself but belongs to others, and sets the hero's homecoming by the gooseberries of his garden; 388 tells how Pannan fed a drummer in famine.
@@ -1621,7 +1621,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK akananuru:135 -> akananuru:45 type=SAME_IMAGE

@@ -1566,7 +1566,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: காமமும் நாணும் உயிர்காவாத் தூங்கும்என் / நோனா உடம்பின் அகத்து
 Pope: (Both) lust and shame, with my soul for their shoulder pole balance themselves on a body that cannot bear them.
 Marked reading: The woman says love and shame hang from the ends of a carrying pole, which is her life, within her body that can't bear it.
-Marker's nuance: The verb தூங்கும் conveys the balance: as Parimelazhagar reads it, neither side outweighs the other, so she can't commit to either, and the pole will snap. Kalaignar shifts the image so that the body is the pole; the verse says the life is.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of ullurai and iraicchi (47 poems)
 

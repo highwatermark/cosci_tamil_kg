@@ -321,7 +321,7 @@ Marker's event: The keepers of hell pour molten copper into Amritamati's mouth, 
 Tamil: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண / அண்ணாத்தல் செய்யாது அளறு
 Pope: Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).
 Marked reading: The standing of life lies in not eating flesh; if one eats, hell doesn't open its mouth.
-Marker's nuance: The image is of a mouth that has swallowed and won't open to release. Parimelazhagar offers a population argument for உயிர்நிலை: creatures that are eaten dwindle while others multiply. Kalaignar takes அளறு as a mud pit, not the hell of the older commentators.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2417 -> civaka_cintamani:463 type=DEVELOPS
 Note: After the cattle-raid the women wished that the young elephant of a man wed the earth too; at the anointing they now wish that he be wheel-lord and live in Fortune.
@@ -369,7 +369,7 @@ Marker's event: None
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:351 -> purananuru:253 type=QUALIFIES
 Note: In Purananuru 253 a wife whose husband fell asks how she can go among her kin raising an empty hand without bangles; in 351 Vijayai breaks her own bangles in a hermitage among ascetic women.
@@ -418,7 +418,7 @@ Marker's event: The kings take their seats, their armies waiting outside.
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1810 -> naladiyar:195 type=QUALIFIES
 Note: 1810 praises a king for the line that bred him; Naladiyar 195 says a lineage is made by austerity, learning and effort, not by name.
@@ -439,7 +439,7 @@ Marker's event: The herald points to the young Ugra-line king and promises to na
 Tamil: நல்ல குலமென்றும் தீய குலமென்றும் / சொல்லள வல்லால் பொருளில்லை - தொல்சிறப்பின் / ஒண்பொரு ளொன்றோ தவம்கல்வி யாள்வினை / என்றிவற்றான் ஆகும் குலம்.
 Pope: When men speak of 'good caste' and 'bad caste' it is a mere form of speech, and has no real meaning. Not even by possessions, made splendid by ancient glories, but by self-denial, learning, and energy is Caste determined.
 Marked reading: 'Good caste' and 'bad caste' are only words with nothing behind them; not long-famous wealth but austerity, learning and effort are what make a lineage.
-Marker's nuance: A strong claim from a Jain text that questions birth rank. Shanmuganar takes ஒண்பொருள் ஒன்றோ as asking whether fine wealth alone suffices; Pope reads it as 'not even by possessions'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:320 -> civaka_cintamani:316 type=DEVELOPS
 Note: In 316 the deity foretells that one man will come at once and carry the child off; in 320 Kandukkatan appears out of the dark with a sword.
@@ -586,7 +586,7 @@ Teaches: The Naladiyar treats every body as filth wrapped in skin and allows no 
 Tamil: தோல்போர்வை மேலும் தொளைபலவாய்ப் பொய்ம்மறைக்கும் / மீப்போர்வை மாட்சித் துடம்பானால் - மீப்போர்வை / பொய்ம்மறையாக் காமம் புகலாது மற்றதனைப் / பைம்மறியாப் பார்க்கப் படும்.
 Pope: If the body which, with a covering of skin above, possesses many apertures, owes its beauty only to that outward cloak that veils the false (the inner foulness), then is it fitting to say no word of lustful desire which hides the false from itself by the covering veil, but to regard that body as an undeveloped embryo.
 Marked reading: If the body, full of openings beneath its skin, is handsome only through an outer covering that hides its falsity, then without speaking desire one should look at it as a bag turned inside out.
-Marker's nuance: The commentators agree on the bag turned inside out; Pope instead renders பைம்மறி as 'an undeveloped embryo'. The verse asks for a change of viewpoint, not a change in the body.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:80: Kural 80
 Tamil: அன்பின் வழியது உயிர்நிலை அஃதிலார்க்கு / என்புதோல் போர்த்த உடம்பு
@@ -706,7 +706,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சக்கரச் செல்வம் பெறினும் விழுமியோர் / எக்காலும் சொல்லார் மிகுதிச்சொல் - எக்காலும் / முந்திரிமேற் காணி மிகுவதேல் கீழ்தன்னை / இந்திரனா எண்ணி விடும்.
 Pope: Though they obtain imperial wealth, the excellent never utter a vaunting word ; but if at any time the base see some small fraction added to his scanty store, he will deem himself great as Indra.
 Marked reading: Even with an emperor's wealth the excellent never speak a boastful word, but if a base man gains a காணி on top of a முந்திரி, he thinks himself Indra.
-Marker's nuance: The two words are tiny fractions. Shanmuganar gives முந்திரி as 1/320 and காணி as 1/80; Mudaliar gives காணி as 1/64 and முந்திரி as a quarter of that, and allows the words to be read in the other order.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1451 -> soolamani:1452 type=DEVELOPS
 Note: The naga weapon of 1451 is cut down by the Garuda weapon of 1452.
@@ -822,7 +822,7 @@ Marker's event: The youth explains why they laughed.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:3072 -> kural:261 type=QUALIFIES
 Note: Kural 261 defines austerity as bearing the pain that comes and causing none to living beings; 3072 has Civakan live four months in the cold open field and guard sweet life.
@@ -845,7 +845,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:114 -> civaka_cintamani:947 type=QUALIFIES
 Note: Both tell of an animal dying while a mantra is spoken to it so that it is reborn a god.

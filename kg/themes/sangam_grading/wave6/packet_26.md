@@ -135,7 +135,7 @@ Marker's event: None
 Tamil: பண்டம் அறியார் படுசாந்தும் கோதையும் / கண்டுபா ராட்டுவார் கண்டிலர்கொல் - மண்டிப் / பெடைச்சேவல் வன்கழுகு பேர்த்திட்டுக் குத்தும் / முடைச்சாகா டச்சிற் றுழி.
 Pope: They know not what the body is; with sandal paste and flowers they make it fine. Have they not seen, I pray, the vultures and their mates in flocks with busy beaks devour the body foul when the chariot-axle is snapt?
 Marked reading: Those who praise sandal paste and garlands without knowing what the body is: have they not seen vultures, male and female, crowd in and tear at the stinking cart once its axle breaks?
-Marker's nuance: Mudaliar reads the axle as the life and the cart as the body. The cart image recurs from 2, where wealth turned like a wheel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:201 -> manimekalai:30:1-6 type=QUALIFIES
 Note: After taking refuge, Manimekalai's teacher begins on the three jewels of Buddha, Dharma and Sangha; Soolamani 201 gives three things to hold after the refuge in 200: true seeing, knowledge and conduct.
@@ -185,7 +185,7 @@ Marker's event: The assembled people hear the teaching and are cleared of heart 
 Tamil: இருள்நீங்கி இன்பம் பயக்கும் மருள்நீங்கி / மாசறு காட்சி யவர்க்கு
 Pope: A clear, undimmed vision of things will deliver its possessors from the darkness of future births, and confer the felicity (of heaven).
 Marked reading: For those of stainless sight, who have left confusion behind, it removes darkness and brings joy.
-Marker's nuance: What is the darkness? Parimelazhagar says hell, Manakkudavar and Kalaignar say ignorance, and Pope's gloss says the darkness of future births. The verse leaves it as a word.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:396 -> manimekalai:17:33-48 type=QUALIFIES
 Note: Manimekalai traces Kayasandikai's elephant-fire to a named act, crushing an ascetic's fruit, and his curse; the Cintamani says only that sin came upon the ascetic in his penance.
@@ -625,7 +625,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தோல்போர்வை மேலும் தொளைபலவாய்ப் பொய்ம்மறைக்கும் / மீப்போர்வை மாட்சித் துடம்பானால் - மீப்போர்வை / பொய்ம்மறையாக் காமம் புகலாது மற்றதனைப் / பைம்மறியாப் பார்க்கப் படும்.
 Pope: If the body which, with a covering of skin above, possesses many apertures, owes its beauty only to that outward cloak that veils the false (the inner foulness), then is it fitting to say no word of lustful desire which hides the false from itself by the covering veil, but to regard that body as an undeveloped embryo.
 Marked reading: If the body, full of openings beneath its skin, is handsome only through an outer covering that hides its falsity, then without speaking desire one should look at it as a bag turned inside out.
-Marker's nuance: The commentators agree on the bag turned inside out; Pope instead renders பைம்மறி as 'an undeveloped embryo'. The verse asks for a change of viewpoint, not a change in the body.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2871 -> naladiyar:84 type=DEVELOPS
 Note: 2871 says the one who goes to another's wife is like a bright sword over his own neck and falls into heavy suffering; Naladiyar 84 says if caught the leg is cut, the family shamed and hell follows.
@@ -646,7 +646,7 @@ Marker's event: None
 Tamil: காணின் குடிப்பழியாம் கையுறின் கால்குறையும் / ஆணின்மை செய்யுங்கால் அச்சமாம் - நீள்நிரயத் / துன்பம் பயக்குமால் துச்சாரி, நீகண்ட / இன்பம் எனக்கெனைத்தால் கூறு.
 Pope: If any one see, disgrace lights on the house; if any hand should seize, leg's maimed; in the doing of the shameful deed is dread; it yields as fruit vast hell's affliction : tell me, O profligate, what measure of delight is thine ?
 Marked reading: If seen, the family is disgraced; if caught, a leg is cut off; the unmanly act itself is fear; and it yields long suffering in hell: tell me, profligate, what pleasure did you find?
-Marker's nuance: Mudaliar reads ஆணின்மை as the absence of the qualities that make a man, so the adulterer's daring is renamed unmanliness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:297 -> yasodhara_kaviyam:139 type=TENSION
 Note: The king who refuses to take a kid's life to save his own is the same Yasodharan that the muni names as caught in beast births for killing.
@@ -971,7 +971,7 @@ Marker's event: Civakan shows his wives a beggar shivering in rags with an outst
 Tamil: இடும்பைகூர் நெஞ்சத்தார் எல்லாரும் காண / நெடுங்கடை நின்றுழல்வ தெல்லாம் - அடம்பப்பூ / அன்னம் கிழிக்கும் அலைகடல் தண்சேர்ப்ப / முன்னை வினையாய் விடும்.
 Pope: Lord of the sea's cool shore, where amid the wave swans sport, tearing to shreds the Adambu flowers ! When those whose hearts are sore with urgent need standbegging, and wander through the long street, in sight of all, this is the fruit of former deeds.
 Marked reading: When people with aching hearts stand at the gates of great houses, begging in sight of everyone, all of that is their former deeds, lord of the cool shore where swans tear the adambu flowers.
-Marker's nuance: The address to the lord of the shore frames the quatrain as words spoken to a chieftain. Both commentators make the deeds evil ones from a former birth; the verse says only முன்னை வினை.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:160 -> siddhar:335 type=TENSION
 Note: The teller says that understanding that events arise from deeds gives true companions and joy; the Siddhar says the body is the enjoyment of deeds and joins those who think of Siva's feet.

@@ -36,7 +36,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: உப்பமைந் தற்றால் புலவி அதுசிறிது / மிக்கற்றால் நீள விடல்
 Pope: A little dislike is like salt in proportion; to prolong it a little is like salt a little too much.
 Marked reading: The friend says that sulking is like the right amount of salt, and letting it go on a little too long is like a little too much salt.
-Marker's nuance: The image puts sulking in the kitchen, as an everyday and necessary ingredient without any drama. The second line is exact: just a little too much is enough to spoil it. Kalaignar makes the measure a time span, and Parimelazhagar makes it knowing when desire is about to fade.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:66 -> purananuru:65 type=DEVELOPS
 Note: Both poems are on the death after Venni: 65 mourns the king who sat north ashamed of a back wound, and 66, addressed to the victor Karikal, says that king is better than him; both use the phrase புறப்புண் நாணி.
@@ -998,7 +998,7 @@ Marker's fields: akam/puram: puram; marker's thinai: kaanchi
 Tamil: இழைத்தநாள் எல்லை இகவா பிழைத்தெரிணஇக் / கூற்றம் குதித்துய்ந்தார் ஈங்கில்லை - ஆற்றப் / பெரும்பொருள் வைத்தீர், வழங்குமின், நாளைத் / தழீஇம் தழீஇம் தண்ணம் படும்.
 Pope: Man's days pass not their assigned bound. None here on earth have ever escaped death's power, made off and got free. O hoarder of ample wealth, dispense it! On the morn the funeral drum will sound.
 Marked reading: The appointed span of days cannot be exceeded and no one here has leapt clear of Death and escaped; you who hold great wealth, give it away, for tomorrow the funeral drum may sound.
-Marker's nuance: Mudaliar glosses the 'appointed day' as the lifespan set by past deeds, and cites Kural 269 for the verb குதித்தல், the very verb the verse uses to deny that anyone escapes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:389 -> akananuru:83 type=SAME_IMAGE
 Note: 389 describes Venkatam where a captured elephant calf is tied in the common while its mother grieves; Akananuru 83 shows Pulli's young men separating a calf from its wailing mother and tying it at the toddy houses of the Venkatam town.
@@ -1217,7 +1217,7 @@ Marker's fields: akam/puram: puram; marker's thinai: pothuviyal
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:12 -> kural:659 type=AGREES
 Note: 12 asks whether gifts made from others' land, taken so that it pains them, are dharma; Kural 659 says all that is taken with tears leaves with tears.

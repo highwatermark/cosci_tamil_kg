@@ -51,7 +51,7 @@ Marker's event: None
 Tamil: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண / அண்ணாத்தல் செய்யாது அளறு
 Pope: Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).
 Marked reading: The standing of life lies in not eating flesh; if one eats, hell doesn't open its mouth.
-Marker's nuance: The image is of a mouth that has swallowed and won't open to release. Parimelazhagar offers a population argument for உயிர்நிலை: creatures that are eaten dwindle while others multiply. Kalaignar takes அளறு as a mud pit, not the hell of the older commentators.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:6:562-589 -> kural:913 type=QUALIFIES
 Note: The idyll names the courtesans' many deceiving lies and hidden embraces and their draining of rich young men, but lists them among the splendours of the city; the Kural likens the false embrace of women who sell themselves to embracing a stranger's corpse in a dark room.
@@ -95,7 +95,7 @@ Marker's fields: akam/puram: mixed; marker's thinai: paadaan; uri: punarthal
 Tamil: பொருட்பெண்டிர் பொய்ம்மை முயக்கம் இருட்டறையில் / ஏதில் பிணந்தழீஇ அற்று
 Pope: The false embraces of wealth-loving women are like (hired men) embracing a strange corpse in a dark room.
 Marked reading: The false embrace of women of wealth is like embracing a stranger's corpse in a dark room.
-Marker's nuance: A quick reader takes the client to be holding a corpse, as Pope's couplet does. Parimelazhagar and Kalaignar make the woman the embracer: she is the hired bearer, and the unwanted client is the corpse she handles for pay. On that reading the disgust is hers, which complicates the chapter's usual stance.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:193 -> manimekalai:29:43-54 type=TENSION
 Note: The Buddhist teacher in the Manimekalai accepts only two means of knowledge, perception and inference; Neelakesi says a teacher who knew only through the senses and reasoning lacks subtle knowledge and his word is no scripture.
@@ -428,7 +428,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இறப்பச் சிறிதென்னா தில்லென்னா தென்றும் / அறப்பயன் யார்மாட்டும் செய்க - முறைப்புதவின் / ஐயம் புகூஉம் தவசி கடிஞைபோல் / பைய நிறைத்து விடும்.
 Pope: Say not ‘ 'tis passing little,' nor ‘ ' tis nought I give;' on all confer thy boon of virtuous charity, Like the dish the mendicant presents from door to door, by frequent doles 'twill be filled full.
 Marked reading: Never say 'it is too little' or 'I have nothing'; always do the good of giving, to anyone, for like the ascetic's bowl filled at door after door, it fills slowly.
-Marker's nuance: The bowl belongs to the one who receives, but it stands for what fills in the giver: Mudaliar says the fruit of virtue fills his life, Shanmuganar that good deeds accumulate.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:16:48-61 -> silappathikaram:17:17-26 type=DEVELOPS
 Note: The herders liken Kovalan and Kannaki to the dark god and the lamp of their clan who relieved his distress; in the next kaathai Maadari dances the kuravai of Krishna and Pinnai so that Kannaki may see it, to ward off a coming harm.
@@ -1168,7 +1168,7 @@ Marker's event: Manimekalai asks Aravanar for the true doctrine, and he begins t
 Tamil: எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள் / மெய்ப்பொருள் காண்பது அறிவு
 Pope: (True) knowledge is the perception concerning every thing of whatever kind, that that thing is the true thing.
 Marked reading: Whatever a thing is and of whatever nature, seeing the true thing in that thing is understanding.
-Marker's nuance: One of the Kural's best-known definitions, and it is doctrinally open. Parimelazhagar removes a Chera king's rank, lineage, looks and names as conventions, down to the elements and beyond, while Kalaignar asks only that we not be fooled by appearances. It is both a metaphysical and a practical line.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:16:91-112 -> silappathikaram:17:11-12 type=SAME_IMAGE
 Note: Kovalan meets a humped bull in the street and does not know it as an ill omen; in the next kaathai the herdswomen see the tears of their humped bull and say a harm is coming.
@@ -1490,7 +1490,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thinaimozhi_aimpathu:17 -> kural:872 type=QUALIFIES
 Note: Kural 872: take on the enmity of ploughmen whose plough is the bow rather than of those whose plough is the word. Thinaimozhi 17: the woman fears for her man passing the hamlets of those who live by ploughing with the bow, while her shoulders slacken because he left without grace.
@@ -1510,7 +1510,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: வில்லேர் உழவர் பகைகொளினும் கொள்ளற்க / சொல்லேர் உழவர் பகை
 Pope: Though you may incur the hatred of warriors whose ploughs are bows, incur not that of ministers whose ploughs are words.
 Marked reading: Though you take on the enmity of ploughmen whose plough is the bow, do not take on that of ploughmen whose plough is the word.
-Marker's nuance: A famous line, often read now as about writers and poets, but the older commentators don't read it that way. Parimelazhagar means those with counsel and policy, whose harm reaches one's descendants, and Manakkudavar means ministers. Kalaignar's 'learned' is the broadest. Both groups are 'ploughmen', borrowing the honour chapter 104 gives to that work.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:12:165-168 -> silappathikaram:20:74-91 type=TENSION
 Note: The hunters close their rite praying that the Pandya of Pothiyil wear the vetchi and ruin other lands; in Madurai the same king's sceptre fails and he falls dead before Kannaki.

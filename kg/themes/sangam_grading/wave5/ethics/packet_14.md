@@ -147,7 +147,7 @@ Marker's fields: domain: householder; count word: ஐவகை
 Tamil: தென்புலத்தார் தெய்வம் விருந்தொக்கல் தானென்றாங்கு / ஐம்புலத்தாறு ஓம்பல் தலை
 Pope: The chief (duty of the householder) is to preserve the five-fold rule (of conduct) towards the manes, the Gods, his guests, his relations and himself.
 Marked reading: To tend properly the five, namely ancestors, gods, guests, kin and oneself, is the chief duty.
-Marker's nuance: The self is last on a list of duties. Parimelazhagar's reason is that one must exist in order to do any virtue, so self-care is a moral requirement. Kalaignar replaces ancestors and gods with memory of the dead and honour for those who live well.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:264 -> kural:696 type=QUALIFIES
 Note: Kural 696 bids one know the king's mood and the time and say what is needed and not disliked; Pazhamozhi 264 says the wise, finding the king's favourable moment, will even use guile, as mothers soothe children with the moon.
@@ -271,7 +271,7 @@ Marker's fields: domain: all
 Tamil: தன்நெஞ் சறிவது பொய்யற்க பொய்த்தபின் / தன்நெஞ்சே தன்னைச் சுடும்
 Pope: Let not a man knowingly tell a lie; for after he has told the lie, his mind will burn him (with the memory of his guilt).
 Marked reading: Don't lie about what your own heart knows; once you lie, your own heart will burn you.
-Marker's nuance: The harm returns by the same organ of knowing. Parimelazhagar has the heart as a witness that brings on the sin's result, and Manakkudavar has it as remorse on seeing what the lie did to others. Kalaignar's 'conscience' is a modern word for the same thing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:70 -> naladiyar:300 type=AGREES
 Note: Naladiyar 300's tiger starves rather than eat a kill fallen on its left side; Pazhamozhi 70's tiger starves rather than graze grass. Both make the tiger's hunger the test of the excellent.
@@ -293,7 +293,7 @@ Marker's fields: domain: all
 Tamil: கடமா தொலைச்சிய கானுறை வேங்கை / இடம்வீழ்ந்த துண்ணா திறக்கும் - இடமுடைய / வானகம் கையுறினும் வேண்டார் விழுமியோர் / மானம் மழுங்க வரின்.
 Pope: The jungle-haunting tiger that slays the wild cow, refuses to eat and passes by what has fallen (of itself) in its path (i. e. carrion); so the excellent, though the wide realms of heaven were within their reach, would not desire them, if to be obtained (only) by the loss of honour. --------------
 Marked reading: The forest tiger that has killed a great beast will starve to death rather than eat it if it falls on its left; so the excellent would not want even wide heaven placed in their hands if it came at the dulling of their honour.
-Marker's nuance: Both commentators take கடமா as the elephant (Mudaliar also gives wild cow) and இடம் வீழ்ந்தது as falling on the left, citing a Purananuru poem on the tiger's custom; Pope reads a wild cow and carrion fallen in its path. Heaven itself, not just wealth, is refused.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:348 -> naladiyar:203 type=QUALIFIES
 Note: Naladiyar 203 says the great never refuse to bear those who depend on them; Pazhamozhi 348 says bearing them is useless unless their trouble is felt as one's own.
@@ -337,7 +337,7 @@ The marker flagged this verse's sense as uncertain.
 ### naladiyar:208: Naladiyar 208
 Tamil: முட்டிகை போல முனியாது வைகலும் / கொட்டியுண் பாரும் குறடுபோல் கைவிடுவர் / சுட்டுக்கோல் போல எரியும் புகுவரே / நட்டார் எனப்படு வார்.
 Marked reading: Those who pound at you every day like a hammer, eating off you, let go like tongs when the fire comes; those rightly called intimates enter the fire with you like the smith's poker.
-Marker's nuance: The three smithy tools sort people by how they behave in the heat. Mudaliar offers two readings of முனியாது, 'without tiring' or 'showing affection', and of கொட்டி, 'striking' or 'pestering'. Pope's translation is missing for this quatrain.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:1 -> kural:417 type=DEVELOPS
 Note: Kural 417 says men of deep heard learning do not speak folly even when mistaken; Thirikadugam says friendship with such men clears the tangle of words.
@@ -533,7 +533,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கோளாற்றக் கொள்ளாக் குளத்தின்கீழ்ப் பைங்கூழ்போல் / கேளீவ துண்டு கிளைகளோ துஞ்சுப / வாளாடு கூத்தியர் கண்போல் தடுமாறும் / தாளாளர்க் குண்டோ தவறு.
 Pope: As for kindred that feed upon what relatives give them they will die off like green grain below a tank, which does not hold a sufficient supply (of water). Is failure possible to men of energy that are quick in movement as the eyes of those who perform the sword-dance ?
 Marked reading: Like the green crop below a tank that does not hold back its water, kin live by what their relative gives and rest easy; can failure come to the energetic, who move as quickly as the eyes of women in the sword dance?
-Marker's nuance: Pope reads the first half in reverse: kin who live on handouts die off like crops under a tank that holds too little water. The Tamil supports Shanmuganar's 'rest' (துஞ்சுப) at least as well, so the verse probably praises the energetic as the one who feeds the family.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 The marker flagged this verse's sense as uncertain.
 
 ## LINK pazhamozhi_nanooru:161 -> kural:612 type=DEVELOPS

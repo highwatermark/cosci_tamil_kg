@@ -31,7 +31,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இறப்பச் சிறிதென்னா தில்லென்னா தென்றும் / அறப்பயன் யார்மாட்டும் செய்க - முறைப்புதவின் / ஐயம் புகூஉம் தவசி கடிஞைபோல் / பைய நிறைத்து விடும்.
 Pope: Say not ‘ 'tis passing little,' nor ‘ ' tis nought I give;' on all confer thy boon of virtuous charity, Like the dish the mendicant presents from door to door, by frequent doles 'twill be filled full.
 Marked reading: Never say 'it is too little' or 'I have nothing'; always do the good of giving, to anyone, for like the ascetic's bowl filled at door after door, it fills slowly.
-Marker's nuance: The bowl belongs to the one who receives, but it stands for what fills in the giver: Mudaliar says the fruit of virtue fills his life, Shanmuganar that good deeds accumulate.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:27 -> kural:542 type=DEVELOPS
 Note: Kural 542 says the world looks to the sky and the people to the sceptre; Nanmanikkadigai keeps both and adds the infant at the breast and Death looking to the world's end.
@@ -118,7 +118,7 @@ Marker's fields: domain: householder; count word: இம்மூன்றும
 Tamil: பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை
 Pope: The chief of all (the virtues) which authors have summed up, is the partaking of food that has been shared with others, and the preservation of the mainfold life of other creatures.
 Marked reading: Sharing one's food and sustaining many lives is the chief of all that the authors have gathered.
-Marker's nuance: Inside a chapter on not killing, the crown goes to a positive act of feeding, so non-harm here isn't only refraining. Parimelazhagar assigns the summary to renunciants, Manakkudavar says it is good for all faiths, and Kalaignar reads an egalitarian creed into it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:43 -> muthumozhikkanchi:11 type=DEVELOPS
 Note: Saying 11 says birth into a great house is known by ஈரம; saying 43 says kin-friendship without ஈரம் is no kin-friendship.
@@ -219,7 +219,7 @@ Marker's fields: domain: all
 Tamil: ஒல்லும் வகையான் அறவினை ஓவாதே / செல்லும்வாய் எல்லாஞ் செயல்
 Pope: As much as possible, in every way, incessantly practise virtue.
 Marked reading: As far as you are able, without stopping, do the work of virtue wherever it can go.
-Marker's nuance: ஒல்லும் வகையான் sets the measure by capacity, so the demand is relentless in duration but not impossible in scale. Parimelazhagar gives 'wherever' as mind, speech and body, while Kalaignar turns it into a requirement that all one's acts be virtuous.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:11 -> muthumozhikkanchi:12 type=DEVELOPS
 Note: Line 11 reads great birth from kindness; line 12 reads kindness from giving.
@@ -324,7 +324,7 @@ Marker's fields: domain: all
 Tamil: எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண் டும் / கண்ணென்ப வாழும் உயிர்க்கு
 Pope: Letters and numbers are the two eyes of man.
 Marked reading: What are called numbers and what are called letters, these two, are called the eyes of living beings.
-Marker's nuance: The verse says வாழும் உயிர்க்கு and doesn't restrict it. Parimelazhagar limits it to beings of special understanding and treats the two as tools for seeing the aims of life; Kalaignar goes further and makes them the test of being alive at all.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:95 -> kural:225 type=QUALIFIES
 Note: Kural 225 says the strength of the strong is enduring hunger, though it ranks below relieving others' hunger; Thirikadugam counts hunger that eats away wisdom as one of three forces that drive out good deeds.
@@ -399,7 +399,7 @@ Marker's fields: domain: all; count word: இம்மூவர்
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:24 -> nanmanikkadigai:37 type=AGREES
 Note: Both verses open with laughter among friends: in 24 its good grows there, in 37 it is sweet there.
@@ -457,7 +457,7 @@ The marker flagged this verse's sense as uncertain.
 ### naladiyar:279: Naladiyar 279
 Tamil: இரவலர் கன்றாக ஈவார்ஆ வாக / விரகிற் சுரப்பதாம் வண்மை - விரகின்றி / வல்லவர் ஊன்ற வடிஆபோல் வாய்வைத்துக் / கொல்லச் சுரப்பதாம் கீழ்.
 Marked reading: Liberality is to yield gladly, as a cow does to its calf, the askers being the calf and the givers the cow; the base yield, like a cow milked by force, only when strong men press and torment them.
-Marker's nuance: The same act, giving, is good or base by the way it comes out. Mudaliar records several readings of வாய் வைத்து: by many devices, by reviling, or with instruments. Pope's translation is missing for this quatrain.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:16 -> innaa_narpathu:40 type=QUALIFIES
 Note: Innaa Narpathu 40 calls fierceness in a man of self-restraint painful; verse 16 says anger is good before people without worth.
@@ -792,7 +792,7 @@ Marker's fields: domain: all
 Tamil: அவ்வித்து அழுக்காறு உடையானைச் செய்யவள் / தவ்வையைக் காட்டி விடும்
 Pope: Lakshmi envying (the prosperity) of the envious man will depart and introduce him to her sister.
 Marked reading: The fair goddess, grudging the envious man, will show him to her elder sister.
-Marker's nuance: The verse describes the goddess's act with the word for envy's own attitude, அவ்வித்து, so the envier gets what he gives. The elder sister is misfortune. Kalaignar distances himself by saying this is how people describe it. Parimelazhagar also records a different reading of the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:94 -> kural:265 type=DEVELOPS
 Note: Kural 265 says penance is pursued here because it gains whatever one wishes, as one wishes; 94 names one such wish, to stand firm, and says its seeker never leaves off penance.
@@ -863,7 +863,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கப்பி கடவதாக் காலைத்தன் வாய்ப்பெயினும் / குப்பை கிளைப்போவாக் கோழிபோல் - மிக்க / கனம்பொதிந்த நூல்விரித்துக் காட்டினும் கீழ்தன் / மனம்புரிந்த வாறே மிகும்.
 Pope: The fowl, though each morning duly you scatter broken grain into its very mouth, will ceaselessly scratch in the refuse-heap; so, though you expound and show the base man works of learning, full of weighty wisdom, he will but the more resolutely go on in the way in which his mind finds delight.
 Marked reading: As a hen keeps scratching the rubbish heap though grain is poured into its mouth each morning, so the base man, however you lay open books full of weighty meaning for him, goes further along the way his mind likes.
-Marker's nuance: மிகும் suggests excess, not just persistence: Mudaliar glosses it as going beyond bounds.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK iniyavai_narpathu:15 -> kural:148 type=DEVELOPS
 Note: Kural 148 calls not looking at another's wife great manhood and full conduct; Iniyavai 15 calls not looking after her a dignity that is very sweet.
@@ -1011,7 +1011,7 @@ Marker's fields: domain: all
 Tamil: சொல்தளர்ந்து கோல்ஊன்றிச் சோர்ந்த நடையினராய்ப் / பல்கழன்று பண்டம் பழிகாறும் - இல்செறிந்து / காம நெறிபடரும் கண்ணினார்க்கு இல்லையே / ஏம நெறிபடரு மாறு.
 Pope: Speech falters, they lean on a staff, and walk tottering, their teeth fall out; yet, till the vessel (the body) is scorned by all, they linger in the house, still indulging fond desires; to these no way of safety opens out.
 Marked reading: Those whose speech fails, who lean on a staff, walk unsteadily and lose their teeth, yet stay in the house with their eyes on desire until the body is scorned, have no way to the path of safety.
-Marker's nuance: Both commentators take the 'path of safety' as the way to release and இல்செறிந்து as clinging to household life, so the verse faults not old age but desire that outlives the body's capacity.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK elathi:2 -> kural:260 type=DEVELOPS
 Note: Kural 260 says all creatures worship the one who neither kills nor eats flesh; Elathi 2 says the one who has the right to kill and does not, and is not deluded by flesh, rises above gods as well as men.
@@ -1083,7 +1083,7 @@ Marker's fields: domain: all
 Tamil: இகலின் மிகலினிது என்பவன் வாழ்க்கை / தவலும் கெடலும் நணித்து
 Pope: Failure and ruin are not far from him who says it is sweet to excel in hatred.
 Marked reading: The life of one who says it is sweet to excel in hostility is close to failure and to ruin.
-Marker's nuance: The problem is the relish: என்பவன் indicts the person who enjoys conflict and not one drawn into it. Kalaignar gives 'easy' (எளிது) for the verse's 'sweet' (இனிது), which changes the charge from pleasure to overconfidence.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of domain, items, norm and the Pazhamozhi story (31 verses)
 

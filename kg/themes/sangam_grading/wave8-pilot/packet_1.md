@@ -141,7 +141,7 @@ Marker's event: The prince, with no rival left, is filled with the pleasure of h
 Tamil: நடுக்குற்றுத் தற்சேர்ந்தார் துன்பம் துடையார் / கொடுத்துத்தான் துய்ப்பினும் ஈண்டுங்கால் ஈண்டும் / மிடுக்குற்றுப் பற்றினும் நில்லாது செல்வம் / விடுக்கும் வினையுலந்தக் கால்.
 Pope: Though dread of want they do not relieve the woes of men who as suppliants draw near! Yet although men enjoy and give, wealth grows in growing time: cling to it, and yet it flies when former deeds that brought wealth have lost their power.
 Marked reading: Whether one ignores the misery of those who come trembling or gives and enjoys, wealth gathers when its time to gather comes; and however tightly it is held, it leaves when the good deeds that sent it run out.
-Marker's nuance: The argument removes the miser's motive: giving can't lose wealth that merit holds, and clutching can't keep wealth that merit has stopped holding. Mudaliar notes the variant இடுக்குற்று (clutching tight) for மிடுக்குற்று (with force).
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:201 -> akananuru:213 type=DEVELOPS
 Note: Both are a friend comforting a woman whose man has crossed the desert, and both argue that no gain could keep him: 201 says not even the Chola rice country, 213 not even the world of the worthy with its nectar.

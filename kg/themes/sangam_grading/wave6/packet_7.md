@@ -91,7 +91,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2314 -> civaka_cintamani:250 type=TENSION
 Note: Dharmadattan warned Kattiyangaran that a king is a fire that turns nectar or poison as it will; at his end Kattiyangaran says it is good or bad deeds that turn poison to nectar and nectar to poison.
@@ -439,7 +439,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK purananuru:47 -> kural:586 type=TENSION
@@ -488,7 +488,7 @@ Marker's event: None
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK naga_kumara_kaviyam:3 -> civaka_cintamani:4 type=SAME_IMAGE
 Note: Both poets defend flaws in speech by an image, the Cintamani's unwashed gem and this poem's lamp with smoke.
@@ -561,7 +561,7 @@ Marker's event: Arkakirti addresses his bow before the war.
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalittokai:9 -> akananuru:7 type=SAME_IMAGE
 Note: Both have a mother figure following an eloped girl and asking those on the road whether they saw her: in Akananuru 7 the foster mother asks a doe and a hill girl; in Kalittokai 9 the mother asks brahmin ascetics, who answer.
@@ -673,7 +673,7 @@ Marker's event: Civakan endures the four hot months standing in tapas.
 Tamil: சுடச்சுடரும் பொன்போல் ஒளிவிடும் துன்பஞ் / சுடச்சுட நோற்கிற் பவர்க்கு
 Pope: Just as gold is purified as heated in the fire, will those shine, who have endured the burning of pain (in frequent austerities).
 Marked reading: For those able to endure, pain burning them makes them shine, as gold shines the more it is burned.
-Marker's nuance: The doubled சுடச்சுட appears in both lines and makes the image of repeated firing audible. What the shining stands for is left open: for Parimelazhagar sin leaves and knowledge grows, for Manakkudavar deeds leave, and for Kalaignar it is fame.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:221 -> kural:55 type=QUALIFIES
 Note: Kural 55 praises the wife who rises worshipping her husband and not a god; Vijayai rises, worships the god's feet, and then goes to her lord's feet.
@@ -694,7 +694,7 @@ Marker's event: Vijayai makes her offering to the god and then goes to her husba
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:913 -> kural:367 type=DEVELOPS
 Note: Kural 367 says that if craving is cut off thoroughly, unfailing deeds (தவாவினை) come as one wishes; 913 pictures giving to suppliants as damming the sea called அவா, with தவாவினை at its shore.
@@ -1038,7 +1038,7 @@ Marker's event: Civakan completes his old man's guise with umbrella and staff.
 Tamil: சொல்தளர்ந்து கோல்ஊன்றிச் சோர்ந்த நடையினராய்ப் / பல்கழன்று பண்டம் பழிகாறும் - இல்செறிந்து / காம நெறிபடரும் கண்ணினார்க்கு இல்லையே / ஏம நெறிபடரு மாறு.
 Pope: Speech falters, they lean on a staff, and walk tottering, their teeth fall out; yet, till the vessel (the body) is scorned by all, they linger in the house, still indulging fond desires; to these no way of safety opens out.
 Marked reading: Those whose speech fails, who lean on a staff, walk unsteadily and lose their teeth, yet stay in the house with their eyes on desire until the body is scorned, have no way to the path of safety.
-Marker's nuance: Both commentators take the 'path of safety' as the way to release and இல்செறிந்து as clinging to household life, so the verse faults not old age but desire that outlives the body's capacity.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:289 -> civaka_cintamani:223 type=DEVELOPS
 Note: Vijayai dreamed that the asoka tree fell and was utterly gone; in 289 the king falls to the earth and goes out like the setting sun.

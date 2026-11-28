@@ -62,7 +62,7 @@ Marker's fields: akam/puram: puram; marker's thinai: pothuviyal
 Tamil: கடமா தொலைச்சிய கானுறை வேங்கை / இடம்வீழ்ந்த துண்ணா திறக்கும் - இடமுடைய / வானகம் கையுறினும் வேண்டார் விழுமியோர் / மானம் மழுங்க வரின்.
 Pope: The jungle-haunting tiger that slays the wild cow, refuses to eat and passes by what has fallen (of itself) in its path (i. e. carrion); so the excellent, though the wide realms of heaven were within their reach, would not desire them, if to be obtained (only) by the loss of honour. --------------
 Marked reading: The forest tiger that has killed a great beast will starve to death rather than eat it if it falls on its left; so the excellent would not want even wide heaven placed in their hands if it came at the dulling of their honour.
-Marker's nuance: Both commentators take கடமா as the elephant (Mudaliar also gives wild cow) and இடம் வீழ்ந்தது as falling on the left, citing a Purananuru poem on the tiger's custom; Pope reads a wild cow and carrion fallen in its path. Heaven itself, not just wealth, is refused.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:230 -> kural:1093 type=QUALIFIES
 Note: In both the girl looks and bows her head; the Kural takes it as water poured into the bond, while here the bowed head with checked tears leaves the hero in pain.
@@ -206,7 +206,7 @@ Teaches: In both a life is not worth keeping once the thing that gave it worth i
 Tamil: சாதலின் இன்னாத தில்லை இனிததூஉம் / ஈதல் இயையாக் கடை
 Pope: Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.
 Marked reading: Nothing is more bitter than dying, yet even that is sweet when giving is out of reach.
-Marker's nuance: The chapter's last ranking sets giving above life. Parimelazhagar's reason is that it frees one from a bodily burden no use to anyone. This is hyperbole about value, not advice to die, and Kalaignar softens it to a comparison of pains.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:968: Kural 968
 Tamil: மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை பெருந்தகைமை / பீடழிய வந்த இடத்து
@@ -434,7 +434,7 @@ Marker's fields: akam/puram: puram; marker's thinai: pothuviyal
 Tamil: பண்புடையார்ப் பட்டுண்டு உலகம் அதுஇன்றேல் / மண்புக்கு மாய்வது மன்
 Pope: The (way of the) world subsists by contact with the good; if not, it would bury itself in the earth and perish.
 Marked reading: The world exists by resting upon those of courtesy; otherwise it would enter the earth and perish.
-Marker's nuance: Parimelazhagar makes உலகம் here the way of the world, not the planet. Kalaignar makes it a should: worldly practices ought to depend on such people. A claim about reality becomes a recommendation.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:198 -> purananuru:199 type=SAME_IMAGE
 Note: 198 has the poet long for the king's grace like the bird that longs for a raindrop; 199 likens suppliants to birds that return daily to a fruiting banyan.
@@ -774,7 +774,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:55 -> akananuru:246 type=SAME_IMAGE
 Note: Both use the battle at Venni: in 246 the uproar of Karikalan's victory measures the town's gossip, in 55 the defeated Chera's death measures a mother's grief.
@@ -874,7 +874,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK purananuru:184 -> kural:552 type=DEVELOPS

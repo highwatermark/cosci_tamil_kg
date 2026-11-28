@@ -151,7 +151,7 @@ Marker's fields: akam/puram: puram; marker's thinai: kaanchi
 Tamil: இழைத்தநாள் எல்லை இகவா பிழைத்தெரிணஇக் / கூற்றம் குதித்துய்ந்தார் ஈங்கில்லை - ஆற்றப் / பெரும்பொருள் வைத்தீர், வழங்குமின், நாளைத் / தழீஇம் தழீஇம் தண்ணம் படும்.
 Pope: Man's days pass not their assigned bound. None here on earth have ever escaped death's power, made off and got free. O hoarder of ample wealth, dispense it! On the morn the funeral drum will sound.
 Marked reading: The appointed span of days cannot be exceeded and no one here has leapt clear of Death and escaped; you who hold great wealth, give it away, for tomorrow the funeral drum may sound.
-Marker's nuance: Mudaliar glosses the 'appointed day' as the lifespan set by past deeds, and cites Kural 269 for the verb குதித்தல், the very verb the verse uses to deny that anyone escapes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalittokai:27 -> kural:216 type=SAME_IMAGE
 Note: Kural 216 likens the wealth of the generous man to a fruit tree ripening in the town; Kalittokai 27 likens the riverbank trees flourishing in spring to the wealth of a man who gives without stint and lives by virtue.
@@ -193,7 +193,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:142 -> kural:1207 type=TENSION
 Note: Ainkurunuru 142's heroine resolves not to think of the shore lord so that her eyes may sleep; in Kural 1207 the woman says she does not know how to forget and asks what would become of her if she did.
@@ -299,7 +299,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: irangal
 Tamil: வாராக்கால் துஞ்சா வரின்துஞ்சா ஆயிடை / ஆரஞர் உற்றன கண்
 Pope: When he is away they do not sleep; when he is present they do not sleep; in either case, mine eyes endure unbearable agony.
 Marked reading: The woman says that when he doesn't come her eyes don't sleep, and when he does they still don't sleep, so either way they suffer terribly.
-Marker's nuance: Parimelazhagar supplies the two reasons: they stay up watching for him, and when he is there they stay up for fear he'll leave. Kalaignar's gloss reads this more generally, as the lot of all lovers' eyes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:129 -> kural:1151 type=DEVELOPS
 Note: Kural 1151 says: if you are not leaving, tell me; tell your quick return to those who will still be alive; Natrinai 129 mocks as a great joke the man who says he will go and that we will live on at home until he returns.
@@ -622,7 +622,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: இம்மைப் பிறப்பில் பிரியலம் என்றேனாக் / கண்நிறை நீர்கொண் டனள்
 Pope: When I said I would never part from her in this life her eyes were filled with tears.
 Marked reading: The man says he told her they wouldn't part in this birth, and her eyes filled with tears.
-Marker's nuance: A promise made in the language of rebirth backfires on its own qualifier: 'in this birth' implies 'not in the next'. Both Parimelazhagar and Manakkudavar explain it so. Kalaignar has her ask 'is there a next birth, then?', which is a modern touch that isn't in the verse. Rebirth is taken for granted, as material for a joke.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK paripadal:2:20-35 -> paripadal:1:1-13 type=DEVELOPS
 Note: Paripadal 1.1-5 addresses Thirumal with Balarama's emblems as one god (ஒரு குழை ஒருவனை); Paripadal 2.20-23 names the conch-white palmyra-banner brother as a second figure and leaves open whether Thirumal is his younger or his elder.
@@ -918,7 +918,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: நாணால் உயிரைத் துறப்பர் உயிர்ப்பொருட்டால் / நாண்துறவார் நாணாள் பவர்
 Pope: The modest would rather lose their life for the sake of modesty than lose modesty for the sake of life.
 Marked reading: Those ruled by shame will give up life for shame, and won't give up shame for life.
-Marker's nuance: The syntax folds on itself like the choice it describes. நாணாள்பவர் can be 'those who wield shame', as a commander does, and not those who are ruled by it. Kalaignar glosses the object as மானம், showing how closely the two virtues run.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:10:158-169 -> kural:90 type=QUALIFIES
 Note: The Kural says a guest wilts at a host's changed face; in the idyll the hill people take the troupe in as kin without asking who they are and speak sweet words to end the loneliness of a far country, but only after the troupe says it is the Vel's musicians.

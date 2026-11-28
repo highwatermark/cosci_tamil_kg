@@ -203,7 +203,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: உள்கூர் பசியால் உழைநசைஇச் சென்றார்கட்கு / உள்ளூ ரிருந்துமோன் றாற்றாதான் - உள்ளூர் / இருந்துயிர் கொன்னே கழியாது தான்போய் / விருந்தினன் ஆதலே நன்று.
 Pope: Although he dwells within the village, and sees the poor draw nigh with hungry soul desiring aid, he yields them none : why then in the village does he vainly pass his days? It were better he went to be a guest himself !
 Marked reading: One who lives in his own village but can give nothing to those who come to him driven by hunger had better go away and be a guest somewhere than waste his life staying there.
-Marker's nuance: Who is meant decides the tone. On Mudaliar's reading it is advice to a poor man, matching 288; on Shanmuganar's and Pope's it is scorn for a miser, and Shanmuganar lets 'guest' also mean a guest of the other world, that is, death.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:303 -> kural:774 type=SAME_IMAGE
 Note: 303's speaker killed an elephant yesterday and now waits for a young rider's spear in his chest; Kural 774's warrior sends his spear off with an elephant and laughs as he pulls a spear from his own body.
@@ -650,7 +650,7 @@ Teaches: Fear and love differ, but the books value the same intimacy in opposite
 Tamil: இமையாரின் வாழினும் பாடிலரே இல்லாள் / அமையார்தோள் அஞ்சு பவர்
 Pope: They that fear the bamboo-like shoulders of their wives will be destitute of manliness though they may flourish like the Gods.
 Marked reading: Even if they live like the gods, those who fear the bamboo-like shoulders of their wives have no worth.
-Marker's nuance: The bamboo epithet is usually praise, but here it makes the fear ridiculous: Parimelazhagar takes it to show how slight the object of terror is, and contrasts it with warriors' shoulders. Kalaignar again limits the verse, to a wife lacking wisdom and character.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:1103: Kural 1103
 Tamil: தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல் / தாமரைக் கண்ணான் உலகு
@@ -751,7 +751,7 @@ Marker's fields: akam/puram: puram; marker's thinai: pothuviyal
 Tamil: பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை
 Pope: The chief of all (the virtues) which authors have summed up, is the partaking of food that has been shared with others, and the preservation of the mainfold life of other creatures.
 Marked reading: Sharing one's food and sustaining many lives is the chief of all that the authors have gathered.
-Marker's nuance: Inside a chapter on not killing, the crown goes to a positive act of feeding, so non-harm here isn't only refraining. Parimelazhagar assigns the summary to renunciants, Manakkudavar says it is good for all faiths, and Kalaignar reads an egalitarian creed into it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:206 -> kural:1060 type=QUALIFIES
 Note: 206 shows the bard leaving in pride when kept waiting at the gate; Kural 1060 says the asker should not be angry when refused, since his own want shows wealth is hard to come by.
@@ -1112,7 +1112,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: எழுபிறப்பும் தீயவை தீண்டா பழிபிறங்காப் / பண்புடை மக்கட் பெறின்
 Pope: The evils of the seven births shall not touch those who abtain children of a good disposition, free from vice.
 Marked reading: Evils will not touch one for seven births, if one has children of good character who bring no blame.
-Marker's nuance: The verse assumes a child's character can protect a parent across births. Kalaignar's reading turns seven births into seven generations, which reverses the direction from the parent's future to the descendants', but no aligned Parimelazhagar or Manakkudavar comment is available to set against it here.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:258 -> akananuru:142 type=SAME_IMAGE
 Note: Both are the man speaking to his heart about a night meeting and both name Nannan's fortress Paazhi.
@@ -1505,7 +1505,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:165 -> kural:233 type=AGREES
 Note: 165 opens: those who wished to last in an unlasting world set up their fame and died; Kural 233 says nothing in the world stands undying except towering fame.

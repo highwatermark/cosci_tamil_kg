@@ -740,7 +740,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: வில்லேர் உழவர் பகைகொளினும் கொள்ளற்க / சொல்லேர் உழவர் பகை
 Pope: Though you may incur the hatred of warriors whose ploughs are bows, incur not that of ministers whose ploughs are words.
 Marked reading: Though you take on the enmity of ploughmen whose plough is the bow, do not take on that of ploughmen whose plough is the word.
-Marker's nuance: A famous line, often read now as about writers and poets, but the older commentators don't read it that way. Parimelazhagar means those with counsel and policy, whose harm reaches one's descendants, and Manakkudavar means ministers. Kalaignar's 'learned' is the broadest. Both groups are 'ploughmen', borrowing the honour chapter 104 gives to that work.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:314 -> kar_narpathu:12 type=TENSION
 Note: Kar Narpathu 12 has the friend say that his coming is certain, shown beyond doubt by the dark clouds that rise every day; in Kuruntokai 314 the full rain cloud flashes lightning at evening and the heroine says he still does not come. On this reading the sign the friend calls certain has failed.
@@ -879,7 +879,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK natrinai:320 -> purananuru:158 type=QUALIFIES

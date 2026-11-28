@@ -53,6 +53,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import book_marks as bm  # noqa: E402
+import witness_rights as rights  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE = ROOT / "kg" / "core"
@@ -171,7 +172,7 @@ def book_of(vid):
 
 def flag_lines_of(flags):
     return [f"FLAG {f['kind']}" + (f" line {f['line']}" if f.get("line") else "")
-            + f": {' '.join(str(f.get('detail') or '').split())}" for f in flags]
+            + f": {' '.join(str(f.get('detail') or '').split())}" for f in flags if rights.public_passage(str(f.get('detail') or ''))]
 
 
 def colophon_line(col):
@@ -306,9 +307,10 @@ class Corpus:
         fs = fieldset(b) if b in MARKED_BOOKS else None
         if b == "bharathi":
             fs = self.new_resolve(vid)[0]["field_set"]
-        out = [f"Marked reading: {m.get('reading')}"]
-        if m.get("nuance"):
-            out.append(f"Marker's nuance: {m['nuance']}")
+        out = [f"Marked reading: {rights.public_reading(vid, m.get('reading'))}"]
+        nuance = rights.public_nuance(vid, m.get("nuance"))
+        if nuance:
+            out.append(f"Marker's nuance: {nuance}")
         if fs in ("sangam", "akam", "puram", "devotional"):
             facts = [f"akam/puram: {m.get('akam_puram')}", f"marker's thinai: {m.get('thinai')}"]
             if m.get("uri"):
@@ -350,7 +352,7 @@ class Corpus:
                 out.append(f"Unit note: {m['unit_note']}")
         if m.get("uncertain"):
             out.append("The marker flagged this verse's sense as uncertain.")
-        return out
+        return [line for line in out if rights.public_passage(line, b)]
 
     def block(self, vid):
         b = book_of(vid)
@@ -393,9 +395,10 @@ class Corpus:
         if b in ("kural", "naladiyar") and n.get("pope"):
             p = n["pope"]
             out.append("Pope: " + (p.get("gloss") or " / ".join(p.get("couplet", [])) if isinstance(p, dict) else p))
-        out.append(f"Marked reading: {n.get('reading')}")
-        if n.get("nuance"):
-            out.append(f"Marker's nuance: {n['nuance']}")
+        out.append(f"Marked reading: {rights.public_reading(vid, n.get('reading'))}")
+        nuance = rights.public_nuance(vid, n.get("nuance"))
+        if nuance:
+            out.append(f"Marker's nuance: {nuance}")
         if n.get("uncertain"):
             out.append("The marker flagged this verse's sense as uncertain.")
         return out
@@ -438,13 +441,20 @@ def split_note(note):
     return " ".join(parts[:-1]), parts[-1]
 
 
-def calibration_pool(rng):
+def public_link_field(value, a, b):
+    books = {book_of(a), book_of(b)}
+    return all(rights.public_passage(text, book) for text in rights.strings(value) for book in books)
+
+
+def calibration_pool(rng, current_run):
     pool = {g: [] for g in ("sound", "weak", "forced", "wrong")}
     for b in ("kural", "naladiyar"):
         for e in read_jsonl(ROOT / "kg" / b / "edges.jsonl"):
             if "audit" not in e or "note" not in e or e["audit"] not in pool:
                 continue
             if b == "naladiyar" and not e.get("cross_book"):
+                continue
+            if not public_link_field(e["note"], e["s"], e["o"]):
                 continue
             sp = split_note(e["note"])
             if sp:
@@ -455,6 +465,9 @@ def calibration_pool(rng):
     # links around it (popped first). Any key.json under sangam_grading counts (rounds and pilots).
     sangam = {g: [] for g in pool}
     for kp in sorted((ROOT / "kg" / "themes" / "sangam_grading").rglob("key.json")):
+        models = kp.parent / "models.json"
+        if kp.parent.resolve() == current_run.resolve() or (models.is_file() and json.loads(models.read_text()).get("status") == "failed-pilot"):
+            continue
         grades = {}
         for f in kp.parent.glob("graded/packet_*.json"):
             try:
@@ -466,6 +479,8 @@ def calibration_pool(rng):
                 grades.setdefault((x.get("a"), x.get("b")), []).append(x.get("grade"))
         for k in json.loads(kp.read_text(encoding="utf-8")):
             if "a" not in k:
+                continue
+            if not all(public_link_field(k.get(f), k["a"], k["b"]) for f in ("note", "teaches")):
                 continue
             gs = grades.get((k["a"], k["b"]), [])
             if k.get("kind") == "proposal" and len(gs) >= 2 and len(set(gs)) == 1 and gs[0] in pool:
@@ -579,6 +594,9 @@ def build(out, chs, rng, corpus, pool, brief, pilot=False):
                     item[f] = l[f]
             if fieldset(book, c) == "narrative":
                 item["bridge"] = book_of(b) not in NEW or NEW[book_of(b)][0] != "narrative"
+            for field in ("note", "teaches", "list_adds", "gains"):
+                if not public_link_field(item.get(field), a, b):
+                    raise ValueError(f"{a} -> {b} needs an independent {field} before grading")
             props.append(item)
         retags += part_b_items(book, c, d)
     if not props and not retags:
@@ -587,7 +605,7 @@ def build(out, chs, rng, corpus, pool, brief, pilot=False):
     rng.shuffle(props)
     rng.shuffle(retags)
     if "pool" not in pool:  # drawn after the first shuffles, so a one-brief run keeps the old random sequence
-        pool["pool"] = calibration_pool(rng)
+        pool["pool"] = calibration_pool(rng, out)
     cal = pool["pool"]
     n = max(1, math.ceil(len(props) / PER_PACKET))
     link_packets = [props[i::n] for i in range(n)] if props else [[]]

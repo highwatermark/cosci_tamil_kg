@@ -126,7 +126,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kar_narpathu:8 -> kar_narpathu:7 type=DEVELOPS
 Note: Verse 7 gives the purpose of his journey as giving to seekers and destroying foes; verse 8 gives it as lasting fame in this earthly world.
@@ -687,7 +687,7 @@ Marker's fields: domain: all
 Tamil: உளரென்னும் மாத்திரையர் அல்லால் பயவாக் / களரனையர் கல்லா தவர்
 Pope: The unlearned are like worthless barren land: all that can be said of them is, that they exist.
 Marked reading: The unlearned can only be said to exist; beyond that they are like barren saline land that yields nothing.
-Marker's nuance: உளர் என்னும் மாத்திரையர் reduces a person to the bare fact of being said to exist. Kalaignar's walking corpses is stronger than the verse's image, which is about yield.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:66 -> sirupanchamoolam:68 type=DEVELOPS
 Note: 66 rejects the outward marks of ascetics; 68 rejects four austerities and keeps only restraint of the five senses.
@@ -771,7 +771,7 @@ Marker's fields: domain: all
 Tamil: ஒல்லும் வகையான் அறவினை ஓவாதே / செல்லும்வாய் எல்லாஞ் செயல்
 Pope: As much as possible, in every way, incessantly practise virtue.
 Marked reading: As far as you are able, without stopping, do the work of virtue wherever it can go.
-Marker's nuance: ஒல்லும் வகையான் sets the measure by capacity, so the demand is relentless in duration but not impossible in scale. Parimelazhagar gives 'wherever' as mind, speech and body, while Kalaignar turns it into a requirement that all one's acts be virtuous.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:57 -> kural:471 type=DEVELOPS
 Note: Kural 471 says to weigh the strength of the deed, oneself, the opponent and allies before acting; verse 57 says the minister acts after measuring his own state, the work, the opponents' state and the order of things.
@@ -1133,7 +1133,7 @@ Marker's fields: domain: householder (a wife); count word: இம்மூன்
 Tamil: மங்கலம் என்ப மனைமாட்சி மற்று அதன் / நன்கலம் நன்மக்கட் பேறு
 Pope: The excellence of a wife is the good of her husband; and good children are the jewels of that goodness.
 Marked reading: They call a home's excellence its blessing, and good children its fine ornament.
-Marker's nuance: Parimelazhagar says this verse prepares for the next chapter by naming the wife's ornament. Children are ornaments here and do not yet have the value they get in chapter 7. Kalaignar takes மனைமாட்சி as the family's culture and not specifically the wife's.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:19 -> nanmanikkadigai:16 type=QUALIFIES
 Note: Verse 16 says the learned man crosses the deep of the assembly; verse 19 says that if the learned man shakes, the meaning shakes.

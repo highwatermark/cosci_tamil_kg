@@ -170,7 +170,7 @@ Marker's event: None
 Tamil: நார்த்தொடுத் தீர்க்கிலென் நன்றாய்ந் தடக்கிலென் / பார்த்துழிப் பெய்யிலென் பல்லோர் பழிக்கிலென் / தோற்பையுள் நின்று தொழிலறச் செய்தூடும் / கூத்தன் புறப்பட்டக் கால்.
 Pope: When the 'soul', that, taking its stand in this skin clad frame, has fully wrought its works, and partaken of life's experiences, has gone forth, what matters it whether you attach ropes to the body and drag it away, or carefully bury it, or throw it aside in any place you light upon, or if many revile the departed ?
 Marked reading: Once the dancer who stayed in this skin bag and did its work has left, what does it matter whether the body is dragged off with a rope, buried with care, thrown anywhere or reviled by many?
-Marker's nuance: The life is a performer and the body a costume; once it has gone, the treatment of the remains has no meaning. Mudaliar lists several readings of ஊட்டும், among them the life enjoying, or being made to enjoy, the fruit of its deeds.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kural:741 -> kural:775 type=TENSION
 Note: 741 allows that a ruler may fear and protect himself behind walls. 775 counts even a blink before a spear as flight.
@@ -432,7 +432,7 @@ Marker's event: None
 Tamil: ஆட்பார்த் துழலும் அருளில்கூற் றுண்மையால் / தோட்கோப்புக் காலத்தால் கொண்டுய்ம்மின் - பீட்பிதுக்கிப் / பிள்ளையைத் தாய்அலறக் கோடலான் மற்றதன் / கள்ளம் கடைப்பிடித்தல் நன்று.
 Pope: Relentless death is roaming round, and eyes his man! 'Tis true. Take up your wallet, scape betimes. He bears away the new-born babe, while the mother sorely laments. It is good to bear in mind his guile. --------
 Marked reading: Since merciless Death roams looking for his people, take provisions for the journey in good time; it is well to keep his stealth in mind, for he takes even the unborn child while its mother wails.
-Marker's nuance: Mudaliar reads தோட்கோப்பு, a bundle carried on the shoulder, as the good deeds one needs for the next world; Pope renders it 'wallet'. The verse leaves the provisions as a figure.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:7:21-28 -> ainkurunuru:42 type=TENSION
 Note: In the Ainkurunuru the wife begins to push away her husband's chest, broad as the Kaveri's full flood, in sulking; in the vari the Kaveri herself is the wife who never sulks at the Chola's other unions.
@@ -743,7 +743,7 @@ Unit note: Boundary moved from 192 to 190: the false theses end at வேறு 
 Tamil: சொற்றாற்றுக் கொண்டு சுனைத்தெழுதல் காமுறுவர், / கற்றாற்றல் வன்மையும் தாம்தேறார் - கற்ற / செலவுரைக்கும ஆறறியார் தோற்ப தறியார் / பலவுரைக்கும் மாந்தர் பலர்.
 Pope: Many are the men that utter many things,—who long to raise up (in debate), from mere love of talking and an itching tongue; who do not themselves apprehend the power and might of learning; who know not the way to utter with penetrating force whatthey have learnt; and who know not what defeat means.
 Marked reading: Many people talk at length: they itch to rise and debate on the strength of a word, cannot judge the power of learning, do not know how to make what they learned reach the hearer, and do not know when they are beaten.
-Marker's nuance: Mudaliar gives several ways to divide the opening words, one of them 'with words for goads', which Shanmuganar follows. The last failure, not knowing defeat, is what keeps the talk going.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:9:1-28 -> silappathikaram:23:161-176 type=QUALIFIES
 Note: Saathan says gods give no boon to those without tapas; the goddess of Madurai later says that when a former deed comes in wrath, tapas does not help those not upright.

@@ -128,23 +128,39 @@ def short(node_id):
 
 
 PUBLIC_DOMAIN_COMMENTATORS = {"parimelazhagar", "manakkudavar"}
+rights = load_module("witness_rights", "witness_rights.py")
+public_note = rights.public_note
+
+
+def public_prose(value, books, field=None):
+    """Interpret an attribution in the context of every book the annotation covers."""
+    if value and any(not public_note(value, book) for book in books):
+        return f"{field} withheld from public display." if field else ""
+    return value
+
+
+def link_text(value, edge, field=None):
+    books = {edge[key].split(":", 1)[0] for key in ("s", "o")}
+    return public_prose(value, books, field)
 
 
 def kept_book(book, folder, part):
-    """The five kept graphs, exported as before."""
+    """Project the five kept graphs onto the public Atlas fields."""
     prefix = KEPT[book]
     nodes = read_jsonl(folder / "nodes.jsonl")
     edges = read_jsonl(folder / "edges.jsonl")
     for n in nodes:
         if n["type"] == "Chapter":
-            part["chapters"][f"{prefix}:{n['number']}"] = {"book": book, "num": n["number"], "title": n["title"],
-                                                           "section": n["section"], "theme": n["theme"]}
+            part["chapters"][f"{prefix}:{n['number']}"] = {
+                "book": book, "num": n["number"], "title": public_note(n["title"], book),
+                "section": n["section"], "theme": public_note(n["theme"], book)}
         elif n["type"] == "Concept":
-            part["concepts"][n["id"].split(":")[1]] = {"tamil": n.get("tamil", ""), "gloss": n.get("gloss", "")}
+            part["concepts"][n["id"].split(":")[1]] = {
+                "tamil": n.get("tamil", ""), "gloss": public_note(n.get("gloss", ""), book)}
         elif n["type"] == "Verse":
             pope = n["pope"]["gloss"] if isinstance(n["pope"], dict) else n["pope"]
-            v = {"book": book, "num": n["number"], "t": n["tamil"], "p": pope, "r": n["reading"],
-                 "n": n["nuance"], "x": int(n["contested"]), "u": int(n["uncertain"]),
+            v = {"book": book, "num": n["number"], "t": n["tamil"], "p": pope, "r": rights.public_reading(n["id"], n["reading"]),
+                 "n": rights.public_nuance(n["id"], n["nuance"]), "x": int(n["contested"]), "u": int(n["uncertain"]),
                  "f": int(n.get("text_needs_review", False)), "c": [], "pos": []}
             if book == "siddhar":
                 v["who"] = n["siddhar"]
@@ -155,21 +171,27 @@ def kept_book(book, folder, part):
         elif e["p"] == "EXPRESSES":
             part["verses"][short(e["s"])]["c"].append(e["o"].split(":")[1])
         elif e["p"] == "READS":
-            who = e["s"].split(":")[1]
-            # Quote only the medieval commentators; modern commentaries are in copyright (read, never quoted).
-            quote = e["quote"] if who in PUBLIC_DOMAIN_COMMENTATORS else ""
-            part["verses"][short(e["o"])]["pos"].append([who, e["position"], quote])
+            category, _, who = e["s"].partition(":")
+            if (book == "kural" and e["o"].startswith("kural:") and category == "commentator"
+                    and who in PUBLIC_DOMAIN_COMMENTATORS):
+                position = public_note(e["position"], book)
+                part["verses"][short(e["o"])]["pos"].append([who, position, e["quote"]])
         elif "note" in e:
             part["links"].append({"a": short(e["s"]), "b": short(e["o"]), "type": e["p"].lower(),
-                                  "note": e["note"], "grade": e["audit"], "better": e.get("audit_better_type")})
+                                  "note": link_text(e["note"], e, "Link note"), "grade": e["audit"],
+                                  "better": link_text(e.get("audit_better_type"), e)})
     threads = []
     if (folder / "threads.json").exists():
         names = {"k": "Kural", "n": "Naladiyar", "t": "Tirumanthiram", "p": "Thiruppugazh", "s": "Siddhars"}
         for t in json.loads((folder / "threads.json").read_text(encoding="utf-8")):
             pairs = [[short(x) if isinstance(x, str) else f"{prefix}:{x}" for x in pair] for pair in t["links"]]
-            books = sorted({names[x.split(":")[0]] for pair in pairs for x in pair}, key=list(names.values()).index)
-            threads.append({"id": t["id"], "title": t["title"], "claim": t["claim"], "grade": t["audit_grade"],
-                            "links": pairs, "books": books, "limits": t.get("limits", ""), "issue": t.get("audit_issue", "")})
+            prefixes = {x.split(":")[0] for pair in pairs for x in pair}
+            books = [name for code, name in names.items() if code in prefixes]
+            sources = {b for b, code in KEPT.items() if code in prefixes} | {book}
+            threads.append({"id": t["id"], "title": public_prose(t["title"], sources),
+                            "claim": public_prose(t["claim"], sources), "grade": t["audit_grade"],
+                            "links": pairs, "books": books, "limits": public_prose(t.get("limits", ""), sources),
+                            "issue": public_prose(t.get("audit_issue", ""), sources)})
     return threads
 
 
@@ -220,13 +242,15 @@ def group_book_verses(group, part, bm, marker, field_sets):
             b = n["book"]
             if b not in secs:
                 secs[b] = chapter_sections(b, bm)
-            part["chapters"][short(n["id"])] = {"book": b, "num": n["number"], "title": n["title"],
-                                               "section": secs[b].get(n["number"], BOOKS[b][2]), "theme": n["theme"]}
+            part["chapters"][short(n["id"])] = {
+                "book": b, "num": n["number"], "title": public_note(n["title"], b),
+                "section": secs[b].get(n["number"], BOOKS[b][2]), "theme": public_note(n["theme"], b)}
         elif n["type"] == "Verse":
             b = n["book"]
             order[b] += 1
             nm, lb = verse_name(n)
-            v = {"book": b, "num": order[b], "t": n["tamil"], "p": "", "r": n["reading"], "n": n["nuance"] or "",
+            v = {"book": b, "num": order[b], "t": n["tamil"], "p": "", "r": rights.public_reading(n["id"], n["reading"]),
+                 "n": rights.public_nuance(n["id"], n["nuance"] or ""),
                  "x": 0, "u": int(n["uncertain"]), "f": int(n["text_needs_review"]), "c": [], "pos": [],
                  "nm": nm, "lb": lb}
             model = n["marker_model"]
@@ -257,7 +281,7 @@ def group_book_verses(group, part, bm, marker, field_sets):
                         things = thing if isinstance(thing, list) else [thing]
                         forms = " ".join(x.get("form", "") for x in things if isinstance(x, dict))
                         gloss = d.get("tenor") if field == "ullurai" else d.get("sense")
-                        v["dv"].append([field, forms, d.get("status"), d.get("graders_agree"), gloss or ""])
+                        v["dv"].append([field, forms, d.get("status"), d.get("graders_agree"), public_note(gloss or "", b)])
                 for field in n.get("devices_grader_only") or []:
                     v["dv"].append([field, "", "grader_only", None, ""])
             elif fs == "ethics":
@@ -265,19 +289,25 @@ def group_book_verses(group, part, bm, marker, field_sets):
                 pz = n.get("pazhamozhi")
                 if isinstance(pz, dict):
                     st = pz.get("story") or {}
-                    v["pz"] = [pz.get("proverb") or "", pz.get("literal") or "", pz.get("applied_to") or "",
-                               st.get("kind") or "", st.get("who") or "", st.get("act") or ""]
+                    v["pz"] = [pz.get("proverb") or "", public_note(pz.get("literal") or "", b),
+                               public_note(pz.get("applied_to") or "", b), st.get("kind") or "",
+                               public_note(st.get("who") or "", b), public_note(st.get("act") or "", b)]
                 nr = n.get("norm")
                 if isinstance(nr, dict):
-                    v["nr"] = [nr.get("kinds") or [], nr.get("note") or ""]
+                    v["nr"] = [nr.get("kinds") or [], public_note(nr.get("note") or "", b)]
             elif fs == "song":
                 v.update({"vo": n["voice"], "cl": [], "ec": []})
-                for field, key in (("voice_note", "vn"), ("akam_frame", "af"), ("deity", "dy"), ("place", "pl")):
+                if n.get("voice_note"):
+                    v["vn"] = public_note(n["voice_note"], b)
+                if frame := n.get("akam_frame"):
+                    v["af"] = {k: public_note(frame[k], b) if k == "situation" else frame[k]
+                               for k in frame if k in ("thinai", "situation", "line")}
+                for field, key in (("deity", "dy"), ("place", "pl")):
                     if n.get(field):
                         v[key] = n[field]
             else:
                 sp = n.get("speaker") or {}
-                v |= {"ev": n.get("event") or "", "cl": [], "ag": [], "ec": []}
+                v |= {"ev": public_note(n.get("event") or "", b), "cl": [], "ag": [], "ec": []}
                 if sp.get("who") and sp["who"] != "narrator":
                     who = persons.get(f"person:{b}:{sp['who']}", {})
                     to = persons.get(f"person:{b}:{sp.get('addressee')}", {}) if sp.get("addressee") else {}
@@ -291,8 +321,9 @@ def group_book_verses(group, part, bm, marker, field_sets):
         elif p == "EXPRESSES":
             part["verses"][short(e["s"])]["c"].append(e["o"].split(":", 1)[1])
         elif p == "NAMES" and e["o"].startswith("karu:"):
-            part["verses"][short(e["s"])]["k"].append([e.get("form"), e["o"][5:], e.get("line"), e.get("kind"),
-                                                       e.get("role"), e.get("sense") or ""])
+            v = part["verses"][short(e["s"])]
+            v["k"].append([e.get("form"), e["o"][5:], e.get("line"), e.get("kind"),
+                           e.get("role"), public_note(e.get("sense") or "", v["book"])])
         elif p == "NAMES":
             v = part["verses"][short(e["s"])]
             if e["entity_type"] not in ("place", "deity") or "vo" not in v:
@@ -300,10 +331,12 @@ def group_book_verses(group, part, bm, marker, field_sets):
         elif p == "POLEMIC":
             part["verses"][short(e["s"])]["pm"] = [e["o"].split(":", 2)[2], e["line"]]
         elif p == "LISTS":
-            part["verses"][short(e["s"])]["it"].append([e.get("form"), e.get("claim"), e.get("line")])
+            v = part["verses"][short(e["s"])]
+            v["it"].append([e.get("form"), public_note(e.get("claim"), v["book"]), e.get("line")])
         elif p == "CLAIMS":
-            part["verses"][short(e["s"])]["cl"].append([e.get("claim"), e["o"].split(":", 1)[1], e.get("stance"),
-                                                        e.get("line"), e.get("voiced_by")])
+            v = part["verses"][short(e["s"])]
+            v["cl"].append([public_note(e.get("claim"), v["book"]), e["o"].split(":", 1)[1], e.get("stance"),
+                            e.get("line"), e.get("voiced_by")])
         elif p == "ACTS":
             part["verses"][short(e["o"])]["ag"].append(persons.get(e["s"], {}).get("tamil") or e["s"].rsplit(":", 1)[1])
         elif p == "ECHOES":
@@ -440,13 +473,15 @@ def main():
         if s not in every or o not in every:
             dropped.append(e["o"])
             continue
-        l = {"a": s, "b": o, "type": e["p"].lower(), "note": e["note"], "grade": e["audit"],
-             "better": e.get("audit_better_type"), "te": e.get("teaches") or ""}
+        l = {"a": s, "b": o, "type": e["p"].lower(), "note": link_text(e["note"], e, "Link note"), "grade": e["audit"],
+             "better": link_text(e.get("audit_better_type"), e),
+             "te": link_text(e.get("teaches") or "", e, "Teaching note")}
         if e.get("gains"):
             g = e["gains"]
-            l["gn"] = [g.get("a") or "", g.get("b") or ""] if isinstance(g, dict) else [str(g), ""]
+            gains = [g.get("a") or "", g.get("b") or ""] if isinstance(g, dict) else [str(g), ""]
+            l["gn"] = [link_text(value, e) for value in gains]
         if e.get("list_adds"):
-            l["la"] = e["list_adds"]
+            l["la"] = link_text(e["list_adds"], e)
         if e.get("audit_graders", 0) > 1:
             l["gr"] = e["audit_graders"]
         model = e.get("marker_model")
@@ -454,7 +489,7 @@ def main():
             l["mm"] = 1 if model == "sonnet" else model
         parts[group]["links"].append(l)
     threads.sort(key=lambda t: len(t["books"]) == 1)  # threads across books first; sort is stable
-    concepts.update({c["id"]: {"tamil": c["tamil"], "gloss": c["gloss"]}
+    concepts.update({c["id"]: {"tamil": c["tamil"], "gloss": public_note(c["gloss"])}
                      for c in json.loads((ROOT / "kg" / "themes" / "concepts.json").read_text(encoding="utf-8"))})
     taxonomy, cstats = concept_taxonomy(parts, concepts)
     shape_pool = iter(shapes())

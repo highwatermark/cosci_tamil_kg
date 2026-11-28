@@ -413,7 +413,7 @@ Marker's fields: domain: householder (a wife, as the husband sees her); count wo
 Tamil: உள்ளத் துணர்வுடையான் ஓதிய நூலற்றால் / வள்ளன்மை பூண்டான்கண் ஒண்பொருள் - தெள்ளிய / ஆண்மகன் கையில் அயில்வாள் அனைத்தரோ / நாணுடையாள் பெற்ற நலம்.
 Pope: As the scroll that he reads, whose inmost heart well understands it, is goodly wealth with him who is graced by a generous spirit. As a keen weapon in the hand of a clear-souled hero, is the loveliness that a modest woman owns.
 Marked reading: Like the learning of one with understanding in his heart, like bright wealth in the hands of a generous man, like a sharp sword in the hand of a clear-minded hero, is the beauty a modest woman has.
-Marker's nuance: The verse gives three similes and no explanation. Mudaliar supplies one: learning and a giver's wealth serve everyone, but a hero's sword destroys whoever stands against it, so a modest woman's beauty serves her husband alone and ruins any other who desires it. Shanmuganar pairs the first two similes as both useful and calls the sword only notable.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:45 -> kural:888 type=DEVELOPS
 Note: Kural 888: a house with inner enmity wears itself away like gold rubbed by a file; 45: two Cholas wearing the same aar garland fight, so whichever loses, their own house loses.
@@ -745,7 +745,7 @@ Marker's fields: domain: all
 Tamil: நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை / அன்றே யொழிய விடல்
 Pope: Forsake in the very moment (of acquisition) that gain which, though it should bring advantage, is without equity.
 Marked reading: Even if it brings nothing but good, let go that very day of gain that comes from leaving what is fair.
-Marker's nuance: The commentators differ on the force of 'even if'. For Parimelazhagar it's only a concession, because such gain can't really bring good. Kalaignar's wording allows that it may, which makes giving it up a costlier demand.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:29 -> naladiyar:95 type=AGREES
 Note: The Naladiyar says if poverty makes giving impossible, not begging is worth twice giving; the line says the poor man's lack of generosity is not blamed.
@@ -764,7 +764,7 @@ Marker's fields: domain: all
 Tamil: மறுமையும் இம்மையும் நோக்கி ஒருவற்கு / உறுமா றியைவ கொடுத்தல் - வறுமையால் / ஈதல் இசையா தெனினும் இரவாமை / ஈதல் இரட்டி யுறும்.
 Pope: Regarding the other world and this world, give to any suppliant, in fitting way, according to your ability. And if on account of poverty giving is not possible, yet refraining from begging is twice as meritorious as giving.
 Marked reading: With an eye to the next world and this one, give what you can in a fitting way; and if poverty makes giving impossible, not begging is worth twice as much as giving.
-Marker's nuance: Mudaliar names the two rewards: heavenly joy in the next world and renown in this one. The last line keeps the poor inside the economy of giving: they give by not taking.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:50 -> sirupanchamoolam:12 type=DEVELOPS
 Note: Verse 12 calls killing and eating flesh poison among five poisons; verse 50 calls not killing good and killing bad, then weighs illiteracy and anger on the same scale.
@@ -824,7 +824,7 @@ Marker's fields: domain: all
 Tamil: எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண் டும் / கண்ணென்ப வாழும் உயிர்க்கு
 Pope: Letters and numbers are the two eyes of man.
 Marked reading: What are called numbers and what are called letters, these two, are called the eyes of living beings.
-Marker's nuance: The verse says வாழும் உயிர்க்கு and doesn't restrict it. Parimelazhagar limits it to beings of special understanding and treats the two as tools for seeing the aims of life; Kalaignar goes further and makes them the test of being alive at all.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK elathi:52 -> sirupanchamoolam:72 type=AGREES
 Note: Sirupanchamoolam 72 says a mouthful given unasked to the weak, the old, those fasting to death, the sick and those who lost their land makes the giver a king; verse 52 makes kings of those who feed people who lost house, eyes, wealth, paddy or herds.
@@ -883,7 +883,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: எழுபிறப்பும் தீயவை தீண்டா பழிபிறங்காப் / பண்புடை மக்கட் பெறின்
 Pope: The evils of the seven births shall not touch those who abtain children of a good disposition, free from vice.
 Marked reading: Evils will not touch one for seven births, if one has children of good character who bring no blame.
-Marker's nuance: The verse assumes a child's character can protect a parent across births. Kalaignar's reading turns seven births into seven generations, which reverses the direction from the parent's future to the descendants', but no aligned Parimelazhagar or Manakkudavar comment is available to set against it here.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:19 -> kural:421 type=DEVELOPS
 Note: Kural 421 calls understanding the tool and inner fortress that guards against faults; the line says a lapse of understanding exposes the other lapses.
@@ -1112,7 +1112,7 @@ Marker's fields: domain: all
 Tamil: நிலையாமை நோய்மூப்புச் சாக்காடென் றெண்ணித் / தலையாயார் தங்கருமம் செய்வார் - தொலைவில்லாச் / சத்தமும் சோதிடமும் என்றாங் கிவைபிதற்றும் / பித்தரின் பேதையார் இல்.
 Pope: The chief of men reflect on change, disease, old age, and death, and do their needful work. Those who raving teach the endless round of sevenfold science, and the lore of stars, are maddest of the foolish throng.
 Marked reading: The best of people reflect on impermanence, disease, old age and death and do the work that is truly theirs; none are more foolish than the madmen who prattle endlessly of சத்தம் and astrology.
-Marker's nuance: The target is not learning as such but study that never ends, pursued in place of what death makes urgent. 'Their own work' (தங்கருமம்) echoes Kural 266, which Mudaliar quotes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kural:57 -> kural:1251 type=TENSION
 Note: Here நிறை is the guard that outdoes all confinement. In 1251, speaking as a woman in love, desire's axe breaks the door of நிறை barred with shame.

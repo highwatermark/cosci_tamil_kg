@@ -394,7 +394,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: துய்த்துக் கழியான் துறவோர்க்கொன் றீகலான் / வைத்துக் கழியும் மடவோனை - வைத்த / பொருளும் அவனை நகுமே உலகத்து / அருளும் அவனை நகும்.
 Pope: The senseless man who spends not time in enjoyment (of his wealth), and who gives nothing to pions devotees, but hoards and dies, —him his hoarded wealth derides; him all that is gracious in the world derides.
 Marked reading: The fool who neither enjoys his wealth nor gives anything to renunciants, but hoards it and dies, is laughed at by the very wealth he stored, and by the compassion in the world.
-Marker's nuance: The wealth itself is made to mock him: it outlives him and was never used. The gift named is to renunciants (துறவோர்), a pointer to the Jain setting. Shanmuganar's commentary is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:212 -> kural:698 type=QUALIFIES
 Note: Pradyotan pleads the tie of uncle and nephew; the couplet tells a man not to presume on kin degree with a king.
@@ -533,7 +533,7 @@ Marker's event: Civakan takes his seat on the lion throne in the midst of the ki
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1217 -> civaka_cintamani:945 type=DEVELOPS
 Note: The god gives Civakan three mantras because Civakan once whispered the five padas into the dying dog's ear (செல்கதி மந்திரம் செவியிற் செப்பிய).
@@ -829,7 +829,7 @@ Marker's event: The sage names four destinies that turn the souls.
 Tamil: துகள்தீர் பெருஞ்செல்வம் தோன்றியக்கால் தொட்டுப் / பகடு நடந்தகூழ் பல்லாரோ டுண்க / அகடுற யார்மாட்டும் நில்லாது செல்வம் / சகடக்கால் போல வரும்.
 Pope: When you own ample wealth acquired by blameless means, with many sharing eat the grain that steers have trodden out! In centre poised prosperity stands with no man, but revolves like the waggon's wheel.
 Marked reading: When blameless wealth comes, from that very day share its food with many, because wealth never stays level with anyone but turns like a cart wheel.
-Marker's nuance: துகள்தீர் (blameless) qualifies the wealth to be shared: the verse assumes it was rightly gained. Mudaliar reads the food trodden out by beasts as a hint that others have a share in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:85 -> kural:678 type=QUALIFIES
 Note: Yugi uses the king's own rutting elephant to break the king's hold, as the couplet binds a rutting elephant with another.
@@ -874,7 +874,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மாக்கேழ் மடநல்லாய் என்றரற்றும் சான்றவர் / நோக்கார்கொல் நொய்யதோர் புக்கிலை-யாக்கைக்கோர் / ஈச்சிற கன்னதோர் தோல்அறினும் வேண்டுமே / காக்கை கடிவதோர் கோல்.
 Pope: ‘O gentle maiden, fair and good !' These paragons that thus rave, know they not 'the heavenly home invisible?’ Let a bit of skin be broken slight as an insect's wing, and you need the stick that drives a way the crows !
 Marked reading: The 'worthies' who cry 'O fair, lovely girl': do they not see the body's paltry dwelling? If skin the size of a fly's wing is torn from it, a stick is needed to drive away the crows.
-Marker's nuance: Both commentators take புக்கில் as the body, a temporary lodging of the life; Pope renders it 'the heavenly home invisible'. Mudaliar notes that சான்றவர் (worthies) is used ironically for the petty-minded. The crows show how little stands between the admired body and carrion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1674 -> soolamani:1669 type=DEVELOPS
 Note: 1669 sends the king to the pool to see the women bathe; 1674 has the bathing turn into a water-fight with him.

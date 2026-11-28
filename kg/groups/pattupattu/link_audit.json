@@ -12,14 +12,14 @@
   },
   "sound_pct": 51.6,
   "sound_or_weak_pct": 95.1,
-  "teaches_failed": 42,
+  "teaches_failed": 44,
   "agreement": {
    "links_graded_more_than_once": 28,
-   "grade_pairs": 43,
-   "exact": 30,
-   "exact_pct": 69.8,
-   "kappa_sound": 0.52,
-   "disagreements": 8
+   "grade_pairs": 55,
+   "exact": 34,
+   "exact_pct": 61.8,
+   "kappa_sound": 0.352,
+   "disagreements": 9
   },
   "calibration": {
    "links": 180,
@@ -38,14 +38,14 @@
     },
     "sound_pct": 51.6,
     "sound_or_weak_pct": 95.1,
-    "teaches_failed": 42,
+    "teaches_failed": 44,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 43,
-     "exact": 30,
-     "exact_pct": 69.8,
-     "kappa_sound": 0.52,
-     "disagreements": 8
+     "grade_pairs": 55,
+     "exact": 34,
+     "exact_pct": 61.8,
+     "kappa_sound": 0.352,
+     "disagreements": 9
     },
     "calibration": {
      "links": 180,
@@ -60,7 +60,8 @@
     },
     "grader_models": {
      "opus": 152,
-     "sonnet": 5
+     "sonnet": 5,
+     "gpt-6.2-astra": 4
     }
    }
   },
@@ -100,14 +101,14 @@
     },
     "sound_pct": 62.2,
     "sound_or_weak_pct": 94.6,
-    "teaches_failed": 7,
+    "teaches_failed": 9,
     "agreement": {
      "links_graded_more_than_once": 8,
-     "grade_pairs": 17,
-     "exact": 13,
-     "exact_pct": 76.5,
-     "kappa_sound": 0.553,
-     "disagreements": 2
+     "grade_pairs": 29,
+     "exact": 17,
+     "exact_pct": 58.6,
+     "kappa_sound": 0.275,
+     "disagreements": 3
     },
     "calibration": {
      "links": 116,
@@ -1772,12 +1773,12 @@
    "b": "kural:922",
    "type": "tension",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The idyll promises toddy to the point of staggering (நறும்பிழி தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர்) as part of the road's gift; the couplet bars drink (உண்ணற்க கள்ளை) and ties it to lost esteem. A real conflict of valuation across periods.",
-   "text_issue": null,
+   "text_issue": "Pattupattu 4.282. தளர்தலும் suggests slackening and can support an intoxicating effect, though it does not specifically describe a staggering gait. | Pattupattu 4.282, தளர்தலும் does not specify staggering unambiguously.",
    "chapter": 5,
    "book": "pattupattu",
    "target_book": "kural",
@@ -1803,11 +1804,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The idyll promises toddy to the point of staggering (நறும்பிழி தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர்) as part of the road's gift; the couplet bars drink (உண்ணற்க கள்ளை) and ties it to lost esteem. A real conflict of valuation across periods.",
-    "தளர்தலும் பெறுகுவிர் (282) promises drink to the point of staggering as part of the road's hospitality, while உண்ணற்க கள்ளை ... சான்றோரான் எண்ணப் படவேண்டா தார் forbids it outright. The claims about drink are incompatible on a plain reading; 'poorest folk' slightly overstates the net-fishers (வலைஞர் குடி)."
+    "தளர்தலும் பெறுகுவிர் (282) promises drink to the point of staggering as part of the road's hospitality, while உண்ணற்க கள்ளை ... சான்றோரான் எண்ணப் படவேண்டா தார் forbids it outright. The claims about drink are incompatible on a plain reading; 'poorest folk' slightly overstates the net-fishers (வலைஞர் குடி).",
+    "The guide’s நறும்பிழி and தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர் present drinking with the fishers as a welcome prospect, whereas உண்ணற்க கள்ளை warns the drinker what esteem it costs. There is a practical clash over accepting the drink, but the guide says nothing about the guests’ standing with the worthy, the hosts’ relative poverty or a historical rejection of this poetry.",
+    "The guide offers நறும்பிழி with தண்மீன் சூடு as something the travellers may enjoy, giving the couplet's உண்ணற்க கள்ளை a concrete occasion on which to challenge that welcome. தளர்தலும் can suggest growing slack or taking one's ease, and the guide assigns the fishers no rank in poverty or hospitality. The poems support a difference in valuation without establishing the proposed historical rejection."
    ],
    "within_group": false
   },
@@ -3082,10 +3103,10 @@
    "b": "kural:913",
    "type": "qualifies",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The terms match: மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து and வளந்தப வாங்கி in the idyll against பொருட்பெண்டிர் பொய்ம்மை முயக்கம் in the Kural. The idyll sets this among the sights of the city, with unflattering images of the men (வறும்பூத் துறக்கும் ... வண்டினம், பழந்தேர் ... பறவை), while the Kural recoils from it. The pairing shows the moral verdict narrowing what praise poetry described, as the teaches says.",
    "text_issue": null,
    "chapter": 8,
@@ -3122,12 +3143,32 @@
      "grade": "weak",
      "better_type": "tension",
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The terms match: மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து and வளந்தப வாங்கி in the idyll against பொருட்பெண்டிர் பொய்ம்மை முயக்கம் in the Kural. The idyll sets this among the sights of the city, with unflattering images of the men (வறும்பூத் துறக்கும் ... வண்டினம், பழந்தேர் ... பறவை), while the Kural recoils from it. The pairing shows the moral verdict narrowing what praise poetry described, as the teaches says.",
     "The idyll itself names the deceit and the draining (மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து, வளந்தப வாங்கி) inside its picture of the night city, and Kural 913 condemns the same false embrace (பொய்ம்மை முயக்கம்) as clasping a stranger's corpse. The pair shows one practice admitted in praise and condemned in ethics, which is specific.",
-    "The idyll does name the deceit and the draining of wealth (மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து, வளந்தப வாங்கி) inside its praise of the city, and Kural 913 condemns the same பொய்ம்மை முயக்கம். So it is one practice with opposite verdicts, which is closer to tension than to qualification. The claim that the moralist's chapter 'answers' the court poet asserts a direction of influence that neither text shows."
+    "The idyll does name the deceit and the draining of wealth (மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து, வளந்தப வாங்கி) inside its praise of the city, and Kural 913 condemns the same பொய்ம்மை முயக்கம். So it is one practice with opposite verdicts, which is closer to tension than to qualification. The claim that the moralist's chapter 'answers' the court poet asserts a direction of influence that neither text shows.",
+    "‘மாயப் பொய்பல’ and ‘வளந்தப வாங்கி’ already expose the deception and its cost to the young men, and the Kural's ‘பொய்ம்மை முயக்கம்’ gives the false embrace the horror of ‘ஏதில் பிணந்தழீஇ’. The city's perfumes and dancing are vividly rendered, but the passage never makes the depletion of men's wealth a sign of prosperity that the Kural then limits or answers.",
+    "மாயப் பொய்பல and வளந்தப வாங்கி expose deceit and loss within an attractive urban scene, supporting the Kural’s judgment பொய்ம்மை முயக்கம். Its ஏதில் பிணந்தழீஇ gives that judgment a repellent bodily image. Neither passage sets a condition on the other, and describing the display does not establish that the court poet counts the deceit as prosperity or that the Kural answers him."
    ],
    "within_group": false
   },

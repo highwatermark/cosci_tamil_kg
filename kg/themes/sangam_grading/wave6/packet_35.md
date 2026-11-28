@@ -338,7 +338,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1451 -> civaka_cintamani:539 type=SAME_IMAGE
 Note: Both brides' fathers wait on an astrologer's word about the destined husband: Gandharvadattai's says he lives in Rajamapuram, Kemasari's that she will know him by her own shame.
@@ -483,7 +483,7 @@ Marker's event: The queen smiles and has Madhavan bound with garlands.
 ### naladiyar:384: Naladiyar 384
 Tamil: கட்கினியாள், காதலன் காதல் வகைபுனைவாள், / உட்குடையாள், ஊர்நாண் இயல்பினாள், - உட்கி / இடனறிந் தூடி இனிதின் உணரும் / மடமொழி மாதராள் பெண்.
 Marked reading: She is a wife who is lovely to the eye, adorns herself as her husband loves, holds him in awe, has the modesty that is shy before the town, and, in awe of him, knows when to sulk and relents sweetly: the soft-spoken woman.
-Marker's nuance: Mudaliar gives two senses of ஊர்நாண் இயல்பினாள்: one who is shy before the townsfolk, or one whose conduct puts the townsfolk to shame. The translation attached to 383 in Pope's text takes the second. Sulking is counted among a good wife's virtues, provided it is well timed and quickly ended.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kural:780 -> kural:1066 type=TENSION
 Note: 1066 says nothing shames the tongue more than begging, even water for a cow. 780 says this death is worth begging for, with the same root (இர-).
@@ -619,7 +619,7 @@ Marker's event: The wayfarer expounds his riddle to Civakan as a sermon on the l
 Tamil: ஆட்பார்த் துழலும் அருளில்கூற் றுண்மையால் / தோட்கோப்புக் காலத்தால் கொண்டுய்ம்மின் - பீட்பிதுக்கிப் / பிள்ளையைத் தாய்அலறக் கோடலான் மற்றதன் / கள்ளம் கடைப்பிடித்தல் நன்று.
 Pope: Relentless death is roaming round, and eyes his man! 'Tis true. Take up your wallet, scape betimes. He bears away the new-born babe, while the mother sorely laments. It is good to bear in mind his guile. --------
 Marked reading: Since merciless Death roams looking for his people, take provisions for the journey in good time; it is well to keep his stealth in mind, for he takes even the unborn child while its mother wails.
-Marker's nuance: Mudaliar reads தோட்கோப்பு, a bundle carried on the shoulder, as the good deeds one needs for the next world; Pope renders it 'wallet'. The verse leaves the provisions as a figure.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:170 -> kural:588 type=QUALIFIES
 Note: The spies' report in 169 is confirmed in 170 by a second voice, the minister's.
@@ -715,7 +715,7 @@ Marker's event: For twelve years the household feeds a thousand and eight guests
 Tamil: செல்விருந்து ஓம்பி வருவிருந்து பார்த்திருப்பான் / நல்வருந்து வானத் தவர்க்கு
 Pope: He who, having entertained the guests that have come, looks out for others who may yet come, will be a welcome guest to the inhabitants of heaven.
 Marked reading: One who tends the guest who is leaving and watches for the guest to come will be a good guest to those in the sky.
-Marker's nuance: The host becomes the guest in heaven, and the verse has an elegant reciprocity. Manakkudavar gives 'watching' a concrete rule: not eating without a guest. Kalaignar's 'those in the sky of renown' removes the literal heaven that Parimelazhagar assumes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:395 -> kural:81 type=DEVELOPS
 Note: 395: the chief shows his wife to the bard and tells her to care for him as for himself; Kural 81: the whole of keeping house and guarding goods is for tending guests.

@@ -101,7 +101,7 @@ Marker's event: None
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2284 -> civaka_cintamani:2300 type=SAME_IMAGE
 Note: A warrior advancing laughs that men bold among women but trembling in battle have no manliness; Arichandan shames fleeing warriors whose heads women's feet have kicked.
@@ -200,7 +200,7 @@ Marker's event: The kings guess whether his anger is aimed at Death or at the lo
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:190 -> civaka_cintamani:199 type=SAME_IMAGE
 Note: In 190 king and queen drink each other as nectar and wine; in 199 they drink the flood of love without pause while fortune slips from the king of the moon-white parasol.
@@ -576,7 +576,7 @@ Marker's event: The young women's eyes turn from the kings to the handsome princ
 Tamil: உருவும் இளமையும் ஒண்பொருளும் உட்கும் / ஒருவழி நில்லாமை கண்டும் - ஒருவழி / ஒன்றேயும் இல்லாதான் வாழ்க்கை உடம்(பு)இட்டு / நின்றுவீழ்ந் தக்க(து) உடைத்து.
 Pope: Beauty and youth, and glittering wealth and reverence abide not in one stay. To him who, though he sees this, does no single virtuous act in this one stage of being, life's joy stands with the body and falls with it.
 Marked reading: Beauty, youth, fine wealth and the awe one commands do not stay; one who sees this and still does not one good thing has a life that merely takes a body, stands, and falls.
-Marker's nuance: The failure condemned is not vice but the absence of even one good act; the body is wasted rather than misused. Mudaliar offers two senses of ஒருவழி ஒன்றேயும்: any single good deed, or one deed of the kind that leads to the highest state.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:106 -> yasodhara_kaviyam:110 type=TENSION
 Note: In 106 the friend urges the queen to shut up her restraint and drop the keeper; in 110 she resolves to go to him.
@@ -979,7 +979,7 @@ Marker's event: Ignoring Sunandai's plea, the teacher leaves to resume his penan
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1113 -> tirumanthiram:1960 type=QUALIFIES
 Note: 1113 lets the pair dissolve in a daze of union; Tirumanthiram 1960 teaches union in which the bindu is kept and infatuation dies.

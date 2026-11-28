@@ -102,7 +102,7 @@ Marker's event: None
 Tamil: பண்டம் அறியார் படுசாந்தும் கோதையும் / கண்டுபா ராட்டுவார் கண்டிலர்கொல் - மண்டிப் / பெடைச்சேவல் வன்கழுகு பேர்த்திட்டுக் குத்தும் / முடைச்சாகா டச்சிற் றுழி.
 Pope: They know not what the body is; with sandal paste and flowers they make it fine. Have they not seen, I pray, the vultures and their mates in flocks with busy beaks devour the body foul when the chariot-axle is snapt?
 Marked reading: Those who praise sandal paste and garlands without knowing what the body is: have they not seen vultures, male and female, crowd in and tear at the stinking cart once its axle breaks?
-Marker's nuance: Mudaliar reads the axle as the life and the cart as the body. The cart image recurs from 2, where wealth turned like a wheel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1097 -> civaka_cintamani:269 type=DEVELOPS
 Note: Saccandan, before his death, tells Vijayai that dying and being born come from one's deeds and that grief comes from want of understanding; his son, now seized by the same usurper, tells the women of his house that one who knows births and release will not grieve.
@@ -153,7 +153,7 @@ Marker's event: None
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:150 -> yasodhara_kaviyam:132 type=TENSION
 Note: The king's wish to give up the kingdom was real; the queen offers the same renunciation as bait.
@@ -728,7 +728,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கூற்றம் குதித்தலும் கைகூடும் நோற்றலின் / ஆற்றல் தலைப்பட் டவர்க்குல்
 Pope: Those who have attained the power which religious discipline confers, will be able also to pass the limit of Yama, (the God of death).
 Marked reading: Even leaping past death becomes possible for those who have attained the power of austerity.
-Marker's nuance: Parimelazhagar notes the 'even' can signal how nearly impossible it is. Manakkudavar illustrates with Markandeya, which is his example and isn't in the verse. Kalaignar takes it as conquering death through steadfastness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1158 -> soolamani:1155 type=DEVELOPS
 Note: 1155 asks who would anger a king no demon can match; 1158 gives the cause, a rumoured pledge of a daughter to a human.
@@ -1001,7 +1001,7 @@ Marker's event: None
 Tamil: பொருளல் லவரைப் பொருளாகச் செய்யும் / பொருளல்லது இல்லை பொருள்
 Pope: Besides wealth there is nothing that can change people of no importance into those of (some) importance.
 Marked reading: Apart from wealth, nothing makes persons of no account into persons of account.
-Marker's nuance: பொருள் appears four times, playing on 'wealth' and 'something that counts'. Whether this is approval or a dry observation is left open. Parimelazhagar names the unlearned and low-born and concludes that wealth alone should be amassed, while Kalaignar calls those raised unworthy of regard, which has an edge.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:124 -> yasodhara_kaviyam:119 type=TENSION
 Note: The man who is her chosen lover beats her to the ground; the husband she betrayed holds the sword and refuses to strike.

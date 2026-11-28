@@ -258,7 +258,7 @@ Marker's event: None
 Tamil: மாக்கேழ் மடநல்லாய் என்றரற்றும் சான்றவர் / நோக்கார்கொல் நொய்யதோர் புக்கிலை-யாக்கைக்கோர் / ஈச்சிற கன்னதோர் தோல்அறினும் வேண்டுமே / காக்கை கடிவதோர் கோல்.
 Pope: ‘O gentle maiden, fair and good !' These paragons that thus rave, know they not 'the heavenly home invisible?’ Let a bit of skin be broken slight as an insect's wing, and you need the stick that drives a way the crows !
 Marked reading: The 'worthies' who cry 'O fair, lovely girl': do they not see the body's paltry dwelling? If skin the size of a fly's wing is torn from it, a stick is needed to drive away the crows.
-Marker's nuance: Both commentators take புக்கில் as the body, a temporary lodging of the life; Pope renders it 'the heavenly home invisible'. Mudaliar notes that சான்றவர் (worthies) is used ironically for the petty-minded. The crows show how little stands between the admired body and carrion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1173 -> naladiyar:68 type=QUALIFIES
 Note: 1173 has the king's anger die at his kin's words; Naladiyar 68 says the worthy's anger cools of itself like boiled water.
@@ -592,7 +592,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2906 -> kural:546 type=DEVELOPS
 Note: 2906 tells the heir to guard the earth with the sceptre unbent and calls the guarding of dharma a king's highest joy; Kural 546 says the unbent sceptre, not the spear, wins victory.

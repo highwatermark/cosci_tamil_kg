@@ -813,7 +813,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை / அன்றே யொழிய விடல்
 Pope: Forsake in the very moment (of acquisition) that gain which, though it should bring advantage, is without equity.
 Marked reading: Even if it brings nothing but good, let go that very day of gain that comes from leaving what is fair.
-Marker's nuance: The commentators differ on the force of 'even if'. For Parimelazhagar it's only a concession, because such gain can't really bring good. Kalaignar's wording allows that it may, which makes giving it up a costlier demand.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:76 -> purananuru:192 type=SAME_IMAGE
 Note: 76 opens: killing and being killed is not new (புதுவது அன்று), it is the way of the world; 192 says dying is not new (சாதலும் புதுவது அன்றே).
@@ -1240,7 +1240,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK patitruppattu:13 -> kural:734 type=DEVELOPS

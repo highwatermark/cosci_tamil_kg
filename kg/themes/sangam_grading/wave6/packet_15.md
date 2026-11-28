@@ -291,7 +291,7 @@ Marker's event: Civakan takes refuge in the Arhat.
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:140 -> kural:327 type=QUALIFIES
 Note: The king refuses to kill even to save his own life, and gives the cost in the next world and the shortness of this one.
@@ -492,7 +492,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1628 -> civaka_cintamani:1509 type=DEVELOPS
 Note: Civakan imagines his wife wasting and burning on her bed; in 1509 Kemasari, left by him, cries that her life is leaving her body.
@@ -561,7 +561,7 @@ Marker's event: None
 Tamil: நல்ல குலமென்றும் தீய குலமென்றும் / சொல்லள வல்லால் பொருளில்லை - தொல்சிறப்பின் / ஒண்பொரு ளொன்றோ தவம்கல்வி யாள்வினை / என்றிவற்றான் ஆகும் குலம்.
 Pope: When men speak of 'good caste' and 'bad caste' it is a mere form of speech, and has no real meaning. Not even by possessions, made splendid by ancient glories, but by self-denial, learning, and energy is Caste determined.
 Marked reading: 'Good caste' and 'bad caste' are only words with nothing behind them; not long-famous wealth but austerity, learning and effort are what make a lineage.
-Marker's nuance: A strong claim from a Jain text that questions birth rank. Shanmuganar takes ஒண்பொருள் ஒன்றோ as asking whether fine wealth alone suffices; Pope reads it as 'not even by possessions'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:529 -> naladiyar:72 type=QUALIFIES
 Note: Naladiyar 72 says to bear in silence the unfit words of those who are not one's equals; verse 529 has Marusi ashamed because the king bore his unfit words.
@@ -584,7 +584,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நேரல்லார் நீரல்ல சொல்லியக்கால் மற்றது / தாரித் திருத்தல் தகுதிமற் - றோரும் / புகழ்மையாக் கொள்ளாது பொங்குநீர் ஞாலம் / சமழ்மையாக் கொண்டு விடும்.
 Pope: When persons not our equals say unfitting things, to bear and to be still is worthy conduct. The world girt by foaming waters regards not a contrary course as praise-worthy, but as discreditable.
 Marked reading: When those not one's equals say unfit things, it is fitting to bear them in silence; the world does not count the opposite as praise but as disgrace.
-Marker's nuance: Mudaliar takes the 'world' that judges to be the worthy, not people at large.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1630 -> soolamani:1631 type=DEVELOPS
 Note: 1630 has the king hidden among the women; 1631 has the chief queen guess it and send more women out to play like children.
@@ -753,7 +753,7 @@ Marker's event: None
 Tamil: துய்த்துக் கழியான் துறவோர்க்கொன் றீகலான் / வைத்துக் கழியும் மடவோனை - வைத்த / பொருளும் அவனை நகுமே உலகத்து / அருளும் அவனை நகும்.
 Pope: The senseless man who spends not time in enjoyment (of his wealth), and who gives nothing to pions devotees, but hoards and dies, —him his hoarded wealth derides; him all that is gracious in the world derides.
 Marked reading: The fool who neither enjoys his wealth nor gives anything to renunciants, but hoards it and dies, is laughed at by the very wealth he stored, and by the compassion in the world.
-Marker's nuance: The wealth itself is made to mock him: it outlives him and was never used. The gift named is to renunciants (துறவோர்), a pointer to the Jain setting. Shanmuganar's commentary is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:396 -> akananuru:216 type=SAME_IMAGE
 Note: 396 praises Ezhiniyathan of Vattaru, whose land has the toddy-drinking Kosar; Akananuru 216 names Athan Ezhini, lord of Selli, among whose people the young Kosar make garlands, and compares the parathai's pain to the elephant his spear pierced.

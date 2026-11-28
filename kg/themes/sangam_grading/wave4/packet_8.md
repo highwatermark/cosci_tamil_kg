@@ -986,7 +986,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:9:218-228 -> akananuru:213 type=DEVELOPS
 Note: In Akananuru 213 the friend assures the heroine that the man will not linger abroad even if he were given the world of the gods with its nectar (அமிழ்தொடு பெறினும்); in the idyll the man himself says he will not leave her even if he were given the city (பட்டினம் பெறினும்).

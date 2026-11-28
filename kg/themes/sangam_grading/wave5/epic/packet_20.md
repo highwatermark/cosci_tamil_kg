@@ -92,7 +92,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பண்டம் அறியார் படுசாந்தும் கோதையும் / கண்டுபா ராட்டுவார் கண்டிலர்கொல் - மண்டிப் / பெடைச்சேவல் வன்கழுகு பேர்த்திட்டுக் குத்தும் / முடைச்சாகா டச்சிற் றுழி.
 Pope: They know not what the body is; with sandal paste and flowers they make it fine. Have they not seen, I pray, the vultures and their mates in flocks with busy beaks devour the body foul when the chariot-axle is snapt?
 Marked reading: Those who praise sandal paste and garlands without knowing what the body is: have they not seen vultures, male and female, crowd in and tear at the stinking cart once its axle breaks?
-Marker's nuance: Mudaliar reads the axle as the life and the cart as the body. The cart image recurs from 2, where wealth turned like a wheel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:23:86-102 -> silappathikaram:16:130-147 type=SAME_IMAGE
 Note: The officers seize Vaarthikan because his son wears jewels a stranger gave; the goldsmith tells the king that the stranger with the anklet is the thief of the palace anklet.
@@ -664,7 +664,7 @@ Marker's fields: akam/puram: puram; marker's thinai: vanji
 Tamil: பகைவர் பணிவிடம் நோக்கித் தகவுடையார் / தாமேயும் நாணித் தலைச்செல்லார் காணாய் / இளம்பிறை யாயக்கால் திங்களைச் சேராது / அணங்கருந் துப்பின் அரா.
 Pope: Worthy men, when they behold where foes are foiled, themselves too feel sore abashed, and do not hasten on to crush them. Behold, the strong invulnerable dragon draws not near the moon (to swallow it) when it is in its tender crescent days!
 Marked reading: When the worthy see their enemies humbled, they themselves feel shame and do not advance on them; see, the snake whose strength nothing can trouble does not seize the moon while it is a young crescent.
-Marker's nuance: The shame belongs to the victor, not the defeated. Shanmuganar names the snake as Rahu, the eclipse serpent.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:24:91-100 -> ainkurunuru:250 type=QUALIFIES
 Note: Ainkurunuru 250 tells the beads that the one who afflicted the girl is not Vel, lord of their valli forest; the friend here tells the lover that he comes with kadamba and spear but has no six faces, no peacock and no kurava bride.
@@ -1143,7 +1143,7 @@ Unit note: Units 183-203 and 204-219 replaced by 184-206 and 207-219: the king's
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainthinai_aimpathu:22 -> akananuru:56 type=DEVELOPS
 Note: In Akananuru 56 the wife tells the bard who blundered into her house 'இம்மனை அன்று; அஃது உம்மனை'; in Ainthinai Aimpathu 22 she tells him 'நெறிஅதுகாண் எங்கையர் இற்கு'.
@@ -1685,7 +1685,7 @@ Marker's event: Adorned, Madhavi, having given Kovalan union and sulking, asks t
 Tamil: விளக்கொளியும் வேசையர் நட்பும் இரண்டும் / துளக்கற நாடின்வே றல்ல - விளக்கொளியும் / நெய்யற்ற கண்ணே அறுமே, அவரன்பும் / கையற்ற கண்ணே அறும்.
 Pope: The lamp's light and harlot's love examined well are seen to differ not a whit; the lamp's light goes out when the feeding oil is consumed ! and the harlot's love is spent when the lavish hand has spent its wealth.
 Marked reading: The lamp's light and the friendship of harlots, examined steadily, are no different: the light ends when the oil runs out, and their love ends when the hand is empty.
-Marker's nuance: Mudaliar takes கை, the hand, as the money held in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:1:1-12 -> naladiyar:21 type=TENSION
 Note: Both see the king's white umbrella as the moon; the benediction praises the moon for resembling the Chola's sheltering umbrella, the quatrain says every king under such an umbrella has been carried off as dead.
@@ -1715,7 +1715,7 @@ Marker's event: None
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of claims and echoes (58 units)
 

@@ -51,7 +51,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நிலையாமை நோய்மூப்புச் சாக்காடென் றெண்ணித் / தலையாயார் தங்கருமம் செய்வார் - தொலைவில்லாச் / சத்தமும் சோதிடமும் என்றாங் கிவைபிதற்றும் / பித்தரின் பேதையார் இல்.
 Pope: The chief of men reflect on change, disease, old age, and death, and do their needful work. Those who raving teach the endless round of sevenfold science, and the lore of stars, are maddest of the foolish throng.
 Marked reading: The best of people reflect on impermanence, disease, old age and death and do the work that is truly theirs; none are more foolish than the madmen who prattle endlessly of சத்தம் and astrology.
-Marker's nuance: The target is not learning as such but study that never ends, pursued in place of what death makes urgent. 'Their own work' (தங்கருமம்) echoes Kural 266, which Mudaliar quotes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:37 -> kural:568 type=QUALIFIES
 Note: The Kural says a king who does not think matters through with his circle and then lashes out in anger sees his fortune shrink; in 37 Pradyota rages after the ministers have spoken.
@@ -527,7 +527,7 @@ Marker's event: None
 ### tirumanthiram:126: Tirumanthiram 126 (tantra 1, உபதேசம்)
 Tamil: முப்பதும் ஆறும் படிமுத்தி ஏணியாய் / ஒப்பிலா ஆனந்தத் துள்ளொளி புக்குச் / செப்ப அரிய சிவங்கண்டு தான்தெளிந்து / அப்பரி சாக அமர்ந்திருந் தாரே.
 Marked reading: Taking the thirty-six as the rungs of a ladder to release, entering the inner light of incomparable bliss, seeing the unspeakable Sivam and becoming clear, they remained settled in that state.
-Marker's nuance: The tattvas, which elsewhere unfold the world downward from Siva, are here climbed upward as rungs. Sengalvaraya notes parallels in Kandar Anubhuti 47 and Kandar Alangaram 55.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:773 -> purananuru:71 type=QUALIFIES
 Note: In Purananuru 71 the Pandya swears that if he does not see the backs (புறம்) of the kings who have joined against him, may he be parted from his wife; Civakan swears that unless he sees the kings' backs (புறக்கொடை) and embraces the lady, may his name perish.
@@ -816,7 +816,7 @@ The marker flagged this verse's sense as uncertain.
 ### tirumanthiram:2593: Tirumanthiram 2593 (tantra 8, விசுவக் கிராசம்)
 Tamil: கரியுண் விளவின் கனிபோல் உயிரும் / உரிய பரமுமுன் னோதுஞ் சிவமும் / அரிய துரியமேல் அகிலமும் எல்லாம் / திரிய விழுங்குஞ் சிவபெரு மானே.
 Marked reading: Like the wood-apple fruit eaten by the elephant, Lord Siva swallows, so that they spin, the soul, the Supreme, the Siva spoken of before, the rare turiya and the world above, all of it.
-Marker's nuance: கரியுண் விளவின் கனி is the wood-apple that keeps its shell while its inside is gone, said to happen when an elephant swallows it whole or when a blight called கரி strikes it. Sengalvaraya notes the image in Civaka Cintamani 1122 and Tiruppugazh 57. The point is that all remains in outward form while its substance is taken into Siva. திரிய (whirling) is unclear.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 The marker flagged this verse's sense as uncertain.
 
 ## LINK soolamani:408 -> soolamani:107 type=AGREES
@@ -867,7 +867,7 @@ The marker flagged this verse's sense as uncertain.
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK civaka_cintamani:1524 -> kural:1168 type=DEVELOPS

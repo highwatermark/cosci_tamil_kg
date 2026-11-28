@@ -310,7 +310,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2884 -> civaka_cintamani:2885 type=DEVELOPS
 Note: 2884 asks whether the kin he cannot be rid of are kin or enemies; 2885 answers that they are neither, being strangers in past births and in those to come.
@@ -511,7 +511,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: செல்விருந்து ஓம்பி வருவிருந்து பார்த்திருப்பான் / நல்வருந்து வானத் தவர்க்கு
 Pope: He who, having entertained the guests that have come, looks out for others who may yet come, will be a welcome guest to the inhabitants of heaven.
 Marked reading: One who tends the guest who is leaving and watches for the guest to come will be a good guest to those in the sky.
-Marker's nuance: The host becomes the guest in heaven, and the verse has an elegant reciprocity. Manakkudavar gives 'watching' a concrete rule: not eating without a guest. Kalaignar's 'those in the sky of renown' removes the literal heaven that Parimelazhagar assumes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1465 -> kural:336 type=QUALIFIES
 Note: 1465 says that the man who came yesterday under the umbrella is felled today; Kural 336 says the world's greatness is that one who was here yesterday is not here today.
@@ -533,7 +533,7 @@ Marker's event: None
 Tamil: நெருநல் உளனொருவன் இன்றில்லை என்னும் / பெருமை உடைத்துஇவ் வுலகு
 Pope: This world possesses the greatness that one who yesterday was is not today.
 Marked reading: This world has the greatness that one who was here yesterday isn't here today.
-Marker's nuance: பெருமை is bitter here. Parimelazhagar takes it as excess, an overflow of impermanence, while Manakkudavar simply repeats 'greatness'. Kalaignar makes it the world's arrogance, boasting of having killed. All three hear the irony, in different keys.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1816 -> akananuru:385 type=SAME_IMAGE
 Note: 1816 places a king at Urandai among swans, drums and banners; Akananuru 385 uses Uranthai as the standard of a house rich in festival.
@@ -719,7 +719,7 @@ Marker's event: None
 Tamil: களர்நிலத் துப்பிறந்த உப்பினைச் சான்றோர் / விளைநிலத்து நெல்லின் விழுமிதாக் கொள்வர் / கடைநிலத்தோ ராயினும், கற்றறிந் தோரைத் / தலைநிலத்து வைக்கப் படும்.
 Pope: The excellent regard the salt produced in brackish ground as choicer than the Nel from fertile soil. It is fitting to place in the first rank the learned wise, though (sprung) from the lowest origin.
 Marked reading: The worthy prize salt born in brackish ground above rice grown in fertile fields; so the learned, though of the lowest origin, are to be set in the highest place.
-Marker's nuance: The image works because the place of origin is called low only by habit: salt from barren soil is worth more than grain from good soil. Mudaliar takes கடைநிலத்தோர் as those born in a low caste.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2726 -> civaka_cintamani:2614 type=DEVELOPS
 Note: 2614 tells in Vijayai's words how Kattiyangaran conquered the kings and sent her off by the peacock machine; in 2726 Civakan sets him beside the monkey who seized the fruit and himself beside the one who lost it.
@@ -901,7 +901,7 @@ Marker's event: Udayanan's sword breaks on an elephant's tusk and Pradyotanan's 
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:282 -> udayana_kumara_kaviyam:279 type=DEVELOPS
 Note: The sage's reading of the dream in 282 answers the dream the girl tells in 279 and 280.

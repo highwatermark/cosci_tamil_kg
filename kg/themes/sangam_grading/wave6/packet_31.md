@@ -292,7 +292,7 @@ Marker's event: Having established his rule, Tivittan falls into the net of wome
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1298 -> kural:265 type=QUALIFIES
 Note: The Kural says penance is striven for here because what is desired is obtained as desired; the onlookers say only women who did rare penance before could be born to sleep on Civakan's chest.
@@ -338,7 +338,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1505 -> kural:1151 type=QUALIFIES
 Note: The Kural's woman demands to be told whether her man will go; Civakan leaves while Kemasari sleeps, so that she cannot ask.
@@ -701,7 +701,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: உள்ளத் துணர்வுடையான் ஓதிய நூலற்றால் / வள்ளன்மை பூண்டான்கண் ஒண்பொருள் - தெள்ளிய / ஆண்மகன் கையில் அயில்வாள் அனைத்தரோ / நாணுடையாள் பெற்ற நலம்.
 Pope: As the scroll that he reads, whose inmost heart well understands it, is goodly wealth with him who is graced by a generous spirit. As a keen weapon in the hand of a clear-souled hero, is the loveliness that a modest woman owns.
 Marked reading: Like the learning of one with understanding in his heart, like bright wealth in the hands of a generous man, like a sharp sword in the hand of a clear-minded hero, is the beauty a modest woman has.
-Marker's nuance: The verse gives three similes and no explanation. Mudaliar supplies one: learning and a giver's wealth serve everyone, but a hero's sword destroys whoever stands against it, so a modest woman's beauty serves her husband alone and ruins any other who desires it. Shanmuganar pairs the first two similes as both useful and calls the sword only notable.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:3092 -> civaka_cintamani:3082 type=DEVELOPS
 Note: 3082 tells the cutting of the four destroying karmas and the knowing of the three worlds; 3092 sings it as the Lord's own deed.

@@ -78,7 +78,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண் டும் / கண்ணென்ப வாழும் உயிர்க்கு
 Pope: Letters and numbers are the two eyes of man.
 Marked reading: What are called numbers and what are called letters, these two, are called the eyes of living beings.
-Marker's nuance: The verse says வாழும் உயிர்க்கு and doesn't restrict it. Parimelazhagar limits it to beings of special understanding and treats the two as tools for seeing the aims of life; Kalaignar goes further and makes them the test of being alive at all.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1418 -> manimekalai:3:69-81 type=QUALIFIES
 Note: Civakan's hymn praises the Jina for teaching that a deed's fruit reaches its doer and no other; the Manimekalai names fierce vow-keepers who hold that a deed reaches its doer even without intention, and tells of a seat built to answer them.
@@ -659,7 +659,7 @@ Marker's fields: akam/puram: puram; marker's thinai: kaanchi
 Tamil: நெருநல் உளனொருவன் இன்றில்லை என்னும் / பெருமை உடைத்துஇவ் வுலகு
 Pope: This world possesses the greatness that one who yesterday was is not today.
 Marked reading: This world has the greatness that one who was here yesterday isn't here today.
-Marker's nuance: பெருமை is bitter here. Parimelazhagar takes it as excess, an overflow of impermanence, while Manakkudavar simply repeats 'greatness'. Kalaignar makes it the world's arrogance, boasting of having killed. All three hear the irony, in different keys.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1747 -> civaka_cintamani:1725 type=DEVELOPS
 Note: Gandharvadattai's promise to bring him to his lord's feet is kept when the chapter opens with him lying at Civakan's feet.
@@ -835,7 +835,7 @@ Marker's event: None
 Tamil: பண்டம் அறியார் படுசாந்தும் கோதையும் / கண்டுபா ராட்டுவார் கண்டிலர்கொல் - மண்டிப் / பெடைச்சேவல் வன்கழுகு பேர்த்திட்டுக் குத்தும் / முடைச்சாகா டச்சிற் றுழி.
 Pope: They know not what the body is; with sandal paste and flowers they make it fine. Have they not seen, I pray, the vultures and their mates in flocks with busy beaks devour the body foul when the chariot-axle is snapt?
 Marked reading: Those who praise sandal paste and garlands without knowing what the body is: have they not seen vultures, male and female, crowd in and tear at the stinking cart once its axle breaks?
-Marker's nuance: Mudaliar reads the axle as the life and the cart as the body. The cart image recurs from 2, where wealth turned like a wheel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2522 -> civaka_cintamani:2326 type=DEVELOPS
 Note: 2326 had the victor bathed as for anointing with the blood of crowned kings, joined to the Earth goddess; now, riding Culamani, he treads on the crowns of kings.

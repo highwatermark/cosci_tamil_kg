@@ -146,7 +146,7 @@ Marker's fields: domain: all
 Tamil: குஞ்சி யழகும் கொடுந்தானைக் கோட்டழகும் / மஞ்சள் அழகும் அழகல்ல - நெஞ்சத்து / நல்லம்யாம் என்னும் நடுவு நிலைமையால் / கல்வி அழகே அழகு.
 Pope: Beauty of locks, beauty of circling garments' folds, beauty of saffron tint: these are not beauty true. Integrity of soul that brings the conscience peace is learning's gift: that only is beauty true!
 Marked reading: The beauty of a man's hair, of a garment's curving border, of a saffron wash, is not beauty; the beauty of learning, with the fairness of heart that lets one say 'we are good', is beauty.
-Marker's nuance: Mudaliar notes that some read the three adornments as a man's (hair), both sexes' (garment) and a woman's (saffron), and so take the verse to commend learning for women as well as men; he says others give the verse other meanings too.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK innaa_narpathu:18 -> kural:600 type=QUALIFIES
 Note: Kural 600 says a man's உரம் is the abundance of his உள்ளம் (inner drive); Innaa 18 counts the உள்ளம் of a man who has உரன் lying idle as painful.
@@ -483,7 +483,7 @@ Marker's fields: domain: householder (a wife); count word: ஐந்து
 Tamil: மங்கலம் என்ப மனைமாட்சி மற்று அதன் / நன்கலம் நன்மக்கட் பேறு
 Pope: The excellence of a wife is the good of her husband; and good children are the jewels of that goodness.
 Marked reading: They call a home's excellence its blessing, and good children its fine ornament.
-Marker's nuance: Parimelazhagar says this verse prepares for the next chapter by naming the wife's ornament. Children are ornaments here and do not yet have the value they get in chapter 7. Kalaignar takes மனைமாட்சி as the family's culture and not specifically the wife's.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:41 -> thirikadugam:96 type=QUALIFIES
 Note: Thirikadugam 96 names the wife who knows her husband's hint as one at whose word rain falls; saying 41 denies the name of spouse to one who does not act knowing the other's nature.
@@ -683,7 +683,7 @@ Marker's fields: domain: all
 Tamil: எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் / மெய்ப்பொருள் காண்ப தறிவு
 Pope: To discern the truth in every thing, by whomsoever spoken, is wisdom.
 Marked reading: Whatever is heard, from whoever's mouth, understanding is seeing the true substance of that very thing.
-Marker's nuance: The repeated யார்யார் removes the speaker from the test. Parimelazhagar gives the sharp consequence: high matters may come from low mouths, harmful ones from friends. He takes மெய்ப்பொருள் as the thing's true use, not its truth in the abstract, which Manakkudavar and Kalaignar prefer.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK elathi:68 -> kural:72 type=DEVELOPS
 Note: Kural 72 says the loving belong to others even to their bones; Elathi 68 names dying for the beloved first among six marks of love.

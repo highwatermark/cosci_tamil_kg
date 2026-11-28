@@ -234,7 +234,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: irangal
 Tamil: கண்டது மன்னும் ஒருநாள் அலர்மன்னும் / திங்களைப் பாம்புகொண் டற்று
 Pope: It was but a single day that I looked on (my lover); but the rumour thereof has spread like the seizure of the moon by the serpent.
 Marked reading: The woman says she saw him on only one day, and the gossip has spread like the serpent seizing the moon.
-Marker's nuance: An eclipse is an event no one can miss, and a tiny private act is set against it. Parimelazhagar has her speaking to her friend with the man in earshot, so the complaint is really a demand for marriage. Kalaignar pauses to mark the serpent as an imaginary notion, which the commentators before him don't do.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:79 -> kural:1155 type=DEVELOPS
 Note: In both the woman tells her friend that the man's departure must be stopped because union after he goes will be hard; Natrinai 79 rehearses the words she might say and asks by what means to stop him.

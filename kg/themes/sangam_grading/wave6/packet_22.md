@@ -101,7 +101,7 @@ Marker's event: The enemy kings hold to their pride though they sense defeat.
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2572 -> civaka_cintamani:240 type=DEVELOPS
 Note: Kattiyangaran took the land by a gift of law that was no true gift (வஞ்சம்) and gathered its wealth; Civakan now picks out all that belonged to him and gives it to Govindan, the uncle who stood with him.
@@ -759,7 +759,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2938 -> naladiyar:46 type=SAME_IMAGE
 Note: 2938 strips the body of its sandal and flower to fat, blood, pus and soiled skin; Naladiyar 46 lists entrails, fat, blood, bone, sinew and skin and asks which part is the woman.

@@ -15,10 +15,10 @@
   "teaches_failed": 68,
   "agreement": {
    "links_graded_more_than_once": 35,
-   "grade_pairs": 89,
-   "exact": 75,
-   "exact_pct": 84.3,
-   "kappa_sound": 0.727,
+   "grade_pairs": 94,
+   "exact": 80,
+   "exact_pct": 85.1,
+   "kappa_sound": 0.745,
    "disagreements": 7
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 68,
     "agreement": {
      "links_graded_more_than_once": 35,
-     "grade_pairs": 89,
-     "exact": 75,
-     "exact_pct": 84.3,
-     "kappa_sound": 0.727,
+     "grade_pairs": 94,
+     "exact": 80,
+     "exact_pct": 85.1,
+     "kappa_sound": 0.745,
      "disagreements": 7
     },
     "calibration": {
@@ -60,6 +60,7 @@
     },
     "grader_models": {
      "opus": 194,
+     "gpt-6.2-astra": 2,
      "sonnet": 6
     }
    }
@@ -154,10 +155,10 @@
     "teaches_failed": 6,
     "agreement": {
      "links_graded_more_than_once": 8,
-     "grade_pairs": 8,
-     "exact": 7,
-     "exact_pct": 87.5,
-     "kappa_sound": 0.714,
+     "grade_pairs": 13,
+     "exact": 12,
+     "exact_pct": 92.3,
+     "kappa_sound": 0.843,
      "disagreements": 1
     },
     "calibration": {
@@ -611,12 +612,12 @@
    "b": "paripadal:2:1-19",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Paripadal 2 names an age after the boar form ('கேழல் திகழ்வரக் கோலமொடு பெயரிய ஊழி ஒருவினை உணர்த்தலின்'), and Paripadal 3 tells the deed at the age's end ('ஊழி ஆழிக்கண், இரு நிலம் ... கேழலாய் மருப்பின் உழுதோய்'). Together they show the descent as both a narrated deed and a way of reckoning time, as the teaches sentence says.",
-   "text_issue": "paripadal 2.1-2 has a lacuna and a strong variant; lines 7-8 repaired",
+   "text_issue": "paripadal 2.1-2 has a lacuna and a strong variant; lines 7-8 repaired | paripadal:2 lines 1–2 have a disputed opening and a gap. The boar and the naming of an age occur together in the surviving lines 16–17. | Paripadal 2.2 has a lacuna, but the relevant designation in 2.16–17 survives. It identifies an age without specifying a unit of duration.",
    "chapter": 2,
    "book": "paripadal",
    "target_book": "paripadal",
@@ -642,11 +643,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Paripadal 2 names an age after the boar form ('கேழல் திகழ்வரக் கோலமொடு பெயரிய ஊழி ஒருவினை உணர்த்தலின்'), and Paripadal 3 tells the deed at the age's end ('ஊழி ஆழிக்கண், இரு நிலம் ... கேழலாய் மருப்பின் உழுதோய்'). Together they show the descent as both a narrated deed and a way of reckoning time, as the teaches sentence says.",
-    "Paripadal 2.16-17 names an age for the boar ('கேழல் திகழ்வரக் கோலமொடு பெயரிய ஊழி'). Paripadal 3.21-24 narrates the deed at an age's end ('தொகூஉம் ஊழி ஆழிக்கண், இரு நிலம், உரு கெழு கேழலாய் மருப்பின் உழுதோய்'). Together they show the boar as both a time-name and a told rescue, which neither hymn shows alone. Paripadal 2's opening is damaged, but lines 16-17 are intact."
+    "Paripadal 2.16-17 names an age for the boar ('கேழல் திகழ்வரக் கோலமொடு பெயரிய ஊழி'). Paripadal 3.21-24 narrates the deed at an age's end ('தொகூஉம் ஊழி ஆழிக்கண், இரு நிலம், உரு கெழு கேழலாய் மருப்பின் உழுதோய்'). Together they show the boar as both a time-name and a told rescue, which neither hymn shows alone. Paripadal 2's opening is damaged, but lines 16-17 are intact.",
+    "The hymn counting ages places ‘கேழல் திகழ்வரக் கோலமொடு பெயரிய ஊழி’ within its reckoning, identifying an age by the boar form. The other poet recites what divine singers say to Mal, ‘ஊழி ஆழிக்கண், இரு நிலம் … கேழலாய் மருப்பின் உழுதோய்’, supplying the action of his tusk on the earth in the cosmic sea.",
+    "Among the enumerated ages, கேழல் திகழ்வரக் கோலமொடு பெயரிய ஊழி uses the boar form to identify a period. The other poet quotes divine singers addressing the god as கேழலாய் மருப்பின் உழுதோய், supplying the action on the great earth in the cosmic sea that gives such a designation content."
    ],
    "within_group": true
   },

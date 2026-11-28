@@ -676,7 +676,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: கரப்பினுங் கையிகந் தொல்லாநின் உண்கண் / உரைக்கல் உறுவதொன் றுண்டு
 Pope: Though you would conceal (your feelings), your painted eyes would not, for, transgressing (their bounds), they tell (me) something.
 Marked reading: The man tells her that though she hides it, her kohl-lined eyes have gone beyond her control and have something they want to say.
-Marker's nuance: In Parimelazhagar's setting the man has returned and is lavishing affection on her, and she takes fright, which makes this a kind of tragic misunderstanding. Kalaignar has the eyes declare love that resists separation. The verse only says there is something.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thinaimalai_nootraimpathu:152 -> kural:1311 type=QUALIFIES
 Note: Kural 1311: all women feast on you in common with their eyes, philanderer; I will not come near your chest. Thinaimalai 152: the wife refuses her husband's marked chest under cover of the son's drool and her milk.

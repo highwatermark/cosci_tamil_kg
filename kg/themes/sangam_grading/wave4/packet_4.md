@@ -129,7 +129,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: கடக்கருங் கானத்துக் காளைபின் நாளை / நடக்கவும் வல்லையோ என்றி - சுடர்த்தொடீஇ / பெற்றா னொருவன் பெருங்குதிரை அந்நிலையே / கற்றான் அஃதூரும் ஆறு.
 Pope: 'Thou hast said, O maiden with burnished brace - lets ! have you strength to walk on the morrow after your beloved? When one (a warrior) has obtained a splendid horse, that very instant he has learned how to ride it! (his enthusiasm teaches him).
 Marked reading: You ask, friend of the bright bangles, whether I can walk tomorrow behind my young bull of a man through the forest that is hard to cross; a man who gets a great horse learns to ride it that very moment.
-Marker's nuance: The answer is a proverb: the ability comes with the thing. Mudaliar spells out the hint, that following one's husband is not hard. Pope's 'his enthusiasm teaches him' is his own explanation.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalittokai:69 -> akananuru:86 type=QUALIFIES
 Note: Akananuru 86 recalls a wedding of matrons pouring water with petals and paddy and the bride curled in her new cloth (கோடிக் கலிங்கத்து ஒடுங்கினள்); Kalittokai 69 compares the swan pair to a brahmin circling the fire with his shy bride shrunk in her cloth (கலிங்கத்துள் ஒடுங்கிய).
@@ -1573,7 +1573,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 Tamil: எறியென் றெதிர்நிற்பாள் கூற்றம் சிறுகாலை / அட்டில் புகாதாள் அரும்பிணி - அட்டதனை / உண்டி யுதவாதாள் இல்வாழ்பேய் இம்மூவர் / கொண்டானைக் கொல்லும் படை.
 Pope: Death is the wife that stands and dares her spouse to strike! Disease is she who enters not the kitchen betimes! Demon domestic is she who cooks and gives no alms! These three are swords to slay their lords !
 Marked reading: The wife who stands up to her husband saying 'strike me' is Death; the one who doesn't go into the kitchen at dawn is an incurable disease; the one who doesn't serve the food she has cooked is a demon in the house; these three are weapons that kill the man who took them.
-Marker's nuance: Pope's 'gives no alms' makes the third fault a failure of charity. Both commentators make it a failure to serve the husband, and Mudaliar adds that she eats the food herself.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thinaimalai_nootraimpathu:32 -> thinaimalai_nootraimpathu:44 type=DEVELOPS
 Note: 32 is the man's first sight of the girl guarding the drying fish; 44 has the friend name the grove of that same task as the girl's place.

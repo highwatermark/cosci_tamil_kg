@@ -472,7 +472,7 @@ Marker's event: None
 Tamil: விளக்கொளியும் வேசையர் நட்பும் இரண்டும் / துளக்கற நாடின்வே றல்ல - விளக்கொளியும் / நெய்யற்ற கண்ணே அறுமே, அவரன்பும் / கையற்ற கண்ணே அறும்.
 Pope: The lamp's light and harlot's love examined well are seen to differ not a whit; the lamp's light goes out when the feeding oil is consumed ! and the harlot's love is spent when the lavish hand has spent its wealth.
 Marked reading: The lamp's light and the friendship of harlots, examined steadily, are no different: the light ends when the oil runs out, and their love ends when the hand is empty.
-Marker's nuance: Mudaliar takes கை, the hand, as the money held in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1537 -> naladiyar:27 type=QUALIFIES
 Note: Both use the water bubble for what forms and bursts.
@@ -493,7 +493,7 @@ Marker's event: Kemasari's mother consoles her weeping daughter.
 Tamil: படுமழை மொக்குளின் பல்காலும் தோன்றிக் / கெடுமிதோர் யாக்கையென் றெண்ணித் - தடுமாற்றம் / தீர்ப்பேம்யாம் என்றுணரும் திண்ணறி வாளரை / நேர்ப்பார்யார் நீணிலத்தின் மேல்.
 Pope: 'Like a bubble, that in pelting rain appears full oft, and disappears, is this our frame.' So sages have judged, steadfast in wisdom, and have decided to end this dubious strife. On this wide earth who equal these?
 Marked reading: Who on this wide earth equals those firm in understanding who see this body as a bubble in pelting rain that forms and bursts again and again, and resolve to end their wandering?
-Marker's nuance: 'Again and again' (பல்காலும்) suggests repeated births as well as the bubble's quickness, and Mudaliar takes தடுமாற்றம் as the confusion of births. Shanmuganar reads it as worldly confusion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:274 -> naladiyar:101 type=SAME_IMAGE
 Note: Naladiyar 101 says an old deed seeks out the one who did it as a calf finds its mother among many cows; verse 274 says a deed done in a former birth rises into fruit and shows that it was real.
@@ -515,7 +515,7 @@ Marker's event: The counsellor asks the king to tell the plan he has in mind.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:30 -> udayana_kumara_kaviyam:46 type=DEVELOPS
 Note: Udayana orders the land searched for his vanished divine elephant; the hunters, seeing the decoy, think it is our lord's elephant and run to him.
@@ -724,7 +724,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அவாஎன்ப எல்லா உயிர்க்கும் எஞ் ஞான்றும் / தவாஅப் பிறப்பீனும் வித்து
 Pope: (The wise) say that the seed, which produces unceasing births, at all times, to all creatures, is desire.
 Marked reading: They say craving is the seed that, for all beings at all times, produces unceasing birth.
-Marker's nuance: என்ப, 'they say', is read by Parimelazhagar as marking agreement among all schools. He supplies a mechanism: at death, craving carries the life to its next state. Kalaignar keeps the seed but removes birth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:362 -> civaka_cintamani:355 type=SAME_IMAGE
 Note: In 355 the mother in the hermitage sees a forest cow suckling its calf and thinks of her son; in 362 the son drinks the milk of a foster mother and grows.
@@ -1032,7 +1032,7 @@ Marker's event: None
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2673 -> naladiyar:48 type=SAME_IMAGE
 Note: The couch scene rubs off the sandal and tears at the garlands; Naladiyar 48 mocks those who praise sandal paste and garlands without knowing the body they decorate.
@@ -1053,7 +1053,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பண்டம் அறியார் படுசாந்தும் கோதையும் / கண்டுபா ராட்டுவார் கண்டிலர்கொல் - மண்டிப் / பெடைச்சேவல் வன்கழுகு பேர்த்திட்டுக் குத்தும் / முடைச்சாகா டச்சிற் றுழி.
 Pope: They know not what the body is; with sandal paste and flowers they make it fine. Have they not seen, I pray, the vultures and their mates in flocks with busy beaks devour the body foul when the chariot-axle is snapt?
 Marked reading: Those who praise sandal paste and garlands without knowing what the body is: have they not seen vultures, male and female, crowd in and tear at the stinking cart once its axle breaks?
-Marker's nuance: Mudaliar reads the axle as the life and the cart as the body. The cart image recurs from 2, where wealth turned like a wheel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:541 -> kural:4 type=QUALIFIES
 Note: Kural 4 says those who reach the feet of the one without liking or aversion have no suffering; verse 541 sings of the Lord as one who put away every desire and yet gives his servants unfailing bliss.

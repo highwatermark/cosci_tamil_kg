@@ -879,7 +879,7 @@ Unit note: Boundary moved from 51 to 49: the goddess's account of the gift and t
 Tamil: உறக்கும் துணையதோர் ஆலம்வித் தீண்டி / இறப்ப நிழற்பயந் தாஅங்கு - அறப்பயனும் / தான்சிறி தாயினும் தக்கார்கைப் பட்டக்கால் / வான்சிறிதாப் போர்த்து விடும்.
 Pope: The banyan seed, though it be minute as one might see in dreams, grows to a mighty tree of amplest shade; so gifts from a virtuous hand, received by a worthy hand, though small, will hide the diminish'd heavens.
 Marked reading: As a banyan seed of the smallest size grows and casts a vast shade, so the fruit of virtue, though small, when it reaches the hands of the worthy, spreads so that the sky seems small.
-Marker's nuance: The growth depends on the recipient: தக்கார் கைப்பட்டக்கால் (if it falls into worthy hands). Pope reads உறக்கும் துணைய as 'minute as one might see in dreams'; Shanmuganar renders the size differently, but both make the seed tiny.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:29:267-280 -> kural:353 type=QUALIFIES
 Note: The Kural promises the sky to those who have left doubt and become clear; the teacher describes two sound-looking proofs of opposite theses that together leave only doubt (சங்கயம்).
@@ -985,7 +985,7 @@ Marker's event: None
 Tamil: எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள் / மெய்ப்பொருள் காண்பது அறிவு
 Pope: (True) knowledge is the perception concerning every thing of whatever kind, that that thing is the true thing.
 Marked reading: Whatever a thing is and of whatever nature, seeing the true thing in that thing is understanding.
-Marker's nuance: One of the Kural's best-known definitions, and it is doctrinally open. Parimelazhagar removes a Chera king's rank, lineage, looks and names as conventions, down to the elements and beyond, while Kalaignar asks only that we not be fooled by appearances. It is both a metaphysical and a practical line.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:6:1-17 -> silappathikaram:5:63-80 type=DEVELOPS
 Note: The fifth kaathai shows Puhar's warriors and women making offerings at the guardian bhuta's altar that Indra sent; here the vidyadhara tells why it was sent: a Chola guarded Amaravati against the asuras and received the bhuta and the five halls as Indra's gift.
@@ -1520,7 +1520,7 @@ Unit note: Start moved from line 22 to line 15 (Kannaki's speech ends at 14); en
 Tamil: அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே / செல்வத்தைத் தேய்க்கும் படை
 Pope: Will not the tears, shed by a people who cannot endure the oppression which they suffer (from their king), become a saw to waste away his wealth ?
 Marked reading: Are not the tears shed by those who can't bear their affliction the weapon that wears away wealth?
-Marker's nuance: தேய்க்கும் is slow wearing: tears work like an abrasive. Parimelazhagar sees a saw and a tree in it, and says the real agent is the sin of causing affliction, shifted onto the tears. So he supplies a moral mechanism the verse leaves unstated. Kalaignar has the tears destroy the regime, though the verse says wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:23:18-32 -> silappathikaram:20:55-73 type=QUALIFIES
 Note: Kannaki shamed the Pandya with the Chola whose gate bell's tongue trembled for the cow; the goddess replies that the Pandya kings' ears heard the Veda's tongue (மறைநா) and never the bell's tongue (மணிநா).
@@ -1673,7 +1673,7 @@ Marker's event: Thuvathikan foretells Manimekalai's future births and release an
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:771 -> kural:1 type=TENSION
 Note: The Kural's first couplet says the world has the primal Lord as its first; the Neelakesi argues no creator can be first without an endless regress of makers.

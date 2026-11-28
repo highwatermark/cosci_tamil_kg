@@ -81,7 +81,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: சாதலின் இன்னாத தில்லை இனிததூஉம் / ஈதல் இயையாக் கடை
 Pope: Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.
 Marked reading: Nothing is more bitter than dying, yet even that is sweet when giving is out of reach.
-Marker's nuance: The chapter's last ranking sets giving above life. Parimelazhagar's reason is that it frees one from a bodily burden no use to anyone. This is hyperbole about value, not advice to die, and Kalaignar softens it to a comparison of pains.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK patitruppattu:61 -> purananuru:236 type=DEVELOPS
 Note: Purananuru 236 is Kapilar's lament that Pari told him to stay behind and did not take him in death; Patitruppattu 61 has Kapilar, Pari gone to the land from which none returns (வாராச் சேண்புலம் படர்ந்தோன்), arrive at the Chera's camp drawn by a fame for giving without regret.
@@ -364,7 +364,7 @@ Marker's fields: akam/puram: mixed; marker's thinai: paadaan; uri: punarthal
 Tamil: பொருட்பெண்டிர் பொய்ம்மை முயக்கம் இருட்டறையில் / ஏதில் பிணந்தழீஇ அற்று
 Pope: The false embraces of wealth-loving women are like (hired men) embracing a strange corpse in a dark room.
 Marked reading: The false embrace of women of wealth is like embracing a stranger's corpse in a dark room.
-Marker's nuance: A quick reader takes the client to be holding a corpse, as Pope's couplet does. Parimelazhagar and Kalaignar make the woman the embracer: she is the hired bearer, and the unwanted client is the corpse she handles for pay. On that reading the disgust is hers, which complicates the chapter's usual stance.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:9:218-228 -> akananuru:123 type=TENSION
 Note: In Akananuru 123 the man in the desert mocks his heart, which can neither cross the hills for wealth nor stay with her without fearing poverty; the Pattinappalai hero tells his heart he will stay with her though the richest city is offered. On the reading that both answer the same choice between wealth and love, the first treats staying as fear of poverty and the second as the right decision.
@@ -585,7 +585,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:201 -> akananuru:209 type=DEVELOPS
 Note: Both use the same formula line (செவ் வேர்ப் பலவின் பயம் கெழு கொல்லி) and the god-made image on Kolli that does not decay: in Natrinai 201 the man says the girl stays in his heart like that image under storm and earthquake; in Akananuru 209 the friend says the absent man cannot forget her beauty, which is like that image.
@@ -1333,7 +1333,7 @@ The marker flagged this verse's sense as uncertain.
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK purananuru:110 -> akananuru:78 type=SAME_IMAGE
@@ -1422,7 +1422,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கரப்பினுங் கையிகந் தொல்லாநின் உண்கண் / உரைக்கல் உறுவதொன் றுண்டு
 Pope: Though you would conceal (your feelings), your painted eyes would not, for, transgressing (their bounds), they tell (me) something.
 Marked reading: The man tells her that though she hides it, her kohl-lined eyes have gone beyond her control and have something they want to say.
-Marker's nuance: In Parimelazhagar's setting the man has returned and is lavishing affection on her, and she takes fright, which makes this a kind of tragic misunderstanding. Kalaignar has the eyes declare love that resists separation. The verse only says there is something.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:371 -> natrinai:364 type=DEVELOPS
 Note: In 371 the returning hero tells his charioteer that the rain has begun toward where she lives, that she has begun to burn and the herdsmen have begun their flutes; in 364 the heroine herself says the herdsmen's flutes in the rainy evening will take her life.

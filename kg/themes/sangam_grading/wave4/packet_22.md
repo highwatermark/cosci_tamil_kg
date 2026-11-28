@@ -411,7 +411,7 @@ Teaches: Anger is weakness or supreme power depending on who has it, and 306 war
 Tamil: நீங்கான் வெகுளி நிறையிலன் எஞ்ஞான்றும் / யாங்கணும் யார்க்கும் எளிது
 Pope: He who neither refrains from anger nor keeps his secrets will at all times and in all places be easily conquered by all.
 Marked reading: Not free from rage and without நிறை: at any time, in any place, he is easy for anyone.
-Marker's nuance: The commentators differ on நிறை. Parimelazhagar means keeping secrets and Kalaignar means self-control. Parimelazhagar's logic is neat: the enemy no longer needs to watch for the right time, place or strength because the angry man's leaked plans give it all away.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:899: Kural 899
 Tamil: ஏந்திய கொள்கையார் சீறின் இடைமுரிந்து / வேந்தனும் வேந்து கெடும்
@@ -517,7 +517,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: தொடியொடு தோள்நெகிழ நோவல் அவரைக் / கொடியர் எனக்கூறல் நொந்து
 Pope: I am greatly pained to hear you call him a cruel man, just because your shoulders are reduced and your bracelets loosened.
 Marked reading: The woman tells her friend that with bangles and shoulders slackening, what hurts is hearing him called cruel.
-Marker's nuance: The friend's strategy has backfired. Parimelazhagar spells out the claim: it's not his absence I can't bear, but what you say. Kalaignar widens the accusers from the friend to anyone who sees her. It's the same defence as in 1190.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK patitruppattu:14 -> purananuru:2 type=DEVELOPS
 Note: Purananuru 2 likens Udhiyan Cheralathan's patience, counsel, strength, wrath and grace to the five great elements; Patitruppattu 14 tells his son, named in the decade's preface as Udhiyan Cheral's son, that he is as beyond measure as earth, water, wind and sky.
@@ -782,7 +782,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:43 -> kural:1151 type=QUALIFIES
 Note: Kural 1151 has the woman (or her friend) speak at once: if you are not leaving, tell me; your quick return, tell those who will still be alive. Kuruntokai 43 says neither spoke: she thought he would not go, he thought she would not bear it.

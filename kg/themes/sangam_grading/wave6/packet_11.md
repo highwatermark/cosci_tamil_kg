@@ -222,7 +222,7 @@ Marker's event: Brahmins lay the dead Vidyadhara king on a rich bed and give him
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:240 -> neelakesi:116 type=QUALIFIES
 Note: Both give knowledge, faith and conduct as the triple discipline; Neelakesi makes it a medicine against rebirth.
@@ -421,7 +421,7 @@ Marker's event: Civakan circumambulates the god's temple on the mountain.
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:233 -> tirumanthiram:444 type=TENSION
 Note: Both speak of eight qualities, here a freed soul's own, there the Lord's.
@@ -925,7 +925,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: வில்லேர் உழவர் பகைகொளினும் கொள்ளற்க / சொல்லேர் உழவர் பகை
 Pope: Though you may incur the hatred of warriors whose ploughs are bows, incur not that of ministers whose ploughs are words.
 Marked reading: Though you take on the enmity of ploughmen whose plough is the bow, do not take on that of ploughmen whose plough is the word.
-Marker's nuance: A famous line, often read now as about writers and poets, but the older commentators don't read it that way. Parimelazhagar means those with counsel and policy, whose harm reaches one's descendants, and Manakkudavar means ministers. Kalaignar's 'learned' is the broadest. Both groups are 'ploughmen', borrowing the honour chapter 104 gives to that work.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:620 -> kural:389 type=QUALIFIES
 Note: Kural 389 says the world rests under the umbrella of a king who can bear words bitter to the ear; verse 620 names a king by the opposite temper, striking in anger and unable to bear a word against him.
@@ -1019,7 +1019,7 @@ Marker's fields: domain: all
 Tamil: பெருமுத் தரையர் பெரிதுவந் தீயும் / கருனைச்சோ றார்வர் கயவர் - கருனையைப் / பேரும் அறியார் நனிவிரும்பு தாளாண்மை / நீரும் அமிழ்தாய் விடும்.
 Pope: The base feed full of rice and savoury food, that men, great lords of the triple lands, with generous gladness give; but water won with willing strenuous toil by those who know, not savoury food by name even, will turn to nectar. -------------
 Marked reading: The base fill themselves on rice and fried dishes that the great Mutharaiyar give with delight; but for those who do not even know the names of such dishes, water won by their own eager effort becomes nectar.
-Marker's nuance: Pope makes the Mutharaiyar 'lords of the triple lands', one of the readings Mudaliar reports. The verse brands even the guests of a generous patron as base for living on another's food.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1472 -> kural:1251 type=DEVELOPS
 Note: Kural 1251 says the axe of desire breaks the door of restraint bolted with shame; in 1472 Kemasari's inner restraint and modesty (உண்ணிறை நாணும்) break together at the first sight of Civakan.

@@ -1214,7 +1214,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை / அன்றே யொழிய விடல்
 Pope: Forsake in the very moment (of acquisition) that gain which, though it should bring advantage, is without equity.
 Marked reading: Even if it brings nothing but good, let go that very day of gain that comes from leaving what is fair.
-Marker's nuance: The commentators differ on the force of 'even if'. For Parimelazhagar it's only a concession, because such gain can't really bring good. Kalaignar's wording allows that it may, which makes giving it up a costlier demand.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:5:80-103 -> pattupattu:7:172-176 type=SAME_IMAGE
 Note: Mullaippattu 85 lights the wife's room with பாவை விளக்கிற் பரூஉச்சுட ரழல; Nedunalvadai 175 lights the king's midnight round of the wounded with பாண்டில் விளக்கிற் பரூஉச்சுட ரழல.

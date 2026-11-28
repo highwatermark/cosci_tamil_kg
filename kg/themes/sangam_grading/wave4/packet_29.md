@@ -353,7 +353,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK natrinai:355 -> kural:580 type=DEVELOPS
@@ -632,7 +632,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: காமமும் நாணும் உயிர்காவாத் தூங்கும்என் / நோனா உடம்பின் அகத்து
 Pope: (Both) lust and shame, with my soul for their shoulder pole balance themselves on a body that cannot bear them.
 Marked reading: The woman says love and shame hang from the ends of a carrying pole, which is her life, within her body that can't bear it.
-Marker's nuance: The verb தூங்கும் conveys the balance: as Parimelazhagar reads it, neither side outweighs the other, so she can't commit to either, and the pole will snap. Kalaignar shifts the image so that the body is the pole; the verse says the life is.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:132 -> kural:1168 type=QUALIFIES
 Note: Kural 1168 has the sleepless woman say the night, which puts all creatures to sleep, has only her for company; Natrinai 132 begins with the great town asleep but fills the house with the cold wind, a trembling dog, guards by the bed and watchmen ringing the bell.
@@ -680,7 +680,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அரும்பவிழ் தாரினான் எம்அருளும் என்று / பெரும்பொய் உரையாதி, பாண - கரும்பின் / கடைக்கண் அனையம்நாம் ஊரற் கதனால் / இடைக்கண் அனையார்க் குரை.
 Pope: 'Minstrel , utter not a gross falsehood, saying that he who wears a garland of opening buds will favour us!’ ‘To the lord of the town we are as the (tasteless) tip of the sugar-cane ; therefore, tell (such a tale) to them who are like its middle (sweet, juicy) joints.'
 Marked reading: Minstrel, don't tell the great lie that the man with the garland of opening buds will be kind to us; to the lord of the town we are like the end joints of the sugar-cane, so tell it to those who are like the middle joints.
-Marker's nuance: Mudaliar gives the situation: the husband, back from a courtesan and refused, sends the minstrel to soothe her, and she mocks the messenger.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:263 -> natrinai:272 type=SAME_IMAGE
 Note: Both are neythal poems about a man who will not marry: in 263 an old lame stork brings sea fish to his pregnant hen in the field, in 272 a red-beaked sea crow searches the backwater for fish for his hen heavy with young on the sand.

@@ -384,7 +384,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:387 -> kalittokai:9 type=DEVELOPS
 Note: In both a searching woman asks brahmins on the waste road (அந்தணீர், அந்தணிர்) and they answer that they saw the girl (கண்டனம், கண்டனெம்); Kalittokai adds the sandal, pearl and lute argument and says the way never leaves aram.
@@ -568,7 +568,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: மற்றறிவாம் நல்வினை யாம்இளையம் என்னாது / கைத்துண்டாம் போழ்தே கரவா - தறம்செய்ம்மின் / முற்றி யிருந்த கனியொழியத் தீவளியால் / நற்காய் உதிர்தலும் உண்டு.
 Pope: Say not, 'in after time we'll learn virtue, we're young;' but while wealth is yours conceal it not; do virtuous deeds. When evil tempests rage, not the ripe fruit alone, but the unripe fruit's fair promise also falls.
 Marked reading: Do not say 'we are young, we will learn good deeds later'; while wealth is in hand, do virtue without hiding it, for a harsh wind can drop good unripe fruit while the ripe stays on the tree.
-Marker's nuance: Mudaliar notes the alternative reading of கனி ஒழிய as 'the ripe fruit remaining on the tree', which sharpens the point: death may take the young and leave the old.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:6 -> ainkurunuru:7 type=DEVELOPS
 Note: Ainkurunuru 6: may he marry her and our father give her. Ainkurunuru 7: may he take her and go to his own town.
@@ -1060,7 +1060,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கண்டது மன்னும் ஒருநாள் அலர்மன்னும் / திங்களைப் பாம்புகொண் டற்று
 Pope: It was but a single day that I looked on (my lover); but the rumour thereof has spread like the seizure of the moon by the serpent.
 Marked reading: The woman says she saw him on only one day, and the gossip has spread like the serpent seizing the moon.
-Marker's nuance: An eclipse is an event no one can miss, and a tiny private act is set against it. Parimelazhagar has her speaking to her friend with the man in earshot, so the complaint is really a demand for marriage. Kalaignar pauses to mark the serpent as an imaginary notion, which the commentators before him don't do.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thinaimozhi_aimpathu:24 -> kural:1154 type=QUALIFIES
 Note: Thinaimozhi Aimpathu 24: the friend rests her comfort on the man who swore an oath (வஞ்சினம்) and held to it, with the rain as his token. Kural 1154: if he who said 'fear not' leaves, is there any fault in those who trusted his assuring word?

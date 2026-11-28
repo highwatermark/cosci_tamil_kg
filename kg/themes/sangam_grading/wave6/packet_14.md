@@ -311,7 +311,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அனிச்சமும் அன்னத்தின் தூவியும் மாதர் / அடிக்கு நெருஞ்சிப் பழம்
 Pope: The anicham and the feathers of the swan are to the feet of females, like the fruit of the (thorny) Nerunji.
 Marked reading: The man says anicham flowers and swan's down are to her feet what the nerunji fruit is.
-Marker's nuance: The verse says நெருஞ்சிப் பழம், the fruit, and Kalaignar and Pope turn it into a thorn. Parimelazhagar explains the choice of fruit, since it is hard at the tip.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1165 -> kural:306 type=TENSION
 Note: 1165 calls anger a fire that gives birth to pride and a sword thirsty for blood; Kural 306 calls anger a fire that burns even one's own safe raft of kin.
@@ -498,7 +498,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:878 -> tirumanthiram:1805 type=QUALIFIES
 Note: Neelakesi asks what cause brings the elements together, since they cannot join themselves; Tirumular sets unknowing maya beside the knowing soul and calls the making of elements and senses the fivefold work of grace.

@@ -284,7 +284,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:20:100-103 -> kural:555 type=DEVELOPS
 Note: The couplet calls the tears of those who cannot bear their suffering a weapon that wears away wealth; here a widow's tears and words take the king's life.
@@ -305,7 +305,7 @@ Marker's event: The Pandya, beaten at the sight of Kannaki, dies on hearing her 
 Tamil: அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே / செல்வத்தைத் தேய்க்கும் படை
 Pope: Will not the tears, shed by a people who cannot endure the oppression which they suffer (from their king), become a saw to waste away his wealth ?
 Marked reading: Are not the tears shed by those who can't bear their affliction the weapon that wears away wealth?
-Marker's nuance: தேய்க்கும் is slow wearing: tears work like an abrasive. Parimelazhagar sees a saw and a tree in it, and says the real agent is the sin of causing affliction, shifted onto the tears. So he supplies a moral mechanism the verse leaves unstated. Kalaignar has the tears destroy the regime, though the verse says wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:27:263-276 -> siddhar:1342 type=TENSION
 Note: The materialist makes awareness a product of the combined elements; Sivavakkiyar asks whether the dancing self is the five elements and answers with release into open space.

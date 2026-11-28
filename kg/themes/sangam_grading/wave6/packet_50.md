@@ -190,7 +190,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: படுமழை மொக்குளின் பல்காலும் தோன்றிக் / கெடுமிதோர் யாக்கையென் றெண்ணித் - தடுமாற்றம் / தீர்ப்பேம்யாம் என்றுணரும் திண்ணறி வாளரை / நேர்ப்பார்யார் நீணிலத்தின் மேல்.
 Pope: 'Like a bubble, that in pelting rain appears full oft, and disappears, is this our frame.' So sages have judged, steadfast in wisdom, and have decided to end this dubious strife. On this wide earth who equal these?
 Marked reading: Who on this wide earth equals those firm in understanding who see this body as a bubble in pelting rain that forms and bursts again and again, and resolve to end their wandering?
-Marker's nuance: 'Again and again' (பல்காலும்) suggests repeated births as well as the bubble's quickness, and Mudaliar takes தடுமாற்றம் as the confusion of births. Shanmuganar reads it as worldly confusion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:312 -> manimekalai:27:183-201 type=AGREES
 Note: Both give the Jain doctrine that a thing persists in kind while its form arises and perishes: the Manimekalai's Jain with gram cooked into a dish and the sprouting neem, Neelakesi with a gold pot remade as a crown, applied to the soul passing from man to god.
@@ -349,7 +349,7 @@ Marker's event: Death cuts down men in the midst of pleasure while their kin bea
 Tamil: கணம்கொண்டு சுற்றத்தார் கல்லென் றலறப் / பிணம்கொண்டு காட்டுய்ப்பார்க் கண்டும் - மணம் கொண்டீண்டு / உண்டுண்டுண் டென்னும் உணர்வினால் சாற்றுமே / டொண்டொண்டொ டென்னும் பறை.
 Pope: To him, who, although he sees them bear the corpse to the burning ground, while friends in troops loudly lament, boldly asserts that wedded life is bliss on earth, the funeral drum speaks out, and mocks his vain utterance.
 Marked reading: To the one who sees kin wailing in crowds as a corpse is carried to the burning ground, yet marries and believes there is joy here, the funeral drum answers with its டொண் டொண் டொண்.
-Marker's nuance: The poem sets the man's 'உண்டு உண்டு உண்டு' (there is, there is) against the drum's 'டொண் டொண் டொண்'; Mudaliar calls the drum's reply a poetic fancy. Pope's 'mocks his vain utterance' paraphrases that echo.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:821 -> kural:65 type=DEVELOPS
 Note: Kural 65 says touching one's children is joy to the body; the king here holds both sons in both arms as soon as he sees them.
@@ -503,7 +503,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1311 -> civaka_cintamani:1296 type=DEVELOPS
 Note: The onlookers guess whether he is a Vidyadhara hero or a prince of the gods; Padumai asks her maidens whether he is Kama or a young god, and says she does not know.
@@ -669,7 +669,7 @@ Marker's event: None
 Tamil: எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் / மெய்ப்பொருள் காண்ப தறிவு
 Pope: To discern the truth in every thing, by whomsoever spoken, is wisdom.
 Marked reading: Whatever is heard, from whoever's mouth, understanding is seeing the true substance of that very thing.
-Marker's nuance: The repeated யார்யார் removes the speaker from the test. Parimelazhagar gives the sharp consequence: high matters may come from low mouths, harmful ones from friends. He takes மெய்ப்பொருள் as the thing's true use, not its truth in the abstract, which Manakkudavar and Kalaignar prefer.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:320 -> silappathikaram:10:156-169 type=SAME_IMAGE
 Note: The Charana appears as a teacher who reads the travellers' minds in the Silappathikaram and as a flier in Udayana.
@@ -728,7 +728,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2842 -> kural:221 type=QUALIFIES
 Note: 2842 ranks gifts by the receiver, with a debased birth for a gift to the unrestrained; Kural 221 says only giving to those who have nothing is giving.

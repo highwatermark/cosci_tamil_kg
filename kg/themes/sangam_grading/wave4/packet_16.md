@@ -576,7 +576,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: இமையாரின் வாழினும் பாடிலரே இல்லாள் / அமையார்தோள் அஞ்சு பவர்
 Pope: They that fear the bamboo-like shoulders of their wives will be destitute of manliness though they may flourish like the Gods.
 Marked reading: Even if they live like the gods, those who fear the bamboo-like shoulders of their wives have no worth.
-Marker's nuance: The bamboo epithet is usually praise, but here it makes the fear ridiculous: Parimelazhagar takes it to show how slight the object of terror is, and contrasts it with warriors' shoulders. Kalaignar again limits the verse, to a wife lacking wisdom and character.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:10:373-389 -> pattupattu:10:547-566 type=DEVELOPS
 Note: On the road, stones stand at the forks bearing the names of undying fame (செல்லா நல்லிசைப் பெயரொடு) of warriors who gave their lives; at court the patron reflects that rich men who did not give died taking their names with them.
@@ -722,7 +722,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:2:232-248 -> purananuru:117 type=QUALIFIES
 Note: Puram 117 says that even when Saturn smokes, comets appear and Venus runs south, the rain never failed in the dry land of the just king; the idyll describes a sun that makes kings tremble, falls that dwindle and clouds that forget the sea, and sets the Kaveri against them.
@@ -1423,7 +1423,7 @@ Marker's fields: domain: all; count word: இம்மூவர்
 Tamil: வினைசெய்வார் தம்சுற்றம் வேண்டாதார் என்றாங்கு / அனைவரையும் ஆராய்வது ஒற்று
 Pope: He is a spy who watches all men, to wit, those who are in the king's employment, his relatives, and his enemies.
 Marked reading: A spy is one who examines everyone: those doing the king's work, his kin, and those who wish him ill.
-Marker's nuance: The list begins with the king's own servants and relatives; enemies come last. Surveillance turns inward first, and Kalaignar draws out of this a professional ethic: the spy must not sort people by favour.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:431 -> kar_narpathu:4 type=DEVELOPS
 Note: Both set peacocks in their finery and the konrai-lovely forest of the rains before a waiting woman; Kar Narpathu's friend names the season the cure (மருந்து) for her pallor.
@@ -1503,7 +1503,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை
 Pope: The chief of all (the virtues) which authors have summed up, is the partaking of food that has been shared with others, and the preservation of the mainfold life of other creatures.
 Marked reading: Sharing one's food and sustaining many lives is the chief of all that the authors have gathered.
-Marker's nuance: Inside a chapter on not killing, the crown goes to a positive act of feeding, so non-harm here isn't only refraining. Parimelazhagar assigns the summary to renunciants, Manakkudavar says it is good for all faiths, and Kalaignar reads an egalitarian creed into it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK patitruppattu:28 -> purananuru:20 type=DEVELOPS
 Note: Purananuru 20 tells a Chera that those in his shade know no burning but the cooking fire and the sun, no bow but the rainbow and no weapon but the plough; Patitruppattu 28 says the Chera's land knows no heat but the uproar of the great river's flood, even in drought.

@@ -522,7 +522,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நல்ல குலமென்றும் தீய குலமென்றும் / சொல்லள வல்லால் பொருளில்லை - தொல்சிறப்பின் / ஒண்பொரு ளொன்றோ தவம்கல்வி யாள்வினை / என்றிவற்றான் ஆகும் குலம்.
 Pope: When men speak of 'good caste' and 'bad caste' it is a mere form of speech, and has no real meaning. Not even by possessions, made splendid by ancient glories, but by self-denial, learning, and energy is Caste determined.
 Marked reading: 'Good caste' and 'bad caste' are only words with nothing behind them; not long-famous wealth but austerity, learning and effort are what make a lineage.
-Marker's nuance: A strong claim from a Jain text that questions birth rank. Shanmuganar takes ஒண்பொருள் ஒன்றோ as asking whether fine wealth alone suffices; Pope reads it as 'not even by possessions'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:29:450-472 -> manimekalai:27:57-85 type=QUALIFIES
 Note: The Vedic logician lists eight false semblances of knowledge, errors of seeing and remembering; the Buddhist teacher ends with the semblances of inference, errors in a stated proof.
@@ -1308,7 +1308,7 @@ Unit note: Boundary moved: the unit runs from line 131 (the bathing) to line 148
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:132 -> naladiyar:45 type=DEVELOPS
 Note: Both speakers refuse to be swayed by praise of a woman's beauty because they have seen bones in the burning ground: the Naladiyar's speaker has seen the scattered teeth, the Neelakesi's sage lives among the bones.

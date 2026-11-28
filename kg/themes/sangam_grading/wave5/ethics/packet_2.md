@@ -238,7 +238,7 @@ Marker's fields: domain: all
 Tamil: அறிந்தாற்றிச் செய்கிற்பாற்கு அல்லால் வினைதான் / சிறந்தானென்று ஏவற்பாற் றன்று
 Pope: (A king's) work can only be accomplished by a man of wisdom and patient endurance; it is not of a nature to be given to one from mere personal attachment.
 Marked reading: Work itself isn't such as to be given to anyone except one who knows and endures and can do it, just because he is favoured.
-Marker's nuance: The grammar makes வினை the subject. Work has its own nature and doesn't admit of favourites. Parimelazhagar takes சிறந்தான் as someone dear to the king, and Kalaignar as someone merely thought excellent.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:23 -> naladiyar:255 type=QUALIFIES
 Note: Naladiyar 255 praises the worthy who will not speak their learning even when asked, knowing it would not be taken in; Pazhamozhi 23 shows the chatterer scorning those whose learning keeps their tongues in check.
@@ -261,7 +261,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: புல்லாப்புன் கோட்டிப் புலவ ரிடைப்புக்குக் / கல்லாத சொல்லும் கடையெல்லாம் - கற்ற / கடாஅயினும் சான்றவர் சொல்லார் பொருண்மேல் / படாஅ விடுபாக் கறிந்து.
 Pope: All the baser sort consorting with scholars of a heterodox and low school, will utter illiterate rubbish; but men replete with learning, though urgently asked, utter not the results of their learning, knowing that (the asker) would fail to apply their minds to the import of what was said.
 Marked reading: The low all go among the poets of petty, senseless assemblies and say things they never learned; but the worthy, even when asked, do not speak of what they have learned, knowing it would not be taken in.
-Marker's nuance: Pope calls the assembly 'heterodox'; neither commentator says so. Mudaliar has it as an assembly not joined to understanding, and Shanmuganar's poets are false poets.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:356 -> akananuru:105 type=DEVELOPS
 Note: Both foster mothers ask யாங்கு வல்லுநள்கொல் தானே of a girl who refused milk held up in a fine vessel at home: Akananuru 105 follows the question with the raiders' road of Ezhini's bowmen, Kuruntokai 356 with the scalding muddy water she must gulp.
@@ -325,7 +325,7 @@ Marker's fields: domain: all
 Tamil: தலையே தவமுயன்று வாழ்தல் ஒருவர்க் / கிடையே இனியார்கண் தங்கல் - கடையே / புணராதென் றெண்ணிப் பொருள்நசையால் தம்மை / உணரார்பின் சென்று நிலை.
 Pope: The best thing is a life spent in penitential practices. The middle course is to live with dear ones around. The worst of all is, with the thought that we have not enough, through desire of wealth subserviently to follow those who understand us not.
 Marked reading: The best way to live is to strive in austerity; the middle way is to dwell with those one loves; the lowest is to follow, out of desire for wealth, people who don't recognise one's worth, even thinking it won't come.
-Marker's nuance: இனியார் is general, 'the dear ones', and both commentators narrow it to wives. Mudaliar reads புணராது என்று எண்ணி as 'even while thinking it won't be gained', which makes the lowest life futile as well as servile; Pope's 'not enough' reads it as discontent.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:365 -> naladiyar:37 type=DEVELOPS
 Note: Naladiyar 37 says the gains of human birth should not be spent serving the body; Pazhamozhi 365 says the hard-won human birth should be used for aram as far as one can before disease, age and Death arrive together.
@@ -491,7 +491,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: ஏவவும் செய்கலான் தான்தேறான் அவ்வுயிர் / போஒம் அளவுமோர் நோய்
 Pope: The fool will not perform (his duties) even when advised nor ascertain them himself; such a soul is a burden (to the earth) till it departs (from the body).
 Marked reading: Not doing it when told, not seeing it himself, that life is a disease until it departs.
-Marker's nuance: The verse doesn't say for whom. Parimelazhagar says for the earth that bears him, Manakkudavar for the people of the world, and Kalaignar for himself. These are three very different diseases. The verse's two failures also cover both routes to knowledge, one's own and another's.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:156 -> pazhamozhi_nanooru:153 type=AGREES
 Note: Both verses forbid pleading 'I have no kin' as a reason to fail; 153 answers it with unwearied effort, 156 with the image of the long-armed man's great shoulders.
@@ -541,7 +541,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பழமைகந் தாகப் பசைந்த வழியே / கிழமைதான் யாதானும் செய்க - கிழமை / பொறார் அவரென்னின் பொத்தித்தம் நெஞ்சத் / தறாஅச் சுடுவதோர் தீ.
 Pope: Relying on old friendship, in an affectionate manner, render such assistance as your intimacy Warrants. If he will not endure (the assistance), will it not be a fire heaped up and burning in his bosom? ----------------
 Marked reading: Where old acquaintance has grown into affection, one should do whatever help that intimacy calls for; if the claim of intimacy is not borne, it becomes a fire banked in the heart that burns without end.
-Marker's nuance: Whose heart burns is not settled. Shanmuganar says it is the old friend who came to ask and was turned away. Pope reverses the roles: help is offered, and the needy friend who cannot bear to accept it burns. Mudaliar says only that the one asked fails to give the fitting help.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 The marker flagged this verse's sense as uncertain.
 
 ## LINK pazhamozhi_nanooru:58 -> naladiyar:63 type=AGREES
@@ -588,7 +588,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அன்பொரீஇத் தற்செற்று அறநோக்காது ஈட்டிய / ஒண்பொருள் கொள்வார் பிறர்
 Pope: Strangers will inherit the riches that have been acquired without regard for friendship, comfort and charity.
 Marked reading: Others will take the bright wealth amassed by giving up love, by self-denial and by ignoring virtue.
-Marker's nuance: The list gives three prices paid, and the last word takes away the prize. Parimelazhagar says பிறர் excludes even his own line. Kalaignar makes ignoring virtue into unethical earning, which is a different charge from not giving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:352 -> naladiyar:113 type=TENSION
 Note: Naladiyar 113 says that in trouble few kin claim the relation; Pazhamozhi 352 says those of one family do not part from a man in trouble.
@@ -610,7 +610,7 @@ Marker's fields: domain: all
 Tamil: காலாடு போழ்தில் கழிகிளைஞர் வானத்து / மேலாடு மீனின் பலராவர் - ஏலா / இடரொருவர் உற்றக்கால் ஈர்ங்குன்ற நாட / தொடர்புடையேம் என்பார் சிலர்.
 Pope: When a man moves prosperonsly on, devoted kinsfolk are countless as shining stars that move in the upper heaven. But when grievous affliction haps,—Lord of the dripping hills !—few claim close alliance with him.
 Marked reading: When a man prospers, kin who cling to him are more numerous than the stars that move in the sky; when unbearable trouble strikes, few say 'we are related to him', lord of the cool hills.
-Marker's nuance: Mudaliar notes that கிளைஞர் means, by its root, those who cling like branches, which sharpens the irony of their leaving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:343 -> thirikadugam:36 type=AGREES
 Note: Thirikadugam 36 names the flesh-eater who claims compassion; Pazhamozhi 343 says those who eat flesh do not walk in grace.
@@ -773,7 +773,7 @@ Marker's fields: domain: householder
 Tamil: ஈட்டலும் துன்பமற் றீட்டிய வொண்பொருளைக் / காத்தலும் ஆங்கே கடுந்துன்பம் - காத்தல் / குறைபடில் துன்பம் கெடில்துன்பம் துன்பக்கு / உறைபதி மற்றைப் பொருள்.
 Pope: Gathering it together is trouble, and even so the guarding of resplendent wealth is severe trouble. If the guarded heap diminish, it is trouble. If it perish, it is trouble. Wealth is trouble's very dwelling-place! ---------------
 Marked reading: Gaining wealth is suffering, guarding it is bitter suffering, its dwindling is suffering and its loss is suffering: wealth is the very dwelling place of suffering.
-Marker's nuance: The verse speaks of wealth itself, not only the miser's, though the chapter setting is not giving. Every stage, from earning to loss, is suffering, so no stage is safe. Shanmuganar's commentary is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:84 -> thirikadugam:42 type=AGREES
 Note: Thirikadugam 42 says the vellala family behaves toward brahmins as toward fire even when familiar with them; Acharakkovai 84 says fire, like the king, harms one who slights it as familiar.
@@ -848,7 +848,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: ஒல்லும் வகையான் அறவினை ஓவாதே / செல்லும்வாய் எல்லாஞ் செயல்
 Pope: As much as possible, in every way, incessantly practise virtue.
 Marked reading: As far as you are able, without stopping, do the work of virtue wherever it can go.
-Marker's nuance: ஒல்லும் வகையான் sets the measure by capacity, so the demand is relentless in duration but not impossible in scale. Parimelazhagar gives 'wherever' as mind, speech and body, while Kalaignar turns it into a requirement that all one's acts be virtuous.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:110 -> nanmanikkadigai:98 type=AGREES
 Note: Nanmanikkadigai 98 says the base, though bound and scoured, show their dirt; Pazhamozhi 110 says suffering does not tame the wicked, as unfit clay makes no wall.
@@ -1062,7 +1062,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK pazhamozhi_nanooru:383 -> kural:221 type=DEVELOPS

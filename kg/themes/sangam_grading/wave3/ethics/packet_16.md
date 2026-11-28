@@ -67,7 +67,7 @@ Marker's fields: domain: ascetic
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:28 -> iniyavai_narpathu:24 type=AGREES
 Note: Iniyavai Narpathu calls sweet the austerity of one who wants to win and does not rage, and not craving what one lacks; Thirikadugam says the one without austerity who rages to win and the one who craves what he lacks pound husk.
@@ -258,7 +258,7 @@ Marker's fields: domain: all
 Tamil: கொன்னே கழிந்தன் றிளமையும் இன்னே / பிணியொடு மூப்பும் வருமால் - துணிவொன்றி / என்னொடு சூழா தெழுநெஞ்சே போதியோ / நன்னெறி சேர நமக்கு.
 Pope: In vain is my youth spent. Even now disease and old age will come. O soul ! be bold; wrangle no more with me, but rise! Wilt thou not go where both thou and I may gain virtue's path?
 Marked reading: The speaker tells his own heart that youth has passed to no purpose and disease and old age are coming now, and asks it to stop going its own way and set out with him on the good path.
-Marker's nuance: The heart is treated as a separate, wayward party to be persuaded, not commanded. Mudaliar takes the good path to be release through renunciation; Shanmuganar says only 'a good way'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:40 -> purananuru:9 type=DEVELOPS
 Note: Purananuru 9 praises a Pandya who warns cows, brahmins, women, the sick and the sonless to take shelter before he shoots; Sirupanchamoolam 40 names five who give up in battle and must not be approached.
@@ -400,7 +400,7 @@ Marker's fields: domain: ascetic; count word: இம்மூன்றும்
 Tamil: அவாஎன்ப எல்லா உயிர்க்கும் எஞ் ஞான்றும் / தவாஅப் பிறப்பீனும் வித்து
 Pope: (The wise) say that the seed, which produces unceasing births, at all times, to all creatures, is desire.
 Marked reading: They say craving is the seed that, for all beings at all times, produces unceasing birth.
-Marker's nuance: என்ப, 'they say', is read by Parimelazhagar as marking agreement among all schools. He supplies a mechanism: at death, craving carries the life to its next state. Kalaignar keeps the seed but removes birth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK elathi:59 -> kural:441 type=DEVELOPS
 Note: Kural 441 counsels choosing the friendship of those mature in virtue and knowledge; verse 59 sets taking the words of the excellent among a learner's acts and makes them the making of a blameless king.
@@ -543,7 +543,7 @@ Teaches: Fear and love differ, but the books value the same intimacy in opposite
 Tamil: இமையாரின் வாழினும் பாடிலரே இல்லாள் / அமையார்தோள் அஞ்சு பவர்
 Pope: They that fear the bamboo-like shoulders of their wives will be destitute of manliness though they may flourish like the Gods.
 Marked reading: Even if they live like the gods, those who fear the bamboo-like shoulders of their wives have no worth.
-Marker's nuance: The bamboo epithet is usually praise, but here it makes the fear ridiculous: Parimelazhagar takes it to show how slight the object of terror is, and contrasts it with warriors' shoulders. Kalaignar again limits the verse, to a wife lacking wisdom and character.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:1103: Kural 1103
 Tamil: தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல் / தாமரைக் கண்ணான் உலகு
@@ -624,7 +624,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கூற்றம் குதித்தலும் கைகூடும் நோற்றலின் / ஆற்றல் தலைப்பட் டவர்க்குல்
 Pope: Those who have attained the power which religious discipline confers, will be able also to pass the limit of Yama, (the God of death).
 Marked reading: Even leaping past death becomes possible for those who have attained the power of austerity.
-Marker's nuance: Parimelazhagar notes the 'even' can signal how nearly impossible it is. Manakkudavar illustrates with Markandeya, which is his example and isn't in the verse. Kalaignar takes it as conquering death through steadfastness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:58 -> muthumozhikkanchi:51 type=QUALIFIES
 Note: 51 names the getting of children the greatest gain; 58 names renown the greatest எச்சம், a word that also means offspring.
@@ -1004,7 +1004,7 @@ Marker's fields: domain: all
 Tamil: அவ்வித்து அழுக்காறு உடையானைச் செய்யவள் / தவ்வையைக் காட்டி விடும்
 Pope: Lakshmi envying (the prosperity) of the envious man will depart and introduce him to her sister.
 Marked reading: The fair goddess, grudging the envious man, will show him to her elder sister.
-Marker's nuance: The verse describes the goddess's act with the word for envy's own attitude, அவ்வித்து, so the envier gets what he gives. The elder sister is misfortune. Kalaignar distances himself by saying this is how people describe it. Parimelazhagar also records a different reading of the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:18 -> akananuru:12 type=DEVELOPS
 Note: Both are Kapilar's friend speaking to the hill lord about his night visits: in 18 she asks him to come by day instead, to the kanthal grove; in 12, by its colophon after day meetings have been stopped, she refuses the night as well and demands marriage.
@@ -1132,7 +1132,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK iniyavai_narpathu:14 -> kural:66 type=DEVELOPS
 Note: Kural 66 implies children's babble is sweeter than flute and lute; Iniyavai 14 calls hearing it sweeter than amrita.

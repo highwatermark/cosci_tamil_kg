@@ -236,7 +236,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: வில்லேர் உழவர் பகைகொளினும் கொள்ளற்க / சொல்லேர் உழவர் பகை
 Pope: Though you may incur the hatred of warriors whose ploughs are bows, incur not that of ministers whose ploughs are words.
 Marked reading: Though you take on the enmity of ploughmen whose plough is the bow, do not take on that of ploughmen whose plough is the word.
-Marker's nuance: A famous line, often read now as about writers and poets, but the older commentators don't read it that way. Parimelazhagar means those with counsel and policy, whose harm reaches one's descendants, and Manakkudavar means ministers. Kalaignar's 'learned' is the broadest. Both groups are 'ploughmen', borrowing the honour chapter 104 gives to that work.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:108 -> kural:223 type=DEVELOPS
 Note: Kural 223 praises giving without uttering the misery of 'I have nothing'; 108 says Pari would not say 'I will not come' even if suppliants asked for him.
@@ -888,7 +888,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: கொடுப்பதூஉம் துய்ப்பதூஉம் இல்லார்க்கு அடுக்கிய / கோடியுண் டாயினும் இல்
 Pope: Those who neither give (to others) nor enjoy (their property) are (truly) destitute, though possessing immense riches.
 Marked reading: Those who neither give nor enjoy have nothing, even with crores upon crores.
-Marker's nuance: An ownership paradox: possession is defined by use. Parimelazhagar says giving is named first because virtue outranks pleasure. Kalaignar fuses the two: those not happy in giving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:203 -> kural:224 type=QUALIFIES
 Note: 203 calls it cruel (இன்னாது) for a patron to refuse a returning bard with 'you took before'; Kural 224 says being asked is itself painful (இன்னாது) to the giver until he sees the asker's glad face.
@@ -1266,7 +1266,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: நீர்மையே யன்றி நிரம்ப எழுந்ததங் / கூர்மையும் எல்லாம் ஒருங்கிழப்பர் - கூர்மையின் / முல்லை அலைக்கும் எயிற்றாய். நிரப்பென்னும் / அல்லல் அடையப்பட் டார்.
 Pope: O thou whose teeth vie in sharpness with jasmine buds! — When sharp distress of poverty assails, men lose all their attributes of goodness at once, with the mind's acuteness gained from amplest stores of wisdom.
 Marked reading: Girl whose teeth outdo the sharp jasmine buds: those overtaken by the affliction called want lose at once not only their good nature but their fully risen sharpness of mind and everything else.
-Marker's nuance: The verse plays on கூர்மை: the sharpness lost by the poor is held up against the sharpness of the girl's teeth. Mudaliar notes that நிரப்பு, literally fullness, is used here for its opposite. Shanmuganar's commentary appears under 286.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:233 -> purananuru:2 type=SAME_IMAGE
 Note: Uthiyan Cheral's great feast (பெருஞ்சோறு) is praised in Purananuru 2 as a king's gift; here the crowd at that feast becomes a simile for hills crowding on the desert track.
@@ -1544,7 +1544,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: கண்டது மன்னும் ஒருநாள் அலர்மன்னும் / திங்களைப் பாம்புகொண் டற்று
 Pope: It was but a single day that I looked on (my lover); but the rumour thereof has spread like the seizure of the moon by the serpent.
 Marked reading: The woman says she saw him on only one day, and the gossip has spread like the serpent seizing the moon.
-Marker's nuance: An eclipse is an event no one can miss, and a tiny private act is set against it. Parimelazhagar has her speaking to her friend with the man in earshot, so the complaint is really a demand for marriage. Kalaignar pauses to mark the serpent as an imaginary notion, which the commentators before him don't do.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:182 -> kural:996 type=AGREES
 Note: Both say the world stands because of a certain kind of person: 182 names those who strive for others, Kural 996 those of courtesy (பண்புடையார்), without whom it would sink into the earth.
@@ -1569,7 +1569,7 @@ Marker's fields: akam/puram: puram; marker's thinai: pothuviyal
 Tamil: பண்புடையார்ப் பட்டுண்டு உலகம் அதுஇன்றேல் / மண்புக்கு மாய்வது மன்
 Pope: The (way of the) world subsists by contact with the good; if not, it would bury itself in the earth and perish.
 Marked reading: The world exists by resting upon those of courtesy; otherwise it would enter the earth and perish.
-Marker's nuance: Parimelazhagar makes உலகம் here the way of the world, not the planet. Kalaignar makes it a should: worldly practices ought to depend on such people. A claim about reality becomes a recommendation.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:260 -> purananuru:259 type=DEVELOPS
 Note: 259 warns the karanthai warrior against the ambush as he chases the herd; 260 tells of a karanthai warrior who recovered the herd and died of the arrows.

@@ -160,7 +160,7 @@ Marker's event: None
 Tamil: புதுப்புனலும் பூங்குழையார் நட்பும் இரண்டும் / விதுப்புற நாடின்வே றல்ல - புதுப்புனலும் / மாரி அறவே அறுமே, அவரன்பும் / வாரி அறவே அறும்.
 Pope: ‘The mountain freshed, and the love of those adorned With pendant jewels rare examined calmly prove To differ nought: that fails when rains that feed it fail; And love of these fails too, when income fails !’ ------------
 Marked reading: Fresh floodwater and the friendship of women with fine earrings, examined calmly, are no different: the flood ends when the rain ends, and their love ends when the income ends.
-Marker's nuance: Mudaliar records a second reading of விதுப்பு அற, 'without desire', which would make the examiner a man no longer infatuated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:38 -> kural:345 type=DEVELOPS
 Note: Verse 38 repeats Kural 345 nearly word for word and adds two lines: while the body and ties remain, clinging karma drives the soul through many wombs.
@@ -204,7 +204,7 @@ Marker's event: None
 Tamil: துகள்தீர் பெருஞ்செல்வம் தோன்றியக்கால் தொட்டுப் / பகடு நடந்தகூழ் பல்லாரோ டுண்க / அகடுற யார்மாட்டும் நில்லாது செல்வம் / சகடக்கால் போல வரும்.
 Pope: When you own ample wealth acquired by blameless means, with many sharing eat the grain that steers have trodden out! In centre poised prosperity stands with no man, but revolves like the waggon's wheel.
 Marked reading: When blameless wealth comes, from that very day share its food with many, because wealth never stays level with anyone but turns like a cart wheel.
-Marker's nuance: துகள்தீர் (blameless) qualifies the wealth to be shared: the verse assumes it was rightly gained. Mudaliar reads the food trodden out by beasts as a hint that others have a share in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kundalakesi:10 -> kural:334 type=DEVELOPS
 Note: Kural 334 says what shows itself as a day is a blade sawing through life; Kundalakesi 10 says each day's step takes us to lay our heads at the edge of Death's sword.
@@ -364,7 +364,7 @@ Marker's event: None
 Tamil: சென்றே எறிப ஒருகால் சிறுவரை / நின்றே எறிப பறையினை - நன்றேகாண் / முக்காலைக் கொட்டினுள் மூடித்தீக் கொண்டுஎழுவர் / செத்தாரைச் சாவார் சுமந்து.
 Pope: They march and then strike once! A little while they wait, then strike the drum a second time. Behold, how fine! The third stroke sounds. They veil it, take the fire, and go forth :—the dying bear the deed!
 Marked reading: The drummers beat once on arrival, wait a little and beat again, and at the third beat the corpse is covered and the fire taken up; the dying carry the dead.
-Marker's nuance: நன்றேகாண் ('fine, see!') is sarcasm for Mudaliar and a question, 'is such a life good?', for Shanmuganar; either way the last line carries the point, that the bearers are already on the same road.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:20:100-103 -> kural:555 type=DEVELOPS
 Note: The couplet calls the tears of those who cannot bear their suffering a weapon that wears away wealth; here a widow's tears and words take the king's life.
@@ -384,7 +384,7 @@ Marker's event: The Pandya, beaten at the sight of Kannaki, dies on hearing her 
 Tamil: அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே / செல்வத்தைத் தேய்க்கும் படை
 Pope: Will not the tears, shed by a people who cannot endure the oppression which they suffer (from their king), become a saw to waste away his wealth ?
 Marked reading: Are not the tears shed by those who can't bear their affliction the weapon that wears away wealth?
-Marker's nuance: தேய்க்கும் is slow wearing: tears work like an abrasive. Parimelazhagar sees a saw and a tree in it, and says the real agent is the sin of causing affliction, shifted onto the tears. So he supplies a moral mechanism the verse leaves unstated. Kalaignar has the tears destroy the regime, though the verse says wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:3 -> valayapathi:4 type=TENSION
 Note: Verse 3 gives the chaste wife public praise and power over rain; verse 4 says any garlanded woman's heart turns to a new man even if she has the love god.
@@ -640,7 +640,7 @@ Marker's event: None
 Tamil: பண்டம் அறியார் படுசாந்தும் கோதையும் / கண்டுபா ராட்டுவார் கண்டிலர்கொல் - மண்டிப் / பெடைச்சேவல் வன்கழுகு பேர்த்திட்டுக் குத்தும் / முடைச்சாகா டச்சிற் றுழி.
 Pope: They know not what the body is; with sandal paste and flowers they make it fine. Have they not seen, I pray, the vultures and their mates in flocks with busy beaks devour the body foul when the chariot-axle is snapt?
 Marked reading: Those who praise sandal paste and garlands without knowing what the body is: have they not seen vultures, male and female, crowd in and tear at the stinking cart once its axle breaks?
-Marker's nuance: Mudaliar reads the axle as the life and the cart as the body. The cart image recurs from 2, where wealth turned like a wheel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:238 -> akananuru:152 type=SAME_IMAGE
 Note: Both liken the woman's fragrance to the kaanthal flowers of Nalli's hill slopes.

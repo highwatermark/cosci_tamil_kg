@@ -29,7 +29,7 @@ Marker's fields: domain: ascetic
 Tamil: உரனென்னும் தோட்டியான் ஓரைந்தும் காப்பான் / வரனென்னும் வைப்பிற்கோர் வித்து
 Pope: He who guides his five senses by the hook of wisdom will be a seed in the world of heaven.
 Marked reading: One who guards the five with the goad of firmness is a seed for the finest ground.
-Marker's nuance: The goad implies the elephants, which the verse doesn't mention, and then the image shifts to farming. வரன் leaves the 'field' open: Parimelazhagar makes it release, while Kalaignar makes it renunciation itself. The word உரன் suggests strength, though Parimelazhagar says it refers here to understanding.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK iniyavai_narpathu:26 -> naladiyar:111 type=DEVELOPS
 Note: Naladiyar 111 says refusing what one cannot give is no fault, but letting an asker's hope (நசை) die after keeping him waiting is worse than ingratitude; Iniyavai calls not killing the hope (நசை) of those who come sweet.
@@ -53,7 +53,7 @@ Marker's fields: domain: householder
 Tamil: இசையா ஒருபொருள் இல்லென்றல் யார்க்கும் / வசையன்று வையத் தியற்கை - நசையழுங்க / நின்றோடிப் பொய்த்தல் நிரைதொடீஇ. செய்ந்நன்றி / கொன்றாரின் குற்ற முடைத்து.
 Pope: O maid with many armlets graced! To answer 'no' disgraces no man, when the boon asked exceeds his means. It is the world's course. But to delay and cheat the soul faint with desire is a sin like his who 'slays' a benefit conferred.
 Marked reading: Saying 'I have none' about something one cannot give is no disgrace and is the way of the world; but keeping someone waiting till their hope dies and then failing them is a worse fault than killing a kindness received.
-Marker's nuance: The verse doesn't fault refusal; it faults the false promise that turns refusal into torment. Both commentators read கொன்றாரின் as a comparison, worse than ingratitude, where Pope says only 'like'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:55 -> thirikadugam:45 type=DEVELOPS
 Note: Thirikadugam 45 says the man who without love hides what he can (இயைவ கரப்பான்) from those who ask falls into hell; the line uses the same words and calls the act the greatest cruelty.
@@ -882,7 +882,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அக்கேபோல் அங்கை யொழிய விரலழுகித் / துக்கத் தொழுநொய் எழுபவே - அக்கால் / அலவனைக் காதலித்துக் கான்முரித்துத் தின்ற / பழவினை வந்தடைந்தக் கால்.
 Pope: Like fire their palms shall glow, their fingers rotaway, who loved in other times on crabs to feed, and broke their joints, what time the guilt of ‘olden deeds' comes home, and leprosy's fierce pangs assail.
 Marked reading: When the old deed of loving to eat crabs and breaking their legs comes home, people get the painful skin disease, white like conch beads, their fingers rotting away and only the palms left.
-Marker's nuance: Again the punishment copies the act: the crab's legs were broken, and the eater's fingers rot. Mudaliar and Shanmuganar read அக்கே போல் as like conch beads; Pope has palms that glow like fire.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:97 -> kural:720 type=DEVELOPS
 Note: Kural 720 likens holding forth before those not of one's kind to nectar spilled in a gutter; Nanmanikkadigai says even a learned man has no standing before the unlearned and foolish.
@@ -1043,7 +1043,7 @@ Marker's fields: domain: all; count word: இம்மூன்றும்
 Tamil: நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை / அன்றே யொழிய விடல்
 Pope: Forsake in the very moment (of acquisition) that gain which, though it should bring advantage, is without equity.
 Marked reading: Even if it brings nothing but good, let go that very day of gain that comes from leaving what is fair.
-Marker's nuance: The commentators differ on the force of 'even if'. For Parimelazhagar it's only a concession, because such gain can't really bring good. Kalaignar's wording allows that it may, which makes giving it up a costlier demand.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:59 -> sirupanchamoolam:49 type=DEVELOPS
 Note: Verse 49 names five ruins of the ploughman; verse 59 names the care he gives before he ploughs.
@@ -1102,7 +1102,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நிலையாமை நோய்மூப்புச் சாக்காடென் றெண்ணித் / தலையாயார் தங்கருமம் செய்வார் - தொலைவில்லாச் / சத்தமும் சோதிடமும் என்றாங் கிவைபிதற்றும் / பித்தரின் பேதையார் இல்.
 Pope: The chief of men reflect on change, disease, old age, and death, and do their needful work. Those who raving teach the endless round of sevenfold science, and the lore of stars, are maddest of the foolish throng.
 Marked reading: The best of people reflect on impermanence, disease, old age and death and do the work that is truly theirs; none are more foolish than the madmen who prattle endlessly of சத்தம் and astrology.
-Marker's nuance: The target is not learning as such but study that never ends, pursued in place of what death makes urgent. 'Their own work' (தங்கருமம்) echoes Kural 266, which Mudaliar quotes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK iniyavai_narpathu:22 -> naladiyar:65 type=QUALIFIES
 Note: Naladiyar 65 calls the gift of one without wealth the true fruit of giving; Iniyavai calls giving within one's income sweet.

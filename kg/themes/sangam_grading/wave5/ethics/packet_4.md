@@ -312,7 +312,7 @@ Marker's fields: domain: king
 Tamil: நல்ல குலமென்றும் தீய குலமென்றும் / சொல்லள வல்லால் பொருளில்லை - தொல்சிறப்பின் / ஒண்பொரு ளொன்றோ தவம்கல்வி யாள்வினை / என்றிவற்றான் ஆகும் குலம்.
 Pope: When men speak of 'good caste' and 'bad caste' it is a mere form of speech, and has no real meaning. Not even by possessions, made splendid by ancient glories, but by self-denial, learning, and energy is Caste determined.
 Marked reading: 'Good caste' and 'bad caste' are only words with nothing behind them; not long-famous wealth but austerity, learning and effort are what make a lineage.
-Marker's nuance: A strong claim from a Jain text that questions birth rank. Shanmuganar takes ஒண்பொருள் ஒன்றோ as asking whether fine wealth alone suffices; Pope reads it as 'not even by possessions'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:50 -> kural:158 type=QUALIFIES
 Note: Kural 158 says those who wrong one out of excess are to be defeated by one's own rightness; Pazhamozhi 50 says the superior should not rise against the low who wrong him at all, since it is a great weapon spent on a jackal.
@@ -409,7 +409,7 @@ Marker's fields: domain: all
 Tamil: கற்றறிந்த நாவினார் சொல்லார்தம் சோர்வஞ்சி / மற்றைய ராவார் பகர்வர் பனையின்மேல் / வற்றிய ஓலை கலகலக்கும் எஞ்ஞான்றும் / பச்சோலைக் கில்லை யொலி.
 Pope: Men of learned tongues are silent, fearing some slip; others (ignorant men) will speak out; on the Palmyra tree the dried-up leaves make a loud rustling noise ; but evermore the green leaf gives forth no sound !
 Marked reading: The learned and eloquent hold back, afraid of a lapse, while others talk freely: on the palmyra the dry leaves rattle, but the green leaf never makes a sound.
-Marker's nuance: Mudaliar notes the images answer the statements in reverse order (green leaf to the learned, dry leaves to the rest). Silence here signals life and fullness, noise dryness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:227 -> kural:619 type=TENSION
 Note: Kural 619 grants that the deity may deny the end but says effort still pays the wage of bodily strain; Pazhamozhi 227 asks what effort can do at all once the deity has settled the end.
@@ -884,7 +884,7 @@ Marker's fields: domain: all
 Tamil: முன்னரே சாம்நாள் முனிதக்க மூப்புள / பின்னரும் பீடழிக்கும் நோயுள - கொன்னே / பரவன்மின் பற்றன்மின் பாத்துண்மின் யாதும் / கரவன்மின் கைத்துண்டாம் போழ்து.
 Pope: Before (you) are death's day and age detestable ; behind is disease that humbles pride. Discursive thoughts indulge not. Cling not to earth. Eat, sharing food; hide not your powers while wealth is in your hand.
 Marked reading: Death's day and hateful old age stand right before you, and disease that destroys strength comes after; don't run about in vain, don't clutch, share before you eat, and hide nothing while wealth is in your hand.
-Marker's nuance: The case for giving here is impermanence, not merit or fame: wealth is to be used while the hand still holds it. Mudaliar takes பரவன்மின் as 'don't roam after more wealth'; Pope has 'indulge not discursive thoughts'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:44 -> kural:316 type=DEVELOPS
 Note: Kural 316 forbids doing to another what one has felt to be painful; Pazhamozhi 44 gives the same self-measure as its proverb and names what blocks it, the sense of the other as different (வேற்றுமை).
@@ -906,7 +906,7 @@ Marker's fields: domain: all
 Tamil: இன்னா எனத்தான் உணர்ந்தவை துன்னாமை / வேண்டும் பிறன்கண் செயல்
 Pope: Let not a man consent to do those things to another which, he knows, will cause sorrow.
 Marked reading: What one has perceived to be painful, one must not come near doing to another.
-Marker's nuance: A negative golden rule, but with உணர்ந்தவை, what has been felt or perceived, as the basis rather than a principle. Pope's couplet says 'his own soul has felt', and Kalaignar too says known through experience, while Manakkudavar only says known.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:338 -> kural:92 type=QUALIFIES
 Note: Kural 92 ranks sweet speech above glad giving; Pazhamozhi 338 says a gift of food, clothes, medicine and shelter is spoiled if the sweet word is withheld at parting.

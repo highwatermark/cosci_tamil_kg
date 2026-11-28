@@ -155,7 +155,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:602 -> naladiyar:101 type=TENSION
 Note: The Naladiyar says an old deed seeks out the one who did it (தற்செய்த கிழவனை) as a calf finds its mother among many cows; the Buddha in 602 says the doer has perished and the continuum running on from him receives the fruit.
@@ -177,7 +177,7 @@ Marker's event: None
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:20:70-81 -> kural:305 type=DEVELOPS
 Note: The couplet says unguarded anger kills the one who has it; Kanchanan's anger, kindled by misread signs, kills the prince, and the pillar then tells him the deed will cling to him.
@@ -388,7 +388,7 @@ The marker flagged this verse's sense as uncertain.
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:670 -> neelakesi:172 type=DEVELOPS
 Note: The king of Kampili asked the debaters for their first teacher, his scripture, its matters and their workings; Neelakesi now puts the same heads (ஆத்தன், நூல், பொருள், நிகழ்ச்சி) to the Ajivika.
@@ -530,7 +530,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பொருளல்ல வற்றைப் பொருளென்று உணரும் / மருளானாம் மாணாப் பிறப்பு
 Pope: Inglorious births are produced by the confusion (of mind) which considers those things to be real which are not real.
 Marked reading: A joyless birth comes from the confusion that perceives what isn't real as real.
-Marker's nuance: The verse doesn't say which things are unreal. Parimelazhagar fills this in as denying rebirth, the fruit of deeds, and God, adding the stump mistaken for a man and shell for silver. Kalaignar has no birth in view, only a life that goes poorly.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:27:57-77 -> silappathikaram:0:55-68 type=DEVELOPS
 Note: The patikam promises that the deed of the past comes in wrath to be eaten and that the great praise a pathini; Maadalan uses the same verb (ஊழ்வினை உருத்தெழ) and says the woman has risen onto the crowns of the northern kings.
@@ -797,7 +797,7 @@ Marker's event: Kovalan's mother and Kannaki's mother die of grief, Kannaki's fa
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:688 -> manimekalai:27:120-141 type=QUALIFIES
 Note: The Manimekalai's Ajivika gives water its own coolness and taste and fire its burning; the Neelakesi's gives every sensible quality but sound to earth alone, and Neelakesi argues the other elements would then be imperceptible.
@@ -1019,7 +1019,7 @@ Teaches: Their conduct looks alike and differs in its source.
 Tamil: அச்சமே கீழ்களது ஆசாரம் எச்சம் / அவாவுண்டேல் உண்டாம் சிறிது
 Pope: (The principle of) behaviour in the mean is chiefly fear; if not, hope of gain, to some extent.
 Marked reading: Fear is the conduct of the base, and beyond that there's some, if there's desire.
-Marker's nuance: A theory of external motivation: there's no inner source of good conduct in them, so it can only come from fear of punishment and hope of gain. Parimelazhagar names the king as what they fear, and Kalaignar reverses the order and makes it pretence.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:1018: Kural 1018
 Tamil: பிறர்நாணத் தக்கது தான்நாணா னாயின் / அறம்நாணத் தக்கது உடைத்து
@@ -1106,7 +1106,7 @@ Marker's event: None
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:191 -> naladiyar:11 type=TENSION
 Note: Naladiyar 11 says the wise, knowing grey hair will come, renounced in childhood; 191 says grey hair has not come to the poet because of his good wife, children, servants, king and the worthy men of his town. On the reading that both speak of how to meet old age, one counsels leaving the household and the other credits it.
@@ -1241,7 +1241,7 @@ Marker's event: Manimekalai finishes showing the prince the old woman's decayed 
 Tamil: தக்கோலம் தின்று தலைநிறையப் பூச் சூடி / பொய்க்கோலம் செய்ய ஒழியுமே - எக்காலும் / உண்டி வினையுள் உறைக்கும் எனப்பெரியோர் / கண்டுகை விட்ட மயல்.
 Pope: Will impurity ever cease from the worthless body which the great have abandoned, knowing it to be reeking with odours from processes connected with nutrition, though aromatics be chewed, the head covered with garlands, and the body adornedwith false splendour?
 Marked reading: Will chewing fragrant spices, filling the head with flowers and putting on a false finery remove the foulness the great saw and abandoned, which is always strengthened by the work of eating?
-Marker's nuance: Mudaliar takes மயல் as the impurities of a woman's body; Shanmuganar applies it to the body in general. The verse says only that the great saw it and gave it up.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:86 -> neelakesi:74 type=DEVELOPS
 Note: In 74 the sage promised to tell birth, its disease, and the medicine that cuts that disease; 86 names the medicine as penance that drives out the dark karma.

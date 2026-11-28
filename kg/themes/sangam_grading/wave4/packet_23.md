@@ -99,7 +99,7 @@ Marker's fields: domain: ascetic
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:95 -> kural:1088 type=DEVELOPS
 Note: Kural 1088: my might, feared in battle, broke before her bright brow; Kuruntokai 95: her grace like water quenched my strength like fire.
@@ -538,7 +538,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: அரும்பவிழ் தாரினான் எம்அருளும் என்று / பெரும்பொய் உரையாதி, பாண - கரும்பின் / கடைக்கண் அனையம்நாம் ஊரற் கதனால் / இடைக்கண் அனையார்க் குரை.
 Pope: 'Minstrel , utter not a gross falsehood, saying that he who wears a garland of opening buds will favour us!’ ‘To the lord of the town we are as the (tasteless) tip of the sugar-cane ; therefore, tell (such a tale) to them who are like its middle (sweet, juicy) joints.'
 Marked reading: Minstrel, don't tell the great lie that the man with the garland of opening buds will be kind to us; to the lord of the town we are like the end joints of the sugar-cane, so tell it to those who are like the middle joints.
-Marker's nuance: Mudaliar gives the situation: the husband, back from a courtesan and refused, sends the minstrel to soothe her, and she mocks the messenger.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:433 -> kuruntokai:66 type=QUALIFIES
 Note: Kuruntokai's friend calls the konrai foolish for taking a stray shower for the kaar rains (வம்ப மாரியைக் காரென); Ainkurunuru calls the forest on his road one that has met the kaar rain (கார்ப்பெயற்கு எதிரிய).
@@ -692,7 +692,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: irangal
 Tamil: சான்றவர் சான்றாண்மை குன்றின் இருநிலந்தான் / தாங்காது மன்னோ பொறை
 Pope: If there is a defect in the character of the perfect, (even) the great world cannot bear (its) burden.
 Marked reading: If the worthy decline in worth, the great earth itself will not bear its load.
-Marker's nuance: Parimelazhagar says both events are impossible, so this is a thought experiment showing their dependence. He also reports a reading in which the worthy are the earth's helpers in bearing. Kalaignar reads பொறை as the world's forbearance: it won't patiently tolerate their decline.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thinaimalai_nootraimpathu:62 -> kural:101 type=DEVELOPS
 Note: Kural 101: for help given unasked, earth and heaven together are hardly a return. Thinaimalai 62: no one on this sea-girt earth matches the shore lord who once helped in the salt land; seek his equal in heaven.
@@ -1141,7 +1141,7 @@ Marker's nuance: Parimelazhagar points to the word choice: மற்றைய ad
 Tamil: படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் / உடையான் அரசருள் ஏறு
 Pope: He who possesses these six things, an army, a people, wealth, ministers, friends and a fortress, is a lion among kings.
 Marked reading: One who has all six, an army, a people, resources, ministers, allies and a fort, stands among kings as the male leads its herd.
-Marker's nuance: ஏறு names the male of a species, not specifically a lion. Pope's and Kalaignar's lion is an interpretive choice. Parimelazhagar presses ஆறும்: lacking even one limb, royal policy doesn't function.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:7:157-166 -> akananuru:136 type=SAME_IMAGE
 Note: The queen gazes at a painted moon with Rohini and sighs; Akananuru 136 sets a wedding at the hour when the moon had joined Sakatam, the Rohini asterism, in a spotless conjunction.

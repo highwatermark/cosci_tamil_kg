@@ -17,14 +17,14 @@
   },
   "sound_pct": 15.7,
   "sound_or_weak_pct": 82.9,
-  "teaches_failed": 957,
+  "teaches_failed": 958,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 214,
-   "exact": 156,
-   "exact_pct": 72.9,
-   "kappa_sound": 0.686,
-   "disagreements": 53
+   "grade_pairs": 229,
+   "exact": 159,
+   "exact_pct": 69.4,
+   "kappa_sound": 0.659,
+   "disagreements": 56
   },
   "calibration": {
    "links": 376,
@@ -78,14 +78,14 @@
     },
     "sound_pct": 34.6,
     "sound_or_weak_pct": 89.7,
-    "teaches_failed": 129,
+    "teaches_failed": 130,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 131,
-     "exact": 106,
-     "exact_pct": 80.9,
-     "kappa_sound": 0.708,
-     "disagreements": 20
+     "grade_pairs": 136,
+     "exact": 107,
+     "exact_pct": 78.7,
+     "kappa_sound": 0.659,
+     "disagreements": 21
     },
     "calibration": {
      "links": 132,
@@ -100,7 +100,8 @@
     },
     "grader_models": {
      "opus": 466,
-     "sonnet": 17
+     "sonnet": 17,
+     "gpt-6.2-astra": 2
     }
    },
    "soolamani": {
@@ -116,11 +117,11 @@
     "teaches_failed": 543,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 51,
-     "exact": 28,
-     "exact_pct": 54.9,
-     "kappa_sound": 0.148,
-     "disagreements": 23
+     "grade_pairs": 56,
+     "exact": 29,
+     "exact_pct": 51.8,
+     "kappa_sound": 0.155,
+     "disagreements": 24
     },
     "calibration": {
      "links": 244,
@@ -135,7 +136,8 @@
     },
     "grader_models": {
      "sonnet": 722,
-     "opus": 51
+     "opus": 51,
+     "gpt-6.2-astra": 2
     }
    },
    "udayana_kumara_kaviyam": {
@@ -185,11 +187,11 @@
     "teaches_failed": 113,
     "agreement": {
      "links_graded_more_than_once": 14,
-     "grade_pairs": 14,
-     "exact": 9,
-     "exact_pct": 64.3,
-     "kappa_sound": 0.417,
-     "disagreements": 5
+     "grade_pairs": 19,
+     "exact": 10,
+     "exact_pct": 52.6,
+     "kappa_sound": 0.441,
+     "disagreements": 6
     },
     "calibration": {
      "links": 232,
@@ -204,7 +206,8 @@
     },
     "grader_models": {
      "sonnet": 170,
-     "opus": 14
+     "opus": 14,
+     "gpt-6.2-astra": 2
     }
    }
   },
@@ -248,11 +251,11 @@
     "teaches_failed": 64,
     "agreement": {
      "links_graded_more_than_once": 22,
-     "grade_pairs": 32,
-     "exact": 24,
-     "exact_pct": 75.0,
-     "kappa_sound": 0.602,
-     "disagreements": 6
+     "grade_pairs": 37,
+     "exact": 25,
+     "exact_pct": 67.6,
+     "kappa_sound": 0.631,
+     "disagreements": 7
     },
     "calibration": {
      "links": 268,
@@ -272,14 +275,14 @@
     },
     "sound_pct": 21.8,
     "sound_or_weak_pct": 88.5,
-    "teaches_failed": 363,
+    "teaches_failed": 364,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 69,
-     "exact": 45,
-     "exact_pct": 65.2,
-     "kappa_sound": 0.646,
-     "disagreements": 24
+     "grade_pairs": 74,
+     "exact": 46,
+     "exact_pct": 62.2,
+     "kappa_sound": 0.561,
+     "disagreements": 25
     },
     "calibration": {
      "links": 376,
@@ -302,11 +305,11 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 77,
-     "exact": 58,
-     "exact_pct": 75.3,
-     "kappa_sound": 0.624,
-     "disagreements": 16
+     "grade_pairs": 82,
+     "exact": 59,
+     "exact_pct": 72.0,
+     "kappa_sound": 0.63,
+     "disagreements": 17
     },
     "calibration": {
      "links": 376,
@@ -3904,12 +3907,12 @@
    "b": "neelakesi:49",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "49 has the sage resolve 'தெருட்டுவேன் இவள் திறமின்மை', and 56 has her own confession: 'விச்சை வேறிலன் விழுக்குணம் உடையன் ... இச்சையால் அன்றி இவன் முன்னை நிலை எனக்கு அரிதா'. The later verse fulfils the earlier resolve without any act of his, and the note names that fulfilment.",
-   "text_issue": null,
+   "text_issue": "56.1 அழிக்குவன் தவமென அறியேன் is difficult to construe, but her admission of defeat in lines 2–4 is clear. | 56.1 leaves the precise scope of ‘அறியேன்’ uncertain. Lines 2–4 establish her acknowledgment of defeat.",
    "chapter": 3,
    "book": "neelakesi",
    "target_book": "neelakesi",
@@ -3935,11 +3938,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "49 has the sage resolve 'தெருட்டுவேன் இவள் திறமின்மை', and 56 has her own confession: 'விச்சை வேறிலன் விழுக்குணம் உடையன் ... இச்சையால் அன்றி இவன் முன்னை நிலை எனக்கு அரிதா'. The later verse fulfils the earlier resolve without any act of his, and the note names that fulfilment.",
-    "49 has the sage know he will make her see her powerlessness (தெருட்டுவேன் இவள் திறமின்மை) and 56 has her confess that this victor has no magic but virtue (விச்சை வேறிலன் விழுக்குணமுடையன்) and that she cannot come before him unless he wills it. A foreknowledge and its fulfilment, as the note says."
+    "49 has the sage know he will make her see her powerlessness (தெருட்டுவேன் இவள் திறமின்மை) and 56 has her confess that this victor has no magic but virtue (விச்சை வேறிலன் விழுக்குணமுடையன்) and that she cannot come before him unless he wills it. A foreknowledge and its fulfilment, as the note says.",
+    "The sage's தெருட்டு வேன் makes recognition of her திறமின்மை his intention, and her admission இவன்முன்னை நிலையெனக் கரிதா gives that intention a later outcome. She credits his விழுக்குணம் and makes her access depend on his will. Neither passage establishes that her own terrors alone taught her or that he took no action.",
+    "The sage's ‘வெருட்டுக’ and ‘தெருட்டு வேனிவ டிறமின்மை’ anticipate her recognition that she can scarcely stand before him without his consent, ‘இச்சையாலன்றி’. Her attribution of his strength to ‘விழுக்குணம்’ supports the development from his intention to her acknowledgment. The two speeches leave open what he did between them, so her terrors alone cannot be credited with carrying out his plan."
    ],
    "within_group": true
   },
@@ -19884,8 +19907,8 @@
    "b": "civaka_cintamani:206",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "254 has the king thank his ministers for his kingship (என்னை நீர் இறைவன் ஆக்கி), not welcome unwanted counsel; 206 is a counsellor urging a king bent on pleasure. Two kings of different epics and different scenes are joined by the word 'counsel', and 'the ideal depends on a willing king' is not in 254.",
@@ -19915,11 +19938,31 @@
      "grade": "forced",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "254 has the king thank his ministers for his kingship (என்னை நீர் இறைவன் ஆக்கி), not welcome unwanted counsel; 206 is a counsellor urging a king bent on pleasure. Two kings of different epics and different scenes are joined by the word 'counsel', and 'the ideal depends on a willing king' is not in 254.",
-    "Soolamani 254 is a king thanking ministers for their service (என்னைநீர் இறைவனாக்கி), and CC 206 is a counsellor pressing an absorbed king (காவல குறிப்பு அன்றேனும் ... கேண்மோ). These are different situations sharing only the theme of king and counsel. Neither limits the other, and the 'willing king' moral is read into the pair."
+    "Soolamani 254 is a king thanking ministers for their service (என்னைநீர் இறைவனாக்கி), and CC 206 is a counsellor pressing an absorbed king (காவல குறிப்பு அன்றேனும் ... கேண்மோ). These are different situations sharing only the theme of king and counsel. Neither limits the other, and the 'willing king' moral is read into the pair.",
+    "என்னைநீர் இறைவனாக்கி credits the ministers’ day-and-night work with sustaining the king’s rule, without showing him accepting a particular piece of advice. குறிப்பு அன்றேனும் and அருளிக் கேண்மோ show the counsellor asking a hearing for unwelcome words, but the king’s refusal to listen is never given.",
+    "The king's என்னைநீர் இறைவன் ஆக்கி credits the ministers' day-and-night work with his elevation. The counsellor's குறிப்பு அன்றேனும் … கேண்மோ allows for unwelcome advice, but his maxim நாவலர் சொல் கொண்டார்க்கு concerns those who accept it. Neither speech establishes a refusal to listen that limits the first king's testimony."
    ],
    "within_group": false
   },
@@ -47985,8 +48028,8 @@
    "b": "naladiyar:16",
    "type": "same_image",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "ND 16 has a lamb nibbling the garland in the slaughter ground (மறிகுளகுண்டன்ன); YK 20 only lists pairs of peacocks, cocks, pigs, goats and buffaloes brought together. No sacrifice, garland or unawareness is said, so there is no shared image.",
@@ -48016,11 +48059,31 @@
      "grade": "forced",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "ND 16 has a lamb nibbling the garland in the slaughter ground (மறிகுளகுண்டன்ன); YK 20 only lists pairs of peacocks, cocks, pigs, goats and buffaloes brought together. No sacrifice, garland or unawareness is said, so there is no shared image.",
-    "Naladiyar 16's image is the lamb nibbling the garland in the slaughter-ground (மறி குளகு உண்டன்ன). Yasodhara 20 only lists pairs of peacocks, cocks, pigs, goats and buffalo brought by the king's order (மன்னன் ஆணையின் ... இரட்டைகள்). There is no garland, no grazing and no unawareness, so the shared image is only 'sacrificial animal'. The epic-side gain admits it adds what the verse does not say."
+    "Naladiyar 16's image is the lamb nibbling the garland in the slaughter-ground (மறி குளகு உண்டன்ன). Yasodhara 20 only lists pairs of peacocks, cocks, pigs, goats and buffalo brought by the king's order (மன்னன் ஆணையின் ... இரட்டைகள்). There is no garland, no grazing and no unawareness, so the shared image is only 'sacrificial animal'. The epic-side gain admits it adds what the verse does not say.",
+    "In the quatrain மறிகுள குண்டன்ன makes the lamb's enjoyment of what hangs before it the point of comparison with மன்னா மகிழ்ச்சி, short-lived pleasure. The epic observer sees விலங்கி லிரட்டைகள் gathered at royal command, but the stanza depicts neither a victim enjoying itself nor its ignorance of danger. The sacrificial setting suggested by the note supplies an association without repeating the quatrain's figure.",
+    "The narrator's ‘விலங்கி லிரட்டைகள்’ and ‘கண்டனன்’ place paired animals before an observer at the king's command. The quatrain makes the lamb's own act of eating, ‘மறிகுள குண்டன்ன’, the measure of ‘மன்னா மகிழ்ச்சி’. The gathering supplies a related scene, but gives no incident from which to read the animals' pleasure or unawareness."
    ],
    "within_group": false,
    "gains_holds": false

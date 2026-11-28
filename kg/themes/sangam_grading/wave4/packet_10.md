@@ -463,7 +463,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: கோட்டுப் பூச் சூடினும் காயும் ஒருத்தியைக் / காட்டிய சூடினீர் என்று
 Pope: Even if I were adorned with a garland of branch-flowers, she would say I did so to show it to another woman.
 Marked reading: The man tells her friend that even if he wears a wreath of bent flowers, she is angry and says he wore it to show some other woman.
-Marker's nuance: The word கோட்டுப்பூ is a puzzle. Parimelazhagar offers flowers woven in a curve or flowers from another landscape, Manakkudavar offers side-worn flowers, and Kalaignar flowers from a tree-branch. The offence doesn't depend on the answer, which is the point.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thinaimalai_nootraimpathu:60 -> kural:1081 type=DEVELOPS
 Note: Kural 1081: on first seeing her the man cannot tell whether she is a goddess, a peahen or a woman, and his heart reels (மாலும்). Thinaimalai 60: the hero names the long-eyed girl plucking neythal as the fisherman's daughter who has made him mad (மையல்).
@@ -483,7 +483,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:214 -> kural:613 type=QUALIFIES
 Note: Kural 613 says the pride of generosity rests on effort; the man of Natrinai 214 leaves saying fame, pleasure and giving do not come to those who sit idle.

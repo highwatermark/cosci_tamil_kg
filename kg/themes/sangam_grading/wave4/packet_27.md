@@ -39,7 +39,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 ### tirumanthiram:2639: Tirumanthiram 2639 (tantra 8, சோதனை)
 Tamil: காலினில் ஊருங் கரும்பினில் கட்டியும் / பாலினுள் நெய்யும் பழத்துள் இரதமும் / பூவினுள் நாற்றமும் போலுளன் எம்மிறை / காவலன் எங்குங் கலந்துநின் றானே.
 Marked reading: Like what moves in the wind, jaggery in the sugarcane, ghee in milk, juice in fruit and fragrance in the flower, so is our Lord; the guardian stands mingled everywhere.
-Marker's nuance: Each image is of something present throughout a thing but not visible in it. காலினில் ஊரும் is unclear: it may be scent carried on the wind, or the wind itself. Sengalvaraya notes Appar's பாலின் நெய்யாம் பழத்தின் இரதமாம் as a parallel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:10:67-94 -> akananuru:349 type=DEVELOPS
 Note: The idyll says Nannan brings back treasures from those whose backs he has seen and pours his gifts on poets (சுரக்கும், 71-72) and lays waste the enemy front (முனைபாழ், 59); Akananuru 349, in a heroine's lament, names a Nannan who lays waste the front, breaks forts and pours their wealth unasked (சூழாது சுரக்கும்) on bards who come with their kin.
@@ -403,7 +403,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: irutthal
 Tamil: தொடியொடு தோள்நெகிழ நோவல் அவரைக் / கொடியர் எனக்கூறல் நொந்து
 Pope: I am greatly pained to hear you call him a cruel man, just because your shoulders are reduced and your bracelets loosened.
 Marked reading: The woman tells her friend that with bangles and shoulders slackening, what hurts is hearing him called cruel.
-Marker's nuance: The friend's strategy has backfired. Parimelazhagar spells out the claim: it's not his absence I can't bear, but what you say. Kalaignar widens the accusers from the friend to anyone who sees her. It's the same defence as in 1190.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thinaimalai_nootraimpathu:121 -> kural:1225 type=DEVELOPS
 Note: Kural 1225: the parted woman asks what enmity she did to evening; 121: she says not one foe but many, the anril, the evening, the rain, the flute, the sea and the dark cloud, have made her their living.
@@ -841,7 +841,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: irangal
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:328 -> purananuru:151 type=QUALIFIES
 Note: Purananuru 151 refuses the young Vicchi lord the poet's embrace because of a door shut against singers; Kuruntokai 328 measures gossip by the uproar of Kurumbur when bards saw the Vicchiyar chief stand like a tiger against the kings.
@@ -947,7 +947,7 @@ Teaches: Fear and love differ, but the books value the same intimacy in opposite
 Tamil: இமையாரின் வாழினும் பாடிலரே இல்லாள் / அமையார்தோள் அஞ்சு பவர்
 Pope: They that fear the bamboo-like shoulders of their wives will be destitute of manliness though they may flourish like the Gods.
 Marked reading: Even if they live like the gods, those who fear the bamboo-like shoulders of their wives have no worth.
-Marker's nuance: The bamboo epithet is usually praise, but here it makes the fear ridiculous: Parimelazhagar takes it to show how slight the object of terror is, and contrasts it with warriors' shoulders. Kalaignar again limits the verse, to a wife lacking wisdom and character.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:1103: Kural 1103
 Tamil: தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல் / தாமரைக் கண்ணான் உலகு
@@ -1085,7 +1085,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK natrinai:277 -> kuruntokai:2 type=QUALIFIES

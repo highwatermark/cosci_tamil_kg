@@ -195,7 +195,7 @@ Marker's event: None
 Tamil: சென்றே எறிப ஒருகால் சிறுவரை / நின்றே எறிப பறையினை - நன்றேகாண் / முக்காலைக் கொட்டினுள் மூடித்தீக் கொண்டுஎழுவர் / செத்தாரைச் சாவார் சுமந்து.
 Pope: They march and then strike once! A little while they wait, then strike the drum a second time. Behold, how fine! The third stroke sounds. They veil it, take the fire, and go forth :—the dying bear the deed!
 Marked reading: The drummers beat once on arrival, wait a little and beat again, and at the third beat the corpse is covered and the fire taken up; the dying carry the dead.
-Marker's nuance: நன்றேகாண் ('fine, see!') is sarcasm for Mudaliar and a question, 'is such a life good?', for Shanmuganar; either way the last line carries the point, that the bearers are already on the same road.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:321 -> kural:345 type=QUALIFIES
 Note: The Kural asks what other ties (தொடர்ப்பாடு) can remain for those cutting off birth, when even the body is excess; the Neelakesi defends those who teach that at death every tie, even to dharma (அறத்தொடர்ப்பாடு), must go.
@@ -517,7 +517,7 @@ Unit note: Start moved from line 75 to 71, so that Manimekalai's claim (71-74, e
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:38 -> kural:259 type=QUALIFIES
 Note: The Kural sets abstaining from one killing above a thousand fire sacrifices; the Neelakesi's sage does not ask the worshippers to drop their vow but to offer a clay goat in its place.
@@ -1001,7 +1001,7 @@ Teaches: Anger is weakness or supreme power depending on who has it, and 306 war
 Tamil: நீங்கான் வெகுளி நிறையிலன் எஞ்ஞான்றும் / யாங்கணும் யார்க்கும் எளிது
 Pope: He who neither refrains from anger nor keeps his secrets will at all times and in all places be easily conquered by all.
 Marked reading: Not free from rage and without நிறை: at any time, in any place, he is easy for anyone.
-Marker's nuance: The commentators differ on நிறை. Parimelazhagar means keeping secrets and Kalaignar means self-control. Parimelazhagar's logic is neat: the enemy no longer needs to watch for the right time, place or strength because the angry man's leaked plans give it all away.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:899: Kural 899
 Tamil: ஏந்திய கொள்கையார் சீறின் இடைமுரிந்து / வேந்தனும் வேந்து கெடும்

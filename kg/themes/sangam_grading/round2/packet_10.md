@@ -352,7 +352,7 @@ Marker's fields: akam/puram: puram; marker's thinai: kaanchi
 Tamil: நெருநல் உளனொருவன் இன்றில்லை என்னும் / பெருமை உடைத்துஇவ் வுலகு
 Pope: This world possesses the greatness that one who yesterday was is not today.
 Marked reading: This world has the greatness that one who was here yesterday isn't here today.
-Marker's nuance: பெருமை is bitter here. Parimelazhagar takes it as excess, an overflow of impermanence, while Manakkudavar simply repeats 'greatness'. Kalaignar makes it the world's arrogance, boasting of having killed. All three hear the irony, in different keys.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:112 -> kural:657 type=QUALIFIES
 Note: Kural 657 says the worthy prefer utter poverty to wealth gained under blame; the friend in Akananuru 112 says the worthy, however deep in love, do not want a pleasure that comes with blame (சான்றோர் பழியொடு வரூஉம் இன்பம் வெஃகார்), and so the hero should marry.
@@ -528,7 +528,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:187 -> kural:737 type=TENSION
 Note: Kural 737 defines a country by its limbs: waters, a well-placed hill, the water from it and a strong fort. 187 says no kind of ground, plain, forest, low or high, makes a land good, only the goodness of its men. On the reading that both answer what makes a land good, they disagree.
@@ -865,7 +865,7 @@ Marker's fields: akam/puram: puram; marker's thinai: pothuviyal
 Tamil: கடமா தொலைச்சிய கானுறை வேங்கை / இடம்வீழ்ந்த துண்ணா திறக்கும் - இடமுடைய / வானகம் கையுறினும் வேண்டார் விழுமியோர் / மானம் மழுங்க வரின்.
 Pope: The jungle-haunting tiger that slays the wild cow, refuses to eat and passes by what has fallen (of itself) in its path (i. e. carrion); so the excellent, though the wide realms of heaven were within their reach, would not desire them, if to be obtained (only) by the loss of honour. --------------
 Marked reading: The forest tiger that has killed a great beast will starve to death rather than eat it if it falls on its left; so the excellent would not want even wide heaven placed in their hands if it came at the dulling of their honour.
-Marker's nuance: Both commentators take கடமா as the elephant (Mudaliar also gives wild cow) and இடம் வீழ்ந்தது as falling on the left, citing a Purananuru poem on the tiger's custom; Pope reads a wild cow and carrion fallen in its path. Heaven itself, not just wealth, is refused.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:148 -> akananuru:208 type=SAME_IMAGE
 Note: Both are Paranar's and both tell of Aay Eyinan falling to Minjili: in 208 the birds gather to shade the fallen man from the sun; in 148 the owl, ashamed, does not go out by day to see him.
@@ -1377,7 +1377,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சாதலின் இன்னாத தில்லை இனிததூஉம் / ஈதல் இயையாக் கடை
 Pope: Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.
 Marked reading: Nothing is more bitter than dying, yet even that is sweet when giving is out of reach.
-Marker's nuance: The chapter's last ranking sets giving above life. Parimelazhagar's reason is that it frees one from a bodily burden no use to anyone. This is hyperbole about value, not advice to die, and Kalaignar softens it to a comparison of pains.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:292 -> purananuru:298 type=DEVELOPS
 Note: 292 defends a warrior who stopped the king's toddy being mixed and will not wait his turn; 298 has a warrior angry that the king does not tell him 'you go first'.
@@ -1619,7 +1619,7 @@ Marker's fields: akam/puram: puram; marker's thinai: vanji
 Tamil: பகைவர் பணிவிடம் நோக்கித் தகவுடையார் / தாமேயும் நாணித் தலைச்செல்லார் காணாய் / இளம்பிறை யாயக்கால் திங்களைச் சேராது / அணங்கருந் துப்பின் அரா.
 Pope: Worthy men, when they behold where foes are foiled, themselves too feel sore abashed, and do not hasten on to crush them. Behold, the strong invulnerable dragon draws not near the moon (to swallow it) when it is in its tender crescent days!
 Marked reading: When the worthy see their enemies humbled, they themselves feel shame and do not advance on them; see, the snake whose strength nothing can trouble does not seize the moon while it is a young crescent.
-Marker's nuance: The shame belongs to the victor, not the defeated. Shanmuganar names the snake as Rahu, the eclipse serpent.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:220 -> akananuru:90 type=SAME_IMAGE
 Note: Both are Maruthan Ila Naganar's neythal poems naming Chellur: in 90 it is the town of the mighty god by the roaring sea, in 220 the place of the sacrifice of the axe-bearing tall one with its guarded pillar.

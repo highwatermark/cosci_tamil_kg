@@ -653,7 +653,7 @@ Marker's fields: domain: householder (a wife); count word: இம்மூன்
 Tamil: மங்கலம் என்ப மனைமாட்சி மற்று அதன் / நன்கலம் நன்மக்கட் பேறு
 Pope: The excellence of a wife is the good of her husband; and good children are the jewels of that goodness.
 Marked reading: They call a home's excellence its blessing, and good children its fine ornament.
-Marker's nuance: Parimelazhagar says this verse prepares for the next chapter by naming the wife's ornament. Children are ornaments here and do not yet have the value they get in chapter 7. Kalaignar takes மனைமாட்சி as the family's culture and not specifically the wife's.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2451 -> civaka_cintamani:637 type=DEVELOPS
 Note: The onlookers of 637 say the bride's girdle and breasts are Death upon Death and that the anklet bells cry to the suitors to run and save their lives; here Death has come in the king's daughter's form and her girdle, anklet and bells cry to the onlookers to go and guard their hearts.

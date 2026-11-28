@@ -168,7 +168,7 @@ Marker's event: Civakan, bound, rejects rescue by his wife's magic.
 Tamil: ஒட் டார்பின் சென்றொருவன் வாழ்தலின் அந்நிலையே / கெட்டான் எனப்படுதல் நன்று
 Pope: It is better for a man to be said of him that he died in his usual state than that he eked out his life by following those who disgraced him.
 Marked reading: Rather than live by following those who don't accept you, it is better to be called ruined in that very condition.
-Marker's nuance: கெட்டான் means ruined and can mean dead. Parimelazhagar and Kalaignar take death, while Manakkudavar stays with the word. Parimelazhagar says this replies to someone who would still go for wealth and survival. The verse's சொல் is about what is said of a person, so reputation is the stake.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2477 -> kural:1251 type=QUALIFIES
 Note: Kural 1251 says desire's axe breaks the door of restraint barred with shame; 2477 shows the bride's shame giving way within a sanctioned marriage.
@@ -910,7 +910,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:45 -> valayapathi:44 type=QUALIFIES
 Note: Verse 44 makes feeding hungry kin the reason to seek wealth; verse 45 shows the kin scorning and avoiding a man once he is ruined.

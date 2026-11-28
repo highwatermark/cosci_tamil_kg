@@ -72,7 +72,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நின்றன நின்றன நில்லா எனவுணர்ந்து / ஒன்றின ஒன்றின வல்லே செயின்செய்க / சென்றன சென்றன வாழ்நாள் செறுத்துடன் / வந்தது வந்தது கூற்று.
 Pope: The things of which you said, ‘they stand, they stand,' stand not; mark this, and perform what befits, yea! what befits, with all your power! Your days are gone, are gone! and death close pressing on is come, is come!
 Marked reading: Realise that the things you think will stand do not stand, and do what good you can at once, for your days are passing and Death is coming in anger.
-Marker's nuance: Mudaliar notes that the first two doublings express abundance and the last two continuity: the form of the verse enacts days going and Death arriving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK naga_kumara_kaviyam:4 -> naladiyar:101 type=QUALIFIES
 Note: The Naladiyar says an old deed seeks out its doer like a calf its mother; this verse says deeds already gathered can be shed in a moment.
@@ -95,7 +95,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1121 -> civaka_cintamani:1165 type=TENSION
 Note: Kattiyangaran swears to write 'thief' on Civakan's chest; in 1165 he praises Civakan as without equal in grace, strength, learning and generosity and rewards the man who claims to have killed him.
@@ -358,7 +358,7 @@ Marker's event: The Pandya, beaten at the sight of Kannaki, dies on hearing her 
 Tamil: அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே / செல்வத்தைத் தேய்க்கும் படை
 Pope: Will not the tears, shed by a people who cannot endure the oppression which they suffer (from their king), become a saw to waste away his wealth ?
 Marked reading: Are not the tears shed by those who can't bear their affliction the weapon that wears away wealth?
-Marker's nuance: தேய்க்கும் is slow wearing: tears work like an abrasive. Parimelazhagar sees a saw and a tree in it, and says the real agent is the sin of causing affliction, shifted onto the tears. So he supplies a moral mechanism the verse leaves unstated. Kalaignar has the tears destroy the regime, though the verse says wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:387 -> kalittokai:9 type=DEVELOPS
 Note: In both a searching woman asks brahmins on the waste road (அந்தணீர், அந்தணிர்) and they answer that they saw the girl (கண்டனம், கண்டனெம்); Kalittokai adds the sandal, pearl and lute argument and says the way never leaves aram.
@@ -452,7 +452,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK naga_kumara_kaviyam:166 -> tirumanthiram:258 type=DEVELOPS
 Note: Austerity and yoga bring the brothers perfection and the rest heaven, as Tirumular says austerity and virtue together are a boat over the sea of deeds.
@@ -495,7 +495,7 @@ Marker's event: Accanandi, Civakan's teacher, renounces, performs austerities at
 Tamil: படுமழை மொக்குளின் பல்காலும் தோன்றிக் / கெடுமிதோர் யாக்கையென் றெண்ணித் - தடுமாற்றம் / தீர்ப்பேம்யாம் என்றுணரும் திண்ணறி வாளரை / நேர்ப்பார்யார் நீணிலத்தின் மேல்.
 Pope: 'Like a bubble, that in pelting rain appears full oft, and disappears, is this our frame.' So sages have judged, steadfast in wisdom, and have decided to end this dubious strife. On this wide earth who equal these?
 Marked reading: Who on this wide earth equals those firm in understanding who see this body as a bubble in pelting rain that forms and bursts again and again, and resolve to end their wandering?
-Marker's nuance: 'Again and again' (பல்காலும்) suggests repeated births as well as the bubble's quickness, and Mudaliar takes தடுமாற்றம் as the confusion of births. Shanmuganar reads it as worldly confusion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:214 -> kural:3 type=SAME_IMAGE
 Note: Kural 3 gives the Lord as the one who walked on the flower, at whose feet one arrives; Soolamani 214 gives the girl's hymn to the primal Lord who gave the scripture, who stood on the flower, at whose holy feet she bows.

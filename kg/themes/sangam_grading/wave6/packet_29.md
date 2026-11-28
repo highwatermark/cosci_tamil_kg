@@ -425,7 +425,7 @@ Marker's event: None
 Tamil: பொருட்பெண்டிர் பொய்ம்மை முயக்கம் இருட்டறையில் / ஏதில் பிணந்தழீஇ அற்று
 Pope: The false embraces of wealth-loving women are like (hired men) embracing a strange corpse in a dark room.
 Marked reading: The false embrace of women of wealth is like embracing a stranger's corpse in a dark room.
-Marker's nuance: A quick reader takes the client to be holding a corpse, as Pope's couplet does. Parimelazhagar and Kalaignar make the woman the embracer: she is the hired bearer, and the unwanted client is the corpse she handles for pay. On that reading the disgust is hers, which complicates the chapter's usual stance.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1460 -> civaka_cintamani:1465 type=DEVELOPS
 Note: 1460 lists Civakan's bodily marks without saying who sees them; in 1465 the father, having examined them, decides he is his daughter's husband and takes him in his chariot.
@@ -588,7 +588,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சென்றே எறிப ஒருகால் சிறுவரை / நின்றே எறிப பறையினை - நன்றேகாண் / முக்காலைக் கொட்டினுள் மூடித்தீக் கொண்டுஎழுவர் / செத்தாரைச் சாவார் சுமந்து.
 Pope: They march and then strike once! A little while they wait, then strike the drum a second time. Behold, how fine! The third stroke sounds. They veil it, take the fire, and go forth :—the dying bear the deed!
 Marked reading: The drummers beat once on arrival, wait a little and beat again, and at the third beat the corpse is covered and the fire taken up; the dying carry the dead.
-Marker's nuance: நன்றேகாண் ('fine, see!') is sarcasm for Mudaliar and a question, 'is such a life good?', for Shanmuganar; either way the last line carries the point, that the bearers are already on the same road.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:772 -> civaka_cintamani:816 type=TENSION
 Note: In 772 the kings foretell that Civakan will lie pierced by arrows, his beauty and youth wasted; in 816 those same kings vanish like lightning in rain and the Vidyadharas praise his victory.
@@ -661,7 +661,7 @@ Marker's event: The sage says that kings who kill to keep the body last only a f
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1680 -> akananuru:266 type=SAME_IMAGE
 Note: 1680 has the king and his wives clinging to a float in the pond; Akananuru 266 has the husband bathing with young women on a float, whose gossip the wife throws back at him.
@@ -866,7 +866,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தம்மமர் காதலர் தார்சூழ் அணியகலம் / விம்ம முயங்கும் துணையில்லார்க் - கிம்மெனப் / பெய்ய எழிலி முழங்கும் திசையெல்லாம் / நெய்தல் அறைந்தன்ன நீர்த்து.
 Pope: ‘To those who were wont to strain in close embrace their own beloved whose broad breast was girt with garlands, when the rains patter down, it is as though one beat the funeral drum through all the regions where the muttering of the thunder is heard from out the clouds; since they are deprived of their loved one's society.'
 Marked reading: For women without the companion whose garlanded chest they would embrace till it swelled, the clouds thundering in every direction as the rain comes down sound like the beat of a funeral drum.
-Marker's nuance: The verse doesn't say why the rain hurts. Mudaliar does: the man promised to come back by the rainy season, so the rains arriving without him are the sign of a broken word.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:273 -> tirumanthiram:1464 type=QUALIFIES
 Note: Tirumanthiram 1464 says kings of the just sceptre and countless great ascetics have fallen; verse 273 says austerity and rule are heavy burdens, harder than lifting a diamond hill.
@@ -970,7 +970,7 @@ Marker's event: None
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2356 -> purananuru:194 type=QUALIFIES
 Note: Purananuru 194 sets the dirge drum in one house beside the wedding drum in another and concludes that the maker of the world is unkind; in 2356 one band of women swims in a sea of sorrow and another in a sea of joy on the same morning, while the hero washes his face.
@@ -1067,7 +1067,7 @@ Marker's event: None
 Tamil: உரனென்னும் தோட்டியான் ஓரைந்தும் காப்பான் / வரனென்னும் வைப்பிற்கோர் வித்து
 Pope: He who guides his five senses by the hook of wisdom will be a seed in the world of heaven.
 Marked reading: One who guards the five with the goad of firmness is a seed for the finest ground.
-Marker's nuance: The goad implies the elephants, which the verse doesn't mention, and then the image shifts to farming. வரன் leaves the 'field' open: Parimelazhagar makes it release, while Kalaignar makes it renunciation itself. The word உரன் suggests strength, though Parimelazhagar says it refers here to understanding.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1017 -> kural:1122 type=QUALIFIES
 Note: The Kural's lover says his bond with the girl is that of body and life; Civakan tells his sulking wife they are one life in two bodies.

@@ -19,14 +19,14 @@
   },
   "sound_pct": 36.7,
   "sound_or_weak_pct": 91.7,
-  "teaches_failed": 140,
+  "teaches_failed": 141,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 201,
-   "exact": 144,
-   "exact_pct": 71.6,
-   "kappa_sound": 0.653,
-   "disagreements": 21
+   "grade_pairs": 206,
+   "exact": 145,
+   "exact_pct": 70.4,
+   "kappa_sound": 0.623,
+   "disagreements": 22
   },
   "calibration": {
    "links": 196,
@@ -180,14 +180,14 @@
     },
     "sound_pct": 42.3,
     "sound_or_weak_pct": 88.5,
-    "teaches_failed": 10,
+    "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 16,
-     "grade_pairs": 86,
-     "exact": 63,
-     "exact_pct": 73.3,
-     "kappa_sound": 0.738,
-     "disagreements": 5
+     "grade_pairs": 91,
+     "exact": 64,
+     "exact_pct": 70.3,
+     "kappa_sound": 0.665,
+     "disagreements": 6
     },
     "calibration": {
      "links": 56,
@@ -202,6 +202,7 @@
     },
     "grader_models": {
      "opus": 64,
+     "gpt-6.2-astra": 2,
      "sonnet": 2
     }
    },
@@ -387,14 +388,14 @@
     },
     "sound_pct": 100.0,
     "sound_or_weak_pct": 100.0,
-    "teaches_failed": 0,
+    "teaches_failed": 1,
     "agreement": {
      "links_graded_more_than_once": 3,
-     "grade_pairs": 13,
-     "exact": 13,
-     "exact_pct": 100.0,
-     "kappa_sound": 1.0,
-     "disagreements": 0
+     "grade_pairs": 18,
+     "exact": 14,
+     "exact_pct": 77.8,
+     "kappa_sound": 0.265,
+     "disagreements": 1
     },
     "calibration": {
      "links": 12,
@@ -6248,12 +6249,12 @@
    "b": "pattupattu:5:1-6",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Both set the cloud rising on the right: Kar Narpathu 12 'வைகலும் ஏரும் வலம்' is itself the 'ஐயந்தீர் காட்சி', and Mullaippattu 4 'பருகி வலனேர்பு' raises the cloud rightward in the idyll's opening. The omen-seeking the note mentions lies just past the cited span (lines 1-6), but the contrast between the cloud as omen and the cloud as setting is real and specific.",
-   "text_issue": null,
+   "text_issue": "The omen rite invoked in the comparison falls outside pattupattu:5:1-6.",
    "chapter": 1,
    "book": "kar_narpathu",
    "target_book": "pattupattu",
@@ -6279,11 +6280,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Both set the cloud rising on the right: Kar Narpathu 12 'வைகலும் ஏரும் வலம்' is itself the 'ஐயந்தீர் காட்சி', and Mullaippattu 4 'பருகி வலனேர்பு' raises the cloud rightward in the idyll's opening. The omen-seeking the note mentions lies just past the cited span (lines 1-6), but the contrast between the cloud as omen and the cloud as setting is real and specific.",
-    "Both raise a cloud rising on the right: Kar 12 'வைகலும் ஏரும் வலம்' made the 'ஐயந்தீர் காட்சி' of his coming, Mullaippattu 4-5 'பருகி வலனேர்பு ... எழுந்த ... எழிலி' tied to Mal's வலம்புரி simile. The contrast (cloud as the omen itself vs cloud as prelude to a separate omen rite later in the idyll) is specific; the omen rite lies outside the printed span but in the same poem."
+    "Both raise a cloud rising on the right: Kar 12 'வைகலும் ஏரும் வலம்' made the 'ஐயந்தீர் காட்சி' of his coming, Mullaippattu 4-5 'பருகி வலனேர்பு ... எழுந்த ... எழிலி' tied to Mal's வலம்புரி simile. The contrast (cloud as the omen itself vs cloud as prelude to a separate omen rite later in the idyll) is specific; the omen rite lies outside the printed span but in the same poem.",
+    "The friend expressly connects ‘அவர்வருதல் திண்ணிதாம்’ with clouds rising ‘வைகலு மேரும் வலம்’. The idyll also gives the cloud a rightward movement in ‘பனிக்கடல் பருகி வலனேர்பு’, but the printed scene ends at the rainy evening, ‘பெரும்பெயல் பொழிந்த சிறுபுன் மாலை’. Neither the women's rite nor an inference about a man's return occurs in those six lines.",
+    "The friend connects ‘அவர்வருதல் திண்ணிதாம்’ with dark clouds rising ‘வைகலு மேரும் வலம்’. The idyll's ‘பனிக்கடல் பருகி வலனேர்பு’ gives the cloud a comparable movement, but the printed scene ends at ‘பெரும்பெயல் பொழிந்த சிறுபுன் மாலை’, before anyone seeks or interprets an omen."
    ],
    "within_group": false
   },

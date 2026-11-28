@@ -412,7 +412,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சிறுகா பெருகா முறைபிறழ்ந்து வாரா / உறுகாலத் தூற்றாகா ஆமிடத்தே யாகும் / சிறுகாலைப் பட்ட பொறியும் அதனால் / இறுகாலத் தென்னை பரிவூ.
 Pope: The early fates diminish not, nor do they increase, they come not in order changedhelp in troublous times is none; what haps will happen, there and then; and so, when all things fail, why grieve? -----------
 Marked reading: What was set in the early mark does not shrink or grow, does not come out of order, gives no support in hard times, and arrives where it is due; so why grieve when the time of ruin comes?
-Marker's nuance: சிறுகாலைப் பட்ட பொறி is literally 'the mark set in the small time'; both commentators read it as what was fixed in the womb. The chapter ends not with fear but with an argument for calm, since a fixed sum cannot be changed by grieving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:134 -> kural:222 type=AGREES
 Note: 134 says Ay does not give as a trade for the next world but because it is the path of the worthy; Kural 222 says giving is good even if there were no higher world.
@@ -676,7 +676,7 @@ Marker's fields: akam/puram: puram; marker's thinai: kaanchi
 Tamil: இன்றாதும் இந்நிலையே ஆதும் இனிச்சிறிது / நின்றாதும் என்று நினைத்திருந் - தொன்றி / உரையின் மகிழ்ந்துதம் உள்ளம்வே றாகி / மரையிலையின் மாய்ந்தார் பலர்.
 Pope: ‘To-day, at once, a little hence, we shall gain our end!’ So many speak and think, and joyously tell it out among their friends ; but soon their eager minds are changed; and they have perished like a lotus leaf.
 Marked reading: Many people thought 'today we'll have it, right now, or in a little while', rejoiced as they said so to others, and then, their hopes overturned, perished like lotus leaves.
-Marker's nuance: The verse doesn't say what they expected, and names no base person. Mudaliar supplies both: they waited to become rich without doing good, and withered like the lotus leaf that flourishes and dies where it stands. Shanmuganar's commentary for this quatrain is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 The marker flagged this verse's sense as uncertain.
 
 ## LINK akananuru:6 -> purananuru:352 type=SAME_IMAGE
@@ -1098,7 +1098,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK purananuru:224 -> akananuru:55 type=SAME_IMAGE
@@ -1210,7 +1210,7 @@ Marker's fields: akam/puram: puram; marker's thinai: kaanchi
 Tamil: ஆட்பார்த் துழலும் அருளில்கூற் றுண்மையால் / தோட்கோப்புக் காலத்தால் கொண்டுய்ம்மின் - பீட்பிதுக்கிப் / பிள்ளையைத் தாய்அலறக் கோடலான் மற்றதன் / கள்ளம் கடைப்பிடித்தல் நன்று.
 Pope: Relentless death is roaming round, and eyes his man! 'Tis true. Take up your wallet, scape betimes. He bears away the new-born babe, while the mother sorely laments. It is good to bear in mind his guile. --------
 Marked reading: Since merciless Death roams looking for his people, take provisions for the journey in good time; it is well to keep his stealth in mind, for he takes even the unborn child while its mother wails.
-Marker's nuance: Mudaliar reads தோட்கோப்பு, a bundle carried on the shoulder, as the good deeds one needs for the next world; Pope renders it 'wallet'. The verse leaves the provisions as a figure.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:234 -> kural:1268 type=AGREES
 Note: Both have the returning man wish to finish the work and reach home for the evening; the Kural's evening feast at home is the poem's dusk arrival when the wife loosens her braid.
@@ -1243,7 +1243,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK akananuru:344 -> akananuru:34 type=DEVELOPS
@@ -1634,7 +1634,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: பெயற்பால் மழைபெய்யாக் கண்ணும் உலகம் / செயற்பால செய்யா விடினும் - கயற்புலால் / புன்னை கடியும் பொருகடல் தண்சேர்ப்ப. / என்னை உலகுய்யு மாறு.
 Pope: Even when the rain rains not in due season, if all the world should fail in virtuous actions that ought to be done, —Lord of the warring sea's cool shore, where acrid fume of fish in Punnai's perfume dies! - how scapes the world?
 Marked reading: Lord of the cool shore of the pounding sea, where the punnai's scent drives off the smell of fish: if the rain does not fall when it should, and the world does not do what it should, how will the world survive?
-Marker's nuance: Both commentators take the 'world' that must act to be its good or wise people, so their giving is set beside rain as a second support of life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:71 -> kural:507 type=AGREES
 Note: Among the curses 71 accepts is to put an incapable man in office in his assembly out of fondness (அன்பின் அவையத்துத் திறன்இல் ஒருவனை நாட்டி); Kural 507 says trusting the ignorant out of fondness brings every kind of folly.

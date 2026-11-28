@@ -26,7 +26,7 @@ Marker's event: The bride covers her face in shyness.
 Tamil: கண்டது மன்னும் ஒருநாள் அலர்மன்னும் / திங்களைப் பாம்புகொண் டற்று
 Pope: It was but a single day that I looked on (my lover); but the rumour thereof has spread like the seizure of the moon by the serpent.
 Marked reading: The woman says she saw him on only one day, and the gossip has spread like the serpent seizing the moon.
-Marker's nuance: An eclipse is an event no one can miss, and a tiny private act is set against it. Parimelazhagar has her speaking to her friend with the man in earshot, so the complaint is really a demand for marriage. Kalaignar pauses to mark the serpent as an imaginary notion, which the commentators before him don't do.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2353 -> pattupattu:7:167-188 type=TENSION
 Note: The Nedunalvadai's king walks the camp at midnight, a few men with him, looking each wounded man kindly in the face; Civakan tells his uncle to have the wounded tended and lies down to rest with women stroking his feet.
@@ -222,7 +222,7 @@ Marker's event: The king appears under the white umbrella with fly-whisks waving
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1706 -> naladiyar:54 type=QUALIFIES
 Note: 1706 shows pleasure on the bed as the cause of the longed-for son, while Naladiyar 54 says the wise see pleasure's pain and keep away from household life.
@@ -657,7 +657,7 @@ Marker's fields: akam/puram: puram; marker's thinai: pothuviyal
 Tamil: கடமா தொலைச்சிய கானுறை வேங்கை / இடம்வீழ்ந்த துண்ணா திறக்கும் - இடமுடைய / வானகம் கையுறினும் வேண்டார் விழுமியோர் / மானம் மழுங்க வரின்.
 Pope: The jungle-haunting tiger that slays the wild cow, refuses to eat and passes by what has fallen (of itself) in its path (i. e. carrion); so the excellent, though the wide realms of heaven were within their reach, would not desire them, if to be obtained (only) by the loss of honour. --------------
 Marked reading: The forest tiger that has killed a great beast will starve to death rather than eat it if it falls on its left; so the excellent would not want even wide heaven placed in their hands if it came at the dulling of their honour.
-Marker's nuance: Both commentators take கடமா as the elephant (Mudaliar also gives wild cow) and இடம் வீழ்ந்தது as falling on the left, citing a Purananuru poem on the tiger's custom; Pope reads a wild cow and carrion fallen in its path. Heaven itself, not just wealth, is refused.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:354 -> naladiyar:4 type=DEVELOPS
 Note: Naladiyar tells the listener to do what good he can at once, because Death comes; the king acts at once on the news of the elephant.
@@ -681,7 +681,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நின்றன நின்றன நில்லா எனவுணர்ந்து / ஒன்றின ஒன்றின வல்லே செயின்செய்க / சென்றன சென்றன வாழ்நாள் செறுத்துடன் / வந்தது வந்தது கூற்று.
 Pope: The things of which you said, ‘they stand, they stand,' stand not; mark this, and perform what befits, yea! what befits, with all your power! Your days are gone, are gone! and death close pressing on is come, is come!
 Marked reading: Realise that the things you think will stand do not stand, and do what good you can at once, for your days are passing and Death is coming in anger.
-Marker's nuance: Mudaliar notes that the first two doublings express abundance and the last two continuity: the form of the verse enacts days going and Death arriving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1976 -> civaka_cintamani:539 type=SAME_IMAGE
 Note: Both brides have their husbands fixed by astrologers: Gandharvadattai's horoscope names the city where her destined groom lives (வந்தடை பான்மை), Vimalai's names the sign he will give.

@@ -39,7 +39,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: துகள்தீர் பெருஞ்செல்வம் தோன்றியக்கால் தொட்டுப் / பகடு நடந்தகூழ் பல்லாரோ டுண்க / அகடுற யார்மாட்டும் நில்லாது செல்வம் / சகடக்கால் போல வரும்.
 Pope: When you own ample wealth acquired by blameless means, with many sharing eat the grain that steers have trodden out! In centre poised prosperity stands with no man, but revolves like the waggon's wheel.
 Marked reading: When blameless wealth comes, from that very day share its food with many, because wealth never stays level with anyone but turns like a cart wheel.
-Marker's nuance: துகள்தீர் (blameless) qualifies the wealth to be shared: the verse assumes it was rightly gained. Mudaliar reads the food trodden out by beasts as a hint that others have a share in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalittokai:100 -> purananuru:55 type=DEVELOPS
 Note: Purananuru 55 wishes the Pandya the heat of the sun, the coolness of the moon and the giving of the rain; Kalittokai 100 praises the husband, as king, with the sun's harshness to foes, the moon's coolness to those under his parasol and the rain's giving, then says each praise is ruined by his wife's tears, bangles and pallor.
@@ -1011,7 +1011,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: அனிச்சமும் அன்னத்தின் தூவியும் மாதர் / அடிக்கு நெருஞ்சிப் பழம்
 Pope: The anicham and the feathers of the swan are to the feet of females, like the fruit of the (thorny) Nerunji.
 Marked reading: The man says anicham flowers and swan's down are to her feet what the nerunji fruit is.
-Marker's nuance: The verse says நெருஞ்சிப் பழம், the fruit, and Kalaignar and Pope turn it into a thorn. Parimelazhagar explains the choice of fruit, since it is hard at the tip.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:150 -> kural:1104 type=QUALIFIES
 Note: Kural 1104: the man asks where she got this fire that burns when he moves away and cools when he draws near. Kuruntokai 150: the woman says the pain swells when she thinks of his chest and vanishes when she embraces it.

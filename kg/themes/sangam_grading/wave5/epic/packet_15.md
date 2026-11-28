@@ -605,7 +605,7 @@ Unit note: Lower boundary moved from line 141 to line 142: her speech closes at 
 Tamil: நிலையாமை நோய்மூப்புச் சாக்காடென் றெண்ணித் / தலையாயார் தங்கருமம் செய்வார் - தொலைவில்லாச் / சத்தமும் சோதிடமும் என்றாங் கிவைபிதற்றும் / பித்தரின் பேதையார் இல்.
 Pope: The chief of men reflect on change, disease, old age, and death, and do their needful work. Those who raving teach the endless round of sevenfold science, and the lore of stars, are maddest of the foolish throng.
 Marked reading: The best of people reflect on impermanence, disease, old age and death and do the work that is truly theirs; none are more foolish than the madmen who prattle endlessly of சத்தம் and astrology.
-Marker's nuance: The target is not learning as such but study that never ends, pursued in place of what death makes urgent. 'Their own work' (தங்கருமம்) echoes Kural 266, which Mudaliar quotes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:0:32-50 -> manimekalai:27:277-283 type=TENSION
 Note: The narrator states as event that at the jewel seat Manimekalai came to know all her former births (பழம் பிறப்பு எல்லாம் ... உணர்ந்ததும்); in kaathai 27 she asks whether no one has known a former birth, and the materialist answers that such knowledge is the delusion of those led by a god or by dreams. The tension holds on the reading that 281-283 are the materialist's.
@@ -1203,7 +1203,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:11:124-146 -> manimekalai:7:100-115 type=DEVELOPS
 Note: The goddess told Sudhamathi, as Veerai, Tharai's younger sister, that in seven days Lakshmi would return knowing her birth; Madhavi cries that the seventh day has come and Manimekalai arrives to name Tharai and Veerai.
@@ -1317,7 +1317,7 @@ Marker's event: None
 Tamil: நோய்நாடி நோய்முதல் நாடி அதுதணிக்கும் / வாய்நாடி வாய்ப்பச் செயல்
 Pope: Let the physician enquire into the (nature of the) disease, its cause and its method of cure and treat it faithfully according to (medical rule).
 Marked reading: Investigate the disease, then its root, then the means that subdue it, and act so as to get it right.
-Marker's nuance: நாடி recurs three times and sets the order: identify, trace, select, then act. Kalaignar adds that this applies to the diseases of society, which is his extension. Parimelazhagar lists surgery and cautery among the means.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:677 -> manimekalai:27:120-141 type=AGREES
 Note: Manimekalai's Ajivika says atoms never enter one another (ஒன்று ஒன்றில் புகுதா); Neelakesi's says they combine and part but one does not enter another.
@@ -1604,7 +1604,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அடுத்தது காட்டும் பளிங்குபோல் நெஞ்சம் / கடுத்தது காட்டும் முகம்
 Pope: As the mirror reflects what is near so does the face show what is uppermost in the mind.
 Marked reading: As crystal shows what is near it, the face shows what is strongest in the heart.
-Marker's nuance: பளிங்கு is crystal, and it takes on a neighbouring colour. Pope and Kalaignar's 'mirror' changes the figure: a mirror shows what stands opposite, and crystal changes colour within itself. கடுத்தது is what is most intense, so the face shows peaks and not everything.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:487 -> manimekalai:27:120-141 type=QUALIFIES
 Note: The Manimekalai's Ajivika gives earth as hard, water cool, fire burning and wind moving, borne by eternal atoms; the Neelakesi's Buddha gives the same four marks with functions, borne by octads of momentary form (478, 485).
@@ -1727,7 +1727,7 @@ Unit note: Boundaries moved from 31|32 and 47|48 to 28|29 and 44|45: line 29 beg
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:0:55-68 -> silappathikaram:20:92-95 type=DEVELOPS
 Note: The patikam's first moral is that dharma becomes death to those who err in kingship; the first venba after the Pandya's death calls this the saying of many assemblies, that dharma is death to wrongdoers, and turns it on the queen as well.

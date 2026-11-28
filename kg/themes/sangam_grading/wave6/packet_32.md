@@ -49,7 +49,7 @@ Marker's event: Great crowds throng the house for the wedding.
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1495 -> civaka_cintamani:408 type=QUALIFIES
 Note: Here the lovers' delight is called the eating of the good of their deeds; in 408 the teacher leaves to do penance that wears away old deeds.
@@ -411,7 +411,7 @@ Marker's event: The teacher begins his sermon to Civakan with the suffering of t
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:304 -> naladiyar:15 type=DEVELOPS
 Note: The quatrain has mother seeking mother through the world; here father, mother, son and daughter change places among themselves across births.
@@ -432,7 +432,7 @@ Marker's event: The twins weep over the kin they have been to one another, and t
 Tamil: எனக்குத்தாய் ஆகியாள் என்னைஈங் கிட்டுத் / தனக்குத்தாய் நாடியே சென்றாள் - தனக்குத்தாய் / ஆகி யவளும் அதுவானால் தாய்த்தாய்க்கொண்டு / ஏகும் அளித்திவ் வுலகு.
 Pope: My mother bare me, left me here, and went to seek her mother, who in the selfsame manner has gone in search; and thus in ceaseless round goes on the mother-quest. Such is the grace this world affords !
 Marked reading: My mother left me here and went in search of her mother, and that mother did the same; this world goes on, mother seeking mother, a pitiable thing.
-Marker's nuance: Shanmuganar reads the 'seeking' as taking a new birth, so the chain is the cycle of births; Pope and Mudaliar keep it as each generation following the last into death. அளித்து is read as 'pitiable' by Mudaliar's gloss எளிமையுடைத்து; Pope renders it ironically as 'grace'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK naga_kumara_kaviyam:73 -> naga_kumara_kaviyam:65 type=DEVELOPS
 Note: The king's order to play outside the city becomes, in verse 73, his command to build the prince a city of his own and name it.
@@ -501,7 +501,7 @@ Marker's event: The herald points to the lord of Karapuram of the sun-line.
 Tamil: அகத்தாரே வாழ்வார்என் றண்ணாந்து நோக்கிப் / புகத்தாம் பெறாஅர் பறங்கடை பற்றி / மிகத்தாம் வருந்தி இருப்பரே மேலைத் / தவத்தால் தவம்செய்யா தார்.
 Pope: ‘Yet those within are blest,' so saying, they look up, but obtain no entrance: their place is at the outer gate. There will they suffer much, who thro' lack of former penitence do no penance now. [In a former state penance won for them a human shape. As men they have now failed.]
 Marked reading: Those who, on the strength of earlier austerity, do no austerity now will look up at a house and say 'those inside are the ones who live', unable to enter, clinging to the outer door and grieving.
-Marker's nuance: The quatrain implies merit is a stock that is used up: present comfort is paid for by past austerity, and without renewal the next state is the beggar's at the gate. Pope's main text reads the cause as a lack of former penance, but his bracketed note agrees with Shanmuganar that past penance won their present state.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:116 -> tirumanthiram:201 type=SAME_IMAGE
 Note: The queen leaves the king for the keeper, as the verse says men leave the ripe jackfruit for the thorny date.
@@ -544,7 +544,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் / மெய்ப்பொருள் காண்ப தறிவு
 Pope: To discern the truth in every thing, by whomsoever spoken, is wisdom.
 Marked reading: Whatever is heard, from whoever's mouth, understanding is seeing the true substance of that very thing.
-Marker's nuance: The repeated யார்யார் removes the speaker from the test. Parimelazhagar gives the sharp consequence: high matters may come from low mouths, harmful ones from friends. He takes மெய்ப்பொருள் as the thing's true use, not its truth in the abstract, which Manakkudavar and Kalaignar prefer.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1329 -> soolamani:1330 type=SAME_IMAGE
 Note: 1330 gives back 1329's words almost unchanged.
@@ -975,7 +975,7 @@ Marker's event: Civakan girds himself and runs at the elephant.
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:574 -> civaka_cintamani:511 type=QUALIFIES
 Note: Sridattan told his crew in the storm that their suffering was the ripening of old deeds; Dharan now says the wreck was his own staged deceit.

@@ -282,7 +282,7 @@ Teaches: Their conduct looks alike and differs in its source.
 Tamil: அச்சமே கீழ்களது ஆசாரம் எச்சம் / அவாவுண்டேல் உண்டாம் சிறிது
 Pope: (The principle of) behaviour in the mean is chiefly fear; if not, hope of gain, to some extent.
 Marked reading: Fear is the conduct of the base, and beyond that there's some, if there's desire.
-Marker's nuance: A theory of external motivation: there's no inner source of good conduct in them, so it can only come from fear of punishment and hope of gain. Parimelazhagar names the king as what they fear, and Kalaignar reverses the order and makes it pretence.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:1018: Kural 1018
 Tamil: பிறர்நாணத் தக்கது தான்நாணா னாயின் / அறம்நாணத் தக்கது உடைத்து
@@ -542,7 +542,7 @@ Marker's event: Sathanikan hands the throne to Udayanan and becomes a yoga-pract
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:142 -> kural:211 type=QUALIFIES
 Note: Both liken giving to rain; Kural 211 makes the rain a duty that asks no return, while 142 notes that rain also wastes itself on salt land and calls Pekan's giving கொடைமடம், folly.
@@ -623,7 +623,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சொல்தளர்ந்து கோல்ஊன்றிச் சோர்ந்த நடையினராய்ப் / பல்கழன்று பண்டம் பழிகாறும் - இல்செறிந்து / காம நெறிபடரும் கண்ணினார்க்கு இல்லையே / ஏம நெறிபடரு மாறு.
 Pope: Speech falters, they lean on a staff, and walk tottering, their teeth fall out; yet, till the vessel (the body) is scorned by all, they linger in the house, still indulging fond desires; to these no way of safety opens out.
 Marked reading: Those whose speech fails, who lean on a staff, walk unsteadily and lose their teeth, yet stay in the house with their eyes on desire until the body is scorned, have no way to the path of safety.
-Marker's nuance: Both commentators take the 'path of safety' as the way to release and இல்செறிந்து as clinging to household life, so the verse faults not old age but desire that outlives the body's capacity.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1660 -> kural:1221 type=DEVELOPS
 Note: Evening as what eats the lives of the separated: the couplet's woman says it is not evening but the hour that devours; Kanakamalai sees it as a demon gaping to swallow her.
@@ -919,7 +919,7 @@ Marker's event: None
 Tamil: தலைப்பட்டார் தீரத் துறந்தார் மயங்கி / வலைப்பட்டார் மற்றை யவர்
 Pope: Those who have entirely renounced (all things and all desire) have obtained (absorption into God); all others wander in confusion, entangled in the net of (many) births.
 Marked reading: Those who have thoroughly renounced have got to the head; the rest, in confusion, are in the net.
-Marker's nuance: தலைப்பட்டார் doesn't say what has been reached, and the past tense suggests it is already done. Parimelazhagar and Manakkudavar say release, Kalaignar says a high state, and Pope's gloss has 'absorption into God', which adds a theology the Tamil doesn't have.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:2060 -> kural:346 type=DEVELOPS
 Note: 2060 says heaven's pleasure comes by austerity yet ends, and that something is higher; Kural 346 says one who cuts off 'I' and 'mine' enters a world above the gods'.

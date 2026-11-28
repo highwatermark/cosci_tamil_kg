@@ -31,7 +31,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: irangal
 Tamil: வாராக்கால் துஞ்சா வரின்துஞ்சா ஆயிடை / ஆரஞர் உற்றன கண்
 Pope: When he is away they do not sleep; when he is present they do not sleep; in either case, mine eyes endure unbearable agony.
 Marked reading: The woman says that when he doesn't come her eyes don't sleep, and when he does they still don't sleep, so either way they suffer terribly.
-Marker's nuance: Parimelazhagar supplies the two reasons: they stay up watching for him, and when he is there they stay up for fear he'll leave. Kalaignar's gloss reads this more generally, as the lot of all lovers' eyes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:245 -> ainkurunuru:247 type=DEVELOPS
 Note: Both turn on the same line, முருகென மொழியும் ஆயின்: 245 asks whether naming Murugu is a kindness to the girl's afflicter, 247 whether Murugu is the hill man's name.
@@ -696,7 +696,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:358 -> kural:1261 type=DEVELOPS
 Note: Kural 1261: the woman's fingers are worn from marking the days since he left; Kuruntokai 358: the friend speaks to the woman who scores lines and clings to the wall, and points to the mullai buds as the season he promised.
@@ -721,7 +721,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: வாளற்றுப் புற்கென்ற கண்ணும் அவர்சென்ற / நாளொற்றித் தேய்ந்த விரல்
 Pope: My finger has worn away by marking (on the wall) the days he has been absent while my eyes have lost their lustre and begin to fail.
 Marked reading: The woman says her eyes have lost their light and her fingers have worn down from marking the days since he left.
-Marker's nuance: Fingers wear down from touching marks on a wall, in Parimelazhagar's and Kalaignar's picture, and from folding to count, in Manakkudavar's. The verse itself just says they marked the days. Either way, this is the book's most concrete image of waiting.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalittokai:123 -> kural:1248 type=AGREES
 Note: Kural 1248 calls the heart a fool for following the man who left while lamenting his lack of grace; Kalittokai 123 asks the simple heart (மட நெஞ்சே) that went to him at night whether it saw, embraced or knew him, and pities it for tossing like the backwater tide.

@@ -146,7 +146,7 @@ Marker's event: None
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:31 -> kural:261 type=DEVELOPS
 Note: Kural 261 defines tapas as bearing the pain that comes and harming no life; Sirupanchamoolam 31 keeps both, adds three more, and says penance so made is sweet, not lowly.
@@ -170,7 +170,7 @@ Marker's fields: domain: ascetic
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK elathi:39 -> elathi:37 type=TENSION
 Note: 37 treats Death as the overpowering thing no plea escapes; 39 calls dying easy beside the hard work of character.
@@ -458,7 +458,7 @@ Marker's event: Civakan puts to the hunter the choice between hell and heaven, a
 Tamil: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண / அண்ணாத்தல் செய்யாது அளறு
 Pope: Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).
 Marked reading: The standing of life lies in not eating flesh; if one eats, hell doesn't open its mouth.
-Marker's nuance: The image is of a mouth that has swallowed and won't open to release. Parimelazhagar offers a population argument for உயிர்நிலை: creatures that are eaten dwindle while others multiply. Kalaignar takes அளறு as a mud pit, not the hell of the older commentators.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2251 -> civaka_cintamani:2245 type=SAME_IMAGE
 Note: Madanan falls like the moon swallowed by Rahu plunging into the sea; the Kalinga king falls like the sun dropping into the sea with a planet.
@@ -556,7 +556,7 @@ Marker's event: None
 Tamil: இமையாரின் வாழினும் பாடிலரே இல்லாள் / அமையார்தோள் அஞ்சு பவர்
 Pope: They that fear the bamboo-like shoulders of their wives will be destitute of manliness though they may flourish like the Gods.
 Marked reading: Even if they live like the gods, those who fear the bamboo-like shoulders of their wives have no worth.
-Marker's nuance: The bamboo epithet is usually praise, but here it makes the fear ridiculous: Parimelazhagar takes it to show how slight the object of terror is, and contrasts it with warriors' shoulders. Kalaignar again limits the verse, to a wife lacking wisdom and character.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1029 -> akananuru:71 type=SAME_IMAGE
 Note: Verse 1029 compares closing lotuses to chaste women whose beloved has left; Akananuru 71 compares bees leaving pool flowers for branch flowers to graceless men.
@@ -617,7 +617,7 @@ Marker's event: Tivittan's son grows up in the care of his nurses.
 Tamil: ஆட்பார்த் துழலும் அருளில்கூற் றுண்மையால் / தோட்கோப்புக் காலத்தால் கொண்டுய்ம்மின் - பீட்பிதுக்கிப் / பிள்ளையைத் தாய்அலறக் கோடலான் மற்றதன் / கள்ளம் கடைப்பிடித்தல் நன்று.
 Pope: Relentless death is roaming round, and eyes his man! 'Tis true. Take up your wallet, scape betimes. He bears away the new-born babe, while the mother sorely laments. It is good to bear in mind his guile. --------
 Marked reading: Since merciless Death roams looking for his people, take provisions for the journey in good time; it is well to keep his stealth in mind, for he takes even the unborn child while its mother wails.
-Marker's nuance: Mudaliar reads தோட்கோப்பு, a bundle carried on the shoulder, as the good deeds one needs for the next world; Pope renders it 'wallet'. The verse leaves the provisions as a figure.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2355 -> pattupattu:5:67-79 type=TENSION
 Note: The Mullaippattu's king cannot sleep for thinking of the elephant with its trunk cut, the men who fell and the wounded horses; Civakan sleeps through the noise of wounds, weeping women and drums as if he heard none of it.

@@ -619,7 +619,7 @@ Marker's fields: domain: all; count word: இம்முன்றும்
 Tamil: பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை
 Pope: The chief of all (the virtues) which authors have summed up, is the partaking of food that has been shared with others, and the preservation of the mainfold life of other creatures.
 Marked reading: Sharing one's food and sustaining many lives is the chief of all that the authors have gathered.
-Marker's nuance: Inside a chapter on not killing, the crown goes to a positive act of feeding, so non-harm here isn't only refraining. Parimelazhagar assigns the summary to renunciants, Manakkudavar says it is good for all faiths, and Kalaignar reads an egalitarian creed into it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:137 -> akananuru:91 type=SAME_IMAGE
 Note: In Akananuru 91 the friend comforts the waiting woman with the elephant who in the drought shrinks together with his hungry mate; in Natrinai 137 the hero shames his own heart with the tusker who breaks an omai tree to feed his young mate.
@@ -1003,7 +1003,7 @@ Teaches: One is the eater's problem and the other's cure is ethical, which widen
 Tamil: தீயள வன்றித் தெரியான் பெரிதுண்ணின் / நோயள வின்றிப் படும்
 Pope: He will be afflicted with numberless diseases, who eats immoderately, ignorant (of the rules of health).
 Marked reading: If one eats hugely, not discerning the measure of the fire within, disease will arise beyond all measure.
-Marker's nuance: அளவு occurs on both sides: disregard the measure of the fire, and disease loses its measure. Manakkudavar and Kalaignar read தீ simply as hunger, while Parimelazhagar reads it as the belly's fire.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:227: Kural 227
 Tamil: பாத்தூண் மரீஇ யவனைப் பசியென்னும் / தீப்பிணி தீண்டல் அரிது

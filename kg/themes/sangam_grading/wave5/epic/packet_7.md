@@ -222,7 +222,7 @@ Unit note: New unit cut from the printed units 35-49 and 50-63: it begins at lin
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:684 -> neelakesi:673 type=SAME_IMAGE
 Note: Puranan likens his Lord's ungraspable form to the rainbow; Neelakesi makes the rainbow the type of a caused thing, born of sun on rain.
@@ -1039,7 +1039,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: விளக்கொளியும் வேசையர் நட்பும் இரண்டும் / துளக்கற நாடின்வே றல்ல - விளக்கொளியும் / நெய்யற்ற கண்ணே அறுமே, அவரன்பும் / கையற்ற கண்ணே அறும்.
 Pope: The lamp's light and harlot's love examined well are seen to differ not a whit; the lamp's light goes out when the feeding oil is consumed ! and the harlot's love is spent when the lavish hand has spent its wealth.
 Marked reading: The lamp's light and the friendship of harlots, examined steadily, are no different: the light ends when the oil runs out, and their love ends when the hand is empty.
-Marker's nuance: Mudaliar takes கை, the hand, as the money held in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:7:286-300 -> silappathikaram:0:55-68 type=DEVELOPS
 Note: The patikam states that a former deed comes in wrath and makes its doer eat its fruit; here the narrator uses the same words (ஊழ்வினை, உருத்து) for the moment Kovalan leaves Madhavi.

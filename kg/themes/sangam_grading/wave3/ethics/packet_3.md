@@ -714,7 +714,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தலைப்பட்டார் தீரத் துறந்தார் மயங்கி / வலைப்பட்டார் மற்றை யவர்
 Pope: Those who have entirely renounced (all things and all desire) have obtained (absorption into God); all others wander in confusion, entangled in the net of (many) births.
 Marked reading: Those who have thoroughly renounced have got to the head; the rest, in confusion, are in the net.
-Marker's nuance: தலைப்பட்டார் doesn't say what has been reached, and the past tense suggests it is already done. Parimelazhagar and Manakkudavar say release, Kalaignar says a high state, and Pope's gloss has 'absorption into God', which adds a theology the Tamil doesn't have.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:14 -> kural:717 type=QUALIFIES
 Note: Kural 717 says learning shines among those who can examine words; the line says learning is known by the learner's own discernment.
@@ -1057,7 +1057,7 @@ Marker's fields: domain: all; count word: மூவர்
 Tamil: ஆட்பார்த் துழலும் அருளில்கூற் றுண்மையால் / தோட்கோப்புக் காலத்தால் கொண்டுய்ம்மின் - பீட்பிதுக்கிப் / பிள்ளையைத் தாய்அலறக் கோடலான் மற்றதன் / கள்ளம் கடைப்பிடித்தல் நன்று.
 Pope: Relentless death is roaming round, and eyes his man! 'Tis true. Take up your wallet, scape betimes. He bears away the new-born babe, while the mother sorely laments. It is good to bear in mind his guile. --------
 Marked reading: Since merciless Death roams looking for his people, take provisions for the journey in good time; it is well to keep his stealth in mind, for he takes even the unborn child while its mother wails.
-Marker's nuance: Mudaliar reads தோட்கோப்பு, a bundle carried on the shoulder, as the good deeds one needs for the next world; Pope renders it 'wallet'. The verse leaves the provisions as a figure.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:78 -> purananuru:109 type=SAME_IMAGE
 Note: Purananuru 109 is Kapilar's boast during the siege of Paari's Parambu that the three kings cannot take it by force; Akananuru 78 recalls Paari with Kapilar beside him, holding out for years and driving away the kings with elephants.
@@ -1161,7 +1161,7 @@ Marker's fields: domain: all
 Tamil: நிலத்தில் கிடந்தமை கால்காட்டும் காட்டும் / குலத்தில் பிறந்தார்வாய்ச் சொல்
 Pope: As the sprout indicates the nature of the soil, (so) the speech of the noble indicates (that of one's birth).
 Marked reading: A sprout shows what lies in the ground; the words from the mouth show the lineage of the one born in it.
-Marker's nuance: Parimelazhagar notes the disguise: it looks as if the verse is teaching how to identify lineage, but it is really a command to speak sweetly. Note கால், a sprout: the evidence appears at the earliest moment. Kalaignar's version has the mature crop.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of domain, items, norm and the Pazhamozhi story (31 verses)
 

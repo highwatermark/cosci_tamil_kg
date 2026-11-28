@@ -31,7 +31,7 @@ Marker's fields: domain: householder
 Tamil: நட்டார்க்கும் நள்ளா தவர்க்கும் உளவரையால் / அட்டது பாத்துண்டல் அட்டுண்டல் - ஆட்டது / அடைத்திருந் துண்டொழுகும் ஆவதின் மாக்கட்கு / அடைக்குமாம் ஆண்டைக் கதவு.
 Pope: To eat your own meal, after sharing what you have cooked, to the extent of your ability, both with those who are friends and those who are not friends, is 'cooking and eating' (= is real house keeping). To the good-for-nothing human beings whose habit of life it is to shut themselves up and eat alone what they have cooked, the door of yonder world will be shut.
 Marked reading: To share what is cooked, as far as one has, with friends and with those who are not friends, and then eat, is what cooking and eating means; for the worthless who shut the door and eat inside, the door of the other world is shut.
-Marker's nuance: The punishment mirrors the fault: a shut door for a shut door. Mudaliar takes 'friends' as kin and 'not friends' as guests; Pope has 'friends and foes', which widens the duty further than either commentator.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:52 -> sirupanchamoolam:44 type=DEVELOPS
 Note: Verse 44 names five qualities without which a woman cannot be held by her husband; verse 52 names six by which a wife holds him.
@@ -276,7 +276,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கல்வி கரையில கற்பவர் நாள்சில / மெல்ல நினைக்கின் பிணிபல - தெள்ளிதன் / ஆராய்ந் தமைவுடைய கற்பவே நீரொழியப் / பாலுண் குருகின் தெரிந்து.
 Pope: Learning hath no bounds, the learners' days are few. If you think calmly diseases many wait around! With clear discrimination learn what is meet for you, like the swan that leaving the water drinks the milk.
 Marked reading: Learning has no shore, learners have few days, and, thought over calmly, many illnesses; so the wise learn with clear discernment what is fitting, like the bird that drinks the milk and leaves the water.
-Marker's nuance: The argument for selection is arithmetic: boundless material, a short life, and illnesses that shorten it further. Mudaliar names the bird as the swan and notes the belief that it can separate milk from water.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK iniyavai_narpathu:22 -> innaa_narpathu:39 type=AGREES
 Note: Iniyavai calls giving with knowledge of one's income sweet; Innaa 39 counts the liberality of one with nothing to give as painful. They say the same thing from two sides.
@@ -446,7 +446,7 @@ Teaches: The Naladiyar treats every body as filth wrapped in skin and allows no 
 Tamil: தோல்போர்வை மேலும் தொளைபலவாய்ப் பொய்ம்மறைக்கும் / மீப்போர்வை மாட்சித் துடம்பானால் - மீப்போர்வை / பொய்ம்மறையாக் காமம் புகலாது மற்றதனைப் / பைம்மறியாப் பார்க்கப் படும்.
 Pope: If the body which, with a covering of skin above, possesses many apertures, owes its beauty only to that outward cloak that veils the false (the inner foulness), then is it fitting to say no word of lustful desire which hides the false from itself by the covering veil, but to regard that body as an undeveloped embryo.
 Marked reading: If the body, full of openings beneath its skin, is handsome only through an outer covering that hides its falsity, then without speaking desire one should look at it as a bag turned inside out.
-Marker's nuance: The commentators agree on the bag turned inside out; Pope instead renders பைம்மறி as 'an undeveloped embryo'. The verse asks for a change of viewpoint, not a change in the body.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:80: Kural 80
 Tamil: அன்பின் வழியது உயிர்நிலை அஃதிலார்க்கு / என்புதோல் போர்த்த உடம்பு
@@ -682,7 +682,7 @@ Marker's fields: domain: all
 Tamil: பெருமை யுடையவர் ஆற்றுவார் ஆற்றின் / அருமை உடைய செயல்
 Pope: (Though reduced) the great will be able to perform, in the proper way, deeds difficult (for others to do).
 Marked reading: Those with greatness will accomplish in the right way what is hard to do.
-Marker's nuance: ஆற்றின் adds a limit: the rare deed must be done in the right way. Parimelazhagar adds 'even when poor', which the verse doesn't say. Kalaignar reverses the direction, so that those who do such things are the ones who become great.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:14 -> naladiyar:255 type=AGREES
 Note: Naladiyar 255 has the worthy keep their learning unspoken, even when asked, where it will not be taken in; Pazhamozhi 14 gives the cost of speaking there.
@@ -703,7 +703,7 @@ Marker's fields: domain: all
 Tamil: புல்லாப்புன் கோட்டிப் புலவ ரிடைப்புக்குக் / கல்லாத சொல்லும் கடையெல்லாம் - கற்ற / கடாஅயினும் சான்றவர் சொல்லார் பொருண்மேல் / படாஅ விடுபாக் கறிந்து.
 Pope: All the baser sort consorting with scholars of a heterodox and low school, will utter illiterate rubbish; but men replete with learning, though urgently asked, utter not the results of their learning, knowing that (the asker) would fail to apply their minds to the import of what was said.
 Marked reading: The low all go among the poets of petty, senseless assemblies and say things they never learned; but the worthy, even when asked, do not speak of what they have learned, knowing it would not be taken in.
-Marker's nuance: Pope calls the assembly 'heterodox'; neither commentator says so. Mudaliar has it as an assembly not joined to understanding, and Shanmuganar's poets are false poets.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:23 -> kural:341 type=DEVELOPS
 Note: Kural 341 says each thing one leaves removes the pain it would bring; Thirikadugam says a mind that has left many things is a rope to merit.
@@ -755,7 +755,7 @@ Marker's fields: domain: all
 Tamil: பிறர்மறை யின்கண் செவிடாய்த் திறனறிந்து / ஏதிலா ரிற்கண், குருடனாய்த் தீய / புறங்கூற்றின் மூகையாய் நிற்பானேல், யாதும் / அறங்கூற வேண்டா அவற்கு.
 Pope: Deaf to others' secrets, blind to his neighbour's wife, dumb to evil backbiting—if, knowing what is befitting, a man thus abides, it is not necessary to teach him any virtuous precepts.
 Marked reading: One who is deaf to others' secrets, blind to a neighbour's wife and dumb in evil backbiting, knowing what is fitting, needs no teaching of virtue at all.
-Marker's nuance: Mudaliar reads 'if he stands so' as stressing how rare this is. Virtue here is a matter of restraint of the senses, not of instruction.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:27 -> kural:113 type=AGREES
 Note: Kural 113 says to let go at once of gain that leaves fairness, even if it brings good; Thirikadugam counts not speaking partially, whatever one gains, as the work of the pure.
@@ -779,7 +779,7 @@ Marker's fields: domain: all; count word: இம்மூன்றும்
 Tamil: நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை / அன்றே யொழிய விடல்
 Pope: Forsake in the very moment (of acquisition) that gain which, though it should bring advantage, is without equity.
 Marked reading: Even if it brings nothing but good, let go that very day of gain that comes from leaving what is fair.
-Marker's nuance: The commentators differ on the force of 'even if'. For Parimelazhagar it's only a concession, because such gain can't really bring good. Kalaignar's wording allows that it may, which makes giving it up a costlier demand.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:52 -> kural:1014 type=QUALIFIES
 Note: Kural 1014 calls modesty the ornament of the worthy; Thirikadugam calls it the ornament of a woman in love.
@@ -830,7 +830,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண / அண்ணாத்தல் செய்யாது அளறு
 Pope: Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).
 Marked reading: The standing of life lies in not eating flesh; if one eats, hell doesn't open its mouth.
-Marker's nuance: The image is of a mouth that has swallowed and won't open to release. Parimelazhagar offers a population argument for உயிர்நிலை: creatures that are eaten dwindle while others multiply. Kalaignar takes அளறு as a mud pit, not the hell of the older commentators.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:61 -> kural:429 type=DEVELOPS
 Note: The Kural gives guarding against what is coming as a mark of understanding; the verse makes it one of a great minister's three daily practices.

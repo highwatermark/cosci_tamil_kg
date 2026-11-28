@@ -220,7 +220,7 @@ Marker's event: None
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:6:150-174 -> pattupattu:9:218-228 type=QUALIFIES
 Note: The Pattinappalai's speaker, in the poem for Karikal, swears he will not leave his long-haired woman even if given all of Puhar; the epic, invoking Karikal's festival, seats Kovalan beside Madhavi on Puhar's shore, where before evening he will leave her (silappathikaram:7:286-300).
@@ -297,7 +297,7 @@ Marker's event: None
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:10:50-70 -> tirumanthiram:2110 type=QUALIFIES
 Note: Tirumular bids the seeker hold to the Lord's feet, by whom strong deeds perish, and says the Lord will set him among the gods; Aravanan calls the Buddha's footprints on the hill the feet that destroy faults, and the next unit says the sisters who worshipped there were reborn beside Lakshmi.
@@ -1484,7 +1484,7 @@ Marker's event: Aathirai goes home comforted; on the island the naked Nagas find
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:8:111-118 -> silappathikaram:13:90-114 type=SAME_IMAGE
 Note: Madhavi lies with a helpless heart (கையறு நெஞ்சமொடு, line 116); her second letter ends asking Kovalan to take away the helpless heart (கையறு நெஞ்சம் கடியல் வேண்டும், 13:91).
@@ -1629,7 +1629,7 @@ Unit note: Boundary moved from 17 to 14 at the start: Mathurapathi's quoted word
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:13:151-175 -> paripadal:thirattu:10 type=TENSION
 Note: The Paripadal fragment asks whether Madurai's fame can ever prove false as long as the Vaigai flows; the epic calls the Vaigai the never-failing (பொய்யா) creeper of the clan and has her hide her tears for the wife the city will wrong.
@@ -1699,7 +1699,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள் / மெய்ப்பொருள் காண்பது அறிவு
 Pope: (True) knowledge is the perception concerning every thing of whatever kind, that that thing is the true thing.
 Marked reading: Whatever a thing is and of whatever nature, seeing the true thing in that thing is understanding.
-Marker's nuance: One of the Kural's best-known definitions, and it is doctrinally open. Parimelazhagar removes a Chera king's rank, lineage, looks and names as conventions, down to the elements and beyond, while Kalaignar asks only that we not be fooled by appearances. It is both a metaphysical and a practical line.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:29:118-122 -> silappathikaram:5:89-110 type=SAME_IMAGE
 Note: The Puhar book tells how Thirumavalavan went north, was stopped by the Himalaya and carved his tiger on it; the ammanai sings a king who stamped his tiger on the northern mountain while the eight mountains of the quarters watched, and ruled all eight directions under his umbrella.

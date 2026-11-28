@@ -194,7 +194,7 @@ Marker's event: None
 Tamil: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண / அண்ணாத்தல் செய்யாது அளறு
 Pope: Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).
 Marked reading: The standing of life lies in not eating flesh; if one eats, hell doesn't open its mouth.
-Marker's nuance: The image is of a mouth that has swallowed and won't open to release. Parimelazhagar offers a population argument for உயிர்நிலை: creatures that are eaten dwindle while others multiply. Kalaignar takes அளறு as a mud pit, not the hell of the older commentators.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:7:270-273 -> kural:1228 type=DEVELOPS
 Note: The Kural makes the herdsman's flute evening's envoy and killing weapon; Madhavi's heroine says evening has struck the fishers' palai and bids it, if so skilled in melody, take her life.
@@ -1285,7 +1285,7 @@ Marker's event: None
 Tamil: தென்புலத்தார் தெய்வம் விருந்தொக்கல் தானென்றாங்கு / ஐம்புலத்தாறு ஓம்பல் தலை
 Pope: The chief (duty of the householder) is to preserve the five-fold rule (of conduct) towards the manes, the Gods, his guests, his relations and himself.
 Marked reading: To tend properly the five, namely ancestors, gods, guests, kin and oneself, is the chief duty.
-Marker's nuance: The self is last on a list of duties. Parimelazhagar's reason is that one must exist in order to do any virtue, so self-care is a moral requirement. Kalaignar replaces ancestors and gods with memory of the dead and honour for those who live well.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:28:139-154 -> silappathikaram:0:1-11 type=TENSION
 Note: The patikam opens with the Chera prince Ilango, who gave up kingship and lives at the eastern gate; here a Chera king is told that body and wealth do not last and is led to a sacrifice, not to the forest.
@@ -1557,7 +1557,7 @@ Marker's event: None
 Tamil: அவாஎன்ப எல்லா உயிர்க்கும் எஞ் ஞான்றும் / தவாஅப் பிறப்பீனும் வித்து
 Pope: (The wise) say that the seed, which produces unceasing births, at all times, to all creatures, is desire.
 Marked reading: They say craving is the seed that, for all beings at all times, produces unceasing birth.
-Marker's nuance: என்ப, 'they say', is read by Parimelazhagar as marking agreement among all schools. He supplies a mechanism: at death, craving carries the life to its next state. Kalaignar keeps the seed but removes birth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:29:29-42 -> thiruppugazh:138 type=TENSION
 Note: Both turn from the noise of the schools to a teacher; Arunagiri asks Murugan for an upadesam and a vision past the logicians' quarrel, while Manimekalai's teacher answers with the rules of valid argument.

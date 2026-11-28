@@ -21,13 +21,13 @@
   },
   "sound_pct": 52.3,
   "sound_or_weak_pct": 95.9,
-  "teaches_failed": 305,
+  "teaches_failed": 306,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 579,
-   "exact": 381,
-   "exact_pct": 65.8,
-   "kappa_sound": 0.401,
+   "grade_pairs": 615,
+   "exact": 398,
+   "exact_pct": 64.7,
+   "kappa_sound": 0.414,
    "disagreements": 105
   },
   "calibration": {
@@ -218,13 +218,13 @@
     },
     "sound_pct": 52.7,
     "sound_or_weak_pct": 96.6,
-    "teaches_failed": 33,
+    "teaches_failed": 34,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 71,
-     "exact": 39,
-     "exact_pct": 54.9,
-     "kappa_sound": 0.132,
+     "grade_pairs": 80,
+     "exact": 43,
+     "exact_pct": 53.8,
+     "kappa_sound": 0.1,
      "disagreements": 16
     },
     "calibration": {
@@ -240,7 +240,8 @@
     },
     "grader_models": {
      "opus": 187,
-     "sonnet": 4
+     "sonnet": 4,
+     "gpt-6.2-astra": 2
     }
    },
    "pazhamozhi_nanooru": {
@@ -256,10 +257,10 @@
     "teaches_failed": 72,
     "agreement": {
      "links_graded_more_than_once": 81,
-     "grade_pairs": 141,
-     "exact": 93,
-     "exact_pct": 66.0,
-     "kappa_sound": 0.298,
+     "grade_pairs": 148,
+     "exact": 96,
+     "exact_pct": 64.9,
+     "kappa_sound": 0.36,
      "disagreements": 33
     },
     "calibration": {
@@ -275,7 +276,8 @@
     },
     "grader_models": {
      "opus": 577,
-     "sonnet": 21
+     "sonnet": 21,
+     "gpt-6.2-astra": 2
     }
    },
    "sirupanchamoolam": {
@@ -290,10 +292,10 @@
     "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 70,
-     "exact": 48,
-     "exact_pct": 68.6,
-     "kappa_sound": 0.502,
+     "grade_pairs": 90,
+     "exact": 58,
+     "exact_pct": 64.4,
+     "kappa_sound": 0.567,
      "disagreements": 9
     },
     "calibration": {
@@ -309,7 +311,8 @@
     },
     "grader_models": {
      "opus": 147,
-     "sonnet": 5
+     "sonnet": 5,
+     "gpt-6.2-astra": 4
     }
    },
    "thirikadugam": {
@@ -408,13 +411,13 @@
     },
     "sound_pct": 52.6,
     "sound_or_weak_pct": 96.1,
-    "teaches_failed": 291,
+    "teaches_failed": 292,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 559,
-     "exact": 370,
-     "exact_pct": 66.2,
-     "kappa_sound": 0.41,
+     "grade_pairs": 595,
+     "exact": 387,
+     "exact_pct": 65.0,
+     "kappa_sound": 0.424,
      "disagreements": 99
     },
     "calibration": {
@@ -20377,12 +20380,12 @@
    "b": "kural:139",
    "type": "agrees",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Kural 139's வழுக்கியும் (even by a slip) and the quatrain's சாயினும் (even if they die) rule out evil speech from two different directions, so the pair says something neither verse says alone. The list does mirror கற்றார்வாய்/சான்றோர்வாய் against நயமில்லார்/கீழ்கள்வாய்.",
-   "text_issue": "சாயிறுந் (line 2) is probably a corruption of சாயினும். | Nanmanikkadigai 96 line 2 சாயிறுந் is probably corrupt. | Nanmanikkadigai 96 line 2 சாயிறுந் is probably corrupt; the 'even if they die' reading is an emendation.",
+   "text_issue": "சாயிறுந் (line 2) is probably a corruption of சாயினும். | Nanmanikkadigai 96 line 2 சாயிறுந் is probably corrupt. | Nanmanikkadigai 96 line 2 சாயிறுந் is probably corrupt; the 'even if they die' reading is an emendation. | Nanmanikkadigai 96.2 prints சாயிறுந். Reading it as சாயினும் would support ‘even if they die’, on which the proposed second extreme depends. | Nanmanikkadigai 96.2 prints சாயிறுந். The reading ‘even if they die’ depends on understanding it as சாயினும், though தோன்றா clearly supplies the exclusion.",
    "chapter": 5,
    "book": "nanmanikkadigai",
    "target_book": "kural",
@@ -20426,13 +20429,33 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Kural 139's வழுக்கியும் (even by a slip) and the quatrain's சாயினும் (even if they die) rule out evil speech from two different directions, so the pair says something neither verse says alone. The list does mirror கற்றார்வாய்/சான்றோர்வாய் against நயமில்லார்/கீழ்கள்வாய்.",
     "கற்றார்வாய்ச் சாயினும் தோன்றா கரப்புச்சொல் sets death as the limit where the Kural's வழுக்கியும் sets a slip, so the pair covers chance and pressure. Item 2 carries the link, and the verse does mirror mouths that speak against mouths that do not.",
     "Both say that evil speech does not come from the mouths of the good (ஒல்லாவே தீய வழுக்கியும் வாயாற் சொலல் / கற்றார்வாய் ... தோன்றா கரப்புச்சொல்). The teaches contrast of a slip against 'even if they die' depends entirely on emending சாயிறுந் to சாயினும். With that word in doubt, the agreement is the shared theme.",
-    "The agreement is real: the good do not speak deceit or evil talk (கற்றார்வாய் ... தோன்றா கரப்புச்சொல், சான்றோர்வாய்த் தோன்றா) and those with conduct cannot speak evil வழுக்கியும். The slip-versus-death contrast in the teaches depends on emending சாயிறுந் to சாயினும், and the two lines otherwise state one commonplace about the speech of the good."
+    "The agreement is real: the good do not speak deceit or evil talk (கற்றார்வாய் ... தோன்றா கரப்புச்சொல், சான்றோர்வாய்த் தோன்றா) and those with conduct cannot speak evil வழுக்கியும். The slip-versus-death contrast in the teaches depends on emending சாயிறுந் to சாயினும், and the two lines otherwise state one commonplace about the speech of the good.",
+    "வழுக்கியும் excludes even an inadvertent evil utterance by the well-conducted, and கற்றார்வாய்ச் ... தோன்றா கரப்புச்சொல் likewise excludes deceitful speech from the mouths of the learned. The sharp contrast between accident and mortal pressure depends on a doubtful word in the quatrain, although the basic agreement survives.",
+    "The couplet's வழுக்கியும் makes even inadvertent evil speech incompatible with ஒழுக்கம். The quatrain excludes கரப்புச்சொல் from கற்றார்வாய் even under the extremity suggested by சாயிறுந் and excludes தீய பரப்புச்சொல் from சான்றோர்வாய், giving particular kinds of speech to test the maxim."
    ],
    "within_group": true,
    "list_adds_holds": true
@@ -24058,12 +24081,12 @@
    "b": "naladiyar:147",
    "type": "same_image",
    "grade": "forced",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Naladiyar 147's decayed house that still keeps a dry corner (பெய்யா ஒருசிறை) is a clear image; Pazhamozhi 60's 'குழுவத்தார் மேயிருந்த என்றூடு அறுப்பினும் மன்று' is obscure, and reading it as a damaged building that stays a hall is a guess the note itself admits. A same_image link built on an uncertain proverb, with a teaches that rests on that guess, is forced.",
-   "text_issue": "Line 4 என்றூடு is obscure and may be corrupt; the proverb's construction is not secure. | Line 4 என்றூடு is obscure; the proverb's sense is not secure. | 60 flagged uncertain; என்றூடு obscure.",
+   "text_issue": "Line 4 என்றூடு is obscure and may be corrupt; the proverb's construction is not secure. | Line 4 என்றூடு is obscure; the proverb's sense is not secure. | 60 flagged uncertain; என்றூடு obscure. | pazhamozhi_nanooru:60 lines 3–4, especially ‘என்றூடு அறுப்பினும்’, leave uncertain what is cut and what happens to the assembly place. | Pazhamozhi 60.3–4, especially என்றூடு அறுப்பினும், leaves the object of the cutting uncertain. The proposed common physical image depends on that object.",
    "chapter": 8,
    "book": "pazhamozhi_nanooru",
    "target_book": "naladiyar",
@@ -24098,12 +24121,32 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Naladiyar 147's decayed house that still keeps a dry corner (பெய்யா ஒருசிறை) is a clear image; Pazhamozhi 60's 'குழுவத்தார் மேயிருந்த என்றூடு அறுப்பினும் மன்று' is obscure, and reading it as a damaged building that stays a hall is a guess the note itself admits. A same_image link built on an uncertain proverb, with a teaches that rests on that guess, is forced.",
     "The shared image rests on a doubtful reading of P60's proverb: என்றூடு அறுப்பினும் மன்று does not clearly describe a damaged building, while Naladiyar 147's செய்கை யழிந்து சிதல்மண்டிற் றாயினும் plainly does. The note concedes the proverb is uncertain, so the pairing is built on a guess.",
-    "147's decayed house keeps a dry corner (பெய்யா ஒருசிறை) while 60's proverb about a hall cut into (அறுப்பினும் மன்று) is obscure; the shared 'damaged building keeps its use' rests on the note's own uncertain reading of என்றூடு."
+    "147's decayed house keeps a dry corner (பெய்யா ஒருசிறை) while 60's proverb about a hall cut into (அறுப்பினும் மன்று) is obscure; the shared 'damaged building keeps its use' rests on the note's own uncertain reading of என்றூடு.",
+    "The Naladiyar makes the surviving function concrete in ‘பெய்யா ஒருசிறை’, the dry corner that corresponds to the good acts the well-born still perform. ‘சிறியர் எனப்பாடும் செய்யும்’ supports a warning against belittling, but ‘அறுப்பினும் மன்று’ more clearly preserves the designation of the assembly place than it establishes a damaged building still in use. The proposed change of viewpoint is plausible on one reading of the proverb.",
+    "The mansion’s remaining shelter, பெய்யா ஒருசிறை, expressly illustrates the conduct the well-born sustain in distress, செய்வர் செயற்பா லவை. சிறியர் என and குழுவத்தார் support the other poet’s concern with esteem, but அறுப்பினும் மன்று does not securely identify damage either to a building or to the standing of the people being slighted."
    ],
    "within_group": true,
    "list_adds_holds": false
@@ -40633,12 +40676,12 @@
    "b": "kural:51",
    "type": "develops",
    "grade": "weak",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "வருவாய்க்குத் தக்க வழக்கறிந்து and வளத்தக்காள் do meet on living within means. But the teaches says 'both works put income first'; Kural 51 opens with மனைத்தக்க மாண்புடையள் and puts வளத்தக்காள் second. The rest is a gender-role list reported as the verse's, which is acceptable.",
-   "text_issue": "sirupanchamoolam:42 line 2 திருவாக்கும் may qualify தெய்வதை or name the husband.",
+   "text_issue": "sirupanchamoolam:42 line 2 திருவாக்கும் may qualify தெய்வதை or name the husband. | 42.2–3 திருவாக்கும் may qualify தெய்வதை, leaving one object of worship rather than two. Worship belongs to the list on either division. | 42.2–3 ‘திருவாக்கும் தெய்வதையும்’ permits different constructions of the object of worship. Worship itself is explicit.",
    "chapter": 3,
    "book": "sirupanchamoolam",
    "target_book": "kural",
@@ -40673,12 +40716,32 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "வருவாய்க்குத் தக்க வழக்கறிந்து and வளத்தக்காள் do meet on living within means. But the teaches says 'both works put income first'; Kural 51 opens with மனைத்தக்க மாண்புடையள் and puts வளத்தக்காள் second. The rest is a gender-role list reported as the verse's, which is acceptable.",
     "வருவாய்க்குத் தக்க வழக்கறிந்து does answer the couplet's கொண்டான் வளத்தக்காள். But the Kural puts மனைத்தக்க மாண்பு first, so 'both works put income first' is false of the Kural. The rest of teaches (சுற்றம் வெகுவாமை, விருந்தோம்பல், worship) is true of the verse.",
-    "The verbal parallel is real (வருவாய்க்குத் தக்க / மனைக்தக்க ... வளத்தக்காள்), and the verse does list household duties. But the Kural puts the home's excellence (மனைக்தக்க மாண்பு) first and means second, so 'both put income first' is false for the couplet."
+    "The verbal parallel is real (வருவாய்க்குத் தக்க / மனைக்தக்க ... வளத்தக்காள்), and the verse does list household duties. But the Kural puts the home's excellence (மனைக்தக்க மாண்பு) first and means second, so 'both put income first' is false for the couplet.",
+    "The list does open with வருவாய்க்குத் தக்க and makes household excellence concrete through சுற்றம், விருந்தோம்பி and வழிபாடு. The Kural puts மனைக்தக்க மாண்புடையள் first and வளத்தக்காள் second, so the expansion is defensible but the claimed common priority of income is not.",
+    "Verse 42 opens ‘வருவாய்க்குத் தக்க’ and gives concrete household duties in ‘சுற்றம் வெகுவாமை’, tending guests and ‘வழிபாடு’. The couplet opens with ‘மனைக்தக்க மாண்புடையள்’ and only then introduces ‘வளத்தக்காள்’. The specific duties develop its account of domestic excellence, but income comes first in just one of the texts."
    ],
    "within_group": true,
    "list_adds_holds": true
@@ -41508,12 +41571,12 @@
    "b": "kural:215",
    "type": "develops",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
-   "text_issue": "sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain",
+   "text_issue": "sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
    "chapter": 4,
    "book": "sirupanchamoolam",
    "target_book": "kural",
@@ -41575,6 +41638,24 @@
      "grade": "weak",
      "better_type": "parallel_domain",
      "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -41583,7 +41664,9 @@
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a simile for a wise man's wealth; Sirupanchamoolam 62's நீர்அறம் is the literal charity of giving water. The link turns only on the word water, and the verse does not take up the Kural's image at all.",
     "Kural 215's ஊருணி நீர்நிறைந் தற்றே is an image for the wise man's wealth that all draw on; Sirupanchamoolam 62's நீர்அறம் is the gift of water as a charity. Joining them rests on the word 'water' only, and the claim that the verse 'makes the Kural's tank literal' is not something either verse does. The link to the Kural also carries no list_adds.",
     "Kural 215's village tank (ஊருணி நீர்நிறைந் தற்றே) is a figure for the wise man's wealth, and Sirupanchamoolam 62's நீர்அறம் is the gift of water: the only bond is the word water. 'Makes it literal' builds a development out of that word. The link to the Kural also lacks the required list_adds.",
-    "62 ranks water, shade and the shared meal as charity (நீர்அறம்... பாத்துண்பானேல்) and Kural 215 likens a wise man's wealth to a full village tank. Both turn on giving water, but the verse does not build on the Kural's figure, and 'makes it literal' is the note's own idea."
+    "62 ranks water, shade and the shared meal as charity (நீர்அறம்... பாத்துண்பானேல்) and Kural 215 likens a wise man's wealth to a full village tank. Both turn on giving water, but the verse does not build on the Kural's figure, and 'makes it literal' is the note's own idea.",
+    "The Kural's ‘ஊருணி நீர்நிறைந் தற்றே’ pictures what the wise person's wealth affords the community, and ‘நீர்அறம் நன்று’ gives a literal instance of providing water. Although ‘பேரறம்’ distinguishes the founding of institutions, the repeated ‘நன்று’ gives no rank below shade or household sharing to water simply because it comes first.",
+    "The filled drinking tank in ‘ஊருணி நீர்நிறைந் தற்றே’ illustrates the wise person's wealth, and ‘நீர்அறம் நன்று’ makes providing water an actual good deed. Although ‘பேரறம்’ distinguishes the founding work, water, shade and household sharing all receive ‘நன்று’. First place in the list does not establish a lowest rank."
    ],
    "within_group": true,
    "list_adds_holds": true

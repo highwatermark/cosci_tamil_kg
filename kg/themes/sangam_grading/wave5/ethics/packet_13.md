@@ -78,7 +78,7 @@ Marker's fields: domain: all
 Tamil: கல்வி கரையில கற்பவர் நாள்சில / மெல்ல நினைக்கின் பிணிபல - தெள்ளிதன் / ஆராய்ந் தமைவுடைய கற்பவே நீரொழியப் / பாலுண் குருகின் தெரிந்து.
 Pope: Learning hath no bounds, the learners' days are few. If you think calmly diseases many wait around! With clear discrimination learn what is meet for you, like the swan that leaving the water drinks the milk.
 Marked reading: Learning has no shore, learners have few days, and, thought over calmly, many illnesses; so the wise learn with clear discernment what is fitting, like the bird that drinks the milk and leaves the water.
-Marker's nuance: The argument for selection is arithmetic: boundless material, a short life, and illnesses that shorten it further. Mudaliar names the bird as the swan and notes the belief that it can separate milk from water.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:25 -> acharakkovai:20 type=DEVELOPS
 Note: Verse 20 sets the eater's direction, posture and silence; verse 25 sets the order of the food by taste, sweet first and bitter last.
@@ -128,7 +128,7 @@ Marker's fields: domain: king
 Tamil: பிரித்தலும் பேணிக் கொளலும் பிரிந்தார்ப் / பொருத்தலும் வல்ல தமைச்சு
 Pope: The minister is one who can effect discord (among foes), maintain the good-will of his friends and restore to friendship those who have seceded (from him).
 Marked reading: A minister is one able to divide others, keep his own side close, and bring back those who have broken away.
-Marker's nuance: The verse states three skills of division and joining, with no moral comment. Kalaignar's '(for the nation's good)' and his 'those who reformed' are moral framing added by him. Parimelazhagar links two of them to Sanskrit terms.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:375 -> kural:1052 type=DEVELOPS
 Note: Kural 1052 says asking is a pleasure if what is asked comes without suffering; Pazhamozhi 375 calls excellent the giver who reads the asker's mind and gives what he wants.
@@ -263,7 +263,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சிறுகாலை யேதமக்குச் செல்வுழி வல்சி / இறுகிறுகத் தோட்கோப்புக் கொள்ளார் - இறுகிறுகிப் / பின்னறிவாம் என்றிருக்கும் பேதையார் கைகாட்டும் / பொன்னும் புளிவிளிங்கா யாம்.
 Pope: In the very earliest time (in early youth) they take not food for the journey which they must make (into another world), tying tightly the wallet on their shoulders ; but tying tightly (their treasure bags), they say, 'In after days we will learn wisdom;' the gold these idiots will indict with their hands (as legacies, when they are speechless, and in the grasp of death) will be as sour vilam fruit.
 Marked reading: Fools who do not tie on tightly, early in life, the provisions for the road they must take, but tighten their grip on their wealth and say 'we will see to it later', will find that the gold they point to with their hands turns into a sour vilam fruit.
-Marker's nuance: The commentators fill in a deathbed scene: the dying man, unable to speak, gestures for gold to give away, and his family takes the gesture to mean a sour vilam fruit. Mudaliar quotes a Civaka Cintamani verse telling this story. The quatrain gives only the gesture and the sour fruit.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:128 -> kural:791 type=TENSION
 Note: Kural 791 says nothing ruins like befriending without inquiry; Pazhamozhi 128 says there is no need to insist on worthy friends and one should take anyone's friendship, since a befriended dog brings in a hare.
@@ -330,7 +330,7 @@ Marker's fields: domain: all
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:289 -> thirikadugam:24 type=AGREES
 Note: Thirikadugam 24 makes the bowing of hardened enemies a mire; Pazhamozhi 289 says favours shown to enemies set against reconciliation do not take.
@@ -496,7 +496,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் / மெய்ப்பொருள் காண்ப தறிவு
 Pope: To discern the truth in every thing, by whomsoever spoken, is wisdom.
 Marked reading: Whatever is heard, from whoever's mouth, understanding is seeing the true substance of that very thing.
-Marker's nuance: The repeated யார்யார் removes the speaker from the test. Parimelazhagar gives the sharp consequence: high matters may come from low mouths, harmful ones from friends. He takes மெய்ப்பொருள் as the thing's true use, not its truth in the abstract, which Manakkudavar and Kalaignar prefer.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:126 -> naladiyar:76 type=AGREES
 Note: Naladiyar 76 says one should not abandon those one has mingled with, since parting is hard even for beasts; Pazhamozhi 126 uses nearly the same words and closes with the proverb that parting hurts even from a demon.
@@ -518,7 +518,7 @@ Marker's fields: domain: all
 Tamil: இன்னா செயினும் இனிய ஒழிகென்று / தன்னையே தான்நோவின் அல்லது - துன்னிக் / கலந்தாரைக் கைவிடுதல் கானக நாட / விலங்கிற்கும் விள்ளல் அரிது.
 Pope: but never forsake him. Lord of the woodlands! Separation is hard even to beasts; therefore if friends do things that are unpleasant, think them pleasant. bid yourself cease (from wrath), and blame yourself alone; but forsake not those that have been joined to you in the intimacy of friendship.
 Marked reading: Lord of the forest land: even if friends do hurtful things, wish them to pass as if pleasant and blame only yourself, but do not abandon those joined to you closely, for parting is hard even for beasts.
-Marker's nuance: Blaming oneself is left open: Mudaliar records two readings, one moral and one karmic.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:128 -> iniyavai_narpathu:34 type=TENSION
 Note: Iniyavai Narpathu 34 names as sweet leaving the friendship of worthless people even when they embrace one; Pazhamozhi 128 says one should take friendship whoever's it is.
@@ -797,7 +797,7 @@ Marker's fields: domain: all (the strong, of whatever rank)
 Tamil: அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே / செல்வத்தைத் தேய்க்கும் படை
 Pope: Will not the tears, shed by a people who cannot endure the oppression which they suffer (from their king), become a saw to waste away his wealth ?
 Marked reading: Are not the tears shed by those who can't bear their affliction the weapon that wears away wealth?
-Marker's nuance: தேய்க்கும் is slow wearing: tears work like an abrasive. Parimelazhagar sees a saw and a tree in it, and says the real agent is the sin of causing affliction, shifted onto the tears. So he supplies a moral mechanism the verse leaves unstated. Kalaignar has the tears destroy the regime, though the verse says wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:344 -> kural:104 type=DEVELOPS
 Note: Kural 104 says those who know the fruit take a millet's good as a palm; Pazhamozhi 344 asks the knowing to plan always for the good of one who gives them a measure of grain.
@@ -842,7 +842,7 @@ Marker's fields: domain: householder
 Tamil: உடுக்கை உலறி உடம்பழிந்தக் கண்ணும் / குடிப்பிறப் பாளர்தம் கொள்கையில் குன்றார் / இடுக்கண் தலைவந்தக் கண்ணும் அரிமா / கொடிப்புல் கறிக்குமோ மற்று.
 Pope: Though their clothes may be old and their body worn with want, men of noble birth diminish nothing of their due observances. Will the lion nibble the creeping grass although sorest need should assail him?
 Marked reading: Even when their clothes are in rags and their bodies wasted, the well-born do not fall from their principles; would a lion, however hard pressed, chew creeping grass?
-Marker's nuance: The lion is chosen because grass is not merely beneath it but against its nature, so the verse makes principle a matter of what one is. Mudaliar records a variant reading, வரிமா, which would make the animal a tiger.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:95 -> kural:57 type=TENSION
 Note: Kural 57 asks what use the guarding of women by confinement is, since the best guard is their own steadfastness; Acharakkovai 95 lists the wife among four things a man guards like gold.

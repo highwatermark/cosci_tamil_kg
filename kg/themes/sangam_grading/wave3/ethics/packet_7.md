@@ -157,7 +157,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: எறியென் றெதிர்நிற்பாள் கூற்றம் சிறுகாலை / அட்டில் புகாதாள் அரும்பிணி - அட்டதனை / உண்டி யுதவாதாள் இல்வாழ்பேய் இம்மூவர் / கொண்டானைக் கொல்லும் படை.
 Pope: Death is the wife that stands and dares her spouse to strike! Disease is she who enters not the kitchen betimes! Demon domestic is she who cooks and gives no alms! These three are swords to slay their lords !
 Marked reading: The wife who stands up to her husband saying 'strike me' is Death; the one who doesn't go into the kitchen at dawn is an incurable disease; the one who doesn't serve the food she has cooked is a demon in the house; these three are weapons that kill the man who took them.
-Marker's nuance: Pope's 'gives no alms' makes the third fault a failure of charity. Both commentators make it a failure to serve the husband, and Mudaliar adds that she eats the food herself.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK iniyavai_narpathu:1 -> iniyavai_narpathu:37 type=QUALIFIES
 Note: Verse 1 names the speech of women with pearl-like smiles as sweet; verse 37 names knowing such women as poison as sweet.
@@ -566,7 +566,7 @@ Marker's fields: domain: all (a wife, an ascetic and a king, one each); count wo
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK innaa_narpathu:5 -> kural:548 type=AGREES
 Note: Kural 548 says a ruler who does not examine and do justice perishes of himself; Innaa 5 counts a kingship that rules without முறை as painful.

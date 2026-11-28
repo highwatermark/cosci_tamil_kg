@@ -1249,7 +1249,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: தென்புலத்தார் தெய்வம் விருந்தொக்கல் தானென்றாங்கு / ஐம்புலத்தாறு ஓம்பல் தலை
 Pope: The chief (duty of the householder) is to preserve the five-fold rule (of conduct) towards the manes, the Gods, his guests, his relations and himself.
 Marked reading: To tend properly the five, namely ancestors, gods, guests, kin and oneself, is the chief duty.
-Marker's nuance: The self is last on a list of duties. Parimelazhagar's reason is that one must exist in order to do any virtue, so self-care is a moral requirement. Kalaignar replaces ancestors and gods with memory of the dead and honour for those who live well.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:222 -> kural:1122 type=DEVELOPS
 Note: Kural 1122: the man says the bond between him and the girl is that of body and life; in Kuruntokai 222 the man says she takes the head of the raft when he does, the tail when he does, and would follow him into the current.
@@ -1307,7 +1307,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பொருட்பெண்டிர் பொய்ம்மை முயக்கம் இருட்டறையில் / ஏதில் பிணந்தழீஇ அற்று
 Pope: The false embraces of wealth-loving women are like (hired men) embracing a strange corpse in a dark room.
 Marked reading: The false embrace of women of wealth is like embracing a stranger's corpse in a dark room.
-Marker's nuance: A quick reader takes the client to be holding a corpse, as Pope's couplet does. Parimelazhagar and Kalaignar make the woman the embracer: she is the hired bearer, and the unwanted client is the corpse she handles for pay. On that reading the disgust is hers, which complicates the chapter's usual stance.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:48 -> akananuru:52 type=SAME_IMAGE
 Note: In both a cry of 'tiger' on the vengai slope brings men running: in 48 the girls' cry brings the young hunter who becomes the lover, in 52 a hill girl's cry for flowers brings the hill men with bows.

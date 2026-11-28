@@ -1557,7 +1557,7 @@ Marker's fields: domain: ascetic
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:29:108-112 -> purananuru:39 type=DEVELOPS
 Note: The Puram poem tells Killivalavan that giving, conquest and justice are not his own fame, since his line already holds the king who entered the scale for the dove and the ancestors who destroyed the hanging fort; the ammanai answers its riddle with the Chola who destroyed the hanging forts and names no living Chola.

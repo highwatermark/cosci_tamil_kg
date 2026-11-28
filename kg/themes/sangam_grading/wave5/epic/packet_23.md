@@ -347,7 +347,7 @@ Marker's event: Neelakesi, unable to frighten the sage, ends her rage and bows t
 Tamil: கூற்றம் குதித்தலும் கைகூடும் நோற்றலின் / ஆற்றல் தலைப்பட் டவர்க்குல்
 Pope: Those who have attained the power which religious discipline confers, will be able also to pass the limit of Yama, (the God of death).
 Marked reading: Even leaping past death becomes possible for those who have attained the power of austerity.
-Marker's nuance: Parimelazhagar notes the 'even' can signal how nearly impossible it is. Manakkudavar illustrates with Markandeya, which is his example and isn't in the verse. Kalaignar takes it as conquering death through steadfastness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:26:33-41 -> kural:305 type=QUALIFIES
 Note: The couplet says anger left unguarded kills the one who holds it; Kannaki says her anger at Madurai, though it followed a just grievance, is a sin that will reach her after her heavenly merit ends.
@@ -400,7 +400,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: ஒருமையுள் ஆமைபோல் ஐந்தடக்கல் ஆற்றின் / எழுமையும் ஏமாப் புடைத்து
 Pope: Should one throughout a single birth, like a tortoise keep in his five senses, the fruit of it will prove a safe-guard to him throughout the seven-fold births.
 Marked reading: If in one birth one can draw in the five like a tortoise, it is a protection for seven births.
-Marker's nuance: The tortoise withdraws out of self-protection, and the image suggests retreat from danger, not conquest. The numbers one and seven make for an argument about return on effort. Kalaignar translates the seven births as all time.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:3:82-103 -> kural:929 type=QUALIFIES
 Note: Kural 929 says reasoning with a drunk is like searching with fire under water; here the drunk reasons with a sober ascetic, arguing that toddy kills nothing.
@@ -1206,7 +1206,7 @@ Marker's event: The Pandya, beaten at the sight of Kannaki, dies on hearing her 
 Tamil: அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே / செல்வத்தைத் தேய்க்கும் படை
 Pope: Will not the tears, shed by a people who cannot endure the oppression which they suffer (from their king), become a saw to waste away his wealth ?
 Marked reading: Are not the tears shed by those who can't bear their affliction the weapon that wears away wealth?
-Marker's nuance: தேய்க்கும் is slow wearing: tears work like an abrasive. Parimelazhagar sees a saw and a tree in it, and says the real agent is the sin of causing affliction, shifted onto the tears. So he supplies a moral mechanism the verse leaves unstated. Kalaignar has the tears destroy the regime, though the verse says wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:239 -> kural:280 type=DEVELOPS
 Note: The Kural says neither shaving nor long hair is needed if one gives up what the world condemns; Neelakesi asks whether rules for shaving heads and eating are the path of dharma.
@@ -1533,7 +1533,7 @@ Marker's event: The Pandya, without inquiring, has Kovalan killed; Kannaki weeps
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalittokai:10 -> kural:557 type=SAME_IMAGE
 Note: Kural 557 likens the king's lack of grace to the world's lack of rain; Kalittokai 10 likens the drought-dried waste to a world under a crooked-sceptred king whose men rob and kill.
@@ -1605,7 +1605,7 @@ Unit note: Units 86-99 and 100-119 replaced by 62-90, 91-100 and 101-119: the as
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of claims and echoes (58 units)
 

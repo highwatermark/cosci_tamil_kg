@@ -50,7 +50,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:121 -> natrinai:20 type=DEVELOPS
 Note: Both answer a husband who denies the other woman with the same verb, கண்டிகும் (we saw): Natrinai 20's heroine describes a woman leaving his bed with crushed garland and loosened hair, Ainkurunuru 121's friend a girl leaping into the sea with her garland soaked.
@@ -683,7 +683,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கோட்டுப் பூச் சூடினும் காயும் ஒருத்தியைக் / காட்டிய சூடினீர் என்று
 Pope: Even if I were adorned with a garland of branch-flowers, she would say I did so to show it to another woman.
 Marked reading: The man tells her friend that even if he wears a wreath of bent flowers, she is angry and says he wore it to show some other woman.
-Marker's nuance: The word கோட்டுப்பூ is a puzzle. Parimelazhagar offers flowers woven in a curve or flowers from another landscape, Manakkudavar offers side-worn flowers, and Kalaignar flowers from a tree-branch. The offence doesn't depend on the answer, which is the point.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:66 -> purananuru:65 type=DEVELOPS
 Note: Both poems are on the death after Venni: 65 mourns the king who sat north ashamed of a back wound, and 66, addressed to the victor Karikal, says that king is better than him; both use the phrase புறப்புண் நாணி.
@@ -746,7 +746,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: irangal
 Tamil: கண்டது மன்னும் ஒருநாள் அலர்மன்னும் / திங்களைப் பாம்புகொண் டற்று
 Pope: It was but a single day that I looked on (my lover); but the rumour thereof has spread like the seizure of the moon by the serpent.
 Marked reading: The woman says she saw him on only one day, and the gossip has spread like the serpent seizing the moon.
-Marker's nuance: An eclipse is an event no one can miss, and a tiny private act is set against it. Parimelazhagar has her speaking to her friend with the man in earshot, so the complaint is really a demand for marriage. Kalaignar pauses to mark the serpent as an imaginary notion, which the commentators before him don't do.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:92 -> kural:1222 type=QUALIFIES
 Note: Kural 1222 asks the pale evening whether its partner is as hard-hearted as hers; Kuruntokai 92 at sunset watches birds hurry home with food for their young.

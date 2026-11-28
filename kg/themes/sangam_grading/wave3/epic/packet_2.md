@@ -51,7 +51,7 @@ Marker's event: None
 Tamil: பண்டம் அறியார் படுசாந்தும் கோதையும் / கண்டுபா ராட்டுவார் கண்டிலர்கொல் - மண்டிப் / பெடைச்சேவல் வன்கழுகு பேர்த்திட்டுக் குத்தும் / முடைச்சாகா டச்சிற் றுழி.
 Pope: They know not what the body is; with sandal paste and flowers they make it fine. Have they not seen, I pray, the vultures and their mates in flocks with busy beaks devour the body foul when the chariot-axle is snapt?
 Marked reading: Those who praise sandal paste and garlands without knowing what the body is: have they not seen vultures, male and female, crowd in and tear at the stinking cart once its axle breaks?
-Marker's nuance: Mudaliar reads the axle as the life and the cart as the body. The cart image recurs from 2, where wealth turned like a wheel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:4 -> naladiyar:370 type=SAME_IMAGE
 Note: Both use the fresh flood (புதுப்புனல், வெள்ளம் புதியது) for women's love; in the Naladiyar it is the courtesan's love that dries when the money stops, in the Valayapathi it is the new water the fish leave the old pond for.
@@ -73,7 +73,7 @@ Marker's event: None
 Tamil: புதுப்புனலும் பூங்குழையார் நட்பும் இரண்டும் / விதுப்புற நாடின்வே றல்ல - புதுப்புனலும் / மாரி அறவே அறுமே, அவரன்பும் / வாரி அறவே அறும்.
 Pope: ‘The mountain freshed, and the love of those adorned With pendant jewels rare examined calmly prove To differ nought: that fails when rains that feed it fail; And love of these fails too, when income fails !’ ------------
 Marked reading: Fresh floodwater and the friendship of women with fine earrings, examined calmly, are no different: the flood ends when the rain ends, and their love ends when the income ends.
-Marker's nuance: Mudaliar records a second reading of விதுப்பு அற, 'without desire', which would make the examiner a man no longer infatuated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:27 -> silappathikaram:20:74-91 type=QUALIFIES
 Note: The fragment states that a thief's fruit is to be seized and cut; the Pandya tells Kannaki that killing a thief is no cruel sceptre, then finds he heeded a goldsmith and was himself the thief.
@@ -349,7 +349,7 @@ Marker's event: None
 Tamil: மங்கலம் என்ப மனைமாட்சி மற்று அதன் / நன்கலம் நன்மக்கட் பேறு
 Pope: The excellence of a wife is the good of her husband; and good children are the jewels of that goodness.
 Marked reading: They call a home's excellence its blessing, and good children its fine ornament.
-Marker's nuance: Parimelazhagar says this verse prepares for the next chapter by naming the wife's ornament. Children are ornaments here and do not yet have the value they get in chapter 7. Kalaignar takes மனைமாட்சி as the family's culture and not specifically the wife's.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:48 -> tirumanthiram:2048 type=QUALIFIES
 Note: Both use the blind guiding the blind for a false teacher of release: the Valayapathi's அந்தகன் அந்தகற்கு ஆறு சொலல், Tirumular's குருடர்க்குக் கோல்காட்டிச் செல்லும் குருடர்.
@@ -557,7 +557,7 @@ Marker's event: None
 Tamil: மறுமைக்கு வித்து மயலின்றிச் செய்து / சிறுமைப் படாதேநீர் வாழ்மின் - அறிஞராய் / நின்றுழி நின்றே நிறம்வேறாம் காரணம் / இன்றிப் பலவு முள.
 Pope: See that ye sow seed that in other world may germinate; free your lives from earth's bewilder-ment and meanness ; stand in your lot as wise men; the changing hue of things shall without cause fade, and many things be new.
 Marked reading: Without confusion sow the seed for the next life, and live wisely without being brought low; for standing just where it stands the body changes its colour without any cause, and many ills arise.
-Marker's nuance: Mudaliar supplies the subject: it is the body whose youth and qualities change unbidden. Pope's version speaks more vaguely of 'the changing hue of things'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:26 -> valayapathi:5 type=DEVELOPS
 Note: Verse 5 says the knowing found no guard for women though food, wealth and learning can be guarded; verse 26 says no art manages them as kings and snakes are managed, so the wise let them go.
@@ -606,7 +606,7 @@ Marker's event: None
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kundalakesi:4 -> kural:280 type=QUALIFIES
 Note: Kural 280 says neither shaving nor long hair is needed if one gives up what the world condemns; Kundalakesi 4 dismisses a longer list, nakedness, ash, cold, fire, alms and matted hair, as words, and calls tapas a subdued life.
@@ -676,7 +676,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: வழக்கெனைத்து மில்லாத வாள்வாய்க் கிடந்தும் / இழுக்கினைத் தாம்பெறுவ ராயின் - இழுக்கெனைத்தும் / செய்குறாப் பாணி சிறிதே அச் சின்மொழியார் / கையுறாப் பாணி பெரிது.
 Pope: Though compassed round with a faultless guard of swords, ifonce they gain freedom, in little time they are stained with every fault; and long is the time those soft-voiced once spurn every law of right
 Marked reading: Even when women are kept under a faultless guard of swords, the time in which soft-spoken women commit no fault is short and the time in which they don't keep to good conduct is long; the verse's condition on this is disputed.
-Marker's nuance: This is one of the collection's harshest lines on women, and its scope depends on the condition in the second line. Mudaliar cites Kural 57 with it, though 57 praises women's own guard rather than doubting it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:63 -> kural:1047 type=QUALIFIES
 Note: Kural 1047: one whose poverty has no virtue is looked on as a stranger even by his mother; Valayapathi 63: without wealth, a man's women disregard him, his kin shrink, and his own children will not cling.
@@ -767,7 +767,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இரந்தும் உயிர்வாழ்தல் வேண்டின் பரந்து / கெடுக உலகியற்றி யான்
 Pope: If the Creator of the world has decreed even begging as a means of livelihood, may he too go abegging and perish.
 Marked reading: If even by begging one must live, let the one who made the world wander and perish.
-Marker's nuance: The Kural's sharpest line against any cosmic order. It doesn't assert that a creator exists, since the curse is conditional. Kalaignar makes that explicit: the one 'said to be' the creator.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:33 -> valayapathi:44 type=TENSION
 Note: Verse 33 says poverty is disgrace and wealth fear, so those who never approach wealth are best; verse 44 asks what shame there is in crossing the wasteland for wealth that feeds one's kin.

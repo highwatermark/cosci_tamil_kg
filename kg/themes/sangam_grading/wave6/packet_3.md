@@ -47,7 +47,7 @@ Marker's event: None
 Tamil: தவலருந் தொல்கேள்வித் தன்மை யுடையார் / இகலிலர் எஃகுடையார் தம்முள் குழீஇ / நகலின் இனிதாயின் காண்பாம் அகல்வானத்(து) / உம்ப ருறைவார் பதி.
 Pope: We shall see whether any greater bliss is found in the city inhabited by the dwellers in the ample heaven than is felt when men of natures formed by old imperishable lore, from rivalries exempt keen as tempered steel, meet together and laugh.
 Marked reading: If the city of those who live in the wide heaven is sweeter than when people of sound and ancient learning, free of rivalry and sharp of mind, gather and laugh together, then we'll go and see it.
-Marker's nuance: The conditional is a polite refusal: Mudaliar reads it as saying that such joy is found on earth and not in heaven, so there is no wish to go.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:533 -> civaka_cintamani:514 type=TENSION
 Note: In 514 the shipwrecked merchant is reproached for taking wealth as the one thing of worth; in 533 he enters a city where jewels lie in the street because no one wants them.
@@ -488,7 +488,7 @@ Marker's fields: domain: all; count word: இம்முன்றும்
 Tamil: பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை
 Pope: The chief of all (the virtues) which authors have summed up, is the partaking of food that has been shared with others, and the preservation of the mainfold life of other creatures.
 Marked reading: Sharing one's food and sustaining many lives is the chief of all that the authors have gathered.
-Marker's nuance: Inside a chapter on not killing, the crown goes to a positive act of feeding, so non-harm here isn't only refraining. Parimelazhagar assigns the summary to renunciants, Manakkudavar says it is good for all faiths, and Kalaignar reads an egalitarian creed into it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2823 -> naladiyar:38 type=DEVELOPS
 Note: The epic compares gifts to seed in good and poor soil; the quatrain compares even a small virtuous deed that reaches worthy hands to a banyan seed whose shade makes the sky seem small.
@@ -511,7 +511,7 @@ Marker's event: The teacher expounds the nature and fruit of giving.
 Tamil: உறக்கும் துணையதோர் ஆலம்வித் தீண்டி / இறப்ப நிழற்பயந் தாஅங்கு - அறப்பயனும் / தான்சிறி தாயினும் தக்கார்கைப் பட்டக்கால் / வான்சிறிதாப் போர்த்து விடும்.
 Pope: The banyan seed, though it be minute as one might see in dreams, grows to a mighty tree of amplest shade; so gifts from a virtuous hand, received by a worthy hand, though small, will hide the diminish'd heavens.
 Marked reading: As a banyan seed of the smallest size grows and casts a vast shade, so the fruit of virtue, though small, when it reaches the hands of the worthy, spreads so that the sky seems small.
-Marker's nuance: The growth depends on the recipient: தக்கார் கைப்பட்டக்கால் (if it falls into worthy hands). Pope reads உறக்கும் துணைய as 'minute as one might see in dreams'; Shanmuganar renders the size differently, but both make the seed tiny.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2386 -> civaka_cintamani:1062 type=DEVELOPS
 Note: In 1062 the astrologers fix the day and the party sets out for a bride; here the astrologer lays out the days for the elephant-lord and the wedding is carried out on the day named.
@@ -663,7 +663,7 @@ Marker's event: The tormentors cut off Amritamati's limbs and make her eat them.
 Tamil: அக்கேபோல் அங்கை யொழிய விரலழுகித் / துக்கத் தொழுநொய் எழுபவே - அக்கால் / அலவனைக் காதலித்துக் கான்முரித்துத் தின்ற / பழவினை வந்தடைந்தக் கால்.
 Pope: Like fire their palms shall glow, their fingers rotaway, who loved in other times on crabs to feed, and broke their joints, what time the guilt of ‘olden deeds' comes home, and leprosy's fierce pangs assail.
 Marked reading: When the old deed of loving to eat crabs and breaking their legs comes home, people get the painful skin disease, white like conch beads, their fingers rotting away and only the palms left.
-Marker's nuance: Again the punishment copies the act: the crab's legs were broken, and the eater's fingers rot. Mudaliar and Shanmuganar read அக்கே போல் as like conch beads; Pope has palms that glow like fire.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1946 -> neelakesi:92 type=AGREES
 Note: 1946 gives the hell-beings' body size in a measure of bows and cubits; Neelakesi 92 gives the dark hells' beings as five hundred bows.
@@ -786,7 +786,7 @@ Marker's event: Yugi moves the king's kin and women from the battlefield to Push
 Tamil: பிரித்தலும் பேணிக் கொளலும் பிரிந்தார்ப் / பொருத்தலும் வல்ல தமைச்சு
 Pope: The minister is one who can effect discord (among foes), maintain the good-will of his friends and restore to friendship those who have seceded (from him).
 Marked reading: A minister is one able to divide others, keep his own side close, and bring back those who have broken away.
-Marker's nuance: The verse states three skills of division and joining, with no moral comment. Kalaignar's '(for the nation's good)' and his 'those who reformed' are moral framing added by him. Parimelazhagar links two of them to Sanskrit terms.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2671 -> tirumanthiram:203 type=QUALIFIES
 Note: The king is set above the love-god among women; Tirumantiram 203 says even those who hold knowledge are infatuated with women who bewilder and cannot change a mind once bewildered.
@@ -1006,7 +1006,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: சாதலின் இன்னாத தில்லை இனிததூஉம் / ஈதல் இயையாக் கடை
 Pope: Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.
 Marked reading: Nothing is more bitter than dying, yet even that is sweet when giving is out of reach.
-Marker's nuance: The chapter's last ranking sets giving above life. Parimelazhagar's reason is that it frees one from a bodily burden no use to anyone. This is hyperbole about value, not advice to die, and Kalaignar softens it to a comparison of pains.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:161 -> kural:1088 type=DEVELOPS
 Note: The Kural's man laments that his might, feared by enemies in battle, broke before her bright forehead; 161 shows a king whose spear killed kings at the height of his fame just before he meets Vijayai.

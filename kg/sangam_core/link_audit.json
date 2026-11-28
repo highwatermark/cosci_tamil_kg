@@ -14,14 +14,14 @@
   },
   "sound_pct": 45.5,
   "sound_or_weak_pct": 95.1,
-  "teaches_failed": 295,
+  "teaches_failed": 298,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1197,
-   "exact": 925,
-   "exact_pct": 77.3,
-   "kappa_sound": 0.702,
-   "disagreements": 94
+   "grade_pairs": 1242,
+   "exact": 948,
+   "exact_pct": 76.3,
+   "kappa_sound": 0.678,
+   "disagreements": 95
   },
   "calibration": {
    "links": 264,
@@ -6246,7 +6246,7 @@
    "b": "kural:1093",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 5,
+   "graders": 7,
    "disagree": false,
    "better_type": "same_image",
    "teaches_holds": false,
@@ -6304,6 +6304,24 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -6311,7 +6329,9 @@
     "The shared gesture is real (இறைஞ்சினாள் / சிறிய இறைஞ்சினள் தலையே). But 230 does not say the gesture was unreadable; பெரிய எவ்வம் யாமிவண் உற only says he suffers, and the Kural's நோக்கினாள் நோக்கி (her look) is absent. 'The maxim is a reading made after the fact' is the marker's inference, not shown by either verse.",
     "The gesture is shared exactly (சிறிய இறைஞ்சினள் தலையே / நோக்கி இறைஞ்சினாள்). But 230 never says the man cannot read it. His பெரிய எவ்வம் may be love-pain after parting, and she checks her tears (பனிவரல் ஒடுக்கி). So 'unreadable' and 'a reading made after the fact' rest on the marker's interpretation, not on the Tamil.",
     "The gesture and verb are shared (இறைஞ்சினள் / இறைஞ்சினாள்), and 230 adds checked tears (பனிவரல் ஒடுக்கி). But the claim that the gesture is 'unreadable' to the man is the marker's reading: பெரிய எவ்வம் யாம் இவண் உற can simply be the pain of love her bowing causes, so 'the maxim is a reading made after the fact' needs a generous reading; 230 also lacks 1093's prior look (நோக்கினாள்).",
-    "Both bow the head (இறைஞ்சினள், இறைஞ்சினாள்), but in 230 the man stays in great pain (பெரிய எவ்வம்) and the poem does not say he read the gesture as unreadable. That the Kural's reading is made after the fact is the marker's."
+    "Both bow the head (இறைஞ்சினள், இறைஞ்சினாள்), but in 230 the man stays in great pain (பெரிய எவ்வம்) and the poem does not say he read the gesture as unreadable. That the Kural's reading is made after the fact is the marker's.",
+    "The Kural's speaker sees a look followed by a bow, ‘நோக்கினாள் நோக்கி இறைஞ்சினாள்’, and calls it water added to their bond. The shore poem gives checked tears, ‘பனிவரல் ஒடுக்கி’, a slight bow and the man's ‘பெரிய எவ்வம்’. His pain does not establish that he cannot interpret her, and nothing dates the Kural's interpretation to a later discovery.",
+    "The Kural explicitly gives both ‘நோக்கினாள்’ and ‘இறைஞ்சினாள்’ and interprets the gesture as water poured into the bond. The shore girl checks her tears and ‘சிறிய இறைஞ்சினள், தலையே’. The man's ‘பெரிய எவ்வம்’ establishes pain, but gives neither uncertainty as its cause nor a basis for dating the Kural speaker's recognition."
    ],
    "within_group": false
   },
@@ -9620,10 +9640,10 @@
    "b": "akananuru:135",
    "type": "same_image",
    "grade": "sound",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Kazhuvul's Kaamur is used two ways. In 365, 'மாவண் கழுவுள் காமூர் ... வேங்கைத் தண்கமழ் புதுமலர் நாறும் அஞ்சில் ஓதி' gives fragrance and blessing. In 135, 'ஈர்-எழு வேளிர் இயந்துஒருங்கு எறிந்த கழுவுள் காமூர் போலக் கலங்கின்று' gives the siege. The one puram place serves sweetness and turmoil, as teaches says.",
    "text_issue": "akananuru:365 lines 7-8 hard to construe | 365 lines 7-8 are hard to construe. | Ak 365 lines 7-8 hard to construe.",
    "chapter": 19,
@@ -9678,6 +9698,24 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -9685,7 +9723,9 @@
     "கழுவுள் காமூர் is named in both: in 365 for the வேங்கை given by a பூதம் that scents the girl's hair, and in 135 for the siege by ஈரெழு வேளிர, likened to her shaken heart. The contrast is real, but teaches generalises from two poems to the name entering akam 'with its whole history', and 365's girl is not said to be a wife.",
     "Kazhuvul's Kaamur is used two ways. In 365, 'மாவண் கழுவுள் காமூர் ... வேங்கைத் தண்கமழ் புதுமலர் நாறும் அஞ்சில் ஓதி' gives fragrance and blessing. In 135, 'ஈர்-எழு வேளிர் இயந்துஒருங்கு எறிந்த கழுவுள் காமூர் போலக் கலங்கின்று' gives the siege. The one puram place serves sweetness and turmoil, as teaches says.",
     "Kazhuvul's Kaamur is in both: 365 l.12-14 கழுவுள் காமூர் ... பூதம் தந்த பொரியரை வேங்கைத் தண்கமழ் புதுமலர் for the girl's hair, and 135 l.12-14 ஈர்-எழு வேளிர் இயந்துஒருங்கு எறிந்த கழுவுள் காமூர் போலக் கலங்கின்று for her shaken heart. One place serving fragrance and siege is accurately stated.",
-    "Kazhuvul's Kaamur is named in both: in 365 its spirit-given vengai (பூதம் தந்த ... வேங்கை) scents her hair, in 135 its siege by ஈர்-எழு வேளிர் images her shaken trust. The note says what each akam poet does with the puram name. Small slip: 365 also calls Kazhuvul வென்வேல், so it is not wholly calm."
+    "Kazhuvul's Kaamur is named in both: in 365 its spirit-given vengai (பூதம் தந்த ... வேங்கை) scents her hair, in 135 its siege by ஈர்-எழு வேளிர் images her shaken trust. The note says what each akam poet does with the puram name. Small slip: 365 also calls Kazhuvul வென்வேல், so it is not wholly calm.",
+    "The man addressing his heart remembers ‘கழுவுள் காமூர்’ through the spirit-given tree and ‘தண்கமழ் புதுமலர்’ that scent the woman's hair. The woman speaking to her friend explicitly likens her heart to that town when attacked, ‘ஈர்-எழு வேளிர் ... எறிந்த ... காமூர் போலக் கலங்கின்று’. These are two precise uses of one place, but the flowers establish neither a historical state of peace nor the availability of the town's whole history.",
+    "The man recalls hair fragrant with the ‘தண்கமழ் புதுமலர்’ of the spirit-given tree at Kamur, while the woman likens her shaken heart to ‘கழுவுள் காமூர்’ attacked by ‘ஈர்-எழு வேளிர்’. The place has a specific use in each comparison, but the fragrance establishes neither a historical period of peace nor the availability of the town's whole history."
    ],
    "within_group": true
   },
@@ -20104,7 +20144,7 @@
    "b": "kural:801",
    "type": "develops",
    "grade": "weak",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -20162,6 +20202,24 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -20169,7 +20227,9 @@
     "The shared word is real: 223 has கிழமைத் தொன்னட் புடையார, and the Kural has பழைமை and கிழமையைக் கீழ்ந்திடா. But 223 shows the hero-stone giving room, இடங் கொடுத்து அளிப்ப, to old friends who come. The Kural's point is about liberties taken without offence. 'The right to follow the king into death' comes from the colophon's patron story, not from the poem.",
     "கிழமைத் தொன்னட்புடையார் in 223 answers the Kural's கிழமையைக் கீழ்ந்திடா நட்பு. The stone that still gives room (நடுகல் ஆகியக் கண்ணும் இடங் கொடுத்து அளிப்ப) to friends who go to him carries that unbroken intimacy past death on a specific named patron.",
     "Both turn on the rare term கிழமை for old friendship: Puram 223 has கிழமைத் தொன்னட்புடையார, and the Kural defines பழைமை as நட்பு that does not curtail கிழமை. The stone 'giving room' (இடங் கொடுத்து அளிப்ப) to such friends who go to him is a concrete extreme of that liberty, so the pair teaches something specific.",
-    "The shared word is used in the same sense: Kural 801's கிழமையைக் கீழ்ந்திடா நட்பு and 223's கிழமைத் தொன்னட்புடையார் whose bond is as close as life to body. 223 has the king, even as a hero-stone, still give room (இடங் கொடுத்து அளிப்ப) to such friends who come to him, so the liberty of old intimacy is honoured past death; this is specific and not in either verse alone."
+    "The shared word is used in the same sense: Kural 801's கிழமையைக் கீழ்ந்திடா நட்பு and 223's கிழமைத் தொன்னட்புடையார் whose bond is as close as life to body. 223 has the king, even as a hero-stone, still give room (இடங் கொடுத்து அளிப்ப) to such friends who come to him, so the liberty of old intimacy is honoured past death; this is specific and not in either verse alone.",
+    "கிழமையைக் கீழ்ந்திடா நட்பு has a striking application in the king who, even as a நடுகல், gives space to கிழமைத் தொன்னட் புடையார். தம்உழைச் செலினே says what happens if the friends go to him. It leaves open how they come and cannot establish a friend’s right to follow him into death.",
+    "கிழமையைக் கீழ்ந்திடா நட்பு has a striking application in the king's continuing to give இடம் to கிழமைத் தொன்னட் புடையார் even as a நடுகல். The condition தம்உழைச் செலினே says that the friends go to him. It leaves their manner of going open, so an unasked right to die with him exceeds the verse."
    ],
    "within_group": false
   },
@@ -27498,12 +27558,12 @@
    "b": "kural:922",
    "type": "tension",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The idyll promises toddy to the point of staggering (நறும்பிழி தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர்) as part of the road's gift; the couplet bars drink (உண்ணற்க கள்ளை) and ties it to lost esteem. A real conflict of valuation across periods.",
-   "text_issue": null,
+   "text_issue": "Pattupattu 4.282. தளர்தலும் suggests slackening and can support an intoxicating effect, though it does not specifically describe a staggering gait. | Pattupattu 4.282, தளர்தலும் does not specify staggering unambiguously.",
    "chapter": 5,
    "book": "pattupattu",
    "target_book": "kural",
@@ -27529,11 +27589,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The idyll promises toddy to the point of staggering (நறும்பிழி தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர்) as part of the road's gift; the couplet bars drink (உண்ணற்க கள்ளை) and ties it to lost esteem. A real conflict of valuation across periods.",
-    "தளர்தலும் பெறுகுவிர் (282) promises drink to the point of staggering as part of the road's hospitality, while உண்ணற்க கள்ளை ... சான்றோரான் எண்ணப் படவேண்டா தார் forbids it outright. The claims about drink are incompatible on a plain reading; 'poorest folk' slightly overstates the net-fishers (வலைஞர் குடி)."
+    "தளர்தலும் பெறுகுவிர் (282) promises drink to the point of staggering as part of the road's hospitality, while உண்ணற்க கள்ளை ... சான்றோரான் எண்ணப் படவேண்டா தார் forbids it outright. The claims about drink are incompatible on a plain reading; 'poorest folk' slightly overstates the net-fishers (வலைஞர் குடி).",
+    "The guide’s நறும்பிழி and தண்மீன் சூட்டொடு தளர்தலும் பெறுகுவிர் present drinking with the fishers as a welcome prospect, whereas உண்ணற்க கள்ளை warns the drinker what esteem it costs. There is a practical clash over accepting the drink, but the guide says nothing about the guests’ standing with the worthy, the hosts’ relative poverty or a historical rejection of this poetry.",
+    "The guide offers நறும்பிழி with தண்மீன் சூடு as something the travellers may enjoy, giving the couplet's உண்ணற்க கள்ளை a concrete occasion on which to challenge that welcome. தளர்தலும் can suggest growing slack or taking one's ease, and the guide assigns the fishers no rank in poverty or hospitality. The poems support a difference in valuation without establishing the proposed historical rejection."
    ],
    "within_group": false
   },
@@ -28808,10 +28888,10 @@
    "b": "kural:913",
    "type": "qualifies",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The terms match: மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து and வளந்தப வாங்கி in the idyll against பொருட்பெண்டிர் பொய்ம்மை முயக்கம் in the Kural. The idyll sets this among the sights of the city, with unflattering images of the men (வறும்பூத் துறக்கும் ... வண்டினம், பழந்தேர் ... பறவை), while the Kural recoils from it. The pairing shows the moral verdict narrowing what praise poetry described, as the teaches says.",
    "text_issue": null,
    "chapter": 8,
@@ -28848,12 +28928,32 @@
      "grade": "weak",
      "better_type": "tension",
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The terms match: மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து and வளந்தப வாங்கி in the idyll against பொருட்பெண்டிர் பொய்ம்மை முயக்கம் in the Kural. The idyll sets this among the sights of the city, with unflattering images of the men (வறும்பூத் துறக்கும் ... வண்டினம், பழந்தேர் ... பறவை), while the Kural recoils from it. The pairing shows the moral verdict narrowing what praise poetry described, as the teaches says.",
     "The idyll itself names the deceit and the draining (மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து, வளந்தப வாங்கி) inside its picture of the night city, and Kural 913 condemns the same false embrace (பொய்ம்மை முயக்கம்) as clasping a stranger's corpse. The pair shows one practice admitted in praise and condemned in ethics, which is specific.",
-    "The idyll does name the deceit and the draining of wealth (மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து, வளந்தப வாங்கி) inside its praise of the city, and Kural 913 condemns the same பொய்ம்மை முயக்கம். So it is one practice with opposite verdicts, which is closer to tension than to qualification. The claim that the moralist's chapter 'answers' the court poet asserts a direction of influence that neither text shows."
+    "The idyll does name the deceit and the draining of wealth (மாயப் பொய்பல கூட்டிக் கவவுக்கரந்து, வளந்தப வாங்கி) inside its praise of the city, and Kural 913 condemns the same பொய்ம்மை முயக்கம். So it is one practice with opposite verdicts, which is closer to tension than to qualification. The claim that the moralist's chapter 'answers' the court poet asserts a direction of influence that neither text shows.",
+    "‘மாயப் பொய்பல’ and ‘வளந்தப வாங்கி’ already expose the deception and its cost to the young men, and the Kural's ‘பொய்ம்மை முயக்கம்’ gives the false embrace the horror of ‘ஏதில் பிணந்தழீஇ’. The city's perfumes and dancing are vividly rendered, but the passage never makes the depletion of men's wealth a sign of prosperity that the Kural then limits or answers.",
+    "மாயப் பொய்பல and வளந்தப வாங்கி expose deceit and loss within an attractive urban scene, supporting the Kural’s judgment பொய்ம்மை முயக்கம். Its ஏதில் பிணந்தழீஇ gives that judgment a repellent bodily image. Neither passage sets a condition on the other, and describing the display does not establish that the court poet counts the deceit as prosperity or that the Kural answers him."
    ],
    "within_group": false
   },

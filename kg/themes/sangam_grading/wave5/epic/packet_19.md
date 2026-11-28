@@ -915,7 +915,7 @@ Marker's event: Manimekalai asks Aravanar for the true doctrine, and he begins t
 Tamil: எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் / மெய்ப்பொருள் காண்ப தறிவு
 Pope: To discern the truth in every thing, by whomsoever spoken, is wisdom.
 Marked reading: Whatever is heard, from whoever's mouth, understanding is seeing the true substance of that very thing.
-Marker's nuance: The repeated யார்யார் removes the speaker from the test. Parimelazhagar gives the sharp consequence: high matters may come from low mouths, harmful ones from friends. He takes மெய்ப்பொருள் as the thing's true use, not its truth in the abstract, which Manakkudavar and Kalaignar prefer.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:3:1-11 -> manimekalai:2:17-33 type=DEVELOPS
 Note: The Silappathikaram tells Madhavi's seven years of training to be shown to the king; in the Manimekalai, Vasantamalai lists her arts item by item, opening with the same pair வேத்தியல் பொதுவியல், and reports the town saying her turn to tapas is shameful.
@@ -1249,7 +1249,7 @@ Unit note: Start moved from 132 to 127, where Visakai's speech begins, and end f
 Tamil: எழுபிறப்பும் தீயவை தீண்டா பழிபிறங்காப் / பண்புடை மக்கட் பெறின்
 Pope: The evils of the seven births shall not touch those who abtain children of a good disposition, free from vice.
 Marked reading: Evils will not touch one for seven births, if one has children of good character who bring no blame.
-Marker's nuance: The verse assumes a child's character can protect a parent across births. Kalaignar's reading turns seven births into seven generations, which reverses the direction from the parent's future to the descendants', but no aligned Parimelazhagar or Manakkudavar comment is available to set against it here.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:218 -> purananuru:246 type=TENSION
 Note: Perunkoppendu argues for her place on her husband's pyre against the elders who hold her back; Neelakesi 218 cites the wife who burns with her guardian husband as the futile death no one should call virtue.

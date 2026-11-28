@@ -471,7 +471,7 @@ Marker's event: Payapati asks the ministers if statecraft can defeat Death.
 Tamil: இழைத்தநாள் எல்லை இகவா பிழைத்தெரிணஇக் / கூற்றம் குதித்துய்ந்தார் ஈங்கில்லை - ஆற்றப் / பெரும்பொருள் வைத்தீர், வழங்குமின், நாளைத் / தழீஇம் தழீஇம் தண்ணம் படும்.
 Pope: Man's days pass not their assigned bound. None here on earth have ever escaped death's power, made off and got free. O hoarder of ample wealth, dispense it! On the morn the funeral drum will sound.
 Marked reading: The appointed span of days cannot be exceeded and no one here has leapt clear of Death and escaped; you who hold great wealth, give it away, for tomorrow the funeral drum may sound.
-Marker's nuance: Mudaliar glosses the 'appointed day' as the lifespan set by past deeds, and cites Kural 269 for the verb குதித்தல், the very verb the verse uses to deny that anyone escapes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1102 -> soolamani:1099 type=DEVELOPS
 Note: 1099 has the father give the bride with water; 1102 has the groom lead her round the fire holding her fingers.
@@ -738,7 +738,7 @@ Marker's event: A warrior lies slain in his own blood.
 Tamil: பண்டம் அறியார் படுசாந்தும் கோதையும் / கண்டுபா ராட்டுவார் கண்டிலர்கொல் - மண்டிப் / பெடைச்சேவல் வன்கழுகு பேர்த்திட்டுக் குத்தும் / முடைச்சாகா டச்சிற் றுழி.
 Pope: They know not what the body is; with sandal paste and flowers they make it fine. Have they not seen, I pray, the vultures and their mates in flocks with busy beaks devour the body foul when the chariot-axle is snapt?
 Marked reading: Those who praise sandal paste and garlands without knowing what the body is: have they not seen vultures, male and female, crowd in and tear at the stinking cart once its axle breaks?
-Marker's nuance: Mudaliar reads the axle as the life and the cart as the body. The cart image recurs from 2, where wealth turned like a wheel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2061 -> civaka_cintamani:908 type=TENSION
 Note: Suramanjari vowed that no one but Civakan would break her restraint; now Civakan says her beauty has carried off his.

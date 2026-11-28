@@ -156,7 +156,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பிரித்தலும் பேணிக் கொளலும் பிரிந்தார்ப் / பொருத்தலும் வல்ல தமைச்சு
 Pope: The minister is one who can effect discord (among foes), maintain the good-will of his friends and restore to friendship those who have seceded (from him).
 Marked reading: A minister is one able to divide others, keep his own side close, and bring back those who have broken away.
-Marker's nuance: The verse states three skills of division and joining, with no moral comment. Kalaignar's '(for the nation's good)' and his 'those who reformed' are moral framing added by him. Parimelazhagar links two of them to Sanskrit terms.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:209 -> naladiyar:350 type=SAME_IMAGE
 Note: Both use grass fed to a bullock that will not work: the Naladiyar's small bullocks never take the yoke however much cut grass they eat, and Pazhamozhi 209's grass is fed to a sluggish ox.
@@ -315,7 +315,7 @@ Marker's fields: domain: all
 Tamil: அடுத்தது காட்டும் பளிங்குபோல் நெஞ்சம் / கடுத்தது காட்டும் முகம்
 Pope: As the mirror reflects what is near so does the face show what is uppermost in the mind.
 Marked reading: As crystal shows what is near it, the face shows what is strongest in the heart.
-Marker's nuance: பளிங்கு is crystal, and it takes on a neighbouring colour. Pope and Kalaignar's 'mirror' changes the figure: a mirror shows what stands opposite, and crystal changes colour within itself. கடுத்தது is what is most intense, so the face shows peaks and not everything.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:341 -> sirupanchamoolam:63 type=AGREES
 Note: Sirupanchamoolam 63 says small gifts given without calling them of small use bear great fruit; Pazhamozhi 341 says nothing is of no use to something, since even a crab saved a man.
@@ -435,7 +435,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அருகல தாகிப் பலபழுத்தக் கண்ணும் / பொரிதாள் விளவினை வாவல் குறுகா / பெரிதணிய ராயினும் பீடிலார் செல்வம் / கருதும் கடப்பாட்ட தன்று.
 Pope: The bat approaches not the Heronia, with its dry stem, though it be night at hand and bear abundant fruit; so although mean people are very close at hand, their wealth is not a thing that can be counted upon.
 Marked reading: Bats do not go to the wood-apple tree with its cracked trunk, though it stands near and bears much fruit; so the wealth of men without worth, however close they live, is not something anyone thinks of counting on.
-Marker's nuance: Nearness is the point: what is close but unapproachable is as good as far. Mudaliar specifies who does not count on it: the poor.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:60 -> kural:891 type=DEVELOPS
 Note: Kural 891 ranks not slighting those able to act as the highest safeguard; Pazhamozhi 60 says calling the great small is neither wisdom, grace nor knowing, and brings harm.
@@ -482,7 +482,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: ஒருமையுள் ஆமைபோல் ஐந்தடக்கல் ஆற்றின் / எழுமையும் ஏமாப் புடைத்து
 Pope: Should one throughout a single birth, like a tortoise keep in his five senses, the fruit of it will prove a safe-guard to him throughout the seven-fold births.
 Marked reading: If in one birth one can draw in the five like a tortoise, it is a protection for seven births.
-Marker's nuance: The tortoise withdraws out of self-protection, and the image suggests retreat from danger, not conquest. The numbers one and seven make for an argument about return on effort. Kalaignar translates the seven births as all time.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:340 -> kural:283 type=DEVELOPS
 Note: Kural 283 says wealth got by stealth perishes even as it seems to grow; Pazhamozhi 340 applies the same doom to a deposit held back, saying base wealth does not stay.
@@ -526,7 +526,7 @@ Marker's fields: domain: king (one who serves the king)
 Tamil: பகைவர் பணிவிடம் நோக்கித் தகவுடையார் / தாமேயும் நாணித் தலைச்செல்லார் காணாய் / இளம்பிறை யாயக்கால் திங்களைச் சேராது / அணங்கருந் துப்பின் அரா.
 Pope: Worthy men, when they behold where foes are foiled, themselves too feel sore abashed, and do not hasten on to crush them. Behold, the strong invulnerable dragon draws not near the moon (to swallow it) when it is in its tender crescent days!
 Marked reading: When the worthy see their enemies humbled, they themselves feel shame and do not advance on them; see, the snake whose strength nothing can trouble does not seize the moon while it is a young crescent.
-Marker's nuance: The shame belongs to the victor, not the defeated. Shanmuganar names the snake as Rahu, the eclipse serpent.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:152 -> kural:611 type=DEVELOPS
 Note: Kural 611 forbids slackening because a task seems hard; Pazhamozhi 152 forbids it because a single effort seems too small to help.
@@ -571,7 +571,7 @@ Marker's fields: domain: all
 Tamil: ஏற்றகைம் மாற்றாமை என்னானும் தாம்வரையாது / ஆற்றாதார்க் கீவதாம் ஆண்கடன் - ஆற்றின் / மலிகடல் தண்சேர்ப்ப மாறீவார்க் கீதல் / பொலிகடன் என்னும் பெயர்த்து.
 Pope: Denying to no out-stretched hand, to give to needy men as he hath power, is duty of a man.—Lord of the swelling sea's cool shore !—A gift to those that can return the gift is usury !
 Marked reading: Never refusing an outstretched hand and holding nothing back, to give to those who can't repay is a man's duty; lord of the cool shore, giving to those who will give back earns only the name of a profitable loan.
-Marker's nuance: Mudaliar lists several ways to take தாம் வரையாது: excluding no gift, excluding no person, setting no rules, or keeping nothing back for oneself.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:129 -> kural:801 type=QUALIFIES
 Note: Kural 801 defines old friendship as friendship that does not cut down the liberties intimacy gives; Pazhamozhi 129 says a span of respect is better than a cubit of friendship when intimacy is presumed upon without care.
@@ -819,7 +819,7 @@ Marker's fields: domain: all
 Tamil: உறுபுலி ஊனிரை யின்றி ஒருநாள் / சிறுதேரை பற்றியும் தின்னும் - அறிவினால் / காற்றொழில் என்று கருதற்க கையினால் / மேற்றொழிலும் ஆங்கே மிகும்.
 Pope: The huge tiger, when lacking flesh for food one day, may even seize a little frog and eat it. Think not 'By (all my) knowledge I only gain menial tasks;" to the skillful hand nobler employments shall even there abound.
 Marked reading: A mighty tiger that finds no meat one day will catch and eat even a small frog; so do not think your knowledge fits you only for lowly work: through skill, higher work will come in that very place.
-Marker's nuance: Pope titles it 'Stoop to conquer'. Shanmuganar reads the advice as taking the humble job that is available, since better skilled work may follow.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:325 -> kural:768 type=QUALIFIES
 Note: Kural 768 says that even without striking power or endurance an army gains stature by its படைத்தகை; Pazhamozhi 325 uses the same word for men of good name who lack the drive to march on the enemy.
@@ -1100,7 +1100,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மனைப்பாசம் கைவிடாய் மக்கட்கென் றேங்கி / எனைத்தூழி வாழ்தியோ, நெஞ்சே - எனைத்தும் / சிறுவரையே யாயினும் செய்தநன் றல்லால் / உறுபயனோ இல்லை உயிர்க்கு.
 Pope: O mind! thou leavest not the bonds of home. How many cycles, pray, with thou live yearning still for children? Save the good he has done, however small its measure may be, there is no true result to any living soul.
 Marked reading: Heart, you won't let go of attachment to home, and you pine for the sake of children; for how many ages do you think you'll live? Apart from the good one has done, however small, there is no real gain for a living being.
-Marker's nuance: Both commentators read மனைப்பாசம் as attachment to one's wife. The verse doesn't call family evil; it says family is not the gain the soul carries.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of domain, items, norm and the Pazhamozhi story (34 verses)
 

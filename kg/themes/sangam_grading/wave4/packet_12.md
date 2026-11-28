@@ -242,7 +242,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:328 -> akananuru:332 type=SAME_IMAGE
 Note: Both are night-tryst poems the lover overhears, and both close on the same formula, a tusker and his mate asleep on the plantain slope (வாழையஞ் சிலம்பிற் றுஞ்சும் / வாழையம் சிலம்பில் துஞ்சும்): in 328 he strokes a mate who has just calved, in 332 he lies down with her after killing a tiger.
@@ -412,7 +412,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: மாக்கேழ் மடநல்லாய் என்றரற்றும் சான்றவர் / நோக்கார்கொல் நொய்யதோர் புக்கிலை-யாக்கைக்கோர் / ஈச்சிற கன்னதோர் தோல்அறினும் வேண்டுமே / காக்கை கடிவதோர் கோல்.
 Pope: ‘O gentle maiden, fair and good !' These paragons that thus rave, know they not 'the heavenly home invisible?’ Let a bit of skin be broken slight as an insect's wing, and you need the stick that drives a way the crows !
 Marked reading: The 'worthies' who cry 'O fair, lovely girl': do they not see the body's paltry dwelling? If skin the size of a fly's wing is torn from it, a stick is needed to drive away the crows.
-Marker's nuance: Both commentators take புக்கில் as the body, a temporary lodging of the life; Pope renders it 'the heavenly home invisible'. Mudaliar notes that சான்றவர் (worthies) is used ironically for the petty-minded. The crows show how little stands between the admired body and carrion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:51 -> innaa_narpathu:29 type=TENSION
 Note: Innaa Narpathu 29 counts begetting children without understanding (அறிவறியா மக்கட் பெறல்) among painful things; the line calls the getting of children, unqualified, the greatest gain.
@@ -705,7 +705,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK ainkurunuru:255 -> ainkurunuru:256 type=DEVELOPS
@@ -1098,7 +1098,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thinaimalai_nootraimpathu:152 -> akananuru:26 type=QUALIFIES
 Note: Akananuru 26: the wife recalls that lately her husband held back from embracing her for fear of spilling the milk meant for their son. Thinaimalai 152: the wife herself refuses his embrace, saying her milk would spoil his garland.
@@ -1302,7 +1302,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: கண்கயல் என்னும் கருத்தினால் காதலி / பின்சென்றது அம்ம சிறுசிரல் - பின்சென்றும் / ஊக்கி யெழுந்தும் எறிகல்லா ஒண்புருவம் / கோட்டிய வில்வாக் கறிந்து.
 Pope: ‘The little kingfisher seeing the eyes of my beloved (as she was disporting in the tank) and taking them for carp, followed her; but though it followed, and poised itself aloft, it darted not down, recognising her gleaming brow bent above them as a bow!
 Marked reading: Taking my beloved's eyes for carp, the little kingfisher followed her; but though it followed and rose eager to strike, it didn't dive, recognising her bright brow as a drawn bow.
-Marker's nuance: Mudaliar calls it மயக்கவணி, the figure of mistaken identity, and has the man say it in wonder to his friend. Pope adds that the man is showing his own timid reverence.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainthinai_aimpathu:10 -> natrinai:142 type=QUALIFIES
 Note: Natrinai 142: returning, the man tells his charioteer of the young woman of mullai-fitting chastity who rejoices when a guest comes even at night. Ainthinai Aimpathu 10: returning, he tells the charioteer to hurry to see her who stands with the bolt of her chastity drawn shut, hand to cheek.

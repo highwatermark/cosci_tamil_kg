@@ -395,7 +395,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:461 -> akananuru:364 type=TENSION
 Note: Akananuru 364's heroine says the rains have begun and her lover in the fierce king's great camp, set on victory, does not think of them (நம்மும் உள்ளார்); Ainkurunuru 461's friend says the men of the victorious king's camp will not rest content having left her.
@@ -1408,7 +1408,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: புதுப்புனலும் பூங்குழையார் நட்பும் இரண்டும் / விதுப்புற நாடின்வே றல்ல - புதுப்புனலும் / மாரி அறவே அறுமே, அவரன்பும் / வாரி அறவே அறும்.
 Pope: ‘The mountain freshed, and the love of those adorned With pendant jewels rare examined calmly prove To differ nought: that fails when rains that feed it fail; And love of these fails too, when income fails !’ ------------
 Marked reading: Fresh floodwater and the friendship of women with fine earrings, examined calmly, are no different: the flood ends when the rain ends, and their love ends when the income ends.
-Marker's nuance: Mudaliar records a second reading of விதுப்பு அற, 'without desire', which would make the examiner a man no longer infatuated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:27 -> kural:1189 type=TENSION
 Note: Kural 1189: the woman says let her body turn pale as it will, if the man who persuaded her is well. Kuruntokai 27: her beauty, of use neither to her nor to him, is left for pallor to eat, like milk spilt on the ground.

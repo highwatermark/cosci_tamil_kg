@@ -50,7 +50,7 @@ Marker's event: None
 Tamil: அவாஎன்ப எல்லா உயிர்க்கும் எஞ் ஞான்றும் / தவாஅப் பிறப்பீனும் வித்து
 Pope: (The wise) say that the seed, which produces unceasing births, at all times, to all creatures, is desire.
 Marked reading: They say craving is the seed that, for all beings at all times, produces unceasing birth.
-Marker's nuance: என்ப, 'they say', is read by Parimelazhagar as marking agreement among all schools. He supplies a mechanism: at death, craving carries the life to its next state. Kalaignar keeps the seed but removes birth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:747 -> soolamani:126 type=SAME_IMAGE
 Note: Verse 126 has women playing with youths on the Vidyadhara hill until their powder stains the rocks; verse 747 has bangled women at play and petals falling in the lion's mountain.
@@ -301,7 +301,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:549 -> naladiyar:195 type=TENSION
 Note: Verse 549 judges the match fit because both houses have high lineage and wealth; Naladiyar 195 says high and low caste are only words and that austerity, learning and effort, not famous wealth, make a lineage.
@@ -323,7 +323,7 @@ Marker's event: Marusi ends by saying the Vidyadhara king descends from Nami and
 Tamil: நல்ல குலமென்றும் தீய குலமென்றும் / சொல்லள வல்லால் பொருளில்லை - தொல்சிறப்பின் / ஒண்பொரு ளொன்றோ தவம்கல்வி யாள்வினை / என்றிவற்றான் ஆகும் குலம்.
 Pope: When men speak of 'good caste' and 'bad caste' it is a mere form of speech, and has no real meaning. Not even by possessions, made splendid by ancient glories, but by self-denial, learning, and energy is Caste determined.
 Marked reading: 'Good caste' and 'bad caste' are only words with nothing behind them; not long-famous wealth but austerity, learning and effort are what make a lineage.
-Marker's nuance: A strong claim from a Jain text that questions birth rank. Shanmuganar takes ஒண்பொருள் ஒன்றோ as asking whether fine wealth alone suffices; Pope reads it as 'not even by possessions'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:86 -> naladiyar:213 type=QUALIFIES
 Note: The freed elephant kills the keepers who try to enclose it, as the quatrain says an elephant may kill even its keeper.
@@ -714,7 +714,7 @@ Marker's event: The dog shows it has heard, and Civakan resolves to teach it the
 Tamil: அவ்வியம் இல்லார் அறத்தா றுரைக்குங்கால் / செவ்விய ரல்லார் செவிகொடுத்தும் கேட்கலார் / கவ்வித்தோல் தின்னும் குணுங்கர்நாய் பாற்சோற்றின் / செவ்விய கொளல்தேற்றா தாங்கு.
 Pope: When men of ungrudging soul declare the way of virtue, those who are not rightly disposed, although they give ear, hear not. Even so the currier's dog seizes on and devours leather, not appreciating the flavour of milk and rice.
 Marked reading: When those free of crookedness explain the way of virtue, those not rightly disposed do not hear it even when they lend an ear, just as the tanner's dog that chews leather cannot take the taste of milk-rice.
-Marker's nuance: Mudaliar reads அவ்வியம் as crookedness of mind, or as envy standing for every bad trait. The image draws on a caste occupation: Mudaliar glosses குணுங்கர் as புலையர்.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1336 -> soolamani:1350 type=DEVELOPS
 Note: The vow of 1336 to take the earth or the world of the gods is met when the arrow fells Suvarnaketu in 1350.

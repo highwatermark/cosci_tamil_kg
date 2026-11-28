@@ -128,7 +128,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நல்லார் நயவர் இருப்ப நயமிலாக் / கல்லார்க்கொன் றாகிய காரணம் - தொல்லை / வினைப்பய னல்லது வேனெடுங் கண்ணாய் / நினைப்ப வருவதொன் றில்.
 Pope: While pleasant folk and just abide (in poverty), you ponder why men unjust and ignorant have any joy. It is fruit of 'ancient deeds', thou whose long eyes are darts :—to thoughtful mind no other cause occurs.
 Marked reading: Long-eyed one, when the good and just remain poor, the only cause you will find on reflection for the unjust and unlearned having wealth is the fruit of old deeds.
-Marker's nuance: The verse answers the scandal of undeserved wealth with former deeds, and so denies that present wealth says anything about present worth. Mudaliar specifies good deeds of a former birth. Shanmuganar's commentary is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK naga_kumara_kaviyam:95 -> naga_kumara_kaviyam:93 type=DEVELOPS
 Note: The hunter's cry and his wife's imprisonment in 93 are met in 95 by her release.
@@ -637,7 +637,7 @@ Marker's fields: domain: all
 Tamil: அச்சமே கீழ்களது ஆசாரம் எச்சம் / அவாவுண்டேல் உண்டாம் சிறிது
 Pope: (The principle of) behaviour in the mean is chiefly fear; if not, hope of gain, to some extent.
 Marked reading: Fear is the conduct of the base, and beyond that there's some, if there's desire.
-Marker's nuance: A theory of external motivation: there's no inner source of good conduct in them, so it can only come from fear of punishment and hope of gain. Parimelazhagar names the king as what they fear, and Kalaignar reverses the order and makes it pretence.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:440 -> civaka_cintamani:479 type=DEVELOPS
 Note: Nandagon's drum promises the maiden to whoever brings back the herd; in 479 the herd chief, now naming himself Govindan, offers her with seven golden images to Civakan.
@@ -936,7 +936,7 @@ Marker's event: Kattiyankaran, seeing that Anangamalai's desire is for Civakan, 
 Tamil: கூறாமை நோக்கிக் குறிப்பறிவான் எஞ்ஞான்றும் / மாறாநீர் வையக் கணி
 Pope: The minister who by looking (at the king) understands his mind without being told (of it), will be a perpetual ornament to the world which is surrounded by a never-drying sea.
 Marked reading: One who sees and knows what is meant before it is said is an ornament to the earth, whose waters never fail.
-Marker's nuance: The verse doesn't say whose mind is being read. Parimelazhagar and Manakkudavar take it as the king's, Kalaignar as anyone's. After the previous chapter, a minister's skill seems likely, though it is not stated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2564 -> kural:3 type=SAME_IMAGE
 Note: Civakan lays his endowment at the feet of the one who walked on the red lotus; the Kural's opening couplets name the one who walked on the flower and promise long life to those who reach his feet.

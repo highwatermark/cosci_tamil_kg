@@ -163,7 +163,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அலகுசால் கற்பின் அறிவுநூல் கல்லா(து) / உலகநூ லோதுவ தெல்லாம் - கலகல / கூஉந் துணையல்லால் கொண்டு தடுமாற்றம் / போஒம் துணையறிவா ரில்.
 Pope: If men leaving works of wisdom, that contain well-weighed instruction, unstudied, devote themselves to the recitation of mere worldly literature, they will acquire a store of empty high-sounding words, but not that wisdom by means of which mental confusion (that treats unreal things as real) is removed. ------------
 Marked reading: Of all the many kinds of learning, studying worldly books while leaving the books of wisdom unread amounts only to clamour; there is no one who knows how to make confusion leave by that means.
-Marker's nuance: Mudaliar names the worldly books as logic and grammar, and takes தடுமாற்றம் as the stumbling through births; Pope takes it as the mind's confusion that treats unreal things as real. The verse does not say worldly learning is false, only that it cannot do this.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:200 -> naladiyar:280 type=TENSION
 Note: Naladiyar 280 counts guarding wealth among its bitter sufferings (காத்தலும் ஆங்கே கடுந்துன்பம்); Pazhamozhi 200 says the wealth one guards guards its owner in return, like the thicket and the tiger. The tension holds on the plain reading of both: the Jain quatrain treats guarding as a cost, the proverb as a mutual defence.
@@ -185,7 +185,7 @@ Marker's fields: domain: all
 Tamil: ஈட்டலும் துன்பமற் றீட்டிய வொண்பொருளைக் / காத்தலும் ஆங்கே கடுந்துன்பம் - காத்தல் / குறைபடில் துன்பம் கெடில்துன்பம் துன்பக்கு / உறைபதி மற்றைப் பொருள்.
 Pope: Gathering it together is trouble, and even so the guarding of resplendent wealth is severe trouble. If the guarded heap diminish, it is trouble. If it perish, it is trouble. Wealth is trouble's very dwelling-place! ---------------
 Marked reading: Gaining wealth is suffering, guarding it is bitter suffering, its dwindling is suffering and its loss is suffering: wealth is the very dwelling place of suffering.
-Marker's nuance: The verse speaks of wealth itself, not only the miser's, though the chapter setting is not giving. Every stage, from earning to loss, is suffering, so no stage is safe. Shanmuganar's commentary is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:180 -> thirikadugam:55 type=DEVELOPS
 Note: Thirikadugam 55 counts a friendship that does not keep a weighty secret as a spy; Pazhamozhi 180 says that even among pleasant friends no one keeps back what he heard.
@@ -305,7 +305,7 @@ Marker's fields: domain: all
 Tamil: உடைப்பெருஞ் செல்வரும் சான்றோரும் கெட்டுப் / புடைப்பெண்டிர் மக்களும் கீழும் பெருகிக் / கடைக்கால் தலைக்கண்ண தாகிக் குடைக்கால்போல் / கீழ்மேலாய் நிற்கும் உலகு.
 Pope: The wealthy men of great possessions and the perfect have perished, while wantons' sons and base men multiply. The lowest takes chief place, and, like the umbrella's handle, this world is upside down!
 Marked reading: The wealthy of long standing and the worthy decline, while concubines' sons and base men flourish; what belongs at the feet comes to the head, and like an umbrella's handle the world stands upside down.
-Marker's nuance: Shanmuganar explains the umbrella: its handle points down when the umbrella is open and up when it is folded, so the same world can flip between orders. The complaint mixes moral and social rank, putting the worthy beside old wealth and the base beside concubines' sons.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:286 -> kural:879 type=DEVELOPS
 Note: Kural 879 says to cut the thorn tree while young; Pazhamozhi 286 keeps the timing and adds a second step, stripping the young enemy of his friends.
@@ -364,7 +364,7 @@ Marker's fields: domain: all
 Tamil: ஒருமையுள் ஆமைபோல் ஐந்தடக்கல் ஆற்றின் / எழுமையும் ஏமாப் புடைத்து
 Pope: Should one throughout a single birth, like a tortoise keep in his five senses, the fruit of it will prove a safe-guard to him throughout the seven-fold births.
 Marked reading: If in one birth one can draw in the five like a tortoise, it is a protection for seven births.
-Marker's nuance: The tortoise withdraws out of self-protection, and the image suggests retreat from danger, not conquest. The numbers one and seven make for an argument about return on effort. Kalaignar translates the seven births as all time.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:8 -> pazhamozhi_nanooru:7 type=DEVELOPS
 Note: Pazhamozhi 7 says only the learned know the learned; 8 says the goodness of the good is known only by those better than they.
@@ -456,7 +456,7 @@ Marker's fields: domain: all
 Tamil: இனியார்தம் நெஞ்சத்து நோயுரைப்ப அந்நோய் / தணியாத உள்ளம் உடையார் - மணிவரன்றி / வீழும் அருவி விறன்மலை நன்னாட / வாழ்வின் வரைபாய்தல் நன்று.
 Pope: Lord of the good land of mighty hills whence streams descend sweeping along pearls! Better men should jump down a precipice than live with a mind not disposed to assuage the pain of the dear ones who tell them of their heart's pain.
 Marked reading: Lord of the good land of mighty hills, whose falls sweep down gems: those whose hearts don't ease the pain their dear ones tell them of would do better to leap from a cliff than to live.
-Marker's nuance: The verse doesn't require them to remove the pain, only to be moved by it; a heart unmoved disqualifies a life. Mudaliar takes இனியார் as friends.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:23 -> kural:946 type=QUALIFIES
 Note: Kural 946 grounds not eating to excess in health and joy; Acharakkovai 23 bars excess even when the food is choice, among rules of posture and place.
@@ -520,7 +520,7 @@ Marker's fields: domain: all
 Tamil: முட்டுற்ற போழ்தின் முடுகியென் னாருயிரை / நட்டா னொருவன்கை நீட்டேனேல் - நட்டான் / கடிமனை கட்டழித்தான் செல்வுழிச் செல்க / நெடுமொழி வையம் நக.
 Pope: If I hasten not to put forth my hand and offer my precious life to my friend when in distress, may I depart whither he goes who has violated the sanctity of his friend's wedded wife, while the far-famed world laughs!
 Marked reading: If, when my friend is in distress, I do not hurry to put my precious life in his hands, may I go where the man who violated his friend's guarded wife goes, while the world of lasting words laughs.
-Marker's nuance: The chapter on unfit friendship includes this vow of what a fit friend owes. Mudaliar names the destination as hell and gives three readings of நெடுமொழி வையம்.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:65 -> naladiyar:340 type=DEVELOPS
 Note: Naladiyar 340 says learning and birth win honour when others praise them but bring mockery when a man praises them himself; Pazhamozhi 65 condemns self-praise of a deed not yet accomplished.
@@ -543,7 +543,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கற்றனவும் கண்ணகன்ற சாயலும் இற்பிறப்பும் / பக்கத்தார் பாராட்டப் பாடெய்தும் தானுரைப்பின் / மைத்துனர் பல்கி மருந்தின் தணியாத / பித்தனென் றெள்ளப் படும்.
 Pope: The learning a man has acquired, his world - renowned excellence, and his nobility of birth, will gain for him respect when the bystanders celebrate them; but if he himself proclaim them, the young kinsmen crowding around will deride him as one afflicted with a mania not to be mitigated by any medicine. -----------
 Marked reading: Learning, wide gentleness and good birth win honour when others praise them; if a man praises them himself, his brothers-in-law multiply and mock him as a madman no medicine can cure.
-Marker's nuance: Mudaliar explains மைத்துனர் (brothers-in-law) as mockers: the joking relationship stands for ridicule.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:394 -> kural:221 type=QUALIFIES
 Note: 394: Kuttuvan gives a killer elephant, and when the frightened bard returns it gives a bigger one, ashamed the first seemed small; Kural 221: true giving is giving to those who have nothing.
@@ -877,7 +877,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சிறுகா பெருகா முறைபிறழ்ந்து வாரா / உறுகாலத் தூற்றாகா ஆமிடத்தே யாகும் / சிறுகாலைப் பட்ட பொறியும் அதனால் / இறுகாலத் தென்னை பரிவூ.
 Pope: The early fates diminish not, nor do they increase, they come not in order changedhelp in troublous times is none; what haps will happen, there and then; and so, when all things fail, why grieve? -----------
 Marked reading: What was set in the early mark does not shrink or grow, does not come out of order, gives no support in hard times, and arrives where it is due; so why grieve when the time of ruin comes?
-Marker's nuance: சிறுகாலைப் பட்ட பொறி is literally 'the mark set in the small time'; both commentators read it as what was fixed in the womb. The chapter ends not with fear but with an argument for calm, since a fixed sum cannot be changed by grieving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:55 -> naladiyar:72 type=QUALIFIES
 Note: Naladiyar 72 bids silence before the unfit words of those not one's equals because the world counts a retort as disgrace; Pazhamozhi 55 bids the same silence because silencing strangers is as futile as bolting a public hall.
@@ -899,7 +899,7 @@ Marker's fields: domain: all
 Tamil: நேரல்லார் நீரல்ல சொல்லியக்கால் மற்றது / தாரித் திருத்தல் தகுதிமற் - றோரும் / புகழ்மையாக் கொள்ளாது பொங்குநீர் ஞாலம் / சமழ்மையாக் கொண்டு விடும்.
 Pope: When persons not our equals say unfitting things, to bear and to be still is worthy conduct. The world girt by foaming waters regards not a contrary course as praise-worthy, but as discreditable.
 Marked reading: When those not one's equals say unfit things, it is fitting to bear them in silence; the world does not count the opposite as praise but as disgrace.
-Marker's nuance: Mudaliar takes the 'world' that judges to be the worthy, not people at large.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:48 -> kural:892 type=DEVELOPS
 Note: Kural 892 says disregard of the great brings ills through the great, with the conduct itself as agent; Pazhamozhi 48's image of the hand hurt by pinching rock makes the same point that the great need not act.

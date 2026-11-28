@@ -149,7 +149,7 @@ Marker's event: None
 Tamil: பிரித்தலும் பேணிக் கொளலும் பிரிந்தார்ப் / பொருத்தலும் வல்ல தமைச்சு
 Pope: The minister is one who can effect discord (among foes), maintain the good-will of his friends and restore to friendship those who have seceded (from him).
 Marked reading: A minister is one able to divide others, keep his own side close, and bring back those who have broken away.
-Marker's nuance: The verse states three skills of division and joining, with no moral comment. Kalaignar's '(for the nation's good)' and his 'those who reformed' are moral framing added by him. Parimelazhagar links two of them to Sanskrit terms.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:153 -> yasodhara_kaviyam:34 type=DEVELOPS
 Note: The king and his mother enter the animal state at death, and the youth at 34 tells of wandering among animals and being killed by kin.
@@ -425,7 +425,7 @@ Marker's event: None
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:689 -> civaka_cintamani:316 type=TENSION
 Note: Kattiyankaran sneers at the merchant's son: is he then king of this city? In 316 the deity tells the queen this child will crush the king who stands against him.
@@ -792,14 +792,14 @@ Marked reading: The man says the cloth over her firm breasts is like the face-cl
 Marker's nuance: A covering usually suggests safety, but this one announces danger. Parimelazhagar makes modesty the reason for the cloth, while the man, seeing strength through it, thinks of what it holds back. Manakkudavar has the man address her directly as மாதரே, while Parimelazhagar has him speak about her.
 
 ## LINK naladiyar:132 -> kural:398 type=QUALIFIES
-Note: On Mudaliar's reading, 132 says learning lasts as long as its owner lives; 398 says learning gained in one birth protects through seven.
-Teaches: Shanmuganar's reading, that it lasts through fame, is closer to the Kural's.
+Note: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
+Teaches: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### naladiyar:132: Naladiyar 132
 Tamil: இம்மை பயக்குமால் ஈயக் குறைவின்றால் / தம்மை விளக்குமால் தாமுளராக் கேடின்றால் / எம்மை யுலகத்தும் யாம்காணேம் கல்விபோல் / மம்மர் அறுக்கும் மருந்து.
 Pope: Since in this world it yields fruit; since given it grows not less ; since it makes men illustrious; since it perishes not as long as (its possessors) themselves exist; in any world we see not any medicine that, like learning, removes the delusions of sense.
 Marked reading: Learning yields fruit in this life, does not lessen when given, makes its owner shine, and does not perish while they live; in no world do we see a medicine like it for cutting away delusion.
-Marker's nuance: The disagreement is whether learning lasts as long as its owner or outlasts them through fame. Mudaliar notes that learning is called a medicine without delusion being called a disease, an incomplete metaphor.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:398: Kural 398
 Tamil: ஒருமைக்கண் தான் கற்ற கல்வி ஒருவற்கு / எழுமையும் ஏமாப் புடைத்து

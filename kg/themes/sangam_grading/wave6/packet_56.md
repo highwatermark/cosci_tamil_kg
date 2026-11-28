@@ -641,7 +641,7 @@ Marker's event: Seeing a cloud vanish, the king grows dispassionate, crowns his 
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1385 -> civaka_cintamani:1017 type=TENSION
 Note: Pleading with Gunamalai, Civakan asked whether a swan that delighted in the flowering Ganges would go near the white sand of a seep-well; here Padumai is a hen-swan left by a dry stony pool after her mate has quit the Ganges lotus bed.
@@ -894,7 +894,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: ஒருமையுள் ஆமைபோல் ஐந்தடக்கல் ஆற்றின் / எழுமையும் ஏமாப் புடைத்து
 Pope: Should one throughout a single birth, like a tortoise keep in his five senses, the fruit of it will prove a safe-guard to him throughout the seven-fold births.
 Marked reading: If in one birth one can draw in the five like a tortoise, it is a protection for seven births.
-Marker's nuance: The tortoise withdraws out of self-protection, and the image suggests retreat from danger, not conquest. The numbers one and seven make for an argument about return on effort. Kalaignar translates the seven births as all time.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2880 -> civaka_cintamani:2875 type=DEVELOPS
 Note: 2875 warns that those who cage birds will be parted from their kin; in 2880 the prince who heard the dharma sets the captured cygnet free in the pool.
@@ -1016,7 +1016,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1124 -> civaka_cintamani:325 type=DEVELOPS
 Note: In 325 the merchant leaves his own dead son at the burning ground and goes off with the royal child; 1124 recalls that Sunandai had borne many children who died before the ascetic came.

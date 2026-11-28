@@ -199,7 +199,7 @@ Marker's event: Civakan faces east and pulls out his hair.
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:539 -> civaka_cintamani:554 type=DEVELOPS
 Note: The astrologer's reading of her பான்மை is taken up by the king in 554, who refuses every suitor because none can stop a portion when its time comes.
@@ -475,7 +475,7 @@ Marker's event: The queen, who had overheard, steps forward in anger.
 Tamil: கோட்டுப் பூச் சூடினும் காயும் ஒருத்தியைக் / காட்டிய சூடினீர் என்று
 Pope: Even if I were adorned with a garland of branch-flowers, she would say I did so to show it to another woman.
 Marked reading: The man tells her friend that even if he wears a wreath of bent flowers, she is angry and says he wore it to show some other woman.
-Marker's nuance: The word கோட்டுப்பூ is a puzzle. Parimelazhagar offers flowers woven in a curve or flowers from another landscape, Manakkudavar offers side-worn flowers, and Kalaignar flowers from a tree-branch. The offence doesn't depend on the answer, which is the point.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1111 -> kural:1134 type=QUALIFIES
 Note: 1111 has the groom's ardour carry her shame off; Kural 1134 has the flood of love carry off the raft of shame and manliness.
@@ -553,7 +553,7 @@ Marker's event: None
 Tamil: நல்லா ரெனத்தாம் நனிவிரும்பிக் கொண்டாரை / அல்லா ரெனினும் அடக்கிக் கொளல்வேண்டும். / நெல்லுக் குமியுண்டு, நீர்க்கு நுரைஉண்டு / புல்லிதழ் பூவிற்கும் உண்டு.
 Pope: When those to whom with strong desire we clung as good, prove otherwise, keep the sad secret bid, - cling to them still! The growing grain has husks; the water has its foam: flowers too have scentless outer sheath of leaves.
 Marked reading: Those one eagerly took as good should be kept close, with their faults held within, even if they prove otherwise; rice has its husk, water its foam, and flowers their rough outer petals.
-Marker's nuance: அடக்கிக் கொளல் can mean holding the friend close or keeping the fault to oneself. Shanmuganar takes the second, and Pope's version has both.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1859 -> kural:334 type=DEVELOPS
 Note: 1859 shortens the term to a blink before Death; Kural 334 calls the day a blade that saws the life.
@@ -600,7 +600,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தாழாத் தளராத் தலைநடுங்காத் தண்டுன்றா / வீழா இறக்கும் இவள்மாட்டும் - காழ்இலா / மம்மர்கொள் மாந்தர்க் கணங்காகும் தன்கைக்கோல் / அம்மனைக்கோல் ஆகிய ஞான்று.
 Pope: To men that cherish weak desire for her that's doomed to droop and fail, supporting her palsied limbs with a staff, and then to fall and pass away, what anguish comes, when she grasps in her hands the staff her mother held!
 Marked reading: When a once-desired woman, bent, frail, head shaking and leaning on a staff, comes to hold the staff her mother held, she becomes a torment to men of unsteady mind who still desire her.
-Marker's nuance: அணங்கு is read by Mudaliar as an enchanting goddess and by Shanmuganar and Pope as pain; the line is hard, and the readings below differ on whose mother is meant.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 The marker flagged this verse's sense as uncertain.
 
 ## LINK yasodhara_kaviyam:197 -> siddhar:15 type=DEVELOPS
@@ -751,7 +751,7 @@ Marker's event: The usurper's women leave the palace on foot across the bare gro
 Tamil: அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே / செல்வத்தைத் தேய்க்கும் படை
 Pope: Will not the tears, shed by a people who cannot endure the oppression which they suffer (from their king), become a saw to waste away his wealth ?
 Marked reading: Are not the tears shed by those who can't bear their affliction the weapon that wears away wealth?
-Marker's nuance: தேய்க்கும் is slow wearing: tears work like an abrasive. Parimelazhagar sees a saw and a tree in it, and says the real agent is the sin of causing affliction, shifted onto the tears. So he supplies a moral mechanism the verse leaves unstated. Kalaignar has the tears destroy the regime, though the verse says wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1047 -> civaka_cintamani:1003 type=SAME_IMAGE
 Note: In 1003 Civakan paints Gunamalai on cloth as she stood trembling before the elephant; in 1047 the nurse says the cousin worships a likeness of her painted on cloth every day.
@@ -821,7 +821,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் / உடையான் அரசருள் ஏறு
 Pope: He who possesses these six things, an army, a people, wealth, ministers, friends and a fortress, is a lion among kings.
 Marked reading: One who has all six, an army, a people, resources, ministers, allies and a fort, stands among kings as the male leads its herd.
-Marker's nuance: ஏறு names the male of a species, not specifically a lion. Pope's and Kalaignar's lion is an interpretive choice. Parimelazhagar presses ஆறும்: lacking even one limb, royal policy doesn't function.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2871 -> kural:146 type=QUALIFIES
 Note: 2871 puts another's wife as a sword over the neck and heavy suffering; Kural 146 says enmity, sin, fear and blame never leave one who crosses another's threshold.
@@ -995,7 +995,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1381 -> kural:380 type=QUALIFIES
 Note: 1381 says the mountain Vidyadharas fled from men whom fate has marked; Kural 380 asks what is stronger than fate.

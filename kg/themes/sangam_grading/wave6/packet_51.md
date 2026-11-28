@@ -166,7 +166,7 @@ Marker's event: None
 Tamil: மற்றறிவாம் நல்வினை யாம்இளையம் என்னாது / கைத்துண்டாம் போழ்தே கரவா - தறம்செய்ம்மின் / முற்றி யிருந்த கனியொழியத் தீவளியால் / நற்காய் உதிர்தலும் உண்டு.
 Pope: Say not, 'in after time we'll learn virtue, we're young;' but while wealth is yours conceal it not; do virtuous deeds. When evil tempests rage, not the ripe fruit alone, but the unripe fruit's fair promise also falls.
 Marked reading: Do not say 'we are young, we will learn good deeds later'; while wealth is in hand, do virtue without hiding it, for a harsh wind can drop good unripe fruit while the ripe stays on the tree.
-Marker's nuance: Mudaliar notes the alternative reading of கனி ஒழிய as 'the ripe fruit remaining on the tree', which sharpens the point: death may take the young and leave the old.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK naga_kumara_kaviyam:46 -> naga_kumara_kaviyam:51 type=DEVELOPS
 Note: The sage names the temple doors opening at the son's foot and a pond among the signs; verse 51 shows the doors swing open at the child's foot-touch and the boy fall into the pond.
@@ -574,7 +574,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: படுமழை மொக்குளின் பல்காலும் தோன்றிக் / கெடுமிதோர் யாக்கையென் றெண்ணித் - தடுமாற்றம் / தீர்ப்பேம்யாம் என்றுணரும் திண்ணறி வாளரை / நேர்ப்பார்யார் நீணிலத்தின் மேல்.
 Pope: 'Like a bubble, that in pelting rain appears full oft, and disappears, is this our frame.' So sages have judged, steadfast in wisdom, and have decided to end this dubious strife. On this wide earth who equal these?
 Marked reading: Who on this wide earth equals those firm in understanding who see this body as a bubble in pelting rain that forms and bursts again and again, and resolve to end their wandering?
-Marker's nuance: 'Again and again' (பல்காலும்) suggests repeated births as well as the bubble's quickness, and Mudaliar takes தடுமாற்றம் as the confusion of births. Shanmuganar reads it as worldly confusion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:372 -> kural:482 type=DEVELOPS
 Note: The time-keepers tell the king the hours that have passed; Kural 482 says acting in season is the rope that binds fortune.
@@ -594,7 +594,7 @@ Marker's event: The time-keepers report the passing hours to the king and bless 
 Tamil: பருவத்தோடு ஒட்ட ஒழுகல் திருவினைத் / தீராமை ஆர்க்குங் கயிறு
 Pope: Acting at the right season, is a cord that will immoveably bind success (to a king).
 Marked reading: Acting in accord with the season is the rope that binds fortune so that it doesn't leave.
-Marker's nuance: A rope only makes sense for something that tends to run. Parimelazhagar draws this from தீராமை: fortune's nature is to leave. Kalaignar takes திருவினை differently, as the success of a good deed, but the older commentators read wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:754 -> akananuru:84 type=SAME_IMAGE
 Note: Akananuru 84 sets a rainbow on the mountain under rain clouds as the season of return; verse 754 uses Indra's broken bow among dark clouds only as a likeness for blossom.

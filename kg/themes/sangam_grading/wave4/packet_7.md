@@ -998,7 +998,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நெடுங்கடலும் தன்நீர்மை குன்றும் தடிந்தெழிலி / தான்நல்கா தாகி விடின்
 Pope: Even the wealth of the wide sea will be diminished, if the cloud that has drawn (its waters) up gives them not back again (in rain).
 Marked reading: Even the vast sea would lose its nature if the cloud held back after taking from it.
-Marker's nuance: The source of rain needs rain, so the dependence runs in a circle. Parimelazhagar makes this the point, and Kalaignar turns the same cycle into a social lesson.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:173 -> kural:1133 type=DEVELOPS
 Note: In Kural 1133 the man says he once had shame and manliness and now has the palmyra horse; in Kuruntokai 173 he mounts it with shame killed (நாணட்டு) and says the town will name her fault.

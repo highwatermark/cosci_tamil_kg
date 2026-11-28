@@ -28,7 +28,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அன்பொரீஇத் தற்செற்று அறநோக்காது ஈட்டிய / ஒண்பொருள் கொள்வார் பிறர்
 Pope: Strangers will inherit the riches that have been acquired without regard for friendship, comfort and charity.
 Marked reading: Others will take the bright wealth amassed by giving up love, by self-denial and by ignoring virtue.
-Marker's nuance: The list gives three prices paid, and the last word takes away the prize. Parimelazhagar says பிறர் excludes even his own line. Kalaignar makes ignoring virtue into unethical earning, which is a different charge from not giving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:378 -> kural:228 type=DEVELOPS
 Note: Kural 228 asks whether the hard-eyed who hoard and lose do not know the joy of giving; Pazhamozhi 378 asks whether those who hide wealth fearing it will dwindle have not seen the well refill.
@@ -243,7 +243,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சிறுகா பெருகா முறைபிறழ்ந்து வாரா / உறுகாலத் தூற்றாகா ஆமிடத்தே யாகும் / சிறுகாலைப் பட்ட பொறியும் அதனால் / இறுகாலத் தென்னை பரிவூ.
 Pope: The early fates diminish not, nor do they increase, they come not in order changedhelp in troublous times is none; what haps will happen, there and then; and so, when all things fail, why grieve? -----------
 Marked reading: What was set in the early mark does not shrink or grow, does not come out of order, gives no support in hard times, and arrives where it is due; so why grieve when the time of ruin comes?
-Marker's nuance: சிறுகாலைப் பட்ட பொறி is literally 'the mark set in the small time'; both commentators read it as what was fixed in the womb. The chapter ends not with fear but with an argument for calm, since a fixed sum cannot be changed by grieving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:208 -> naladiyar:280 type=TENSION
 Note: Both speak of guarding ஈட்டிய ஒண்பொருள், earned bright wealth: the Naladiyar calls that guarding bitter suffering and wealth the dwelling of suffering, while Pazhamozhi 208 counts guarding it oneself a duty and handing it carelessly to others a folly.
@@ -265,7 +265,7 @@ Marker's fields: domain: householder
 Tamil: ஈட்டலும் துன்பமற் றீட்டிய வொண்பொருளைக் / காத்தலும் ஆங்கே கடுந்துன்பம் - காத்தல் / குறைபடில் துன்பம் கெடில்துன்பம் துன்பக்கு / உறைபதி மற்றைப் பொருள்.
 Pope: Gathering it together is trouble, and even so the guarding of resplendent wealth is severe trouble. If the guarded heap diminish, it is trouble. If it perish, it is trouble. Wealth is trouble's very dwelling-place! ---------------
 Marked reading: Gaining wealth is suffering, guarding it is bitter suffering, its dwindling is suffering and its loss is suffering: wealth is the very dwelling place of suffering.
-Marker's nuance: The verse speaks of wealth itself, not only the miser's, though the chapter setting is not giving. Every stage, from earning to loss, is suffering, so no stage is safe. Shanmuganar's commentary is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:282 -> naladiyar:164 type=DEVELOPS
 Note: Naladiyar 164 says those who have angered the great do not escape even in a strong fortress, as the snake in its crevice dreads the thunder; Pazhamozhi 282 asks why those who cannot protect themselves are angry with kings at all.
@@ -288,7 +288,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: விரிநிற நாகம் விடருள தேனும் / உருமின் கடுஞ்சினம் சேணின்றும் உட்கும் / அருமை யுடைய அரண்சேர்ந்தும் உய்யார் / பெருமை யுடையார் செறின்.
 Pope: The serpent rich of hue, though it dwell in the mountain-cleft, from far is frighted by the thunderbolt's fierce wrath; so men escape not though hid in strongholds hard to reach, when those great in virtue are wroth.
 Marked reading: A brightly hooded snake living in a crevice still dreads the thunder's fury from afar; so those who have angered the great do not escape even inside a fortress hard to reach.
-Marker's nuance: Pope reads them as those great in virtue, closer to Shanmuganar. On Mudaliar's reading the fortress is a defence against royal power; on the others, against a moral force no wall can stop.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:336 -> nanmanikkadigai:90 type=AGREES
 Note: Nanmanikkadigai 90 says a woman without a bond goes as she pleases though guarded; Pazhamozhi 336 says the same of confinement and closes it with the dog's tail.
@@ -339,7 +339,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கற்றதூஉ மின்றிக் கணக்காயர் பாடத்தால் / பெற்றதாம் பேதையோர் சூத்திரம் - மற்றதனை / நல்லா ரிடைப்புக்கு நாணாது சொல்லித்தன் / புல்லறிவு காட்டி விடும்.
 Pope: Without any learning of his own, the fool has obtained one formula from overhearing the lessons of a tutor (who was teaching others ), yet unabashed he enters the circle of the good, speaks it out, and makes exhibition of his mean understanding.
 Marked reading: With no learning of his own, a fool picks up a single sutra by overhearing a teacher's lesson, then walks unabashed into a gathering of the good, recites it, and shows how petty his understanding is.
-Marker's nuance: Mudaliar specifies that the fool has only the bare text (மூல பாடம்) of the sutra, overheard from lessons given to other students.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:84 -> pazhamozhi_nanooru:85 type=DEVELOPS
 Note: Both proverbs rest on a public commitment: the man who strapped on the drum beats it, the man who made friends before the village feeds them; 84 applies this to those who came for shelter, 85 to friends who prove faulty.
@@ -477,7 +477,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: ஒருநன்றி செய்தவர்க் கொன்றி யெழுந்த / பிழைநூறும் சான்றோர் பொறுப்பர் - கயவர்க்கு / எழுநூறு நன்றிசெய் தொன்றுதீ தாயின் / எழுநூறும் தீதாய் விடும்.
 Pope: The good attach themselves to those that have done them one act of kindness, and forgive a hundred wrongs that arise. The base receive seven hundred benefits, but one wrong will turn them all to evil.
 Marked reading: The worthy bear a hundred faults, coming one after another, from someone who once did them a kindness; for the base, if one thing goes wrong after seven hundred kindnesses, all seven hundred turn into harm.
-Marker's nuance: Mudaliar takes the hundred and the seven hundred as standing for 'many' and 'very many'. The asymmetry is the point: for one kind of person a single kindness outweighs a hundred wrongs, and for the other a single wrong cancels seven hundred kindnesses.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:89 -> kural:379 type=QUALIFIES
 Note: Kural 379 asks why those who welcome good fortune grieve at bad, on the ground of fate; Acharakkovai 89 says those of true vision do not grieve over what has passed or what is beyond their control.
@@ -664,7 +664,7 @@ Marker's fields: domain: all
 Tamil: இசையா ஒருபொருள் இல்லென்றல் யார்க்கும் / வசையன்று வையத் தியற்கை - நசையழுங்க / நின்றோடிப் பொய்த்தல் நிரைதொடீஇ. செய்ந்நன்றி / கொன்றாரின் குற்ற முடைத்து.
 Pope: O maid with many armlets graced! To answer 'no' disgraces no man, when the boon asked exceeds his means. It is the world's course. But to delay and cheat the soul faint with desire is a sin like his who 'slays' a benefit conferred.
 Marked reading: Saying 'I have none' about something one cannot give is no disgrace and is the way of the world; but keeping someone waiting till their hope dies and then failing them is a worse fault than killing a kindness received.
-Marker's nuance: The verse doesn't fault refusal; it faults the false promise that turns refusal into torment. Both commentators read கொன்றாரின் as a comparison, worse than ingratitude, where Pope says only 'like'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:272 -> naladiyar:167 type=DEVELOPS
 Note: Naladiyar 167 says those who keep close to kings enjoy their wealth without needing to be worthy; Pazhamozhi 272 says whomever the king esteems the people esteem as well.
@@ -808,7 +808,7 @@ Marker's fields: domain: all
 Tamil: எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் / மெய்ப்பொருள் காண்ப தறிவு
 Pope: To discern the truth in every thing, by whomsoever spoken, is wisdom.
 Marked reading: Whatever is heard, from whoever's mouth, understanding is seeing the true substance of that very thing.
-Marker's nuance: The repeated யார்யார் removes the speaker from the test. Parimelazhagar gives the sharp consequence: high matters may come from low mouths, harmful ones from friends. He takes மெய்ப்பொருள் as the thing's true use, not its truth in the abstract, which Manakkudavar and Kalaignar prefer.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:315 -> naladiyar:346 type=DEVELOPS
 Note: Naladiyar 346 says the excellent never speak a boastful word even with an emperor's wealth; Pazhamozhi 315 asks the warrior who has killed the strutting foe not to tell his own valour.
@@ -831,7 +831,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சக்கரச் செல்வம் பெறினும் விழுமியோர் / எக்காலும் சொல்லார் மிகுதிச்சொல் - எக்காலும் / முந்திரிமேற் காணி மிகுவதேல் கீழ்தன்னை / இந்திரனா எண்ணி விடும்.
 Pope: Though they obtain imperial wealth, the excellent never utter a vaunting word ; but if at any time the base see some small fraction added to his scanty store, he will deem himself great as Indra.
 Marked reading: Even with an emperor's wealth the excellent never speak a boastful word, but if a base man gains a காணி on top of a முந்திரி, he thinks himself Indra.
-Marker's nuance: The two words are tiny fractions. Shanmuganar gives முந்திரி as 1/320 and காணி as 1/80; Mudaliar gives காணி as 1/64 and முந்திரி as a quarter of that, and allows the words to be read in the other order.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:175 -> kural:520 type=DEVELOPS
 Note: Kural 520 tells the ruler to look daily into those who do his work; Pazhamozhi 175 says raising untrustworthy men and leaving them far off is setting a tortoise loose in a pond and asking it to return.
@@ -1029,7 +1029,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அகத்தாரே வாழ்வார்என் றண்ணாந்து நோக்கிப் / புகத்தாம் பெறாஅர் பறங்கடை பற்றி / மிகத்தாம் வருந்தி இருப்பரே மேலைத் / தவத்தால் தவம்செய்யா தார்.
 Pope: ‘Yet those within are blest,' so saying, they look up, but obtain no entrance: their place is at the outer gate. There will they suffer much, who thro' lack of former penitence do no penance now. [In a former state penance won for them a human shape. As men they have now failed.]
 Marked reading: Those who, on the strength of earlier austerity, do no austerity now will look up at a house and say 'those inside are the ones who live', unable to enter, clinging to the outer door and grieving.
-Marker's nuance: The quatrain implies merit is a stock that is used up: present comfort is paid for by past austerity, and without renewal the next state is the beggar's at the gate. Pope's main text reads the cause as a lack of former penance, but his bracketed note agrees with Shanmuganar that past penance won their present state.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:143 -> kural:271 type=DEVELOPS
 Note: Kural 271 says the five elements within laugh at the deceiver's hidden conduct; Pazhamozhi 143 says the wrongdoer who thinks his deed screened by a mountain is pierced by others' eyes, sharper than arrows.

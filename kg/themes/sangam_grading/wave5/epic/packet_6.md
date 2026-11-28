@@ -850,7 +850,7 @@ Unit note: End moved from 118 to 122: the six kinds of beings (115-118) are the 
 Tamil: பொருளல்ல வற்றைப் பொருளென்று உணரும் / மருளானாம் மாணாப் பிறப்பு
 Pope: Inglorious births are produced by the confusion (of mind) which considers those things to be real which are not real.
 Marked reading: A joyless birth comes from the confusion that perceives what isn't real as real.
-Marker's nuance: The verse doesn't say which things are unreal. Parimelazhagar fills this in as denying rebirth, the fruit of deeds, and God, adding the stump mistaken for a man and shell for silver. Kalaignar has no birth in view, only a life that goes poorly.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:4:58-71 -> akananuru:71 type=DEVELOPS
 Note: Both have women parted from their lovers at evening (காதலر்ப் பிரிந்த, nearly the same half-line), and both liken their breath to air blown in a smith's furnace.
@@ -1188,7 +1188,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நோய்நாடி நோய்முதல் நாடி அதுதணிக்கும் / வாய்நாடி வாய்ப்பச் செயல்
 Pope: Let the physician enquire into the (nature of the) disease, its cause and its method of cure and treat it faithfully according to (medical rule).
 Marked reading: Investigate the disease, then its root, then the means that subdue it, and act so as to get it right.
-Marker's nuance: நாடி recurs three times and sets the order: identify, trace, select, then act. Kalaignar adds that this applies to the diseases of society, which is his extension. Parimelazhagar lists surgery and cautery among the means.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:28:123-138 -> silappathikaram:26:245-254 type=TENSION
 Note: After the northern battle the Chera is hailed as one who made a field of dharma (அறக்களஞ் செய்தோன்) having finished the field of war; Maadalan tells him he has made only the war-field sacrifice and never the dharma-field one.
@@ -1260,7 +1260,7 @@ Marker's nuance: Parimelazhagar points to the word choice: மற்றைய ad
 Tamil: படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் / உடையான் அரசருள் ஏறு
 Pope: He who possesses these six things, an army, a people, wealth, ministers, friends and a fortress, is a lion among kings.
 Marked reading: One who has all six, an army, a people, resources, ministers, allies and a fort, stands among kings as the male leads its herd.
-Marker's nuance: ஏறு names the male of a species, not specifically a lion. Pope's and Kalaignar's lion is an interpretive choice. Parimelazhagar presses ஆறும்: lacking even one limb, royal policy doesn't function.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:pukar_kandam_katturai:21-24 -> silappathikaram:1:1-12 type=SAME_IMAGE
 Note: The Puhar book opens hailing the moon, the sun and Puhar for resembling the Chola's umbrella, wheel and line, and closes wishing Puhar to live like the morning sun and the evening moon.

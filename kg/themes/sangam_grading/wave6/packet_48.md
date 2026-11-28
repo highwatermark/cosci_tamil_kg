@@ -876,7 +876,7 @@ Marker's event: Tharusakan sends ministers and army with Udayanan and sets the b
 Tamil: படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் / உடையான் அரசருள் ஏறு
 Pope: He who possesses these six things, an army, a people, wealth, ministers, friends and a fortress, is a lion among kings.
 Marked reading: One who has all six, an army, a people, resources, ministers, allies and a fort, stands among kings as the male leads its herd.
-Marker's nuance: ஏறு names the male of a species, not specifically a lion. Pope's and Kalaignar's lion is an interpretive choice. Parimelazhagar presses ஆறும்: lacking even one limb, royal policy doesn't function.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1468 -> tirumanthiram:1775 type=QUALIFIES
 Note: In Tirumanthiram 1775 worship of the Lord's feet brings grace by which the worshipper's own five senses are conquered; in 1468 the Jina conquered his own senses, and the worshipper's singing earns heaven, not sense-conquest.
@@ -922,7 +922,7 @@ Marker's event: The dancer vows in her heart that she will belong to Civakan alo
 Tamil: விளக்கொளியும் வேசையர் நட்பும் இரண்டும் / துளக்கற நாடின்வே றல்ல - விளக்கொளியும் / நெய்யற்ற கண்ணே அறுமே, அவரன்பும் / கையற்ற கண்ணே அறும்.
 Pope: The lamp's light and harlot's love examined well are seen to differ not a whit; the lamp's light goes out when the feeding oil is consumed ! and the harlot's love is spent when the lavish hand has spent its wealth.
 Marked reading: The lamp's light and the friendship of harlots, examined steadily, are no different: the light ends when the oil runs out, and their love ends when the hand is empty.
-Marker's nuance: Mudaliar takes கை, the hand, as the money held in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1119 -> soolamani:1037 type=SAME_IMAGE
 Note: 1037 compares the lotus and the worshippers of the Jina's feet to the maiden's red feet; 1119 has the groom call worship of those feet enough.
@@ -971,7 +971,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: மாக்கேழ் மடநல்லாய் என்றரற்றும் சான்றவர் / நோக்கார்கொல் நொய்யதோர் புக்கிலை-யாக்கைக்கோர் / ஈச்சிற கன்னதோர் தோல்அறினும் வேண்டுமே / காக்கை கடிவதோர் கோல்.
 Pope: ‘O gentle maiden, fair and good !' These paragons that thus rave, know they not 'the heavenly home invisible?’ Let a bit of skin be broken slight as an insect's wing, and you need the stick that drives a way the crows !
 Marked reading: The 'worthies' who cry 'O fair, lovely girl': do they not see the body's paltry dwelling? If skin the size of a fly's wing is torn from it, a stick is needed to drive away the crows.
-Marker's nuance: Both commentators take புக்கில் as the body, a temporary lodging of the life; Pope renders it 'the heavenly home invisible'. Mudaliar notes that சான்றவர் (worthies) is used ironically for the petty-minded. The crows show how little stands between the admired body and carrion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:182 -> yasodhara_kaviyam:137 type=DEVELOPS
 Note: Chandramathi urged her son to cut down a kid to the goddess; the crocodile that was she is now cut and torn by killers.

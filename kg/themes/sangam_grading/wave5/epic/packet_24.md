@@ -54,7 +54,7 @@ The marker flagged this verse's sense as uncertain.
 ### naladiyar:139: Naladiyar 139
 Tamil: கல்லாரே யாயினும் கற்றாரைச் சேர்ந்தொழுகின் / நல்லறிவு நாளுந் தலைப்படுவர் - தொல்சிறப்பின் / ஒண்ணிறப் பாதிரிப்பூச் சேர்தலால் புத்தோடு / தண்ணீர்க்குத் தான்பயந் தாங்கு.
 Marked reading: Even the unlearned, if they keep company with the learned, gain good sense day by day, as a new pot gives its water the scent of the bright, long-prized pathiri flowers placed in it.
-Marker's nuance: Mudaliar explains the image: the new pot is the unlearned person, the flowers the learned, and the scent good sense. The water gains the fragrance without becoming flowers, so the change is real but borrowed.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:30:147-164 -> patitruppattu:patikam:5 type=DEVELOPS
 Note: The preface to the Patitruppattu's fifth decade says Senguttuvan, seeking a stone for the goddess-pathini, went through the forests, defeated the Aryan lord and bathed it in the Ganga; the last kaathai has the Chera endow the pathini's temple and the freed Aryan kings and Gajabahu of Lanka beg her to come to their lands.
@@ -1554,7 +1554,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கணம்கொண்டு சுற்றத்தார் கல்லென் றலறப் / பிணம்கொண்டு காட்டுய்ப்பார்க் கண்டும் - மணம் கொண்டீண்டு / உண்டுண்டுண் டென்னும் உணர்வினால் சாற்றுமே / டொண்டொண்டொ டென்னும் பறை.
 Pope: To him, who, although he sees them bear the corpse to the burning ground, while friends in troops loudly lament, boldly asserts that wedded life is bliss on earth, the funeral drum speaks out, and mocks his vain utterance.
 Marked reading: To the one who sees kin wailing in crowds as a corpse is carried to the burning ground, yet marries and believes there is joy here, the funeral drum answers with its டொண் டொண் டொண்.
-Marker's nuance: The poem sets the man's 'உண்டு உண்டு உண்டு' (there is, there is) against the drum's 'டொண் டொண் டொண்'; Mudaliar calls the drum's reply a poetic fancy. Pope's 'mocks his vain utterance' paraphrases that echo.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:480 -> neelakesi:203 type=DEVELOPS
 Note: In 203 Neelakesi argued that a power passing across the moments would be a sixth thing beside the five aggregates; in 478 and 480 the Buddha's teaching posits a person (pudgala) besides the aggregates.

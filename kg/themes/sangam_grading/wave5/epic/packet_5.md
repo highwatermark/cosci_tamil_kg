@@ -1040,7 +1040,7 @@ Teaches: One is the eater's problem and the other's cure is ethical, which widen
 Tamil: தீயள வன்றித் தெரியான் பெரிதுண்ணின் / நோயள வின்றிப் படும்
 Pope: He will be afflicted with numberless diseases, who eats immoderately, ignorant (of the rules of health).
 Marked reading: If one eats hugely, not discerning the measure of the fire within, disease will arise beyond all measure.
-Marker's nuance: அளவு occurs on both sides: disregard the measure of the fire, and disease loses its measure. Manakkudavar and Kalaignar read தீ simply as hunger, while Parimelazhagar reads it as the belly's fire.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:227: Kural 227
 Tamil: பாத்தூண் மரீஇ யவனைப் பசியென்னும் / தீப்பிணி தீண்டல் அரிது
@@ -1079,7 +1079,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:7:286-300 -> silappathikaram:9:67-79 type=TENSION
 Note: Here the narrator gives Kovalan's break with Madhavi to his ripening deed; when he returns to Kannaki he gives his ruin to his own play with a deceitful woman (சலதி) and is ashamed.
@@ -1457,7 +1457,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நாணால் உயிரைத் துறப்பர் உயிர்ப்பொருட்டால் / நாண்துறவார் நாணாள் பவர்
 Pope: The modest would rather lose their life for the sake of modesty than lose modesty for the sake of life.
 Marked reading: Those ruled by shame will give up life for shame, and won't give up shame for life.
-Marker's nuance: The syntax folds on itself like the choice it describes. நாணாள்பவர் can be 'those who wield shame', as a commander does, and not those who are ruled by it. Kalaignar glosses the object as மானம், showing how closely the two virtues run.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:17:15-16 -> silappathikaram:20:1-7 type=SAME_IMAGE
 Note: The herders' omens fall in the cowshed (the cattle's bells drop, the cows tremble); the queen's fall in the court (the falling umbrella and sceptre, the trembling gate bell).

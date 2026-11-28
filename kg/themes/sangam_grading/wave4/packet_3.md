@@ -978,7 +978,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: நெடுங்கடலும் தன்நீர்மை குன்றும் தடிந்தெழிலி / தான்நல்கா தாகி விடின்
 Pope: Even the wealth of the wide sea will be diminished, if the cloud that has drawn (its waters) up gives them not back again (in rain).
 Marked reading: Even the vast sea would lose its nature if the cloud held back after taking from it.
-Marker's nuance: The source of rain needs rain, so the dependence runs in a circle. Parimelazhagar makes this the point, and Kalaignar turns the same cycle into a social lesson.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:42 -> kural:1311 type=DEVELOPS
 Note: In both the wife refuses the straying husband's chest: in Ainkurunuru 42 the friend reports it to him as if it were joy-drunk folly; in Kural 1311 the wife herself refuses it because all women feast on it with their eyes.

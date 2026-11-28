@@ -153,7 +153,7 @@ Marker's event: The Buddha restates that doer is doer and reaper is reaper; Neel
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:12:107-110 -> tirumanthiram:555 type=QUALIFIES
 Note: Tirumular makes knowledge of the First, the meaning of the Veda, together with Parashakti abiding in his half, the mark of the one in niyama; the vari makes the hunters' war goddess the woman's form in the half of the forehead-eyed god, praised by the Veda, while carrying Vishnu's conch and discus.
@@ -754,7 +754,7 @@ Unit note: Start moved from 58 to 57 so the Bhuta's appearance and speech stay t
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:834 -> kural:134 type=QUALIFIES
 Note: The couplet says a Brahmin's birth is ruined when conduct fails though the Veda can be relearned; Neelakesi says the Veda itself teaches that birth yields nothing yet fixes the four classes and shuts out the Sudra.

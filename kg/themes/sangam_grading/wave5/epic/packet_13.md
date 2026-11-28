@@ -138,7 +138,7 @@ Marker's fields: domain: all; count word: மூவர்
 Tamil: ஆட்பார்த் துழலும் அருளில்கூற் றுண்மையால் / தோட்கோப்புக் காலத்தால் கொண்டுய்ம்மின் - பீட்பிதுக்கிப் / பிள்ளையைத் தாய்அலறக் கோடலான் மற்றதன் / கள்ளம் கடைப்பிடித்தல் நன்று.
 Pope: Relentless death is roaming round, and eyes his man! 'Tis true. Take up your wallet, scape betimes. He bears away the new-born babe, while the mother sorely laments. It is good to bear in mind his guile. --------
 Marked reading: Since merciless Death roams looking for his people, take provisions for the journey in good time; it is well to keep his stealth in mind, for he takes even the unborn child while its mother wails.
-Marker's nuance: Mudaliar reads தோட்கோப்பு, a bundle carried on the shoulder, as the good deeds one needs for the next world; Pope renders it 'wallet'. The verse leaves the provisions as a figure.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:22:19-38 -> kural:146 type=QUALIFIES
 Note: The couplet says enmity, sin, fear and blame never leave the man who crosses into another's home; the ascetic says such men die when their evil deed ripens, and adds those who set their hearts on women ascetics.
@@ -283,7 +283,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பொருளல்ல வற்றைப் பொருளென்று உணரும் / மருளானாம் மாணாப் பிறப்பு
 Pope: Inglorious births are produced by the confusion (of mind) which considers those things to be real which are not real.
 Marked reading: A joyless birth comes from the confusion that perceives what isn't real as real.
-Marker's nuance: The verse doesn't say which things are unreal. Parimelazhagar fills this in as denying rebirth, the fruit of deeds, and God, adding the stump mistaken for a man and shell for silver. Kalaignar has no birth in view, only a life that goes poorly.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:682 -> neelakesi:672 type=TENSION
 Note: Puranan says the Lord kept silent because speaking would cast him back into wandering; Neelakesi repeats his words and turns them, so that silence would make any silent man a lesser Lord.
@@ -719,7 +719,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கரப்பினுங் கையிகந் தொல்லாநின் உண்கண் / உரைக்கல் உறுவதொன் றுண்டு
 Pope: Though you would conceal (your feelings), your painted eyes would not, for, transgressing (their bounds), they tell (me) something.
 Marked reading: The man tells her that though she hides it, her kohl-lined eyes have gone beyond her control and have something they want to say.
-Marker's nuance: In Parimelazhagar's setting the man has returned and is lavishing affection on her, and she takes fright, which makes this a kind of tragic misunderstanding. Kalaignar has the eyes declare love that resists separation. The verse only says there is something.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:12:45-53 -> silappathikaram:0:1-11 type=DEVELOPS
 Note: The patikam opens with the hill kuravar telling Ilango of the one-breasted pathini taken to heaven before their eyes; the vari has desert hunters' priestess first naming Kannaki divine.
@@ -1066,7 +1066,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:24:141-158 -> manimekalai:27:1-24 type=DEVELOPS
 Note: Aravanar tells Manimekalai that after she has heard the other doctrines he will teach her fully; in kaathai 27 she goes among the schools in Vanji and asks the Vedic logician his doctrine.
@@ -1166,7 +1166,7 @@ Marker's event: None
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:411 -> naladiyar:313 type=DEVELOPS
 Note: Naladiyar 313 describes people who rush to debate on the strength of a word, talk at length and do not know when they are beaten; Neelakesi tells the Buddhist he does not know words and prattles many words like a ghost.
@@ -1188,7 +1188,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சொற்றாற்றுக் கொண்டு சுனைத்தெழுதல் காமுறுவர், / கற்றாற்றல் வன்மையும் தாம்தேறார் - கற்ற / செலவுரைக்கும ஆறறியார் தோற்ப தறியார் / பலவுரைக்கும் மாந்தர் பலர்.
 Pope: Many are the men that utter many things,—who long to raise up (in debate), from mere love of talking and an itching tongue; who do not themselves apprehend the power and might of learning; who know not the way to utter with penetrating force whatthey have learnt; and who know not what defeat means.
 Marked reading: Many people talk at length: they itch to rise and debate on the strength of a word, cannot judge the power of learning, do not know how to make what they learned reach the hearer, and do not know when they are beaten.
-Marker's nuance: Mudaliar gives several ways to divide the opening words, one of them 'with words for goads', which Shanmuganar follows. The last failure, not knowing defeat, is what keeps the talk going.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:289 -> neelakesi:291 type=TENSION
 Note: Mokkalan says the Jina's categories came from his own mind without knowing things as they are; Neelakesi answers that, since no fault has been shown and the Lord's word is truth, the categories stand.
@@ -1382,7 +1382,7 @@ The marker flagged this verse's sense as uncertain.
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:316 -> kural:261 type=QUALIFIES
 Note: The objection in Neelakesi 316 is that if pleasure and pain are the fruit of deeds, the pain of penance is too; the Kural defines penance as bearing the pain that comes and harming no life.
@@ -1406,7 +1406,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:10:229-248 -> kural:264 type=DEVELOPS
 Note: The couplet says that crushing foes and raising those one loves come by tapas if one so intends; Kavunthi's penance gives her curse its hold and her word of release its power.
@@ -1519,7 +1519,7 @@ The marker flagged this verse's sense as uncertain.
 ### naladiyar:279: Naladiyar 279
 Tamil: இரவலர் கன்றாக ஈவார்ஆ வாக / விரகிற் சுரப்பதாம் வண்மை - விரகின்றி / வல்லவர் ஊன்ற வடிஆபோல் வாய்வைத்துக் / கொல்லச் சுரப்பதாம் கீழ்.
 Marked reading: Liberality is to yield gladly, as a cow does to its calf, the askers being the calf and the givers the cow; the base yield, like a cow milked by force, only when strong men press and torment them.
-Marker's nuance: The same act, giving, is good or base by the way it comes out. Mudaliar records several readings of வாய் வைத்து: by many devices, by reviling, or with instruments. Pope's translation is missing for this quatrain.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:224 -> neelakesi:205 type=TENSION
 Note: Kundalakesi lists her lord's gifts of eyes, flesh, body, wife, land, child and heaven (205); the king's verdict in 224 calls those birth-tales fabrications of a one-sided teacher.
@@ -1592,7 +1592,7 @@ Unit note: Upper boundary moved from line 100 to line 98, to keep the sentence o
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:840 -> naladiyar:101 type=DEVELOPS
 Note: The quatrain says an old deed seeks out its doer as a calf finds its mother among many cows; Neelakesi says a deed of killing done for the gods ripens in the killer as poison in the one who eats it, whoever it was meant for.
@@ -1613,7 +1613,7 @@ Marker's event: None
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:618 -> neelakesi:202 type=SAME_IMAGE
 Note: The pathiri scent left in a new pot appears in the Kundalakesi debate, where Neelakesi used it to argue a soul outlasts the body, and here as the Buddha's own example of the trace.

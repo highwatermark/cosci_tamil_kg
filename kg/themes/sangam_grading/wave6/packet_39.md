@@ -196,7 +196,7 @@ Marker's event: The prince, with no rival left, is filled with the pleasure of h
 Tamil: நடுக்குற்றுத் தற்சேர்ந்தார் துன்பம் துடையார் / கொடுத்துத்தான் துய்ப்பினும் ஈண்டுங்கால் ஈண்டும் / மிடுக்குற்றுப் பற்றினும் நில்லாது செல்வம் / விடுக்கும் வினையுலந்தக் கால்.
 Pope: Though dread of want they do not relieve the woes of men who as suppliants draw near! Yet although men enjoy and give, wealth grows in growing time: cling to it, and yet it flies when former deeds that brought wealth have lost their power.
 Marked reading: Whether one ignores the misery of those who come trembling or gives and enjoys, wealth gathers when its time to gather comes; and however tightly it is held, it leaves when the good deeds that sent it run out.
-Marker's nuance: The argument removes the miser's motive: giving can't lose wealth that merit holds, and clutching can't keep wealth that merit has stopped holding. Mudaliar notes the variant இடுக்குற்று (clutching tight) for மிடுக்குற்று (with force).
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1165 -> tirumanthiram:266 type=QUALIFIES
 Note: 1165 makes pride the child of anger's fire; Tirumanthiram 266 says the swollen-headed die without support, fallen into withering anger.
@@ -293,7 +293,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2175 -> kural:882 type=QUALIFIES
 Note: Kural 882 bids one fear the bond with enemies who are like kin more than enemies like swords; the usurper delights in the kinsman-like gifts of the king who means to kill him.
@@ -797,7 +797,7 @@ Marker's event: None
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1136 -> kural:389 type=DEVELOPS
 Note: 1136 shows a minister hiding the lion's death for days; the couplet says the world rests under a king who can bear a bitter word.
@@ -1041,7 +1041,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1585 -> civaka_cintamani:1482 type=TENSION
 Note: At 1585 Civakan says the kavya poets have dressed up the flesh to kindle desire; at 1482, lying in Kemasari's house, he himself laments that her hair, brows, eyes and breasts kill him.

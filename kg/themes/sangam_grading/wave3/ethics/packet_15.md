@@ -30,7 +30,7 @@ Marker's fields: domain: all
 Tamil: பெருமுத் தரையர் பெரிதுவந் தீயும் / கருனைச்சோ றார்வர் கயவர் - கருனையைப் / பேரும் அறியார் நனிவிரும்பு தாளாண்மை / நீரும் அமிழ்தாய் விடும்.
 Pope: The base feed full of rice and savoury food, that men, great lords of the triple lands, with generous gladness give; but water won with willing strenuous toil by those who know, not savoury food by name even, will turn to nectar. -------------
 Marked reading: The base fill themselves on rice and fried dishes that the great Mutharaiyar give with delight; but for those who do not even know the names of such dishes, water won by their own eager effort becomes nectar.
-Marker's nuance: Pope makes the Mutharaiyar 'lords of the triple lands', one of the readings Mudaliar reports. The verse brands even the guests of a generous patron as base for living on another's food.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:30 -> kural:532 type=DEVELOPS
 Note: Kural 532 says heedlessness kills fame as chronic want kills understanding; Thirikadugam says one who has put away heedlessness in settled wealth keeps lasting fame.
@@ -324,7 +324,7 @@ Marker's fields: domain: all
 Tamil: கழாஅக்கால் பள்ளியுள் வைத்தற்றால் சான்றோர் / குழாஅத்துப் பேதை புகல்
 Pope: The appearance of a fool in an assembly of the learned is like placing (one's) unwashed feet on a bed.
 Marked reading: A fool's entering an assembly of the worthy is like placing an unwashed foot on a bed.
-Marker's nuance: The harm passes to the place: the bed and the assembly are both defiled, not the foot or the fool. Parimelazhagar notes that 'unwashed' is a polite cover for what the foot has trodden, which Kalaignar spells out.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:21 -> naladiyar:177 type=QUALIFIES
 Note: Naladiyar 177 says water mixed with milk becomes milk, so the small are hidden by joining the great; Nanmanikkadigai says the vessel spoils the milk, as bad company ruins a lineage.
@@ -375,7 +375,7 @@ Marker's fields: domain: ascetic
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK innaa_narpathu:19 -> thirikadugam:84 type=AGREES
 Note: Thirikadugam 84 joins people of a long line who lack the excellence of learning to poverty; Innaa 19 counts lack of learning in one born to a good family as painful.
@@ -505,7 +505,7 @@ Marker's fields: domain: all; count word: இம்மூன்றும்
 Tamil: எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண் டும் / கண்ணென்ப வாழும் உயிர்க்கு
 Pope: Letters and numbers are the two eyes of man.
 Marked reading: What are called numbers and what are called letters, these two, are called the eyes of living beings.
-Marker's nuance: The verse says வாழும் உயிர்க்கு and doesn't restrict it. Parimelazhagar limits it to beings of special understanding and treats the two as tools for seeing the aims of life; Kalaignar goes further and makes them the test of being alive at all.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:63 -> thirikadugam:64 type=AGREES
 Note: Verse 64 makes tending guests the duty by which a chaste wife is a friend; verse 63 counts a bangled wife who dreads guests among things that yield no good.
@@ -720,7 +720,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: முன்னரே சாம்நாள் முனிதக்க மூப்புள / பின்னரும் பீடழிக்கும் நோயுள - கொன்னே / பரவன்மின் பற்றன்மின் பாத்துண்மின் யாதும் / கரவன்மின் கைத்துண்டாம் போழ்து.
 Pope: Before (you) are death's day and age detestable ; behind is disease that humbles pride. Discursive thoughts indulge not. Cling not to earth. Eat, sharing food; hide not your powers while wealth is in your hand.
 Marked reading: Death's day and hateful old age stand right before you, and disease that destroys strength comes after; don't run about in vain, don't clutch, share before you eat, and hide nothing while wealth is in your hand.
-Marker's nuance: The case for giving here is impermanence, not merit or fame: wealth is to be used while the hand still holds it. Mudaliar takes பரவன்மின் as 'don't roam after more wealth'; Pope has 'indulge not discursive thoughts'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:64 -> naladiyar:38 type=QUALIFIES
 Note: Naladiyar 38 says a small gift grows vast when it reaches worthy hands; the verse says it grows like a hill when the giver's heart melts.
@@ -745,7 +745,7 @@ Marker's fields: domain: householder; count word: ஐந்தினுள்
 Tamil: உறக்கும் துணையதோர் ஆலம்வித் தீண்டி / இறப்ப நிழற்பயந் தாஅங்கு - அறப்பயனும் / தான்சிறி தாயினும் தக்கார்கைப் பட்டக்கால் / வான்சிறிதாப் போர்த்து விடும்.
 Pope: The banyan seed, though it be minute as one might see in dreams, grows to a mighty tree of amplest shade; so gifts from a virtuous hand, received by a worthy hand, though small, will hide the diminish'd heavens.
 Marked reading: As a banyan seed of the smallest size grows and casts a vast shade, so the fruit of virtue, though small, when it reaches the hands of the worthy, spreads so that the sky seems small.
-Marker's nuance: The growth depends on the recipient: தக்கார் கைப்பட்டக்கால் (if it falls into worthy hands). Pope reads உறக்கும் துணைய as 'minute as one might see in dreams'; Shanmuganar renders the size differently, but both make the seed tiny.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK innaa_narpathu:24 -> innaa_narpathu:23 type=DEVELOPS
 Note: Verse 23 makes guarding the gate of a wall-less old town painful; 24 makes living in an old town without protection painful.
@@ -958,7 +958,7 @@ Marker's fields: domain: all; count word: இம்மூவர்
 Tamil: வினைசெய்வார் தம்சுற்றம் வேண்டாதார் என்றாங்கு / அனைவரையும் ஆராய்வது ஒற்று
 Pope: He is a spy who watches all men, to wit, those who are in the king's employment, his relatives, and his enemies.
 Marked reading: A spy is one who examines everyone: those doing the king's work, his kin, and those who wish him ill.
-Marker's nuance: The list begins with the king's own servants and relatives; enemies come last. Surveillance turns inward first, and Kalaignar draws out of this a professional ethic: the spy must not sort people by favour.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:42 -> kural:51 type=DEVELOPS
 Note: Kural 51 defines the wife by the home's excellence and living within her husband's means; verse 42 opens with knowing the house's ways in proportion to income.
@@ -1004,7 +1004,7 @@ Marker's fields: domain: all
 Tamil: இன்னா இயைக இனிய ஒழிகென்று / தன்னையே தானிரப்பத் தீர்வதற் - கென்னைகொல் / காதல் கவற்றும் மனத்தினாற் கண்பாழ்பட்டு / ஏதி லவரை இரவு.
 Pope: When a man himself, begs of himself, saying, ‘Let troubles come, let joys depart!' the sting of poverty is extracted; why then, for this purpose, should any one, his mind agitated with desire, and his eye wasted with weeping, beg of strangers ?
 Marked reading: When poverty can be ended by asking of oneself, 'let pain come, let pleasures go', why should anyone, with a mind racked by desire and eyes sunk, go begging of strangers?
-Marker's nuance: Mudaliar divides தானிரப்ப two ways: தான் நிரப்ப, filling oneself with contentment, or தான் இரப்ப, begging of oneself. Pope takes the second and Shanmuganar the first. On either reading the cure for poverty is inward: consenting to hardship removes the want that drives begging.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:55 -> purananuru:59 type=SAME_IMAGE
 Note: 55 asks the king to be like the sun in fierce valour and like the moon in cool gentleness; 59 says the king is like the sun to his enemies and the moon to people like the poet.

@@ -265,7 +265,7 @@ Marker's fields: domain: all
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:201 -> kural:478 type=DEVELOPS
 Note: Kural 478 says a small income brings no ruin if outgo is not wider; Pazhamozhi 201 says a small income gathered daily grows great, like drops into a flood.
@@ -575,7 +575,7 @@ Marker's fields: domain: all
 Tamil: பற்றற்ற கண்ணும் பழைமைபா ராட்டுதல் / சுற்றத்தார் கண்ணே உள
 Pope: Even when (a man's) property is all gone, relatives will act towards him with their accustomed (kindness).
 Marked reading: Even when all is gone, to keep honouring old ties is found only among kin.
-Marker's nuance: பழைமை points back to shared history. Parimelazhagar takes it as help the fallen man gave when he had means, which turns kin loyalty into a kind of remembered debt. Kalaignar turns the description into a definition: those with this trait are kin.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:336 -> kural:57 type=DEVELOPS
 Note: Kural 57 says confinement is no use and a woman's own நிறை is the best guard; Pazhamozhi 336 restates this and adds the obverse, that a woman without that restraint is not amended by force however hard.
@@ -664,7 +664,7 @@ Marker's fields: domain: ritual-conduct
 Tamil: நிலையாமை நோய்மூப்புச் சாக்காடென் றெண்ணித் / தலையாயார் தங்கருமம் செய்வார் - தொலைவில்லாச் / சத்தமும் சோதிடமும் என்றாங் கிவைபிதற்றும் / பித்தரின் பேதையார் இல்.
 Pope: The chief of men reflect on change, disease, old age, and death, and do their needful work. Those who raving teach the endless round of sevenfold science, and the lore of stars, are maddest of the foolish throng.
 Marked reading: The best of people reflect on impermanence, disease, old age and death and do the work that is truly theirs; none are more foolish than the madmen who prattle endlessly of சத்தம் and astrology.
-Marker's nuance: The target is not learning as such but study that never ends, pursued in place of what death makes urgent. 'Their own work' (தங்கருமம்) echoes Kural 266, which Mudaliar quotes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:212 -> sirupanchamoolam:9 type=QUALIFIES
 Note: Sirupanchamoolam 9 says a debtor's tongue dies when he once sees his creditor; Pazhamozhi 212 says the borrower asked to repay grows angry as if at an enemy.

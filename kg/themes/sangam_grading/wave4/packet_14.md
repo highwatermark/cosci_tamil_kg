@@ -310,14 +310,14 @@ Marker's fields: akam/puram: puram; marker's thinai: thumbai
 The marker flagged this verse's sense as uncertain.
 
 ## LINK naladiyar:132 -> kural:398 type=QUALIFIES
-Note: On Mudaliar's reading, 132 says learning lasts as long as its owner lives; 398 says learning gained in one birth protects through seven.
-Teaches: Shanmuganar's reading, that it lasts through fame, is closer to the Kural's.
+Note: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
+Teaches: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### naladiyar:132: Naladiyar 132
 Tamil: இம்மை பயக்குமால் ஈயக் குறைவின்றால் / தம்மை விளக்குமால் தாமுளராக் கேடின்றால் / எம்மை யுலகத்தும் யாம்காணேம் கல்விபோல் / மம்மர் அறுக்கும் மருந்து.
 Pope: Since in this world it yields fruit; since given it grows not less ; since it makes men illustrious; since it perishes not as long as (its possessors) themselves exist; in any world we see not any medicine that, like learning, removes the delusions of sense.
 Marked reading: Learning yields fruit in this life, does not lessen when given, makes its owner shine, and does not perish while they live; in no world do we see a medicine like it for cutting away delusion.
-Marker's nuance: The disagreement is whether learning lasts as long as its owner or outlasts them through fame. Mudaliar notes that learning is called a medicine without delusion being called a disease, an incomplete metaphor.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:398: Kural 398
 Tamil: ஒருமைக்கண் தான் கற்ற கல்வி ஒருவற்கு / எழுமையும் ஏமாப் புடைத்து
@@ -361,7 +361,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: புதுப்புனலும் பூங்குழையார் நட்பும் இரண்டும் / விதுப்புற நாடின்வே றல்ல - புதுப்புனலும் / மாரி அறவே அறுமே, அவரன்பும் / வாரி அறவே அறும்.
 Pope: ‘The mountain freshed, and the love of those adorned With pendant jewels rare examined calmly prove To differ nought: that fails when rains that feed it fail; And love of these fails too, when income fails !’ ------------
 Marked reading: Fresh floodwater and the friendship of women with fine earrings, examined calmly, are no different: the flood ends when the rain ends, and their love ends when the income ends.
-Marker's nuance: Mudaliar records a second reading of விதுப்பு அற, 'without desire', which would make the examiner a man no longer infatuated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:274 -> kuruntokai:66 type=QUALIFIES
 Note: Both carry the thurai of the friend disputing the season of his return: in Kuruntokai 66 the konrai are foolish to take the untimely rain for his season; in Natrinai 274 the rain has come and she asks whether the man who invited the girl along the rain-washed hills has those words now.
@@ -740,7 +740,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: கோட்டுப் பூச் சூடினும் காயும் ஒருத்தியைக் / காட்டிய சூடினீர் என்று
 Pope: Even if I were adorned with a garland of branch-flowers, she would say I did so to show it to another woman.
 Marked reading: The man tells her friend that even if he wears a wreath of bent flowers, she is angry and says he wore it to show some other woman.
-Marker's nuance: The word கோட்டுப்பூ is a puzzle. Parimelazhagar offers flowers woven in a curve or flowers from another landscape, Manakkudavar offers side-worn flowers, and Kalaignar flowers from a tree-branch. The offence doesn't depend on the answer, which is the point.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:142 -> kural:84 type=DEVELOPS
 Note: Kural 84: the goddess of fortune dwells gladly in the house of one who tends good guests with a glad face. Natrinai 142 sets the wife who rejoices at a guest even at night in a woodland of unfailing plenty (பொய்யா யாணர்).
@@ -1460,7 +1460,7 @@ Marker's event: None
 Tamil: புதுப்புனலும் பூங்குழையார் நட்பும் இரண்டும் / விதுப்புற நாடின்வே றல்ல - புதுப்புனலும் / மாரி அறவே அறுமே, அவரன்பும் / வாரி அறவே அறும்.
 Pope: ‘The mountain freshed, and the love of those adorned With pendant jewels rare examined calmly prove To differ nought: that fails when rains that feed it fail; And love of these fails too, when income fails !’ ------------
 Marked reading: Fresh floodwater and the friendship of women with fine earrings, examined calmly, are no different: the flood ends when the rain ends, and their love ends when the income ends.
-Marker's nuance: Mudaliar records a second reading of விதுப்பு அற, 'without desire', which would make the examiner a man no longer infatuated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of ullurai and iraicchi (47 poems)
 

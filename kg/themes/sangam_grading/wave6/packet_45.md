@@ -505,7 +505,7 @@ Marker's nuance: Parimelazhagar points to the word choice: மற்றைய ad
 Tamil: படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் / உடையான் அரசருள் ஏறு
 Pope: He who possesses these six things, an army, a people, wealth, ministers, friends and a fortress, is a lion among kings.
 Marked reading: One who has all six, an army, a people, resources, ministers, allies and a fort, stands among kings as the male leads its herd.
-Marker's nuance: ஏறு names the male of a species, not specifically a lion. Pope's and Kalaignar's lion is an interpretive choice. Parimelazhagar presses ஆறும்: lacking even one limb, royal policy doesn't function.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:326 -> kural:255 type=DEVELOPS
 Note: Both give hell as the fruit of the deed; the verse adds animal rebirth to it.
@@ -527,7 +527,7 @@ Marker's event: None
 Tamil: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண / அண்ணாத்தல் செய்யாது அளறு
 Pope: Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).
 Marked reading: The standing of life lies in not eating flesh; if one eats, hell doesn't open its mouth.
-Marker's nuance: The image is of a mouth that has swallowed and won't open to release. Parimelazhagar offers a population argument for உயிர்நிலை: creatures that are eaten dwindle while others multiply. Kalaignar takes அளறு as a mud pit, not the hell of the older commentators.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:166 -> naladiyar:3 type=QUALIFIES
 Note: The quatrain says kings under the umbrella fall when their deeds turn; the epic shows the fall as the same soul living on as a timid bird in his son's house.
@@ -548,7 +548,7 @@ Marker's event: The bird that was once king lives timid in the palace.
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2870 -> kural:290 type=DEVELOPS
 Note: 2870 says theft is punished by kings and drops the thief into a fallen birth; Kural 290 says the thief loses his footing and the one who does not steal does not lose the world of the gods.
@@ -593,7 +593,7 @@ Marker's event: The astrologer, after waiting on the king's sign, begins to spea
 Tamil: நிலையாமை நோய்மூப்புச் சாக்காடென் றெண்ணித் / தலையாயார் தங்கருமம் செய்வார் - தொலைவில்லாச் / சத்தமும் சோதிடமும் என்றாங் கிவைபிதற்றும் / பித்தரின் பேதையார் இல்.
 Pope: The chief of men reflect on change, disease, old age, and death, and do their needful work. Those who raving teach the endless round of sevenfold science, and the lore of stars, are maddest of the foolish throng.
 Marked reading: The best of people reflect on impermanence, disease, old age and death and do the work that is truly theirs; none are more foolish than the madmen who prattle endlessly of சத்தம் and astrology.
-Marker's nuance: The target is not learning as such but study that never ends, pursued in place of what death makes urgent. 'Their own work' (தங்கருமம்) echoes Kural 266, which Mudaliar quotes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1071 -> soolamani:1075 type=DEVELOPS
 Note: 1071 beats the drums for the worship day; 1075 lays out the stages of the day's procession.

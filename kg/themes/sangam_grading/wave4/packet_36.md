@@ -958,7 +958,7 @@ Marker's fields: akam/puram: puram; marker's thinai: kaanchi
 Tamil: இழைத்தநாள் எல்லை இகவா பிழைத்தெரிணஇக் / கூற்றம் குதித்துய்ந்தார் ஈங்கில்லை - ஆற்றப் / பெரும்பொருள் வைத்தீர், வழங்குமின், நாளைத் / தழீஇம் தழீஇம் தண்ணம் படும்.
 Pope: Man's days pass not their assigned bound. None here on earth have ever escaped death's power, made off and got free. O hoarder of ample wealth, dispense it! On the morn the funeral drum will sound.
 Marked reading: The appointed span of days cannot be exceeded and no one here has leapt clear of Death and escaped; you who hold great wealth, give it away, for tomorrow the funeral drum may sound.
-Marker's nuance: Mudaliar glosses the 'appointed day' as the lifespan set by past deeds, and cites Kural 269 for the verb குதித்தல், the very verb the verse uses to deny that anyone escapes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:72 -> kural:1084 type=DEVELOPS
 Note: Kural 1084: the eyes of this artless girl devour the life of those who see them; Kuruntokai 72: the eyes of the girl scaring sparrows from the millet have, like arrows, made him sick for all to see.
@@ -1385,7 +1385,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: பயன்மரம் உள்ளூர்ப் பழுத்தற்றால் செல்வம் / நயனுடை யான்கண் படின்
 Pope: The wealth of a man (possessed of the virtue) of benevolence is like the ripening of a fruitful tree in the midst of a town.
 Marked reading: Wealth falling to one who has நயன் is like a fruit-giving tree ripening in the heart of the town.
-Marker's nuance: Parimelazhagar says that நயன் here is ஒப்புரவு as the chief of worldly justice, Manakkudavar makes it being loved by others, and Kalaignar a tender heart. The tree's public position matters as much as its fruit, since no one has to go looking for it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thinaimozhi_aimpathu:41 -> kuruntokai:121 type=DEVELOPS
 Note: Kuruntokai 121: the heroine grants her friend that for the hill man's failure to keep the tryst (தான்குறி வாயாத் தப்பற்கு) her own shoulders have turned pale, as the branch goes down with the langur that missed its leap. Thinaimozhi 41: for the same failure she questions his nobility.
@@ -1553,7 +1553,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: irangal
 Tamil: மறைப்பேன்மன் யானிஃதோ நோயை இறைப்பவர்க்கு / ஊற்றுநீர் போல மிகும்
 Pope: I would hide this pain from others; but it (only) swells like a spring to those who drain it.
 Marked reading: The woman says she would hide this pain, but, as water does in a spring when one draws from it, it only rises.
-Marker's nuance: The commentators differ quietly over what the drawing out is. Kalaignar makes concealing itself the action, so hiding is what increases it. For Parimelazhagar, the concealment simply fails, as water wells up for one who draws from a spring.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:440 -> natrinai:242 type=DEVELOPS
 Note: Both list the flowers of the first rains (Ainkurunuru: தோன்றி, தளவம்; Natrinai: பிடவம், தளவம், கொன்றை, காயா); in Natrinai the returning man sees them and tells his charioteer the kaar has begun.

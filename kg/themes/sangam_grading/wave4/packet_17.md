@@ -1064,7 +1064,7 @@ Marker's nuance: The Book of Wealth closes with a person as a thing sold. Parime
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalavazhi_narpathu:14 -> purananuru:373 type=DEVELOPS
 Note: Purananuru 373 (Kovur Kizhar, thurai மறக்களவழி) praises the Chola Killivalavan who made the Kongu turn their backs (கொங்கு புறம் பெற்ற) and ends among vultures on the fearful field, asking a gift; Kalavazhi Narpathu 14 names the Kongar as the enemy the lord of the river country killed (கொங்கரை அட்ட களத்து).
@@ -1533,7 +1533,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of ullurai and iraicchi (47 poems)
 

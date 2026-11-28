@@ -80,7 +80,7 @@ Marker's event: The lover, told that gossip has spread, turns to marry, and the 
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:472 -> kural:251 type=QUALIFIES
 Note: Kural 251 asks how one who eats flesh to swell his own can hold to grace; 472 grants the Buddha the greatest self-giving, even of his wife, and still faults him for not forbidding flesh.
@@ -620,7 +620,7 @@ Unit note: Starts at line 132 after the boundary moved from 122|123 to 131|132 (
 Tamil: ஆட்பார்த் துழலும் அருளில்கூற் றுண்மையால் / தோட்கோப்புக் காலத்தால் கொண்டுய்ம்மின் - பீட்பிதுக்கிப் / பிள்ளையைத் தாய்அலறக் கோடலான் மற்றதன் / கள்ளம் கடைப்பிடித்தல் நன்று.
 Pope: Relentless death is roaming round, and eyes his man! 'Tis true. Take up your wallet, scape betimes. He bears away the new-born babe, while the mother sorely laments. It is good to bear in mind his guile. --------
 Marked reading: Since merciless Death roams looking for his people, take provisions for the journey in good time; it is well to keep his stealth in mind, for he takes even the unborn child while its mother wails.
-Marker's nuance: Mudaliar reads தோட்கோப்பு, a bundle carried on the shoulder, as the good deeds one needs for the next world; Pope renders it 'wallet'. The verse leaves the provisions as a figure.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:18:143-156 -> manimekalai:10:71-93 type=DEVELOPS
 Note: The goddess gave Manimekalai a mantra to change her form so that no one would dismiss her teaching as a young girl's; here she uses it to take Kaayasandigai's form and hide from the prince.
@@ -1656,7 +1656,7 @@ Marker's event: None
 Tamil: சாதலின் இன்னாத தில்லை இனிததூஉம் / ஈதல் இயையாக் கடை
 Pope: Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.
 Marked reading: Nothing is more bitter than dying, yet even that is sweet when giving is out of reach.
-Marker's nuance: The chapter's last ranking sets giving above life. Parimelazhagar's reason is that it frees one from a bodily burden no use to anyone. This is hyperbole about value, not advice to die, and Kalaignar softens it to a comparison of pains.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:17:83-98 -> purananuru:173 type=DEVELOPS
 Note: In the Purananuru poem the bard hears the noise of eating (ஊணொலி அரவம்) at Pannan's house and asks where the house of the physician of hunger (பசிப்பிணி மருத்துவன்) is; the epic closes with the same noise of eating (ஊண் ஒலி அரவத்து ஒலி, 97) at the public hall, after Kayasandigai has called Manimekalai physician of life (மருத்துவி, 15).

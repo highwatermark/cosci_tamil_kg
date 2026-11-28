@@ -50,7 +50,7 @@ Marker's event: Killers of beasts and fish are cast into a boiling froth in hell
 Tamil: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண / அண்ணாத்தல் செய்யாது அளறு
 Pope: Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).
 Marked reading: The standing of life lies in not eating flesh; if one eats, hell doesn't open its mouth.
-Marker's nuance: The image is of a mouth that has swallowed and won't open to release. Parimelazhagar offers a population argument for உயிர்நிலை: creatures that are eaten dwindle while others multiply. Kalaignar takes அளறு as a mud pit, not the hell of the older commentators.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2452 -> civaka_cintamani:2451 type=DEVELOPS
 Note: After the ornaments cry that Death has come, the chowries, sandal fans and white parasol hide the girl for fear of what the graceless would do to the rolling world.
@@ -400,7 +400,7 @@ Marker's event: A herald calls the assembled kings to come in; conches and drums
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kural:37 -> kural:972 type=TENSION
 Note: On the commentators' reading, 37 treats the difference between rider and bearer as virtue made visible.
@@ -508,7 +508,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நோய்நாடி நோய்முதல் நாடி அதுதணிக்கும் / வாய்நாடி வாய்ப்பச் செயல்
 Pope: Let the physician enquire into the (nature of the) disease, its cause and its method of cure and treat it faithfully according to (medical rule).
 Marked reading: Investigate the disease, then its root, then the means that subdue it, and act so as to get it right.
-Marker's nuance: நாடி recurs three times and sets the order: identify, trace, select, then act. Kalaignar adds that this applies to the diseases of society, which is his extension. Parimelazhagar lists surgery and cautery among the means.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:252 -> udayana_kumara_kaviyam:243 type=DEVELOPS
 Note: The birth closes the pregnancy that began with the longing for the sky.
@@ -719,7 +719,7 @@ Marker's event: Sitattan clings to a piece of the mast and is washed ashore.
 Tamil: நடுக்குற்றுத் தற்சேர்ந்தார் துன்பம் துடையார் / கொடுத்துத்தான் துய்ப்பினும் ஈண்டுங்கால் ஈண்டும் / மிடுக்குற்றுப் பற்றினும் நில்லாது செல்வம் / விடுக்கும் வினையுலந்தக் கால்.
 Pope: Though dread of want they do not relieve the woes of men who as suppliants draw near! Yet although men enjoy and give, wealth grows in growing time: cling to it, and yet it flies when former deeds that brought wealth have lost their power.
 Marked reading: Whether one ignores the misery of those who come trembling or gives and enjoys, wealth gathers when its time to gather comes; and however tightly it is held, it leaves when the good deeds that sent it run out.
-Marker's nuance: The argument removes the miser's motive: giving can't lose wealth that merit holds, and clutching can't keep wealth that merit has stopped holding. Mudaliar notes the variant இடுக்குற்று (clutching tight) for மிடுக்குற்று (with force).
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK naga_kumara_kaviyam:20 -> kural:5 type=QUALIFIES
 Note: Both name two kinds of deed; the Kural says they do not cling to those devoted to the Lord's praise, the verse names the two as what makes becoming, as something the lord taught.
@@ -807,7 +807,7 @@ Marker's event: None
 Tamil: நெடுங்கடலும் தன்நீர்மை குன்றும் தடிந்தெழிலி / தான்நல்கா தாகி விடின்
 Pope: Even the wealth of the wide sea will be diminished, if the cloud that has drawn (its waters) up gives them not back again (in rain).
 Marked reading: Even the vast sea would lose its nature if the cloud held back after taking from it.
-Marker's nuance: The source of rain needs rain, so the dependence runs in a circle. Parimelazhagar makes this the point, and Kalaignar turns the same cycle into a social lesson.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:35 -> udayana_kumara_kaviyam:48 type=QUALIFIES
 Note: The ministers name his elephant-taming and his veena as his glory; in 48 he plays the veena at the decoy.
@@ -1003,7 +1003,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அழுக்காறு எனஒரு பாவி திருச்செற்றுத் / தீயுழி உய்த்து விடும்
 Pope: Envy will destroy (a man's) wealth (in his world) and drive him into the pit of fire (in the world to come.)
 Marked reading: The one evil called envy destroys good fortune and drives one to the bad place.
-Marker's nuance: பாவி personifies a quality as a villain. Parimelazhagar acknowledges it's a figure of speech: a quality isn't a person, but this one is so cruel to its maker that it's called one. Kalaignar has 'evil path' where the older commentators have hell.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2173 -> purananuru:20 type=QUALIFIES
 Note: Purananuru 20 says the Chera's guard is not shaken by omen birds coming or going; in the usurper's palace owls cry by day, blood rains and earth and sky shake.
@@ -1148,7 +1148,7 @@ Marker's event: Civakan names his wives and sons the fruit of earlier merit and 
 Tamil: மனைப்பாசம் கைவிடாய் மக்கட்கென் றேங்கி / எனைத்தூழி வாழ்தியோ, நெஞ்சே - எனைத்தும் / சிறுவரையே யாயினும் செய்தநன் றல்லால் / உறுபயனோ இல்லை உயிர்க்கு.
 Pope: O mind! thou leavest not the bonds of home. How many cycles, pray, with thou live yearning still for children? Save the good he has done, however small its measure may be, there is no true result to any living soul.
 Marked reading: Heart, you won't let go of attachment to home, and you pine for the sake of children; for how many ages do you think you'll live? Apart from the good one has done, however small, there is no real gain for a living being.
-Marker's nuance: Both commentators read மனைப்பாசம் as attachment to one's wife. The verse doesn't call family evil; it says family is not the gain the soul carries.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:455 -> kural:1234 type=DEVELOPS
 Note: Kural 1234: with the partner gone, the shoulders lose their old beauty (தொல்கவின்) and the bangles slip; Ainkurunuru 455: the shoulders, their bangles loosened, have lost their old beauty (தொன்னலம்) just as the rains begin that stop the kings' war.

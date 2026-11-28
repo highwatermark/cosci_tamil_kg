@@ -46,7 +46,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இறப்பச் சிறிதென்னா தில்லென்னா தென்றும் / அறப்பயன் யார்மாட்டும் செய்க - முறைப்புதவின் / ஐயம் புகூஉம் தவசி கடிஞைபோல் / பைய நிறைத்து விடும்.
 Pope: Say not ‘ 'tis passing little,' nor ‘ ' tis nought I give;' on all confer thy boon of virtuous charity, Like the dish the mendicant presents from door to door, by frequent doles 'twill be filled full.
 Marked reading: Never say 'it is too little' or 'I have nothing'; always do the good of giving, to anyone, for like the ascetic's bowl filled at door after door, it fills slowly.
-Marker's nuance: The bowl belongs to the one who receives, but it stands for what fills in the giver: Mudaliar says the fruit of virtue fills his life, Shanmuganar that good deeds accumulate.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:128 -> naladiyar:46 type=DEVELOPS
 Note: Naladiyar 46 lists entrails, blood, bone and skin and asks which of these is the garlanded woman; Neelakesi 128 lists the woman's beauties and says lovers, ascetics and jackals each see something else in them.
@@ -226,7 +226,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: ஒழுக்கமும் வாய்மையும் நாணும் இம் மூன்றும் / இழுக்கார் குடிப்பிறந் தார்
 Pope: The high-born will never deviate from these three; good manners, truthfulness and modesty.
 Marked reading: Those of good birth don't slip in these three: conduct, truthfulness and shame.
-Marker's nuance: Parimelazhagar maps the three onto body, speech and mind, and adds that this comes without learning. Manakkudavar takes நாண் physically, as covering one's nakedness, while Kalaignar has honour instead and again makes these the test of who counts as high-born.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:0:37-54 -> silappathikaram:23:138-160 type=DEVELOPS
 Note: The patikam names only the curse of Sangaman's wife from a former birth; the Katturai Kaathai tells that Kovalan, then Bharatan, a king's servant, seized Sangaman as a spy and had him killed, and that his widow Nili, finding no refuge, cried for justice.
@@ -341,7 +341,7 @@ Marker's event: The sage stays unmoved through her beast forms, and Neelakesi gi
 Tamil: சுடச்சுடரும் பொன்போல் ஒளிவிடும் துன்பஞ் / சுடச்சுட நோற்கிற் பவர்க்கு
 Pope: Just as gold is purified as heated in the fire, will those shine, who have endured the burning of pain (in frequent austerities).
 Marked reading: For those able to endure, pain burning them makes them shine, as gold shines the more it is burned.
-Marker's nuance: The doubled சுடச்சுட appears in both lines and makes the image of repeated firing audible. What the shining stands for is left open: for Parimelazhagar sin leaves and knowledge grows, for Manakkudavar deeds leave, and for Kalaignar it is fame.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:20:120-129 -> naladiyar:101 type=DEVELOPS
 Note: The quatrain says an old deed finds its doer as a calf finds its mother among many cows; the pillar says the prince's ripened deed came here and took his life, and that Kanchanan's deed will reach him too.
@@ -371,7 +371,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:12:43-52 -> manimekalai:10:71-93 type=QUALIFIES
 Note: The goddess says Tarai and Virai were reborn beside Manimekalai because they worshipped at the Padapankaya hill when Aravanar bade them; Aravanar now tells that afterwards one died drunk under an elephant and the other leapt from a terrace.
@@ -1160,7 +1160,7 @@ Marker's event: The foster mother tells Kannaki that both fathers, Maasaathuvan 
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:17:17-26 -> pattupattu:5:1-16 type=QUALIFIES
 Note: In the idyll the old women seek an omen and hear a herd girl tell a distressed tethered calf that its mothers will soon come; in the epic the herd's own signs foretell sorrow and the herdswoman dances so that the cows' and calves' distress may pass.

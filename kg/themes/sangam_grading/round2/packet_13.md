@@ -1180,7 +1180,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இரந்தும் உயிர்வாழ்தல் வேண்டின் பரந்து / கெடுக உலகியற்றி யான்
 Pope: If the Creator of the world has decreed even begging as a means of livelihood, may he too go abegging and perish.
 Marked reading: If even by begging one must live, let the one who made the world wander and perish.
-Marker's nuance: The Kural's sharpest line against any cosmic order. It doesn't assert that a creator exists, since the curse is conditional. Kalaignar makes that explicit: the one 'said to be' the creator.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:60 -> akananuru:140 type=SAME_IMAGE
 Note: 60 likens Valavan to the strong ox that drags the salt cart's sunken wheel out of the rut on the road from the backwaters to the hill country; Akananuru 140 likens the speaker's suffering to that of the ox yoked to the father's salt cart sunk in deep mire.

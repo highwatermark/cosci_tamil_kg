@@ -277,7 +277,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நிலையாமை நோய்மூப்புச் சாக்காடென் றெண்ணித் / தலையாயார் தங்கருமம் செய்வார் - தொலைவில்லாச் / சத்தமும் சோதிடமும் என்றாங் கிவைபிதற்றும் / பித்தரின் பேதையார் இல்.
 Pope: The chief of men reflect on change, disease, old age, and death, and do their needful work. Those who raving teach the endless round of sevenfold science, and the lore of stars, are maddest of the foolish throng.
 Marked reading: The best of people reflect on impermanence, disease, old age and death and do the work that is truly theirs; none are more foolish than the madmen who prattle endlessly of சத்தம் and astrology.
-Marker's nuance: The target is not learning as such but study that never ends, pursued in place of what death makes urgent. 'Their own work' (தங்கருமம்) echoes Kural 266, which Mudaliar quotes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK iniyavai_narpathu:35 -> kural:588 type=AGREES
 Note: Kural 588 says to confirm what one spy reports through another (ஒற்றினால் ஒற்றி); Iniyavai calls sweet for kings learning facts ஒற்றினான் ஒற்றி.
@@ -697,7 +697,7 @@ Marker's fields: domain: all
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kural:1249 -> kural:1130 type=TENSION
 Note: In 1130 she uses 'he lives within me' to refute the town's gossip. In 1249 she uses the same fact against her own heart, to stop it from leaving.
@@ -766,7 +766,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இன்னா இயைக இனிய ஒழிகென்று / தன்னையே தானிரப்பத் தீர்வதற் - கென்னைகொல் / காதல் கவற்றும் மனத்தினாற் கண்பாழ்பட்டு / ஏதி லவரை இரவு.
 Pope: When a man himself, begs of himself, saying, ‘Let troubles come, let joys depart!' the sting of poverty is extracted; why then, for this purpose, should any one, his mind agitated with desire, and his eye wasted with weeping, beg of strangers ?
 Marked reading: When poverty can be ended by asking of oneself, 'let pain come, let pleasures go', why should anyone, with a mind racked by desire and eyes sunk, go begging of strangers?
-Marker's nuance: Mudaliar divides தானிரப்ப two ways: தான் நிரப்ப, filling oneself with contentment, or தான் இரப்ப, begging of oneself. Pope takes the second and Shanmuganar the first. On either reading the cure for poverty is inward: consenting to hardship removes the want that drives begging.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK elathi:36 -> kural:226 type=DEVELOPS
 Note: Kural 226 calls removing the hunger of the destitute the place to store wealth; Elathi 36 names whom to feed (the lame, the blind, the mute, the kinless, the unlearned) and says the gods will desire such givers.

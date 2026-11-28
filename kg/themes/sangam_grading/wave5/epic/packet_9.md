@@ -1451,7 +1451,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:230 -> purananuru:5 type=DEVELOPS
 Note: Given audience by the Chera, Nariveruuthalaiyar asks for nothing and tells him to guard the realm with grace and love; offered jewels, land and treasure, Neelakesi refuses them and tells the king to keep to the path of dharma.
@@ -1613,7 +1613,7 @@ Marker's event: None
 Tamil: புதுப்புனலும் பூங்குழையார் நட்பும் இரண்டும் / விதுப்புற நாடின்வே றல்ல - புதுப்புனலும் / மாரி அறவே அறுமே, அவரன்பும் / வாரி அறவே அறும்.
 Pope: ‘The mountain freshed, and the love of those adorned With pendant jewels rare examined calmly prove To differ nought: that fails when rains that feed it fail; And love of these fails too, when income fails !’ ------------
 Marked reading: Fresh floodwater and the friendship of women with fine earrings, examined calmly, are no different: the flood ends when the rain ends, and their love ends when the income ends.
-Marker's nuance: Mudaliar records a second reading of விதுப்பு அற, 'without desire', which would make the examiner a man no longer infatuated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:807 -> kural:5 type=QUALIFIES
 Note: Kural 5 says both kinds of deed, born of darkness, do not cling to those devoted to the Lord's praise; 807 says good and bad deeds and their fruits are qualities of the soul, or birth and release mean nothing.

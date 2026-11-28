@@ -30,6 +30,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import witness_rights as rights  # noqa: E402
+
 OUT = ROOT / "public"
 MARK = OUT / ".built-by-build_publish"
 
@@ -120,6 +123,27 @@ def fragment_to_page(rel):
     return SKELETON % (frag[:head_end], frag[head_end:])
 
 
+def public_unarvu(page):
+    """Project the embedded verse readings and link annotations for public display."""
+    assignments = list(re.finditer(r"(?m)^\s*const\s+GRAPH\s*=\s*", page))
+    if len(assignments) != 1:
+        raise ValueError("Unarvu must contain one embedded GRAPH")
+    start = assignments[0].end()
+    graph, end = json.JSONDecoder().raw_decode(page, start)
+    if not page[end:].lstrip().startswith(";"):
+        raise ValueError("Unarvu GRAPH must be a JSON literal")
+    for vid, verse in graph["verses"].items():
+        verse["reading"] = rights.public_reading(vid, verse["reading"])
+    for link in graph["dialectics"]:
+        books = {link[key].partition(":")[0] for key in ("a", "b")}
+        for key in ("note", "topic", "lens_en", "lens_ta"):
+            if any(not rights.public_passage(link[key], book) for book in books):
+                link[key] = ("இந்தக் குறிப்பு வெளியிடப்படவில்லை." if key == "lens_ta"
+                             else "Link note withheld from public display.")
+    data = json.dumps(graph, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return page[:start] + data + page[end:]
+
+
 def main():
     if OUT.exists():
         if not MARK.exists():
@@ -150,7 +174,7 @@ def main():
 
     # Nilai v1 and Unarvu: artifact fragments made whole pages
     write_page(fragment_to_page("site/nilai.html"), "site/nilai.html")
-    write_page(fragment_to_page("site/unarvu.html"), "site/unarvu.html")
+    write_page(public_unarvu(fragment_to_page("site/unarvu.html")), "site/unarvu.html")
 
     # the Tamil Corpus Atlas
     atlas = (ROOT / "viz/index.html").read_text(encoding="utf-8")

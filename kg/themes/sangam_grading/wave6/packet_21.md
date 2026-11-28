@@ -232,7 +232,7 @@ Marker's event: None
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:244 -> kural:255 type=QUALIFIES
 Note: The couplet says a life lives on not eating flesh and keeps hell closed; the verse adds worldly beauty, victory and birth.
@@ -255,7 +255,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண / அண்ணாத்தல் செய்யாது அளறு
 Pope: Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).
 Marked reading: The standing of life lies in not eating flesh; if one eats, hell doesn't open its mouth.
-Marker's nuance: The image is of a mouth that has swallowed and won't open to release. Parimelazhagar offers a population argument for உயிர்நிலை: creatures that are eaten dwindle while others multiply. Kalaignar takes அளறு as a mud pit, not the hell of the older commentators.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:2101 -> kural:347 type=QUALIFIES
 Note: 2101 shows the princes wailing as the crown falls from the lord; Kural 347 says griefs hold those who hold attachment.
@@ -486,7 +486,7 @@ Marker's event: The wives collapse on the field and beat their faces.
 Tamil: கணம்கொண்டு சுற்றத்தார் கல்லென் றலறப் / பிணம்கொண்டு காட்டுய்ப்பார்க் கண்டும் - மணம் கொண்டீண்டு / உண்டுண்டுண் டென்னும் உணர்வினால் சாற்றுமே / டொண்டொண்டொ டென்னும் பறை.
 Pope: To him, who, although he sees them bear the corpse to the burning ground, while friends in troops loudly lament, boldly asserts that wedded life is bliss on earth, the funeral drum speaks out, and mocks his vain utterance.
 Marked reading: To the one who sees kin wailing in crowds as a corpse is carried to the burning ground, yet marries and believes there is joy here, the funeral drum answers with its டொண் டொண் டொண்.
-Marker's nuance: The poem sets the man's 'உண்டு உண்டு உண்டு' (there is, there is) against the drum's 'டொண் டொண் டொண்'; Mudaliar calls the drum's reply a poetic fancy. Pope's 'mocks his vain utterance' paraphrases that echo.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:148 -> manimekalai:19:93-106 type=SAME_IMAGE
 Note: Both epics put a king with his beloved in a built pleasure-park of hills, falls, pools and deer.
@@ -620,7 +620,7 @@ Marker's event: Padumai begs the goddesses to bring her lover back.
 Tamil: ஊடலின் உண்டாங்கோர் துன்பம் புணர்வது / நீடுவ தன்று கொல் என்று
 Pope: The doubt as to whether intercourse would take place soon or not, creates a sorrow (even) in feigned dislike.
 Marked reading: The man says there is one pain even within sulking: the worry about whether union will be delayed or not.
-Marker's nuance: This is where the game has its risk. Parimelazhagar takes it as the worry that union will be put off, and Kalaignar as a worry that the time for union will shrink. In either case, the player can't be sure the quarrel will end in time.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:2 -> civaka_cintamani:2 type=SAME_IMAGE
 Note: Both praise the Jain god as light: the Soolamani's light of the world above after splitting the deeds, the Cintamani's holy form that blazes brighter than flame.
@@ -869,7 +869,7 @@ Marker's event: At the height of his reign Civakan hears the dharma and renounce
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1382 -> soolamani:1379 type=DEVELOPS
 Note: 1382 begins the speech that 1379 announces when Kanaka Chitran steps in and speaks.
@@ -916,7 +916,7 @@ Marker's event: Wardens carve meat-eaters limb by limb and feed them the pieces.
 Tamil: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண / அண்ணாத்தல் செய்யாது அளறு
 Pope: Not to eat flesh contributes to the continuance of life; therefore if a man eat flesh, hell will not open its mouth (to let him escape out, after he has once fallen in).
 Marked reading: The standing of life lies in not eating flesh; if one eats, hell doesn't open its mouth.
-Marker's nuance: The image is of a mouth that has swallowed and won't open to release. Parimelazhagar offers a population argument for உயிர்நிலை: creatures that are eaten dwindle while others multiply. Kalaignar takes அளறு as a mud pit, not the hell of the older commentators.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:12 -> pattupattu:2:218-231 type=SAME_IMAGE
 Note: Both set the regions of the Tamil land together in one country: the four regions mingled here, the tunes and creatures of each region exchanged there.

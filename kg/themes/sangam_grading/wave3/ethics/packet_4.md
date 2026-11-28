@@ -219,7 +219,7 @@ Marker's fields: domain: householder
 Tamil: செல்விருந்து ஓம்பி வருவிருந்து பார்த்திருப்பான் / நல்வருந்து வானத் தவர்க்கு
 Pope: He who, having entertained the guests that have come, looks out for others who may yet come, will be a welcome guest to the inhabitants of heaven.
 Marked reading: One who tends the guest who is leaving and watches for the guest to come will be a good guest to those in the sky.
-Marker's nuance: The host becomes the guest in heaven, and the verse has an elegant reciprocity. Manakkudavar gives 'watching' a concrete rule: not eating without a guest. Kalaignar's 'those in the sky of renown' removes the literal heaven that Parimelazhagar assumes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:50 -> kural:55 type=DEVELOPS
 Note: Kural 55 says the wife who worships her husband makes it rain at her word; Thirikadugam says the wife who crosses the bounds of the house cuts the rain off.
@@ -243,7 +243,7 @@ Marker's fields: domain: all; count word: இம்மூவர்
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:68 -> kural:333 type=DEVELOPS
 Note: The Kural says wealth does not stay, so do at once what stays; the verse lists giving to the needy and the path of one who considers impermanence side by side.
@@ -286,7 +286,7 @@ Marker's fields: domain: all
 Tamil: நல்ல குலமென்றும் தீய குலமென்றும் / சொல்லள வல்லால் பொருளில்லை - தொல்சிறப்பின் / ஒண்பொரு ளொன்றோ தவம்கல்வி யாள்வினை / என்றிவற்றான் ஆகும் குலம்.
 Pope: When men speak of 'good caste' and 'bad caste' it is a mere form of speech, and has no real meaning. Not even by possessions, made splendid by ancient glories, but by self-denial, learning, and energy is Caste determined.
 Marked reading: 'Good caste' and 'bad caste' are only words with nothing behind them; not long-famous wealth but austerity, learning and effort are what make a lineage.
-Marker's nuance: A strong claim from a Jain text that questions birth rank. Shanmuganar takes ஒண்பொருள் ஒன்றோ as asking whether fine wealth alone suffices; Pope reads it as 'not even by possessions'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:94 -> acharakkovai:1 type=QUALIFIES
 Note: Acharakkovai 1 names learning as one of eight seeds of ஆசாரம்; Nanmanikkadigai says ஆசாரம் is learning.
@@ -516,7 +516,7 @@ Marker's fields: domain: all
 Tamil: ஈட்டலும் துன்பமற் றீட்டிய வொண்பொருளைக் / காத்தலும் ஆங்கே கடுந்துன்பம் - காத்தல் / குறைபடில் துன்பம் கெடில்துன்பம் துன்பக்கு / உறைபதி மற்றைப் பொருள்.
 Pope: Gathering it together is trouble, and even so the guarding of resplendent wealth is severe trouble. If the guarded heap diminish, it is trouble. If it perish, it is trouble. Wealth is trouble's very dwelling-place! ---------------
 Marked reading: Gaining wealth is suffering, guarding it is bitter suffering, its dwindling is suffering and its loss is suffering: wealth is the very dwelling place of suffering.
-Marker's nuance: The verse speaks of wealth itself, not only the miser's, though the chapter setting is not giving. Every stage, from earning to loss, is suffering, so no stage is safe. Shanmuganar's commentary is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:34 -> kural:560 type=DEVELOPS
 Note: Kural 560 says the six-duty brahmins forget their texts when the king fails to guard; Thirikadugam sets the brahmin who has paid his debts beside the just king and orderly people as the world.
@@ -620,7 +620,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கரவாத திண்ணன்பின கண்ணன்னார் கண்ணும் / இரவாது வாழ்வதாம் வாழ்க்கை - இரவினை / உள்ளுங்கால் உள்ளம் உருகுமால் என்கொலோ / கொள்ளுங்கால் கொள்வார் குறிப்பு.
 Pope: To live asking naught even from those dear as an eye, whose love is sure, and who never refuse, is happy life. Since the mind dissolves in shame at the very thought of beggary,— when men receive alms, what are the receivers' thoughts, I pray ?
 Marked reading: Real living is to live without asking even of those dear as one's eyes, whose love is firm and who hold nothing back; the heart melts at the mere thought of begging, so what must the asker feel at the moment of taking?
-Marker's nuance: The last line moves from the giver to what the receiver feels while taking. Mudaliar reads கொள்வார் குறிப்பு as the taker's state of mind; Shanmuganar names it as shame.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:67 -> muthumozhikkanchi:68 type=QUALIFIES
 Note: 67 denies greatness to one who cannot bear lowliness; 68 swaps the two words and denies lowliness to one who cannot bear greatness.
@@ -759,7 +759,7 @@ Marker's fields: domain: all
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK innaa_narpathu:35 -> innaa_narpathu:27 type=DEVELOPS
 Note: 27 counts beauty in those without means as painful; 35 counts a handsome man who is a fool as painful.
@@ -1086,7 +1086,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK elathi:23 -> elathi:22 type=DEVELOPS
@@ -1175,7 +1175,7 @@ Marker's fields: domain: householder
 Tamil: பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை
 Pope: The chief of all (the virtues) which authors have summed up, is the partaking of food that has been shared with others, and the preservation of the mainfold life of other creatures.
 Marked reading: Sharing one's food and sustaining many lives is the chief of all that the authors have gathered.
-Marker's nuance: Inside a chapter on not killing, the crown goes to a positive act of feeding, so non-harm here isn't only refraining. Parimelazhagar assigns the summary to renunciants, Manakkudavar says it is good for all faiths, and Kalaignar reads an egalitarian creed into it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of domain, items, norm and the Pazhamozhi story (31 verses)
 

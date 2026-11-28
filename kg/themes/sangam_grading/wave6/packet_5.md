@@ -228,7 +228,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: புதுப்புனலும் பூங்குழையார் நட்பும் இரண்டும் / விதுப்புற நாடின்வே றல்ல - புதுப்புனலும் / மாரி அறவே அறுமே, அவரன்பும் / வாரி அறவே அறும்.
 Pope: ‘The mountain freshed, and the love of those adorned With pendant jewels rare examined calmly prove To differ nought: that fails when rains that feed it fail; And love of these fails too, when income fails !’ ------------
 Marked reading: Fresh floodwater and the friendship of women with fine earrings, examined calmly, are no different: the flood ends when the rain ends, and their love ends when the income ends.
-Marker's nuance: Mudaliar records a second reading of விதுப்பு அற, 'without desire', which would make the examiner a man no longer infatuated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:212 -> kural:448 type=DEVELOPS
 Note: Kural 448 says a king without rebukers perishes even with no enemy; the king hears Rudradattan's rebuke, rejects it, and the counsellor withdraws.
@@ -421,7 +421,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நிலையாமை நோய்மூப்புச் சாக்காடென் றெண்ணித் / தலையாயார் தங்கருமம் செய்வார் - தொலைவில்லாச் / சத்தமும் சோதிடமும் என்றாங் கிவைபிதற்றும் / பித்தரின் பேதையார் இல்.
 Pope: The chief of men reflect on change, disease, old age, and death, and do their needful work. Those who raving teach the endless round of sevenfold science, and the lore of stars, are maddest of the foolish throng.
 Marked reading: The best of people reflect on impermanence, disease, old age and death and do the work that is truly theirs; none are more foolish than the madmen who prattle endlessly of சத்தம் and astrology.
-Marker's nuance: The target is not learning as such but study that never ends, pursued in place of what death makes urgent. 'Their own work' (தங்கருமம்) echoes Kural 266, which Mudaliar quotes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1824 -> kural:380 type=DEVELOPS
 Note: 1824 says the herald's showing was needless because her lot of enjoyment had already ripened; Kural 380 asks what is stronger than fate, which reaches first even when one tries another way.
@@ -612,7 +612,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: முகைமொக்குள் உள்ளது நாற்றம்போல் பேதை / நகைமொக்குள் உள்ளதொன் றுண்டு
 Pope: There is something in the unmatured smile of this maid like the fragrance that is contained in an unblossomed bud.
 Marked reading: The man says there is something within the bud of this girl's smile, like the scent within a closed bud.
-Marker's nuance: It's a companion to 1273, except that here nothing shows: scent inside a bud can't be perceived, so his certainty about it is a matter of faith. Manakkudavar sets it in courtship, with the man telling his own heart that her smile promises joy, and Kalaignar says the smile holds the memory of her lover.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:783 -> kural:773 type=DEVELOPS
 Note: Kural 773 calls help to a foe in trouble the cutting edge of valour; 783 has the companions cripple a chariot and then bid its charioteer yoke fresh horses.
@@ -704,7 +704,7 @@ Marker's event: Kantukkatan, crushed by the refusal, takes strength from an asce
 Tamil: கூற்றம் குதித்தலும் கைகூடும் நோற்றலின் / ஆற்றல் தலைப்பட் டவர்க்குல்
 Pope: Those who have attained the power which religious discipline confers, will be able also to pass the limit of Yama, (the God of death).
 Marked reading: Even leaping past death becomes possible for those who have attained the power of austerity.
-Marker's nuance: Parimelazhagar notes the 'even' can signal how nearly impossible it is. Manakkudavar illustrates with Markandeya, which is his example and isn't in the verse. Kalaignar takes it as conquering death through steadfastness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK naga_kumara_kaviyam:3 -> naladiyar:151 type=QUALIFIES
 Note: The Naladiyar says the noble cannot bear one stain as the moon bears its spot; the poet asks that one smoky flaw not make the lamp be thrown away.
@@ -747,7 +747,7 @@ Marker's event: The king leaves eight lords to guard Rathanupuram and orders his
 Tamil: படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் / உடையான் அரசருள் ஏறு
 Pope: He who possesses these six things, an army, a people, wealth, ministers, friends and a fortress, is a lion among kings.
 Marked reading: One who has all six, an army, a people, resources, ministers, allies and a fort, stands among kings as the male leads its herd.
-Marker's nuance: ஏறு names the male of a species, not specifically a lion. Pope's and Kalaignar's lion is an interpretive choice. Parimelazhagar presses ஆறும்: lacking even one limb, royal policy doesn't function.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:2079 -> naladiyar:53 type=QUALIFIES
 Note: 2079 has the king's own ministers urge him to give up the crown for the austerity that ends the disease of birth; Naladiyar 53 says the best people, seeing that home, youth, wealth and strength do not last, renounce them without delay.
@@ -770,7 +770,7 @@ Marker's event: The ministers urge Payapati to lay down his crown and renounce.
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2796 -> civaka_cintamani:27 type=DEVELOPS
 Note: 2796 says taking and guarding the earth is pain for kings; 27 says Civakan, fearing kingship like a snake struck by thunder, renounces after hearing dharma.
@@ -962,7 +962,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே / செல்வத்தைத் தேய்க்கும் படை
 Pope: Will not the tears, shed by a people who cannot endure the oppression which they suffer (from their king), become a saw to waste away his wealth ?
 Marked reading: Are not the tears shed by those who can't bear their affliction the weapon that wears away wealth?
-Marker's nuance: தேய்க்கும் is slow wearing: tears work like an abrasive. Parimelazhagar sees a saw and a tree in it, and says the real agent is the sin of causing affliction, shifted onto the tears. So he supplies a moral mechanism the verse leaves unstated. Kalaignar has the tears destroy the regime, though the verse says wealth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:396 -> kural:261 type=QUALIFIES
 Note: The couplet defines penance as bearing the pain that comes; the ascetic's penance gives way under the hunger-fire and he goes to the city to eat.
@@ -985,7 +985,7 @@ Marker's event: During his penance the ascetic is struck by the elephant-fire hu
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1389 -> kural:361 type=QUALIFIES
 Note: The Kural calls craving the seed that yields unceasing birth; the friend's tree has ignorance as its seed and desire as its root.
@@ -1008,7 +1008,7 @@ Marker's event: None
 Tamil: அவாஎன்ப எல்லா உயிர்க்கும் எஞ் ஞான்றும் / தவாஅப் பிறப்பீனும் வித்து
 Pope: (The wise) say that the seed, which produces unceasing births, at all times, to all creatures, is desire.
 Marked reading: They say craving is the seed that, for all beings at all times, produces unceasing birth.
-Marker's nuance: என்ப, 'they say', is read by Parimelazhagar as marking agreement among all schools. He supplies a mechanism: at death, craving carries the life to its next state. Kalaignar keeps the seed but removes birth.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:270 -> siddhar:279 type=QUALIFIES
 Note: Pattinathar asks how many mothers, wives, children and births he has had and has yet to have, and cries to the lord of Ekambam; Saccandan reckons births past the sands of the shore and tells his wife kinship lasts two days.

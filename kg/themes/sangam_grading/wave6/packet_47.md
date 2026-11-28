@@ -361,7 +361,7 @@ Marker's event: None
 Tamil: கொலைஞர் உலையேற்றித் தீமடுப்ப ஆமை / நிலையறியா தந்நீர்ப் படிந்தாடி யற்றே / கொலைவல் பெருங்கூற்றம் கோள்பார்ப்ப ஈண்டை / வலையகத்துச் செம்மாப்பார் மாண்பு.
 Pope: While the turtle's murderers have put it into the pot, and kindled fire beneath, it sports unconscious of its fate: such is their worth who joy entangled in life's not, while death, the mighty murderer, waits to seize them.
 Marked reading: As a turtle put in a pot by its killers, with the fire lit beneath, plays in the water without knowing its state, so are those who revel in this world's net while Death, the great killer, waits for the moment to seize them.
-Marker's nuance: The water the turtle enjoys is what will kill it, just as the world's pleasures are the net. Mudaliar notes that மாண்பு ('worth') is used ironically.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1547 -> kural:261 type=QUALIFIES
 Note: Both define tavam.
@@ -385,7 +385,7 @@ Marker's event: The wayfarer expounds his riddle to Civakan as a sermon on the l
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2745 -> tirumanthiram:114 type=TENSION
 Note: Tirumanthiram 114 has Nandi cut away the tarnish and open the eye of grace so that a light shows that nothing can darken; 2745 asks a Jain ascetic's grace to clear the darkness of karma.
@@ -851,7 +851,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:458 -> kural:1085 type=SAME_IMAGE
 Note: Kural 1085 asks whether the young woman's look is Death, an eye or a doe; verse 458 says the women's long dark eyes are skilled at killing.
@@ -1083,7 +1083,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இரும்பார்க்குங் காலராய் ஏதிலார்க் காளாய்க் / கரும்பார் கழனியுள் சேர்வர் - சுரும்பார்க்கும் / காட்டுளாய் வாழுஞ் சிவலும் குறும்பூமும் / கூட்டுளாய்க் கொண்டுவைப் பார்.
 Pope: Their legs in iron bound, as slaves to alien lords they will till the black and barren soil, who snared and kept in cages partridges and quails, that dwell in wilds where beetles hum amid the flowers.
 Marked reading: Those who catch partridges and quails that live in the humming forest and keep them in cages will go, with irons clanking on their legs, as slaves to strangers into the fields.
-Marker's nuance: The punishment mirrors the crime: those who confined free birds are themselves confined and made to serve. Mudaliar reads கரும்பு ஆர் கழனி as sugarcane fields, and as an alternative as barren and fertile lands; Pope follows the barren reading. Shanmuganar places the punishment in the next birth; the verse doesn't say when.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:257 -> kural:1081 type=QUALIFIES
 Note: The Kural's bewildered first sight is here mutual and immediate.
@@ -1104,7 +1104,7 @@ Marker's event: The prince and Madanamanjikai fall in love at the sight and unit
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of claims and echoes (107 units)
 

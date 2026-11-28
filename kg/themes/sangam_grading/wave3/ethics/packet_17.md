@@ -33,7 +33,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: செல்விருந்து ஓம்பி வருவிருந்து பார்த்திருப்பான் / நல்வருந்து வானத் தவர்க்கு
 Pope: He who, having entertained the guests that have come, looks out for others who may yet come, will be a welcome guest to the inhabitants of heaven.
 Marked reading: One who tends the guest who is leaving and watches for the guest to come will be a good guest to those in the sky.
-Marker's nuance: The host becomes the guest in heaven, and the verse has an elegant reciprocity. Manakkudavar gives 'watching' a concrete rule: not eating without a guest. Kalaignar's 'those in the sky of renown' removes the literal heaven that Parimelazhagar assumes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:27 -> kural:805 type=DEVELOPS
 Note: The Kural reads a friend's hurtful act as folly or great intimacy; the line extends forbearance to good kin who fail to do what they should.
@@ -77,7 +77,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சிதலை தினப்பட்ட ஆல மரத்தை / மதலையாய் மற்றதன் வீழுன்றி யாங்குக் / குதலைமை தந்தைகண் தோன்றிற்றான் பெற்ற / புதல்வன் மறைப்பக் கெடும்.
 Pope: If the banyan's trunk be eaten by the gnawing ant, its 'branch root' bears it up, like a buttress; even so, when decay appears in the sire, the son he has begotten shall hide it, and weakness is no more.
 Marked reading: When termites have eaten the banyan, its aerial roots stand as pillars and hold it up; so when weakness shows in a father, the son he begot covers it and it disappears.
-Marker's nuance: Mudaliar notes that மதலை, the prop, also means a son, so the image and the claim share a word.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:43 -> naladiyar:101 type=SAME_IMAGE
 Note: Naladiyar 101 pictures an old deed seeking out its doer as a calf finds its mother among many cows; the verse calls one's former deed one's mother.
@@ -103,7 +103,7 @@ Marker's fields: domain: all
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:58 -> kural:826 type=AGREES
 Note: 58 warns two allied kings against outsiders who come between them 'seeming good, seeming kind, seeming to follow the old ways'; Kural 826 says the words of the unreconciled, though they speak good things like friends, are soon seen through.
@@ -385,7 +385,7 @@ Marker's fields: domain: householder; count word: இவைமூன்றும
 Tamil: எறியென் றெதிர்நிற்பாள் கூற்றம் சிறுகாலை / அட்டில் புகாதாள் அரும்பிணி - அட்டதனை / உண்டி யுதவாதாள் இல்வாழ்பேய் இம்மூவர் / கொண்டானைக் கொல்லும் படை.
 Pope: Death is the wife that stands and dares her spouse to strike! Disease is she who enters not the kitchen betimes! Demon domestic is she who cooks and gives no alms! These three are swords to slay their lords !
 Marked reading: The wife who stands up to her husband saying 'strike me' is Death; the one who doesn't go into the kitchen at dawn is an incurable disease; the one who doesn't serve the food she has cooked is a demon in the house; these three are weapons that kill the man who took them.
-Marker's nuance: Pope's 'gives no alms' makes the third fault a failure of charity. Both commentators make it a failure to serve the husband, and Mudaliar adds that she eats the food herself.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:44 -> kural:1019 type=AGREES
 Note: Kural 1019 says lasting shamelessness burns every good; the verse says fortune perishes the moment shame is lost.
@@ -604,7 +604,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இல்லாமை கந்தா இரவு துணிந்தொருவர் / செல்லாரும் அல்லர் சிறுநெறி - புல்லா / அகம்புகுமின் உண்ணுமின் என்பவர்மாட் டல்லான் / முகம்புகுதல் ஆற்றுமோ மேல்?
 Pope: There will never be wanting those who, with their destitution as their support (making it their excuse), will venture upon mendicancy, and tread the way of humiliation; but will the noble-minded man enter (as a suppliant) the presence of any save of those who will embrace him and say, 'Enter my dwelling, eat of my food ?'
 Marked reading: Some, leaning on their poverty, will dare to beg and take the mean road, but the worthy go before no one except those who embrace them and say 'come in, eat'.
-Marker's nuance: Mudaliar reads முகம் புகுதல் as putting up with a patron's frown, and Shanmuganar as showing one's own face to a patron. Either way, the only giver the worthy approach is one who receives them as a guest.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK innaa_narpathu:13 -> kural:890 type=DEVELOPS
 Note: Kural 890 likens living with those not in accord to living with a snake in a hut; Innaa 13 counts a house where people like a disease live as painful.
@@ -808,7 +808,7 @@ Marker's fields: domain: all; count word: இம்மூன்றும்
 Tamil: பொருட்பெண்டிர் பொய்ம்மை முயக்கம் இருட்டறையில் / ஏதில் பிணந்தழீஇ அற்று
 Pope: The false embraces of wealth-loving women are like (hired men) embracing a strange corpse in a dark room.
 Marked reading: The false embrace of women of wealth is like embracing a stranger's corpse in a dark room.
-Marker's nuance: A quick reader takes the client to be holding a corpse, as Pope's couplet does. Parimelazhagar and Kalaignar make the woman the embracer: she is the hired bearer, and the unwanted client is the corpse she handles for pay. On that reading the disgust is hers, which complicates the chapter's usual stance.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kural:1141 -> kural:183 type=TENSION
 Note: 183 says that it is better to die than to live by backbiting, because it is a false kind of life. In 1141 backbiting is what keeps someone else alive.
@@ -843,7 +843,7 @@ Marker's fields: domain: all
 Tamil: சாதலின் இன்னாத தில்லை இனிததூஉம் / ஈதல் இயையாக் கடை
 Pope: Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.
 Marked reading: Nothing is more bitter than dying, yet even that is sweet when giving is out of reach.
-Marker's nuance: The chapter's last ranking sets giving above life. Parimelazhagar's reason is that it frees one from a bodily burden no use to anyone. This is hyperbole about value, not advice to die, and Kalaignar softens it to a comparison of pains.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:8 -> neelakesi:45 type=DEVELOPS
 Note: The invocation's demons who lost their god's refuge are, in the story, the demons who complain to Neelakesi that the sage stopped their offerings.

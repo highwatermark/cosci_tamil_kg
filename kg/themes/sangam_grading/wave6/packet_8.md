@@ -142,7 +142,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:281 -> yasodhara_kaviyam:280 type=TENSION
 Note: 280 has the king resolve to offer his own head; 281 says that to destroy one's own life is not grace.
@@ -339,7 +339,7 @@ Marker's event: An adulterer in hell embraces a glowing copper woman.
 Tamil: காணின் குடிப்பழியாம் கையுறின் கால்குறையும் / ஆணின்மை செய்யுங்கால் அச்சமாம் - நீள்நிரயத் / துன்பம் பயக்குமால் துச்சாரி, நீகண்ட / இன்பம் எனக்கெனைத்தால் கூறு.
 Pope: If any one see, disgrace lights on the house; if any hand should seize, leg's maimed; in the doing of the shameful deed is dread; it yields as fruit vast hell's affliction : tell me, O profligate, what measure of delight is thine ?
 Marked reading: If seen, the family is disgraced; if caught, a leg is cut off; the unmanly act itself is fear; and it yields long suffering in hell: tell me, profligate, what pleasure did you find?
-Marker's nuance: Mudaliar reads ஆணின்மை as the absence of the qualities that make a man, so the adulterer's daring is renamed unmanliness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2789 -> civaka_cintamani:943 type=DEVELOPS
 Note: 2789 sends those who revile ascetics and the sinful to animal birth; 943 tells a dog that, leaving its dog's body, it will gain a god's body through the mantra.
@@ -978,7 +978,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:323 -> udayana_kumara_kaviyam:318 type=DEVELOPS
 Note: The teaching the ascetics arrive to give in 318 is heard in 323.

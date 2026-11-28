@@ -51,7 +51,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பொன்னிறச் செந்நெல் பொதியொடு பீள்வாட / மின்னொளிர் வானங் கடலுள்ளுங் கான்றுகுக்கும் / வெண்மை யுடையார் விழுச்செல்வம் எய்தியக்கால் / வண்மையும் அன்ன தகைத்து.
 Pope: While the red paddy's golden germ is parched within the ear and dies, the cloud gleaming with lightnings pours forth its treasures on the sea. When silly men gain ample wealth, even so are their liberal gifts bestowed !
 Marked reading: While the golden red paddy withers in the ear, the lightning-lit cloud pours its rain into the sea; the giving of fools who come into great wealth is of the same kind.
-Marker's nuance: The fault is not that fools never give but that they give where it is not needed. Mudaliar's 'also' (உம்மை) implies they otherwise do nothing good with wealth either.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:6 -> nanmanikkadigai:64 type=QUALIFIES
 Note: Nanmanikkadigai 64 says the world passes over the elder who grew old unlearned and praises the young one who learned; Pazhamozhi 6 also has a young man outdo his elders, but by birth, not study.
@@ -102,7 +102,7 @@ Marker's fields: domain: all
 Tamil: இழைத்தநாள் எல்லை இகவா பிழைத்தெரிணஇக் / கூற்றம் குதித்துய்ந்தார் ஈங்கில்லை - ஆற்றப் / பெரும்பொருள் வைத்தீர், வழங்குமின், நாளைத் / தழீஇம் தழீஇம் தண்ணம் படும்.
 Pope: Man's days pass not their assigned bound. None here on earth have ever escaped death's power, made off and got free. O hoarder of ample wealth, dispense it! On the morn the funeral drum will sound.
 Marked reading: The appointed span of days cannot be exceeded and no one here has leapt clear of Death and escaped; you who hold great wealth, give it away, for tomorrow the funeral drum may sound.
-Marker's nuance: Mudaliar glosses the 'appointed day' as the lifespan set by past deeds, and cites Kural 269 for the verb குதித்தல், the very verb the verse uses to deny that anyone escapes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:72 -> acharakkovai:16 type=QUALIFIES
 Note: Verse 16 says the elders are to be worshipped as gods; verse 72 says that in a great house or a temple one does not bow even to them.
@@ -478,7 +478,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: துய்த்துக் கழியான் துறவோர்க்கொன் றீகலான் / வைத்துக் கழியும் மடவோனை - வைத்த / பொருளும் அவனை நகுமே உலகத்து / அருளும் அவனை நகும்.
 Pope: The senseless man who spends not time in enjoyment (of his wealth), and who gives nothing to pions devotees, but hoards and dies, —him his hoarded wealth derides; him all that is gracious in the world derides.
 Marked reading: The fool who neither enjoys his wealth nor gives anything to renunciants, but hoards it and dies, is laughed at by the very wealth he stored, and by the compassion in the world.
-Marker's nuance: The wealth itself is made to mock him: it outlives him and was never used. The gift named is to renunciants (துறவோர்), a pointer to the Jain setting. Shanmuganar's commentary is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:42 -> siddhar:1098 type=TENSION
 Note: Acharakkovai 42 treats the menstrual days as days of no touch and sets the twelve days after the bath apart for the wife; Sivavakkiyar 134 says the monthly pollution is what grows into the body once the months stop, so no birth is free of it.
@@ -601,7 +601,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நல்ல குலமென்றும் தீய குலமென்றும் / சொல்லள வல்லால் பொருளில்லை - தொல்சிறப்பின் / ஒண்பொரு ளொன்றோ தவம்கல்வி யாள்வினை / என்றிவற்றான் ஆகும் குலம்.
 Pope: When men speak of 'good caste' and 'bad caste' it is a mere form of speech, and has no real meaning. Not even by possessions, made splendid by ancient glories, but by self-denial, learning, and energy is Caste determined.
 Marked reading: 'Good caste' and 'bad caste' are only words with nothing behind them; not long-famous wealth but austerity, learning and effort are what make a lineage.
-Marker's nuance: A strong claim from a Jain text that questions birth rank. Shanmuganar takes ஒண்பொருள் ஒன்றோ as asking whether fine wealth alone suffices; Pope reads it as 'not even by possessions'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:299 -> kural:880 type=QUALIFIES
 Note: Kural 880 says those who do not break the pride of hostile men are as good as dead; Pazhamozhi 299 sets the limit, that once the enemy is killed further rage is waste.
@@ -645,7 +645,7 @@ Marker's fields: domain: all
 Tamil: ஆர்த்த அறிவினர் ஆண்டிளைய ராயினும் / காத்தோம்பித் தம்மை அடக்குப - மூத்தொறூஉம் / தீத்தொழிலே கன்றித் திரிதந் தெருவைபோல் / போத்தறார் புல்லறிவி னார்.
 Pope: The thoroughly wise, though young in years, will guard themselves in stern self-repression. The low unwise as age comes on become mature in evil works, and are like reeds wind-shaken, hollow still!
 Marked reading: The fully wise restrain and guard themselves even when young in years, while the petty-minded grow more practised in wrongdoing the older they get and, like the எருவை, never lose their hollowness.
-Marker's nuance: Age is set aside as a cause: wisdom doesn't wait for years, and years don't cure folly. Mudaliar gives two senses for both எருவை and போத்து: a reed that never fills its hollow, or a kite that never sheds its faults. Shanmuganar takes the kite and the faults, and Pope the hollow reed.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:216 -> kural:1005 type=DEVELOPS
 Note: Kural 1005 says those who neither give nor enjoy have nothing even with crores; Pazhamozhi 216 says the drum-proclaimed wealth of such a man is a dog's coconut.
@@ -667,7 +667,7 @@ Marker's fields: domain: king (a lord whose wealth is proclaimed by the drum)
 Tamil: கொடுப்பதூஉம் துய்ப்பதூஉம் இல்லார்க்கு அடுக்கிய / கோடியுண் டாயினும் இல்
 Pope: Those who neither give (to others) nor enjoy (their property) are (truly) destitute, though possessing immense riches.
 Marked reading: Those who neither give nor enjoy have nothing, even with crores upon crores.
-Marker's nuance: An ownership paradox: possession is defined by use. Parimelazhagar says giving is named first because virtue outranks pleasure. Kalaignar fuses the two: those not happy in giving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:149 -> kural:442 type=TENSION
 Note: Kural 442 bids one cherish as support those who remove an affliction that has come and guard against one to come; Pazhamozhi 149 says one need not seek helpers at all, since each is his own physician.

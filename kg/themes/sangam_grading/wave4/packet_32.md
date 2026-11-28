@@ -84,7 +84,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalittokai:74 -> kural:580 type=TENSION
 Note: Kural 580 praises those who, wanting a refinement worth loving, see poison poured and drink it; Kalittokai 74 calls the women who trust the husband's words though they see his graceless ways deluded, like those who eat poison knowing it kills.
@@ -192,7 +192,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: செல்விருந்து ஓம்பி வருவிருந்து பார்த்திருப்பான் / நல்வருந்து வானத் தவர்க்கு
 Pope: He who, having entertained the guests that have come, looks out for others who may yet come, will be a welcome guest to the inhabitants of heaven.
 Marked reading: One who tends the guest who is leaving and watches for the guest to come will be a good guest to those in the sky.
-Marker's nuance: The host becomes the guest in heaven, and the verse has an elegant reciprocity. Manakkudavar gives 'watching' a concrete rule: not eating without a guest. Kalaignar's 'those in the sky of renown' removes the literal heaven that Parimelazhagar assumes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:306 -> akananuru:38 type=SAME_IMAGE
 Note: Both describe the reaped millet field as a broken stalk-head stubble in nearly the same words (பொறை இறுத்த கோல் தலை இருவி; குலவுப்பொறை யிறுத்த கோல்தலை மருவி), and both picture the man finding it empty and sad (பைதல்; பைதலன்).
@@ -425,7 +425,7 @@ Marker's fields: domain: all; count word: இம்மூன்றும்
 Tamil: எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண் டும் / கண்ணென்ப வாழும் உயிர்க்கு
 Pope: Letters and numbers are the two eyes of man.
 Marked reading: What are called numbers and what are called letters, these two, are called the eyes of living beings.
-Marker's nuance: The verse says வாழும் உயிர்க்கு and doesn't restrict it. Parimelazhagar limits it to beings of special understanding and treats the two as tools for seeing the aims of life; Kalaignar goes further and makes them the test of being alive at all.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:290 -> kural:1103 type=DEVELOPS
 Note: Both have the man in love rank a small favour of the beloved above the highest good: Kural 1103 asks whether the world of the lotus-eyed god is sweeter than sleep in her soft arms; Ainkurunuru 290 says parrots merely looked at and shooed by the hill girl are more fortunate than a just king.
@@ -466,7 +466,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அரும்பவிழ் தாரினான் எம்அருளும் என்று / பெரும்பொய் உரையாதி, பாண - கரும்பின் / கடைக்கண் அனையம்நாம் ஊரற் கதனால் / இடைக்கண் அனையார்க் குரை.
 Pope: 'Minstrel , utter not a gross falsehood, saying that he who wears a garland of opening buds will favour us!’ ‘To the lord of the town we are as the (tasteless) tip of the sugar-cane ; therefore, tell (such a tale) to them who are like its middle (sweet, juicy) joints.'
 Marked reading: Minstrel, don't tell the great lie that the man with the garland of opening buds will be kind to us; to the lord of the town we are like the end joints of the sugar-cane, so tell it to those who are like the middle joints.
-Marker's nuance: Mudaliar gives the situation: the husband, back from a courtesan and refused, sends the minstrel to soothe her, and she mocks the messenger.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:210 -> kural:241 type=DEVELOPS
 Note: Natrinai 210 says grand speech and harsh riding are not wealth, only the fruit of deeds, and the wealth of the worthy is a gentle-eyed nature; Kural 241 says the wealth of grace is the wealth of wealths, since the base also hold goods.
@@ -802,7 +802,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK natrinai:115 -> akananuru:91 type=DEVELOPS
@@ -1085,7 +1085,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: தொடியொடு தோள்நெகிழ நோவல் அவரைக் / கொடியர் எனக்கூறல் நொந்து
 Pope: I am greatly pained to hear you call him a cruel man, just because your shoulders are reduced and your bracelets loosened.
 Marked reading: The woman tells her friend that with bangles and shoulders slackening, what hurts is hearing him called cruel.
-Marker's nuance: The friend's strategy has backfired. Parimelazhagar spells out the claim: it's not his absence I can't bear, but what you say. Kalaignar widens the accusers from the friend to anyone who sees her. It's the same defence as in 1190.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:331 -> kuruntokai:63 type=QUALIFIES
 Note: In Kuruntokai 63 the man's heart argues that work for wealth must be pressed because the penniless can neither give nor enjoy; in 331 the friend says he goes for wealth he rates above them (நம்மினுஞ் சிறந்த).

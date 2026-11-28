@@ -203,7 +203,7 @@ Marker's nuance: Parimelazhagar points to the word choice: மற்றைய ad
 Tamil: படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் / உடையான் அரசருள் ஏறு
 Pope: He who possesses these six things, an army, a people, wealth, ministers, friends and a fortress, is a lion among kings.
 Marked reading: One who has all six, an army, a people, resources, ministers, allies and a fort, stands among kings as the male leads its herd.
-Marker's nuance: ஏறு names the male of a species, not specifically a lion. Pope's and Kalaignar's lion is an interpretive choice. Parimelazhagar presses ஆறும்: lacking even one limb, royal policy doesn't function.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:193 -> akananuru:199 type=DEVELOPS
 Note: In both the man refuses a journey his heart has resolved on: in 193 he grants the road is easy and names his wife's shoulders as the one thing he cannot leave; in 199 he lets the heart go alone and refuses even a king's restored wealth.
@@ -713,7 +713,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:26 -> akananuru:36 type=SAME_IMAGE
 Note: 26 calls Chezhiyan அடுகளம் வேட்ட, the one who sacrificed the killing field; Akananuru 36 measures the town's gossip by the roar when Chezhiyan at Alankanam களம்வேட்ட, after killing seven kings in one day.
@@ -1751,7 +1751,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: தொடியொடு தோள்நெகிழ நோவல் அவரைக் / கொடியர் எனக்கூறல் நொந்து
 Pope: I am greatly pained to hear you call him a cruel man, just because your shoulders are reduced and your bracelets loosened.
 Marked reading: The woman tells her friend that with bangles and shoulders slackening, what hurts is hearing him called cruel.
-Marker's nuance: The friend's strategy has backfired. Parimelazhagar spells out the claim: it's not his absence I can't bear, but what you say. Kalaignar widens the accusers from the friend to anyone who sees her. It's the same defence as in 1190.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:238 -> akananuru:152 type=SAME_IMAGE
 Note: Both liken the woman's fragrance to the kaanthal flowers of Nalli's hill slopes.

@@ -17,14 +17,14 @@
   },
   "sound_pct": 45.2,
   "sound_or_weak_pct": 95.7,
-  "teaches_failed": 422,
+  "teaches_failed": 423,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 797,
-   "exact": 591,
-   "exact_pct": 74.2,
-   "kappa_sound": 0.58,
-   "disagreements": 100
+   "grade_pairs": 828,
+   "exact": 609,
+   "exact_pct": 73.6,
+   "kappa_sound": 0.576,
+   "disagreements": 101
   },
   "calibration": {
    "links": 280,
@@ -47,11 +47,11 @@
     "teaches_failed": 139,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 95,
-     "exact": 73,
-     "exact_pct": 76.8,
-     "kappa_sound": 0.511,
-     "disagreements": 18
+     "grade_pairs": 104,
+     "exact": 77,
+     "exact_pct": 74.0,
+     "kappa_sound": 0.523,
+     "disagreements": 19
     },
     "calibration": {
      "links": 184,
@@ -66,7 +66,8 @@
     },
     "grader_models": {
      "opus": 418,
-     "sonnet": 13
+     "sonnet": 13,
+     "gpt-6.2-astra": 2
     }
    },
    "akananuru": {
@@ -79,13 +80,13 @@
     },
     "sound_pct": 42.0,
     "sound_or_weak_pct": 95.9,
-    "teaches_failed": 111,
+    "teaches_failed": 112,
     "agreement": {
      "links_graded_more_than_once": 92,
-     "grade_pairs": 474,
-     "exact": 371,
-     "exact_pct": 78.3,
-     "kappa_sound": 0.7,
+     "grade_pairs": 496,
+     "exact": 385,
+     "exact_pct": 77.6,
+     "kappa_sound": 0.681,
      "disagreements": 36
     },
     "calibration": {
@@ -102,7 +103,7 @@
     "grader_models": {
      "opus": 443,
      "sonnet": 19,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 6
     }
    },
    "kalittokai": {
@@ -249,10 +250,10 @@
     "teaches_failed": 160,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 301,
-     "exact": 214,
-     "exact_pct": 71.1,
-     "kappa_sound": 0.489,
+     "grade_pairs": 312,
+     "exact": 225,
+     "exact_pct": 72.1,
+     "kappa_sound": 0.5,
      "disagreements": 39
     },
     "calibration": {
@@ -273,14 +274,14 @@
     },
     "sound_pct": 43.4,
     "sound_or_weak_pct": 96.0,
-    "teaches_failed": 205,
+    "teaches_failed": 206,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 329,
-     "exact": 240,
-     "exact_pct": 72.9,
-     "kappa_sound": 0.507,
-     "disagreements": 50
+     "grade_pairs": 349,
+     "exact": 247,
+     "exact_pct": 70.8,
+     "kappa_sound": 0.495,
+     "disagreements": 51
     },
     "calibration": {
      "links": 280,
@@ -4105,12 +4106,12 @@
    "b": "kuruntokai:34",
    "type": "develops",
    "grade": "weak",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Kuruntokai 34 does say the town would not believe denials (மறுப்பத் தேறலர்) and is answered by the wedding. But பொய்க்கும் இவ்வூரே in Ainkurunuru 154 may mean the man will prove false, and Kuruntokai 34 is marutham, not 'the neythal love story'.",
-   "text_issue": "Ainkurunuru 154 sense flagged uncertain by the marker. | ainkurunuru:154 பொய்க்கும் is ambiguous (the town lies, or the man will prove false) | AK154 flagged uncertain",
+   "text_issue": "Ainkurunuru 154 sense flagged uncertain by the marker. | ainkurunuru:154 பொய்க்கும் is ambiguous (the town lies, or the man will prove false) | AK154 flagged uncertain | ainkurunuru:154 line 4, ‘பொய்க்கும்’, leaves room for a different attachment of the charge of falseness. kuruntokai:34 contains no explicit future promise of marriage. | Ainkurunuru 154.4 leaves room for dispute over பொய்க்கும். Even the town-as-liar reading does not establish the claimed rule.",
    "chapter": 16,
    "book": "ainkurunuru",
    "target_book": "kuruntokai",
@@ -4154,13 +4155,33 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Kuruntokai 34 does say the town would not believe denials (மறுப்பத் தேறலர்) and is answered by the wedding. But பொய்க்கும் இவ்வூரே in Ainkurunuru 154 may mean the man will prove false, and Kuruntokai 34 is marutham, not 'the neythal love story'.",
     "Kuruntokai 34's மறுப்பத் தேறலர் and marriage news do show gossip ended by marriage, but Ainkurunuru 154's பொய்க்கும் இவ்வூரே is ambiguous (the town lies, or he will prove false), and Kuruntokai 34 is marutham, not 'the neythal love story'. The general rule in the teaches is built on an unsure reading.",
     "Kuruntokai 34 does have the town that would not stop and would not believe (ஒறுப்ப ஓவலர் மறுப்பத் தேறலர்), and it ends in கிழவனும் அவனே. But its colophon thinai is marutham, not neythal, and Ainkurunuru 154's பொய்க்கும் may be said of the man. The rule 'the only cure the poets allow is marriage' generalises from two poems.",
-    "AK 154's பொய்க்கும் இவ்வூரே and KT 34's மறுப்பத் தேறலர்...இனியது கேட்டின்புறுக do both touch the town's gossip, and the second turns to marriage news. The note's rule that 'the only cure the poets allow is marriage' is a general claim two poems cannot carry."
+    "AK 154's பொய்க்கும் இவ்வூரே and KT 34's மறுப்பத் தேறலர்...இனியது கேட்டின்புறுக do both touch the town's gossip, and the second turns to marriage news. The note's rule that 'the only cure the poets allow is marriage' is a general claim two poems cannot carry.",
+    "‘யானெவன் செய்கோ பொய்க்கும் இவ்வூரே’ can be heard as the woman's helpless response to town gossip, and the friend in the second poem recalls how little denials achieved, ‘மறுப்பத் தேறலர்’. But ‘கிழவனு மவனே’ identifies the man as the girl's lord, and ‘இன்புறுக’ invites rejoicing. Neither establishes a future wedding as the sole cure, and the second poem is expressly marked மருதம்.",
+    "யானெவன் செய்கோ பொய்க்கும் இவ்வூரே can sustain a woman’s protest against gossip, and மறுப்பத் தேறலர் gives the friend a specific complaint about disbelief. Her இனியது கேட்டின் புறுக is an invitation to rejoice and கிழவனும் அவனே identifies the man. Making marriage the sole cure in a common neythal story overrules the second poem’s marutham colophon and turns the friend’s wish into a reported outcome."
    ],
    "within_group": true
   },
@@ -19485,7 +19506,7 @@
    "b": "kural:1093",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 5,
+   "graders": 7,
    "disagree": false,
    "better_type": "same_image",
    "teaches_holds": false,
@@ -19543,6 +19564,24 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -19550,7 +19589,9 @@
     "The shared gesture is real (இறைஞ்சினாள் / சிறிய இறைஞ்சினள் தலையே). But 230 does not say the gesture was unreadable; பெரிய எவ்வம் யாமிவண் உற only says he suffers, and the Kural's நோக்கினாள் நோக்கி (her look) is absent. 'The maxim is a reading made after the fact' is the marker's inference, not shown by either verse.",
     "The gesture is shared exactly (சிறிய இறைஞ்சினள் தலையே / நோக்கி இறைஞ்சினாள்). But 230 never says the man cannot read it. His பெரிய எவ்வம் may be love-pain after parting, and she checks her tears (பனிவரல் ஒடுக்கி). So 'unreadable' and 'a reading made after the fact' rest on the marker's interpretation, not on the Tamil.",
     "The gesture and verb are shared (இறைஞ்சினள் / இறைஞ்சினாள்), and 230 adds checked tears (பனிவரல் ஒடுக்கி). But the claim that the gesture is 'unreadable' to the man is the marker's reading: பெரிய எவ்வம் யாம் இவண் உற can simply be the pain of love her bowing causes, so 'the maxim is a reading made after the fact' needs a generous reading; 230 also lacks 1093's prior look (நோக்கினாள்).",
-    "Both bow the head (இறைஞ்சினள், இறைஞ்சினாள்), but in 230 the man stays in great pain (பெரிய எவ்வம்) and the poem does not say he read the gesture as unreadable. That the Kural's reading is made after the fact is the marker's."
+    "Both bow the head (இறைஞ்சினள், இறைஞ்சினாள்), but in 230 the man stays in great pain (பெரிய எவ்வம்) and the poem does not say he read the gesture as unreadable. That the Kural's reading is made after the fact is the marker's.",
+    "The Kural's speaker sees a look followed by a bow, ‘நோக்கினாள் நோக்கி இறைஞ்சினாள்’, and calls it water added to their bond. The shore poem gives checked tears, ‘பனிவரல் ஒடுக்கி’, a slight bow and the man's ‘பெரிய எவ்வம்’. His pain does not establish that he cannot interpret her, and nothing dates the Kural's interpretation to a later discovery.",
+    "The Kural explicitly gives both ‘நோக்கினாள்’ and ‘இறைஞ்சினாள்’ and interprets the gesture as water poured into the bond. The shore girl checks her tears and ‘சிறிய இறைஞ்சினள், தலையே’. The man's ‘பெரிய எவ்வம்’ establishes pain, but gives neither uncertainty as its cause nor a basis for dating the Kural speaker's recognition."
    ],
    "within_group": false
   },
@@ -22859,10 +22900,10 @@
    "b": "akananuru:135",
    "type": "same_image",
    "grade": "sound",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Kazhuvul's Kaamur is used two ways. In 365, 'மாவண் கழுவுள் காமூர் ... வேங்கைத் தண்கமழ் புதுமலர் நாறும் அஞ்சில் ஓதி' gives fragrance and blessing. In 135, 'ஈர்-எழு வேளிர் இயந்துஒருங்கு எறிந்த கழுவுள் காமூர் போலக் கலங்கின்று' gives the siege. The one puram place serves sweetness and turmoil, as teaches says.",
    "text_issue": "akananuru:365 lines 7-8 hard to construe | 365 lines 7-8 are hard to construe. | Ak 365 lines 7-8 hard to construe.",
    "chapter": 19,
@@ -22917,6 +22958,24 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -22924,7 +22983,9 @@
     "கழுவுள் காமூர் is named in both: in 365 for the வேங்கை given by a பூதம் that scents the girl's hair, and in 135 for the siege by ஈரெழு வேளிர, likened to her shaken heart. The contrast is real, but teaches generalises from two poems to the name entering akam 'with its whole history', and 365's girl is not said to be a wife.",
     "Kazhuvul's Kaamur is used two ways. In 365, 'மாவண் கழுவுள் காமூர் ... வேங்கைத் தண்கமழ் புதுமலர் நாறும் அஞ்சில் ஓதி' gives fragrance and blessing. In 135, 'ஈர்-எழு வேளிர் இயந்துஒருங்கு எறிந்த கழுவுள் காமூர் போலக் கலங்கின்று' gives the siege. The one puram place serves sweetness and turmoil, as teaches says.",
     "Kazhuvul's Kaamur is in both: 365 l.12-14 கழுவுள் காமூர் ... பூதம் தந்த பொரியரை வேங்கைத் தண்கமழ் புதுமலர் for the girl's hair, and 135 l.12-14 ஈர்-எழு வேளிர் இயந்துஒருங்கு எறிந்த கழுவுள் காமூர் போலக் கலங்கின்று for her shaken heart. One place serving fragrance and siege is accurately stated.",
-    "Kazhuvul's Kaamur is named in both: in 365 its spirit-given vengai (பூதம் தந்த ... வேங்கை) scents her hair, in 135 its siege by ஈர்-எழு வேளிர் images her shaken trust. The note says what each akam poet does with the puram name. Small slip: 365 also calls Kazhuvul வென்வேல், so it is not wholly calm."
+    "Kazhuvul's Kaamur is named in both: in 365 its spirit-given vengai (பூதம் தந்த ... வேங்கை) scents her hair, in 135 its siege by ஈர்-எழு வேளிர் images her shaken trust. The note says what each akam poet does with the puram name. Small slip: 365 also calls Kazhuvul வென்வேல், so it is not wholly calm.",
+    "The man addressing his heart remembers ‘கழுவுள் காமூர்’ through the spirit-given tree and ‘தண்கமழ் புதுமலர்’ that scent the woman's hair. The woman speaking to her friend explicitly likens her heart to that town when attacked, ‘ஈர்-எழு வேளிர் ... எறிந்த ... காமூர் போலக் கலங்கின்று’. These are two precise uses of one place, but the flowers establish neither a historical state of peace nor the availability of the town's whole history.",
+    "The man recalls hair fragrant with the ‘தண்கமழ் புதுமலர்’ of the spirit-given tree at Kamur, while the woman likens her shaken heart to ‘கழுவுள் காமூர்’ attacked by ‘ஈர்-எழு வேளிர்’. The place has a specific use in each comparison, but the fragrance establishes neither a historical period of peace nor the availability of the town's whole history."
    ],
    "within_group": true
   },

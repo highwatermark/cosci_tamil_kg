@@ -341,7 +341,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கூற்றம் குதித்தலும் கைகூடும் நோற்றலின் / ஆற்றல் தலைப்பட் டவர்க்குல்
 Pope: Those who have attained the power which religious discipline confers, will be able also to pass the limit of Yama, (the God of death).
 Marked reading: Even leaping past death becomes possible for those who have attained the power of austerity.
-Marker's nuance: Parimelazhagar notes the 'even' can signal how nearly impossible it is. Manakkudavar illustrates with Markandeya, which is his example and isn't in the verse. Kalaignar takes it as conquering death through steadfastness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:823 -> neelakesi:162 type=DEVELOPS
 Note: Before her first debate Neelakesi bows at the Arhat's shrine; at the end of this one she sends the defeated Ulokan to praise the Lord's shrine.
@@ -496,7 +496,7 @@ Marker's event: None
 Tamil: உப்பமைந் தற்றால் புலவி அதுசிறிது / மிக்கற்றால் நீள விடல்
 Pope: A little dislike is like salt in proportion; to prolong it a little is like salt a little too much.
 Marked reading: The friend says that sulking is like the right amount of salt, and letting it go on a little too long is like a little too much salt.
-Marker's nuance: The image puts sulking in the kitchen, as an everyday and necessary ingredient without any drama. The second line is exact: just a little too much is enough to spoil it. Kalaignar makes the measure a time span, and Parimelazhagar makes it knowing when desire is about to fade.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:22:205-215 -> kural:560 type=DEVELOPS
 Note: The couplet says that if the guardian does not guard, the cows' yield fails and the brahmins forget their books; the king says that without the guardian's guarding there are no ascetics' vows and no women's chastity.
@@ -735,7 +735,7 @@ Marker's event: Kannaki proclaims her grievance to Madurai, tears off her left b
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:12:104-121 -> kural:225 type=DEVELOPS
 Note: The couplet ranks the strength of those who endure hunger below that of those who end others' hunger; an ascetic here names ending hunger as the one dharma equal for men and gods and calls it the dharma of tapas.
@@ -1030,7 +1030,7 @@ Marker's event: Stranded on Manipallavam by the departing ship, Aputhiran consig
 Tamil: சாதலின் இன்னாத தில்லை இனிததூஉம் / ஈதல் இயையாக் கடை
 Pope: Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.
 Marked reading: Nothing is more bitter than dying, yet even that is sweet when giving is out of reach.
-Marker's nuance: The chapter's last ranking sets giving above life. Parimelazhagar's reason is that it frees one from a bodily burden no use to anyone. This is hyperbole about value, not advice to die, and Kalaignar softens it to a comparison of pains.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:22:115-126 -> manimekalai:22:127-142 type=TENSION
 Note: The brahmin says men without a chaste wife do not enter the world of the gods however much good they do; Visakai says sons do not give that world and only great virtue is a companion.
@@ -1351,7 +1351,7 @@ The marker flagged this verse's sense as uncertain.
 ### naladiyar:139: Naladiyar 139
 Tamil: கல்லாரே யாயினும் கற்றாரைச் சேர்ந்தொழுகின் / நல்லறிவு நாளுந் தலைப்படுவர் - தொல்சிறப்பின் / ஒண்ணிறப் பாதிரிப்பூச் சேர்தலால் புத்தோடு / தண்ணீர்க்குத் தான்பயந் தாங்கு.
 Marked reading: Even the unlearned, if they keep company with the learned, gain good sense day by day, as a new pot gives its water the scent of the bright, long-prized pathiri flowers placed in it.
-Marker's nuance: Mudaliar explains the image: the new pot is the unlearned person, the flowers the learned, and the scent good sense. The water gains the fragrance without becoming flowers, so the change is real but borrowed.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:27 -> sirupanchamoolam:20 type=DEVELOPS
 Note: Verse 20 lists not stealing, not gambling and not befriending the black-hearted among five abstentions; verse 27 says the friend of outsiders picks up toddy, theft and gambling.
@@ -1444,7 +1444,7 @@ Marker's event: Asked about the deed that ripened, Saathan reports overhearing t
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:25:1-24 -> manimekalai:14:95-104 type=DEVELOPS
 Note: Aravana Adigal told Manimekalai that Aputhiran died with an unquenched purpose of sustaining lives and was born from a cow's womb to rule Savakam; here Manimekalai tells that king that, bewildered by wealth, he knows neither that birth nor the cow's womb of this one.

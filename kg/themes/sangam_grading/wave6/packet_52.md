@@ -389,7 +389,7 @@ Marker's event: The queen turns to leave and the king lays his crown at her feet
 Tamil: உப்பமைந் தற்றால் புலவி அதுசிறிது / மிக்கற்றால் நீள விடல்
 Pope: A little dislike is like salt in proportion; to prolong it a little is like salt a little too much.
 Marked reading: The friend says that sulking is like the right amount of salt, and letting it go on a little too long is like a little too much salt.
-Marker's nuance: The image puts sulking in the kitchen, as an everyday and necessary ingredient without any drama. The second line is exact: just a little too much is enough to spoil it. Kalaignar makes the measure a time span, and Parimelazhagar makes it knowing when desire is about to fade.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:272 -> tirumanthiram:1006 type=TENSION
 Note: Tirumanthiram 1006 says that worship brings Indra's wealth, then the siddhis, then release; verse 272 says the world of the gods is reached by the true word and great austerity or by unslackening rule.
@@ -521,7 +521,7 @@ Marker's event: None
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:311 -> kural:10 type=QUALIFIES
 Note: Kural 10: only those who reach the Lord's feet swim the great sea of births. Vijayai asks that the Jina's dharma and her newborn son be her raft across a sea of sorrow.
@@ -747,7 +747,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:376 -> naladiyar:331 type=DEVELOPS
 Note: Naladiyar 331 shows people revelling in the world's net while Death waits to seize them, like a turtle sporting in the pot over the fire; Cintamani 376 makes Death the one who laid the net and the revellers people who know it is there.
@@ -770,7 +770,7 @@ Marker's event: None
 Tamil: கொலைஞர் உலையேற்றித் தீமடுப்ப ஆமை / நிலையறியா தந்நீர்ப் படிந்தாடி யற்றே / கொலைவல் பெருங்கூற்றம் கோள்பார்ப்ப ஈண்டை / வலையகத்துச் செம்மாப்பார் மாண்பு.
 Pope: While the turtle's murderers have put it into the pot, and kindled fire beneath, it sports unconscious of its fate: such is their worth who joy entangled in life's not, while death, the mighty murderer, waits to seize them.
 Marked reading: As a turtle put in a pot by its killers, with the fire lit beneath, plays in the water without knowing its state, so are those who revel in this world's net while Death, the great killer, waits for the moment to seize them.
-Marker's nuance: The water the turtle enjoys is what will kill it, just as the world's pleasures are the net. Mudaliar notes that மாண்பு ('worth') is used ironically.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kural:594 -> kural:371 type=TENSION
 Note: Both turn on the same word. In 594 wealth seeks out அசைவிலா energy. In 371 அசைவின்மை is itself produced by a fate of gain.
@@ -924,7 +924,7 @@ Marker's event: The city's drums and voices break out at the birth.
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1629 -> soolamani:1630 type=DEVELOPS
 Note: 1629 says the lord hides by a stratagem; 1630 shows the stratagem, an art that makes darkness a curtain, with Madhavan beside him.

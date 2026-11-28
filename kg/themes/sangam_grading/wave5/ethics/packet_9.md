@@ -106,7 +106,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சிறுகா பெருகா முறைபிறழ்ந்து வாரா / உறுகாலத் தூற்றாகா ஆமிடத்தே யாகும் / சிறுகாலைப் பட்ட பொறியும் அதனால் / இறுகாலத் தென்னை பரிவூ.
 Pope: The early fates diminish not, nor do they increase, they come not in order changedhelp in troublous times is none; what haps will happen, there and then; and so, when all things fail, why grieve? -----------
 Marked reading: What was set in the early mark does not shrink or grow, does not come out of order, gives no support in hard times, and arrives where it is due; so why grieve when the time of ruin comes?
-Marker's nuance: சிறுகாலைப் பட்ட பொறி is literally 'the mark set in the small time'; both commentators read it as what was fixed in the womb. The chapter ends not with fear but with an argument for calm, since a fixed sum cannot be changed by grieving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:135 -> nanmanikkadigai:40 type=SAME_IMAGE
 Note: Both picture Death as an eater: Nanmanikkadigai 40 says it does not take its food at anyone's bidding, Pazhamozhi 135 that it guards a man until his eating is done.
@@ -488,7 +488,7 @@ Marker's fields: domain: all
 Tamil: நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை / அன்றே யொழிய விடல்
 Pope: Forsake in the very moment (of acquisition) that gain which, though it should bring advantage, is without equity.
 Marked reading: Even if it brings nothing but good, let go that very day of gain that comes from leaving what is fair.
-Marker's nuance: The commentators differ on the force of 'even if'. For Parimelazhagar it's only a concession, because such gain can't really bring good. Kalaignar's wording allows that it may, which makes giving it up a costlier demand.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:108 -> kural:850 type=DEVELOPS
 Note: Kural 850 says one who says 'it is not' to what the world says is will be reckoned a demon; Pazhamozhi 108 names one such denial, of the next world, and its practical upshot.
@@ -604,7 +604,7 @@ Marker's fields: domain: all
 Tamil: எறிநீர்ப் பெருங்கடல் எய்தி யிருந்தும் / அறுநீர்ச் சிறுகிணற் றூறல்பார்த் துண்பர் / மறுமை யறியாதா ராக்கத்தின் சான்றோர் / கழிநல் குரவே தலை.
 Pope: Though they have got the mighty sea with its dashing waves (to drink from), men wait for the stream slowly issuing from the little well, often dry, and drink there; so the exceeding poverty of the virtuous is preferable to the wealth of those who know not of the world to come.
 Marked reading: Though they live by the great sea with its dashing waves, people wait at a small, nearly dry well for its trickle and drink; so the deep poverty of the worthy is better than the wealth of those who know nothing of the next world.
-Marker's nuance: The sea is plenty that cannot be used; the small well is little that can. Shanmuganar takes 'knowing the next world' as knowing and doing the good deeds that belong to it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:319 -> kural:772 type=AGREES
 Note: Kural 772 says carrying a spear that missed an elephant is sweeter than an arrow that hit a hare; Pazhamozhi 319 scorns petty men who keep quiet before the strong and overrun the weak.
@@ -691,7 +691,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: ஏற்றகைம் மாற்றாமை என்னானும் தாம்வரையாது / ஆற்றாதார்க் கீவதாம் ஆண்கடன் - ஆற்றின் / மலிகடல் தண்சேர்ப்ப மாறீவார்க் கீதல் / பொலிகடன் என்னும் பெயர்த்து.
 Pope: Denying to no out-stretched hand, to give to needy men as he hath power, is duty of a man.—Lord of the swelling sea's cool shore !—A gift to those that can return the gift is usury !
 Marked reading: Never refusing an outstretched hand and holding nothing back, to give to those who can't repay is a man's duty; lord of the cool shore, giving to those who will give back earns only the name of a profitable loan.
-Marker's nuance: Mudaliar lists several ways to take தாம் வரையாது: excluding no gift, excluding no person, setting no rules, or keeping nothing back for oneself.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:213 -> kural:659 type=AGREES
 Note: Kural 659 says what is taken with tears goes with tears; Pazhamozhi 213 says evil gains perish as they seem to thrive.
@@ -736,7 +736,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நல்ல குலமென்றும் தீய குலமென்றும் / சொல்லள வல்லால் பொருளில்லை - தொல்சிறப்பின் / ஒண்பொரு ளொன்றோ தவம்கல்வி யாள்வினை / என்றிவற்றான் ஆகும் குலம்.
 Pope: When men speak of 'good caste' and 'bad caste' it is a mere form of speech, and has no real meaning. Not even by possessions, made splendid by ancient glories, but by self-denial, learning, and energy is Caste determined.
 Marked reading: 'Good caste' and 'bad caste' are only words with nothing behind them; not long-famous wealth but austerity, learning and effort are what make a lineage.
-Marker's nuance: A strong claim from a Jain text that questions birth rank. Shanmuganar takes ஒண்பொருள் ஒன்றோ as asking whether fine wealth alone suffices; Pope reads it as 'not even by possessions'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:285 -> kural:750 type=DEVELOPS
 Note: Kural 750 says a fort with every excellence is nothing for those without excellence in action; Pazhamozhi 285 names the missing excellence as courage and adds allies to the fort as a support that fails without it.
@@ -845,7 +845,7 @@ Marker's fields: domain: householder
 Tamil: தென்புலத்தார் தெய்வம் விருந்தொக்கல் தானென்றாங்கு / ஐம்புலத்தாறு ஓம்பல் தலை
 Pope: The chief (duty of the householder) is to preserve the five-fold rule (of conduct) towards the manes, the Gods, his guests, his relations and himself.
 Marked reading: To tend properly the five, namely ancestors, gods, guests, kin and oneself, is the chief duty.
-Marker's nuance: The self is last on a list of duties. Parimelazhagar's reason is that one must exist in order to do any virtue, so self-care is a moral requirement. Kalaignar replaces ancestors and gods with memory of the dead and honour for those who live well.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:105 -> naladiyar:345 type=DEVELOPS
 Note: Naladiyar 345 says a dog fed from a golden bowl still eyes leftovers, so honouring the base does not change their deeds; Pazhamozhi 105 says giving the small the honour due to the great is like laying a seat for a dog.
@@ -1024,7 +1024,7 @@ Marker's fields: domain: householder
 Tamil: உடுக்கை உலறி உடம்பழிந்தக் கண்ணும் / குடிப்பிறப் பாளர்தம் கொள்கையில் குன்றார் / இடுக்கண் தலைவந்தக் கண்ணும் அரிமா / கொடிப்புல் கறிக்குமோ மற்று.
 Pope: Though their clothes may be old and their body worn with want, men of noble birth diminish nothing of their due observances. Will the lion nibble the creeping grass although sorest need should assail him?
 Marked reading: Even when their clothes are in rags and their bodies wasted, the well-born do not fall from their principles; would a lion, however hard pressed, chew creeping grass?
-Marker's nuance: The lion is chosen because grass is not merely beneath it but against its nature, so the verse makes principle a matter of what one is. Mudaliar records a variant reading, வரிமா, which would make the animal a tiger.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of domain, items, norm and the Pazhamozhi story (34 verses)
 

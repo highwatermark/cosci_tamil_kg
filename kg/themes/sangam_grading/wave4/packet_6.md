@@ -209,7 +209,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: சிறப்பொடு பூசனை செல்லாது வானம் / வறக்குமேல் வானோர்க்கும் ஈண்டு
 Pope: If the heaven dry up, neither yearly festivals, nor daily worship will be offered in this world, to the celestials.
 Marked reading: If the sky dries up, festival and worship will cease here, even for the gods.
-Marker's nuance: The word 'even' reverses the usual order: the celestials depend on what the sky provides through human offering. Kalaignar's comment adds scepticism with 'those said to live in the sky', which the verse does not express.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kar_narpathu:5 -> akananuru:111 type=QUALIFIES
 Note: Kar Narpathu 5: he left fearing the words of those who scorn. Akananuru 111: the friend says he will come back, ashamed of the mocking words of hostile men (ஏஎச்சொல் நாணி).
@@ -797,7 +797,7 @@ Marker's fields: akam/puram: puram; marker's thinai: pothuviyal
 Tamil: பண்புடையார்ப் பட்டுண்டு உலகம் அதுஇன்றேல் / மண்புக்கு மாய்வது மன்
 Pope: The (way of the) world subsists by contact with the good; if not, it would bury itself in the earth and perish.
 Marked reading: The world exists by resting upon those of courtesy; otherwise it would enter the earth and perish.
-Marker's nuance: Parimelazhagar makes உலகம் here the way of the world, not the planet. Kalaignar makes it a should: worldly practices ought to depend on such people. A claim about reality becomes a recommendation.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:49 -> kural:1315 type=DEVELOPS
 Note: Kural 1315: the man says they will not part in this birth, and her eyes fill with tears. Kuruntokai 49: the woman asks that even when this life turns into the next he be her husband.
@@ -818,7 +818,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: punarthal
 Tamil: இம்மைப் பிறப்பில் பிரியலம் என்றேனாக் / கண்நிறை நீர்கொண் டனள்
 Pope: When I said I would never part from her in this life her eyes were filled with tears.
 Marked reading: The man says he told her they wouldn't part in this birth, and her eyes filled with tears.
-Marker's nuance: A promise made in the language of rebirth backfires on its own qualifier: 'in this birth' implies 'not in the next'. Both Parimelazhagar and Manakkudavar explain it so. Kalaignar has her ask 'is there a next birth, then?', which is a modern touch that isn't in the verse. Rebirth is taken for granted, as material for a joke.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK paripadal:thirattu:2:28-45 -> kalittokai:98 type=QUALIFIES
 Note: Kalittokai 98 has the husband excuse his absence by the Vaiyai's new flood (வையை வரு புனல் ஆடத் தவிர்ந்தேன்); Paripadal thirattu 2.36-39 has the rival excuse the lover's garland in her hair by the same flood (தானே புறன் தந்து வேய்தந்தது ... அறிந்து புனல் புணர்த்தது).
@@ -919,7 +919,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kaikkilai; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:219 -> kural:1255 type=QUALIFIES
 Note: Kural 1255: the dignity of not going after one who has turned away is unknown to those sick with love. Kuruntokai 219: her restraint has gone far and her mind urges her to go to him, but she holds back for fear he will ask 'who are you?'
@@ -1058,7 +1058,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kaikkilai; uri: punarthal
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainthinai_ezhupathu:30 -> akananuru:35 type=DEVELOPS
 Note: Both mothers lament a daughter gone with a man through the bowmen's wasteland; Akananuru 35 prays to the god that the stranger may adorn her and lull her on his chest, while Ainthinai Ezhupathu 30 can only wonder whether the girl pines or walks on behind him with reddened feet.
@@ -1132,7 +1132,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:334 -> kural:1248 type=QUALIFIES
 Note: Both have the woman's foolish heart following the man who has left (Ainkurunuru: பேதை நெஞ்சம் பின்செல; Kural: பின்செல்வாய் பேதைஎன் நெஞ்சு).

@@ -395,7 +395,7 @@ Marker's nuance: உப்பு: the worthy person doesn't merely tolerate libe
 Tamil: உப்பமைந் தற்றால் புலவி அதுசிறிது / மிக்கற்றால் நீள விடல்
 Pope: A little dislike is like salt in proportion; to prolong it a little is like salt a little too much.
 Marked reading: The friend says that sulking is like the right amount of salt, and letting it go on a little too long is like a little too much salt.
-Marker's nuance: The image puts sulking in the kitchen, as an everyday and necessary ingredient without any drama. The second line is exact: just a little too much is enough to spoil it. Kalaignar makes the measure a time span, and Parimelazhagar makes it knowing when desire is about to fade.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK valayapathi:3 -> valayapathi:4 type=TENSION
 Note: Verse 3 gives the chaste wife public praise and power over rain; verse 4 says any garlanded woman's heart turns to a new man even if she has the love god.

@@ -716,7 +716,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: சிறப்பொடு பூசனை செல்லாது வானம் / வறக்குமேல் வானோர்க்கும் ஈண்டு
 Pope: If the heaven dry up, neither yearly festivals, nor daily worship will be offered in this world, to the celestials.
 Marked reading: If the sky dries up, festival and worship will cease here, even for the gods.
-Marker's nuance: The word 'even' reverses the usual order: the celestials depend on what the sky provides through human offering. Kalaignar's comment adds scepticism with 'those said to live in the sky', which the verse does not express.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pattupattu:1:206-217 -> thiruppugazh:306 type=DEVELOPS
 Note: In the idyll, dancing on every hill with the hill women is the god's settled nature (குன்றுதொறாடலும் நின்றதன் பண்பே); in the Thiruppugazh, Kunruthoradal is the name of a shrine where the hill tribes worship him with frenzied dance (வெறியாடி).

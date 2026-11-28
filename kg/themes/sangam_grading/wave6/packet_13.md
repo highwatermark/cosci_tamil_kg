@@ -501,7 +501,7 @@ Marker's event: None
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1968 -> kuruntokai:40 type=TENSION
 Note: Kuruntokai 40's lover marvels that strangers' hearts mingled like rain and red earth; Civakan asks whether the woman who took his heart with one look knew him in a former birth.
@@ -960,7 +960,7 @@ Marker's event: The hero draws the sword of meditation while attendants fan him.
 ### tirumanthiram:121: Tirumanthiram 121 (tantra 1, உபதேசம்)
 Tamil: வித்தைக் கெடுத்து வியாக்கிரத் தேமிகச் / சுத்தத் துரியம் பிறந்து துடக்கற / ஒத்துப் புலனுயிர் ஒன்றாய் உடம்பொடு / செத்திட் டிருப்பார் சிவயோகி யார்களே.
 Marked reading: Having destroyed the seed, with the pure turiya state arising strongly in waking, bonds cut, senses and life become one, they remain with the body as if dead: these are the Siva-yogis.
-Marker's nuance: வியாக்கிரம் (literally tiger) is obscure; it is often taken as ஜாக்கிரம், the waking state, giving turiya in waking. 'Dead with the body' is taken as dead to the senses while alive. Sengalvaraya notes a parallel in Kandar Alangaram 19.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 The marker flagged this verse's sense as uncertain.
 
 ## LINK civaka_cintamani:475 -> civaka_cintamani:215 type=QUALIFIES
@@ -1186,7 +1186,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கரப்பினுங் கையிகந் தொல்லாநின் உண்கண் / உரைக்கல் உறுவதொன் றுண்டு
 Pope: Though you would conceal (your feelings), your painted eyes would not, for, transgressing (their bounds), they tell (me) something.
 Marked reading: The man tells her that though she hides it, her kohl-lined eyes have gone beyond her control and have something they want to say.
-Marker's nuance: In Parimelazhagar's setting the man has returned and is lavishing affection on her, and she takes fright, which makes this a kind of tragic misunderstanding. Kalaignar has the eyes declare love that resists separation. The verse only says there is something.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of claims and echoes (108 units)
 

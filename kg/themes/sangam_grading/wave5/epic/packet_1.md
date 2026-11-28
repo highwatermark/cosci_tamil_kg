@@ -534,7 +534,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: புதுப்புனலும் பூங்குழையார் நட்பும் இரண்டும் / விதுப்புற நாடின்வே றல்ல - புதுப்புனலும் / மாரி அறவே அறுமே, அவரன்பும் / வாரி அறவே அறும்.
 Pope: ‘The mountain freshed, and the love of those adorned With pendant jewels rare examined calmly prove To differ nought: that fails when rains that feed it fail; And love of these fails too, when income fails !’ ------------
 Marked reading: Fresh floodwater and the friendship of women with fine earrings, examined calmly, are no different: the flood ends when the rain ends, and their love ends when the income ends.
-Marker's nuance: Mudaliar records a second reading of விதுப்பு அற, 'without desire', which would make the examiner a man no longer infatuated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:16:62-73 -> kural:535 type=QUALIFIES
 Note: The couplet says one who slipped by not guarding beforehand will grieve later over his own fault (தன்பிழை); Kovalan, now in Madurai, grieves that he grew heedless (பொச்சாப் புண்டு) and failed his parents and his wife.
@@ -1482,7 +1482,7 @@ Unit note: Unit 94-118 split at 110|111: line 110 (பாடுபெற் ற�
 Tamil: உப்பமைந் தற்றால் புலவி அதுசிறிது / மிக்கற்றால் நீள விடல்
 Pope: A little dislike is like salt in proportion; to prolong it a little is like salt a little too much.
 Marked reading: The friend says that sulking is like the right amount of salt, and letting it go on a little too long is like a little too much salt.
-Marker's nuance: The image puts sulking in the kitchen, as an everyday and necessary ingredient without any drama. The second line is exact: just a little too much is enough to spoil it. Kalaignar makes the measure a time span, and Parimelazhagar makes it knowing when desire is about to fade.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK manimekalai:17:33-48 -> silappathikaram:10:229-248 type=QUALIFIES
 Note: Kavunthi's penance-given curse (தவம்தரு சாபம்) turns two scorners into jackals for twelve months; Viruchikan's curse binds Kayasandigai to hunger for twelve years. Both are ascetics' curses with a fixed term, but here the cursed woman names her own ripening deed as the cause and her husband calls the curse causeless.

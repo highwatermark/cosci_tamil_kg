@@ -31,7 +31,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கண்டது மன்னும் ஒருநாள் அலர்மன்னும் / திங்களைப் பாம்புகொண் டற்று
 Pope: It was but a single day that I looked on (my lover); but the rumour thereof has spread like the seizure of the moon by the serpent.
 Marked reading: The woman says she saw him on only one day, and the gossip has spread like the serpent seizing the moon.
-Marker's nuance: An eclipse is an event no one can miss, and a tiny private act is set against it. Parimelazhagar has her speaking to her friend with the man in earshot, so the complaint is really a demand for marriage. Kalaignar pauses to mark the serpent as an imaginary notion, which the commentators before him don't do.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:144 -> akananuru:17 type=DEVELOPS
 Note: Akananuru 17: the foster mother remembers how the girl, tired after ball and jacks, would lie in her arms, and wonders how her small feet will manage the waste. Kuruntokai 144: the foster mother remembers the girl's play in the backwater and the waves and sees her gone over the gravel to the far mountains.
@@ -174,7 +174,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தென்புலத்தார் தெய்வம் விருந்தொக்கல் தானென்றாங்கு / ஐம்புலத்தாறு ஓம்பல் தலை
 Pope: The chief (duty of the householder) is to preserve the five-fold rule (of conduct) towards the manes, the Gods, his guests, his relations and himself.
 Marked reading: To tend properly the five, namely ancestors, gods, guests, kin and oneself, is the chief duty.
-Marker's nuance: The self is last on a list of duties. Parimelazhagar's reason is that one must exist in order to do any virtue, so self-care is a moral requirement. Kalaignar replaces ancestors and gods with memory of the dead and honour for those who live well.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kuruntokai:156 -> kural:1102 type=DEVELOPS
 Note: Kuruntokai 156: the lovesick hero asks the Brahmin whether his unwritten learning holds a medicine to unite the parted. Kural 1102: the man says other illnesses have other cures, but this woman is herself the cure for her sickness.
@@ -546,7 +546,7 @@ Marker's fields: akam/puram: akam; marker's thinai: marutham; uri: oodal
 Tamil: உப்பமைந் தற்றால் புலவி அதுசிறிது / மிக்கற்றால் நீள விடல்
 Pope: A little dislike is like salt in proportion; to prolong it a little is like salt a little too much.
 Marked reading: The friend says that sulking is like the right amount of salt, and letting it go on a little too long is like a little too much salt.
-Marker's nuance: The image puts sulking in the kitchen, as an everyday and necessary ingredient without any drama. The second line is exact: just a little too much is enough to spoil it. Kalaignar makes the measure a time span, and Parimelazhagar makes it knowing when desire is about to fade.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK patitruppattu:63 -> purananuru:3 type=SAME_IMAGE
 Note: Purananuru 3 tells the Pandya his word will not move even if the earth moves (நிலம் பெயரினும், நின்சொற் பெயரல்) and is husband of a lady of faultless chastity; Patitruppattu 63 tells the Chera that even when the earth changes its nature his spoken word does not fail.
@@ -873,7 +873,7 @@ Marker's fields: akam/puram: akam; marker's thinai: mullai; uri: irutthal
 ### kural:1268: Kural 1268
 Tamil: வினைகலந்து வென்றீக வேந்தன் மனைகலந்து / மாலை அயர்கம் விருந்து
 Pope: Let the king fight and gain (victories); (but) let me be united to my wife and feast the evening.
-Marked reading: Let the king fight and win, and let there be a home-joined feast for the evening; the speaker is the man for Parimelazhagar and Kalaignar and the woman for Manakkudavar.
+Marked reading: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness. The independent reading that follows was added afterward.] The speaker wishes the king victory in the work at hand. His own hope is to be home together and share a feast when evening comes.
 Marker's nuance: Parimelazhagar rejects the woman's reading at length, on the grounds that she wouldn't name the king rather than the husband. But Manakkudavar gives a reason for that: the king's unfinished war is what holds him back. Evening, the woman's executioner, is for the man a feast to come.
 
 ## LINK thinaimozhi_aimpathu:47 -> kural:1234 type=DEVELOPS

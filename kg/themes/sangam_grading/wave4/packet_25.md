@@ -508,7 +508,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: irutthal
 Tamil: துகள்தீர் பெருஞ்செல்வம் தோன்றியக்கால் தொட்டுப் / பகடு நடந்தகூழ் பல்லாரோ டுண்க / அகடுற யார்மாட்டும் நில்லாது செல்வம் / சகடக்கால் போல வரும்.
 Pope: When you own ample wealth acquired by blameless means, with many sharing eat the grain that steers have trodden out! In centre poised prosperity stands with no man, but revolves like the waggon's wheel.
 Marked reading: When blameless wealth comes, from that very day share its food with many, because wealth never stays level with anyone but turns like a cart wheel.
-Marker's nuance: துகள்தீர் (blameless) qualifies the wealth to be shared: the verse assumes it was rightly gained. Mudaliar reads the food trodden out by beasts as a hint that others have a share in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK paripadal:20:68-83 -> akananuru:186 type=DEVELOPS
 Note: Akananuru 186 has the courtesan say, for the wife's women to overhear, that the wife's real enemy is the husband who leaves women pale and lives in her own house; Paripadal 20.79-82 has the courtesan tell the wife to her face that he is the thief and she is not (அவன் கள்வன்; கள்வி நான் அல்லேன்).

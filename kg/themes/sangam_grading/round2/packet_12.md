@@ -621,7 +621,7 @@ Marker's nuance: உப்பு: the worthy person doesn't merely tolerate libe
 Tamil: உப்பமைந் தற்றால் புலவி அதுசிறிது / மிக்கற்றால் நீள விடல்
 Pope: A little dislike is like salt in proportion; to prolong it a little is like salt a little too much.
 Marked reading: The friend says that sulking is like the right amount of salt, and letting it go on a little too long is like a little too much salt.
-Marker's nuance: The image puts sulking in the kitchen, as an everyday and necessary ingredient without any drama. The second line is exact: just a little too much is enough to spoil it. Kalaignar makes the measure a time span, and Parimelazhagar makes it knowing when desire is about to fade.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:12 -> purananuru:11 type=QUALIFIES
 Note: 11 lists as glory the gold jewels and the silver-strung gold lotus a conquering Chera gave his singer and bard; 12 asks a Pandya whether giving bards gold lotuses and poets chariots is dharma when it comes from land taken to others' pain.

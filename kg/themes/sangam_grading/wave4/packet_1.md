@@ -716,7 +716,7 @@ Marker's fields: akam/puram: akam; marker's thinai: paalai; uri: pirithal
 Tamil: காமமும் நாணும் உயிர்காவாத் தூங்கும்என் / நோனா உடம்பின் அகத்து
 Pope: (Both) lust and shame, with my soul for their shoulder pole balance themselves on a body that cannot bear them.
 Marked reading: The woman says love and shame hang from the ends of a carrying pole, which is her life, within her body that can't bear it.
-Marker's nuance: The verb தூங்கும் conveys the balance: as Parimelazhagar reads it, neither side outweighs the other, so she can't commit to either, and the pole will snap. Kalaignar shifts the image so that the body is the pole; the verse says the life is.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalittokai:132 -> kural:1154 type=DEVELOPS
 Note: Kural 1154: if the man who said 'do not fear' leaves, is the fault in those who trusted his word; Kalittokai 132: the friend asks the man whether the woman's pallor and lost beauty are not the fruit of his 'do not fear' (அஞ்சல் ஓம்பு) and 'trust me' (தெளி) at their secret meetings.

@@ -140,7 +140,7 @@ Marker's fields: domain: all
 Tamil: பகைவர் பணிவிடம் நோக்கித் தகவுடையார் / தாமேயும் நாணித் தலைச்செல்லார் காணாய் / இளம்பிறை யாயக்கால் திங்களைச் சேராது / அணங்கருந் துப்பின் அரா.
 Pope: Worthy men, when they behold where foes are foiled, themselves too feel sore abashed, and do not hasten on to crush them. Behold, the strong invulnerable dragon draws not near the moon (to swallow it) when it is in its tender crescent days!
 Marked reading: When the worthy see their enemies humbled, they themselves feel shame and do not advance on them; see, the snake whose strength nothing can trouble does not seize the moon while it is a young crescent.
-Marker's nuance: The shame belongs to the victor, not the defeated. Shanmuganar names the snake as Rahu, the eclipse serpent.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:47 -> kural:560 type=DEVELOPS
 Note: Kural 560 says that when the guardian fails to guard, those of the six duties forget their books; Acharakkovai 47 lists affliction to the land's guardian among the days brahmins do not recite.
@@ -235,7 +235,7 @@ Marker's fields: domain: king (the king's minister)
 Tamil: காதலார் சொல்லும் கடுஞ்சொல் உவந்துரைக்கும் / ஏதிலார் இன்சொலின் தீதாமோ - போதெலாம் / மாதர்வண்டு ஆர்க்கும் மலிகடல் தண்சேர்ப்ப / ஆவ தறிவார்ப் பெறின்.
 Pope: Lord of the swelling sea's cool shore, where bright insects hum around every flower!—Are severe words from loving lips harder to bear, if men can only rightly estimate their result, than pleasant words that strangers courteously speak?
 Marked reading: Lord of the cool shore of the teeming sea, where bees hum over every flower: for one who finds people who know what is good for him, are harsh words from those who love worse than pleasant words that strangers speak with a smile?
-Marker's nuance: The condition carries the weight: harsh words are worth more only if one finds friends who know what is good (ஆவது அறிவார்). Mudaliar reads பெறின் as stressing how rare such friends are.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:63 -> naladiyar:161 type=DEVELOPS
 Note: Naladiyar 161 warns not to offend even the faultless counting on their forgiveness, since once they turn away no one can undo it; Pazhamozhi 63 says a second offence after a first is not borne.
@@ -257,7 +257,7 @@ Marker's fields: domain: all
 Tamil: பொறுப்பரென் றெண்ணிப் புரைதீர்ந்தார் மாட்டும் / வெறுப்பன செய்யாமை வேண்டும் - வெறுத்தபின் / ஆர்க்கும் அருவி யணிமலை நன்னாட / பேர்க்குதல் யார்க்கும் அரிது.
 Pope: Lord of the pleasant land whose hills resounding water-falls adorn ! — You may not even to faultless men do things that enkindle wrath; for when their wrath is once kindled, it is hard for any one to change their mood.
 Marked reading: Do not do what offends even the faultless, counting on them to forgive; once they turn away, no one can undo it.
-Marker's nuance: The warning targets presumption: the very forbearance of the great is what tempts the offence. Pope reads the last line as the great one's mood being hard to change; both commentators read it as the resulting harm being impossible to remove.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:64 -> kural:60 type=DEVELOPS
 Note: The Kural calls good children the ornament of a house's excellence; the verse makes bearing children of an old family the act by which the wife is mistress of the house.
@@ -279,7 +279,7 @@ Marker's fields: domain: householder (a wife); count word: இம்மூன்
 Tamil: மங்கலம் என்ப மனைமாட்சி மற்று அதன் / நன்கலம் நன்மக்கட் பேறு
 Pope: The excellence of a wife is the good of her husband; and good children are the jewels of that goodness.
 Marked reading: They call a home's excellence its blessing, and good children its fine ornament.
-Marker's nuance: Parimelazhagar says this verse prepares for the next chapter by naming the wife's ornament. Children are ornaments here and do not yet have the value they get in chapter 7. Kalaignar takes மனைமாட்சி as the family's culture and not specifically the wife's.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:84 -> kural:698 type=DEVELOPS
 Note: Kural 698 says the king is not to be slighted as young or as kin; Acharakkovai 84 sets the king among the snake, fire and the lion and says slighting any of them as young, weak or familiar brings harm.
@@ -443,7 +443,7 @@ Marker's fields: domain: all
 Tamil: கூற்றம் குதித்தலும் கைகூடும் நோற்றலின் / ஆற்றல் தலைப்பட் டவர்க்குல்
 Pope: Those who have attained the power which religious discipline confers, will be able also to pass the limit of Yama, (the God of death).
 Marked reading: Even leaping past death becomes possible for those who have attained the power of austerity.
-Marker's nuance: Parimelazhagar notes the 'even' can signal how nearly impossible it is. Manakkudavar illustrates with Markandeya, which is his example and isn't in the verse. Kalaignar takes it as conquering death through steadfastness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:293 -> kural:861 type=DEVELOPS
 Note: Kural 861 says to avoid opposing the strong; Pazhamozhi 293 says what the weak should do when the strong are already against them: flee far and live by any means.
@@ -576,7 +576,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: அள்ளிக்கொள் வன்ன குறுமுகிழ வாயினும் / கள்ளிமேல் கைந்நீட்டார் சூடும்பூ அன்மையால் / செல்வம் பெரிதுடைய ராயினும் கீழ்களை / நள்ளார் அறிவுடை யார்.
 Pope: Men reach not out their band to the Kalli (Cactus), though it bears delicate round buds by the handful, because these are not flowers they can weave into a garland to crown themselves withal; so wise people from no friendships with the base however great their wealth may be.
 Marked reading: No one reaches for the cactus, though its small buds look lovely enough to gather by the handful, because they are not flowers to wear; so the wise do not seek out the base, however rich.
-Marker's nuance: The cactus buds are attractive but unusable; wealth is the attraction, character the use. Shanmuganar's commentary on this quatrain appears under 261.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:252 -> pazhamozhi_nanooru:253 type=QUALIFIES
 Note: 252, on a doubtful reading, says a ruler can unmake the men he raised; 253 warns that men raised to equal standing are a snake in the room.
@@ -671,7 +671,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சக்கரச் செல்வம் பெறினும் விழுமியோர் / எக்காலும் சொல்லார் மிகுதிச்சொல் - எக்காலும் / முந்திரிமேற் காணி மிகுவதேல் கீழ்தன்னை / இந்திரனா எண்ணி விடும்.
 Pope: Though they obtain imperial wealth, the excellent never utter a vaunting word ; but if at any time the base see some small fraction added to his scanty store, he will deem himself great as Indra.
 Marked reading: Even with an emperor's wealth the excellent never speak a boastful word, but if a base man gains a காணி on top of a முந்திரி, he thinks himself Indra.
-Marker's nuance: The two words are tiny fractions. Shanmuganar gives முந்திரி as 1/320 and காணி as 1/80; Mudaliar gives காணி as 1/64 and முந்திரி as a quarter of that, and allows the words to be read in the other order.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:27 -> kural:410 type=DEVELOPS
 Note: Kural 410 sets the learned against others as men against beasts; Pazhamozhi 27 says a thousand of the senseless together do not equal one excellent man.

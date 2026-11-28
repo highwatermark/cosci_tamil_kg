@@ -17,11 +17,11 @@
   "teaches_failed": 168,
   "agreement": {
    "links_graded_more_than_once": 148,
-   "grade_pairs": 748,
-   "exact": 572,
-   "exact_pct": 76.5,
-   "kappa_sound": 0.698,
-   "disagreements": 60
+   "grade_pairs": 766,
+   "exact": 578,
+   "exact_pct": 75.5,
+   "kappa_sound": 0.675,
+   "disagreements": 61
   },
   "calibration": {
    "links": 268,
@@ -43,11 +43,11 @@
     "teaches_failed": 26,
     "agreement": {
      "links_graded_more_than_once": 26,
-     "grade_pairs": 68,
-     "exact": 48,
-     "exact_pct": 70.6,
-     "kappa_sound": 0.527,
-     "disagreements": 10
+     "grade_pairs": 75,
+     "exact": 49,
+     "exact_pct": 65.3,
+     "kappa_sound": 0.424,
+     "disagreements": 11
     },
     "calibration": {
      "links": 184,
@@ -62,7 +62,8 @@
     },
     "grader_models": {
      "opus": 126,
-     "sonnet": 4
+     "sonnet": 4,
+     "gpt-6.2-astra": 2
     }
    },
    "purananuru": {
@@ -78,10 +79,10 @@
     "teaches_failed": 142,
     "agreement": {
      "links_graded_more_than_once": 122,
-     "grade_pairs": 680,
-     "exact": 524,
-     "exact_pct": 77.1,
-     "kappa_sound": 0.712,
+     "grade_pairs": 691,
+     "exact": 529,
+     "exact_pct": 76.6,
+     "kappa_sound": 0.7,
      "disagreements": 50
     },
     "calibration": {
@@ -98,7 +99,7 @@
     "grader_models": {
      "opus": 639,
      "sonnet": 25,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 4
     }
    }
   },
@@ -139,10 +140,10 @@
     "teaches_failed": 68,
     "agreement": {
      "links_graded_more_than_once": 68,
-     "grade_pairs": 404,
-     "exact": 307,
-     "exact_pct": 76.0,
-     "kappa_sound": 0.732,
+     "grade_pairs": 415,
+     "exact": 312,
+     "exact_pct": 75.2,
+     "kappa_sound": 0.711,
      "disagreements": 28
     },
     "calibration": {
@@ -192,11 +193,11 @@
     "teaches_failed": 65,
     "agreement": {
      "links_graded_more_than_once": 54,
-     "grade_pairs": 214,
-     "exact": 175,
-     "exact_pct": 81.8,
-     "kappa_sound": 0.596,
-     "disagreements": 18
+     "grade_pairs": 221,
+     "exact": 176,
+     "exact_pct": 79.6,
+     "kappa_sound": 0.556,
+     "disagreements": 19
     },
     "calibration": {
      "links": 220,
@@ -744,12 +745,12 @@
    "b": "patitruppattu:16",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
-   "disagree": false,
+   "graders": 5,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Both poems of the second decade turn from war to the queen: 16 asks பாயல் உய்யுமோ for the one who உள்ளலும் உரியள், and 19 asks யார்கொல் அளியை of the king whose wife lives கனவினுள் on the rare night, set beside the enemy's ruined fields. The pair shows a recurring counter-voice inside the praise that neither poem shows alone, though the syntax of both passages is hard and 'charge' reads 19's question firmly.",
-   "text_issue": "Lines 9-15 of 19 and 14, 18-19 of 16 are hard to construe; the readings of the queen's lines are tentative.",
+   "text_issue": "Lines 9-15 of 19 and 14, 18-19 of 16 are hard to construe; the readings of the queen's lines are tentative. | 19.11–15 leaves the sleeper implicit, and 16.14, 18–20 shifts the sense of பாயல் between bed and the king's chest. The wife's deprivation is clearer than the precise account of either night. | 19.11–15 ‘அரிதுபெறு பாயல்’ and ‘கனவினுள் உறையும்’ leave the sleeper and the relation to the woman uncertain. The construction of ‘பாயல்’ at 16.14,18 is also compressed.",
    "chapter": 1,
    "book": "patitruppattu",
    "target_book": "patitruppattu",
@@ -784,12 +785,32 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Both poems of the second decade turn from war to the queen: 16 asks பாயல் உய்யுமோ for the one who உள்ளலும் உரியள், and 19 asks யார்கொல் அளியை of the king whose wife lives கனவினுள் on the rare night, set beside the enemy's ruined fields. The pair shows a recurring counter-voice inside the praise that neither poem shows alone, though the syntax of both passages is hard and 'charge' reads 19's question firmly.",
     "Both poems of the decade turn from war to the queen: 16 asks பாயல் உய்யுமோ for the queen who has every right to think of him (உள்ளலும் உரியள்), and 19 has யார்கொல் அளியை for the modest wife who has him only in dreams (கனவினுள் உறையும்), set beside the ravaged farmland (நாஞ்சில் கடிந்து). The sharpening into reproach and the pairing with the farmers' loss are in the Tamil, though the syntax of 19 lines 9-15 is hard.",
-    "16 asks பாயல் உய்யுமோ, whether the queen's bed escapes, while the king lingers in camp (பாசறை நீடினை); 19, by the same poet in the same decade, says he so loves the work of war (அவ்வினை மேவலை) that he grants no grace (யார்கொல் அளியை) to the modest wife who lives with him only in dreams (கனவினுள் உறையும்). The later poem turns the question into a charge and sets it beside the ravaged fields, which is a real development and not sequence."
+    "16 asks பாயல் உய்யுமோ, whether the queen's bed escapes, while the king lingers in camp (பாசறை நீடினை); 19, by the same poet in the same decade, says he so loves the work of war (அவ்வினை மேவலை) that he grants no grace (யார்கொல் அளியை) to the modest wife who lives with him only in dreams (கனவினுள் உறையும்). The later poem turns the question into a charge and sets it beside the ravaged fields, which is a real development and not sequence.",
+    "The poet moves from the king's prolonged stay in camp to பாயல் உய்யுமோ in 16, while 19 sets அவ்வினை மேவலை against the question அரிவைக்கு யார்கொல் அளியை and then the loss of the ploughed lands, நாஞ்சில் கடிந்து. This sharpens the reproach, but அரிதுபெறு பாயல் and கனவினுள் do not securely assign the rare sleep to the king. The wife herself can be the one who briefly sleeps and dreams.",
+    "The poet connects the king's long stay in camp, ‘நீடினை’, with the queen and ‘பாயல் உய்யுமோ’. Poem 19 presses the king about his regard for the woman, ‘அரிவைக்கு யார்கொல் அளியை’, after ‘அவ்வினை மேவலை’, and goes on to land where he stopped the plough. This sharpens the reckoning of war's costs, although the note settles whose sleep and dream are at issue more firmly than the words allow."
    ],
    "within_group": true
   },
@@ -13172,7 +13193,7 @@
    "b": "kural:801",
    "type": "develops",
    "grade": "weak",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -13230,6 +13251,24 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -13237,7 +13276,9 @@
     "The shared word is real: 223 has கிழமைத் தொன்னட் புடையார, and the Kural has பழைமை and கிழமையைக் கீழ்ந்திடா. But 223 shows the hero-stone giving room, இடங் கொடுத்து அளிப்ப, to old friends who come. The Kural's point is about liberties taken without offence. 'The right to follow the king into death' comes from the colophon's patron story, not from the poem.",
     "கிழமைத் தொன்னட்புடையார் in 223 answers the Kural's கிழமையைக் கீழ்ந்திடா நட்பு. The stone that still gives room (நடுகல் ஆகியக் கண்ணும் இடங் கொடுத்து அளிப்ப) to friends who go to him carries that unbroken intimacy past death on a specific named patron.",
     "Both turn on the rare term கிழமை for old friendship: Puram 223 has கிழமைத் தொன்னட்புடையார, and the Kural defines பழைமை as நட்பு that does not curtail கிழமை. The stone 'giving room' (இடங் கொடுத்து அளிப்ப) to such friends who go to him is a concrete extreme of that liberty, so the pair teaches something specific.",
-    "The shared word is used in the same sense: Kural 801's கிழமையைக் கீழ்ந்திடா நட்பு and 223's கிழமைத் தொன்னட்புடையார் whose bond is as close as life to body. 223 has the king, even as a hero-stone, still give room (இடங் கொடுத்து அளிப்ப) to such friends who come to him, so the liberty of old intimacy is honoured past death; this is specific and not in either verse alone."
+    "The shared word is used in the same sense: Kural 801's கிழமையைக் கீழ்ந்திடா நட்பு and 223's கிழமைத் தொன்னட்புடையார் whose bond is as close as life to body. 223 has the king, even as a hero-stone, still give room (இடங் கொடுத்து அளிப்ப) to such friends who come to him, so the liberty of old intimacy is honoured past death; this is specific and not in either verse alone.",
+    "கிழமையைக் கீழ்ந்திடா நட்பு has a striking application in the king who, even as a நடுகல், gives space to கிழமைத் தொன்னட் புடையார். தம்உழைச் செலினே says what happens if the friends go to him. It leaves open how they come and cannot establish a friend’s right to follow him into death.",
+    "கிழமையைக் கீழ்ந்திடா நட்பு has a striking application in the king's continuing to give இடம் to கிழமைத் தொன்னட் புடையார் even as a நடுகல். The condition தம்உழைச் செலினே says that the friends go to him. It leaves their manner of going open, so an unasked right to die with him exceeds the verse."
    ],
    "within_group": false
   },

@@ -119,7 +119,7 @@ Marker's fields: domain: all
 Tamil: தினைத்துணைய ராகித்தந் தேசுள் அடக்கிப் / பனைத்துணையார் வைகலும் பாடழிந்து வாழ்வர் / நினைப்பக் கிடந்த தெவனுண்டாம் மேலை / வினைப்பயன் அல்லால் பிற.
 Pope: Those who lose like stately palms, when their greatness is gone, become small asthe millet seed, hiding their glory within, —and so they pass their days. This is the fruit of deeds of former days: when you think of it, what other cause can there be?
 Marked reading: Men once as great as palm trees shrink to the size of a millet seed, hide their brightness within and live on diminished day after day; think about it, and what cause is there but the fruit of former deeds?
-Marker's nuance: The verse turns a common sight, the fallen great, into an argument by elimination: no other cause can be thought of. Mudaliar specifies that the deeds are evil ones.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:224 -> kural:1067 type=DEVELOPS
 Note: Kural 1067 begs all beggars not to beg of those who conceal; Pazhamozhi 224 says those who beg of hard-minded men get nothing, like seeking alms in a monastery.
@@ -235,7 +235,7 @@ Marker's fields: domain: king (one who attends on the great one, the lord or kin
 Tamil: விரிநிற நாகம் விடருள தேனும் / உருமின் கடுஞ்சினம் சேணின்றும் உட்கும் / அருமை யுடைய அரண்சேர்ந்தும் உய்யார் / பெருமை யுடையார் செறின்.
 Pope: The serpent rich of hue, though it dwell in the mountain-cleft, from far is frighted by the thunderbolt's fierce wrath; so men escape not though hid in strongholds hard to reach, when those great in virtue are wroth.
 Marked reading: A brightly hooded snake living in a crevice still dreads the thunder's fury from afar; so those who have angered the great do not escape even inside a fortress hard to reach.
-Marker's nuance: Pope reads them as those great in virtue, closer to Shanmuganar. On Mudaliar's reading the fortress is a defence against royal power; on the others, against a moral force no wall can stop.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:206 -> kural:508 type=QUALIFIES
 Note: Kural 508 warns that trusting an outsider (பிறன்) without examining him brings lasting trouble; Pazhamozhi 206 refuses even eminent men and kin the trust of one's goods until they are tested.
@@ -449,7 +449,7 @@ Marker's fields: domain: all
 Tamil: அச்சமே கீழ்களது ஆசாரம் எச்சம் / அவாவுண்டேல் உண்டாம் சிறிது
 Pope: (The principle of) behaviour in the mean is chiefly fear; if not, hope of gain, to some extent.
 Marked reading: Fear is the conduct of the base, and beyond that there's some, if there's desire.
-Marker's nuance: A theory of external motivation: there's no inner source of good conduct in them, so it can only come from fear of punishment and hope of gain. Parimelazhagar names the king as what they fear, and Kalaignar reverses the order and makes it pretence.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:384 -> kural:1051 type=QUALIFIES
 Note: Kural 1051 says that if the worthy giver withholds, the blame is his and not the asker's; Pazhamozhi 384 shows a never-refusing giver hiding what he has because many ask one thing, and puts the fault on the crowd of askers.
@@ -570,7 +570,7 @@ Marker's fields: domain: all
 Tamil: தெளிவிலார் நட்பின் பகைநன்று சாதல் / விளியா அருநோயின் நன்றால் - அளிய / இகழ்தலின் கோறல் இனிதேமற் றில்ல / புகழ்தலின் வைதலே நன்று.
 Pope: Better hate than friendship of the ignorant. Better death than disease which comes on yielding to no remedy. Sweeter is killing thin contempt that breaks the spirit. Better abuse than undeserved praise.
 Marked reading: Enmity is better than the friendship of those without clear understanding, death better than an incurable disease, killing kinder than contempt that wounds, and abuse better than praise of qualities one doesn't have.
-Marker's nuance: Only the first of the four comparisons concerns friendship; the other three give it company. Mudaliar's gloss of கோறல் is printed as 'சொல்லுதல்' (speaking), probably an error for கொல்லுதல் (killing), which Shanmuganar and Pope have.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:124 -> pazhamozhi_nanooru:132 type=DEVELOPS
 Note: 124 says friends take each other as a whole body; 132 says the faultless take a friend's fault as their own.
@@ -940,7 +940,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இனியார்தம் நெஞ்சத்து நோயுரைப்ப அந்நோய் / தணியாத உள்ளம் உடையார் - மணிவரன்றி / வீழும் அருவி விறன்மலை நன்னாட / வாழ்வின் வரைபாய்தல் நன்று.
 Pope: Lord of the good land of mighty hills whence streams descend sweeping along pearls! Better men should jump down a precipice than live with a mind not disposed to assuage the pain of the dear ones who tell them of their heart's pain.
 Marked reading: Lord of the good land of mighty hills, whose falls sweep down gems: those whose hearts don't ease the pain their dear ones tell them of would do better to leap from a cliff than to live.
-Marker's nuance: The verse doesn't require them to remove the pain, only to be moved by it; a heart unmoved disqualifies a life. Mudaliar takes இனியார் as friends.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:350 -> naladiyar:201 type=QUALIFIES
 Note: Naladiyar 201 says a man's distress vanishes on seeing kin who ask after him; Pazhamozhi 350 says good kin are those who remove distress by deeds.
@@ -1012,7 +1012,7 @@ Marker's fields: domain: all
 Tamil: நிலத்தில் கிடந்தமை கால்காட்டும் காட்டும் / குலத்தில் பிறந்தார்வாய்ச் சொல்
 Pope: As the sprout indicates the nature of the soil, (so) the speech of the noble indicates (that of one's birth).
 Marked reading: A sprout shows what lies in the ground; the words from the mouth show the lineage of the one born in it.
-Marker's nuance: Parimelazhagar notes the disguise: it looks as if the verse is teaching how to identify lineage, but it is really a command to speak sweetly. Note கால், a sprout: the evidence appears at the earliest moment. Kalaignar's version has the mature crop.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:54 -> kural:995 type=DEVELOPS
 Note: Kural 995 says scorn hurts even in jest; Pazhamozhi 54 adds that the hearer takes the jest as abuse and the harm returns on the jester, like a rat burnt by the lamp it seized.

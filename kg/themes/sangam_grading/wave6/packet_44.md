@@ -50,7 +50,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் / உடையான் அரசருள் ஏறு
 Pope: He who possesses these six things, an army, a people, wealth, ministers, friends and a fortress, is a lion among kings.
 Marked reading: One who has all six, an army, a people, resources, ministers, allies and a fort, stands among kings as the male leads its herd.
-Marker's nuance: ஏறு names the male of a species, not specifically a lion. Pope's and Kalaignar's lion is an interpretive choice. Parimelazhagar presses ஆறும்: lacking even one limb, royal policy doesn't function.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2314 -> kural:380 type=QUALIFIES
 Note: Kural 380 holds nothing is stronger than fate, which forestalls any scheme; Kattiyangaran says the wise do not think of killing or being killed because deeds decide.
@@ -374,7 +374,7 @@ Teaches: Fear and love differ, but the books value the same intimacy in opposite
 Tamil: இமையாரின் வாழினும் பாடிலரே இல்லாள் / அமையார்தோள் அஞ்சு பவர்
 Pope: They that fear the bamboo-like shoulders of their wives will be destitute of manliness though they may flourish like the Gods.
 Marked reading: Even if they live like the gods, those who fear the bamboo-like shoulders of their wives have no worth.
-Marker's nuance: The bamboo epithet is usually praise, but here it makes the fear ridiculous: Parimelazhagar takes it to show how slight the object of terror is, and contrasts it with warriors' shoulders. Kalaignar again limits the verse, to a wife lacking wisdom and character.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ### kural:1103: Kural 1103
 Tamil: தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல் / தாமரைக் கண்ணான் உலகு
@@ -402,7 +402,7 @@ Marker's event: None
 Tamil: பாம்பிற் கொருதலை காட்டி ஒருதலை / தேம்படு தெண்கயத்து மீன்காட்டும் - ஆங்கு / மலங்கன்ன செய்கை மகளிர்தோள் சேர்வர் / விலங்கன்ன வெள்ளறிவி னார்.
 Pope: The silly ones, who are as beasts, seek the embraces of women who are like the eel, which shows one head to the snake, and another head to the fish, in the sweet clear lake : (are of a double and deceitful nature).
 Marked reading: Like the eel that shows one end to the snake and the other to the fish in the clear, sweet pond, women of double conduct are embraced by the dull-witted, who are like beasts.
-Marker's nuance: Mudaliar explains the eel's trick as matching each man's nature and showing him love. The verse turns part of the blame on the men, who are the beasts. Shanmuganar's commentary on this quatrain appears under 374.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1642 -> kural:1115 type=QUALIFIES
 Note: 1642 has the women say a garland bent their slender waists; Kural 1115 has the man say a woman who wore anicham flowers with their stems has a waist too weak for good drums to sound.
@@ -557,7 +557,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கூறாமை நோக்கிக் குறிப்பறிவான் எஞ்ஞான்றும் / மாறாநீர் வையக் கணி
 Pope: The minister who by looking (at the king) understands his mind without being told (of it), will be a perpetual ornament to the world which is surrounded by a never-drying sea.
 Marked reading: One who sees and knows what is meant before it is said is an ornament to the earth, whose waters never fail.
-Marker's nuance: The verse doesn't say whose mind is being read. Parimelazhagar and Manakkudavar take it as the king's, Kalaignar as anyone's. After the previous chapter, a minister's skill seems likely, though it is not stated.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1052 -> pattupattu:8:1-22 type=DEVELOPS
 Note: Kurinjippattu opens with the friend disclosing to the mother the marriage the girl chose past her father's guard; in 1052 the nurse who sounded Gunamalai tells the mother, who tells the father.
@@ -624,7 +624,7 @@ Marker's event: The king rides his elephant through the city under the white umb
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:575 -> kural:706 type=DEVELOPS
 Note: The king reads the outcome of the errand from the envoy's face before he speaks, as Kural 706 says the face shows what the heart holds strongest.
@@ -644,7 +644,7 @@ Marker's event: The king reads the outcome of the embassy from the envoy's face 
 Tamil: அடுத்தது காட்டும் பளிங்குபோல் நெஞ்சம் / கடுத்தது காட்டும் முகம்
 Pope: As the mirror reflects what is near so does the face show what is uppermost in the mind.
 Marked reading: As crystal shows what is near it, the face shows what is strongest in the heart.
-Marker's nuance: பளிங்கு is crystal, and it takes on a neighbouring colour. Pope and Kalaignar's 'mirror' changes the figure: a mirror shows what stands opposite, and crystal changes colour within itself. கடுத்தது is what is most intense, so the face shows peaks and not everything.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:983 -> soolamani:155 type=SAME_IMAGE
 Note: Soolamani 155 has her modesty make a flower-vine droop in shame; here modesty is the curtain she draws round the prince she carries in her heart.

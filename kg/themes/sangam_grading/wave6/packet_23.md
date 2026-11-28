@@ -29,7 +29,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: விளக்கொளியும் வேசையர் நட்பும் இரண்டும் / துளக்கற நாடின்வே றல்ல - விளக்கொளியும் / நெய்யற்ற கண்ணே அறுமே, அவரன்பும் / கையற்ற கண்ணே அறும்.
 Pope: The lamp's light and harlot's love examined well are seen to differ not a whit; the lamp's light goes out when the feeding oil is consumed ! and the harlot's love is spent when the lavish hand has spent its wealth.
 Marked reading: The lamp's light and the friendship of harlots, examined steadily, are no different: the light ends when the oil runs out, and their love ends when the hand is empty.
-Marker's nuance: Mudaliar takes கை, the hand, as the money held in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:106 -> naladiyar:42 type=QUALIFIES
 Note: The friend answers desire by loathing the body's foulness, as the quatrain does with every body.
@@ -52,7 +52,7 @@ Marker's event: Gunavati pleads with the queen to give up the keeper and keep he
 Tamil: தோல்போர்வை மேலும் தொளைபலவாய்ப் பொய்ம்மறைக்கும் / மீப்போர்வை மாட்சித் துடம்பானால் - மீப்போர்வை / பொய்ம்மறையாக் காமம் புகலாது மற்றதனைப் / பைம்மறியாப் பார்க்கப் படும்.
 Pope: If the body which, with a covering of skin above, possesses many apertures, owes its beauty only to that outward cloak that veils the false (the inner foulness), then is it fitting to say no word of lustful desire which hides the false from itself by the covering veil, but to regard that body as an undeveloped embryo.
 Marked reading: If the body, full of openings beneath its skin, is handsome only through an outer covering that hides its falsity, then without speaking desire one should look at it as a bag turned inside out.
-Marker's nuance: The commentators agree on the bag turned inside out; Pope instead renders பைம்மறி as 'an undeveloped embryo'. The verse asks for a change of viewpoint, not a change in the body.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:759 -> civaka_cintamani:798 type=DEVELOPS
 Note: In 759 Civakan tells the princess the kings are already food (இரை) for his arrows; in 798 he greets the kings as guests and feeds (ஊட்டினான்) each of them one or two arrows.
@@ -192,7 +192,7 @@ Marker's event: The dog seizes the peacock and kills it.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK naga_kumara_kaviyam:152 -> tirumanthiram:432 type=TENSION
 Note: The verse says a vow, worship and gifts conquer the binding deed; the Tirumanthiram says the Lord made the bond that fastens the soul to what went before.
@@ -261,7 +261,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: உரனென்னும் தோட்டியான் ஓரைந்தும் காப்பான் / வரனென்னும் வைப்பிற்கோர் வித்து
 Pope: He who guides his five senses by the hook of wisdom will be a seed in the world of heaven.
 Marked reading: One who guards the five with the goad of firmness is a seed for the finest ground.
-Marker's nuance: The goad implies the elephants, which the verse doesn't mention, and then the image shifts to farming. வரன் leaves the 'field' open: Parimelazhagar makes it release, while Kalaignar makes it renunciation itself. The word உரன் suggests strength, though Parimelazhagar says it refers here to understanding.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2923 -> civaka_cintamani:2918 type=DEVELOPS
 Note: 2918 orders the women brought without saying why; 2923 shows them fading once they read the king's intent.
@@ -400,7 +400,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மாக்கேழ் மடநல்லாய் என்றரற்றும் சான்றவர் / நோக்கார்கொல் நொய்யதோர் புக்கிலை-யாக்கைக்கோர் / ஈச்சிற கன்னதோர் தோல்அறினும் வேண்டுமே / காக்கை கடிவதோர் கோல்.
 Pope: ‘O gentle maiden, fair and good !' These paragons that thus rave, know they not 'the heavenly home invisible?’ Let a bit of skin be broken slight as an insect's wing, and you need the stick that drives a way the crows !
 Marked reading: The 'worthies' who cry 'O fair, lovely girl': do they not see the body's paltry dwelling? If skin the size of a fly's wing is torn from it, a stick is needed to drive away the crows.
-Marker's nuance: Both commentators take புக்கில் as the body, a temporary lodging of the life; Pope renders it 'the heavenly home invisible'. Mudaliar notes that சான்றவர் (worthies) is used ironically for the petty-minded. The crows show how little stands between the admired body and carrion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:270 -> tirumanthiram:36 type=TENSION
 Note: In 270 the fruit follows honour or scorn though the ascetics hold neither favour nor anger; in Tirumanthiram 36 grace comes in the measure of the praise.
@@ -838,7 +838,7 @@ Marker's event: Vikraman gives his kingdom to his nephew Udayanan and becomes a 
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:201 -> kural:355 type=QUALIFIES
 Note: Kural 355 says knowledge is seeing the real in whatever thing; Soolamani 201 sets discerning true things as the first of three, followed by knowledge and conduct kept to the text.
@@ -860,7 +860,7 @@ Marker's event: None
 Tamil: எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள் / மெய்ப்பொருள் காண்பது அறிவு
 Pope: (True) knowledge is the perception concerning every thing of whatever kind, that that thing is the true thing.
 Marked reading: Whatever a thing is and of whatever nature, seeing the true thing in that thing is understanding.
-Marker's nuance: One of the Kural's best-known definitions, and it is doctrinally open. Parimelazhagar removes a Chera king's rank, lineage, looks and names as conventions, down to the elements and beyond, while Kalaignar asks only that we not be fooled by appearances. It is both a metaphysical and a practical line.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2619 -> naladiyar:11 type=AGREES
 Note: Vijayai urges penance and giving before black hair turns white; the Naladiyar says the wise renounced in childhood, knowing grey hair would come, and the youth-lovers later lean on a staff.

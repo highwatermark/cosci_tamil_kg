@@ -135,7 +135,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நல்லாண்மை என்பது ஒருவற்குத் தான்பிறந்த / இல்லாண்மை ஆக்கிக் கொளல்
 Pope: A man's true manliness consists in making himself the head and benefactor of his family.
 Marked reading: What's called good manliness is making oneself capable of ruling the house one was born to.
-Marker's nuance: நல்லாண்மை and இல்லாண்மை chime. Parimelazhagar says the adjective நல் is there to exclude the warrior's manliness. Kalaignar reverses the sense: one who rules well brings pride to his birth-family, so it isn't about ruling the family.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1072 -> soolamani:1082 type=SAME_IMAGE
 Note: Both lay out the city streets full of offering and goods.
@@ -225,7 +225,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: சிதலை தினப்பட்ட ஆல மரத்தை / மதலையாய் மற்றதன் வீழுன்றி யாங்குக் / குதலைமை தந்தைகண் தோன்றிற்றான் பெற்ற / புதல்வன் மறைப்பக் கெடும்.
 Pope: If the banyan's trunk be eaten by the gnawing ant, its 'branch root' bears it up, like a buttress; even so, when decay appears in the sire, the son he has begotten shall hide it, and weakness is no more.
 Marked reading: When termites have eaten the banyan, its aerial roots stand as pillars and hold it up; so when weakness shows in a father, the son he begot covers it and it disappears.
-Marker's nuance: Mudaliar notes that மதலை, the prop, also means a son, so the image and the claim share a word.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2376 -> kural:557 type=DEVELOPS
 Note: Kural 557 says a king's lack of grace is for those who live what the lack of rain is for the earth; 2376 has the king's wealth go as grace to the blind, the sick and the wives abandoned.
@@ -324,7 +324,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:3117 -> tirumanthiram:134 type=TENSION
 Note: 3117 pictures omniscience as a maiden embraced by the king at the top of the worlds, the self still distinct; Tirumanthiram 134 says those who feel the teacher's word become the reality, like ghee mixed in milk.
@@ -756,7 +756,7 @@ Marker's event: The dresser paints the sandal-paste creeper on the bride's breas
 Tamil: பண்டம் அறியார் படுசாந்தும் கோதையும் / கண்டுபா ராட்டுவார் கண்டிலர்கொல் - மண்டிப் / பெடைச்சேவல் வன்கழுகு பேர்த்திட்டுக் குத்தும் / முடைச்சாகா டச்சிற் றுழி.
 Pope: They know not what the body is; with sandal paste and flowers they make it fine. Have they not seen, I pray, the vultures and their mates in flocks with busy beaks devour the body foul when the chariot-axle is snapt?
 Marked reading: Those who praise sandal paste and garlands without knowing what the body is: have they not seen vultures, male and female, crowd in and tear at the stinking cart once its axle breaks?
-Marker's nuance: Mudaliar reads the axle as the life and the cart as the body. The cart image recurs from 2, where wealth turned like a wheel.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1864 -> civaka_cintamani:1741 type=DEVELOPS
 Note: The companions, taking a passing song as a sign that Civakan lived, put off revenge and scattered to search for him; here they find him and their grief ends.
@@ -868,7 +868,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பொருளல்ல வற்றைப் பொருளென்று உணரும் / மருளானாம் மாணாப் பிறப்பு
 Pope: Inglorious births are produced by the confusion (of mind) which considers those things to be real which are not real.
 Marked reading: A joyless birth comes from the confusion that perceives what isn't real as real.
-Marker's nuance: The verse doesn't say which things are unreal. Parimelazhagar fills this in as denying rebirth, the fruit of deeds, and God, adding the stump mistaken for a man and shell for silver. Kalaignar has no birth in view, only a life that goes poorly.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:605 -> soolamani:108 type=DEVELOPS
 Note: Verse 108 foretold a man of good speech coming with a letter; in 605 the envoy has come and is paid for his words.

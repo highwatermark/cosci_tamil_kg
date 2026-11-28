@@ -465,7 +465,7 @@ Marker's event: None
 Tamil: உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை / அற்றே தவத்திற் குரு
 Pope: The nature of religious discipline consists, in the endurance (by the ascetic) of the sufferings which it brings on himself, and in abstaining from giving pain to others.
 Marked reading: Bearing the pain that comes and causing no pain to living beings: such alone is the form of தவம்.
-Marker's nuance: The definition mentions no gods, rites or forest, and half of it is ethical. Parimelazhagar takes the pain as self-imposed through such things as reduced food, while Manakkudavar says only pain that has come to one. Kalaignar turns it into a heart that can bear anything, which would make tapas available in any life.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:28:222-234 -> purananuru:264 type=DEVELOPS
 Note: Puram 264 tells of a hero-stone set up on gravelly ground, crowned with a red flower garland and peacock feathers, with the fallen man's name carved; the epic's kaathai named நடுகல் installs a stone from the Himalaya as a jewelled image with priests and daily rites.
@@ -681,7 +681,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: உறற்பால நீக்கல் உறுவர்க்கும் ஆகா, / பெறற்பா லனையவும் அன்னவாம் மாரி / வறப்பின் தருவாரும் இல்லை, அதனைச் / சிறப்பின் தணிப்பாரும் இல்.
 Pope: Not even saints can drive away predestined ills; and all the fated gain must needs accrue. In time of drought who can bestow the rain ? Or who can check its rich abundance when it falls?
 Marked reading: Not even the உறுவர் can remove what is bound to befall, and what is bound to be gained is the same; no one can bring rain in a drought or check it when it pours.
-Marker's nuance: Mudaliar records Shanmuganar's kind of reading of the second line as another view, under which the verse is a reversed parallel: rain withheld matches gains withheld, rain unstoppable matches pains unstoppable.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK silappathikaram:7:138-141 -> silappathikaram:2:53-72 type=SAME_IMAGE
 Note: Kovalan tells Kannaki in their bridal chamber that the swan, beaten by her gentle gait, hid among the lotus pools; in the kaanal vari he tells the swan not to follow a fisher girl, whose walk it cannot match.
@@ -1442,7 +1442,7 @@ Marker's fields: akam/puram: puram; marker's thinai: pothuviyal
 Tamil: கடமா தொலைச்சிய கானுறை வேங்கை / இடம்வீழ்ந்த துண்ணா திறக்கும் - இடமுடைய / வானகம் கையுறினும் வேண்டார் விழுமியோர் / மானம் மழுங்க வரின்.
 Pope: The jungle-haunting tiger that slays the wild cow, refuses to eat and passes by what has fallen (of itself) in its path (i. e. carrion); so the excellent, though the wide realms of heaven were within their reach, would not desire them, if to be obtained (only) by the loss of honour. --------------
 Marked reading: The forest tiger that has killed a great beast will starve to death rather than eat it if it falls on its left; so the excellent would not want even wide heaven placed in their hands if it came at the dulling of their honour.
-Marker's nuance: Both commentators take கடமா as the elephant (Mudaliar also gives wild cow) and இடம் வீழ்ந்தது as falling on the left, citing a Purananuru poem on the tiger's custom; Pope reads a wild cow and carrion fallen in its path. Heaven itself, not just wealth, is refused.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of claims and echoes (59 units)
 

@@ -247,7 +247,7 @@ Marker's fields: domain: all
 Tamil: சிறுமையுவு நீங்கிய இன்சொல் மறுமையும் / இம்மையும் இன்பம் தரும்
 Pope: Sweet speech, free from harm to others, will give pleasure both in this world and in the next.
 Marked reading: Sweet speech free of pettiness gives joy in the next life and in this one.
-Marker's nuance: The next life is named first, and Parimelazhagar says this is because its joy is greater. Kalaignar reads this as renown during and after life, which removes the afterlife. Pope's and Parimelazhagar's 'harm to others' is more specific than சிறுமை, smallness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:336 -> akananuru:60 type=DEVELOPS
 Note: Akananuru 60 calls the mother who will guard the girl அறன்இல் யாய்; 336 calls the mother who reared the girl's beauty அறன்இலன் and பண்புஇல் தாய்.
@@ -480,7 +480,7 @@ Marker's fields: domain: all
 Tamil: அல்லவை தேய அறம்பெருகும் நல்லவை / நாடி இனிய சொலின்
 Pope: If a man, while seeking to speak usefully, speaks also sweetly, his sins will diminish and his virtue increase.
 Marked reading: If one seeks out good things and speaks them sweetly, what is not virtue wears away and virtue grows.
-Marker's nuance: நாடி, having sought out, makes sweetness conditional on content. Parimelazhagar adds the converse: good counsel spoken harshly isn't virtue. For him the effect is on the speaker's own merit, whereas Kalaignar makes it a method of guiding others.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:44 -> kural:82 type=DEVELOPS
 Note: Kural 82 says eating alone while a guest waits outside is not to be wished even if the food is ambrosia; Thirikadugam calls a day on which one ate without a guest a sickness to the strong.
@@ -803,7 +803,7 @@ Marker's fields: domain: all
 Tamil: கல்வி கரையில கற்பவர் நாள்சில / மெல்ல நினைக்கின் பிணிபல - தெள்ளிதன் / ஆராய்ந் தமைவுடைய கற்பவே நீரொழியப் / பாலுண் குருகின் தெரிந்து.
 Pope: Learning hath no bounds, the learners' days are few. If you think calmly diseases many wait around! With clear discrimination learn what is meet for you, like the swan that leaving the water drinks the milk.
 Marked reading: Learning has no shore, learners have few days, and, thought over calmly, many illnesses; so the wise learn with clear discernment what is fitting, like the bird that drinks the milk and leaves the water.
-Marker's nuance: The argument for selection is arithmetic: boundless material, a short life, and illnesses that shorten it further. Mudaliar names the bird as the swan and notes the belief that it can separate milk from water.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:33 -> kural:542 type=QUALIFIES
 Note: Kural 542 says the people live looking to the king's sceptre as the world looks to rain; Thirikadugam names people who live in awe of the sceptre as a support of the king.
@@ -973,7 +973,7 @@ Marker's fields: domain: all
 Tamil: நிலத்தில் கிடந்தமை கால்காட்டும் காட்டும் / குலத்தில் பிறந்தார்வாய்ச் சொல்
 Pope: As the sprout indicates the nature of the soil, (so) the speech of the noble indicates (that of one's birth).
 Marked reading: A sprout shows what lies in the ground; the words from the mouth show the lineage of the one born in it.
-Marker's nuance: Parimelazhagar notes the disguise: it looks as if the verse is teaching how to identify lineage, but it is really a command to speak sweetly. Note கால், a sprout: the evidence appears at the earliest moment. Kalaignar's version has the mature crop.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK paripadal:5:48-70 -> pattupattu:1:250-265 type=SAME_IMAGE
 Note: Thirumurugatruppadai 253-255 (நெடும்பெருஞ் சிமையத்து நீலப் பைஞ்சுனை ... அறுவர் பயந்த) and Paripadal 5.48-49 (இமயத்து நீலப் பைஞ் சுனைப் பயந்தோர்) set the birth in the same blue pool and give him six mothers.
@@ -1220,7 +1220,7 @@ Marker's fields: domain: all
 Tamil: துகள்தீர் பெருஞ்செல்வம் தோன்றியக்கால் தொட்டுப் / பகடு நடந்தகூழ் பல்லாரோ டுண்க / அகடுற யார்மாட்டும் நில்லாது செல்வம் / சகடக்கால் போல வரும்.
 Pope: When you own ample wealth acquired by blameless means, with many sharing eat the grain that steers have trodden out! In centre poised prosperity stands with no man, but revolves like the waggon's wheel.
 Marked reading: When blameless wealth comes, from that very day share its food with many, because wealth never stays level with anyone but turns like a cart wheel.
-Marker's nuance: துகள்தீர் (blameless) qualifies the wealth to be shared: the verse assumes it was rightly gained. Mudaliar reads the food trodden out by beasts as a hint that others have a share in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of domain, items, norm and the Pazhamozhi story (31 verses)
 

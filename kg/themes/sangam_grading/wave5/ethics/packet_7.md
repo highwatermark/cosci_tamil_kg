@@ -55,7 +55,7 @@ Marker's fields: domain: all
 Tamil: கற்றா ருரைக்கும் கசடறு நுண்கேள்வி / பற்றாது தன்னெஞ் சுதைத்தலால் - மற்றுமோர் / தன்போ லொருவன் முகநோக்கித் தானுமோர் / புன்கோட்டி கொள்ளுமாம் கீழ்.
 Pope: The base man does not apprehend the faultless words of accurate instruction which the learned utter. These pain his mind. He therefore looks in the face of some other one like himself (for encouragement), and convenes a wretched assembly of his own: i.e. He finds one like-minded, and the two set up a sect. -------------
 Marked reading: Because his heart kicks away the faultless, subtle teaching of the learned, the base man looks into the face of another like himself and sets up a petty assembly of his own.
-Marker's nuance: The rejection breeds a rival: two of a kind confirm each other. Pope reads it as founding a sect; Mudaliar's கோட்டி is the talk given there, Shanmuganar's a platform speech.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:112 -> kural:657 type=QUALIFIES
 Note: Kural 657 says the worthy prefer utter poverty to wealth gained under blame; the friend in Akananuru 112 says the worthy, however deep in love, do not want a pleasure that comes with blame (சான்றோர் பழியொடு வரூஉம் இன்பம் வெஃகார்), and so the hero should marry.
@@ -112,7 +112,7 @@ Marker's fields: domain: all
 Tamil: பாம்பிற் கொருதலை காட்டி ஒருதலை / தேம்படு தெண்கயத்து மீன்காட்டும் - ஆங்கு / மலங்கன்ன செய்கை மகளிர்தோள் சேர்வர் / விலங்கன்ன வெள்ளறிவி னார்.
 Pope: The silly ones, who are as beasts, seek the embraces of women who are like the eel, which shows one head to the snake, and another head to the fish, in the sweet clear lake : (are of a double and deceitful nature).
 Marked reading: Like the eel that shows one end to the snake and the other to the fish in the clear, sweet pond, women of double conduct are embraced by the dull-witted, who are like beasts.
-Marker's nuance: Mudaliar explains the eel's trick as matching each man's nature and showing him love. The verse turns part of the blame on the men, who are the beasts. Shanmuganar's commentary on this quatrain appears under 374.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:100 -> kural:1078 type=QUALIFIES
 Note: Kural 1078 says the base, like sugar-cane, are of use only when crushed; Pazhamozhi 100 says those who have been punished go on doing evil, growing a span for every cubit cut.
@@ -245,7 +245,7 @@ Marker's fields: domain: all
 Tamil: உண்டாய போழ்தின் உடைந்துழிக் காகம்போல் / தொண்டரா யிரவர் தொகுபவே - வண்டாய்த் / திரிதரும் காலத்துத் தீதிலிரோ என்பார் / ஒருவரும் இல்வுலகத் தில்.
 Pope: When wealth is there, obsequious myriads will assemble, like crows around the fallen corpse. When wealth, as the beetle wheels its flight, is gone, no one in all the world will ask, ‘Is it well with you?'
 Marked reading: While there is wealth, a thousand gather as servants, like crows at a carcass; when one wanders like a bee, no one in the world asks 'are you well?'
-Marker's nuance: The crows at the carcass make the flatterers feeders on the rich man, not friends. Both commentators make the poor man the one wandering like a bee for food; Pope makes the wealth the thing that flies off like a beetle.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:90 -> siddhar:1003 type=TENSION
 Note: Acharakkovai 90 sets rules toward the பார்ப்பார், from whose hand a cow is not taken, and the புலை, to whom leavings are not held out; Sivavakkiyar asks what a Paraiyar woman and a Brahmin woman are, since no mark on flesh, skin or bone divides them.
@@ -291,7 +291,7 @@ Marker's fields: domain: king (those who serve kings)
 Tamil: நடுக்குற்றுத் தற்சேர்ந்தார் துன்பம் துடையார் / கொடுத்துத்தான் துய்ப்பினும் ஈண்டுங்கால் ஈண்டும் / மிடுக்குற்றுப் பற்றினும் நில்லாது செல்வம் / விடுக்கும் வினையுலந்தக் கால்.
 Pope: Though dread of want they do not relieve the woes of men who as suppliants draw near! Yet although men enjoy and give, wealth grows in growing time: cling to it, and yet it flies when former deeds that brought wealth have lost their power.
 Marked reading: Whether one ignores the misery of those who come trembling or gives and enjoys, wealth gathers when its time to gather comes; and however tightly it is held, it leaves when the good deeds that sent it run out.
-Marker's nuance: The argument removes the miser's motive: giving can't lose wealth that merit holds, and clutching can't keep wealth that merit has stopped holding. Mudaliar notes the variant இடுக்குற்று (clutching tight) for மிடுக்குற்று (with force).
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:364 -> kural:96 type=QUALIFIES
 Note: Kural 96 says sweet speech of good things makes அல்லவை wane and aram grow; Pazhamozhi 364's proverb says that when aram is done, அல்லவை leave, provided it is given with discernment of the fit place.
@@ -313,7 +313,7 @@ Marker's fields: domain: householder
 Tamil: அல்லவை தேய அறம்பெருகும் நல்லவை / நாடி இனிய சொலின்
 Pope: If a man, while seeking to speak usefully, speaks also sweetly, his sins will diminish and his virtue increase.
 Marked reading: If one seeks out good things and speaks them sweetly, what is not virtue wears away and virtue grows.
-Marker's nuance: நாடி, having sought out, makes sweetness conditional on content. Parimelazhagar adds the converse: good counsel spoken harshly isn't virtue. For him the effect is on the speaker's own merit, whereas Kalaignar makes it a method of guiding others.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:145 -> kural:708 type=DEVELOPS
 Note: Kural 708 says it is enough to stand and look at the face of those who read the inward; Pazhamozhi 145 says for those who know faces the face suffices to know intention, as a mirror shows one's unseen limbs.
@@ -794,7 +794,7 @@ Marker's fields: domain: all
 Tamil: தளிர்மேலே நிற்பினும் தட்டாமற் செல்லா / உளிநீரார் மாதோ கயவர் - அளிநீரார்க் / கென்னானும் செய்யார் எனைத்தானும் செய்பவே / இன்னாங்கு செய்வார்ப் பெறின்.
 Pope: The base are like the chisel, that, though it is over the bud (to be sculptured), moves not without some one to strike it. On those who are courteous these confer no boon whatever. They will do everything for those who use violent means.
 Marked reading: The base are like a chisel that won't cut in, even set on a tender shoot, unless someone strikes it: they do nothing at all for the kind, and anything at all for those who treat them harshly.
-Marker's nuance: A tender shoot is the softest thing a chisel could meet, so the image says the base yield to nothing gentle. Mudaliar lets அளிநீரார் mean either the compassionate or those whose state calls for pity.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:81 -> kural:955 type=DEVELOPS
 Note: Kural 955 says an old family does not part from its nature when what it can give has shrunk; Pazhamozhi 81 says a man of a giving house keeps up ஒப்புரவு without wealth, and adds that he does so though untended and unfed.
@@ -995,7 +995,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: உடுக்கை உலறி உடம்பழிந்தக் கண்ணும் / குடிப்பிறப் பாளர்தம் கொள்கையில் குன்றார் / இடுக்கண் தலைவந்தக் கண்ணும் அரிமா / கொடிப்புல் கறிக்குமோ மற்று.
 Pope: Though their clothes may be old and their body worn with want, men of noble birth diminish nothing of their due observances. Will the lion nibble the creeping grass although sorest need should assail him?
 Marked reading: Even when their clothes are in rags and their bodies wasted, the well-born do not fall from their principles; would a lion, however hard pressed, chew creeping grass?
-Marker's nuance: The lion is chosen because grass is not merely beneath it but against its nature, so the verse makes principle a matter of what one is. Mudaliar records a variant reading, வரிமா, which would make the animal a tiger.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:387 -> kural:122 type=DEVELOPS
 Note: Kural 122 says to guard restraint as wealth, since life has no greater gain; Pazhamozhi 387 sets self-possession above uncounted wealth, good birth, royal property and a king's praise, for both worlds.
@@ -1069,7 +1069,7 @@ The marker flagged this verse's sense as uncertain.
 ### naladiyar:348: Naladiyar 348
 Tamil: கடுக்கெனச் சொல்வற்றாம், கண்ணோட்டம் இன்றாம் / இடுக்கண் பிறர்மாட் டுவக்கும், - அடுத்தடுத்து / வேகம் உடைத்தாம், விறன்மலை நன்னாட / ஏகுமாம் எள்ளுமாம் கீழ்.
 Marked reading: The base are quick to speak harshly, have no kindly regard, rejoice in others' troubles, fly into rage again and again, go where they please and scorn everyone, lord of the good land of mighty hills.
-Marker's nuance: A plain list with no image, which Mudaliar classes as straightforward description (தன்மை நவிற்சி).
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of domain, items, norm and the Pazhamozhi story (34 verses)
 

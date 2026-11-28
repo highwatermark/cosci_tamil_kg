@@ -162,7 +162,7 @@ Marker's fields: domain: all
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:86 -> innaa_narpathu:27 type=DEVELOPS
 Note: Innaa Narpathu 27, item 3, calls beauty in those without means painful; the line calls ornament on an aged body poor.
@@ -457,7 +457,7 @@ Marker's fields: domain: householder
 Tamil: மங்கலம் என்ப மனைமாட்சி மற்று அதன் / நன்கலம் நன்மக்கட் பேறு
 Pope: The excellence of a wife is the good of her husband; and good children are the jewels of that goodness.
 Marked reading: They call a home's excellence its blessing, and good children its fine ornament.
-Marker's nuance: Parimelazhagar says this verse prepares for the next chapter by naming the wife's ornament. Children are ornaments here and do not yet have the value they get in chapter 7. Kalaignar takes மனைமாட்சி as the family's culture and not specifically the wife's.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:90 -> kural:1253 type=DEVELOPS
 Note: Kural 1253 has a woman say her desire breaks out like a sneeze though she would hide it; Nanmanikkadigai says desire goes where it was going though obstructed.
@@ -673,7 +673,7 @@ Marker's fields: domain: all
 Tamil: களர்நிலத் துப்பிறந்த உப்பினைச் சான்றோர் / விளைநிலத்து நெல்லின் விழுமிதாக் கொள்வர் / கடைநிலத்தோ ராயினும், கற்றறிந் தோரைத் / தலைநிலத்து வைக்கப் படும்.
 Pope: The excellent regard the salt produced in brackish ground as choicer than the Nel from fertile soil. It is fitting to place in the first rank the learned wise, though (sprung) from the lowest origin.
 Marked reading: The worthy prize salt born in brackish ground above rice grown in fertile fields; so the learned, though of the lowest origin, are to be set in the highest place.
-Marker's nuance: The image works because the place of origin is called low only by habit: salt from barren soil is worth more than grain from good soil. Mudaliar takes கடைநிலத்தோர் as those born in a low caste.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:81 -> kural:920 type=DEVELOPS
 Note: Kural 920 names double-minded women, liquor and dice as the company of those Fortune has left; Thirikadugam names the courtesan, the gambler and the money-dealer themselves as sinking in craving.
@@ -839,7 +839,7 @@ Marker's fields: domain: all
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:75 -> kural:630 type=DEVELOPS
 Note: Kural 630 says that one who takes what hurts as pleasure gains a distinction his enemies admire; the line says pleasure comes easily to those who take on hardship.
@@ -936,7 +936,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இசையா ஒருபொருள் இல்லென்றல் யார்க்கும் / வசையன்று வையத் தியற்கை - நசையழுங்க / நின்றோடிப் பொய்த்தல் நிரைதொடீஇ. செய்ந்நன்றி / கொன்றாரின் குற்ற முடைத்து.
 Pope: O maid with many armlets graced! To answer 'no' disgraces no man, when the boon asked exceeds his means. It is the world's course. But to delay and cheat the soul faint with desire is a sin like his who 'slays' a benefit conferred.
 Marked reading: Saying 'I have none' about something one cannot give is no disgrace and is the way of the world; but keeping someone waiting till their hope dies and then failing them is a worse fault than killing a kindness received.
-Marker's nuance: The verse doesn't fault refusal; it faults the false promise that turns refusal into torment. Both commentators read கொன்றாரின் as a comparison, worse than ingratitude, where Pope says only 'like'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK innaa_narpathu:27 -> iniyavai_narpathu:37 type=QUALIFIES
 Note: Iniyavai 37 calls knowing youth as old age sweet; Innaa 27 calls entering old age within youth painful. They do not disagree: one is foresight of age, the other its untimely arrival or imitation.

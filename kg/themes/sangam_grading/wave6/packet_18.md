@@ -258,7 +258,7 @@ Marker's event: Civakan lays his head on Suramanjari's anklets and ends her sulk
 Tamil: பெரியார் பெருநட்புக் கோடல்தாம் செய்த / அரிய பொறுப்பஎன் றன்றோ - அரியரோ / ஒல்லென் அருவி உயர்வரை நன்னாட / நல்லசெய் வார்க்குத் தமர்.
 Pope: Is not the reason why the close friendship of the great is sought, that they will bear even with faults hard to endure? Lord of the good land of high mountains, with resounding waterfalls! — to good people are intimate friends rare?
 Marked reading: Is it not because the great bear with faults that are hard to bear that people seek their deep friendship? Lord of the good high hills with roaring falls, are close friends rare for those who do good?
-Marker's nuance: The closing question can be taken two ways: Mudaliar reads it as 'friends are not rare for the good', Shanmuganar as 'the great are not hard to win for those who do good without fault'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1128 -> soolamani:1129 type=DEVELOPS
 Note: 1128 closes the songs' warnings about being plucked; 1129 shows the bride's smile after hearing them.
@@ -402,7 +402,7 @@ Marker's event: The swayamvara drum is struck.
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK innaa_narpathu:36 -> kural:218 type=QUALIFIES
 Note: Kural 218 says the discerning do not falter in ஒப்புரவு even without means; the Innaa line counts a man without wealth desiring to be liberal as painful. Not a tension on our reading: the Innaa line names a cost, not a fault.
@@ -550,7 +550,7 @@ The marker flagged this verse's sense as uncertain.
 ### tirumanthiram:1527: Tirumanthiram 1527 (tantra 5, சத்திநிபாதம்)
 Tamil: இருவினை நேரொப்பில் இன்னருட் சத்தி / குருவென வந்து குணம்பல நீக்கித் / தருமெனு ஞானத்தால் தன்செய லற்றால் / திரிமலந் தீர்ந்து சிவனவ னாமே.
 Marked reading: When the two deeds stand evenly balanced, the sweet grace-power comes as the guru and removes many qualities; when one's own doing ends through the knowledge it gives, the three impurities end and one becomes Siva.
-Marker's nuance: The chapter's doctrine stated plainly: இருவினை ஒப்பு (balance of good and bad deeds) is the sign of ripeness for the descent of power, the power comes in the form of the guru, and தன்செயல் அற்றால் (when one's own agency ends) the three malas go. குணம்பல நீக்கி is read as removing the soul's bound qualities. Sengalvaraya notes a parallel in Kumaraguruparar's Kandar Kalivenba.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK neelakesi:499 -> kural:355 type=QUALIFIES
 Note: The Kural says understanding is seeing the true thing in whatever thing, of whatever nature; Neelakesi says no thing has ever been made clear except through its qualities.
@@ -570,7 +570,7 @@ Marker's event: None
 Tamil: எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள் / மெய்ப்பொருள் காண்பது அறிவு
 Pope: (True) knowledge is the perception concerning every thing of whatever kind, that that thing is the true thing.
 Marked reading: Whatever a thing is and of whatever nature, seeing the true thing in that thing is understanding.
-Marker's nuance: One of the Kural's best-known definitions, and it is doctrinally open. Parimelazhagar removes a Chera king's rank, lineage, looks and names as conventions, down to the elements and beyond, while Kalaignar asks only that we not be fooled by appearances. It is both a metaphysical and a practical line.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:69 -> soolamani:55 type=SAME_IMAGE
 Note: 55 puts kings and sages in the shade of the king's umbrella and feet; 69 puts the whole earth asleep under the one white umbrella while the king bathes in the queens' breasts.
@@ -683,7 +683,7 @@ Marker's event: None
 Tamil: தாழாத் தளராத் தலைநடுங்காத் தண்டுன்றா / வீழா இறக்கும் இவள்மாட்டும் - காழ்இலா / மம்மர்கொள் மாந்தர்க் கணங்காகும் தன்கைக்கோல் / அம்மனைக்கோல் ஆகிய ஞான்று.
 Pope: To men that cherish weak desire for her that's doomed to droop and fail, supporting her palsied limbs with a staff, and then to fall and pass away, what anguish comes, when she grasps in her hands the staff her mother held!
 Marked reading: When a once-desired woman, bent, frail, head shaking and leaning on a staff, comes to hold the staff her mother held, she becomes a torment to men of unsteady mind who still desire her.
-Marker's nuance: அணங்கு is read by Mudaliar as an enchanting goddess and by Shanmuganar and Pope as pain; the line is hard, and the readings below differ on whose mother is meant.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 The marker flagged this verse's sense as uncertain.
 
 ## LINK civaka_cintamani:2056 -> civaka_cintamani:899 type=TENSION
@@ -731,7 +731,7 @@ Marker's event: The king and his mother die of the poison and are reborn among a
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2651 -> naladiyar:53 type=QUALIFIES
 Note: The queen puts away pleasure for austerity; Naladiyar 53 says the best of people consider slowly and give up home, youth and beauty without delay.
@@ -753,7 +753,7 @@ Marker's event: The king's lady gives up enjoyment and takes to austerity.
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2869 -> kural:293 type=QUALIFIES
 Note: 2869 says the true word lifts to the towers of the upper world and the lie to hell; Kural 293 says that after lying your own heart burns you.
@@ -774,7 +774,7 @@ Marker's event: None
 Tamil: தன்நெஞ் சறிவது பொய்யற்க பொய்த்தபின் / தன்நெஞ்சே தன்னைச் சுடும்
 Pope: Let not a man knowingly tell a lie; for after he has told the lie, his mind will burn him (with the memory of his guilt).
 Marked reading: Don't lie about what your own heart knows; once you lie, your own heart will burn you.
-Marker's nuance: The harm returns by the same organ of knowing. Parimelazhagar has the heart as a witness that brings on the sin's result, and Manakkudavar has it as remorse on seeing what the lie did to others. Kalaignar's 'conscience' is a modern word for the same thing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:549 -> soolamani:427 type=DEVELOPS
 Note: Verse 427 chooses Marusi to put kin and the matter in words; verse 549 is where he does so, naming the line the two houses share.
@@ -869,7 +869,7 @@ Marker's event: None
 Tamil: படுமழை மொக்குளின் பல்காலும் தோன்றிக் / கெடுமிதோர் யாக்கையென் றெண்ணித் - தடுமாற்றம் / தீர்ப்பேம்யாம் என்றுணரும் திண்ணறி வாளரை / நேர்ப்பார்யார் நீணிலத்தின் மேல்.
 Pope: 'Like a bubble, that in pelting rain appears full oft, and disappears, is this our frame.' So sages have judged, steadfast in wisdom, and have decided to end this dubious strife. On this wide earth who equal these?
 Marked reading: Who on this wide earth equals those firm in understanding who see this body as a bubble in pelting rain that forms and bursts again and again, and resolve to end their wandering?
-Marker's nuance: 'Again and again' (பல்காலும்) suggests repeated births as well as the bubble's quickness, and Mudaliar takes தடுமாற்றம் as the confusion of births. Shanmuganar reads it as worldly confusion.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:848 -> naladiyar:103 type=DEVELOPS
 Note: Naladiyar 103 says each one's enjoyments are measured by their own course, as no one rounded the vilam fruit; 848 says the sea need not fetch water nor the river beg rain.
@@ -892,7 +892,7 @@ Marker's event: None
 Tamil: வளம்பட வேண்டாதார் யார்யாரும் இல்லை / அளந்தன போகம் அவர்அவர் ஆற்றால் / விளங்காய் திரட்டினார் இல்லை, களங்கனியைக் / காரெனச் செய்தாரும் இல்.
 Pope: Who would not see Prosperity? All seek her gifts; but as men's ways are, so each man's enjoyments are meted out. Who made the Vilam's apple round? Or who gave its dusky hue to the Kalam fruit ?
 Marked reading: Everyone wants prosperity, but each person's enjoyments are measured out according to their own course, just as no one rounded the vilam fruit or blackened the kalam berry.
-Marker's nuance: The fruits are chosen because their shape and colour belong to them by nature. The verse says only அவரவர் ஆற்றால்; both commentators take that 'way' to be one's former deeds.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1351 -> kural:1101 type=QUALIFIES
 Note: The couplet says all five senses find their objects in one bright-bangled woman; the epic names the same five, smell, taste, music, the sight of dance and her touch, as the round of the hero's pleasure.

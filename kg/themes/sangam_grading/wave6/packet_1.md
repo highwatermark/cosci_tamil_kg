@@ -132,7 +132,7 @@ Marker's event: Padumai blames her eyes for sleeping while Civakan left.
 Tamil: வாராக்கால் துஞ்சா வரின்துஞ்சா ஆயிடை / ஆரஞர் உற்றன கண்
 Pope: When he is away they do not sleep; when he is present they do not sleep; in either case, mine eyes endure unbearable agony.
 Marked reading: The woman says that when he doesn't come her eyes don't sleep, and when he does they still don't sleep, so either way they suffer terribly.
-Marker's nuance: Parimelazhagar supplies the two reasons: they stay up watching for him, and when he is there they stay up for fear he'll leave. Kalaignar's gloss reads this more generally, as the lot of all lovers' eyes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1200 -> kural:916 type=SAME_IMAGE
 Note: Kural 916 scorns women who spread a base goodness (புன்னலம் பாரிப்பார்) to all; in 1200 the river, sharing its own goodness to feed the world (தன்னுடைய நலம் பகிர்ந்து உலகம் ஊட்டலின்), is called a courtesan with approval.
@@ -243,7 +243,7 @@ Marker's event: Payapati gives the kingdom to his sons and a thousand kings foll
 Tamil: மலைமிசைத் தோன்றும் மதியம்போல் யானைத் / தலைமிசைக் கொண்ட குடையர் - நிலமிசைத் / துஞ்சினார் என்றெடுத்துத் தூற்றப்பட் டாரல்லால் / எஞ்சினார் இவ்வுலகத் தில்.
 Pope: Even kings that rode on elephants beneath the state umbrella's shade, like the moon appearing over some bill, have had their names proclaimed on earth as dead ;— not any in this world have escaped. Time is fleeting,—use it As the measure of your days the shining orb each day unfailing rises; so before your joyous days have passed away, perform ye 'fitting deeds of grace'; for none abide on earth.
 Marked reading: Even kings who rode on elephants under umbrellas like the moon rising over a hill have been carried off and spoken of as dead; no one in this world has been left over.
-Marker's nuance: Mudaliar takes தூற்றப்பட்டார் as 'were disparaged by many', while Pope has 'had their names proclaimed' and Shanmuganar 'spoken of lightly'; whether the dead kings are mocked or merely announced is left open by the verb.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:438 -> civaka_cintamani:455 type=TENSION
 Note: Kattiyangaran sinks in grief when the herd is lost; when he hears Civakan has recovered it he is enraged as if a spear were thrust into a sword wound.
@@ -289,7 +289,7 @@ The marker flagged this verse's sense as uncertain.
 ### naladiyar:384: Naladiyar 384
 Tamil: கட்கினியாள், காதலன் காதல் வகைபுனைவாள், / உட்குடையாள், ஊர்நாண் இயல்பினாள், - உட்கி / இடனறிந் தூடி இனிதின் உணரும் / மடமொழி மாதராள் பெண்.
 Marked reading: She is a wife who is lovely to the eye, adorns herself as her husband loves, holds him in awe, has the modesty that is shy before the town, and, in awe of him, knows when to sulk and relents sweetly: the soft-spoken woman.
-Marker's nuance: Mudaliar gives two senses of ஊர்நாண் இயல்பினாள்: one who is shy before the townsfolk, or one whose conduct puts the townsfolk to shame. The translation attached to 383 in Pope's text takes the second. Sulking is counted among a good wife's virtues, provided it is well timed and quickly ended.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1667 -> soolamani:1666 type=DEVELOPS
 Note: 1666 has the king soothe the frightened woman; 1667 shows him driving off the elephant and adorning her.
@@ -437,7 +437,7 @@ Marker's event: None
 Tamil: அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை / மாதர்கொல் மாலும் என் நெஞ்சு
 Pope: Is this jewelled female a celestial, a choice peahen, or a human being ? My mind is perplexed.
 Marked reading: The man, on first seeing her, cannot tell whether this woman in heavy earrings is a goddess, a rare peahen or a human being, and his heart reels.
-Marker's nuance: The three guesses aren't mere compliments. Parimelazhagar ties each to evidence: her indescribable form and his distress suggest a goddess, her grace and the grove suggest a peahen, and the way she looks back suggests a woman. Kalaignar's rendering drops the goddess and gives 'beauty that torments me' instead.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:105 -> kural:696 type=QUALIFIES
 Note: The astrologer sets aside courtesies, waits for the king's sign and speaks; Kural 696 tells a speaker to know the mood, weigh the time and say what is wanted and not disliked.
@@ -568,7 +568,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: வழக்கெனைத்து மில்லாத வாள்வாய்க் கிடந்தும் / இழுக்கினைத் தாம்பெறுவ ராயின் - இழுக்கெனைத்தும் / செய்குறாப் பாணி சிறிதே அச் சின்மொழியார் / கையுறாப் பாணி பெரிது.
 Pope: Though compassed round with a faultless guard of swords, ifonce they gain freedom, in little time they are stained with every fault; and long is the time those soft-voiced once spurn every law of right
 Marked reading: Even when women are kept under a faultless guard of swords, the time in which soft-spoken women commit no fault is short and the time in which they don't keep to good conduct is long; the verse's condition on this is disputed.
-Marker's nuance: This is one of the collection's harshest lines on women, and its scope depends on the condition in the second line. Mudaliar cites Kural 57 with it, though 57 praises women's own guard rather than doubting it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:561 -> kural:388 type=QUALIFIES
 Note: Kural 388 gives the title of lord to the king who guards by justice; verse 561 claims the title by a line of kings who never drew reproach.
@@ -640,7 +640,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: மன்றம் கறங்க மணப்பறை யாயின / அன்றவர்க் காங்கே பிணப்பறையாய்ப் - பின்றை / ஒலித்தலும் உண்டாமென்று உய்ந்துபோம் ஆறே / வலிக்குமாம் மாண்டார் மனம்.
 Pope: The marriage drums that sounded out in the festive hall, there and that very day have served for him as funeral drums! Men of lofty minds will note that thus it haps, and will strive to gain the way to escape.
 Marked reading: The drums that sounded through the hall as wedding drums may sound that same day, in that same place, as funeral drums for the bridegroom; seeing this, the minds of the worthy hold fast to the way of escape.
-Marker's nuance: The same instruments serve both rites; the verse makes the reversal one of meaning, not of sound. Shanmuganar names the way of escape as virtue.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1834 -> civaka_cintamani:983 type=DEVELOPS
 Note: With Asanivegam Civakan only dodged between the tusks and drove the beast away; here he mounts, harnesses and pats the must elephant until it obeys gladly.
@@ -713,7 +713,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK yasodhara_kaviyam:191 -> yasodhara_kaviyam:139 type=TENSION
 Note: The son kills a buffalo as an offering to the goddess; the father refused to take one life to save his own.
@@ -790,7 +790,7 @@ Marker's fields: domain: householder; count word: ஐந்தினுள்
 Tamil: உறக்கும் துணையதோர் ஆலம்வித் தீண்டி / இறப்ப நிழற்பயந் தாஅங்கு - அறப்பயனும் / தான்சிறி தாயினும் தக்கார்கைப் பட்டக்கால் / வான்சிறிதாப் போர்த்து விடும்.
 Pope: The banyan seed, though it be minute as one might see in dreams, grows to a mighty tree of amplest shade; so gifts from a virtuous hand, received by a worthy hand, though small, will hide the diminish'd heavens.
 Marked reading: As a banyan seed of the smallest size grows and casts a vast shade, so the fruit of virtue, though small, when it reaches the hands of the worthy, spreads so that the sky seems small.
-Marker's nuance: The growth depends on the recipient: தக்கார் கைப்பட்டக்கால் (if it falls into worthy hands). Pope reads உறக்கும் துணைய as 'minute as one might see in dreams'; Shanmuganar renders the size differently, but both make the seed tiny.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK udayana_kumara_kaviyam:138 -> udayana_kumara_kaviyam:137 type=DEVELOPS
 Note: The minister's hidden guest of 137 is the one he asks a boon of in 138.

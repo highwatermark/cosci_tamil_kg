@@ -1025,7 +1025,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: சாதலின் இன்னாத தில்லை இனிததூஉம் / ஈதல் இயையாக் கடை
 Pope: Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.
 Marked reading: Nothing is more bitter than dying, yet even that is sweet when giving is out of reach.
-Marker's nuance: The chapter's last ranking sets giving above life. Parimelazhagar's reason is that it frees one from a bodily burden no use to anyone. This is hyperbole about value, not advice to die, and Kalaignar softens it to a comparison of pains.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK kalittokai:125 -> kural:293 type=DEVELOPS
 Note: Kural 293: do not lie about what your own heart knows, for after the lie your heart burns you; Kalittokai 125 opens with the maxim that those who think no one saw may hide what their heart knows, but no witness is closer than the heart, and then charges the lover.
@@ -1065,7 +1065,7 @@ Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: irangal
 Tamil: தன்நெஞ் சறிவது பொய்யற்க பொய்த்தபின் / தன்நெஞ்சே தன்னைச் சுடும்
 Pope: Let not a man knowingly tell a lie; for after he has told the lie, his mind will burn him (with the memory of his guilt).
 Marked reading: Don't lie about what your own heart knows; once you lie, your own heart will burn you.
-Marker's nuance: The harm returns by the same organ of knowing. Parimelazhagar has the heart as a witness that brings on the sin's result, and Manakkudavar has it as remorse on seeing what the lie did to others. Kalaignar's 'conscience' is a modern word for the same thing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:291 -> purananuru:123 type=QUALIFIES
 Note: Kapilar in Purananuru 123 praises Malaiyan of Mullur for chariots given while sober, more than the raindrops on Mullur's heights; Kapilar in Natrinai 291 measures a girl's ruined beauty by the herd-owners whose cattle the king of Mullur drove off at nightfall on his horse.

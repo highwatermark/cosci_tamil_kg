@@ -49,7 +49,7 @@ Marker's event: None
 Tamil: காணின் குடிப்பழியாம் கையுறின் கால்குறையும் / ஆணின்மை செய்யுங்கால் அச்சமாம் - நீள்நிரயத் / துன்பம் பயக்குமால் துச்சாரி, நீகண்ட / இன்பம் எனக்கெனைத்தால் கூறு.
 Pope: If any one see, disgrace lights on the house; if any hand should seize, leg's maimed; in the doing of the shameful deed is dread; it yields as fruit vast hell's affliction : tell me, O profligate, what measure of delight is thine ?
 Marked reading: If seen, the family is disgraced; if caught, a leg is cut off; the unmanly act itself is fear; and it yields long suffering in hell: tell me, profligate, what pleasure did you find?
-Marker's nuance: Mudaliar reads ஆணின்மை as the absence of the qualities that make a man, so the adulterer's daring is renamed unmanliness.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1036 -> kural:265 type=QUALIFIES
 Note: The Kural says penance is striven for because it gains what one wants as one wants it; Gunamalai says that if Civakan refuses she will win him even by penance.
@@ -143,7 +143,7 @@ Marker's fields: domain: all
 Tamil: முன்னரே சாம்நாள் முனிதக்க மூப்புள / பின்னரும் பீடழிக்கும் நோயுள - கொன்னே / பரவன்மின் பற்றன்மின் பாத்துண்மின் யாதும் / கரவன்மின் கைத்துண்டாம் போழ்து.
 Pope: Before (you) are death's day and age detestable ; behind is disease that humbles pride. Discursive thoughts indulge not. Cling not to earth. Eat, sharing food; hide not your powers while wealth is in your hand.
 Marked reading: Death's day and hateful old age stand right before you, and disease that destroys strength comes after; don't run about in vain, don't clutch, share before you eat, and hide nothing while wealth is in your hand.
-Marker's nuance: The case for giving here is impermanence, not merit or fame: wealth is to be used while the hand still holds it. Mudaliar takes பரவன்மின் as 'don't roam after more wealth'; Pope has 'indulge not discursive thoughts'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:1103 -> kural:1011 type=QUALIFIES
 Note: Kural 1011 says true shame is shame at wrongdoing and anything else is only the shame of women; 1103 gives the bride's trembling shyness at the first clasp.
@@ -357,7 +357,7 @@ Marker's event: At sunset Civakan garlands Kemasari and goes to bed with her.
 Tamil: தோற்றம்சால் ஞாயிறு நாழியா வைகலும் / கூற்றம் அளந்துநும் நாளுண்ணும் - ஆற்ற / அறஞ்செய் தருளுடையீர் ஆகுமின் யாரும் / பிறந்தும் பிறவாதா ரில்.
 Pope: Death every day takes that fount of light the sun as a measure, metes out your days, and so devours.Do deeds of virtue full of kindly grace. Though all are born, none are exempt from death.
 Marked reading: Using the sun as a measure, Death daily measures out and eats your days, so do much virtue and be compassionate; the closing line is read in more than one way.
-Marker's nuance: The image makes each sunrise a scoop of grain taken from one's store of days. Pope reads the last line as 'none who are born escape death', which is a third reading beside the two commentators'.
+Marker's nuance: The image makes each sunrise a scoop of grain taken from one's store of days. Pope reads the last line as 'none who are born escape death'. [Archive redaction. Earlier graders saw the original comparison with restricted commentary.]
 The marker flagged this verse's sense as uncertain.
 
 ## LINK udayana_kumara_kaviyam:1 -> kural:4 type=QUALIFIES
@@ -401,7 +401,7 @@ Marker's event: A diamond bow and its gem-set ornaments come into Tivittan's han
 Tamil: பல்லாவுள் உய்த்து விடினும் குழக்கன்று / வல்லதாம் தாய்நாடிக் கோடலைத் - தொல்லைப் / பழவினையும் அன்ன தகைத்தேதற் செய்த / கிழவனை நாடிக் கொளற்கு.
 Pope: Although you send forth the tender calf amid many cows, it has unerring skill to seek out its own mother. Deeds of old days have even so the power to search him out to whom their fruit pertains.
 Marked reading: A young calf let loose among many cows can still find its own mother, and an old deed has the same skill in seeking out the one who did it.
-Marker's nuance: The image makes the deed active: it searches, as the calf does, rather than waiting to be met. Neither the verse nor Mudaliar says the deed comes from a former birth; Shanmuganar adds that.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1923 -> kural:760 type=QUALIFIES
 Note: Kural 760 says that for those who have made bright wealth the other two aims, virtue and pleasure, come together; 1923 makes gold yield army, army land, land wealth, and wealth everything.
@@ -671,7 +671,7 @@ Marker's event: None
 Tamil: இல்லம் இளமை எழில்வனப்பு மீக்கூற்றம் / செல்வம் வலிஎன் றிவையெல்லாம் - மெல்ல / நிலையாமை கண்டு நெடியார் துறப்பர் / தலையாயார் தாம்உய்யக் கொண்டு.
 Pope: The chief of men in quite thought discern how house, and youth, and beauty's grace, and high estate, and wealth, and strength, all pass away; and thus, to save themselves, prolonging not the time, renounce all these.
 Marked reading: Seeing that home, youth, beauty, high repute, wealth and strength all fail to last, the best of people, considering slowly, renounce them without delay so as to save themselves.
-Marker's nuance: மெல்ல and நெடியார் pull two ways: the examination is unhurried, the renouncing is not. Mudaliar keeps both, glossing one as deliberate inquiry and the other as acting without delay.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK soolamani:244 -> kural:445 type=DEVELOPS
 Note: Verse 244 makes the ministers the king's mind, eye, living, strength and sceptre; Kural 445 calls counsellors the king's eyes and says he must take them after testing them.
@@ -776,7 +776,7 @@ Marker's event: Udayanan, riding the elephant through the streets in circles, de
 Tamil: யானை எருத்தம் பொலியக் குடைநிழற்கீழ்ச் / சேனைத் தலைவராய்ச் சென்றோரும் - ஏனை / வினைஉலப்ப வேறாகி வீழ்வர்தாம் கொண்ட / மனையாளை மாற்றார் கொள.
 Pope: Those who rode resplendent forth on the neck of an elephant, beneath the state umbrella's shade, as the leaders of the host, when 'other deeds' destroy, shallchange and fall, while foes lead away their wives as captives.
 Marked reading: Even kings who rode in state on elephants under the royal umbrella, at the head of armies, fall and are changed when their deeds turn against them, and enemies take the wives they married.
-Marker's nuance: Both commentators take ஏனை வினை as evil deeds that destroy; Pope keeps it as 'other deeds'. The verse itself names only 'the other deeds', so the cause of the fall is left in the vocabulary of karma rather than of war.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:2075 -> civaka_cintamani:2063 type=DEVELOPS
 Note: The mother dreamed that a flower pond ran dry and reads it as the girl's maidenhood gone; the secret union of 2063 is the event.

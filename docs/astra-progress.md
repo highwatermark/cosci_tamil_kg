@@ -2,7 +2,7 @@
 
 ## Resume
 
-The song pilot passed on its single retry. The rebuilt Atlas includes 40 of 661 Tiruvasagam stanzas from chapters 5, 25 and 30. The next run is `wave8`. Freeze a new 20,646-unit index and mark Tiruvasagam chapters 1–4, 6–24, 26–29 and 31–43 (40 chapters). Use the revised song briefs. The following wave covers chapters 44–64.
+Wave 8 is complete through Tiruvasagam chapter 43, including the three accepted pilot chapters. The Atlas has 474 of 661 stanzas in 43 of 64 chapters. Begin Wave 9 with chapters 44–64 (187 stanzas). Freeze the current 21,080-unit index for the markers. The next book after Tiruvasagam is Thirumurai 11.
 
 ## Book ledger
 
@@ -10,7 +10,7 @@ The song pilot passed on its single retry. The rebuilt Atlas includes 40 of 661 
 
 | Book | Units | Marked | Chapters done / total | Proposals | Sound | Last wave |
 |---|---:|---:|---:|---:|---:|---|
-| Tiruvasagam | 661 | 40 | 3 / 64 | 22 | 90.9% | wave8-pilot-retry |
+| Tiruvasagam | 661 | 474 | 43 / 64 | 180 | 90.6% | wave8 |
 | Thirumurai 11 | 1,419 | 0 | 0 / 92 | 0 | — | — |
 | Thiruvisaippa and Thiruppallandu | 301 | 0 | 0 / 29 | 0 | — | — |
 | Prabandham | 1,341 | 0 | 0 / 90 | 0 | — | — |
@@ -53,6 +53,8 @@ Gate failed on kappa on sound.
 - **tiruvasagam:343** (chapter 30). The lord of Uttaramangai is so great that thinking of him is difficult, yet he has taken up permanent residence in her heart. She asks her mother to marvel that Mal and Ayan cannot see the very one who stays there.
 - **tiruvasagam:347** (chapter 30). She tells her mother how the konrai, the moon and other plants crowd his head. One flower, the datura, comes back in her mouth as the name for the madness that has come upon her this very day.
 
+A subsequent rights audit found a modern commentator’s interpretation embedded in the optional legacy note for Naladiyar 93, a control endpoint in packet 1. Both first-attempt graders received the original. The current archival packet explicitly marks the redaction. This failed attempt is excluded from the accepted graph. The retry’s three packets were checked separately against the local reference witnesses and showed no comparable exposure.
+
 Both graders called 14 of the 15 proposals sound. The two weak decisions fell on different proposals, leaving no shared weak decision. In one case the graders differed on how much the proposed comparison required knowing the identity of a speaker. In the other they differed on what a change in the use of a river image established. Neither calibration data nor Part B items enter the gate’s kappa calculation.
 
 Across 40 blind re-tags, between-grader κ was 1.000 for voice and 0.925 for the presence of a claim. The intersection of school tags was 32 of 34 (Jaccard 0.941). Both graders left every thinai indeterminate, so a chance-corrected thinai κ is undefined. Both grader roles used separate ephemeral GPT-6.2 Astra sessions with file tools and web search disabled. The local Claude CLI was signed out.
@@ -85,3 +87,42 @@ All 22 proposals connected Thirumurai to an earlier group. Both graders independ
 **Publication.** The Atlas has 41 books, 20,646 marked units, and 14,969 links. No target was dropped. All group edge files contain zero unaudited links. Nilai validation and all public-site links passed. Chrome loaded all ten group shards in 0.52 s (39.27 MB including the core file). The first Nilai graph beat displayed 845 dots across ten groups, with no label collisions. English and Tamil searches, pivots, links and the 375-pixel layout passed. With no attributed echo in these 40 stanzas, an additional browser-only test exercised the song renderer with the existing Manimekalai 22.59 quotation of Kural 55, verifying the words, line and destination. Browser evidence and the constellation screenshot are in the run’s `browser/` directory.
 
 **Brief changes.** The retry used the single revision recorded above. The accepted versions are the ones used for Wave 8.
+
+### wave8 · tiruvasagam chapters 1–4, 6–24, 26–29, 31–43
+
+434 units marked (124 uncertain), 158 links proposed.
+Grades (strictest): 143 sound, 15 weak, 0 forced, 0 wrong (90.5% sound).
+Calibration: g1 5/16, g2 5/16. Agreement: kappa 0.879 on grade, 0.879 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: ammaanai, athisayam, oosal, palliyezhuchchi, porsunnam, thasaangam, thellenam, tholnokkam, thuyilezhuppal, urukkam. Text problems: 119 (see chapter source_issues).
+
+15 markers and 44 independent graders across 22 packets. Elapsed through publication checks 37 min 7 s.
+
+#### Ten readings
+
+- **tiruvasagam:1** (chapter 1). The poet blesses Siva's feet, then says that Siva already stood in his mind and gave him the grace to bow and speak his old deeds to an end (17–20). Tired of births as grass, stone, human and even god, he sees the gold feet today (26–32). He tells Siva how he came to earth for one who lacked even the goodness to melt with love (56–61), cries that he cannot bear this body, and promises a place at Siva's feet to those who understand the song they recite (84–95).
+- **tiruvasagam:59** (chapter 10). To Siva of southern Tillai, who shares himself with Uma and came here to take him, he speaks words for things he might taste, honey, nectar and clear cane juice. Those who come into accord with the Lord's purpose reach his anklets. How has he come to be standing here protecting this flesh-packed nest of worms?
+- **tiruvasagam:107** (chapter 15). Among dark-eyed women he has put down roots like a tree on the bank of the river of the five senses. From that precarious footing he calls to the lord who dwells at Arur, shares his form with a woman and has been bringing him up.
+- **tiruvasagam:155** (chapter 20, uncertain). The singers ask their wide-eyed companion how she can still be asleep when she can hear their song. Then they tell of a girl on a flower-strewn bed who heard the praise coming down the street, sobbed, rolled over and lay beside herself. What looks like deep sleep has acquired a second explanation.
+- **tiruvasagam:203** (chapter 22, uncertain). Let all the earth be the mortar and set Mount Meru upright as the pestle. Into it the women heap turmeric, apparently identified with truth, singing the red feet of Perunturai's lord. Then a right hand takes the gold pestle to pound for him who lives in beautiful Tillai.
+- **tiruvasagam:252** (chapter 24). Even should sky, wind, fire, water and earth perish, the one addressed knows neither destruction nor disturbance. The singer answers that vision of the elements falling away with a list closer to home, flesh, life, food and inward mind, and ends by asking the others to sing of the loss of ‘I’.
+- **tiruvasagam:320** (chapter 28, uncertain). The singer charges the religions beginning with the Buddha with narrow understanding, each stuck in its own teaching. She invites the women to dance for the father who makes the mind Siva and turns what people do into tapas.
+- **tiruvasagam:378** (chapter 34). The Lady dwells within Siva and he within her. If both dwell within this servant, the singer asks the beginning without end to stand before him and grant him a place in turn, this time among Siva’s servants.
+- **tiruvasagam:426** (chapter 38). He pictures flinging the wretched body away and entering Siva’s city, where his eyes would feast on the light. What he asks the incomparable one to let him see there is the gathering of those who have long served him.
+- **tiruvasagam:474** (chapter 43, uncertain). He recalls the lord’s gift of eight qualities to the sixty-four iyakkis. In his own case, sunk in the three impurities and the weight of old deeds, Siva cut through his distress, claimed him and gave him the pure flower-like feet. The appearance at Kazhukkundru took place before the devotees.
+
+Between the two blind graders, 434 song re-tags gave κ 0.985 for voice, undefined for thinai and 0.897 for claim presence. School-tag Jaccard was 0.908.
+
+The rebuilt Atlas contains 41 books and 21,080 marked units. Chrome loaded all 10 group shards in 0.53 s. Nilai’s first graph beat displayed 863 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for tiruvasagam echo example.
+
+Both graders marked all four historically forced controls weak. Of the eight historically sound controls, g1 graded one sound and g2 graded two sound. They also differed on one historically weak control. On the new proposals they agreed exactly 155 times out of 158. The sound percentage uses the stricter judgment for each pair. The song briefs were unchanged.
+
+The 44 scored returns came from separate GPT-6.2 Astra sessions. Two earlier packet 3 sessions were withdrawn after a modern interpretation attributed collectively to the commentators of Naladiyar 42 was found in an optional note. A byte comparison isolated the change to that packet. Two fresh workers graded the revised input. Each replacement return doubled a property label in one row. Both original returns and both input fingerprints are retained. All IDs, grade values and booleans were verified. The Tamil originals and permitted Pope lines remained available to the graders.
+
+A review of 189 archived packets found 734 fields needing full or partial redaction across 177 packets. The manifest records the original field digests. All 34,927 headers, 186,638 primary and context lines and 3,588 Pope lines matched the originals. The initial failed pilot included the annotation described above under that attempt. The three accepted retry packets needed no changes.
+
+The public Atlas now withholds 301 restricted commentator positions, 427 nuances, and one chapter theme. Across the 85 historical threads it withholds 13 limits, five claims and 12 issues. It labels 90 historical link notes as withheld. Two readings, Kural 1268 and Naladiyar 319, were written afresh from their Tamil. Unarvu’s published copy withholds the note on Naladiyar 6 and Kural 269 while retaining all 33 verses and ten links. An eight-word overlap with the modern witness was also found in the first draft of the reading for Tiruvasagam 245. Its reading was written afresh from the Tamil. It appeared only as unannotated Tamil in blinded grading, and has no proposed link. A check against the exact dispatched packets confirmed they contained none of the old reading. These counts compare the export before and after screening on the same 20,646-unit graph. Older grades and the protected authored Unarvu page were retained. New chapters increased the Atlas to 15,127 links, with zero dropped. Tiruvasagam supplies no tagged echo through chapter 43. A separate Chrome check exercised the song frame with the attested Manimekalai 22.59 quotation of Kural 55.
+
+The final packet check matched 348 link endpoints against primary text and verified the contents of all 434 blind re-tags. It screened the submitted material against 381,434 short passages found only in restricted witnesses. The two occurrences of the common expression in Tiruvasagam 219 were reviewed against a different verse. The marked text and packet share the same independent wording.

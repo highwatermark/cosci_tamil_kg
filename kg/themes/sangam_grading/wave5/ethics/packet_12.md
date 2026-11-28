@@ -95,7 +95,7 @@ Marker's fields: akam/puram: akam; marker's thinai: kurinji; uri: punarthal
 Tamil: சாதலின் இன்னாத தில்லை இனிததூஉம் / ஈதல் இயையாக் கடை
 Pope: Nothing is more unpleasant than death: yet even that is pleasant where charity cannot be exercised.
 Marked reading: Nothing is more bitter than dying, yet even that is sweet when giving is out of reach.
-Marker's nuance: The chapter's last ranking sets giving above life. Parimelazhagar's reason is that it frees one from a bodily burden no use to anyone. This is hyperbole about value, not advice to die, and Kalaignar softens it to a comparison of pains.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:202 -> kural:667 type=DEVELOPS
 Note: Kural 667 says not to despise anyone for their form, since the great chariot has its linchpin; Pazhamozhi 202 uses the same words (எள்ளாமை வேண்டும்) of one whose small beginnings are known in town, since the market calf may become a bull.
@@ -162,7 +162,7 @@ Marker's fields: domain: all (patrons and their suppliants)
 Tamil: வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம் / உள்ளத் தனையது உயர்வு
 Pope: The stalks of water-flowers are proportionate to the depth of water; so is men's greatness proportionate to their minds.
 Marked reading: The length of a water-flower's stem matches the depth of the water, and a person's height matches their inner drive.
-Marker's nuance: Parimelazhagar notes the point of the image: the stem keeps lengthening as long as the water rises, so there is no fixed ceiling. The analogy has a gap, though: water is outside the plant, whereas the mind is within. 'Lotus' is Pope's and Kalaignar's addition; the verse says only மலர்.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:116 -> nanmanikkadigai:10 type=AGREES
 Note: Nanmanikkadigai 10 says the base are bound with iron after goading while the worthy are bound by courtesy; Pazhamozhi 116 says the qualityless cannot be restrained by words.
@@ -297,7 +297,7 @@ Marker's fields: domain: all
 Tamil: விரிநிற நாகம் விடருள தேனும் / உருமின் கடுஞ்சினம் சேணின்றும் உட்கும் / அருமை யுடைய அரண்சேர்ந்தும் உய்யார் / பெருமை யுடையார் செறின்.
 Pope: The serpent rich of hue, though it dwell in the mountain-cleft, from far is frighted by the thunderbolt's fierce wrath; so men escape not though hid in strongholds hard to reach, when those great in virtue are wroth.
 Marked reading: A brightly hooded snake living in a crevice still dreads the thunder's fury from afar; so those who have angered the great do not escape even inside a fortress hard to reach.
-Marker's nuance: Pope reads them as those great in virtue, closer to Shanmuganar. On Mudaliar's reading the fortress is a defence against royal power; on the others, against a moral force no wall can stop.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:224 -> naladiyar:279 type=QUALIFIES
 Note: Naladiyar 279 says the base yield only when strong men press them, like a cow milked by force; Pazhamozhi 224 says those who stand and beg before the hard-minded get nothing.
@@ -318,7 +318,7 @@ Marker's fields: domain: all
 ### naladiyar:279: Naladiyar 279
 Tamil: இரவலர் கன்றாக ஈவார்ஆ வாக / விரகிற் சுரப்பதாம் வண்மை - விரகின்றி / வல்லவர் ஊன்ற வடிஆபோல் வாய்வைத்துக் / கொல்லச் சுரப்பதாம் கீழ்.
 Marked reading: Liberality is to yield gladly, as a cow does to its calf, the askers being the calf and the givers the cow; the base yield, like a cow milked by force, only when strong men press and torment them.
-Marker's nuance: The same act, giving, is good or base by the way it comes out. Mudaliar records several readings of வாய் வைத்து: by many devices, by reviling, or with instruments. Pope's translation is missing for this quatrain.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:46 -> kural:319 type=DEVELOPS
 Note: Kural 319 says hurts done to others in the forenoon come back in the afternoon; Pazhamozhi 46's proverb keeps the forenoon and afternoon but has the man only see (கண்டான்) another's ruin, and addresses the heart.
@@ -508,7 +508,7 @@ Marker's fields: domain: all
 Tamil: குஞ்சி யழகும் கொடுந்தானைக் கோட்டழகும் / மஞ்சள் அழகும் அழகல்ல - நெஞ்சத்து / நல்லம்யாம் என்னும் நடுவு நிலைமையால் / கல்வி அழகே அழகு.
 Pope: Beauty of locks, beauty of circling garments' folds, beauty of saffron tint: these are not beauty true. Integrity of soul that brings the conscience peace is learning's gift: that only is beauty true!
 Marked reading: The beauty of a man's hair, of a garment's curving border, of a saffron wash, is not beauty; the beauty of learning, with the fairness of heart that lets one say 'we are good', is beauty.
-Marker's nuance: Mudaliar notes that some read the three adornments as a man's (hair), both sexes' (garment) and a woman's (saffron), and so take the verse to commend learning for women as well as men; he says others give the verse other meanings too.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:66 -> naladiyar:219 type=DEVELOPS
 Note: Naladiyar 219 ranks abuse above praise of qualities one does not have; Pazhamozhi 66 says praise must be pushed away even when it comes from one's own kin.
@@ -530,7 +530,7 @@ Marker's fields: domain: all
 Tamil: தெளிவிலார் நட்பின் பகைநன்று சாதல் / விளியா அருநோயின் நன்றால் - அளிய / இகழ்தலின் கோறல் இனிதேமற் றில்ல / புகழ்தலின் வைதலே நன்று.
 Pope: Better hate than friendship of the ignorant. Better death than disease which comes on yielding to no remedy. Sweeter is killing thin contempt that breaks the spirit. Better abuse than undeserved praise.
 Marked reading: Enmity is better than the friendship of those without clear understanding, death better than an incurable disease, killing kinder than contempt that wounds, and abuse better than praise of qualities one doesn't have.
-Marker's nuance: Only the first of the four comparisons concerns friendship; the other three give it company. Mudaliar's gloss of கோறல் is printed as 'சொல்லுதல்' (speaking), probably an error for கொல்லுதல் (killing), which Shanmuganar and Pope have.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:368 -> pazhamozhi_nanooru:208 type=QUALIFIES
 Note: Pazhamozhi 208 counts guarding earned wealth oneself a duty and handing it to the worthless a folly; Pazhamozhi 368 says that even wealth guarded with care is outnumbered by those who eye it.
@@ -690,7 +690,7 @@ Marker's fields: domain: king (one who attends on the great one, the lord or kin
 Tamil: பெரியார் பெருமை சிறுதகைமை ஒன்றிற் / குரியா ருரிமை யடக்கம் - தெரியுங்கால் / செல்வ முடையாருஞ் செல்வரே தற்சேர்ந்தார் / அல்லல் களைப வெனின்.
 Pope: The greatness of the great is [the quality of littleness (in their own sight), i. e.] humility; the (real) acquisition of those who have acquired (any). one (science) is modest self-restraint. If you rightly understand things, those possessors of wealth only are really wealthy who relieve the wants of those that approach them (as suppliants). ----------------
 Marked reading: The greatness of the great is humility; the fitting quality of one who owns any one excellence is restraint; and, rightly seen, the wealthy are wealthy only if they relieve the distress of those who come to them.
-Marker's nuance: Mudaliar takes ஒன்றிற்கு as any one of learning, wealth or manliness, and records another reading, 'to the Supreme'. Pope narrows it to one science.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:222 -> iniyavai_narpathu:26 type=AGREES
 Note: Iniyavai Narpathu 26 names as sweet the worth of not killing the hope of those who come in desire; Pazhamozhi 222 shows the hope-killer at work, feigning kindness and then withholding.
@@ -918,7 +918,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: எய்தி யிருந்த அவைமுன்னர்ச் சென்றெள்ளி / வைதான் ஒருவன் ஒருவனை - வைய / வயப்பட்டான் வாளா இருப்பானேல், வைதான் / வியத்தக்கான் வாழும் எனின்.
 Pope: A man has gone before the assembly that had gathered together, and contemning another has reviled him. Now if the reviled one remain silent, the reviler is to be wondered at if he survive; (for abuse is his very life, and the patience of the reviled one has closed his mouth.)
 Marked reading: If a man goes before a gathered assembly and reviles another, and the one reviled stays silent, it is a wonder if the reviler survives.
-Marker's nuance: The verse doesn't say how the reviler is undone. Pope supplies a reason, that abuse is the reviler's life and silence stops his mouth. The commentators say only that he will not prosper.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK pazhamozhi_nanooru:339 -> siddhar:311 type=AGREES
 Note: The Siddhar song says forest, rags and begging bowl gain nothing without inner love; Pazhamozhi 339 says the sect's mark is not penance without an even mind.

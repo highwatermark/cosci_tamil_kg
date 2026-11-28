@@ -69,7 +69,7 @@ Marker's fields: domain: all; count word: இம்முன்றும்
 Tamil: பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை
 Pope: The chief of all (the virtues) which authors have summed up, is the partaking of food that has been shared with others, and the preservation of the mainfold life of other creatures.
 Marked reading: Sharing one's food and sustaining many lives is the chief of all that the authors have gathered.
-Marker's nuance: Inside a chapter on not killing, the crown goes to a positive act of feeding, so non-harm here isn't only refraining. Parimelazhagar assigns the summary to renunciants, Manakkudavar says it is good for all faiths, and Kalaignar reads an egalitarian creed into it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:16 -> purananuru:18 type=PARALLEL_DOMAIN
 Note: Purananuru 18 tells a Pandya that those who join water to land give bodies and life; Thirikadugam says one who digs a drinking well without stint gains an undying body.
@@ -167,7 +167,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: ஓதியும் ஓதார் உணர்விலார் ஓதாதும் / ஓதி யனையார் உணர்வுடையார் - தூய்தாக / நல்கூர்ந்தும் செல்வர் இரவாதார், செல்வரும் / நல்கூர்ந்தார் ஈயா ரெனின்.
 Pope: Men void of understanding, though they learn, learn not! Men of understanding, though unlearned, are as men learned! They are rich, though utter paupers, who never beg; the rich are paupers if they bestow nothing ! -------------
 Marked reading: Those without understanding remain unlearned though they study, and those with understanding are as the learned though they have not studied; those who never beg are rich though poor, and the rich are poor if they do not give.
-Marker's nuance: Four reversals that make the inner quality, not the outward possession, decide the name. Mudaliar takes தூய்தாக as a pure mind, a condition on the poor who do not beg.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:16 -> kural:233 type=DEVELOPS
 Note: Kural 233 says only lofty fame stands undying; Thirikadugam names fame as one of three ways to an undying body, with a chaste wife and a public well.
@@ -368,7 +368,7 @@ Marker's fields: domain: all
 Tamil: கல்லா ஒருவன் தகைமை தலைப்பெய்து / சொல்லாடச் சோர்வு படும்
 Pope: The self-conceit of an unlearned man will fade away, as soon as he speaks in an assembly (of thelearned).
 Marked reading: An unlearned person's standing wilts once he meets and speaks.
-Marker's nuance: The verse doesn't say with whom; the commentators supply a learned person. தகைமை is taken three ways: Parimelazhagar as his self-estimate, Manakkudavar as real greatness, and Kalaignar as a false pose. The first and third make the loss self-delusion ending, while the second makes it a real loss.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:11 -> kural:127 type=DEVELOPS
 Note: Kural 127 says whatever else one fails to guard, guard the tongue; Thirikadugam singles out the unguarded talk of a man who is not drunk.
@@ -507,7 +507,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: கல்லாது நீண்ட ஒருவன் உலகத்து / நல்லறி வாள ரிடைப்புக்கு - மெல்ல / இருப்பினும் நாயிருந் தற்றே, இராஅது / உரைப்பினும் நாய்குரைத் தற்று.
 Pope: When a man who has grown up without learning enters the society of the wise, if he sit still, it is as if a dog sat there; and if he rise to speak, it is as though a dog barked.
 Marked reading: When a man who grew up without learning enters among the wise, if he sits quietly it is as if a dog sat there, and if he speaks it is as if a dog barked.
-Marker's nuance: Silence does not save him: Mudaliar allows மெல்ல இருப்பினும் to mean 'even if he sits with restraint', which makes the verse deny the unlearned any good way to be present.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:15 -> kural:134 type=QUALIFIES
 Note: Acharakkovai 15 says one who scorns brahmins perishes; Kural 134 says a brahmin's birth itself is ruined when his conduct fails.
@@ -734,7 +734,7 @@ Marker's fields: domain: all
 Tamil: புல்லாப்புன் கோட்டிப் புலவ ரிடைப்புக்குக் / கல்லாத சொல்லும் கடையெல்லாம் - கற்ற / கடாஅயினும் சான்றவர் சொல்லார் பொருண்மேல் / படாஅ விடுபாக் கறிந்து.
 Pope: All the baser sort consorting with scholars of a heterodox and low school, will utter illiterate rubbish; but men replete with learning, though urgently asked, utter not the results of their learning, knowing that (the asker) would fail to apply their minds to the import of what was said.
 Marked reading: The low all go among the poets of petty, senseless assemblies and say things they never learned; but the worthy, even when asked, do not speak of what they have learned, knowing it would not be taken in.
-Marker's nuance: Pope calls the assembly 'heterodox'; neither commentator says so. Mudaliar has it as an assembly not joined to understanding, and Shanmuganar's poets are false poets.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:6 -> kural:972 type=TENSION
 Note: On the reading that புலை names the outcaste person, Acharakkovai 6 makes the sight of a birth-group polluting; Kural 972 says birth is alike for all living beings and distinction comes from deeds.
@@ -807,7 +807,7 @@ Marker's fields: domain: all; count word: இம்மூன்றும்
 Tamil: பல்லார் பகை கொளலிற் பத்தடுத்த தீமைத்தே / நல்லார் தொடர்கை விடல்
 Pope: It is tenfold more injurious to abandon the friendship of the good, than to incur the hatred of the many.
 Marked reading: To let go one's tie with the good is ten times worse than taking on the enmity of many.
-Marker's nuance: Pope and Kalaignar read கைவிடல் as abandoning a tie, whereas Parimelazhagar and Manakkudavar read it as failing to take the great as support. His reason is practical: there are ways out of many enemies, but none out of having no good company.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 # Part B: blind re-tag of domain, items, norm and the Pazhamozhi story (20 verses)
 

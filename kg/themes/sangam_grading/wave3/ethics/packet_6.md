@@ -122,7 +122,7 @@ Marker's fields: domain: king; count word: இம்மூன்றும்
 Tamil: படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் / உடையான் அரசருள் ஏறு
 Pope: He who possesses these six things, an army, a people, wealth, ministers, friends and a fortress, is a lion among kings.
 Marked reading: One who has all six, an army, a people, resources, ministers, allies and a fort, stands among kings as the male leads its herd.
-Marker's nuance: ஏறு names the male of a species, not specifically a lion. Pope's and Kalaignar's lion is an interpretive choice. Parimelazhagar presses ஆறும்: lacking even one limb, royal policy doesn't function.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:89 -> naladiyar:273 type=DEVELOPS
 Note: Naladiyar 273 says the fool who neither enjoys nor gives his wealth is mocked by that wealth and by the world's compassion; Thirikadugam counts the graceless heart and the buried wealth as two separate items.
@@ -145,7 +145,7 @@ Marker's fields: domain: all; count word: மூவர்
 Tamil: துய்த்துக் கழியான் துறவோர்க்கொன் றீகலான் / வைத்துக் கழியும் மடவோனை - வைத்த / பொருளும் அவனை நகுமே உலகத்து / அருளும் அவனை நகும்.
 Pope: The senseless man who spends not time in enjoyment (of his wealth), and who gives nothing to pions devotees, but hoards and dies, —him his hoarded wealth derides; him all that is gracious in the world derides.
 Marked reading: The fool who neither enjoys his wealth nor gives anything to renunciants, but hoards it and dies, is laughed at by the very wealth he stored, and by the compassion in the world.
-Marker's nuance: The wealth itself is made to mock him: it outlives him and was never used. The gift named is to renunciants (துறவோர்), a pointer to the Jain setting. Shanmuganar's commentary is missing.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:82 -> purananuru:192 type=QUALIFIES
 Note: Purananuru 192 opens with every town as ours and everyone our kin, as the stance of one who sees through the wise; Nanmanikkadigai says every town belongs to those with something in hand.
@@ -423,7 +423,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தென்புலத்தார் தெய்வம் விருந்தொக்கல் தானென்றாங்கு / ஐம்புலத்தாறு ஓம்பல் தலை
 Pope: The chief (duty of the householder) is to preserve the five-fold rule (of conduct) towards the manes, the Gods, his guests, his relations and himself.
 Marked reading: To tend properly the five, namely ancestors, gods, guests, kin and oneself, is the chief duty.
-Marker's nuance: The self is last on a list of duties. Parimelazhagar's reason is that one must exist in order to do any virtue, so self-care is a moral requirement. Kalaignar replaces ancestors and gods with memory of the dead and honour for those who live well.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:99 -> nanmanikkadigai:103 type=DEVELOPS
 Note: Verse 99 likens a house without a good woman to a ruin; verse 103 calls the wife the light of the house.
@@ -844,7 +844,7 @@ Marker's fields: domain: all; count word: இம்மூவர்
 Tamil: உள்ளத் துணர்வுடையான் ஓதிய நூலற்றால் / வள்ளன்மை பூண்டான்கண் ஒண்பொருள் - தெள்ளிய / ஆண்மகன் கையில் அயில்வாள் அனைத்தரோ / நாணுடையாள் பெற்ற நலம்.
 Pope: As the scroll that he reads, whose inmost heart well understands it, is goodly wealth with him who is graced by a generous spirit. As a keen weapon in the hand of a clear-souled hero, is the loveliness that a modest woman owns.
 Marked reading: Like the learning of one with understanding in his heart, like bright wealth in the hands of a generous man, like a sharp sword in the hand of a clear-minded hero, is the beauty a modest woman has.
-Marker's nuance: The verse gives three similes and no explanation. Mudaliar supplies one: learning and a giver's wealth serve everyone, but a hero's sword destroys whoever stands against it, so a modest woman's beauty serves her husband alone and ruins any other who desires it. Shanmuganar pairs the first two similes as both useful and calls the sword only notable.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:38 -> kural:260 type=DEVELOPS
 Note: Kural 260 says all creatures fold their hands to the one who neither kills nor eats flesh; Nanmanikkadigai says others' not eating flesh is the refuge of living beings.
@@ -1013,7 +1013,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:79 -> kural:127 type=DEVELOPS
 Note: Kural 127 says whatever else one fails to guard one should guard the tongue; the verse says the tongue cuts friendship.
@@ -1063,7 +1063,7 @@ Marker's fields: domain: all; count word: இம்மூவர்
 Tamil: விளக்கொளியும் வேசையர் நட்பும் இரண்டும் / துளக்கற நாடின்வே றல்ல - விளக்கொளியும் / நெய்யற்ற கண்ணே அறுமே, அவரன்பும் / கையற்ற கண்ணே அறும்.
 Pope: The lamp's light and harlot's love examined well are seen to differ not a whit; the lamp's light goes out when the feeding oil is consumed ! and the harlot's love is spent when the lavish hand has spent its wealth.
 Marked reading: The lamp's light and the friendship of harlots, examined steadily, are no different: the light ends when the oil runs out, and their love ends when the hand is empty.
-Marker's nuance: Mudaliar takes கை, the hand, as the money held in it.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK muthumozhikkanchi:23 -> muthumozhikkanchi:24 type=DEVELOPS
 Note: 24 reverses the terms of 23: the rarity of the great is not blamed, then the greatness of the rare.

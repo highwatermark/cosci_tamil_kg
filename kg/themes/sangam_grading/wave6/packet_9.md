@@ -26,7 +26,7 @@ Marker's event: None
 Tamil: தவலருந் தொல்கேள்வித் தன்மை யுடையார் / இகலிலர் எஃகுடையார் தம்முள் குழீஇ / நகலின் இனிதாயின் காண்பாம் அகல்வானத்(து) / உம்ப ருறைவார் பதி.
 Pope: We shall see whether any greater bliss is found in the city inhabited by the dwellers in the ample heaven than is felt when men of natures formed by old imperishable lore, from rivalries exempt keen as tempered steel, meet together and laugh.
 Marked reading: If the city of those who live in the wide heaven is sweeter than when people of sound and ancient learning, free of rivalry and sharp of mind, gather and laugh together, then we'll go and see it.
-Marker's nuance: The conditional is a polite refusal: Mudaliar reads it as saying that such joy is found on earth and not in heaven, so there is no wish to go.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1176 -> siddhar:1956 type=TENSION
 Note: Konganar's Vaalaik Kummi counts going to foreign lands (தேசாந்திரங்களும் செல்லாதே) among things to avoid, with facing a tiger in the forest and courtesans' ways; Civakan calls those who never leave home fish in a well and sets out, and the god's road then holds elephant forests and ghoul-women.
@@ -1132,7 +1132,7 @@ Marker's event: None
 Tamil: சிறுகா பெருகா முறைபிறழ்ந்து வாரா / உறுகாலத் தூற்றாகா ஆமிடத்தே யாகும் / சிறுகாலைப் பட்ட பொறியும் அதனால் / இறுகாலத் தென்னை பரிவூ.
 Pope: The early fates diminish not, nor do they increase, they come not in order changedhelp in troublous times is none; what haps will happen, there and then; and so, when all things fail, why grieve? -----------
 Marked reading: What was set in the early mark does not shrink or grow, does not come out of order, gives no support in hard times, and arrives where it is due; so why grieve when the time of ruin comes?
-Marker's nuance: சிறுகாலைப் பட்ட பொறி is literally 'the mark set in the small time'; both commentators read it as what was fixed in the womb. The chapter ends not with fear but with an argument for calm, since a fixed sum cannot be changed by grieving.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK civaka_cintamani:1611 -> tirumanthiram:346 type=TENSION
 Note: The Jain hymn calls the Jina the one who scorched Kama; Tirumular makes the destruction of Kama's work Siva's yoga at Korukkai.

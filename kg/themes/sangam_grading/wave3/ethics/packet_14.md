@@ -245,7 +245,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நிலையாமை நோய்மூப்புச் சாக்காடென் றெண்ணித் / தலையாயார் தங்கருமம் செய்வார் - தொலைவில்லாச் / சத்தமும் சோதிடமும் என்றாங் கிவைபிதற்றும் / பித்தரின் பேதையார் இல்.
 Pope: The chief of men reflect on change, disease, old age, and death, and do their needful work. Those who raving teach the endless round of sevenfold science, and the lore of stars, are maddest of the foolish throng.
 Marked reading: The best of people reflect on impermanence, disease, old age and death and do the work that is truly theirs; none are more foolish than the madmen who prattle endlessly of சத்தம் and astrology.
-Marker's nuance: The target is not learning as such but study that never ends, pursued in place of what death makes urgent. 'Their own work' (தங்கருமம்) echoes Kural 266, which Mudaliar quotes.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:60 -> naladiyar:174 type=QUALIFIES
 Note: Naladiyar 174 grants that birth is bitter but says no one would resent it given lasting friendship with the good; Thirikadugam lists the sorrow of each kind of birth with no remedy.
@@ -268,7 +268,7 @@ Marker's fields: domain: all; count word: இம்மூன்றும்
 Tamil: இறப்ப நினையுங்கால் இன்னா தெனினும் / பிறப்பினை யாரும் முனியார் - பிறப்பினுள் / பண்பாற்றும் நெஞ்சத் தவர்களோ டெஞ்ஞான்றும் / நண்பாற்றி நட்கப் பெறின்.
 Pope: Though when you ponder it, it is surpassing: bitterness, none hate (this mortal) birth, if in (this mortal) birth they ever perform friendly acts to men whose hearts are set on noble excellence, and gain their friendship.
 Marked reading: Though birth, when thought through, is extremely bitter, no one would resent it if within it they could keep lasting friendship with people whose hearts practise goodness.
-Marker's nuance: Mudaliar notes that 'if they can get it' (பெறின்) marks how rare such friendship is. The verse redeems birth without denying its pain.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK iniyavai_narpathu:10 -> kural:57 type=DEVELOPS
 Note: Kural 57 says confinement is useless and a woman's own நிறை is her best guard; Iniyavai 10 calls putting away women who lack நிறை sweet.
@@ -411,7 +411,7 @@ Marker's fields: domain: all
 Tamil: குஞ்சி யழகும் கொடுந்தானைக் கோட்டழகும் / மஞ்சள் அழகும் அழகல்ல - நெஞ்சத்து / நல்லம்யாம் என்னும் நடுவு நிலைமையால் / கல்வி அழகே அழகு.
 Pope: Beauty of locks, beauty of circling garments' folds, beauty of saffron tint: these are not beauty true. Integrity of soul that brings the conscience peace is learning's gift: that only is beauty true!
 Marked reading: The beauty of a man's hair, of a garment's curving border, of a saffron wash, is not beauty; the beauty of learning, with the fairness of heart that lets one say 'we are good', is beauty.
-Marker's nuance: Mudaliar notes that some read the three adornments as a man's (hair), both sexes' (garment) and a woman's (saffron), and so take the verse to commend learning for women as well as men; he says others give the verse other meanings too.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK iniyavai_narpathu:30 -> innaa_narpathu:40 type=AGREES
 Note: Innaa 40 counts seizing a deposit (அடைக்கலம் வவ்வுதல்) as painful; Iniyavai calls the goodness that does not seize a deposit the finest. They say the same thing from two sides.
@@ -837,7 +837,7 @@ Marker's fields: domain: householder
 Tamil: தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள் / பெய்யெனப் பெய்யும் மழை
 Pope: If she, who does not worship God, but who rising worships her husband, say, "let it rain," it will rain.
 Marked reading: She who rises worshipping her husband and not a god: if she says 'rain', it rains.
-Marker's nuance: The verse says flatly that she doesn't worship a god. Parimelazhagar softens this by adding 'other' gods. The line is both the strongest claim of a woman's power in the book and the most troubling, and Kalaignar's entry reads the rain as an image of fearful servitude, not of power.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:48 -> thirikadugam:100 type=DEVELOPS
 Note: Thirikadugam 100 names a loyal army, a fearless fortress and great treasure as the limbs of kings; verse 48 breaks the fortress into five and makes it the ground of being crowned.

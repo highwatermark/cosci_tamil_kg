@@ -288,7 +288,7 @@ Marker's fields: domain: all; count word: இம்மூன்றும்
 Tamil: வியவற்க எஞ்ஞான்றும் தன்னை நயவற்க / நன்றி பயவா வினை
 Pope: Let no (one) praise himself, at any time; let him not desire to do useless things.
 Marked reading: Never admire yourself, and never set your heart on a deed that brings no good.
-Marker's nuance: The two clauses could be separate, or the second a consequence of the first, as Manakkudavar and Kalaignar take it. Parimelazhagar connects them too: self-admiration blinds one to place, time and strength, the subjects of chapters 48 to 50.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:8 -> acharakkovai:7 type=DEVELOPS
 Note: Verse 7 defines the four kinds of எச்சில்; verse 8 says what they bar and what keeping them yields.
@@ -361,7 +361,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: நாப்பாடம் சொல்லி நயமுணர்வார் போல்செறிக்கும் / தீப்புலவர் சேரார் செறிவுடையார் - தீப்புலவன் / கோட்டியுள் குன்றக் குடிப்பழிக்கும் அல்லர்க்கால் / தோட்புடைக் கொள்ளா எழும்.
 Pope: Well-disciplined men come not near the heretic (=man of evil learning, the teacher of an evil system), who stores up (in his memory certain formulas, comp. 304), as though he understood their worth, and repeats them by rote (lit. as a tongue-lesson). The heretic, if worsted in the assembly, will abuse the family (of his opponents); or he will spring up and challenge them to fight.
 Marked reading: The disciplined keep away from the bad scholar who recites lessons by rote as if he knew their beauty; worsted in the assembly he will abuse their family, or else slap his shoulders and rise to fight.
-Marker's nuance: Pope calls the தீப்புலவன் a heretic, the teacher of an evil system. Mudaliar's gloss is simply one without learning, and Shanmuganar's a false poet. The danger here is social: the loser turns to insult and violence.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK acharakkovai:8 -> siddhar:1423 type=TENSION
 Note: Acharakkovai 8 bars recitation while in எச்சில்; Sivavakkiyar says the mantra one recites is itself the mouth's எச்சில்.
@@ -489,7 +489,7 @@ Marker's fields: domain: householder; count word: இம்மூன்றும
 Tamil: குடிப்பிறந்து தன்கண் பழிநாணு வானைக் / கொடுத்தும் கொளல்வேண்டும் நட்பு
 Pope: The friendship of one who belongs to a (good) family and is afraid of (being charged with) guilt, is worth even purchasing.
 Marked reading: One of good family who feels shame at blame on himself: that friendship should be had even by giving.
-Marker's nuance: பழிநாணுவான் is a person who is governed by shame. The commercial phrase is startling for something the previous chapter praises so highly. Kalaignar softens it to 'by any means', while Parimelazhagar says plainly: buy it for a price.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:170 -> purananuru:180 type=SAME_IMAGE
 Note: Both poems bring in the dark-handed smith (கருங்கைக் கொல்லன்): in 170 the anvil that takes his hammer is the chief facing his foes; in 180 the poor chief asks his town's smith to forge a spear to feed the bards.
@@ -785,7 +785,7 @@ Marker's fields: domain: all; count word: இம்மூன்றும்
 Tamil: முன்னரே சாம்நாள் முனிதக்க மூப்புள / பின்னரும் பீடழிக்கும் நோயுள - கொன்னே / பரவன்மின் பற்றன்மின் பாத்துண்மின் யாதும் / கரவன்மின் கைத்துண்டாம் போழ்து.
 Pope: Before (you) are death's day and age detestable ; behind is disease that humbles pride. Discursive thoughts indulge not. Cling not to earth. Eat, sharing food; hide not your powers while wealth is in your hand.
 Marked reading: Death's day and hateful old age stand right before you, and disease that destroys strength comes after; don't run about in vain, don't clutch, share before you eat, and hide nothing while wealth is in your hand.
-Marker's nuance: The case for giving here is impermanence, not merit or fame: wealth is to be used while the hand still holds it. Mudaliar takes பரவன்மின் as 'don't roam after more wealth'; Pope has 'indulge not discursive thoughts'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:16 -> thirikadugam:1 type=DEVELOPS
 Note: Verse 1 makes a wife chaste as Arundhati a medicine; verse 16 makes the man who won a chaste wife deathless.

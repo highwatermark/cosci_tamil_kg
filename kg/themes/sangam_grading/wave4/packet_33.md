@@ -888,7 +888,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இன்னா எனத்தான் உணர்ந்தவை துன்னாமை / வேண்டும் பிறன்கண் செயல்
 Pope: Let not a man consent to do those things to another which, he knows, will cause sorrow.
 Marked reading: What one has perceived to be painful, one must not come near doing to another.
-Marker's nuance: A negative golden rule, but with உணர்ந்தவை, what has been felt or perceived, as the basis rather than a principle. Pope's couplet says 'his own soul has felt', and Kalaignar too says known through experience, while Manakkudavar only says known.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK natrinai:72 -> kural:1150 type=TENSION
 Note: Both are the friend speaking to the woman while the man overhears, about the town's gossip; in Kural 1150 the gossip is welcome because it will push him to marry, in Natrinai 72 his anxiety about gossip is read as a sign his love is drying up.
@@ -1098,7 +1098,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: வாளற்றுப் புற்கென்ற கண்ணும் அவர்சென்ற / நாளொற்றித் தேய்ந்த விரல்
 Pope: My finger has worn away by marking (on the wall) the days he has been absent while my eyes have lost their lustre and begin to fail.
 Marked reading: The woman says her eyes have lost their light and her fingers have worn down from marking the days since he left.
-Marker's nuance: Fingers wear down from touching marks on a wall, in Parimelazhagar's and Kalaignar's picture, and from folding to count, in Manakkudavar's. The verse itself just says they marked the days. Either way, this is the book's most concrete image of waiting.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK ainkurunuru:182 -> natrinai:155 type=QUALIFIES
 Note: In Natrinai 155 the hero on the neythal shore asks the girl whether she is a goddess of the sea; in Ainkurunuru 182 the friend says the one who struck the girl at the great ford is no god.

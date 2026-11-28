@@ -378,7 +378,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: கடிப்பிடு கண்முரசம் காதத்தோர் கேட்பர் / இடித்து முழங்கியதோர் யோசனையோர் கேட்பர் / அடுக்கிய மூவுலகும் கேட்குமே சான்றோர் / கொடுத்தா ரெனப்படும் சொல்.
 Pope: The sound of beaten drum a katham off they'll hear; the thunder's voice through a whole yojanai will reach men's ears; the three successive worlds will hear the word that says, ‘Men excellent their gifts have given.' ------------
 Marked reading: A drum struck with a stick is heard a காதம் away and rolling thunder a யோசனை, but the word 'they gave', linked with the worthy, is heard through all three stacked worlds.
-Marker's nuance: Mudaliar records a third reading, 'they gave to the worthy'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK akananuru:95 -> kural:1147 type=QUALIFIES
 Note: In Kural 1147 the woman says the town's gossip manures her love-sickness and her mother's words water it; in Akananuru 95 the mother answers the gossiping women in her daughter's defence, and that trust is what the girl cannot face.
@@ -1023,7 +1023,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: இசையா ஒருபொருள் இல்லென்றல் யார்க்கும் / வசையன்று வையத் தியற்கை - நசையழுங்க / நின்றோடிப் பொய்த்தல் நிரைதொடீஇ. செய்ந்நன்றி / கொன்றாரின் குற்ற முடைத்து.
 Pope: O maid with many armlets graced! To answer 'no' disgraces no man, when the boon asked exceeds his means. It is the world's course. But to delay and cheat the soul faint with desire is a sin like his who 'slays' a benefit conferred.
 Marked reading: Saying 'I have none' about something one cannot give is no disgrace and is the way of the world; but keeping someone waiting till their hope dies and then failing them is a worse fault than killing a kindness received.
-Marker's nuance: The verse doesn't fault refusal; it faults the false promise that turns refusal into torment. Both commentators read கொன்றாரின் as a comparison, worse than ingratitude, where Pope says only 'like'.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:252 -> kural:274 type=TENSION
 Note: The Kural likens the false ascetic to a hunter hiding in a bush to snare birds; 252 says this ascetic really was a hunter, snaring women with words, before he became one.
@@ -1128,7 +1128,7 @@ Marker's fields: akam/puram: puram; marker's thinai: paadaan
 Tamil: இரவார் இரப்பார்க்கொன்று ஈவர் கரவாது / கைசெய்தூண் மாலை யவர்
 Pope: Those whose nature is to live by manual labour will never beg but give something to those who beg.
 Marked reading: Those whose way is to eat what their hands produce don't ask, and give to those who ask without hiding.
-Marker's nuance: The hand is the verse's key: it labours and it gives, and it never stretches out. Parimelazhagar restricts கைசெய் to ploughing, while Kalaignar makes it any self-earned work. The verse anticipates the chapters on begging, whose word கரவாது it uses.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK purananuru:104 -> kural:698 type=DEVELOPS
 Note: Kural 698 tells those who serve a king not to slight him as young (இளையர்); 104 warns the enemy's warriors not to slight Avvai's lord as young (இளையன்).

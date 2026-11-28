@@ -158,7 +158,7 @@ The marker flagged this verse's sense as uncertain.
 Tamil: பொருளல்ல வற்றைப் பொருளென்று உணரும் / மருளானாம் மாணாப் பிறப்பு
 Pope: Inglorious births are produced by the confusion (of mind) which considers those things to be real which are not real.
 Marked reading: A joyless birth comes from the confusion that perceives what isn't real as real.
-Marker's nuance: The verse doesn't say which things are unreal. Parimelazhagar fills this in as denying rebirth, the fruit of deeds, and God, adding the stump mistaken for a man and shell for silver. Kalaignar has no birth in view, only a life that goes poorly.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK innaa_narpathu:31 -> kural:573 type=SAME_IMAGE
 Note: Kural 573 asks what use a melody is that does not fit the song, and an eye without kindly regard; the Innaa verse opens with a lute not set to its mode and ends with the enmity of those without coolness.
@@ -287,7 +287,7 @@ Marker's fields: domain: all
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:69 -> kural:706 type=DEVELOPS
 Note: Kural 706 says the face shows what is strongest in the heart, as crystal shows what is near it; the verse says a man's face tells the desire within him.
@@ -312,7 +312,7 @@ Marker's fields: domain: all
 Tamil: அடுத்தது காட்டும் பளிங்குபோல் நெஞ்சம் / கடுத்தது காட்டும் முகம்
 Pope: As the mirror reflects what is near so does the face show what is uppermost in the mind.
 Marked reading: As crystal shows what is near it, the face shows what is strongest in the heart.
-Marker's nuance: பளிங்கு is crystal, and it takes on a neighbouring colour. Pope and Kalaignar's 'mirror' changes the figure: a mirror shows what stands opposite, and crystal changes colour within itself. கடுத்தது is what is most intense, so the face shows peaks and not everything.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK sirupanchamoolam:59 -> kural:1038 type=DEVELOPS
 Note: Kural 1038 ranks manuring above ploughing and guarding above watering; verse 59 lists storing straw, cattle, tools and manure as care that comes before the plough is set.
@@ -420,7 +420,7 @@ Marker's fields: domain: all
 Tamil: நெருநல் உளனொருவன் இன்றில்லை என்னும் / பெருமை உடைத்துஇவ் வுலகு
 Pope: This world possesses the greatness that one who yesterday was is not today.
 Marked reading: This world has the greatness that one who was here yesterday isn't here today.
-Marker's nuance: பெருமை is bitter here. Parimelazhagar takes it as excess, an overflow of impermanence, while Manakkudavar simply repeats 'greatness'. Kalaignar makes it the world's arrogance, boasting of having killed. All three hear the irony, in different keys.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:92 -> innaa_narpathu:10 type=AGREES
 Note: Innaa Narpathu calls the liberality of those without means painful; Nanmanikkadigai calls it a fault.
@@ -982,7 +982,7 @@ Marker's fields: domain: all
 Tamil: வலவைக ளல்லாதார் காலாறு சென்று / கலவைகள் உண்டு கழிப்பர் - வலவைகள் / காலாறும் செல்லார் கருனையால் துய்ப்பவே / மேலாறு பாய விருந்து.
 Pope: Men who are not void of shame will travel forth on foot, and feed on scraps, —so pass their days ; the shameless ones make no journeys on foot, but feed on dainties at home, perspiring over the feast.
 Marked reading: Those who are not shameless walk long roads and live on mixed scraps, while the shameless never stir a foot and feast at home on fried dishes as rivers of ghee and milk flow over them.
-Marker's nuance: Shame is what keeps the decent poor; its absence is what lets the others thrive. Mudaliar takes the scraps as begged food and the feasters as eating alone behind closed doors without giving; Shanmuganar names the feasters' fault as dishonesty and deceit.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:93 -> kural:360 type=DEVELOPS
 Note: Kural 360 says pain perishes when the very names of desire, anger and confusion perish; Thirikadugam names a world passing in darkness, anger that speaks without knowledge and desire for worthless things as what belongs to a creature in folly.
@@ -1022,7 +1022,7 @@ Marker's nuance: The Book of Wealth closes with a person as a thing sold. Parime
 Tamil: மயிர்நீப்பின் வாழாக் கவரிமா அன்னார் / உயிர்நீப்பர் மானம் வரின்
 Pope: Those who give up (their) life when (their) honour is at stake are like the yark which kills itself at the loss of (even one of) its hairs.
 Marked reading: Those who are like the yak that won't live once its hair is gone give up their lives when honour's moment comes.
-Marker's nuance: The image is presented as nature, which Parimelazhagar says shows that this is inborn in them. Kalaignar distances himself with என்பார்கள், 'people say'. The verse doesn't say whether the death is by one's own hand; Kalaignar's next gloss, on 970, does.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK thirikadugam:24 -> kural:931 type=SAME_IMAGE
 Note: Both use the fishhook: Kural 931 likens gambling winnings to the hook a fish swallows; Thirikadugam names the frog wrapped round a hook as bait.
@@ -1098,7 +1098,7 @@ Marker's fields: domain: all
 ### naladiyar:139: Naladiyar 139
 Tamil: கல்லாரே யாயினும் கற்றாரைச் சேர்ந்தொழுகின் / நல்லறிவு நாளுந் தலைப்படுவர் - தொல்சிறப்பின் / ஒண்ணிறப் பாதிரிப்பூச் சேர்தலால் புத்தோடு / தண்ணீர்க்குத் தான்பயந் தாங்கு.
 Marked reading: Even the unlearned, if they keep company with the learned, gain good sense day by day, as a new pot gives its water the scent of the bright, long-prized pathiri flowers placed in it.
-Marker's nuance: Mudaliar explains the image: the new pot is the unlearned person, the flowers the learned, and the scent good sense. The water gains the fragrance without becoming flowers, so the change is real but borrowed.
+Marker's nuance: [Archive redaction. Earlier graders saw the original field, which included commentary from a restricted witness.]
 
 ## LINK nanmanikkadigai:77 -> naladiyar:11 type=DEVELOPS
 Note: Naladiyar 11 says the wise renounced in childhood knowing grey hair would come; the verse says no one has gained unaging youth.
