@@ -1,35 +1,43 @@
 {
  "summary": {
-  "run": "Blind grading of every marked book's links, all grading runs merged, 2026-11-27",
-  "method": "Every proposed link in kg/themes/<book>/ch*.json that a packet under kg/themes/sangam_grading held was graded blind per docs/sangam-, ethics- or epic-grader-brief.md, with links of known grade hidden in each packet. Where more than one grader graded a proposal the strictest proposal grade is kept and all are recorded with grader and model; teaches_holds, list_adds_holds and gains_holds are false if any grader failed them.",
+  "run": "Blind grading of marked books, all accepted grading runs merged",
+  "method": "Every proposed link in kg/themes/<book>/ch*.json that a packet under kg/themes/sangam_grading held was graded blind per docs/sangam-, ethics-, epic- or song-grader-brief.md, with links of known grade hidden in each packet. Where more than one grader graded a proposal the strictest proposal grade is kept and all are recorded with grader and model; teaches_holds, list_adds_holds and gains_holds are false if any grader failed them.",
   "models": {
-   "graders": "Opus in every run except wave6 g1 (Sonnet); wave6 g2 is an Opus spot-check",
-   "markers": "Opus, except Sonnet for wave 6's Civaka Cintamani ch102-133, Soolamani, Naga Kumara, Udayana Kumara and Yasodhara Kaviyam"
+   "graders": [
+    "gpt-6.2-astra",
+    "opus",
+    "sonnet"
+   ],
+   "markers": [
+    "gpt-6.2-astra",
+    "opus",
+    "sonnet"
+   ]
   },
-  "links": 6936,
+  "links": 6958,
   "by_grade": {
-   "sound": 2459,
-   "weak": 3849,
+   "sound": 2479,
+   "weak": 3851,
    "forced": 593,
    "wrong": 35
   },
-  "sound_pct": 35.5,
-  "sound_or_weak_pct": 90.9,
+  "sound_pct": 35.6,
+  "sound_or_weak_pct": 91.0,
   "teaches_failed": 3023,
   "agreement": {
-   "links_graded_more_than_once": 1158,
-   "grade_pairs": 3010,
-   "exact": 2187,
-   "exact_pct": 72.7,
-   "kappa_sound": 0.588,
+   "links_graded_more_than_once": 1180,
+   "grade_pairs": 3057,
+   "exact": 2230,
+   "exact_pct": 72.9,
+   "kappa_sound": 0.594,
    "disagreements": 428
   },
   "calibration": {
-   "links": 832,
-   "exact": 546,
+   "links": 838,
+   "exact": 552,
    "stricter": 182,
    "more_lenient": 104,
-   "exact_pct": 65.6
+   "exact_pct": 65.9
   },
   "by_marker_model_wave6": {
    "opus": {
@@ -56,6 +64,17 @@
    }
   },
   "by_grader_model": {
+   "gpt-6.2-astra": {
+    "grades": 50,
+    "sound_pct": 84.0,
+    "calibration": {
+     "links": 6,
+     "exact": 6,
+     "stricter": 0,
+     "more_lenient": 0,
+     "exact_pct": 100.0
+    }
+   },
    "opus": {
     "grades": 6341,
     "sound_pct": 47.0,
@@ -88,7 +107,8 @@
    "iraicchi_not_confirmed": 41,
    "iraicchi_grader_only": 99,
    "ethics_items": 1070,
-   "narrative_units": 2561
+   "narrative_units": 2561,
+   "song_units": 40
   },
   "runs": [
    {
@@ -6070,9 +6090,59 @@
      }
     },
     "problems": []
+   },
+   {
+    "run": "wave8-pilot",
+    "status": "failed-pilot",
+    "graders": {
+     "g1": "gpt-6.2-astra",
+     "g2": "gpt-6.2-astra"
+    }
+   },
+   {
+    "run": "wave8-pilot-retry",
+    "brief": "song",
+    "graders": {
+     "g1": "gpt-6.2-astra",
+     "g2": "gpt-6.2-astra"
+    },
+    "packets": {
+     "g1": [
+      1,
+      2,
+      3
+     ],
+     "g2": [
+      1,
+      2,
+      3
+     ]
+    },
+    "calibration": {
+     "g1": {
+      "n": 3,
+      "exact": 3,
+      "sound_agree": 3
+     },
+     "g2": {
+      "n": 3,
+      "exact": 3,
+      "sound_agree": 3
+     }
+    },
+    "agreement": {
+     "g1|g2": {
+      "n": 22,
+      "exact": 22,
+      "kappa_grade": 1.0,
+      "kappa_sound": 1.0,
+      "kappa_teaches": 1.0
+     }
+    },
+    "problems": []
    }
   ],
-  "limits": "All graders are Claude without a Tamil lexicon; only the Kural and Naladiyar have commentary in the corpus. No Tamil scholar has reviewed this."
+  "limits": "Model judgments from the Tamil. No Tamil scholar has reviewed this audit."
  },
  "by_book": {
   "acharakkovai": {
@@ -6223,10 +6293,10 @@
    "teaches_failed": 111,
    "agreement": {
     "links_graded_more_than_once": 92,
-    "grade_pairs": 467,
-    "exact": 364,
-    "exact_pct": 77.9,
-    "kappa_sound": 0.696,
+    "grade_pairs": 474,
+    "exact": 371,
+    "exact_pct": 78.3,
+    "kappa_sound": 0.7,
     "disagreements": 36
    },
    "calibration": {
@@ -6242,7 +6312,8 @@
    },
    "grader_models": {
     "opus": 443,
-    "sonnet": 19
+    "sonnet": 19,
+    "gpt-6.2-astra": 2
    }
   },
   "civaka_cintamani": {
@@ -6635,10 +6706,10 @@
    "teaches_failed": 46,
    "agreement": {
     "links_graded_more_than_once": 24,
-    "grade_pairs": 65,
-    "exact": 41,
-    "exact_pct": 63.1,
-    "kappa_sound": 0.384,
+    "grade_pairs": 70,
+    "exact": 46,
+    "exact_pct": 65.7,
+    "kappa_sound": 0.398,
     "disagreements": 11
    },
    "calibration": {
@@ -6654,7 +6725,8 @@
    },
    "grader_models": {
     "opus": 165,
-    "sonnet": 2
+    "sonnet": 2,
+    "gpt-6.2-astra": 2
    }
   },
   "naga_kumara_kaviyam": {
@@ -6945,10 +7017,10 @@
    "teaches_failed": 142,
    "agreement": {
     "links_graded_more_than_once": 122,
-    "grade_pairs": 667,
-    "exact": 515,
-    "exact_pct": 77.2,
-    "kappa_sound": 0.706,
+    "grade_pairs": 680,
+    "exact": 524,
+    "exact_pct": 77.1,
+    "kappa_sound": 0.712,
     "disagreements": 50
    },
    "calibration": {
@@ -6964,7 +7036,8 @@
    },
    "grader_models": {
     "opus": 639,
-    "sonnet": 25
+    "sonnet": 25,
+    "gpt-6.2-astra": 2
    }
   },
   "silappathikaram": {
@@ -7172,6 +7245,38 @@
     "sonnet": 6
    }
   },
+  "tiruvasagam": {
+   "links": 22,
+   "by_grade": {
+    "sound": 20,
+    "weak": 2
+   },
+   "sound_pct": 90.9,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 22,
+    "grade_pairs": 22,
+    "exact": 22,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 6,
+    "stricter": 0,
+    "more_lenient": 0,
+    "exact_pct": 100.0
+   },
+   "group": "thirumurai",
+   "marker_models": {
+    "gpt-6.2-astra": 22
+   },
+   "grader_models": {
+    "gpt-6.2-astra": 44
+   }
+  },
   "udayana_kumara_kaviyam": {
    "links": 152,
    "by_grade": {
@@ -7344,10 +7449,10 @@
    "teaches_failed": 305,
    "agreement": {
     "links_graded_more_than_once": 246,
-    "grade_pairs": 574,
-    "exact": 376,
-    "exact_pct": 65.5,
-    "kappa_sound": 0.396,
+    "grade_pairs": 579,
+    "exact": 381,
+    "exact_pct": 65.8,
+    "kappa_sound": 0.401,
     "disagreements": 105
    },
    "calibration": {
@@ -7371,10 +7476,10 @@
    "teaches_failed": 422,
    "agreement": {
     "links_graded_more_than_once": 249,
-    "grade_pairs": 790,
-    "exact": 584,
-    "exact_pct": 73.9,
-    "kappa_sound": 0.576,
+    "grade_pairs": 797,
+    "exact": 591,
+    "exact_pct": 74.2,
+    "kappa_sound": 0.58,
     "disagreements": 100
    },
    "calibration": {
@@ -7424,10 +7529,10 @@
    "teaches_failed": 168,
    "agreement": {
     "links_graded_more_than_once": 148,
-    "grade_pairs": 735,
-    "exact": 563,
-    "exact_pct": 76.6,
-    "kappa_sound": 0.692,
+    "grade_pairs": 748,
+    "exact": 572,
+    "exact_pct": 76.5,
+    "kappa_sound": 0.698,
     "disagreements": 60
    },
    "calibration": {
@@ -7489,6 +7594,31 @@
     "stricter": 19,
     "more_lenient": 21,
     "exact_pct": 77.8
+   }
+  },
+  "thirumurai": {
+   "links": 22,
+   "by_grade": {
+    "sound": 20,
+    "weak": 2
+   },
+   "sound_pct": 90.9,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 22,
+    "grade_pairs": 22,
+    "exact": 22,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 6,
+    "stricter": 0,
+    "more_lenient": 0,
+    "exact_pct": 100.0
    }
   }
  },
@@ -7973,10 +8103,10 @@
    "teaches_failed": 291,
    "agreement": {
     "links_graded_more_than_once": 235,
-    "grade_pairs": 554,
-    "exact": 365,
-    "exact_pct": 65.9,
-    "kappa_sound": 0.406,
+    "grade_pairs": 559,
+    "exact": 370,
+    "exact_pct": 66.2,
+    "kappa_sound": 0.41,
     "disagreements": 99
    },
    "calibration": {
@@ -8126,10 +8256,10 @@
    "teaches_failed": 205,
    "agreement": {
     "links_graded_more_than_once": 109,
-    "grade_pairs": 322,
-    "exact": 233,
-    "exact_pct": 72.4,
-    "kappa_sound": 0.499,
+    "grade_pairs": 329,
+    "exact": 240,
+    "exact_pct": 72.9,
+    "kappa_sound": 0.507,
     "disagreements": 50
    },
    "calibration": {
@@ -8455,10 +8585,10 @@
    "teaches_failed": 68,
    "agreement": {
     "links_graded_more_than_once": 68,
-    "grade_pairs": 391,
-    "exact": 298,
-    "exact_pct": 76.2,
-    "kappa_sound": 0.721,
+    "grade_pairs": 404,
+    "exact": 307,
+    "exact_pct": 76.0,
+    "kappa_sound": 0.732,
     "disagreements": 28
    },
    "calibration": {
@@ -8852,6 +8982,128 @@
     "stricter": 6,
     "more_lenient": 11,
     "exact_pct": 71.7
+   }
+  },
+  "thirumurai|devotional": {
+   "links": 14,
+   "by_grade": {
+    "sound": 13,
+    "weak": 1
+   },
+   "sound_pct": 92.9,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 14,
+    "grade_pairs": 14,
+    "exact": 14,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 6,
+    "stricter": 0,
+    "more_lenient": 0,
+    "exact_pct": 100.0
+   }
+  },
+  "thirumurai|epics_great": {
+   "links": 1,
+   "by_grade": {
+    "sound": 1
+   },
+   "sound_pct": 100.0,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 1,
+    "grade_pairs": 1,
+    "exact": 1,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 6,
+    "stricter": 0,
+    "more_lenient": 0,
+    "exact_pct": 100.0
+   }
+  },
+  "thirumurai|ethics": {
+   "links": 2,
+   "by_grade": {
+    "sound": 2
+   },
+   "sound_pct": 100.0,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 2,
+    "grade_pairs": 2,
+    "exact": 2,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 6,
+    "stricter": 0,
+    "more_lenient": 0,
+    "exact_pct": 100.0
+   }
+  },
+  "thirumurai|ettuthogai_akam": {
+   "links": 2,
+   "by_grade": {
+    "sound": 2
+   },
+   "sound_pct": 100.0,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 2,
+    "grade_pairs": 2,
+    "exact": 2,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 6,
+    "stricter": 0,
+    "more_lenient": 0,
+    "exact_pct": 100.0
+   }
+  },
+  "thirumurai|ettuthogai_devotional": {
+   "links": 3,
+   "by_grade": {
+    "sound": 2,
+    "weak": 1
+   },
+   "sound_pct": 66.7,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 3,
+    "grade_pairs": 3,
+    "exact": 3,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 6,
+    "stricter": 0,
+    "more_lenient": 0,
+    "exact_pct": 100.0
    }
   }
  },
@@ -142584,12 +142836,12 @@
    "b": "muthumozhikkanchi:48",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "parallel_domain",
    "teaches_holds": true,
    "reason": "The twin form is real (அறத்தாற்றின் ஈயாத(து) ஈனை யன்று / திறத்தாற்றின் நேர்லா ததுநோன் பன்று), and teaches truly says the same rule is applied to giving and to the vow. But that is one logic in two domains, not one line extending the other, so the type is wrong.",
-   "text_issue": "நேர்லா (49) is read as a form of நேர்தல்; the sense is not certain.",
+   "text_issue": "நேர்லா (49) is read as a form of நேர்தல்; the sense is not certain. | In 49.1 the reading of நேர்லா as failing to undertake bears on the exact test. The supplied (து) in 48.1 does not alter the parallel negative construction. | Muthumozhikkanchi 48 supplies ‘(து)’ editorially. The parallel construction survives that uncertainty.",
    "chapter": 5,
    "book": "muthumozhikkanchi",
    "target_book": "muthumozhikkanchi",
@@ -142615,11 +142867,31 @@
      "grade": "weak",
      "better_type": "parallel_domain",
      "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "parallel_domain",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "parallel_domain",
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The twin form is real (அறத்தாற்றின் ஈயாத(து) ஈனை யன்று / திறத்தாற்றின் நேர்லா ததுநோன் பன்று), and teaches truly says the same rule is applied to giving and to the vow. But that is one logic in two domains, not one line extending the other, so the type is wrong.",
-    "The twin form is plain: அறத்தாற்றின் ஈயாதது ஈனை அன்று and திறத்தாற்றின் நேர்லாதது நோன்பு அன்று. Teaches is right that the same rule tests the giver and the one under a vow. But that is the same logic in another domain, not an extension of 48, so parallel_domain fits and develops does not."
+    "The twin form is plain: அறத்தாற்றின் ஈயாதது ஈனை அன்று and திறத்தாற்றின் நேர்லாதது நோன்பு அன்று. Teaches is right that the same rule tests the giver and the one under a vow. But that is the same logic in another domain, not an extension of 48, so parallel_domain fits and develops does not.",
+    "‘திறத்தாற்றின் நேர்லா ததுநோன் பன்று’ makes proper undertaking a test for a vow, just as ‘அறத்தாற்றின் ஈயாத(து) ஈனை யன்று’ makes giving in the way of aram a test for a gift. The matching negatives establish the same test across two practices, with no direction of development or requirement that the practitioners belong to distinct estates.",
+    "‘திறத்தாற்றின்’ governs what counts as a vow, just as ‘அறத்தாற்றின்’ governs what counts as giving. The matched negatives apply a test of proper performance in two domains without either maxim taking the other's reasoning a step further. The acts are explicit, while the social identities of their performers are inferred."
    ],
    "within_group": true
   },
@@ -201492,7 +201764,7 @@
    "b": "akananuru:258",
    "type": "same_image",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -201532,12 +201804,32 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Both are Paranar's under the thurai அல்ல குறி. Both measure the girl by the Velir treasure at Pazhi (372 அருங்கல வெறுக்கையின் அரியோள், 258 பொன்னினும் அருமை) and both turn on எனினும் அஃது ஒல்லாய். The endings differ as the teaches says: 258 மாய்கதில், 372 the swing, drum-strap and snake similes.",
     "A fixed formula under one thurai by one poet: 372 has பாழி ... வேண்முது மாக்கள் ... கரந்த அருங்கல வெறுக்கையின் அரியோள் ... எனினும் அஃது ஒல்லாய், and 258 has பாழித் தொன்முதிர் வேளிர் ஓம்பினர் வைத்த பொன்னினும் அருமை ... எனினும் அஃது ஒல்லாய். The endings differ as the teaches says: 258 மாய்கதில் நெஞ்சே, and 372 the swing, drum-strap and snake similes.",
-    "Both are Paranar poems with the same thurai, and both measure the girl by the Velir treasure at Pazhi: வேண்முது மாக்கள் ... கரந்த அருங்கல வெறுக்கை (372.4-5) and தொன்முதிர் வேளிர் ஓம்பினர் வைத்த பொன் (258.2-3). Both turn on மாதோ எனினும் அஃது ஒல்லாய். The teaches is accurate about how each goes on: மாய்கதில் (258.8) against the swing, drum-strap and snake similes of 372."
+    "Both are Paranar poems with the same thurai, and both measure the girl by the Velir treasure at Pazhi: வேண்முது மாக்கள் ... கரந்த அருங்கல வெறுக்கை (372.4-5) and தொன்முதிர் வேளிர் ஓம்பினர் வைத்த பொன் (258.2-3). Both turn on மாதோ எனினும் அஃது ஒல்லாய். The teaches is accurate about how each goes on: மாய்கதில் (258.8) against the swing, drum-strap and snake similes of 372.",
+    "‘வியனகர்க் கரந்த அருங்கல வெறுக்கை’ in 372 and ‘வேளிர் ஓம்பினர் வைத்த பொன்னினும் அருமை’ in 258 both measure the woman's inaccessibility by the treasure at Pazhi, and both men turn on their hearts with ‘எனினும் அஃது ஒல்லாய்’. The repeated formula leads in 372 to the swing-rope, drum strap and pining snake, and in 258 to the wish ‘மாய்கதில்’ and the reproach for going by night in vain. The recurrence is demonstrable for these two instances of the occasion.",
+    "Both men tell their own hearts ‘எனினும் அஃது ஒல்லாய்’ after measuring the woman's inaccessibility against Pazhi's treasure, ‘அருங்கல வெறுக்கை’ in 372 and specifically ‘பொன்’ in 258. The shared turn leads to the swing-rope and tightening drum strap in 372, while ‘மாய்கதில்’ in 258 turns the failed approach into a curse upon the heart."
    ],
    "within_group": true
   },
@@ -248666,7 +248958,7 @@
    "b": "kural:221",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -248733,6 +249025,24 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -248741,7 +249051,9 @@
     "The bard in 394 is himself in want (இரும்பேர் ஒக்கல் பெரும்புலம்பு உறினும்), so Kuttuvan's elephants go to a வறியார். The poem is praise by mock complaint, not a gift Kural 221 would exclude from ஈகை, and 'useless to a hungry bard' is not stated. The qualification depends on stretching the poem.",
     "Kural 221 defines giving by the receiver's want (வறியார்க்கு), and the bard of 394 is needy (இரும்பேர் ஒக்கல் பெரும்புலம்பு), so the Kural would count the gift. Reading the elephant as useless to him takes the poem's mock complaint literally; the link is the giving topic with a contrary spin.",
     "Puram 394's bard is needy (இரும்பேர் ஒக்கல் பெரும்புலம்பு), so Kural 221's வறியார்க்கு ஈவது covers the gift; teaches' claim that the Kural would hardly count it as ஈகை is contradicted. It also takes the poem's mock complaint (உள்ளல் ஓம்புமின்) literally as a useless gift, though the poem praises the king.",
-    "Kural 221 defines giving by the need of the receiver; the poet is a poor bard (இரும்பேர் ஒக்கல் பெரும்புலம்பு) and the gift is a killer elephant he cannot use. The poem is a praise by complaint; it does not say it is not ஈகை, so 'would hardly count' is the note's overreach."
+    "Kural 221 defines giving by the need of the receiver; the poet is a poor bard (இரும்பேர் ஒக்கல் பெரும்புலம்பு) and the gift is a killer elephant he cannot use. The poem is a praise by complaint; it does not say it is not ஈகை, so 'would hardly count' is the note's overreach.",
+    "The bard tells fellow poets that he sent the elephant back ‘அஞ்சி’, whereas the king felt shame at its supposed smallness, ‘சிறிதென உணர்ந்தமை நாணி’. The Kural's test is ‘வறியார்க்கொன்று ஈவதே’, giving something to the poor, with ‘குறியெதிர்ப்பை’ characterizing the alternative. Fear of a gift and the giver's mistake about its size establish neither the recipient's ineligibility nor an expectation of measured return.",
+    "The bard says he returned the elephant ‘அஞ்சி’, and ‘சிறிதென உணர்ந்தமை நாணி’ explains why the giver increased its size. The Kural's ‘வறியார்க்கொன்று ஈவதே’ specifies who receives, and ‘குறியெதிர்ப்பை’ raises the question of return. Neither gives a test of practical usefulness by which an alarming gift to a poor recipient ceases to count as ஈகை."
    ],
    "within_group": false
   },
@@ -265832,6 +266144,974 @@
    ],
    "reasons": [
     "Both turn on the rich who die with their names (தம்பெயர் தம்மொடு கொண்டனர் மாய்ந்தோர் ... மணலினும் பலரே / செல்வர் ... ஈஇயாமையின் ... தொடர்பு அறியலரே) against those who leave fame. In the idyll the conclusion is the patron's own resolve (புகழொடுங் கழிகநம் வரைந்த நாளென), which supports the teaches sentence on the marked reading of line 552."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:10",
+   "b": "paripadal:5:71-82",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Murugan's petitioners include ‘அன்பும்’ alongside grace and virtue among ‘யாஅம் இரப்பவை’, asking for qualities through which they can belong at his shade. After reporting what the other lovers say they can obtain, the individual petitioner specifies both the object of his love, ‘நின்தன் வார்சுழற்கு’, and its duration, ‘நிரந்தரமாய் அருளாய்’. The direction of elaboration is from the collective petition to this particular one.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "tiruvasagam",
+   "target_book": "paripadal",
+   "group_a": "thirumurai",
+   "group_b": "ettuthogai_devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Murugan's petitioners include ‘அன்பும்’ alongside grace and virtue among ‘யாஅம் இரப்பவை’, asking for qualities through which they can belong at his shade. After reporting what the other lovers say they can obtain, the individual petitioner specifies both the object of his love, ‘நின்தன் வார்சுழற்கு’, and its duration, ‘நிரந்தரமாய் அருளாய்’. The direction of elaboration is from the collective petition to this particular one.",
+    "The collective petition ‘யாஅம் இரப்பவை’ includes ‘அன்பும்’ alongside grace and virtue as things sought from Murugan. After reporting what other lovers say they can receive, the individual singer specifies love for the lord's feet ‘எனக்கும்’ and asks that it endure ‘நிரந்தரமாய்’ so he can praise him."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:12",
+   "b": "siddhar:845",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The first singer brings the passing of the elements into his address through ‘அடியேன்செய்த வல்வினை’ and the collective ‘எம்மைக் காப்பேவனே’. The Pukali singer calls the lord ‘மற்றவருய்யப் பற்றியபுணையாய்’ and offers him ‘என்சிந்தைப் பாழறை’ made into a ‘பள்ளியறை’. The person who owes protection can in turn make room for the protector.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "tiruvasagam",
+   "target_book": "siddhar",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The first singer brings the passing of the elements into his address through ‘அடியேன்செய்த வல்வினை’ and the collective ‘எம்மைக் காப்பேவனே’. The Pukali singer calls the lord ‘மற்றவருய்யப் பற்றியபுணையாய்’ and offers him ‘என்சிந்தைப் பாழறை’ made into a ‘பள்ளியறை’. The person who owes protection can in turn make room for the protector.",
+    "The first singer moves from the passing of the elements to ‘யேன்செய்த வல்வினை’ and includes himself in ‘எம்மைக் காப்பேவனே’. The Pukali singer addresses the rescuer as ‘பற்றியபுணையாய்’ and makes his own mind ‘உனக்குப் பள்ளியறை’. The one who provided shelter in the flood now receives an invitation to dwell within."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:5",
+   "b": "kural:71",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "‘அடைக்குந்தாழ்’ imagines shutting love in, only for ‘புன்கணீர் பூசல் தரும்’ to make it publicly apparent. In the hymn ‘கண்ணீர் ததும்பி’ belongs to a whole bodily act of worship that ends with the worshipper asking its object, ‘உடையாய் என்னைக் கண்டு கொள்ளே’.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "tiruvasagam",
+   "target_book": "kural",
+   "group_a": "thirumurai",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "‘அடைக்குந்தாழ்’ imagines shutting love in, only for ‘புன்கணீர் பூசல் தரும்’ to make it publicly apparent. In the hymn ‘கண்ணீர் ததும்பி’ belongs to a whole bodily act of worship that ends with the worshipper asking its object, ‘உடையாய் என்னைக் கண்டு கொள்ளே’.",
+    "The Kural's question about a bolt on love is answered by ‘புன்கணீர் பூசல் தரும்’, a tear making feeling public. The worshipper whose eyes fill in ‘கண்ணீர் ததும்பி’ closes by asking the very lord he praises, ‘என்னைக் கண்டு கொள்ளே’, to look upon him in that state."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:6",
+   "b": "paripadal:18:43-57",
+   "type": "qualifies",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The hill singers' wish joins ‘நின் அடி உறை’ to ‘பிரியாது இருக்க’ with ‘எம் சுற்றமோடு உடனே’, so dwelling and staying together belong to a single petition. ‘குடிகெடினும்’ tests the individual singer's allegiance under the loss of that good, and ‘நினது அடியாரொடு அல்லால்’ identifies the company to which he would still hold.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "tiruvasagam",
+   "target_book": "paripadal",
+   "group_a": "thirumurai",
+   "group_b": "ettuthogai_devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The hill singers' wish joins ‘நின் அடி உறை’ to ‘பிரியாது இருக்க’ with ‘எம் சுற்றமோடு உடனே’, so dwelling and staying together belong to a single petition. ‘குடிகெடினும்’ tests the individual singer's allegiance under the loss of that good, and ‘நினது அடியாரொடு அல்லால்’ identifies the company to which he would still hold.",
+    "The hill worshippers ask the spear-bearing lord to let them remain at his feet ‘எம் சுற்றமோடு உடனே’, picturing residence there as a homecoming. The vow tests the scope of companionship under ‘குடிகெடினும்’: the singer would still cleave to ‘நினது அடியாரொடு’ if his household failed. This qualifies the place of kinship in the devotional ideal without imputing a demand for exclusivity to the hill singers."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:7",
+   "b": "siddhar:953",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The wanderer imagines ‘மால் இவன் என்ன’ and distributes the ensuing talk among onlookers with ‘தம் தம் மனத்தன பேச’. The Ekambar poet supplies a particular hearing for ‘பித்துப்பிதற்றிலும்’: the ‘மெய்த்தொண்டர்’ can receive even poor compositions of praise as ‘வேதம்பொலியும்பொருள்’.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "tiruvasagam",
+   "target_book": "siddhar",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The wanderer imagines ‘மால் இவன் என்ன’ and distributes the ensuing talk among onlookers with ‘தம் தம் மனத்தன பேச’. The Ekambar poet supplies a particular hearing for ‘பித்துப்பிதற்றிலும்’: the ‘மெய்த்தொண்டர்’ can receive even poor compositions of praise as ‘வேதம்பொலியும்பொருள்’.",
+    "‘மால் இவன்’ belongs to the wanderer's imagined onlookers, whose comments disperse into ‘தம் தம் மனத்தன’. The Ekambar singer supplies a particular hearing for comparable speech: even ‘பித்துப்பிதற்றிலும்’, true servants can hear the praise in poor verse as ‘வேதம்பொலியும்பொருள்’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:8",
+   "b": "tirumanthiram:104",
+   "type": "qualifies",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The singer sets the frightened appeal ‘எந்தாய்’ against the presumption of counting ‘மூவர் என்றே எம்பிரானொடும்’. Tirumanthiram's ‘தொடர்ச்சியில் ஒன்று’ limits what one can infer from unequal standing, since the three can belong together and people who insist on dividing them ‘பிணங்குகின்றார்களே’.",
+   "text_issue": "Tiruvasagam 8.4 ends with the difficult திரதவரே. The juxtaposition of the appeal and the count is already explicit in lines 2–3. | Tiruvasagam 8.4 ends with the difficult ‘திரதவரே’. The comparison rests on the appeal and the counting in lines 2–3.",
+   "chapter": 5,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The singer sets the frightened appeal ‘எந்தாய்’ against the presumption of counting ‘மூவர் என்றே எம்பிரானொடும்’. Tirumanthiram's ‘தொடர்ச்சியில் ஒன்று’ limits what one can infer from unequal standing, since the three can belong together and people who insist on dividing them ‘பிணங்குகின்றார்களே’.",
+    "The frightened gods' cry ‘எந்தாய்’ gives the singer grounds to mock their subsequent count ‘மூவர் என்றே எம்பிரானொடும்’. Tirumanthiram sets a limit on taking that distinction of standing as an absolute division: ‘தொடர்ச்சியில் ஒன்று’ is what the quarrelling parties fail to acknowledge."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:9",
+   "b": "thiruppugazh:8",
+   "type": "parallel_domain",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "‘தவமே புரிந்திலன்’ and the omitted flower worship lead the first servant to ‘நின் திருவடிக்கு ஆம் பவமே அருளு’, a birth suited to service. ‘ஒருதவ மிலன்’ and the failure to bow with flowers lead Murugan's petitioner to ‘கணத்தில் என்பய மற … வருவாயே’, asking for his arrival when death threatens. The changed time and object of petition give the comparison its force, though both sequences operate within the same practice of devotional confession.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "tiruvasagam",
+   "target_book": "thiruppugazh",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "‘தவமே புரிந்திலன்’ and the omitted flower worship lead the first servant to ‘நின் திருவடிக்கு ஆம் பவமே அருளு’, a birth suited to service. ‘ஒருதவ மிலன்’ and the failure to bow with flowers lead Murugan's petitioner to ‘கணத்தில் என்பய மற … வருவாயே’, asking for his arrival when death threatens. The changed time and object of petition give the comparison its force, though both sequences operate within the same practice of devotional confession.",
+    "‘தவமே புரிந்திலன்’ and ‘ஒருதவ மிலன்’ accompany closely matched confessions of omitted flower worship in the same devotional setting of a personal petition. The difference lies in what each singer asks next: ‘திருவடிக்கு ஆம் / பவமே’ seeks a birth fit for service, while ‘கணத்தில் என்பய மற’ asks Murugan to come when Death's servants arrive."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:256",
+   "b": "tirumanthiram:230",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The respondent answers the puzzle of the stitched loincloth by identifying ‘மறைநான்கே’ as its ‘வான்சரடு’ and the wearer himself as its cloth. Tirumanthiram moves from ‘நூலது கார்ப்பாசம்’ to ‘நூலது வேதாந்தம்’, turning the scriptural identity of a cord into a question of what a thread-wearing Brahmin sees in it.",
+   "text_issue": null,
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The respondent answers the puzzle of the stitched loincloth by identifying ‘மறைநான்கே’ as its ‘வான்சரடு’ and the wearer himself as its cloth. Tirumanthiram moves from ‘நூலது கார்ப்பாசம்’ to ‘நூலது வேதாந்தம்’, turning the scriptural identity of a cord into a question of what a thread-wearing Brahmin sees in it.",
+    "The companion's ‘மறைநான்கே வான்சரடாத்’ answers the puzzle of the lord's stitched loincloth by finding scripture in its cord. Tirumanthiram first identifies the human wearer's thread as cotton, ‘நூலது கார்ப்பாசம்’, then asks the wearer to recognize the sense expressed by ‘நூலது வேதாந்தம்’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:259",
+   "b": "tirumanthiram:361",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The respondent follows ‘தொலைத்தருளி’ with ‘அருள்கொடுத்து’ and names Eccan as the recipient of a head, ‘எச்சனுக்கு மிகைத்தலை’. Tirumanthiram recalls anger and grace at the same sacrifice in ‘சுளிந்தாங் கருள்செய்த’ and directs the consequence to its listener in ‘நீகலங் காதே’.",
+   "text_issue": null,
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The respondent follows ‘தொலைத்தருளி’ with ‘அருள்கொடுத்து’ and names Eccan as the recipient of a head, ‘எச்சனுக்கு மிகைத்தலை’. Tirumanthiram recalls anger and grace at the same sacrifice in ‘சுளிந்தாங் கருள்செய்த’ and directs the consequence to its listener in ‘நீகலங் காதே’.",
+    "The respondent follows ‘தொலைத்தருளி’ with a particular act of grace, the head given ‘எச்சனுக்கு’. Tirumanthiram recalls the turn from anger to grace in ‘சுளிந்தாங் கருள்செய்த’ and uses it to sustain the direct exhortation ‘நீகலங் காதே’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:260",
+   "b": "tirumanthiram:372",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "‘நின்றிலனேல் … ஆங்காரந் தவிரார்’ makes the reach of the fire necessary to dislodge the two gods' pride in the companion's reply. Tirumanthiram gives that pride a first-person utterance, ‘பிரானேநான்’, and gives the same two speakers a changed action and sound, ‘அரனடி தேடி அரற்றுகின்றாரே’.",
+   "text_issue": null,
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "‘நின்றிலனேல் … ஆங்காரந் தவிரார்’ makes the reach of the fire necessary to dislodge the two gods' pride in the companion's reply. Tirumanthiram gives that pride a first-person utterance, ‘பிரானேநான்’, and gives the same two speakers a changed action and sound, ‘அரனடி தேடி அரற்றுகின்றாரே’.",
+    "The respondent's ‘நின்றிலனேல்’ explains the fire's extent by what would otherwise persist, the two gods' ‘ஆங்காரம்’. Tirumanthiram lets us hear both ends of that change, from their claim ‘பிரானேநான்’ to their crying out in search of ‘அரனடி’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:261",
+   "b": "silappathikaram:7:21-28",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "With the mountain daughter already ‘ஒருபாகம்’, the challenger introduces ‘மற்றொருத்தி’ as a possible rival, but the reply follows the river's unchecked leap toward ‘பிலமுகத்தே’ and disaster. Kovalan addresses Kaveri directly and follows ‘கங்கை தன்னைப் புணர்ந்தாலும்’ with ‘புலவாது ஒழிதல்’, making the river-wife's response grounds for his judgment of ‘பெருங்கற்பு’.",
+   "text_issue": null,
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "silappathikaram",
+   "group_a": "thirumurai",
+   "group_b": "epics_great",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "With the mountain daughter already ‘ஒருபாகம்’, the challenger introduces ‘மற்றொருத்தி’ as a possible rival, but the reply follows the river's unchecked leap toward ‘பிலமுகத்தே’ and disaster. Kovalan addresses Kaveri directly and follows ‘கங்கை தன்னைப் புணர்ந்தாலும்’ with ‘புலவாது ஒழிதல்’, making the river-wife's response grounds for his judgment of ‘பெருங்கற்பு’.",
+    "Kovalan addresses Kaveri and calls her ‘புலவாது ஒழிதல்’ when the king embraces Ganga a mark of ‘பெருங்கற்பு’. The hymn's challenger likewise sees ‘மற்றொருத்தி’ beside an existing partner, but her companion follows the river's unchecked descent to ‘பெருங்கேடு’. The apparent rival's place in the hair becomes an answer to a danger facing the earth."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:262",
+   "b": "tirumanthiram:521",
+   "type": "tension",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The answering woman makes ‘ஆலாலம் உண்டிலனேல்’ the counterfactual on which the gods would have perished. Tirumanthiram assigns precisely ‘உண்டது நஞ்சென்று’ to ‘உணர்விலோர்’, so the readings conflict if that attribution rejects the identification of what was eaten. Its preceding question about the dark throat's ‘கருத்து’ also supports the narrower rebuke acknowledged in the proposal.",
+   "text_issue": "Tirumanthiram 521.2–3 leaves open whether the criticism concerns the literal event or its adequacy as an explanation of the throat. | Tirumanthiram 521, lines 2–3. The scope of the rebuke determines whether there is a contradiction. The verse leaves the deeper meaning unstated.",
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The answering woman makes ‘ஆலாலம் உண்டிலனேல்’ the counterfactual on which the gods would have perished. Tirumanthiram assigns precisely ‘உண்டது நஞ்சென்று’ to ‘உணர்விலோர்’, so the readings conflict if that attribution rejects the identification of what was eaten. Its preceding question about the dark throat's ‘கருத்து’ also supports the narrower rebuke acknowledged in the proposal.",
+    "The companion's ‘ஆலாலம் உண்டிலனேல்’ makes actual swallowing essential to the gods' rescue. Tirumanthiram assigns ‘உண்டது நஞ்சென்று’ to ‘உணர்விலோர்’, which conflicts with her answer if the rebuke concerns what he ate. Its preceding ‘கண்டங் கறுத்த கருத்து’ also permits the narrower rebuke that those speakers have missed the throat's significance, just as the proposal allows."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:263",
+   "b": "paripadal:5:22-47",
+   "type": "qualifies",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The companion's counterfactual, ‘பெண்பா லுகந்திலனேற்’, leads to the earthly people's release, ‘வீடுவர்காண்’. The birth singer starts from an accomplished union, ‘உமையொடு புணர்ந்து’, and follows ‘விலங்கு’ through to the wives who ‘நிறைவயின் வழா அது நிற் சூலினரே’. This makes the two questions distinguishable, but the circumstances of Murugan's conception place no limit on the companion's claim about earthly life.",
+   "text_issue": "Paripadal 5.36–41 compresses the handling of the embryo and the offering. The six women's eating and conception are clearer in 43–47. | Paripadal 5.28 has a restored vowel in ‘உமையொடு’. The compressed sequence in 36–41 affects the precise handling of the embryo, while 45–47 explicitly give the outcome.",
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "paripadal",
+   "group_a": "thirumurai",
+   "group_b": "ettuthogai_devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The companion's counterfactual, ‘பெண்பா லுகந்திலனேற்’, leads to the earthly people's release, ‘வீடுவர்காண்’. The birth singer starts from an accomplished union, ‘உமையொடு புணர்ந்து’, and follows ‘விலங்கு’ through to the wives who ‘நிறைவயின் வழா அது நிற் சூலினரே’. This makes the two questions distinguishable, but the circumstances of Murugan's conception place no limit on the companion's claim about earthly life.",
+    "The companion makes earthly people's release depend on a counterfactual, ‘பெண்பா லுகந்திலனேற்’. The birth singer starts from an accomplished union, ‘உமையொடு புணர்ந்து’, and follows the interruption through to the six women's conception. This illuminates two different consequences of the union, but the interruption places no condition on the companion's prediction about abstention."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:264",
+   "b": "tirumanthiram:379",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "‘தனையடைந்த நாயேனை’ and ‘ஆனந்த வெள்ளத் தழுத்துவித்தான்’ put joy within reach of the lowly speaker, while the same feet are ‘வான்பொருள்’ even for the gods. Tirumanthiram distinguishes its ‘we’ from the worshipping gods through ‘ஆள்கொடுத் தெம்போல் அரனை அறிகிலர்’, then names joy and the giving of the feet themselves. Self-giving thus explains the difference in access within the second singer's account.",
+   "text_issue": "Tiruvasagam 264.3 can continue the first woman's testimony or take it up as a reply. Both readings preserve the comparison between her experience and the gods' access.",
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "‘தனையடைந்த நாயேனை’ and ‘ஆனந்த வெள்ளத் தழுத்துவித்தான்’ put joy within reach of the lowly speaker, while the same feet are ‘வான்பொருள்’ even for the gods. Tirumanthiram distinguishes its ‘we’ from the worshipping gods through ‘ஆள்கொடுத் தெம்போல் அரனை அறிகிலர்’, then names joy and the giving of the feet themselves. Self-giving thus explains the difference in access within the second singer's account.",
+    "The woman who approaches as ‘நாயேனை’ experiences a flood of joy from feet the answering line calls ‘வான்பொருள்’ even to the heavenly gods. ‘ஆள்கொடுத் தெம்போல்’ makes self-offering the point of distinction in Tirumanthiram, which joins the lord's gift of joy and feet to the worshipping gods' inability to reach them."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:265",
+   "b": "tirumanthiram:371",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The companion answers the question about the skeleton on the shoulder with ‘இருவர் தங்காலஞ் செய்யத் தரித்தனன்’, locating the wearing at the end of two lives. Tirumanthiram follows ‘எலும்புங் கபாலமும்’ in the other temporal direction through ‘ஏந்தில நாகில்’ to ‘இற்றுமண் ணாமே’, making their continued existence depend on his bearing them.",
+   "text_issue": "Tiruvasagam 265.3–4 identifies the former owners only as இருவர். The comparison requires no names for them. | Tiruvasagam 265.3 names the owners only as ‘இருவர்’. Their identities are unnecessary to the proposed comparison.",
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The companion answers the question about the skeleton on the shoulder with ‘இருவர் தங்காலஞ் செய்யத் தரித்தனன்’, locating the wearing at the end of two lives. Tirumanthiram follows ‘எலும்புங் கபாலமும்’ in the other temporal direction through ‘ஏந்தில நாகில்’ to ‘இற்றுமண் ணாமே’, making their continued existence depend on his bearing them.",
+    "The companion answers the question about the shoulder-borne skeleton by dating the wearing to ‘இருவர் / தங்காலஞ் செய்ய’, the end of two lives. Tirumanthiram repeats ‘எலும்புங் கபாலமும்’ through the counterfactual ‘ஏந்தில நாகில்’ to ‘இற்றுமண் ணாமே’, making the bearing itself account for the remains' preservation."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:270",
+   "b": "tirumanthiram:343",
+   "type": "qualifies",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The respondent concedes the teaching with ‘அறமுரைத்தான் ஆயிடினுங்’ and insists on ‘கொன்றான்காண் … கூட்டோடே’, making the company killed with the cities part of her objection. Tirumanthiram challenges the usual account by identifying ‘முப்புரம்’ as ‘மும்மல காரியம்’. That reading changes the object one understands Siva to have shot, without accounting for the respondent's emphasis on the company.",
+   "text_issue": null,
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The respondent concedes the teaching with ‘அறமுரைத்தான் ஆயிடினுங்’ and insists on ‘கொன்றான்காண் … கூட்டோடே’, making the company killed with the cities part of her objection. Tirumanthiram challenges the usual account by identifying ‘முப்புரம்’ as ‘மும்மல காரியம்’. That reading changes the object one understands Siva to have shot, without accounting for the respondent's emphasis on the company.",
+    "The respondent concedes the banyan teaching with ‘ஆயிடினுங்’ and insists that the teacher killed the cities ‘கூட்டோடே’, including their company. Tirumanthiram challenges an account exhausted by the burning and identifies the target as ‘மும்மல காரியம்’. That reading gives the shot doctrinal significance while leaving the respondent's emphasis on those killed unexplained."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:272",
+   "b": "tirumanthiram:368",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The companion answers the question about the gift with Narayana's ‘நயனம்இடந்’ offered ‘அலராக’, followed by ‘ஆழி அருளினன்’. ‘சக்கரம் பெற்றுநல்’ begins where that answer ends, and ‘தரிக்கவொண் ணாமையால்’ gives Damodara a reason to worship Hara again before receiving the requisite power.",
+   "text_issue": "Tirumanthiram 368 reads தரிக்க, to bear, where the packet notes a variant திரிக்க, to turn. Either reading distinguishes receiving the discus from being able to handle it. | Tirumanthiram 368, second line. The supplied variant ‘திரிக்க’ would make turning the discus the difficulty. Either reading distinguishes receiving it from having the requisite power.",
+   "chapter": 25,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The companion answers the question about the gift with Narayana's ‘நயனம்இடந்’ offered ‘அலராக’, followed by ‘ஆழி அருளினன்’. ‘சக்கரம் பெற்றுநல்’ begins where that answer ends, and ‘தரிக்கவொண் ணாமையால்’ gives Damodara a reason to worship Hara again before receiving the requisite power.",
+    "The companion answers the question about the gift with Narayana placing his eye ‘அலராக’ at the feet and receiving the discus. ‘சக்கரம் பெற்றும்’ is the sense of the second poem's opening sequence: Damodara already has the discus when ‘தரிக்கவொண் ணாமையால்’ leads him to worship Hara for the power to bear it."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:339",
+   "b": "tirumanthiram:2778",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "In the girl's account to her mother, ‘உள்நின் றுருக்கி’ and ‘கண்ணீர் தருவர்’ give the inwardly present lord the agency even in her tears. Tirumanthiram's ‘புளிக்கண்ட வர்க்குப் புனலூறு மாபோல்’ makes the tears of ‘திருக்கூத்துக் கண்டவர்க்கு எல்லாம்’ as immediate a response to seeing as the flow of saliva. The same bodily sign registers an inward action in one case and a sight in the other.",
+   "text_issue": null,
+   "chapter": 30,
+   "book": "tiruvasagam",
+   "target_book": "tirumanthiram",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "In the girl's account to her mother, ‘உள்நின் றுருக்கி’ and ‘கண்ணீர் தருவர்’ give the inwardly present lord the agency even in her tears. Tirumanthiram's ‘புளிக்கண்ட வர்க்குப் புனலூறு மாபோல்’ makes the tears of ‘திருக்கூத்துக் கண்டவர்க்கு எல்லாம்’ as immediate a response to seeing as the flow of saliva. The same bodily sign registers an inward action in one case and a sight in the other.",
+    "‘உள்நின் றுருக்கி’ and ‘கண்ணீர் தருவர்’ give the inward lord agency even over the tears the girl describes to her mother. Tirumanthiram likens the dance witnesses' ‘அருட் கண்ணீர்’ to the flow elicited by ‘புளிக்கண்ட’ alone. The tears register an unbidden response in both, with a visible occasion in the dance poem."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:340",
+   "b": "kural:1128",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "In the reported address to ‘அன்னே’, the repetition of ‘சித்தத் திருப்பவர்’ makes the inwardly present bridegroom the very person she identifies as ‘பெரும்துறை அத்தர்’. The Kural takes ‘நெஞ்சத்தார்’ bodily enough for the lover to fear burning him when she eats, ‘வெய்துண்டல் அஞ்சுதும்’. No particular listener is needed for that fear to make sense.",
+   "text_issue": null,
+   "chapter": 30,
+   "book": "tiruvasagam",
+   "target_book": "kural",
+   "group_a": "thirumurai",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "In the reported address to ‘அன்னே’, the repetition of ‘சித்தத் திருப்பவர்’ makes the inwardly present bridegroom the very person she identifies as ‘பெரும்துறை அத்தர்’. The Kural takes ‘நெஞ்சத்தார்’ bodily enough for the lover to fear burning him when she eats, ‘வெய்துண்டல் அஞ்சுதும்’. No particular listener is needed for that fear to make sense.",
+    "In the reported address to the mother, ‘சித்தத் திருப்பவர்’ picks up the bridegroom's inward dwelling and identifies him as ‘பெரும்துறை அத்தர்’. The Kural's speaker reasons from ‘நெஞ்சத்தார்’ to ‘வெய்துண்டல் அஞ்சுதும்’, giving the inward beloved a bodily vulnerability that governs her eating."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:341",
+   "b": "ainkurunuru:217",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The daughter's ‘கண்டுகண் டென்னுள்ளம் வாடும்’ locates the withering in her own heart during repeated looking, and ‘இதுவென்ன அன்னே’ asks her listener to account for it. ‘நாடன் வரவுமிவண் மேனி பசப்பது எவன்கொல் அன்னாய்’ similarly makes access to the beloved coincide with a symptom of distress, while leaving the owner of the paling body unnamed.",
+   "text_issue": null,
+   "chapter": 30,
+   "book": "tiruvasagam",
+   "target_book": "ainkurunuru",
+   "group_a": "thirumurai",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The daughter's ‘கண்டுகண் டென்னுள்ளம் வாடும்’ locates the withering in her own heart during repeated looking, and ‘இதுவென்ன அன்னே’ asks her listener to account for it. ‘நாடன் வரவுமிவண் மேனி பசப்பது எவன்கொல் அன்னாய்’ similarly makes access to the beloved coincide with a symptom of distress, while leaving the owner of the paling body unnamed.",
+    "‘நாடன் வரவுமிவண் / மேனி பசப்பது எவன்கொல்’ asks an intimate listener to account for pallor even as the hill man comes. The hymn's quoted speaker makes the puzzle her own in ‘கண்டுகண் டென்னுள்ளம் / வாடும்’, locating the distress in her repeated sight of his guise."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:346",
+   "b": "siddhar:822",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The girl's words to her mother turn on ‘ஐயம் புகுந்தவர் போதலும்’, the instant the alms-seeker leaves and her heart begins to fail. The Marudur speaker points out the begging round with ‘காண்’ and assigns it a purpose in ‘அணியிழையார்மேல் அனங்கன் கையம்புக வேண்டி’. The spectator thus offers an erotic explanation for the kind of visit whose effect the girl can only question.",
+   "text_issue": "Siddhar 822 leaves the recipient of ‘காண்’ unnamed. Its invitation to look and the stated purpose of the begging remain clear.",
+   "chapter": 30,
+   "book": "tiruvasagam",
+   "target_book": "siddhar",
+   "group_a": "thirumurai",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The girl's words to her mother turn on ‘ஐயம் புகுந்தவர் போதலும்’, the instant the alms-seeker leaves and her heart begins to fail. The Marudur speaker points out the begging round with ‘காண்’ and assigns it a purpose in ‘அணியிழையார்மேல் அனங்கன் கையம்புக வேண்டி’. The spectator thus offers an erotic explanation for the kind of visit whose effect the girl can only question.",
+    "The girl fixes the onset of her distress at ‘ஐயம் புகுந்தவர் போதலும்’ and asks her mother about her failing heart. The Marudur speaker points out the begging round with ‘காண்’ and supplies an erotic purpose in ‘அனங்கன் / கையம்புக வேண்டி’. The same visit can thus be described from its effect on a woman or from a spectator's account of its purpose."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "tiruvasagam:347",
+   "b": "ainkurunuru:201",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The words addressed to ‘அன்னே’ follow the flower from ‘சென்னியின் மத்தம்’ into the speaker's condition ‘இன்றெனக்’, through the sound of உன்மத்தம். In the hill poem ‘தானும் மலைந்தான் எமக்கும் தழையாயின’ connects what he wore to what became leaf clothing for the speaker's party. The question about the tree on ‘அவர் சாரல்’ lets the listener infer contact without an account of the meeting.",
+   "text_issue": "Tiruvasagam 347.3 prints உன் மத்தமே across a space, and the wordplay depends on hearing உன்மத்தம். Ainkurunuru 201.1 does not settle the relationship of the speaker to அன்னாய் or the precise referent of என்னை. | Tiruvasagam 347.3 prints ‘உன் மத்தமே’ across the proposed ‘உன்மத்தம்’ pun. In Ainkurunuru 201.1–4 the identification of ‘என்னை’ and the relationship to ‘அன்னாய்’ affect the courtship inference, though the two uses of the plant are explicit.",
+   "chapter": 30,
+   "book": "tiruvasagam",
+   "target_book": "ainkurunuru",
+   "group_a": "thirumurai",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave8-pilot-retry",
+   "grades": [
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The words addressed to ‘அன்னே’ follow the flower from ‘சென்னியின் மத்தம்’ into the speaker's condition ‘இன்றெனக்’, through the sound of உன்மத்தம். In the hill poem ‘தானும் மலைந்தான் எமக்கும் தழையாயின’ connects what he wore to what became leaf clothing for the speaker's party. The question about the tree on ‘அவர் சாரல்’ lets the listener infer contact without an account of the meeting.",
+    "The reported speaker follows ‘சென்னியின் மத்தம்’ into what has happened ‘இன்றெனக்’, using the flower's name to tell her mother of her madness. The hill speaker's question links ‘தானும் மலைந்தான்’ with ‘எமக்கும் தழையாயின’. The shared adornment gives the listener a clue to an encounter, while the hymn makes the connection audible in the woman's description of herself."
    ],
    "within_group": false
   }
@@ -361889,6 +363169,286 @@
    "run": "wave3/ethics",
    "graders": 1,
    "agree": 1
+  },
+  {
+   "id": "tiruvasagam:10",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:11",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:12",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:13",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:14",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:255",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:256",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:257",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:258",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:259",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:260",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:261",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:262",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:263",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:264",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:265",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:266",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:267",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:268",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:269",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:270",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:271",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:272",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "tiruvasagam:273",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:274",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:338",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:339",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "tiruvasagam:340",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "tiruvasagam:341",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:342",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:343",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:344",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:345",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:346",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:347",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:5",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:6",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "tiruvasagam:7",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:8",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "tiruvasagam:9",
+   "fieldset": "song",
+   "run": "wave8-pilot-retry",
+   "graders": 2,
+   "agree": 2
   },
   {
    "id": "udayana_kumara_kaviyam:10",

@@ -17,10 +17,10 @@
   "teaches_failed": 295,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1177,
-   "exact": 909,
-   "exact_pct": 77.2,
-   "kappa_sound": 0.697,
+   "grade_pairs": 1197,
+   "exact": 925,
+   "exact_pct": 77.3,
+   "kappa_sound": 0.702,
    "disagreements": 94
   },
   "calibration": {
@@ -9782,7 +9782,7 @@
    "b": "akananuru:258",
    "type": "same_image",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -9822,12 +9822,32 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Both are Paranar's under the thurai அல்ல குறி. Both measure the girl by the Velir treasure at Pazhi (372 அருங்கல வெறுக்கையின் அரியோள், 258 பொன்னினும் அருமை) and both turn on எனினும் அஃது ஒல்லாய். The endings differ as the teaches says: 258 மாய்கதில், 372 the swing, drum-strap and snake similes.",
     "A fixed formula under one thurai by one poet: 372 has பாழி ... வேண்முது மாக்கள் ... கரந்த அருங்கல வெறுக்கையின் அரியோள் ... எனினும் அஃது ஒல்லாய், and 258 has பாழித் தொன்முதிர் வேளிர் ஓம்பினர் வைத்த பொன்னினும் அருமை ... எனினும் அஃது ஒல்லாய். The endings differ as the teaches says: 258 மாய்கதில் நெஞ்சே, and 372 the swing, drum-strap and snake similes.",
-    "Both are Paranar poems with the same thurai, and both measure the girl by the Velir treasure at Pazhi: வேண்முது மாக்கள் ... கரந்த அருங்கல வெறுக்கை (372.4-5) and தொன்முதிர் வேளிர் ஓம்பினர் வைத்த பொன் (258.2-3). Both turn on மாதோ எனினும் அஃது ஒல்லாய். The teaches is accurate about how each goes on: மாய்கதில் (258.8) against the swing, drum-strap and snake similes of 372."
+    "Both are Paranar poems with the same thurai, and both measure the girl by the Velir treasure at Pazhi: வேண்முது மாக்கள் ... கரந்த அருங்கல வெறுக்கை (372.4-5) and தொன்முதிர் வேளிர் ஓம்பினர் வைத்த பொன் (258.2-3). Both turn on மாதோ எனினும் அஃது ஒல்லாய். The teaches is accurate about how each goes on: மாய்கதில் (258.8) against the swing, drum-strap and snake similes of 372.",
+    "‘வியனகர்க் கரந்த அருங்கல வெறுக்கை’ in 372 and ‘வேளிர் ஓம்பினர் வைத்த பொன்னினும் அருமை’ in 258 both measure the woman's inaccessibility by the treasure at Pazhi, and both men turn on their hearts with ‘எனினும் அஃது ஒல்லாய்’. The repeated formula leads in 372 to the swing-rope, drum strap and pining snake, and in 258 to the wish ‘மாய்கதில்’ and the reproach for going by night in vain. The recurrence is demonstrable for these two instances of the occasion.",
+    "Both men tell their own hearts ‘எனினும் அஃது ஒல்லாய்’ after measuring the woman's inaccessibility against Pazhi's treasure, ‘அருங்கல வெறுக்கை’ in 372 and specifically ‘பொன்’ in 258. The shared turn leads to the swing-rope and tightening drum strap in 372, while ‘மாய்கதில்’ in 258 turns the failed approach into a curse upon the heart."
    ],
    "within_group": true
   },
@@ -25570,7 +25590,7 @@
    "b": "kural:221",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -25637,6 +25657,24 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -25645,7 +25683,9 @@
     "The bard in 394 is himself in want (இரும்பேர் ஒக்கல் பெரும்புலம்பு உறினும்), so Kuttuvan's elephants go to a வறியார். The poem is praise by mock complaint, not a gift Kural 221 would exclude from ஈகை, and 'useless to a hungry bard' is not stated. The qualification depends on stretching the poem.",
     "Kural 221 defines giving by the receiver's want (வறியார்க்கு), and the bard of 394 is needy (இரும்பேர் ஒக்கல் பெரும்புலம்பு), so the Kural would count the gift. Reading the elephant as useless to him takes the poem's mock complaint literally; the link is the giving topic with a contrary spin.",
     "Puram 394's bard is needy (இரும்பேர் ஒக்கல் பெரும்புலம்பு), so Kural 221's வறியார்க்கு ஈவது covers the gift; teaches' claim that the Kural would hardly count it as ஈகை is contradicted. It also takes the poem's mock complaint (உள்ளல் ஓம்புமின்) literally as a useless gift, though the poem praises the king.",
-    "Kural 221 defines giving by the need of the receiver; the poet is a poor bard (இரும்பேர் ஒக்கல் பெரும்புலம்பு) and the gift is a killer elephant he cannot use. The poem is a praise by complaint; it does not say it is not ஈகை, so 'would hardly count' is the note's overreach."
+    "Kural 221 defines giving by the need of the receiver; the poet is a poor bard (இரும்பேர் ஒக்கல் பெரும்புலம்பு) and the gift is a killer elephant he cannot use. The poem is a praise by complaint; it does not say it is not ஈகை, so 'would hardly count' is the note's overreach.",
+    "The bard tells fellow poets that he sent the elephant back ‘அஞ்சி’, whereas the king felt shame at its supposed smallness, ‘சிறிதென உணர்ந்தமை நாணி’. The Kural's test is ‘வறியார்க்கொன்று ஈவதே’, giving something to the poor, with ‘குறியெதிர்ப்பை’ characterizing the alternative. Fear of a gift and the giver's mistake about its size establish neither the recipient's ineligibility nor an expectation of measured return.",
+    "The bard says he returned the elephant ‘அஞ்சி’, and ‘சிறிதென உணர்ந்தமை நாணி’ explains why the giver increased its size. The Kural's ‘வறியார்க்கொன்று ஈவதே’ specifies who receives, and ‘குறியெதிர்ப்பை’ raises the question of return. Neither gives a test of practical usefulness by which an alarming gift to a poor recipient ceases to count as ஈகை."
    ],
    "within_group": false
   },

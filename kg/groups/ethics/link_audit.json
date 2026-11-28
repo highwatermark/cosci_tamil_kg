@@ -24,10 +24,10 @@
   "teaches_failed": 305,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 574,
-   "exact": 376,
-   "exact_pct": 65.5,
-   "kappa_sound": 0.396,
+   "grade_pairs": 579,
+   "exact": 381,
+   "exact_pct": 65.8,
+   "kappa_sound": 0.401,
    "disagreements": 105
   },
   "calibration": {
@@ -186,10 +186,10 @@
     "teaches_failed": 46,
     "agreement": {
      "links_graded_more_than_once": 24,
-     "grade_pairs": 65,
-     "exact": 41,
-     "exact_pct": 63.1,
-     "kappa_sound": 0.384,
+     "grade_pairs": 70,
+     "exact": 46,
+     "exact_pct": 65.7,
+     "kappa_sound": 0.398,
      "disagreements": 11
     },
     "calibration": {
@@ -205,7 +205,8 @@
     },
     "grader_models": {
      "opus": 165,
-     "sonnet": 2
+     "sonnet": 2,
+     "gpt-6.2-astra": 2
     }
    },
    "nanmanikkadigai": {
@@ -410,10 +411,10 @@
     "teaches_failed": 291,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 554,
-     "exact": 365,
-     "exact_pct": 65.9,
-     "kappa_sound": 0.406,
+     "grade_pairs": 559,
+     "exact": 370,
+     "exact_pct": 66.2,
+     "kappa_sound": 0.41,
      "disagreements": 99
     },
     "calibration": {
@@ -12533,12 +12534,12 @@
    "b": "muthumozhikkanchi:48",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "parallel_domain",
    "teaches_holds": true,
    "reason": "The twin form is real (அறத்தாற்றின் ஈயாத(து) ஈனை யன்று / திறத்தாற்றின் நேர்லா ததுநோன் பன்று), and teaches truly says the same rule is applied to giving and to the vow. But that is one logic in two domains, not one line extending the other, so the type is wrong.",
-   "text_issue": "நேர்லா (49) is read as a form of நேர்தல்; the sense is not certain.",
+   "text_issue": "நேர்லா (49) is read as a form of நேர்தல்; the sense is not certain. | In 49.1 the reading of நேர்லா as failing to undertake bears on the exact test. The supplied (து) in 48.1 does not alter the parallel negative construction. | Muthumozhikkanchi 48 supplies ‘(து)’ editorially. The parallel construction survives that uncertainty.",
    "chapter": 5,
    "book": "muthumozhikkanchi",
    "target_book": "muthumozhikkanchi",
@@ -12564,11 +12565,31 @@
      "grade": "weak",
      "better_type": "parallel_domain",
      "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "parallel_domain",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "parallel_domain",
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The twin form is real (அறத்தாற்றின் ஈயாத(து) ஈனை யன்று / திறத்தாற்றின் நேர்லா ததுநோன் பன்று), and teaches truly says the same rule is applied to giving and to the vow. But that is one logic in two domains, not one line extending the other, so the type is wrong.",
-    "The twin form is plain: அறத்தாற்றின் ஈயாதது ஈனை அன்று and திறத்தாற்றின் நேர்லாதது நோன்பு அன்று. Teaches is right that the same rule tests the giver and the one under a vow. But that is the same logic in another domain, not an extension of 48, so parallel_domain fits and develops does not."
+    "The twin form is plain: அறத்தாற்றின் ஈயாதது ஈனை அன்று and திறத்தாற்றின் நேர்லாதது நோன்பு அன்று. Teaches is right that the same rule tests the giver and the one under a vow. But that is the same logic in another domain, not an extension of 48, so parallel_domain fits and develops does not.",
+    "‘திறத்தாற்றின் நேர்லா ததுநோன் பன்று’ makes proper undertaking a test for a vow, just as ‘அறத்தாற்றின் ஈயாத(து) ஈனை யன்று’ makes giving in the way of aram a test for a gift. The matching negatives establish the same test across two practices, with no direction of development or requirement that the practitioners belong to distinct estates.",
+    "‘திறத்தாற்றின்’ governs what counts as a vow, just as ‘அறத்தாற்றின்’ governs what counts as giving. The matched negatives apply a test of proper performance in two domains without either maxim taking the other's reasoning a step further. The acts are explicit, while the social identities of their performers are inferred."
    ],
    "within_group": true
   },

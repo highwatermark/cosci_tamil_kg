@@ -414,6 +414,44 @@
   },
   "field_sets": []
  },
+ "thirumurai": {
+  "name": "Thirumurai, the Nayanmars",
+  "books": [
+   "tiruvasagam"
+  ],
+  "built_here": [
+   "tiruvasagam"
+  ],
+  "kept_graphs": {},
+  "field_sets": [
+   "song"
+  ],
+  "nodes": "kg/groups/thirumurai/nodes.jsonl",
+  "edges": "kg/groups/thirumurai/edges.jsonl",
+  "audit": "kg/groups/thirumurai/link_audit.json",
+  "node_counts": {
+   "Chapter": 3,
+   "Verse": 40,
+   "Entity": 28,
+   "School": 2
+  },
+  "edge_counts": {
+   "IN_CHAPTER": 40,
+   "EXPRESSES": 130,
+   "NAMES": 30,
+   "POLEMIC": 1,
+   "CLAIMS": 30,
+   "LINK": 22
+  },
+  "verses_by_book": {
+   "tiruvasagam": 40
+  },
+  "links": 22,
+  "links_by_grade": {
+   "sound": 20,
+   "weak": 2
+  }
+ },
  "grammar": {
   "name": "Grammar",
   "books": [

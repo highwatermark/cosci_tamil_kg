@@ -20,10 +20,10 @@
   "teaches_failed": 422,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 790,
-   "exact": 584,
-   "exact_pct": 73.9,
-   "kappa_sound": 0.576,
+   "grade_pairs": 797,
+   "exact": 591,
+   "exact_pct": 74.2,
+   "kappa_sound": 0.58,
    "disagreements": 100
   },
   "calibration": {
@@ -82,10 +82,10 @@
     "teaches_failed": 111,
     "agreement": {
      "links_graded_more_than_once": 92,
-     "grade_pairs": 467,
-     "exact": 364,
-     "exact_pct": 77.9,
-     "kappa_sound": 0.696,
+     "grade_pairs": 474,
+     "exact": 371,
+     "exact_pct": 78.3,
+     "kappa_sound": 0.7,
      "disagreements": 36
     },
     "calibration": {
@@ -101,7 +101,8 @@
     },
     "grader_models": {
      "opus": 443,
-     "sonnet": 19
+     "sonnet": 19,
+     "gpt-6.2-astra": 2
     }
    },
    "kalittokai": {
@@ -275,10 +276,10 @@
     "teaches_failed": 205,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 322,
-     "exact": 233,
-     "exact_pct": 72.4,
-     "kappa_sound": 0.499,
+     "grade_pairs": 329,
+     "exact": 240,
+     "exact_pct": 72.9,
+     "kappa_sound": 0.507,
      "disagreements": 50
     },
     "calibration": {
@@ -23020,7 +23021,7 @@
    "b": "akananuru:258",
    "type": "same_image",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -23060,12 +23061,32 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Both are Paranar's under the thurai அல்ல குறி. Both measure the girl by the Velir treasure at Pazhi (372 அருங்கல வெறுக்கையின் அரியோள், 258 பொன்னினும் அருமை) and both turn on எனினும் அஃது ஒல்லாய். The endings differ as the teaches says: 258 மாய்கதில், 372 the swing, drum-strap and snake similes.",
     "A fixed formula under one thurai by one poet: 372 has பாழி ... வேண்முது மாக்கள் ... கரந்த அருங்கல வெறுக்கையின் அரியோள் ... எனினும் அஃது ஒல்லாய், and 258 has பாழித் தொன்முதிர் வேளிர் ஓம்பினர் வைத்த பொன்னினும் அருமை ... எனினும் அஃது ஒல்லாய். The endings differ as the teaches says: 258 மாய்கதில் நெஞ்சே, and 372 the swing, drum-strap and snake similes.",
-    "Both are Paranar poems with the same thurai, and both measure the girl by the Velir treasure at Pazhi: வேண்முது மாக்கள் ... கரந்த அருங்கல வெறுக்கை (372.4-5) and தொன்முதிர் வேளிர் ஓம்பினர் வைத்த பொன் (258.2-3). Both turn on மாதோ எனினும் அஃது ஒல்லாய். The teaches is accurate about how each goes on: மாய்கதில் (258.8) against the swing, drum-strap and snake similes of 372."
+    "Both are Paranar poems with the same thurai, and both measure the girl by the Velir treasure at Pazhi: வேண்முது மாக்கள் ... கரந்த அருங்கல வெறுக்கை (372.4-5) and தொன்முதிர் வேளிர் ஓம்பினர் வைத்த பொன் (258.2-3). Both turn on மாதோ எனினும் அஃது ஒல்லாய். The teaches is accurate about how each goes on: மாய்கதில் (258.8) against the swing, drum-strap and snake similes of 372.",
+    "‘வியனகர்க் கரந்த அருங்கல வெறுக்கை’ in 372 and ‘வேளிர் ஓம்பினர் வைத்த பொன்னினும் அருமை’ in 258 both measure the woman's inaccessibility by the treasure at Pazhi, and both men turn on their hearts with ‘எனினும் அஃது ஒல்லாய்’. The repeated formula leads in 372 to the swing-rope, drum strap and pining snake, and in 258 to the wish ‘மாய்கதில்’ and the reproach for going by night in vain. The recurrence is demonstrable for these two instances of the occasion.",
+    "Both men tell their own hearts ‘எனினும் அஃது ஒல்லாய்’ after measuring the woman's inaccessibility against Pazhi's treasure, ‘அருங்கல வெறுக்கை’ in 372 and specifically ‘பொன்’ in 258. The shared turn leads to the swing-rope and tightening drum strap in 372, while ‘மாய்கதில்’ in 258 turns the failed approach into a curse upon the heart."
    ],
    "within_group": true
   },

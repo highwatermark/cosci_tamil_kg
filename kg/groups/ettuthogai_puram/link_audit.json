@@ -17,10 +17,10 @@
   "teaches_failed": 168,
   "agreement": {
    "links_graded_more_than_once": 148,
-   "grade_pairs": 735,
-   "exact": 563,
-   "exact_pct": 76.6,
-   "kappa_sound": 0.692,
+   "grade_pairs": 748,
+   "exact": 572,
+   "exact_pct": 76.5,
+   "kappa_sound": 0.698,
    "disagreements": 60
   },
   "calibration": {
@@ -78,10 +78,10 @@
     "teaches_failed": 142,
     "agreement": {
      "links_graded_more_than_once": 122,
-     "grade_pairs": 667,
-     "exact": 515,
-     "exact_pct": 77.2,
-     "kappa_sound": 0.706,
+     "grade_pairs": 680,
+     "exact": 524,
+     "exact_pct": 77.1,
+     "kappa_sound": 0.712,
      "disagreements": 50
     },
     "calibration": {
@@ -97,7 +97,8 @@
     },
     "grader_models": {
      "opus": 639,
-     "sonnet": 25
+     "sonnet": 25,
+     "gpt-6.2-astra": 2
     }
    }
   },
@@ -138,10 +139,10 @@
     "teaches_failed": 68,
     "agreement": {
      "links_graded_more_than_once": 68,
-     "grade_pairs": 391,
-     "exact": 298,
-     "exact_pct": 76.2,
-     "kappa_sound": 0.721,
+     "grade_pairs": 404,
+     "exact": 307,
+     "exact_pct": 76.0,
+     "kappa_sound": 0.732,
      "disagreements": 28
     },
     "calibration": {
@@ -18657,7 +18658,7 @@
    "b": "kural:221",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -18724,6 +18725,24 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave8-pilot-retry",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
@@ -18732,7 +18751,9 @@
     "The bard in 394 is himself in want (இரும்பேர் ஒக்கல் பெரும்புலம்பு உறினும்), so Kuttuvan's elephants go to a வறியார். The poem is praise by mock complaint, not a gift Kural 221 would exclude from ஈகை, and 'useless to a hungry bard' is not stated. The qualification depends on stretching the poem.",
     "Kural 221 defines giving by the receiver's want (வறியார்க்கு), and the bard of 394 is needy (இரும்பேர் ஒக்கல் பெரும்புலம்பு), so the Kural would count the gift. Reading the elephant as useless to him takes the poem's mock complaint literally; the link is the giving topic with a contrary spin.",
     "Puram 394's bard is needy (இரும்பேர் ஒக்கல் பெரும்புலம்பு), so Kural 221's வறியார்க்கு ஈவது covers the gift; teaches' claim that the Kural would hardly count it as ஈகை is contradicted. It also takes the poem's mock complaint (உள்ளல் ஓம்புமின்) literally as a useless gift, though the poem praises the king.",
-    "Kural 221 defines giving by the need of the receiver; the poet is a poor bard (இரும்பேர் ஒக்கல் பெரும்புலம்பு) and the gift is a killer elephant he cannot use. The poem is a praise by complaint; it does not say it is not ஈகை, so 'would hardly count' is the note's overreach."
+    "Kural 221 defines giving by the need of the receiver; the poet is a poor bard (இரும்பேர் ஒக்கல் பெரும்புலம்பு) and the gift is a killer elephant he cannot use. The poem is a praise by complaint; it does not say it is not ஈகை, so 'would hardly count' is the note's overreach.",
+    "The bard tells fellow poets that he sent the elephant back ‘அஞ்சி’, whereas the king felt shame at its supposed smallness, ‘சிறிதென உணர்ந்தமை நாணி’. The Kural's test is ‘வறியார்க்கொன்று ஈவதே’, giving something to the poor, with ‘குறியெதிர்ப்பை’ characterizing the alternative. Fear of a gift and the giver's mistake about its size establish neither the recipient's ineligibility nor an expectation of measured return.",
+    "The bard says he returned the elephant ‘அஞ்சி’, and ‘சிறிதென உணர்ந்தமை நாணி’ explains why the giver increased its size. The Kural's ‘வறியார்க்கொன்று ஈவதே’ specifies who receives, and ‘குறியெதிர்ப்பை’ raises the question of return. Neither gives a test of practical usefulness by which an alarming gift to a poor recipient ceases to count as ஈகை."
    ],
    "within_group": false
   },
