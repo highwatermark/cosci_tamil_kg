@@ -19,6 +19,7 @@ Part B, per field set, between the proposer and each grader and between graders:
              item sets, the norm kinds and the proverb lines; item counts against the expected ones
   narrative  kappa on "states a claim"; Jaccard on the claim sets (matched by line, within CLAIM_SLACK
              lines) and the echo sets (by couplet); kappa on school and stance of the matched claims
+  song       kappa on voice, akam thinai and presence of a claim; Jaccard on schools
 --json FILE also writes the numbers as JSON.
 """
 import json
@@ -56,6 +57,11 @@ def kappa(xs, ys):
 
 def fmt_k(k):
     return "n/a" if k is None else f"{k:.2f}"
+
+
+def identifiable_kappa(xs, ys):
+    """A constant category shared by both raters has no chance-corrected estimate."""
+    return kappa(xs, ys) if len(set(xs) | set(ys)) > 1 else None
 
 
 def items_of(data):
@@ -200,6 +206,12 @@ def part_a(key, matched, report, out):
         for dim in ("by book", "by target book", "within/cross group", "within vs cross (all)", "by type"):
             table(dim, dims[dim], report)
         out.setdefault("part_a", {})[who] = {"total": dict(total), **{d: {l: dict(c) for l, c in v.items()} for d, v in dims.items()}}
+    # The pilot's denominator is proposed links graded by both independent readers.
+    paired = [i for i in props if all(i in matched.get(g, {}) for g in ("g1", "g2"))]
+    grades = [max((grade_of(matched[g][i]) for g in ("g1", "g2")),
+                  key=lambda grade: GRADES.index(grade) if grade in GRADES else len(GRADES)) for i in paired]
+    out["strictest"] = {"proposed": len(props), "paired": len(paired), "by_grade": dict(Counter(grades)),
+                        "sound_pct": 100 * grades.count("sound") / len(grades) if grades else None}
     # calibration
     report.append("\nCALIBRATION (known grade vs grader)")
     for who in graders:
@@ -226,7 +238,7 @@ def part_a(key, matched, report, out):
                 sa, sb = [g == "sound" for g in ga], [g == "sound" for g in gb]
                 ta = [matched[a][i].get("teaches_holds") is not False for i in both]
                 tb = [matched[b][i].get("teaches_holds") is not False for i in both]
-                k4, k2, kt = kappa(ga, gb), kappa(sa, sb), kappa(ta, tb)
+                k4, k2, kt = identifiable_kappa(ga, gb), identifiable_kappa(sa, sb), kappa(ta, tb)
                 report.append(f"  {a} vs {b}: {len(both)} links, exact {exact}/{len(both)}, "
                               f"kappa grade {fmt_k(k4)}, sound/not {fmt_k(k2)}, teaches_holds {fmt_k(kt)}")
                 conf = Counter(zip(ga, gb))
@@ -256,7 +268,8 @@ def part_b(key, matched, report, out):
         if k["part"] == "B":
             kinds[k.get("fieldset", "akam")].append(i)
     for kind, items in kinds.items():
-        {"akam": part_b_akam, "ethics": part_b_ethics, "narrative": part_b_narrative}[kind](key, items, matched, report, out)
+        {"akam": part_b_akam, "ethics": part_b_ethics, "narrative": part_b_narrative,
+         "song": part_b_song}[kind](key, items, matched, report, out)
 
 
 def part_b_akam(key, poems, matched, report, out):
@@ -350,6 +363,32 @@ def pairs_of(names):
     out = [("proposer", g) for g in graders]
     out += [(graders[x], graders[y]) for x in range(len(graders)) for y in range(x + 1, len(graders))]
     return out
+
+
+def part_b_song(key, items, matched, report, out):
+    src = sources(key, items, matched)
+    report.append(f"\nPART B (song): {len(items)} units")
+    result = {}
+    for x, y in pairs_of(src):
+        both = sorted(src[x].keys() & src[y].keys())
+        row = {"n": len(both)}
+        for field in ("voice", "thinai", "claims"):
+            left = [src[x][i].get(field) for i in both]
+            right = [src[y][i].get(field) for i in both]
+            row["kappa_" + field] = identifiable_kappa(left, right)
+        # Micro-average over unit/school pairs. Two empty sets add no observations.
+        overlap = union = 0
+        for i in both:
+            a, b = set(src[x][i]["schools"]), set(src[y][i]["schools"])
+            overlap += len(a & b)
+            union += len(a | b)
+        row["schools_intersection"], row["schools_union"] = overlap, union
+        row["jaccard_schools"] = overlap / union if union else None
+        result[f"{x}|{y}"] = row
+        report.append(f"  {x} vs {y}: {len(both)} units, kappa voice {fmt_k(row['kappa_voice'])}, "
+                      f"thinai {fmt_k(row['kappa_thinai'])}, claims {fmt_k(row['kappa_claims'])}, "
+                      f"school Jaccard {fmt_j(row['jaccard_schools'])}")
+    out["part_b_song"] = result
 
 
 def item_list(t):

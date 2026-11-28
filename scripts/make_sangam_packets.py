@@ -1,7 +1,7 @@
 """Blind grading packets for marked chapters of any registered book.
 
 Usage (from the repository root):
-  python3 -I scripts/make_sangam_packets.py OUTDIR BOOK:CH [BOOK:CH ...] [--seed N]
+  python3 -I scripts/make_sangam_packets.py OUTDIR BOOK:CH [BOOK:CH ...] [--seed N] [--pilot]
   e.g. python3 -I scripts/make_sangam_packets.py /tmp/out akananuru:3 thirikadugam:1 silappathikaram:26
 
 BOOK is one of the Sangam books (akananuru, purananuru, pattupattu) or a book registered in NEW of
@@ -11,6 +11,7 @@ Each book has a field set (book_marks.py), and the field set picks the grader br
   akam, puram, devotional (and the three Sangam books)  docs/sangam-grader-brief.md   (group "sangam")
   ethics                                                docs/ethics-grader-brief.md   (group "ethics")
   narrative                                             docs/epic-grader-brief.md     (group "epic")
+  song                                                  docs/song-grader-brief.md
 Packets are built per brief: when the chapters span more than one brief, each brief gets its own
 subdirectory OUTDIR/<group>/ with its own packets and key.json; with one brief, OUTDIR itself.
 A packet never mixes briefs, so its Part B is always of one field set.
@@ -32,6 +33,8 @@ Part B, by field set (the marker's tags are never printed; they go to key.json):
   narrative  every marked unit or verse, numbered Tamil, book and section, and the line on either
              side: blind re-tag of claims (school, stance) and echoes
   puram and devotional books have no Part B.
+  song       voice, akam thinai, whether the unit asserts a claim and the schools it names.
+--pilot distributes exactly three hidden controls across the link packets for each brief.
 Part B items go to a packet whose Part A does not print them. For ethics and narrative, whose Part A
 prints the very tags Part B re-tags, an item that every link packet prints goes to a Part-B-only
 packet instead (at most PER_PACKET_B items); an akam poem goes to the least-loaded packet, as before,
@@ -60,7 +63,7 @@ MARKED_BOOKS = SANGAM + tuple(NEW)
 NODE_BOOKS = ("kural", "naladiyar", "tirumanthiram", "thiruppugazh", "siddhar")
 ALL_BOOKS = set(MARKED_BOOKS) | set(NODE_BOOKS)
 PER_PACKET = 40
-PER_PACKET_B = {"akam": 40, "ethics": 30, "narrative": 20}
+PER_PACKET_B = {"akam": 40, "ethics": 30, "narrative": 20, "song": 20}
 CAL_PER_40 = 4
 CAL_MIX = ["sound", "sound", "weak", "forced"]
 PATTU_ID = re.compile(r"pattupattu:(\d+):(\d+)-(\d+)")
@@ -90,28 +93,30 @@ for _b in NEW:
     BOOK_NAME.setdefault(_b, _b.replace("_", " ").title())
 
 BRIEF = {"sangam": "docs/sangam-grader-brief.md", "ethics": "docs/ethics-grader-brief.md",
-         "epic": "docs/epic-grader-brief.md"}
-PART_B_HEAD = {"akam": "POEM", "ethics": "VERSE", "narrative": "UNIT"}
-PART_B_KEY = {"akam": "poems", "ethics": "verses", "narrative": "units"}
+         "epic": "docs/epic-grader-brief.md", "song": "docs/song-grader-brief.md"}
+PART_B_HEAD = {"akam": "POEM", "ethics": "VERSE", "narrative": "UNIT", "song": "SONG"}
+PART_B_KEY = {"akam": "poems", "ethics": "verses", "narrative": "units", "song": "songs"}
 
 
-def fieldset(book):
+def fieldset(book, chapter=None):
     if book in SANGAM:
         return "sangam"
-    return NEW[book][0]
+    return bm.chapter_fieldset(book, chapter) if chapter is not None else NEW[book][0]
 
 
-def brief_of(book):
-    fs = fieldset(book)
-    return {"ethics": "ethics", "narrative": "epic"}.get(fs, "sangam")
+def brief_of(book, chapter):
+    fs = fieldset(book, chapter)
+    if fs not in ("akam", "puram", "sangam", "devotional", "ethics", "narrative", "song"):
+        usage(f"{book}: use its frame-tagging brief")
+    return {"ethics": "ethics", "narrative": "epic", "song": "song"}.get(fs, "sangam")
 
 
-def part_b_kind(book):
+def part_b_kind(book, chapter):
     """The Part B re-tag a book's verses get, or None."""
-    fs = fieldset(book)
+    fs = fieldset(book, chapter)
     if fs in ("sangam", "akam"):
         return "akam"
-    if fs in ("ethics", "narrative"):
+    if fs in ("ethics", "narrative", "song"):
         return fs
     return None
 
@@ -299,6 +304,8 @@ class Corpus:
     def mark_lines(self, vid, m):
         b = book_of(vid)
         fs = fieldset(b) if b in MARKED_BOOKS else None
+        if b == "bharathi":
+            fs = self.new_resolve(vid)[0]["field_set"]
         out = [f"Marked reading: {m.get('reading')}"]
         if m.get("nuance"):
             out.append(f"Marker's nuance: {m['nuance']}")
@@ -317,6 +324,14 @@ class Corpus:
             pz = m.get("pazhamozhi")
             if isinstance(pz, dict):
                 out.append(f"  proverb (lines {pz.get('lines')}): {pz.get('proverb')}, applied to: {pz.get('applied_to')}")
+        elif fs == "song":
+            out.append(f"Marked voice: {m.get('voice')}")
+            for name in ("voice_note", "akam_frame", "deity", "place"):
+                if m.get(name):
+                    value = m[name]
+                    out.append(f"{name}: {json.dumps(value, ensure_ascii=False) if isinstance(value, dict) else value}")
+            for claim in m.get("claims", []):
+                out.append(f"  claim (line {claim['line']}, {claim['school']}, {claim['stance']}): {claim['claim']}")
         elif fs == "narrative":
             cast = self.casts.get(vid, {})
             name = lambda i: "narrator" if i == "narrator" else (f"{cast[i].get('tamil')} ({i})" if i in cast else str(i))
@@ -495,7 +510,7 @@ def narrative_tags(m):
 
 
 def part_b_items(book, c, d):
-    kind = part_b_kind(book)
+    kind = part_b_kind(book, c)
     out = []
     if kind is None:
         return out
@@ -508,6 +523,10 @@ def part_b_items(book, c, d):
                 out.append(base | {"akam_puram": v.get("akam_puram")} | akam_tags(v))
         elif kind == "ethics":
             out.append(base | ethics_tags(v))
+        elif kind == "song":
+            claims = v.get("claims") or []
+            out.append(base | {"tags": {"voice": v["voice"], "thinai": (v.get("akam_frame") or {}).get("thinai"),
+                                        "claims": bool(claims), "schools": sorted({q["school"] for q in claims})}})
         else:
             out.append(base | narrative_tags(v))
     return out
@@ -519,6 +538,8 @@ def part_b_lines(corpus, q, j):
     lines = [f"## {PART_B_HEAD[kind]} {q['id']} ({title})"]
     if kind == "akam":
         lines.append(colophon_line(col))
+    elif kind == "song":
+        lines.append(f"WORK: {BOOK_NAME[q['book']]}")
     elif kind == "ethics":
         rec = corpus.new_resolve(q["id"])[0]
         lines.append(f"WORK: {BOOK_NAME[q['book']]} ({rec.get('title')})")
@@ -538,7 +559,7 @@ def part_b_lines(corpus, q, j):
     return lines + [""]
 
 
-def build(out, chs, rng, corpus, pool, brief):
+def build(out, chs, rng, corpus, pool, brief, pilot=False):
     props, retags, books = [], [], []
     for book, c in chs:
         p = THEMES / book / f"ch{c:03d}.json"
@@ -556,7 +577,7 @@ def build(out, chs, rng, corpus, pool, brief):
             for f in ("item", "list_adds", "gains"):
                 if f in l:
                     item[f] = l[f]
-            if fieldset(book) == "narrative":
+            if fieldset(book, c) == "narrative":
                 item["bridge"] = book_of(b) not in NEW or NEW[book_of(b)][0] != "narrative"
             props.append(item)
         retags += part_b_items(book, c, d)
@@ -575,11 +596,11 @@ def build(out, chs, rng, corpus, pool, brief):
     b_packets = [[] for _ in range(n)]
     overflow = []
     for q in retags:
-        free = [i for i in range(n) if q["id"] not in shown[i]]
+        free = [i for i in range(n) if q["id"] not in shown[i] and len(b_packets[i]) < PER_PACKET_B[q["fieldset"]]]
         if free:
             i = min(free, key=lambda i: len(b_packets[i]))
             b_packets[i].append(q | {"reading_in_own_packet": False})
-        elif q["fieldset"] == "akam":
+        elif q["fieldset"] == "akam" and any(len(p) < PER_PACKET_B["akam"] for p in b_packets):
             i = min(range(n), key=lambda i: len(b_packets[i]))
             b_packets[i].append(q | {"reading_in_own_packet": True})
         else:
@@ -594,13 +615,25 @@ def build(out, chs, rng, corpus, pool, brief):
     out.mkdir(parents=True, exist_ok=True)
     key, mixi = [], 0
     other_books = sorted({b for b in books if b not in SANGAM})
+    used_pairs = {(l["a"], l["b"]) for l in props}
     summary = []
     for pi, (pk, pp) in enumerate(zip(link_packets, b_packets), 1):
         ncal = math.ceil(CAL_PER_40 * len(pk) / PER_PACKET) if pk else 0
+        if pilot:
+            ncal = (3 // n + (pi <= 3 % n)) if pi <= n else 0
         for _ in range(ncal):
-            g = CAL_MIX[mixi % len(CAL_MIX)]
+            mix = ["sound", "weak", "forced"] if pilot else CAL_MIX
+            g = mix[mixi % len(mix)]
             mixi += 1
-            e = cal[g].pop() if cal[g] else cal["weak"].pop()
+            hidden = {q["id"] for q in pp}
+            candidates = cal[g]
+            pick = next((j for j in reversed(range(len(candidates)))
+                         if (candidates[j]["s"], candidates[j]["o"]) not in used_pairs
+                         and not (hidden & {candidates[j]["s"], candidates[j]["o"]})), None)
+            if pick is None:
+                raise ValueError(f"no unused {g} control that preserves blind re-tagging")
+            e = candidates.pop(pick)
+            used_pairs.add((e["s"], e["o"]))
             ga, gb = GROUP.get(book_of(e["s"])), GROUP.get(book_of(e["o"]))
             pk.append({"a": e["s"], "b": e["o"], "type": e["p"].lower(), "note": e["_note"],
                        "teaches": e["_teaches"], "kind": "calibration", "known": e["audit"], "brief": brief,
@@ -639,7 +672,8 @@ def build(out, chs, rng, corpus, pool, brief):
         if pp:
             head = {"akam": "blind re-tag of ullurai and iraicchi",
                     "ethics": "blind re-tag of domain, items, norm and the Pazhamozhi story",
-                    "narrative": "blind re-tag of claims and echoes"}[kind]
+                    "narrative": "blind re-tag of claims and echoes",
+                    "song": "blind re-tag of voice, akam thinai and claims"}[kind]
             lines += [f"# Part B: {head} ({len(pp)} {bkey})", ""]
             for j, q in enumerate(pp, 1):
                 lines += part_b_lines(corpus, q, j)
@@ -654,7 +688,9 @@ def build(out, chs, rng, corpus, pool, brief):
 
 
 def main():
-    out, chs, seed = parse_args(sys.argv[1:])
+    args = sys.argv[1:]
+    pilot = "--pilot" in args
+    out, chs, seed = parse_args([arg for arg in args if arg != "--pilot"])
     rng = random.Random(seed)
     corpus = Corpus()
     for book, c in chs:
@@ -663,11 +699,11 @@ def main():
             usage(f"{p} does not exist")
     by_brief = {}
     for book, c in chs:
-        by_brief.setdefault(brief_of(book), []).append((book, c))
+        by_brief.setdefault(brief_of(book, c), []).append((book, c))
     pool = {}  # one calibration pool for all briefs, so no calibration link is used twice
-    for brief in ("sangam", "ethics", "epic"):
+    for brief in BRIEF:
         if brief in by_brief:
-            build(out / brief if len(by_brief) > 1 else out, by_brief[brief], rng, corpus, pool, brief)
+            build(out / brief if len(by_brief) > 1 else out, by_brief[brief], rng, corpus, pool, brief, pilot)
 
 
 if __name__ == "__main__":
