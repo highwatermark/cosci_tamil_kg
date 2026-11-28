@@ -2,7 +2,7 @@
 
 ## Resume
 
-Continue with Wave 21, Prabandham chapters 68–90. These 382 marking units finish the remaining Prabandham works. Keep the long madals and the printed numbering corrections intact. Freeze this wave’s newly accepted index before dispatch. Vallalar’s sixth Thirumurai, beginning with the Agaval in Arutpa chapters 1–6, follows Prabandham.
+Begin Wave 22 with Vallalar’s Arutperunjothi Agaval, Arutpa chapters 1–6, covering 67 marked spans and 1,596 printed lines. Freeze the accepted graph for the markers, then complete the sixth Thirumurai before beginning books I–V.
 
 ## Book ledger
 
@@ -13,7 +13,7 @@ Continue with Wave 21, Prabandham chapters 68–90. These 382 marking units fini
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
-| Prabandham | 1,341 | 959 | 67 / 90 | 613 | 94.0% | wave20 |
+| Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
@@ -680,3 +680,62 @@ At the two awakening hymns (921 and Tiruvasagam 368), both graders heard the flo
 Both graders matched 19 of the 20 control decisions on sound versus unsound. Exact four-grade calibration was 17/20 and 16/20. Both changed the historical sound comparison of Kainnilai 51 with Natrinai 167 to weak. They independently graded the weak Yasodhara Kaviyam 196–Kural 259 control wrong. Both graders heard Devaki as the mother and Dasaratha as a speaking father. They divided between mother and poet in the lullaby at 719–729, where Kausalya is named in the third person and the signature credits Kulasekhara with the song. The marking retains its uncertainty.
 
 All 95 Chrome checks passed. The search for 2,035 opened all eight printed lines, including the recovered seventh. Each of the ten newly represented works showed its own Tamil title and correct poet. The four new verbal echoes opened their intended verses. The Atlas contains 23,946 units and 16,429 links, including 2,806 sound cross-group bridges. Its twelve data files occupy 46.73 MB. The check of 1,092 private Prabandham witnesses found zero matching English twelve-word passages in the twelve public shards or 361 archived packets.
+
+### wave21 · prabandham chapters 68–90
+
+382 units marked (133 uncertain), 168 links proposed.
+Grades (strictest): 144 sound, 23 weak, 0 forced, 1 wrong (85.7% sound).
+Calibration: g1 14/20, g2 15/20. Agreement: kappa 0.668 on grade, 0.667 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: kali, kudakkoothu, soodikkoduththal, thuzhaay. Text problems: 80 (see chapter source_issues).
+
+18 markers and 40 independent graders across 20 packets. Elapsed through publication checks 25 min 29 s.
+
+#### Ten readings
+
+- **prabandham:2478** (chapter 68). The servant asks the lord of the immortals to stand and hear a petition. Having named the falsehood in our knowing, our bad conduct and our unclean bodies, the servant appeals to the one who has himself taken birth in every kind of womb to give life.
+- **prabandham:2520** (chapter 70). Red lotuses will serve for his eyes, his hands and even his feet, and a dark mountain comes to mind for his colour. But try thinking past the sky and those who dwell above it, the speaker says, and who anywhere can encompass the beauty of that hue in thought?
+- **prabandham:2563** (chapter 72). The lord once relieved Aran of feeding from the foul vessel made of the lotus-born one's head. He carries discus and conch as weapons, yet over a matter of butter he let a cowherd woman beat him with stout cords. What words can the singer find for a lament about such a master?
+- **prabandham:2605** (chapter 75). To keep the poet from ending in scorching hell over there, the cloud-dark lord's foot allows itself to be squeezed into his heart right here today. It is the foot he once raised until earth and the waters encircling it disappeared from view.
+- **prabandham:2647** (chapter 77). A rain-heavy cloud loses the wind that drove it from behind, moves on and comes to rest among strong waves. The poet sees in that arrival the discus-bearer who once cut off the fierce demon-woman's nose and large ears.
+- **prabandham:2729** (chapter 81). With jewel-bright bees following, the young flower breeze enters and dries the sandal paste on young breasts. Its touch gives way to a hand resting on a lightning-slender waist.
+- **prabandham:2771** (chapter 83). She calls him our great gem at Arangam, Pinnai's bridegroom at Vallavāḻ and the birthless one at Pēr. From his radiance as a gem resting in the ancient sea she comes to Māl in her own mind and names the lord of Iṭaventai.
+- **prabandham:3915** (chapter 86). Good lovers keep Ramanuja in their hearts at all times as a treasure worth laying by. The poet puts him in his own deceitful heart and blesses him three times a day, then wonders what such praise from a man peerless in accumulated wrongdoing can mean for Ramanuja’s great name.
+- **prabandham:3958** (chapter 88). Madhavan gives heaven to people whose understanding has ripened and who pine day after day. Ramanuja, who cut the baseness from this burdened poet’s mind, gives that same place to those who reach him by giving them his own compassion as refuge.
+- **prabandham:4000** (chapter 90). Amudanar calls on his heart to flourish with devotion and join him in praising the lady of the great lotus who abides on the breast of the lord of southern Arangam, where fish leap in the fields. His wish is for the flowers that are Ramanuja's feet to stay upon their heads.
+
+Between the two blind graders, 382 song re-tags gave κ 0.918 for voice, 0.850 for thinai and 0.942 for claim presence. School-tag Jaccard was 0.943.
+
+The rebuilt Atlas contains 44 books and 24,328 marked units. Chrome loaded all 11 group shards in 0.48 s. Nilai’s first graph beat displayed 973 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** The final Prabandham works used the existing song marking and grading briefs.
+
+The final seven works cover 382 source records and 421 traditional numbers. Thiruviruttam has 100 stanzas, Thiruvasiriyam seven, Periya Thiruvandhadi 87, Thiruvezhukutrirukkai one, the smaller madal one, the larger madal 78 and Ramanuja Nootrandadi 108. All 1,747 Tamil verse lines matched the mirrored HTML. The source comparison distinguished commas before stanza numbers in 53 records and a second full stop before the local number in 19.
+
+The smaller madal is a continuous poem of 155 lines under the single printed heading 2712. It has 77 numbered couplets and a closing line. Its local numbers go from 1 through 76, with 44 printed twice. The corpus retains both couplets and opens every traditional number from 2,673 to 2,712 at this poem. The opening labels 2673 and 2674 of the larger madal were already aligned to 2,713 and 2,714. Their closing numbers are 1 and 2. In Thiruviruttam the edition repeats 2576. Local stanzas 98 and 99 distinguish 2,575 and 2,576.
+
+The first twenty stanzas of Ramanuja Nootrandadi come from the complete copy in pmuni0007. Five have external numbers, 2791–2795, and the closing local numbers run from 1 to 20. Stanza 21 continues in pmuni0008_02 at 3,913. The source record preserves which volume supplied each stanza.
+
+Older ingest notes contained excerpts of modern witnesses. In five reports the alignments are now documented with primary Tamil, edition numbers, match scores or earlier public-domain evidence. The 13 ingest reports have zero remaining matches against the restricted-source fingerprint index. The five edited reports were outside the published site.
+
+Across the full corpus the 1,341 marking units comprise 275 decades and 1,066 individual source records. The five works that supply decades account for 43, 14, 10, 108 and 100 respectively in Periyalvar Thirumozhi, Nachiyar Thirumozhi, Perumal Thirumozhi, Periya Thirumozhi and Thiruvaimozhi. The twenty-five printed work headings carry thirteen author attributions. Beside the twelve Alvars, Thiruvarangathu Amudhanar is credited with the Ramanuja Nootrandadi.
+
+At the join between the two Nootrandadi witnesses, stanza 20 ends `மாநிதியே` and stanza 21 opens `நிதியைப் பொழியும் முகில்என்று`. This source note traces the word for treasure across the change of volume. The two consecutive stanzas entered the same wave. At the poem’s outer join the closing `பூமன்னவே` leads back to `பூமன்னுமாது` in the first stanza. Periya Thiruvandhadi closes by urging the heart to try (`முயல்`). The opening addresses the heart already exerting itself (`முயற்றி`).
+
+Three markers independently proposed the same term for the tulasi that Tirumal wears. Their readings at 2,481, 2,497 and 2,504 identify its scent reaching the separated woman, her companion asking the mothers to bring it, and a change in how the north wind feels when she wears it. The registry entry `thuzhaay` covers those uses. In 3,908 Andal’s own act of first wearing the offered garland has its own entry, `soodikkoduththal`.
+
+Nineteen stanzas contain the twenty-three underscores and one Latin f in these works. All nineteen are located in the chapter notes. This wave records attributions to previous singers without inferring a quotation where the words do not recur. A comparison of complete printed lines of at least 26 Tamil characters found no exact occurrence in earlier marked material, with spaces and punctuation ignored.
+
+All three links from the smaller madal were sound for both graders. At Kural 1137 a woman’s restraint in the face of sea-sized love is praised. At the close of the madal the daughter openly resolves to ride despite the townspeople’s scorn. The other two accepted comparisons point to the palmyra horse in Kalittokai 141 and the lover’s public resolve in Thiruvaimozhi 3,255–3,265.
+
+The strictest grade for 2,622 and 862 is wrong. Both graders saw a relation between the heart’s invitation to spend even a moment speaking of the god and the saying about those who revile him. One accepted the development. The other identified a specific error in its note. Stanza 862 reports what people say about revilers also being able to reach the god. The proposed note attributed the admission to the revilers themselves. The proposed wording and both independent judgments remain in the audit.
+
+In this wave 81 of 92 internal Prabandham comparisons were sound (88.0%), as were 63 of 76 across groups (82.9%). Seven of the eight comparisons with the Thirumurai graph group were sound (87.5%), just under this wave’s within-group rate. Eighteen of 21 links to the Eight Anthologies’ akam poems were sound, along with the sole link to the Kilkanakku akam group. The graders agreed on 157 of 168 exact grades. On controls they matched 14/20 and 15/20 historical grades, and 18/20 and 19/20 sound decisions. Four historically forced controls came back weak from the first grader. The second graded three weak and one wrong.
+
+Across all eight Prabandham waves, 720 of the 781 proposals were sound (92.2%). The within-group rate was 303/328 (92.4%), compared with 417/453 across groups (92.1%). Proposals to the Thirumurai books marked so far, including Tirumanthiram as Thirumurai 10, reached 111/118 (94.1%), above the Prabandham baseline. The repository’s Thirumurai graph group alone was 79/85 (92.9%). Extending the comparison to include Thiruppugazh yielded 127/139 (91.4%), below that same baseline. The run archive has the per-target-book counts.
+
+The first browser check opened the correct 155-line madal at the requested deep link. At a 375-pixel viewport its longest unbroken Tamil word made the document 399 pixels wide. Four book-heading counts also extended past the grid’s right edge. The verse panel now wraps a word when necessary, and a heading can put its count on a second line. The first failing check is preserved alongside the final browser results.
+
+After that change all 107 Chrome checks passed. The page, verse detail and book grid fit the 375-pixel viewport. Searches for the beginning, interior and end of the smaller madal opened its 155 Tamil lines. The next printed number opened the larger madal. The last published work and the 4,000th pasuram opened at their own verse. All 25 work sections linked to the right poet. Independently, the shipped resolver passed 5,624 checks against the complete dataset and 4,000 against the earlier partial dataset. All 382 new readings, 1,747 lines and 168 grades matched the published shards. The graph now has 24,328 marked units, 16,597 links and 2,869 sound cross-group bridges. The twelve Atlas data files occupy 47.40 MB.
+
+The sealed chapter files contain 133 uncertain readings. The interim count of 132 was taken before the last markers signed their checks.

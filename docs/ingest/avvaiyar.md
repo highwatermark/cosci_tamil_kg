@@ -78,19 +78,19 @@ His editor names both readings in the preface as variants of the printed Aathich
 
 1. `aathichudi:15` ஙப் போல் வளை.
    - Navalar glosses ஙப்போல் as ஙகரத்தைப் போல் and explains that ங carries its useless kindred letters ஙா, ஙி.
-   - Ramabharathi's venba ends "...ஙப் போல் வளை", with a note on crows calling their kin to food.
+   - Ramabharathi’s record aligns with Aathichudi 15 at a Tamil text-match score of 1.00.
    - Both correct.
 2. `kondrai_vendhan:39` திரைகடல் ஓடியும் திரவியம் தேடு.
    - Navalar: "திரைகடல் - அலை வீசுகின்ற கடல் மார்க்கமாய் ... திரவியம் - பொருளை".
    - Correct.
 3. `nalvazhi:10` ஆண்டாண்டு தோறும் அழுது புரண்டாலும்: the base prints this verse as 11.
-   - Navalar's gloss (மாநிலத்தீர் ... ஆண்டு ஆண்டு தோறும் அழுது புரண்டாலும்) and Shanmuganar's prose (marked "(10)") both belong to this verse.
+   - Navalar’s record aligns with Nalvazhi 10 at 0.69, and Shanmuganar’s aligns at 0.86. Both independently support the repair to the base number.
    - Correct, and the base misnumbering is repaired.
 4. `moodurai:14` கான மயிலாடக் கண்டிருந்த வான்கோழி.
    - Navalar's gist: "கற்றவருடைய தொழிலை மேற்கொண்டானாயினுங் கல்லாதவன் கற்றவனாகான்".
    - Correct.
 5. `aathichudi:87` போர்த் தொழில் புரியேல்.
-   - Ramabharathi's sutra is போற்றடிப்பிரியேல், with the Bhringi story. This is a different reading of the same slot: his numbering (86, one behind from 44 onward) and the neighbouring lines agree.
+   - Ramabharathi’s version at 86 occupies the slot of base line 87. The neighbouring entries identify its position.
    - Kept, with match 0.20. Later stages should treat it as a variant, not a gloss of the base line.
 
 ## Copyright

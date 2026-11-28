@@ -22,10 +22,10 @@
   "teaches_failed": 145,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 294,
-   "exact": 196,
-   "exact_pct": 66.7,
-   "kappa_sound": 0.549,
+   "grade_pairs": 305,
+   "exact": 203,
+   "exact_pct": 66.6,
+   "kappa_sound": 0.556,
    "disagreements": 25
   },
   "calibration": {
@@ -256,10 +256,10 @@
     "teaches_failed": 21,
     "agreement": {
      "links_graded_more_than_once": 6,
-     "grade_pairs": 22,
-     "exact": 14,
+     "grade_pairs": 33,
+     "exact": 21,
      "exact_pct": 63.6,
-     "kappa_sound": 0.891,
+     "kappa_sound": 0.904,
      "disagreements": 3
     },
     "calibration": {
@@ -275,7 +275,8 @@
     },
     "grader_models": {
      "opus": 52,
-     "sonnet": 3
+     "sonnet": 3,
+     "gpt-6.2-astra": 2
     }
    }
   },
@@ -292,10 +293,10 @@
     "teaches_failed": 42,
     "agreement": {
      "links_graded_more_than_once": 18,
-     "grade_pairs": 88,
-     "exact": 51,
-     "exact_pct": 58.0,
-     "kappa_sound": 0.45,
+     "grade_pairs": 99,
+     "exact": 58,
+     "exact_pct": 58.6,
+     "kappa_sound": 0.459,
      "disagreements": 7
     },
     "calibration": {
@@ -11879,7 +11880,7 @@
    "b": "kural:872",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -11893,6 +11894,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -11940,6 +11959,8 @@
     }
    ],
    "reasons": [
+    "‘வில்லுழுது வாழ்நர்’ gives the feared people on the road the same figurative livelihood as the Kural's ‘வில்லேர் உழவர்’. The Kural ranks their enmity against that of ‘சொல்லேர் உழவர்’, whereas ‘பொருள்நசைஇ நல்கா துறந்த நமர்’ attributes the woman's suffering to her man's departure for wealth. The poem supplies neither a promise nor an injury inflicted by a wielder of words, so it cannot qualify the ranking.",
+    "‘வில்லுழுது வாழ்நர்’ makes the road dangerous to the traveller, while the woman attributes her slackening shoulders to his leaving her for wealth, ‘பொருள்நசைஇ நல்கா துறந்த’. The Kural warns its hearer against the enmity of ‘சொல்லேர் உழவர்’. The bow as plough is shared, but the love poem supplies neither a withheld promise nor an enemy who wounds by wielding words.",
     "Only the phrase is shared: 'வில்லுழுது வாழ்நர்' (bandits on his road) against the couplet's 'வில்லேர் உழவர்'. The teaches sentence maps the couplet's 'சொல்லேர் உழவர்' onto the man's withheld promise, but the venba mentions no word or promise, only that he left 'நல்காது'.",
     "The only link is the shared phrase 'வில்லுழுது வாழ்நர்' (17.2) against the Kural's 'வில்லேர் உழவர்'. The Kural's 'சொல்லேர் உழவர்' are counsellors whose enmity a ruler must avoid. The venba says nothing of words: its wound is 'நல்கா துறந்த', leaving without grace. Turning that into 'his word' to make the venba rank bowmen below word-men stretches it to fit the couplet.",
     "The shared phrase is real (வில்லுழுது வாழ்நர் and வில்லேர் உழவர்). But the venba has no 'word-ploughmen': its man left without grace (நல்கா துறந்த), and nothing in it is a promise or a word. Mapping the Kural's சொல்லேர் உழவர் onto the absent lover stretches the couplet to fit.",

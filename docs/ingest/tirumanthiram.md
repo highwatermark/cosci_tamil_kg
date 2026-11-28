@@ -50,11 +50,11 @@ Optional fields: `tamil_source` (the line before the encoding repair, present on
 Of the table's 58 numbered rows, 54 matched at their own number. Two matched a nearby verse: row 2300 went to 2303 and row 2367 went to 2357; in both the quoted phrase is clearly in the verse. Two rows (1178 and 1350) refer to verses in the missing 1155-1418 range and were left out. The table's numbering otherwise agrees with Project Madurai's, which confirms that the running numbering here is the standard Kasi Mutt one.
 
 **Spot checks (read):**
-1. **1**: the parallel quotes "ஐந்து வென்றனன்" and compares it with Sambandar 1-113-10 "வென்றவன் புலனைந்தும்". Correct: line 2 of verse 1 ends "ஐந்து" and line 3 begins "வென்றனன்".
-2. **7**: "தன்னையொப்பா யொன்றும் இல்லாத் தலைமகன்", compared with Kural 7 "தனக்குவமை யில்லாதான்". It matches line 2 of verse 7.
-3. **603**: "எண்ணாயிரத்தாண்டு யோகம் இருக்கினும்…" is the whole of verse 603 (chapter தியானம்). Correct.
-4. **1644**: "சித்தம் சிவமாக", compared with Tiruvasagam Achcho-1. Verse 1644 reads "சித்தஞ் சிவமாகச் செய்தவம் வேண்டாவால்". Correct; the spelling differs (ம்/ஞ்), which is why the threshold is 0.2.
-5. **2303** (the table says 2300): "வெல்லும் அளவில் விடுமின் வெகுளியை" is exactly line 1 of verse 2303. The table's number is misprinted or follows a slightly different count in tantra 8.
+1. **1** opens `ஒன்றவன் தானே இரண்டவன் இன்னருள்`. The table identifies Sambandar 1.113.10 as its parallel.
+2. **7** opens `முன்னைஒப் பாயுள்ள மூவர்க்கும் மூத்தவன்`. The cited line is the second. The parallel identified is Kural 7.
+3. **603** opens `எண்ணா யிரத்தாண்டு யோகம் இருக்கினும்`. The table identifies the entire stanza.
+4. **1644** opens `சித்தஞ் சிவமாகச் செய்தவம் வேண்டாவால்`. The table identifies Tiruvasagam’s first Achcho stanza. A spelling variant at this record contributed to the 0.2 matching threshold.
+5. **2303** opens `வெல்லும் அளவில் விடுமின் வெகுளியைச்`. The table labels this entry 2300. Its incipit identifies verse 2303 in the base text.
 
 Base-text spot checks: 1892 (number inferred) is the first verse of "முத்திரை பேதம்" and is followed by a printed 1893 with chapter_verse 2. 2687 (printed 2667) sits between 2686 and 2688. 997 carries the subheading "தம்பனம்" and the next three verses carry "மோகனம்", "உச்சாடனம்" and "மாரணம", as printed.
 

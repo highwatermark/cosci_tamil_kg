@@ -45,12 +45,13 @@ The decade structure checks out against the tradition:
 
 Method: Hart's 1,102 numbered Tamil verses were paired with 2791-3892 by position. Each pair was checked with letter trigrams, and the weakest match was 0.25 (2794, a very repetitive verse that still beat its neighbours at 0.06). Ten records are null because Hart's file repeats the previous verse's English in their place, so their own translation is missing from the corpus: 3208, 3377, 3392, 3394, 3404, 3407, 3410, 3412, 3426 and 3720. Hart misprints her Tamil label 3858 for 3859, and position corrects it.
 
-Five spot checks, read in full:
-1. **2902 (2.1.2)** `கோட்பட்ட சிந்தையாய்க் கூர்வாய அன்றிலே` matches "O sharp-beaked andril bird, do you plunge into deep thought like me?" Correct.
-2. **3303 (5.7.5)** `எய்தக் கூவுதல் ஆவதே எனக்கு?` matches "...that is something I myself have seen. How can I call and reach you?" Correct. The source misprints this number as 3302.
-3. **3550 (7.9.10)** `உதவிக்கைம் மாறென் னுயிரென்ன` matches "If I want to give my life to him for the things he did for me…" Correct. The source misprints this number as 3560.
-4. **3788 (10.1.6)** `கூத்தன் கோவலன் … திரு மோகூர் ஆத்தன்` matches "He dances the kuthu dance… the god of Thirumogur…" Correct. The source misprints this number as 3888.
-5. **3859 (10.7.11, phala-sruti)** `மானாங்கார மனம்கெட … திருமாலிருஞ்சோலைமலைக்கே` matches "Saḍagopan of Thirukurugur… these ten pasurams on Thirumalirunjolai…" Correct. Hart labels this one 3858.
+The following five pairs were checked at ingest. Each Tamil incipit identifies its base record.
+
+1. **2902** (2.1.2) opens `கோட்பட்டசிந்தையாய்க் கூர்வாய அன்றிலே,`. The bird addressed in line 1 recurs as the listener in line 3.
+2. **3303** (5.7.5) opens `எய்தக் கூவுதல் ஆவதே எனக்கு?`. The external stanza label repeats 3302. The second occurrence carries local reference 5.7.5.
+3. **3550** (7.9.10) opens `உதவிக்கைம் மாறென் னுயிரென்ன வுற்றெண்ணில்,`. The external label reads 3560. The local reference reads 7.9.10.
+4. **3788** (10.1.6) opens `கூத்தன் கோவலன் குதற்றுவல் லசுரர்கள் கூற்றம்`. The external label reads 3888. The shrine named in the third line is Tirumogur.
+5. **3859** (10.7.11) opens `மானாங்கார மனம்கெட`. The Tamil signature names Sadagopan. The local reference ends in 10.7.11, and the private witness uses the label 3858.
 
 Structure spot checks: 474 opens with `மார்கழித் திங்கள்` and 503 with `வங்கக் கடல் கடைந்த`, which are Thiruppavai 1 and 30. 2791 is `உயர்வற வுயர்நலம்` (1.1.1), 3892 is `அவாவறச் சூழரியை` (10.10.11), and 4000 is Nootrandadi 108.
 

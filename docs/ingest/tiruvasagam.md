@@ -85,11 +85,11 @@ Cross-check:
 
 ### Five spot checks (read against the Tamil)
 
-1. **155 (Thiruvempavai 1, ஆதியும் அந்தமும் இல்லா அரும்பெருஞ் சோதியை):** Hart's "wonderful light without beginning or end" and Pope's "Splendour rare and great, that knows nor first nor end" both match.
-2. **313 (Thiruvundiyar, தேரை நிறுத்தி மலையெடுத்தான் சிரம் ஈரைந்தும்):** Hart has Ravana's ten heads and twenty arms. Pope's title is "Ravana.", with "twice five of them perished". Both match.
-3. **387 (Koyil Mutha Thiruppathigam 10, நல்கா தொழியான் நமக்கென்று):** Hart's "He will surely give me his grace" matches Pope's "He will not cease to pour on us His gifts". This confirms the Roman-heading repair.
-4. **619 (Thiruvenba 3, செய்த பிழையறியேன்):** Hart's "I do not know what mistakes I have made", and Pope's "No sense of fault had I". Both match.
-5. **650 (Acho pathigam 1, முத்திநெறி அறியாத மூர்க்கரொடு):** Hart's "bad people who do not know the path of moksha", and Pope's "fools, that knew not WAY of final peace". Both match.
+1. **155** (`8.7.1`) opens `ஆதியும் அந்தமும் இல்லா அரும்பெருஞ்`. Pope’s 1900 edition has “Splendour rare and great, that knows nor first nor end”.
+2. **313** (`8.14.19`) opens `தேரை நிறுத்தி மலையெடுத் தான்சிரம்`. Pope’s 1900 edition has “Ravana.”, “twice five of them perished”.
+3. **387** (`8.21.10`) opens `நல்கா தொழியான் நமக்கென்றும் நாமம் பிதற்றி நயனனீர்`. Pope’s 1900 edition has “He will not cease to pour on us His gifts”. The Tamil hymn and stanza support the repair to Pope’s Roman-numbered heading.
+4. **619** (`8.47.3`) opens `செய்த பிழையறியேன் சேவடியே கைதொழுதே`. Pope’s 1900 edition has “No sense of fault had I”.
+5. **650** (`8.51.1`) opens `முத்திநெறி அறியாத மூர்க்கரொடு முயல்வேனைப்`. Pope’s 1900 edition has “fools, that knew not WAY of final peace”.
 
 I also checked 104, 293, 357, 386 and 456. All were correct.
 

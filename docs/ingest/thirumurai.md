@@ -92,17 +92,13 @@ the gap is treated as a misprint and the verses are numbered by position.
 | `hart` (Kausalya Hart, English) | 999 of Appar's verses, 4.1.1 to 4.104.8 | Her pasuram numbers 1-1000 follow the same edition's running numbers. Each pasuram goes to the Tamil verse with that running number, but only if that verse falls in her padiham or the one next to it. Her padiham 92 covers PM 4.92 and 4.93, so her 93-103 are PM 4.94-4.104. Her number 883 is missing from her file. Pasurams 587 and 696 sit under the next padiham's heading in her file and matched the Tamil Ravana verse that ends the previous pathigam (4.60.10, 4.71.10), which is correct |
 | `nachinarkkiniyar`, `vaiyapuri_pillai`, `sundara_shanmuganar` | 1 unit each: `thirumurai:11.5.9.1`, the Thirumurugattruppadai agaval | Each commentary covers the whole poem, which is one unit here. Each field is `{"source", "text"}`, holding the file's full text (134k, 40k and 39k characters). The ten venbas after the agaval (11.5.9.2-11) are later additions that these editions do not cover, so their fields are null. Thirumurugattruppadai is also the first poem of the Sangam Pathuppattu. If another agent ingests the Pathuppattu, its line-level alignment of these commentaries is finer than mine |
 
-Spot checks I read:
-1. `thirumurai:4.1.1` "கூற்றாயின வாறுவிலக்ககிலீர்": Hart "This sickness is Yama to me, you have not
-   cured it ...". Correct (Appar's colic hymn at Adhigai).
-2. `thirumurai:4.11.1` "சொற்றுணை வேதியன் சோதி வானவன்": Hart "He is the words of the Vedas ... Even if I
-   were tied to a stone and dropped in the ocean, Namashivaya would be my help". Correct.
-3. `thirumurai:4.60.10` "பொருகடல் இலங்கை மன்னன்": Hart 587 "He pushed the king of Lanka ... god of
-   Thirupperuvelur". Correct, across her misplaced padiham heading.
-4. `thirumurai:4.94.1` Thirukkandiyur "வானவர் தானவர் வைகல்": Hart 903 "All the gods of the sky brought
-   flowers ...". Correct after the one-padiham shift.
-5. `thirumurai:4.104.7` Thirunagaikkaronam: Hart 999 "O lord of Thirunakaikkaronam surrounded by waves".
-   Correct.
+The five checked alignments retain their Tamil incipits and the corresponding record numbers in the private sidecar.
+
+1. `thirumurai:4.1.1` (record 1) opens `கூற்றாயின வாறுவி லக்ககிலீர்`. It is the opening of Appar’s first pathigam in this book.
+2. `thirumurai:4.11.1` (record 104) opens `சொற்றுணை வேதியன் சோதி வானவன்`. It is the first stanza of the eleventh pathigam.
+3. `thirumurai:4.60.10` (record 587) opens `பொருகடல் இலங்கை மன்னன்`. The private witness puts this tenth stanza under the following pathigam’s heading. The Tamil sequence keeps it at the end of 4.60.
+4. `thirumurai:4.94.1` (record 903) opens `வானவர் தானவர் வைகல்`. It is the first stanza at Thirukkandiyur after the shifted pathigam numbering.
+5. `thirumurai:4.104.7` (record 999) opens `சீர்மலி செல்வம் பெரிதுடை`. It is the seventh stanza of the Thirunagaikkaronam pathigam.
 I also read: 1.1.1 (pan நட்டபாடை, deity பிரமபுரீசர் / திருநிலைநாயகி), 8.kovai.30 (turai வற்புறுத்தல்,
 printed number 34), 9.1.1 (ஒளிவளர் விளக்கே), 9.29.13 (last Pallandu verse), 12.1.0.1 (உலகெலாம்),
 12.3.3.1 (Kannappar) and the three commentary heads on 11.5.9.1.

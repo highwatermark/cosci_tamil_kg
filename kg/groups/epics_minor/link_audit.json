@@ -20,10 +20,10 @@
   "teaches_failed": 961,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 434,
-   "exact": 276,
-   "exact_pct": 63.6,
-   "kappa_sound": 0.668,
+   "grade_pairs": 441,
+   "exact": 277,
+   "exact_pct": 62.8,
+   "kappa_sound": 0.656,
    "disagreements": 67
   },
   "calibration": {
@@ -82,10 +82,10 @@
     "teaches_failed": 132,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 198,
-     "exact": 149,
-     "exact_pct": 75.3,
-     "kappa_sound": 0.687,
+     "grade_pairs": 205,
+     "exact": 150,
+     "exact_pct": 73.2,
+     "kappa_sound": 0.673,
      "disagreements": 25
     },
     "calibration": {
@@ -102,7 +102,7 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 18
+     "gpt-6.2-astra": 20
     }
    },
    "soolamani": {
@@ -307,10 +307,10 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 190,
-     "exact": 123,
-     "exact_pct": 64.7,
-     "kappa_sound": 0.677,
+     "grade_pairs": 197,
+     "exact": 124,
+     "exact_pct": 62.9,
+     "kappa_sound": 0.634,
      "disagreements": 23
     },
     "calibration": {
@@ -3322,12 +3322,12 @@
    "b": "kural:46",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Neelakesi 18 simply sets householders who keep 'தானமொடு சீலம்' beside those who 'செய்வினைகள் நைய முயல்வாரும்', with no claim that one gains what the other cannot. It does not answer Kural 46's 'புறத்தாற்றில் போஒய்ப் பெறுவது எவன்'. The reply is supplied by the link, not by the verse.",
-   "text_issue": "Neelakesi 18 line 3 (கானமொடு கல்லடரு ளில்லிடரு நீங்கி) has uncertain word division. | 18 flagged uncertain; line 3's division is doubtful. | 18 flagged uncertain",
+   "text_issue": "Neelakesi 18.3 has an uncertain division around ‘கல்லடரு ளில்லிடரு’. The distinction between the two groups is clearer than the exact description of departure. | Neelakesi 18.3 admits different divisions around ‘கல்லடரு ளில்லிடரு’. The two groups and the striving in line 4 are clearer. | Neelakesi 18 line 3 (கானமொடு கல்லடரு ளில்லிடரு நீங்கி) has uncertain word division. | 18 flagged uncertain; line 3's division is doubtful. | 18 flagged uncertain",
    "chapter": 2,
    "book": "neelakesi",
    "target_book": "kural",
@@ -3336,6 +3336,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -3365,6 +3383,8 @@
     }
    ],
    "reasons": [
+    "‘புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்’ asks what someone already living virtuously at home would gain by leaving. The other poet praises household ‘தானமொடு சீலம்’ and describes others striving for ‘செய்வினைக ணைய’, but never says that wearing down deeds is beyond the householder’s reach.",
+    "The couplet asks ‘புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்’ specifically of someone already living by virtue at home. The narrator sets the householders' ‘தானமொடு சீலமவை’ alongside the others' effort ‘செய்வினைக ணையமுயல் வாரும்’, but naming an ascetic aim does not establish that it is beyond a householder's reach.",
     "Neelakesi 18 simply sets householders who keep 'தானமொடு சீலம்' beside those who 'செய்வினைகள் நைய முயல்வாரும்', with no claim that one gains what the other cannot. It does not answer Kural 46's 'புறத்தாற்றில் போஒய்ப் பெறுவது எவன்'. The reply is supplied by the link, not by the verse.",
     "Neelakesi 18 sets householders who keep giving and conduct (தானமொடு சீலம்) beside those who leave home to wear down their deeds (செய்வினைகள் நைய முயல்வாரும்), without ranking them or replying to anyone. Reading it as an answer to Kural 46's புறத்தாற்றில் போஒய்ப் பெறுவது எவன், naming a gain the household cannot give, puts a claim in the verse it does not make.",
     "46 asks what is gained by going the outside way; Neelakesi 18 names those who leave the forest and stony troubles and strive to wear away deeds (செய்வினைகள் நைய முயல்வாரும்) beside the householders of gift and virtue (தானமொடு சீலம்). The poet gives a gain the household does not."

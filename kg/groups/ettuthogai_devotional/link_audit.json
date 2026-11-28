@@ -15,10 +15,10 @@
   "teaches_failed": 68,
   "agreement": {
    "links_graded_more_than_once": 35,
-   "grade_pairs": 94,
-   "exact": 80,
-   "exact_pct": 85.1,
-   "kappa_sound": 0.745,
+   "grade_pairs": 99,
+   "exact": 85,
+   "exact_pct": 85.9,
+   "kappa_sound": 0.755,
    "disagreements": 7
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 68,
     "agreement": {
      "links_graded_more_than_once": 35,
-     "grade_pairs": 94,
-     "exact": 80,
-     "exact_pct": 85.1,
-     "kappa_sound": 0.745,
+     "grade_pairs": 99,
+     "exact": 85,
+     "exact_pct": 85.9,
+     "kappa_sound": 0.755,
      "disagreements": 7
     },
     "calibration": {
@@ -60,7 +60,7 @@
     },
     "grader_models": {
      "opus": 194,
-     "gpt-6.2-astra": 2,
+     "gpt-6.2-astra": 4,
      "sonnet": 6
     }
    }
@@ -78,8 +78,8 @@
     "teaches_failed": 9,
     "agreement": {
      "links_graded_more_than_once": 3,
-     "grade_pairs": 12,
-     "exact": 12,
+     "grade_pairs": 17,
+     "exact": 17,
      "exact_pct": 100.0,
      "kappa_sound": 1.0,
      "disagreements": 0
@@ -1596,7 +1596,7 @@
    "b": "thiruppugazh:986",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -1627,11 +1627,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Paripadal asks அருளும், அன்பும், அறனும், மூன்றும் and refuses பொருளும் பொன்னும் போகமும்; Thiruppugazh 986 does ask அன்பு மேன்மேல் மிக with விழிபுனல், மொழி குழறா, அழுதழுது, so the development is real. But teaches says love becomes 'the whole request', while the song's actual petition is தந்திடாயோ for the பொருள் (முழுதும் மலாப் பொருள்), with anbu as its condition; the claimed arc from virtue to felt bhakti rests on two verses and overstates.",
-    "Paripadal 5.81 asks அருளும் அன்பும் அறனும் and Thiruppugazh 986 does dwell on the signs of love (விழிபுனல், உருகியும், மொழி குழறா, அழுதழுது), so the line of development is real. But the Thiruppugazh's actual request is முழுதும் மலாப் பொருள் தந்திடாயோ, with ஆட்பட; love is the condition, not 'the whole request', so the teaches sentence overstates."
+    "Paripadal 5.81 asks அருளும் அன்பும் அறனும் and Thiruppugazh 986 does dwell on the signs of love (விழிபுனல், உருகியும், மொழி குழறா, அழுதழுது), so the line of development is real. But the Thiruppugazh's actual request is முழுதும் மலாப் பொருள் தந்திடாயோ, with ஆட்பட; love is the condition, not 'the whole request', so the teaches sentence overstates.",
+    "‘அருளும், அன்பும், அறனும், மூன்றும்’ includes love in an explicitly devotional petition, and ‘அன்புமேன்மேல்’ develops what its growth feels like through tears and faltering speech. Calling love the whole later request contradicts its culmination in ‘ஆட்பட’ and ‘முழுதும லாப்பொருள் தந்திடாயோ’.",
+    "The collective prayer asks Murugan for ‘அருளும், அன்பும், அறனும், மூன்றும்’, already placing love within a devotional appeal. ‘விழிபுனல் தேக்கிட ... அன்புமேன்மேல்’ gives intensifying love bodily expression, but ‘ஆட்பட’ and the explicit request ‘பொருள் தந்திடாயோ’ rule out calling love the whole petition."
    ],
    "within_group": false
   },

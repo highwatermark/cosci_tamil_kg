@@ -16,10 +16,10 @@
   "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1119,
-   "exact": 1095,
-   "exact_pct": 97.9,
-   "kappa_sound": 0.863,
+   "grade_pairs": 1174,
+   "exact": 1150,
+   "exact_pct": 98.0,
+   "kappa_sound": 0.876,
    "disagreements": 21
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 632,
-     "exact": 618,
-     "exact_pct": 97.8,
-     "kappa_sound": 0.863,
+     "grade_pairs": 682,
+     "exact": 668,
+     "exact_pct": 97.9,
+     "kappa_sound": 0.874,
      "disagreements": 14
     },
     "calibration": {
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1016
+     "gpt-6.2-astra": 1028
     }
    },
    "thiruvisaippa": {
@@ -105,10 +105,10 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 255,
-     "grade_pairs": 349,
-     "exact": 342,
+     "grade_pairs": 354,
+     "exact": 347,
      "exact_pct": 98.0,
-     "kappa_sound": 0.852,
+     "kappa_sound": 0.874,
      "disagreements": 4
     },
     "calibration": {
@@ -123,7 +123,7 @@
      "gpt-6.2-astra": 255
     },
     "grader_models": {
-     "gpt-6.2-astra": 546
+     "gpt-6.2-astra": 548
     }
    }
   },
@@ -139,10 +139,10 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 278,
-     "grade_pairs": 367,
-     "exact": 362,
-     "exact_pct": 98.6,
-     "kappa_sound": 0.918,
+     "grade_pairs": 381,
+     "exact": 376,
+     "exact_pct": 98.7,
+     "kappa_sound": 0.928,
      "disagreements": 5
     },
     "calibration": {
@@ -239,9 +239,9 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 134,
-     "exact": 131,
-     "exact_pct": 97.8,
+     "grade_pairs": 143,
+     "exact": 140,
+     "exact_pct": 97.9,
      "kappa_sound": 0.789,
      "disagreements": 3
     },
@@ -364,10 +364,10 @@
     "teaches_failed": 10,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 367,
-     "exact": 360,
-     "exact_pct": 98.1,
-     "kappa_sound": 0.901,
+     "grade_pairs": 399,
+     "exact": 392,
+     "exact_pct": 98.2,
+     "kappa_sound": 0.911,
      "disagreements": 7
     },
     "calibration": {
@@ -1458,12 +1458,12 @@
    "b": "tiruvasagam:271",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "same_image",
    "teaches_holds": true,
    "reason": "Ammaiyar couples பலிதிரியும் with ஈமவனத் தாடுவதும் and saves her inquiry for நாமவனைக் காணலுற்ற ஞான்று. The dialogue couples கூத்தாடி with பலிதரியும், but the companion can answer the question of divine standing by quoting the Vedas' ஈசா. It is the repeated portrait of the dancing mendicant, placed before different addressees, that makes the comparison work.",
-   "text_issue": null,
+   "text_issue": "Tiruvasagam 271.3 ‘தாமறியோ’ is compressed about the Vedas' knowledge. Their acclamation in line 4 is clear.",
    "chapter": 6,
    "book": "thirumurai11",
    "target_book": "tiruvasagam",
@@ -1489,11 +1489,31 @@
      "grade": "weak",
      "better_type": "same_image",
      "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Ammaiyar couples பலிதிரியும் with ஈமவனத் தாடுவதும் and saves her inquiry for நாமவனைக் காணலுற்ற ஞான்று. The dialogue couples கூத்தாடி with பலிதரியும், but the companion can answer the question of divine standing by quoting the Vedas' ஈசா. It is the repeated portrait of the dancing mendicant, placed before different addressees, that makes the comparison work.",
-    "பலிதிரியும் and ஈமவனத் தாடுவதும் are acts the poet hopes to ask about when நாமவனைக் காணலுற்ற. The dialogue takes up the same dancing mendicant in கூத்தாடி … பலிதரியும், but என்னேடீ elicits another woman’s appeal to the Vedas’ ஏத்தின. The speakers and the kind of answer change within a shared devotional subject."
+    "பலிதிரியும் and ஈமவனத் தாடுவதும் are acts the poet hopes to ask about when நாமவனைக் காணலுற்ற. The dialogue takes up the same dancing mendicant in கூத்தாடி … பலிதரியும், but என்னேடீ elicits another woman’s appeal to the Vedas’ ஏத்தின. The speakers and the kind of answer change within a shared devotional subject.",
+    "Both passages question Siva's begging and dancing within the same devotional domain. ‘நாமவனைக் காணலுற்ற ஞான்று’ defers inquiry into ‘ஈமவனத் தாடுவதும்’ until an encounter with him. In the women's exchange, ‘அம்பலத்தே கூத்தாடி’ occasions a challenge about his divinity, which the companion answers with the Vedas' ‘ஈசாவென் றேத்தின’.",
+    "The same dancing mendicant prompts both questions. Ammaiyar postpones inquiry until “நாமவனைக் காணலுற்ற ஞான்று,” whereas “என்னேடீ?” receives a companion's answer citing the Vedas' “ஈசாவென் றேத்தின.” The shift in addressee and answer matters, but both exchanges concern the same divine figure and his conduct within the same devotional domain."
    ],
    "within_group": true
   },
@@ -2294,7 +2314,7 @@
    "b": "kalittokai:1",
    "type": "develops",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -2343,13 +2363,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Ammaiyar's paired ‘காணவோ’ asks the dancer whether the young woman or the ghoul company is to see him. The invocation asks ‘முன் பாணி தருவாளோ’ and gathers the answers in ‘பாணியும் தூக்கும் சீரும் ... அரிவை காப்ப’, giving the woman responsibility for the timing of the performance.",
     "The repeated ‘காணவோ’ asks the dancer whether the young woman or the ghoul company is there to see his dance. The invocation asks him ‘முன் பாணி தருவாளோ’ and then gathers ‘பாணியும் தூக்கும் சீரும்’ under ‘அரிவை காப்ப’, giving the woman responsibility for keeping time as he dances.",
     "Ammaiyar's repeated «காணவோ» asks the dancer whether the woman or the ghouls are the intended spectators. The invocation asks the dancer «முன் பாணி தருவாளோ?» and then affirms «பாணியும் தூக்கும் சீரும் … அரிவை காப்ப», giving the woman a part in keeping the dance in time.",
-    "Ammaiyar repeats ‘காணவோ’ of the woman and the ghouls while asking the dancer for whose sight he dances. The invocation asks him ‘முன் பாணி தருவாளோ?’ and gathers the measures into ‘பாணியும் தூக்கும் சீரும் … அரிவை காப்ப’, giving the woman an active musical part."
+    "Ammaiyar repeats ‘காணவோ’ of the woman and the ghouls while asking the dancer for whose sight he dances. The invocation asks him ‘முன் பாணி தருவாளோ?’ and gathers the measures into ‘பாணியும் தூக்கும் சீரும் … அரிவை காப்ப’, giving the woman an active musical part.",
+    "Ammaiyar repeats ‘காணவோ’ of the young woman and the ghouls and asks the dancer ‘செப்பெனக்கு’. The invocation also questions the dancer, but ‘முன் பாணி தருவாளோ’ asks about a contribution to the dance. ‘பாணியும் தூக்கும் சீரும் ... அரிவை காப்ப’ goes on to affirm the woman's part in keeping time.",
+    "Ammaiyar puts “காணவோ” to the dancer twice, asking whether the woman or the ghouls are to see his dance. The invocation asks him “முன் பாணி தருவாளோ?” and gathers the measures into “பாணியும் தூக்கும் சீரும் … அரிவை காப்ப.” The woman has an active musical part beyond her possible presence as a spectator."
    ],
    "within_group": false
   },
@@ -2818,7 +2858,7 @@
    "b": "thiruppugazh:1146",
    "type": "agrees",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -2867,13 +2907,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The destination நரகத்து makes அரனடி யாரை அலைமின்களே an ironic warning to anyone inclined to harry Hara's servants. The catalogue includes those who scorn ஈசர் விஷ்ணுவை சேவைசெய் வோர் in its verdict ஏழ்நர குழல்வாரே, extending the warning both to contempt and to the treatment of Vishnu's worshippers.",
     "The destination ‘நரகத்துநிற்கும்’ gives the apparent instruction ‘அரனடி யாரை அலைமின்களே’ its force as a warning. The catalogue likewise puts those who scorn ‘ஈசர் விஷ்ணுவை சேவைசெய் வோர்’ among those who ‘ஏழ்நரகுழல்வாரே’, explicitly extending the judgment to contempt for Vishnu's worshippers.",
     "The instruction அரனடி யாரை அலைமின்களே is addressed ironically to those seeking a place in நரகம். The catalogue explicitly includes ஈசர் விஷ்ணுவை சேவைசெய் வோர்தமை யிகழ்வோர்கள் in its sentence of ஏழ்நரகு, extending the warning to contempt and naming Vishnu’s worshippers alongside Siva’s.",
-    "After naming hell as a destination, the andadhi ironically invites its aspirants to அரனடி யாரை அலைமின்களே. The catalogue includes those who scorn ஈசர் விஷ்ணுவை சேவைசெய் வோர் in its sentence ஏழ்நர … குழல்வாரே, extending both the group of worshippers concerned and the conduct condemned."
+    "After naming hell as a destination, the andadhi ironically invites its aspirants to அரனடி யாரை அலைமின்களே. The catalogue includes those who scorn ஈசர் விஷ்ணுவை சேவைசெய் வோர் in its sentence ஏழ்நர … குழல்வாரே, extending both the group of worshippers concerned and the conduct condemned.",
+    "The destination ‘நரகத்துநிற்கும்’ turns the apparent invitation ‘அரனடி யாரை அலைமின்களே’ into a warning to the hearers. The catalogue puts those who scorn ‘ஈசர் விஷ்ணுவை சேவைசெய் வோர்தமை’ among those who suffer in ‘ஏழ்நரகு’, extending the warning both to contempt and to the treatment of Vishnu’s worshippers.",
+    "The first speaker reserves ‘அரனடி யாரை அலைமின்களே’ for hearers who desire a place in ‘நரகத்து’, so the apparent invitation warns against harrying Hara’s people. In the catalogue, those who scorn ‘ஈசர் விஷ்ணுவை சேவைசெய் வோர்’ share the fate ‘ஏழ்நரகுழல்வாரே’. The consequence extends even to contempt and expressly includes Vishnu’s worshippers."
    ],
    "within_group": false
   },
@@ -10166,7 +10226,7 @@
    "b": "tiruvasagam:31",
    "type": "same_image",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -10215,13 +10275,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The movement from ‘நாவாய் அகத்துளதே’ to ‘நாவாய்போல்’ lets the poet find the ship that figures the lord’s help in the very sounds that locate the tongue. The solitary speaker in 31 gives the five letters the role of raft in ‘பணை பிடித்து’, then credits the lord he addresses with ‘கரைகாட்டி’.",
     "“நாவாய் அகத்துளதே” puts the tongue in the mouth before “நம்மீசன் நாவாய்போல்” makes the lord the vessel carrying the speakers toward the good way. The solitary swimmer of 31 grasps “அஞ்சு எழுத்தின் பணை,” and “கரைகாட்டி ஆட்கொண்டாய்” gives the showing of the shore to the lord he addresses.",
     "நாவாய் அகத்துளதே locates the tongue in the mouth, then நாவாய்போல் makes the lord a ship carrying the singers to நன்னெறி. The other speaker grasps அஞ்சு எழுத்தின் பணை in the sea of birth and tells Siva கரைகாட்டி ஆட்கொண்டாய். Sacred speech supplies the craft through a pun in one and a desperate act of grasping in the other.",
-    "நா வாய் அகத்துளதே locates the tongue in the mouth before நம்மீசன் நாவாய்போல் turns the same sound into the vessel by which the lord carries the singers. In the sea of birth the other speaker grasps அஞ்சு எழுத்தின் பணை, making sacred speech itself his flotation while the lord shows him the shore."
+    "நா வாய் அகத்துளதே locates the tongue in the mouth before நம்மீசன் நாவாய்போல் turns the same sound into the vessel by which the lord carries the singers. In the sea of birth the other speaker grasps அஞ்சு எழுத்தின் பணை, making sacred speech itself his flotation while the lord shows him the shore.",
+    "The division ‘நா வாய் அகத்துளதே’ locates a tongue in the mouth before ‘நாவாய்போல்’ makes the lord a ship carrying the speakers onto the good way. The solitary singer’s ‘அஞ்சு எழுத்தின் பணை பிடித்து’ gives sacred speech the material role of a raft he can grasp, while ‘கரைகாட்டி’ credits the lord he addresses with showing the shore.",
+    "‘நாவாய் அகத்துளதே’ puts the tongue in the mouth before ‘நம்மீசன் நாவாய்போல்’ lets the hearer discover a ship in the same sounds. In the sea of birth the speaker ‘அஞ்சு எழுத்தின் பணை பிடித்து’ grasps the five letters as a raft, then addresses the lord who ‘கரைகாட்டி ஆட்கொண்டாய்’. The poems link speech to a passage by water while assigning the vessel and the act of rescue differently."
    ],
    "within_group": true
   },
@@ -10494,7 +10574,7 @@
    "b": "thirumurai11:314",
    "type": "develops",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -10543,13 +10623,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "“கதையிலே கேளீர்” introduces Pārttan’s receipt of the weapon and the victory recalled in “போர்வென்றிலனோ பண்டு.” The petitioner repeats Pārttan’s praise in addressing the giver, turning “அன்றளித்த” into “இன்றளியென் பால்.”",
     "The storyteller's ‘கேளீர்’ leads the audience from ‘பாசுபதம் பெற்றுச்’ to Pārttan's victory in battle. The petitioner recalls Pārttan bowing in praise and turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’. The earlier recipient gives the present speaker grounds to ask.",
     "314 asks its audience to hear how Parttan ‘பாசுபதம் பெற்றுச்’ went on to victory. In 686 the poet recalls Parttan's praise and bow, then turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’. The development runs from the narrated gift in 314 to the present petition in 686.",
-    "In 314, ‘கதையிலே கேளீர்’ invites an audience to hear how Parthan received the weapon and ‘போர் வென்றிலனோ’. The further step belongs to 686. The singer recalls Parthan bowing in praise and turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’, making the earlier gift a precedent for a present petition."
+    "In 314, ‘கதையிலே கேளீர்’ invites an audience to hear how Parthan received the weapon and ‘போர் வென்றிலனோ’. The further step belongs to 686. The singer recalls Parthan bowing in praise and turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’, making the earlier gift a precedent for a present petition.",
+    "‘கதையிலே கேளீர்’ introduces a story for listeners in which Pārttan ‘பாசுபதம் பெற்றுச்’ wins his battle. The petitioner of 686 recalls Pārttan bowing in praise and turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’, using the former grant to support a fresh request to its giver.",
+    "‘கதையிலே கேளீர்’ introduces a story in which Pārttan ‘பாசுபதம் பெற்றுச்’ and won his battle. In 686 the singer recalls Pārttan bowing in praise and turns ‘அன்றளித்த’ into ‘இன்றளியென் பால்’, making the former gift grounds for a present request to the giver."
    ],
    "within_group": true
   },
@@ -12574,7 +12674,7 @@
    "b": "tiruvasagam:235",
    "type": "develops",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -12623,13 +12723,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "As ‘மாலொடயன் தேட’, the Tillai singer already knows the master as one who noticed him and became ‘தாயனையன்’. The second song specifies both the feet that escaped Mal and the lord’s initiative, ‘அந்தணனாய் ஆண்டுகொண்டான்’. ‘பாடிநாம்’ turns that disclosure into an invitation to sing together.",
     "In 850 the lord takes account of «நாயனைய என்னை» with a mother’s care while «மாலொடயன் தேட» continues. In 235 the owner of the feet Mal failed to know comes «அந்தணனாய்» and takes the singer into service. «திருநாமம் பாடிநாம்» extends that disclosure into an invitation to sing together.",
     "“நாயனைய என்னைப் பொருட்படுத்தி” gives the initiative to the lord who mothers the singer while “மாலொடயன் தேட”. The second song specifies both the feet Mal failed to know and the form in which their owner took the singer into service, “அந்தணனாய் ஆண்டுகொண்டான்”. It then makes the resulting knowledge singable by the group in “திருநாமம் பாடிநாம்”.",
-    "In 850 the speaker receives care from the lord “தாயனைய னாயருளும்” even as “மாலொடயன் தேட” leaves the divine search in progress. In 235 Tirumal’s failure to know the feet is explicit, and “அந்தணனாய் ஆண்டுகொண்டான்” gives the lord’s initiative a visible form. “திருநாமம் பாடிநாம்” then extends the encounter into a collective act."
+    "In 850 the speaker receives care from the lord “தாயனைய னாயருளும்” even as “மாலொடயன் தேட” leaves the divine search in progress. In 235 Tirumal’s failure to know the feet is explicit, and “அந்தணனாய் ஆண்டுகொண்டான்” gives the lord’s initiative a visible form. “திருநாமம் பாடிநாம்” then extends the encounter into a collective act.",
+    "In 850 Mal and Ayan are still searching, ‘மாலொடயன் தேட’, while the singer who likens himself to a dog can call the dancer motherlike, ‘தாயனைய னாயருளும்’. In 235 ‘அந்தணனாய் ஆண்டுகொண்டான்’ explains how the owner of the feet Mal failed to know made himself known. ‘பாடிநாம்’ makes that encounter grounds for singing his names together.",
+    "‘நாயனைய என்னைப் பொருட்படுத்தி’ makes the master's attention to the singer striking beside ‘மாலொடயன் தேட’. In 235 Mal fails to know the feet, while the lord comes ‘அந்தணனாய் ஆண்டுகொண்டான்’. That act makes a collective response possible in ‘திருநாமம் பாடிநாம்’."
    ],
    "within_group": true
   },
@@ -35754,12 +35874,12 @@
    "b": "tirumanthiram:2368",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "same_image",
    "teaches_holds": true,
    "reason": "‘உலகெலாந் தேடியுந் காணேன்’ leads to a request for an answer, whereas ‘தேடுகின் றேன்திசை எட்டோ டு இரண்டையும்’ leads through praise to ‘கூடுகின் றேன்’. The contrast in outcomes is exact, but the two speakers use the same image of searching everywhere within the same domain of seeking the divine.",
-   "text_issue": "The final join ‘குறை யாமனைத் தாலே’ in 2368 affects the explanation of union, but ‘கூடுகின் றேன்’ states the outcome.",
+   "text_issue": "2368, final phrase ‘குறை யாமனைத் தாலே’ has an uncertain division. The present-tense claim of joining is explicit before it. | 2368, ‘குறை யாமனைத் தாலே’, is difficult to divide. The contrast in outcome rests on the clear verb ‘கூடுகின் றேன்’. | The final join ‘குறை யாமனைத் தாலே’ in 2368 affects the explanation of union, but ‘கூடுகின் றேன்’ states the outcome.",
    "chapter": 42,
    "book": "tiruvasagam",
    "target_book": "tirumanthiram",
@@ -35768,6 +35888,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave8",
    "grades": [
+    {
+     "run": "wave21",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
     {
      "run": "wave8",
      "grader": "g1",
@@ -35788,6 +35926,8 @@
     }
    ],
    "reasons": [
+    "‘உலகெலாந் தேடியுந் காணேன்’ ends in a request for an answer from the lord at Perunturai. The search through ‘திசை எட்டோ டு இரண்டையும்’ proceeds through singing of the supreme as one's support to ‘கூடுகின் றேன்’. An all-directions search has two telling outcomes within the same devotional domain.",
+    "‘உலகெலாந் தேடியுந் காணேன்’ leads to a renewed appeal to the lord at Perunturai, ‘என்றரு ளாயே’. The other singer searches ‘திசை எட்டோ டு இரண்டையும்’ and proceeds through singing to ‘கூடுகின் றேன்’. The encompassing search has two different outcomes within the same devotional domain.",
     "‘உலகெலாந் தேடியுந் காணேன்’ leads to a request for an answer, whereas ‘தேடுகின் றேன்திசை எட்டோ டு இரண்டையும்’ leads through praise to ‘கூடுகின் றேன்’. The contrast in outcomes is exact, but the two speakers use the same image of searching everywhere within the same domain of seeking the divine.",
     "‘உலகெலாந் தேடியுந் காணேன்’ ends in a request for an answer, while the search through ‘திசை எட்டோ டு இரண்டையும்’ reaches the present-tense ‘கூடுகின் றேன்’. These are different outcomes of the same devotional activity, with no second domain needed to explain the difference."
    ],
