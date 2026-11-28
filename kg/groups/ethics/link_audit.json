@@ -24,10 +24,10 @@
   "teaches_failed": 307,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 703,
-   "exact": 456,
-   "exact_pct": 64.9,
-   "kappa_sound": 0.456,
+   "grade_pairs": 708,
+   "exact": 461,
+   "exact_pct": 65.1,
+   "kappa_sound": 0.46,
    "disagreements": 106
   },
   "calibration": {
@@ -258,10 +258,10 @@
     "teaches_failed": 72,
     "agreement": {
      "links_graded_more_than_once": 81,
-     "grade_pairs": 163,
-     "exact": 111,
-     "exact_pct": 68.1,
-     "kappa_sound": 0.39,
+     "grade_pairs": 168,
+     "exact": 116,
+     "exact_pct": 69.0,
+     "kappa_sound": 0.398,
      "disagreements": 33
     },
     "calibration": {
@@ -277,8 +277,8 @@
     },
     "grader_models": {
      "opus": 577,
-     "sonnet": 21,
-     "gpt-6.2-astra": 8
+     "gpt-6.2-astra": 10,
+     "sonnet": 21
     }
    },
    "sirupanchamoolam": {
@@ -416,10 +416,10 @@
     "teaches_failed": 293,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 678,
-     "exact": 440,
-     "exact_pct": 64.9,
-     "kappa_sound": 0.461,
+     "grade_pairs": 683,
+     "exact": 445,
+     "exact_pct": 65.2,
+     "kappa_sound": 0.465,
      "disagreements": 100
     },
     "calibration": {
@@ -20755,12 +20755,12 @@
    "b": "nanmanikkadigai:92",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Nanmanikkadigai 92 names 'இளமைப் பருவத்துக் கல்லாமை' a fault among four; Pazhamozhi 1 gives the reason with 'சுரம்போக்கி உல்குகொண்டார் இல்லையே யில்லை மரம்போக்கிக் கூலிகொண் டார்', payment taken only while the task is ahead. The pairing supplies a logic the counted verse lacks.",
-   "text_issue": null,
+   "text_issue": "Pazhamozhi 1.4, ‘மரம்போக்கி’, leaves the precise work earning the wage uncertain. The toll in line 3 independently establishes the timing. | Pazhamozhi 1.4, ‘மரம்போக்கிக்’, leaves the work earning the wage uncertain. The preceding toll image establishes the timing independently.",
    "chapter": 1,
    "book": "pazhamozhi_nanooru",
    "target_book": "nanmanikkadigai",
@@ -20769,6 +20769,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/ethics",
    "grades": [
+    {
+     "run": "wave19",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave19",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/ethics",
      "grader": "g1",
@@ -20789,6 +20807,8 @@
     }
    ],
    "reasons": [
+    "‘இளமைப் பருவத்துக் கல்லாமை குற்றம்’ names the fault in one line. The proverb asks what the person who missed youth can expect ‘மூப்பின்கண்’, and ‘சுரம்போக்கி உல்குகொண்டார் இல்லையே’ explains the lost opportunity through the toll one cannot collect after the crossing.",
+    "‘இளமைப் பருவத்துக் கல்லாமை குற்றம்’ gives a verdict on missing the season for study. Pazhamozhi asks what the learner can expect ‘மூப்பின்கண்’ and answers with ‘சுரம்போக்கி உல்குகொண்டார் இல்லையே’, making the lost opportunity as intelligible as a toll sought after passage.",
     "Nanmanikkadigai 92 names 'இளமைப் பருவத்துக் கல்லாமை' a fault among four; Pazhamozhi 1 gives the reason with 'சுரம்போக்கி உல்குகொண்டார் இல்லையே யில்லை மரம்போக்கிக் கூலிகொண் டார்', payment taken only while the task is ahead. The pairing supplies a logic the counted verse lacks.",
     "Nanmanikkadigai 92's first item, இளமைப் பருவத்துக் கல்லாமை குற்றம், names the fault; P1 gives its logic in the proverb that no one takes உல்கு after the சுரம் is passed nor கூலி after the work. The toll image of a claim that lapses with its moment is in the Tamil."
    ],

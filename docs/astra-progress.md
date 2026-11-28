@@ -2,7 +2,7 @@
 
 ## Resume
 
-Periyalvar Thirumozhi is complete. Begin Wave 19 with Prabandham chapters 35–45, the full Periya Thirumozhi. Its 108 decades contain 1,084 printed pasurams numbered 948–2,031. Freeze the newly accepted index before dispatch. The remaining Prabandham works begin at chapter 46.
+Periya Thirumozhi is complete. Continue with Wave 20, Prabandham chapters 46–67, the first 364 marking units of the remaining works. Freeze the new accepted index before dispatch. Wave 21 completes chapters 68–90 before Vallalar’s sixth Thirumurai.
 
 ## Book ledger
 
@@ -13,7 +13,7 @@ Periyalvar Thirumozhi is complete. Begin Wave 19 with Prabandham chapters 35–4
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
-| Prabandham | 1,341 | 487 | 34 / 90 | 325 | 95.7% | wave18 |
+| Prabandham | 1,341 | 595 | 45 / 90 | 430 | 94.7% | wave19 |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
@@ -578,3 +578,52 @@ Both graders accepted the pairing of the nursing song and Kural 70. Bystanders a
 The two graders differed on the speaker of one decade, the lullaby (44–53). Its signature calls the singer a cowherd woman. One grader chose “other”, while the second and the marker chose “mother”. The markers found a claim in all 43 decades, including the last stanza of 349–359, which identifies the hill’s lord with the nectar of the four Vedas. Both graders left that decade without a claim. Their agreement on claim presence is κ 1.000, and each has κ 0.000 against the markers.
 
 The new Tamil work heading led to பெரியாழ்வார் and back to his opening decade. Searches for pasurams 23, 33 and 43 all opened the full feet-to-hair description of the child. Chrome passed 78 checks. Prabandham had no marked verbal echo to open, so the echo check used the two published Kural quotations at Thirumurai 11 stanza 300. All 43 readings, 461 stanza texts and 33 strictest grades matched the published files. The Atlas has 16,141 links and 2,693 sound cross-group bridges. Desktop and mobile label checks found no overlaps in either language.
+
+### wave19 · prabandham chapters 35–45
+
+108 units marked (41 uncertain), 105 links proposed.
+Grades (strictest): 96 sound, 9 weak, 0 forced, 0 wrong (91.4% sound).
+Calibration: g1 9/12, g2 9/12. Agreement: kappa 0.865 on grade, 0.865 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: kuzhamanithooram, saazhal. Text problems: 58 (see chapter source_issues).
+
+11 markers and 12 independent graders across 6 packets. Elapsed through publication checks 18 min 36 s.
+
+#### Ten readings
+
+- **prabandham:948-957** (chapter 35, uncertain). The speaker remembers calling women his life and his nectar, then wasting whole days in pursuit of them. Worshipping at Kudandai, he discovers something his tongue can do for him, and even when his voice catches and his body streams with tears he will call Narayana day and night. In 7 he summons poets who praise people they hardly know to sing this name themselves, and in 10 he gives the devotees words for times of sorrow and ease alike.
+- **prabandham:1068-1077** (chapter 36). At Tiruvallikkeni in Mylai the poet has seen the one who stood before Partha’s chariot. A woman ordered into servitude cries for his grace, and an elephant caught by a crocodile raises its trunk and cries out. After telling how the lord spoke for the Pandavas, the poet calls him his own help.
+- **prabandham:1188-1197** (chapter 37, uncertain). The speaker tells Āli’s lord what has happened since he came into his servant’s mind. The one who reclined on the ocean has made his own red feet unforgettable, yet the worshipper who says twice that he will never let his guest leave ends by asking for a single word in answer to a thousand names.
+- **prabandham:1308-1317** (chapter 38). The speaker begins with a broad request to the dark lord of Tiruveḷḷakkuḷam to lift his distress. The keeper of cattle is asked to undo the singer’s own hard deeds in member 7. By member 9 the singer can give the lord the very words he longs to hear, a word of pity acknowledging him as his servant.
+- **prabandham:1428-1437** (chapter 39). The poet explains how he came through by praising the name of the serpent-bedded lord at southern Tirupper. He hears others praising there, and speaks the name every day himself, remembering the butter thief who sat within reach of a cowherd woman's short cord. By member 9 the lord of the ascetics' minds is in the poet's own mind.
+- **prabandham:1538-1547** (chapter 40, uncertain). At first each adventure of Nampi, from raising the earth as a boar to eating a cowherd woman’s butter, ends with the words for naming him, நமோநா ராயணமே. In member 6 the singer says it himself and asks his own people to say it too. The cowherds’ cry of refuge under the hail gives that invitation urgency before he asks his listeners to speak so that ‘our deeds’ may pass away.
+- **prabandham:1658-1667** (chapter 42). The mother asks the lord what her girl has stolen to deserve having her wrist bangles taken. From the moonlit courtyard the child points towards Kaṇṇapuram, and the mother follows the effects of that worship in her lost sleep, appetite and colour. By member 9 she is asking whether anyone who sees this worshipper can still reckon her a child.
+- **prabandham:1778-1787** (chapter 43). She tells a companion that the anril’s cry cuts worse than the iron of an arrow, though she has already bowed to Pullāṇi. She commissions the birds of the salt lagoon to tell him what hearing his story has done to her, and waits for the heart that followed him. By the ninth member all that keeps vigil with her is the tide.
+- **prabandham:1898-1907** (chapter 44). The singer asks his hearers if they have ever seen such a marvel. The one who swallowed seven seas, seven mountains and seven worlds, who strode across the earth and forbade Death's messengers to question his people, is the child the cowherd women have tied up today for eating butter. He stays there for all to see.
+- **prabandham:2022-2031** (chapter 45, uncertain). The speaker risks a rebuke to ask the lord whether he means to send him back into human birth. Fear moves from a tree on a riverbank to an ant caught in a stick burning at both ends, but at the flowering fields of Ali the speaker finds words to ask for grace, and the worm that will eat only neem gives him a figure for his own fidelity. At Arangam he asks the lord himself to tell him how to survive, before the signature promises that deeds cannot fasten on those who learn the ten.
+
+Between the two blind graders, 108 song re-tags gave κ 0.938 for voice, 0.952 for thinai and 0.795 for claim presence. School-tag Jaccard was 0.973.
+
+The rebuilt Atlas contains 44 books and 23,582 marked units. Chrome loaded all 11 group shards in 0.55 s. Nilai’s first graph beat displayed 959 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** The eleven Periya Thirumozhi chapters used the same song marking and grading briefs.
+
+The two printed volumes contain 1,084 pasurams and 7,341 verse lines in these chapters. Of the 108 marking units, 107 have ten pasurams. The remaining unit, 1,908–1,921, has fourteen. Its signature calls the songs ஈரேழும் (twice seven), and the printed local numbering runs from 10.7.1 to 10.7.14.
+
+The edition prints 1287 between 1486 and 1488, with the local sequence 6.4.9, 6.4.10 and 6.5.1. The existing canonical number 1487 is supported by both neighbours. In 1581 a malformed HTML break falls between the sixth and seventh verse lines. The core already preserves both lines. The number of 1748 shares a line with the work title. Once those layouts were accounted for, all 1,084 numbered blocks matched the HTML as well as its text mirror.
+
+The source has 48 literal Latin f characters, one Latin a and 23 underscores among 69 pasurams. The location list preserves the exact stanza and verse line of each occurrence. The words remain as printed, including where the missing or stray character leaves the reading doubtful.
+
+The five elements at 1,200 and 3,816 appear in the same Tamil sequence. At 1,200 a woman asks a bird to speak for her because the lord who is present in those elements withholds his tulasi. At 3,816 the discus-bearer receives praise from the immortals. At 1,316 and 3,756 two singers at different shrines give the lord the same line they want to hear from him, acknowledging “this one” as his servant. Each shared sequence occurs in exactly two of the 3,961 Prabandham records when spacing and punctuation are set aside. The echo references identify a verbal recurrence in an earlier registered work. The local witnesses establish its wording and the different speakers’ uses. The direction of historical borrowing is undetermined.
+
+Before any packets were dispatched, the source check found an English overlap with Hart in one proposed claim on 1,094. The new claim follows the Tamil in naming both places where the singer finds the bird-rider, at Talasayanam and within whoever thinks of him. The correction record identifies the original and its replacement by digest. The original wording reached no grader.
+
+In the clapping songs the whole fifth line of 1,894 also closes stanza 83 of Periyalvar Thirumozhi. A further shared signature line appears in 626, 1,127 and 1,767. It identifies a song as a garland of well-made words set to sweet music. The Atlas links the two named works at 626 and 1,127. The printed comparison also records 1,767 as a recurrence in Thirumangai’s own sequence. The source notes for this wave explicitly locate all 69 pasurams that have stray Latin characters or underscores.
+
+The two graders agreed on 103 of 105 proposals. Within Prabandham, 55/61 were sound (90.2%). Across groups, 41/44 were sound (93.2%). All seven comparisons with the Thirumurai were sound, above this wave’s within-group rate. One pairs the two voices of 1,992–2,001 with Tiruvasagam 257. A companion observes a bound cowherd child or a solitary god. Her respondent grants the observation, then asks what it tells her about the god’s power.
+
+Both graders accepted the word-for-word petition at 1,316 and 3,756. They divided on the charioteer’s staff in 1,148–1,157 and 172–181. One reader thought the father’s royal service illuminated the mother’s choice of a herding staff. The other pointed out that the mother has already explained what the staff is for when she tells the crow about the chariot. The recorded grade is weak. The two also divided on the proposed comparison of disillusion with family ties at 1,808–1,817 and Siddhar 14.
+
+Each grader matched nine of twelve historical grades and all twelve sound versus unsound decisions. Both moved the same two forced controls to weak and one weak control to forced. They agreed that the fourteen-member exchange in 1,908–1,921 uses several voices, including the child’s. They also agreed on the framing mother in the clapping song while differing on whether it makes a claim.
+
+All 85 Chrome checks passed. The five echo chips displayed the quoted Tamil and member number, and each opened the intended target. The new Tamil work heading linked to திருமங்கையாழ்வார். Searches at the start, middle and end of 1,888–1,897 opened the correct decade. All 108 readings, 1,084 pasurams and 105 strictest grades matched the published files. The graph has 16,246 links and 2,734 sound cross-group bridges. The full published directory is 80.2 MB, of which the twelve Atlas data files occupy 46.02 MB.

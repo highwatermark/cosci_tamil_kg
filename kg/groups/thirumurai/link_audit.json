@@ -16,10 +16,10 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1057,
-   "exact": 1033,
-   "exact_pct": 97.7,
-   "kappa_sound": 0.848,
+   "grade_pairs": 1089,
+   "exact": 1065,
+   "exact_pct": 97.8,
+   "kappa_sound": 0.856,
    "disagreements": 21
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 580,
-     "exact": 566,
-     "exact_pct": 97.6,
-     "kappa_sound": 0.85,
+     "grade_pairs": 607,
+     "exact": 593,
+     "exact_pct": 97.7,
+     "kappa_sound": 0.862,
      "disagreements": 14
     },
     "calibration": {
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1000
+     "gpt-6.2-astra": 1006
     }
    },
    "thiruvisaippa": {
@@ -105,8 +105,8 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 255,
-     "grade_pairs": 344,
-     "exact": 337,
+     "grade_pairs": 349,
+     "exact": 342,
      "exact_pct": 98.0,
      "kappa_sound": 0.852,
      "disagreements": 4
@@ -123,7 +123,7 @@
      "gpt-6.2-astra": 255
     },
     "grader_models": {
-     "gpt-6.2-astra": 544
+     "gpt-6.2-astra": 546
     }
    }
   },
@@ -139,8 +139,8 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 278,
-     "grade_pairs": 357,
-     "exact": 352,
+     "grade_pairs": 362,
+     "exact": 357,
      "exact_pct": 98.6,
      "kappa_sound": 0.918,
      "disagreements": 5
@@ -239,10 +239,10 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 120,
-     "exact": 117,
-     "exact_pct": 97.5,
-     "kappa_sound": 0.787,
+     "grade_pairs": 129,
+     "exact": 126,
+     "exact_pct": 97.7,
+     "kappa_sound": 0.788,
      "disagreements": 3
     },
     "calibration": {
@@ -364,10 +364,10 @@
     "teaches_failed": 9,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 329,
-     "exact": 322,
-     "exact_pct": 97.9,
-     "kappa_sound": 0.87,
+     "grade_pairs": 347,
+     "exact": 340,
+     "exact_pct": 98.0,
+     "kappa_sound": 0.887,
      "disagreements": 7
     },
     "calibration": {
@@ -3810,12 +3810,12 @@
    "b": "akananuru:264",
    "type": "same_image",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "In 273 the sky shoots rain as «மின்சரம்» before «அவரே» locates the absent lover in the king’s camp and «யானே» returns us to the sleepless speaker. In 264 the rain and the returning herds are visible at home, while «தம்நிலை அறிந்தனர் கொல்லோ» makes even the campers’ knowledge of their own elephant-ringed watch a question.",
-   "text_issue": "Akananuru 264, colophon and lines 10–15. The colophon allows the woman speaking to her friend or the reverse, and ‘நம்நிலை’ leaves both readings possible.",
+   "text_issue": "Akananuru 264, colophon and lines 10–15. The colophon allows the woman speaking to her friend or the reverse, and ‘நம்நிலை’ leaves both readings possible. | Akananuru 264 lines 10–15, «நம்நிலை» allows either speaking role given in the colophon. Both speak from the home side of the separation.",
    "chapter": 18,
    "book": "thirumurai11",
    "target_book": "akananuru",
@@ -3859,13 +3859,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave19",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave19",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "In 273 the sky shoots rain as «மின்சரம்» before «அவரே» locates the absent lover in the king’s camp and «யானே» returns us to the sleepless speaker. In 264 the rain and the returning herds are visible at home, while «தம்நிலை அறிந்தனர் கொல்லோ» makes even the campers’ knowledge of their own elephant-ringed watch a question.",
     "In 273 the sky shoots its drops as “மின்சரம்”, while “அவரே” and “யானே” distinguish the lover keeping watch from the woman lying awake. In 264 the rain brings the herdsmen home, but “தம்நிலை அறிந்தனர் கொல்லோ” leaves knowledge on the far side of the separation in doubt. The question works whether the woman or her companion voices it.",
     "In 273 the waiting speaker's sky shoots “விரிதுளி என்னும் மின்சரம்” while her lover remains among the “வேந்தன் பாசறை யோரே”. Akananuru uses the same camp phrase after the rains but asks “நம்நிலை அறியார் ஆயினும், தம்நிலை அறிந்தனர் கொல்லோ”. Whether the woman or her friend asks it, the question measures what those at home and in camp can know of each other.",
-    "In 273 the sky sends ‘விரிதுளி என்னும் மின்சரந்’ while the beloved is among the ‘வேந்தன் பாசறை யோரே’, so the distant fighting enters the waiting woman's weather. In 264 the rain brings the cattle home, but ‘நம்நிலை அறியார் ஆயினும், தம்நிலை அறிந்தனர் கொல்லோ’ preserves the distance to the camp encircled by elephants. The question works whether the lover or her companion voices it."
+    "In 273 the sky sends ‘விரிதுளி என்னும் மின்சரந்’ while the beloved is among the ‘வேந்தன் பாசறை யோரே’, so the distant fighting enters the waiting woman's weather. In 264 the rain brings the cattle home, but ‘நம்நிலை அறியார் ஆயினும், தம்நிலை அறிந்தனர் கொல்லோ’ preserves the distance to the camp encircled by elephants. The question works whether the lover or her companion voices it.",
+    "In 273 the woman sees the sky shooting விரிதுளி as arrows while அவரே and யானே divide the king’s camp from her sleepless vigil. In 264 rain and the returning herds lead to தம்நிலை அறிந்தனர் கொல்லோ, a question reaching out to the men in the வேந்தன் பாசறை. Whether the woman speaks to her companion or the companion speaks for them both, the question registers their distance.",
+    "In 273 the sky fires «மின்சரம்» and thunder beats a «முரசம்» where the speaker lies awake, while «அவரே» locates the beloved in the king’s camp. In 264 the season reaches the streets at home, but «நம்நிலை அறியார் ஆயினும், தம்நிலை அறிந்தனர் கொல்லோ» reaches in imagination to the elephant-ringed camp. The question works whether the woman speaks herself or her companion speaks to her."
    ],
    "within_group": false
   },
@@ -8858,7 +8878,7 @@
    "b": "thirumurai11:331",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "same_image",
    "teaches_holds": true,
@@ -8889,11 +8909,31 @@
      "grade": "weak",
      "better_type": "same_image",
      "teaches_holds": true
+    },
+    {
+     "run": "wave19",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave19",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Both questions concern the same divine mendicant before the same celestial audience. One speaker asks the skull-bearer ‘எள்காரே வானவர்கள்’, anticipating ridicule, while the other starts from ‘ஓட்டுண்பார்’ and wonders at ‘வானோர் வணங்குமா வந்து’. The change is in the spectator’s reading of the begging round.",
-    "In 565 the singer asks the skull-bearing lord «எள்காரே வானவர்கள்», anticipating how his begging might look to the gods. The observer in 331 already sees «வானோர் வணங்குமா வந்து» and wonders at it after «ஓட்டுண்பார்». Both questions concern the same divine beggar before the same audience."
+    "In 565 the singer asks the skull-bearing lord «எள்காரே வானவர்கள்», anticipating how his begging might look to the gods. The observer in 331 already sees «வானோர் வணங்குமா வந்து» and wonders at it after «ஓட்டுண்பார்». Both questions concern the same divine beggar before the same audience.",
+    "‘வெண்டலைகொண் டூர்திரிந்தால் எள்காரே வானவர்கள்’ asks the skull-bearing lord to consider how he might appear to celestial observers. ‘ஓட்டுண்பார் ஆனாலும் ... வானோர் வணங்குமா வந்து’ wonders at those observers coming to bow. Both questions concern the same mendicant scene, with a different status given to the spectators’ response.",
+    "வெண்டலைகொண் டூர்திரிந்தால் makes the lord's public begging the occasion for a question addressed to him about possible ridicule, எள்காரே. ஓட்டுண்பார் ஆனாலும் introduces the poet's wonder at the celestials actually coming to bow, வானோர் வணங்குமா வந்து. The spectators and the begging scene occupy the same domain in both."
    ],
    "within_group": true
   },
@@ -10482,12 +10522,12 @@
    "b": "tiruvasagam:324",
    "type": "same_image",
    "grade": "sound",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "In the dance-song “ஓர் பூக்குறையத்” explains why Māl puts his own eye “சேவடிமேல்” before receiving the discus. The address to the giver brings “மால்நயனம்” against the repeated “மலர்” and joins the floral language to “உன் பாத,” making the offering resemble its resting place.",
-   "text_issue": null,
+   "text_issue": "703 lines 1–2, the joins around the repeated «மலரணைந்து» allow more than one phrasing. The juxtaposition of flower, foot and eye survives.",
    "chapter": 48,
    "book": "thirumurai11",
    "target_book": "tiruvasagam",
@@ -10549,6 +10589,24 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave19",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave19",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
@@ -10557,7 +10615,9 @@
     "Addressing the giver of the discus, the first singer runs «உன் பாத மலர்» into «மால்நயன» through the recurrence of «மலரணைந்து». The dance singers supply the occasion, «ஓர் பூக்குறையத்», and the substitution, «தங்கண் இடந்தான் சேவடிமேல் சாத்தலுமே», that illuminate the first singer’s convergence of foot, flower and eye.",
     "The singers' ‘பங்கயம் ஆயிரம் பூவினிலோர் பூக்குறையத்’ gives the occasion for placing the eye ‘சேவடிமேல்’ before the gift of the discus. In the address to the supreme one, ‘உன் பாத மலரணைந்து மால்நயன மாகும்’ brings foot, flower and eye together. The repeated ‘மலர்’ makes the offering resemble the place it reaches.",
     "The dancers supply the occasion in “பூவினிலோர் பூக்குறையத்” and the substitution in “தங்கண் இடந்தான் சேவடிமேல் சாத்தலுமே”, immediately followed by the granting of the discus. The address to the giver in 703 binds “உன் பாத மலர்” to “மால்நயன” through successive repetitions of “மலரணைந்து”. The flower thus belongs to the description of both the offering and its destination.",
-    "‘பாத மலரணைந்து மால்நயன மாகும்’ brings the flower of the foot, the approaching offering and Mal's eye together before the gift of the discus. The dancers supply the missing numerical detail, ‘ஆயிரம் பூவினிலோர் பூக்குறையத்’, and follow the eye onto the red foot. That detail explains the substitution, while the repeated ‘மலர்’ in 703 draws attention to the likeness between gift and recipient's foot."
+    "‘பாத மலரணைந்து மால்நயன மாகும்’ brings the flower of the foot, the approaching offering and Mal's eye together before the gift of the discus. The dancers supply the missing numerical detail, ‘ஆயிரம் பூவினிலோர் பூக்குறையத்’, and follow the eye onto the red foot. That detail explains the substitution, while the repeated ‘மலர்’ in 703 draws attention to the likeness between gift and recipient's foot.",
+    "In addressing பரனே, the first singer runs பாத மலர் into மால்நயனம் and returns to மலர் again as Māl seeks the discus. The dancers supply the occasion for that convergence in ஓர் பூக்குறையத் and specify what he laid on the red foot, தங்கண் இடந்தான். The flower can describe the receiving foot as well as the offering the eye replaces.",
+    "In the game-song «பூவினிலோர் பூக்குறையத்» motivates Mal’s placing his eye «சேவடிமேல்», immediately followed by the discus. The singer addressing the giver in 703 brings «பாத மலர்», «மால்நயன» and the recurring «மலரணைந்து» together, making the offering answer to the floral description of the foot."
    ],
    "within_group": true
   },
@@ -28882,7 +28942,7 @@
    "b": "tirumanthiram:2980",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -28896,6 +28956,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave8",
    "grades": [
+    {
+     "run": "wave19",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave19",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave8",
      "grader": "g1",
@@ -28916,6 +28994,8 @@
     }
    ],
    "reasons": [
+    "‘என்புஉருகிப் பாடுகின்றிலை’ is one accusation among the failures for which the singer calls his heart ‘பிண நெஞ்சே’. ‘அன்புள் உருகி’ and ‘என்பும் உருக இராப்பகல் ஏத்துவன்’ give a worshipper’s positive account of precisely the bodily responsiveness the first singer misses.",
+    "‘என்புஉருகிப் பாடுகின்றிலை’ is one failure among many for which the singer calls his own heart ‘பிண நெஞ்சே’. The other singer puts ‘அன்புள் உருகி’ beside ‘என்பும் உருக இராப்பகல் ஏத்துவன்’, claiming a response to love that reaches even the bones and endures through day and night.",
     "‘என்புஉருகிப் பாடுகின்றிலை’ is one of the singer's charges against his ‘பிண நெஞ்சே’, a heart as unresponsive as a corpse. The other singer's ‘என்பும் உருக இராப்பகல் ஏத்துவன்’ gives the positive counterpart in his own body, where love moves even the bones as he praises.",
     "என்புஉருகிப் பாடுகின்றிலை is one of the singer’s charges against his பிண நெஞ்சே, a heart unresponsive even in song. The other singer couples அன்புள் உருகி with என்பும் உருக இராப்பகல் ஏத்துவன், giving the first singer’s missing act a bodily form and a duration."
    ],

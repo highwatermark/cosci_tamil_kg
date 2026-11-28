@@ -20,10 +20,10 @@
   "teaches_failed": 425,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 907,
-   "exact": 655,
+   "grade_pairs": 914,
+   "exact": 660,
    "exact_pct": 72.2,
-   "kappa_sound": 0.568,
+   "kappa_sound": 0.567,
    "disagreements": 104
   },
   "calibration": {
@@ -47,10 +47,10 @@
     "teaches_failed": 139,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 111,
-     "exact": 80,
-     "exact_pct": 72.1,
-     "kappa_sound": 0.452,
+     "grade_pairs": 118,
+     "exact": 85,
+     "exact_pct": 72.0,
+     "kappa_sound": 0.494,
      "disagreements": 19
     },
     "calibration": {
@@ -67,7 +67,7 @@
     "grader_models": {
      "opus": 418,
      "sonnet": 13,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 6
     }
    },
    "akananuru": {
@@ -280,10 +280,10 @@
     "teaches_failed": 207,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 401,
-     "exact": 279,
+     "grade_pairs": 408,
+     "exact": 284,
      "exact_pct": 69.6,
-     "kappa_sound": 0.479,
+     "kappa_sound": 0.477,
      "disagreements": 53
     },
     "calibration": {
@@ -4193,7 +4193,7 @@
    "b": "kuruntokai:349",
    "type": "tension",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -4207,6 +4207,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave19",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave19",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -4236,6 +4254,8 @@
     }
    ],
    "reasons": [
+    "‘இரக்குவன் அல்லேன் ... கொண்டஇவள் நலனே’ lets a speaker acting for another woman demand restitution from the shore lord without feeling she begs. In ‘கொள்வாம் என்றி தோழி’ the beloved quotes the friend’s proposal, then measures ‘கொடுத்தவை தா’ against losing her life. The speakers can thus disagree over whether it is honourable to demand beauty back, according to how they understand its transfer.",
+    "Speaking for இவள், the friend denies begging and demands கொண்டஇவள் நலனே from the man who took it. கொள்வாம் என்றி தோழி puts the recovery proposal in the companion's mouth again, but the woman's question about saying கொடுத்தவை தா makes the same demand unbearable when she considers herself the giver. The tension concerns the right to ask for beauty back in these two exchanges.",
     "Two claims about the demand 'give back her beauty' clash. The friend of 159 makes it while denying it is begging (நின்ஒன்று இரக்குவன் அல்லேன் தந்தனை சென்மோ கொண்டஇவள் நலனே). The heroine of 349 rejects that very proposal (கொள்வாம் என்றி தோழி) as worse than death, because it is asking back what was given to beggars (இரந்தோர் வேண்டிய கொடுத்தவை தா). The begging frame is engaged on both sides.",
     "A defensible tension on one demand: Ainkurunuru 159's friend says she is not begging (நின் ஒன்று இரக்குவன் அல்லேன்) and orders the beauty returned (தந்தனை சென்மோ கொண்ட இவள் நலனே), while Kuruntokai 349's heroine rejects her friend's proposal to take it back as asking a gift back from those who begged (இரந்தோர் வேண்டிய கொடுத்தவை தா), worse than losing life. The reading the conflict depends on is stated.",
     "Ainkurunuru 159 asks he 'give back' (தந்தனை சென்மோ) with no speaker named; Kuruntokai 349 (கொள்வாம் என்றி தோழி ... கொடுத்தவை தாவென் சொல்லினும்) is a different woman in a different case and its last clause is ambiguous. Different situations, not incompatible claims about one thing."

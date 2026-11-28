@@ -20,11 +20,11 @@
   "teaches_failed": 924,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 441,
-   "exact": 301,
-   "exact_pct": 68.3,
-   "kappa_sound": 0.559,
-   "disagreements": 82
+   "grade_pairs": 462,
+   "exact": 310,
+   "exact_pct": 67.1,
+   "kappa_sound": 0.572,
+   "disagreements": 83
   },
   "calibration": {
    "links": 388,
@@ -47,11 +47,11 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 118,
-     "exact": 75,
-     "exact_pct": 63.6,
-     "kappa_sound": 0.273,
-     "disagreements": 30
+     "grade_pairs": 123,
+     "exact": 76,
+     "exact_pct": 61.8,
+     "kappa_sound": 0.277,
+     "disagreements": 31
     },
     "calibration": {
      "links": 244,
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 16
+     "gpt-6.2-astra": 18
     }
    },
    "kundalakesi": {
@@ -152,10 +152,10 @@
     "teaches_failed": 105,
     "agreement": {
      "links_graded_more_than_once": 63,
-     "grade_pairs": 123,
-     "exact": 93,
-     "exact_pct": 75.6,
-     "kappa_sound": 0.637,
+     "grade_pairs": 139,
+     "exact": 101,
+     "exact_pct": 72.7,
+     "kappa_sound": 0.667,
      "disagreements": 19
     },
     "calibration": {
@@ -172,7 +172,7 @@
     "grader_models": {
      "opus": 448,
      "sonnet": 7,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 8
     }
    },
    "valayapathi": {
@@ -224,11 +224,11 @@
     "teaches_failed": 91,
     "agreement": {
      "links_graded_more_than_once": 21,
-     "grade_pairs": 58,
-     "exact": 42,
-     "exact_pct": 72.4,
-     "kappa_sound": 0.337,
-     "disagreements": 9
+     "grade_pairs": 63,
+     "exact": 43,
+     "exact_pct": 68.3,
+     "kappa_sound": 0.352,
+     "disagreements": 10
     },
     "calibration": {
      "links": 308,
@@ -304,10 +304,10 @@
     "teaches_failed": 341,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 160,
-     "exact": 101,
-     "exact_pct": 63.1,
-     "kappa_sound": 0.464,
+     "grade_pairs": 176,
+     "exact": 109,
+     "exact_pct": 61.9,
+     "kappa_sound": 0.482,
      "disagreements": 30
     },
     "calibration": {
@@ -15793,8 +15793,8 @@
    "b": "tirumanthiram:1527",
    "type": "tension",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "1240 only calls the god one who cut away the ghati karmas (காதிகண் அரிந்த); it does not say the worshipper's release comes from his own effort. 1527 does say grace as guru frees the soul (சத்தி குருவென வந்து ... தன்செயல் அற்றால்). A Jain-Saiva divide on this exists, but the epic verse does not state its side, so the claim that it 'carries a doctrine of self-won release' is an inference.",
@@ -15807,6 +15807,24 @@
    "marker_model": "opus",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave19",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave19",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -15827,6 +15845,8 @@
     }
    ],
    "reasons": [
+    "Even taking ‘காதிகண் ணரிந்த’ as the god’s destruction of his own karmas, ‘கோயி றான்வலங் கொண்டு’ describes what Civakan does at the temple and leaves the means of his release open. ‘இன்னருட் சத்தி குருவென வந்து’ expressly identifies an agent in another soul’s liberation, so the asserted disagreement depends on supplying an exclusive doctrine of self-effort to the first scene.",
+    "Even granting that ‘காதிகண் ணரிந்த’ concerns the god's own karmas, the worshipper's action here is ‘கோயி றான்வலங் கொண்டு’, circling his temple. Tirumular describes grace coming ‘குருவென’ and impurities ending, ‘திரிமலந் தீர்ந்து’. The circumambulation supplies no competing account of how the worshipper achieves release or whether help is available to him.",
     "1240 only calls the god one who cut away the ghati karmas (காதிகண் அரிந்த); it does not say the worshipper's release comes from his own effort. 1527 does say grace as guru frees the soul (சத்தி குருவென வந்து ... தன்செயல் அற்றால்). A Jain-Saiva divide on this exists, but the epic verse does not state its side, so the claim that it 'carries a doctrine of self-won release' is an inference.",
     "1240 calls the god காதிகண் ணரிந்த, the one who cut away his own ghati karmas; Tirumanthiram 1527 has grace come குருவென வந்து and the soul's agency end (தன்செய லற்றால்). The epic verse says nothing about how the worshipper is released, so the incompatibility is drawn from general doctrine and not from what the two verses claim."
    ],
@@ -59199,7 +59219,7 @@
    "b": "kural:55",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -59213,6 +59233,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave19",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave19",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -59233,6 +59271,8 @@
     }
    ],
    "reasons": [
+    "தெய்வம் தொழாஅள் identifies whom the wife worships, without assigning her a rank below the gods, and பெய்யெனப் பெய்யும் makes rain answer her word. Kavunthi calls this particular woman இத்தெய்வம் and asks Maadari about a country where chaste wives live and கொற்றம் சிதையாது. That extends the consequences to kingship, but the saying gives no condition on the wife’s command and recounts no destruction of a city.",
+    "«கொழுநன் தொழுதெழுவாள்» specifies whom the wife worships, and «பெய்யெனப் பெய்யும்» gives her word effect. Kavunthi calls Kannaki «இத்தெய்வம்» and asks Maadari to recall a saying that includes «வேந்தர் கொற்றம் சிதையாது», extending the benefits to the realm. The couplet assigns no rank below the gods, and the saying promises continuing victory without describing the city’s destruction.",
     "Kavunthi's saying (வானம் பொய்யாது ... வேந்தர் கொற்றம் சிதையாது பத்தினிப் பெண்டிர் இருந்த நாடு) does extend the chaste wife's power from rain to the king's victory, a real qualification. But the teaches says the couplet 'keeps the wife below the gods', when தெய்வம் தொழாஅள் sets her apart from god-worship, not beneath the gods. The epic-side gain claims the Kural as the saying's 'source', which the text, calling it அத்தகு நல்லுரை, does not establish.",
     "Kavunthi's saying (வானம் பொய்யாது ... நீணில வேந்தர் கொற்றம் சிதையாது பத்தினிப் பெண்டிர் இருந்தநா டென்னும் அத்தகு நல்லுரை) and her இத்தெய்வம் do extend the wife's power from rain to the king's victory beside Kural 55. But the teaches sentence's claim that the couplet 'keeps the wife below the gods' is not in தெய்வம் தொழாஅள் கொழுநன் தொழுதெழுவாள், which sets her apart from worshipping gods, not beneath them."
    ],
@@ -63161,12 +63201,12 @@
    "b": "kural:380",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The teaches says Kannaki 'keeps the burning of Madurai as her own act', but the unit says only that she lost her husband when வல்வினை வந்து உருத்தகாலை and that Madurai and its kingship came to ruin. கடுவினையேன் is most naturally the common self-description 'I of harsh fate', not a claim of agency. The 'fate and agent together' reading stretches one word.",
-   "text_issue": "Silappathikaram line 6 leaves the force of கடுவினையேன் open. No verb in her answer assigns the city's destruction to her.",
+   "text_issue": "Silappathikaram line 6 leaves the force of கடுவினையேன் open. No verb in her answer assigns the city's destruction to her. | Epic line 6, «கடுவினையேன்» associates the speaker with grievous deeds or their burden without identifying a particular deed she performed.",
    "chapter": 31,
    "book": "silappathikaram",
    "target_book": "kural",
@@ -63190,6 +63230,24 @@
      "model": "gpt-6.2-astra",
      "role": "calibration",
      "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave19",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave19",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
      "better_type": null,
      "teaches_holds": false
     },
@@ -63224,6 +63282,8 @@
    "reasons": [
     "The couplet says fate arrives first even when someone devises another course, «சூழினுந் தான்முந் துறும்». In the hill women's account Kannaki says «வல்வினைவந் துருத்தகாலைக் கணவனையங்கு இழந்து» and calls herself «கடுவினையேன்». Neither phrase claims the burning as her own act or supplies an exception to fate's priority.",
     "Asked who she is, Kannaki says வல்வினைவந் துருத்தகாலைக் கணவனையங்கு இழந்துபோந்த and calls herself கடுவினையேன். This associates her with grievous deeds or their burden, but supplies no assertion that she burned Madurai, and no case in which a human device limits the couplet's தான்முந் துறும்.",
+    "Answering the hill women, Kannaki says that வல்வினை pressed upon her and calls herself கடுவினையேன். The act she explicitly recounts is losing her husband and coming away, கணவனையங்கு இழந்துபோந்த. She never says here that she burned Madurai, so her self-description supplies no clear limit to the couplet’s தான்முந் துறும், fate arriving ahead of any expedient.",
+    "The couplet gives fate priority even over a devised alternative, «சூழினுந் தான்முந் துறும்». Answering the hill women, Kannaki says «வல்வினைவந் துருத்தகாலை» and identifies herself as «கடுவினையேன்», but her first-person account specifies losing her husband. She never says here that she burned Madurai or that her action limits fate’s priority.",
     "The teaches says Kannaki 'keeps the burning of Madurai as her own act', but the unit says only that she lost her husband when வல்வினை வந்து உருத்தகாலை and that Madurai and its kingship came to ruin. கடுவினையேன் is most naturally the common self-description 'I of harsh fate', not a claim of agency. The 'fate and agent together' reading stretches one word.",
     "The link turns on கடுவினையேன் as 'the woman of cruel deeds' who owns the burning. In வல்வினைவந் துருத்தகாலைக் கணவனையங்கு இழந்துபோந்த கடுவினையேன் the word reads at least as naturally as 'I, of harsh fate', the one the strong deed struck. The claim that she 'keeps the burning as her own act' and 'does not hide behind' fate stretches one word.",
     "Kannaki blames strong karma (வல்வினை வந்துருத்த) and calls herself கடுவினையேன், which agrees with the couplet's ஊழ் priority. Her burning of Madurai is not in these lines, so the claim that she keeps it as her own deed is unsupported."
