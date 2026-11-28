@@ -17,6 +17,9 @@ summaries).
 | Epics, minor | Soolamani, Neelakesi, Naga Kumara, Udayana Kumara, Yasodhara | Jain doctrine and debate | as for the great epics, plus doctrine claims |
 | Devotional and mystic | Tirumanthiram, Thiruppugazh, Siddhar songs | inner divinity, yoga, devotion, critique of ritual | siddhar-layers lexicon and the stance field |
 | Grammar | Tholkappiyam | the theory of meaning itself | used as the frame; its nurpas are cited, not linked |
+| Thirumurai, the Nayanmars | Thevaram, Tiruvasagam, Thirukkovaiyar, Thiruvisaippa and Thiruppallandu, Thirumurai 11, Periya Puranam | how a devotee speaks to Siva, and how another poet tells that devotee's life | song voice and claims, akam situations in the kovai, cast and events in the lives |
+| Divya Prabandham, the Alvars | the 25 works in the mirrored Prabandham | how an Alvar addresses the god, a companion, or a community at a particular shrine | song voice, akam situation, place and claims, read by decade where the work has decades |
+| Vallalar and Bharathiyar | Thiruvarutpa and Bharathiyar's poetry | compassion, caste, worship, freedom and the uses of earlier Tamil verse | song voice, claims and verbal echoes, with narrative units for Kuyil Paattu and Panchali Sabatham |
 
 **Bridges between groups that we test.** Each candidate bridge is graded blind, and a bridge
 counts only if it beats the within-group baseline:

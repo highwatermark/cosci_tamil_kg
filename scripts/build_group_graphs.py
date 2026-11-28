@@ -56,7 +56,8 @@ GROUP_NAMES = {  # docs/corpus-groups.md, in its order
     "ettuthogai_devotional": "Ettuthogai, devotional", "pattupattu": "Pattupattu",
     "ethics": "Pathinenkilkanakku, ethics", "kilkanakku_akam": "Pathinenkilkanakku, akam",
     "epics_great": "Epics, great", "epics_minor": "Epics, minor",
-    "devotional": "Devotional and mystic", "grammar": "Grammar"}
+    "devotional": "Devotional and mystic", "thirumurai": "Thirumurai, the Nayanmars",
+    "prabandham": "Divya Prabandham, the Alvars", "modern": "Vallalar and Bharathiyar", "grammar": "Grammar"}
 LINK_TYPES = {"tension", "agrees", "develops", "qualifies", "same_image", "parallel_domain"}
 
 
@@ -188,12 +189,12 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
         return n
 
     for book in books:
-        fs = field_set(book)
         chs = chapters_of(book)
         for path in sorted((THEMES / book).glob("ch*.json")):
             ch = json.loads(path.read_text(encoding="utf-8"))
             number = ch["chapter_no"]
             meta = chs.get(number, {})
+            fs = bm.chapter_fieldset(book, number) if book in bm.NEW else field_set(book)
             chapter_id = f"{book}-chapter:{number}"
             cast = {p["id"]: p for p in ch.get("cast") or [] if isinstance(p, dict) and p.get("id")}
             nodes.append({"id": chapter_id, "type": "Chapter", "book": book, "group": group, "number": number,
@@ -246,6 +247,9 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
                 elif fs == "ethics":
                     node |= {k: mark.get(k) for k in ("domain", "domain_note", "count_word", "pazhamozhi", "norm")}
                     node["items"] = len(mark.get("items") or [])
+                elif fs == "song":
+                    node.update({key: mark[key] for key in ("voice", "voice_note", "akam_frame", "deity", "place")
+                                 if key in mark})
                 else:
                     node |= {"speaker": mark.get("speaker"), "event": mark.get("event"), "unit_note": mark.get("unit_note"),
                              "claims": len(mark.get("claims") or []), "echoes": len(mark.get("echoes") or [])}
@@ -305,6 +309,20 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
                                 edge |= {"act": obj.get("act"), "sense": obj.get("sense")}
                             edges.append(edge)
                 # ethics: items and norms
+                if fs == "song":
+                    for kind in ("deity", "place"):
+                        if name := mark.get(kind):
+                            eid = f"entity:{kind}:{name}"
+                            aux_node(eid, {"id": eid, "type": "Entity", "kind": kind, "name": name})["verses"].add(vid)
+                            edges.append({"s": vid, "p": "NAMES", "o": eid, "entity_type": kind,
+                                          "basis": "text", "status": "proposed"})
+                    if polemic := mark.get("polemic"):
+                        name = polemic["target"]
+                        eid = f"entity:polemic_target:{name}"
+                        aux_node(eid, {"id": eid, "type": "Entity", "kind": "polemic_target",
+                                       "name": name})["verses"].add(vid)
+                        edges.append({"s": vid, "p": "POLEMIC", "o": eid, "line": polemic["line"],
+                                      "basis": "text", "status": "proposed"})
                 for pos, it in enumerate(mark.get("items") or [], 1):
                     if not isinstance(it, dict):
                         continue
@@ -452,6 +470,8 @@ def main():
         books = by_group.get(group, [])
         members = sorted(b for b, g in GROUP.items() if g == group and
                          (b in books or b in EXISTING or group == "grammar"))
+        if not members:
+            continue
         entry = {"name": GROUP_NAMES[group], "books": members, "built_here": books,
                  "kept_graphs": {b: f"kg/{b}/" for b in members if b in EXISTING},
                  "field_sets": sorted({field_set(b) for b in books})}
@@ -459,6 +479,7 @@ def main():
             entry["note"] = "The Tholkappiyam is the frame for marking: its nurpas are cited, not linked."
         if books:
             nodes, edges, links = build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, units)
+            entry["field_sets"] = sorted({n["field_set"] for n in nodes if n["type"] == "Verse"})
             all_links += links
             entry |= {"nodes": f"kg/groups/{group}/nodes.jsonl", "edges": f"kg/groups/{group}/edges.jsonl",
                       "audit": f"kg/groups/{group}/link_audit.json",
@@ -486,7 +507,7 @@ def main():
         "note": ("Sound% of graded links by group pair, the marked books' links and the five kept graphs' links "
                  "together. Within-group pairs (a|a) are the baseline a bridge has to beat. Unordered pairs count "
                  "links in both directions; directed pairs are proposer group|target group."),
-        "groups": list(GROUP_NAMES), "pairs": und, "directed": dirc, "within": within,
+        "groups": list(index), "pairs": und, "directed": dirc, "within": within,
         "bridges": {"links": len(bridges), "sound": sum(b["grade"] == "sound" for b in bridges),
                     "sound_pct": merge.pct(sum(b["grade"] == "sound" for b in bridges),
                                            sum(b["grade"] != "not_audited" for b in bridges))},

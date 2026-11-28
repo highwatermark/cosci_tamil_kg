@@ -18,7 +18,8 @@ def svg_open(w, h, label):
 # 1. sound% by group (horizontal bars)
 GN = {'ettuthogai_akam': 'Ettuthogai akam', 'ettuthogai_puram': 'Ettuthogai puram', 'ettuthogai_devotional': 'Paripadal',
       'pattupattu': 'Pattupattu', 'ethics': 'Ethics (10 works)', 'kilkanakku_akam': 'Kilkanakku akam',
-      'epics_great': 'Great epics', 'epics_minor': 'Minor epics', 'devotional': 'Devotional (kept)'}
+      'epics_great': 'Great epics', 'epics_minor': 'Minor epics', 'devotional': 'Devotional (kept)',
+      'thirumurai': 'Thirumurai', 'prabandham': 'Divya Prabandham', 'modern': 'Vallalar and Bharathiyar'}
 bg = sorted(audit['by_group'].items(), key=lambda kv: -kv[1]['sound_pct'])
 def bar_groups():
     w, lab, top, rowh = 640, 150, 30, 30
