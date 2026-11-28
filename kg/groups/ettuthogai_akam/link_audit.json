@@ -20,10 +20,10 @@
   "teaches_failed": 423,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 828,
-   "exact": 609,
-   "exact_pct": 73.6,
-   "kappa_sound": 0.576,
+   "grade_pairs": 845,
+   "exact": 626,
+   "exact_pct": 74.1,
+   "kappa_sound": 0.585,
    "disagreements": 101
   },
   "calibration": {
@@ -83,10 +83,10 @@
     "teaches_failed": 112,
     "agreement": {
      "links_graded_more_than_once": 92,
-     "grade_pairs": 496,
-     "exact": 385,
-     "exact_pct": 77.6,
-     "kappa_sound": 0.681,
+     "grade_pairs": 513,
+     "exact": 402,
+     "exact_pct": 78.4,
+     "kappa_sound": 0.692,
      "disagreements": 36
     },
     "calibration": {
@@ -103,7 +103,7 @@
     "grader_models": {
      "opus": 443,
      "sonnet": 19,
-     "gpt-6.2-astra": 6
+     "gpt-6.2-astra": 8
     }
    },
    "kalittokai": {
@@ -277,10 +277,10 @@
     "teaches_failed": 206,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 349,
-     "exact": 247,
-     "exact_pct": 70.8,
-     "kappa_sound": 0.495,
+     "grade_pairs": 366,
+     "exact": 264,
+     "exact_pct": 72.1,
+     "kappa_sound": 0.514,
      "disagreements": 51
     },
     "calibration": {
@@ -19870,7 +19870,7 @@
    "b": "akananuru:152",
    "type": "same_image",
    "grade": "sound",
-   "graders": 8,
+   "graders": 10,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -19955,6 +19955,24 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave9",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave9",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
@@ -19965,7 +19983,9 @@
     "Two poets liken the woman's scent to the kaanthal of Nalli's slopes. Kapilar has நள்ளி நளிமுகை உடைந்த நறுங்கார் அடுக்கத்து ... காந்தள் ... நாறும் நறுநுதல், and Paranar has நள்ளி சோலை அடுக்கத்துச் சுரும்புஉண விரிந்த கடவுட் காந்தள் ... ஆய்மலர் நாறி. The patron's name together with the flower makes this a distinctive shared image.",
     "Kapilar's நள்ளி நளிமுகை உடைந்த நறுங்கார் அடுக்கத்து ... காந்தள் ... புதுமலர் நாறும் நறுநுதல் and Paranar's நள்ளி சோலை அடுக்கத்து ... கடவுட் காந்தள் ... ஆய்மலர் நாறி both make the kaanthal of Nalli's slopes the measure of the woman's fragrance. Two poets using the patron's hill and flower gives a meaningful shared image, and teaches says so specifically.",
     "Both poems liken the woman's scent to the kaanthal of Nalli's slopes: நள்ளி ... நறுங்கார் அடுக்கத்து ... காந்தள் ... புதுமலர் நாறும் நறுநுதல் in 238 and நள்ளி சோலை அடுக்கத்து ... கடவுட் காந்தள் ... ஆய்மலர் நாறி in 152. Two poets (Kapilar, Paranar) using the same patron's hill for the same feature shows the image was a fixed one.",
-    "Both akam poems by different poets (Kapilar, Paranar) measure the woman's scent by the kaanthal of Nalli's slopes (238 நள்ளி ... அடுக்கத்து ... காந்தள் ... நாறும் நறு நுதல்; 152 நள்ளி சோலை அடுக்கத்து ... கடவுட் காந்தள் ... நாறி). A patron's name carried into the image in two hands is a specific, real connection."
+    "Both akam poems by different poets (Kapilar, Paranar) measure the woman's scent by the kaanthal of Nalli's slopes (238 நள்ளி ... அடுக்கத்து ... காந்தள் ... நாறும் நறு நுதல்; 152 நள்ளி சோலை அடுக்கத்து ... கடவுட் காந்தள் ... நாறி). A patron's name carried into the image in two hands is a specific, real connection.",
+    "The friend asking the hill man for a remedy in 238 evokes Nalli's flowering “காந்தள்” in the woman's “நறு நுதற்கே”. In 152 the departing lover speaking to his heart again names “நள்ளி சோலை அடுக்கத்து” and “கடவுட் காந்தள்” among the blossoms evoking her scent. The named slope and flower form a repeatable comparison across these two poems, serving the friend's appeal in one and the lover's recollection in the other.",
+    "In 238 the friend asks the departing man for a cure for the ‘நறு நுதல்’, evoking the newly opened ‘காந்தள்’ on Nalli's slopes. In 152 the man's recollection again specifies ‘நள்ளி சோலை அடுக்கத்து’ and ‘கடவுட் காந்தள்’ among the fragrant flowers before returning to his trembling distress. The recurrence supports an identifiable association between patron, hillside flower and beloved even as the fragrance serves different speakers."
    ],
    "within_group": true
   },

@@ -17,11 +17,11 @@
   "teaches_failed": 168,
   "agreement": {
    "links_graded_more_than_once": 148,
-   "grade_pairs": 766,
-   "exact": 578,
-   "exact_pct": 75.5,
-   "kappa_sound": 0.675,
-   "disagreements": 61
+   "grade_pairs": 775,
+   "exact": 579,
+   "exact_pct": 74.7,
+   "kappa_sound": 0.659,
+   "disagreements": 62
   },
   "calibration": {
    "links": 268,
@@ -79,11 +79,11 @@
     "teaches_failed": 142,
     "agreement": {
      "links_graded_more_than_once": 122,
-     "grade_pairs": 691,
-     "exact": 529,
-     "exact_pct": 76.6,
-     "kappa_sound": 0.7,
-     "disagreements": 50
+     "grade_pairs": 700,
+     "exact": 530,
+     "exact_pct": 75.7,
+     "kappa_sound": 0.682,
+     "disagreements": 51
     },
     "calibration": {
      "links": 84,
@@ -99,7 +99,7 @@
     "grader_models": {
      "opus": 639,
      "sonnet": 25,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 6
     }
    }
   },
@@ -193,11 +193,11 @@
     "teaches_failed": 65,
     "agreement": {
      "links_graded_more_than_once": 54,
-     "grade_pairs": 221,
-     "exact": 176,
-     "exact_pct": 79.6,
-     "kappa_sound": 0.556,
-     "disagreements": 19
+     "grade_pairs": 230,
+     "exact": 177,
+     "exact_pct": 77.0,
+     "kappa_sound": 0.508,
+     "disagreements": 20
     },
     "calibration": {
      "links": 220,
@@ -11401,8 +11401,8 @@
    "b": "purananuru:192",
    "type": "tension",
    "grade": "sound",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The same word sets them against each other: இன்னாது அம்ம இவ்வுலகம் (194) and முனிவின் இன்னாதென்றலும் இலமே (192). As judgments of the world they conflict on the plain reading; the teaches (protest and equanimity side by side in one anthology) is true and specific.",
@@ -11450,13 +11450,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave9",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave9",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The same word sets them against each other: இன்னாது அம்ம இவ்வுலகம் (194) and முனிவின் இன்னாதென்றலும் இலமே (192). As judgments of the world they conflict on the plain reading; the teaches (protest and equanimity side by side in one anthology) is true and specific.",
     "The same word stands in opposed verdicts: இன்னாது அம்ம இவ்வுலகம் with the maker blamed (படைத்தோன் ... பண்பிலாளன்) in 194, against இன்னாதென்றலும் இலமே in 192. On the reading of both as judgments of the world they are incompatible, and the teaches (protest and equanimity side by side) is specific.",
     "The same word carries opposite verdicts: 194 இன்னாது அம்ம இவ் வுலகம், blaming the maker (படைத்தோன் ... பண்பிலாளன்), against 192 இன்னா தென்றலும் இலமே. 194's last line (இனிய காண்க) softens it, but the judgment itself is incompatible, as the note says.",
-    "The same word carries opposite verdicts: இன்னாது அம்ம இவ் வுலகம் in 194 against முனிவின் இன்னாது என்றலும் இலமே in 192. On the plain reading these are incompatible judgments of the world, even though 194 also counsels seeking the sweet (இனிய காண்க)."
+    "The same word carries opposite verdicts: இன்னாது அம்ம இவ் வுலகம் in 194 against முனிவின் இன்னாது என்றலும் இலமே in 192. On the plain reading these are incompatible judgments of the world, even though 194 also counsels seeking the sweet (இனிய காண்க).",
+    "194 judges a world containing simultaneous celebration and mourning, “இன்னாது அம்ம, இவ் வுலகம்,” then urges those who understand it to seek sweetness. The qualification “முனிவின்” in 192 matters: declining to call life bitter out of vexation is a different response to grief, but it can coexist with recognizing the harshness that 194 describes.",
+    "The witness to simultaneous celebration and mourning calls the world ‘இன்னாது’ and urges those who understand it to seek sweetness, ‘இனிய காண்க’. The speaker of 192 declines to call life bitter ‘முனிவின்’, giving a different response to grief without denying the harsh conjunction observed in 194."
    ],
    "within_group": true
   },

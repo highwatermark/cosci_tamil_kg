@@ -17,11 +17,11 @@
   "teaches_failed": 298,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1242,
-   "exact": 948,
-   "exact_pct": 76.3,
-   "kappa_sound": 0.678,
-   "disagreements": 95
+   "grade_pairs": 1268,
+   "exact": 966,
+   "exact_pct": 76.2,
+   "kappa_sound": 0.672,
+   "disagreements": 96
   },
   "calibration": {
    "links": 264,
@@ -6610,7 +6610,7 @@
    "b": "akananuru:152",
    "type": "same_image",
    "grade": "sound",
-   "graders": 8,
+   "graders": 10,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -6695,6 +6695,24 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave9",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave9",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
@@ -6705,7 +6723,9 @@
     "Two poets liken the woman's scent to the kaanthal of Nalli's slopes. Kapilar has நள்ளி நளிமுகை உடைந்த நறுங்கார் அடுக்கத்து ... காந்தள் ... நாறும் நறுநுதல், and Paranar has நள்ளி சோலை அடுக்கத்துச் சுரும்புஉண விரிந்த கடவுட் காந்தள் ... ஆய்மலர் நாறி. The patron's name together with the flower makes this a distinctive shared image.",
     "Kapilar's நள்ளி நளிமுகை உடைந்த நறுங்கார் அடுக்கத்து ... காந்தள் ... புதுமலர் நாறும் நறுநுதல் and Paranar's நள்ளி சோலை அடுக்கத்து ... கடவுட் காந்தள் ... ஆய்மலர் நாறி both make the kaanthal of Nalli's slopes the measure of the woman's fragrance. Two poets using the patron's hill and flower gives a meaningful shared image, and teaches says so specifically.",
     "Both poems liken the woman's scent to the kaanthal of Nalli's slopes: நள்ளி ... நறுங்கார் அடுக்கத்து ... காந்தள் ... புதுமலர் நாறும் நறுநுதல் in 238 and நள்ளி சோலை அடுக்கத்து ... கடவுட் காந்தள் ... ஆய்மலர் நாறி in 152. Two poets (Kapilar, Paranar) using the same patron's hill for the same feature shows the image was a fixed one.",
-    "Both akam poems by different poets (Kapilar, Paranar) measure the woman's scent by the kaanthal of Nalli's slopes (238 நள்ளி ... அடுக்கத்து ... காந்தள் ... நாறும் நறு நுதல்; 152 நள்ளி சோலை அடுக்கத்து ... கடவுட் காந்தள் ... நாறி). A patron's name carried into the image in two hands is a specific, real connection."
+    "Both akam poems by different poets (Kapilar, Paranar) measure the woman's scent by the kaanthal of Nalli's slopes (238 நள்ளி ... அடுக்கத்து ... காந்தள் ... நாறும் நறு நுதல்; 152 நள்ளி சோலை அடுக்கத்து ... கடவுட் காந்தள் ... நாறி). A patron's name carried into the image in two hands is a specific, real connection.",
+    "The friend asking the hill man for a remedy in 238 evokes Nalli's flowering “காந்தள்” in the woman's “நறு நுதற்கே”. In 152 the departing lover speaking to his heart again names “நள்ளி சோலை அடுக்கத்து” and “கடவுட் காந்தள்” among the blossoms evoking her scent. The named slope and flower form a repeatable comparison across these two poems, serving the friend's appeal in one and the lover's recollection in the other.",
+    "In 238 the friend asks the departing man for a cure for the ‘நறு நுதல்’, evoking the newly opened ‘காந்தள்’ on Nalli's slopes. In 152 the man's recollection again specifies ‘நள்ளி சோலை அடுக்கத்து’ and ‘கடவுட் காந்தள்’ among the fragrant flowers before returning to his trembling distress. The recurrence supports an identifiable association between patron, hillside flower and beloved even as the fragrance serves different speakers."
    ],
    "within_group": true
   },
@@ -18352,8 +18372,8 @@
    "b": "purananuru:192",
    "type": "tension",
    "grade": "sound",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The same word sets them against each other: இன்னாது அம்ம இவ்வுலகம் (194) and முனிவின் இன்னாதென்றலும் இலமே (192). As judgments of the world they conflict on the plain reading; the teaches (protest and equanimity side by side in one anthology) is true and specific.",
@@ -18401,13 +18421,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave9",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave9",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The same word sets them against each other: இன்னாது அம்ம இவ்வுலகம் (194) and முனிவின் இன்னாதென்றலும் இலமே (192). As judgments of the world they conflict on the plain reading; the teaches (protest and equanimity side by side in one anthology) is true and specific.",
     "The same word stands in opposed verdicts: இன்னாது அம்ம இவ்வுலகம் with the maker blamed (படைத்தோன் ... பண்பிலாளன்) in 194, against இன்னாதென்றலும் இலமே in 192. On the reading of both as judgments of the world they are incompatible, and the teaches (protest and equanimity side by side) is specific.",
     "The same word carries opposite verdicts: 194 இன்னாது அம்ம இவ் வுலகம், blaming the maker (படைத்தோன் ... பண்பிலாளன்), against 192 இன்னா தென்றலும் இலமே. 194's last line (இனிய காண்க) softens it, but the judgment itself is incompatible, as the note says.",
-    "The same word carries opposite verdicts: இன்னாது அம்ம இவ் வுலகம் in 194 against முனிவின் இன்னாது என்றலும் இலமே in 192. On the plain reading these are incompatible judgments of the world, even though 194 also counsels seeking the sweet (இனிய காண்க)."
+    "The same word carries opposite verdicts: இன்னாது அம்ம இவ் வுலகம் in 194 against முனிவின் இன்னாது என்றலும் இலமே in 192. On the plain reading these are incompatible judgments of the world, even though 194 also counsels seeking the sweet (இனிய காண்க).",
+    "194 judges a world containing simultaneous celebration and mourning, “இன்னாது அம்ம, இவ் வுலகம்,” then urges those who understand it to seek sweetness. The qualification “முனிவின்” in 192 matters: declining to call life bitter out of vexation is a different response to grief, but it can coexist with recognizing the harshness that 194 describes.",
+    "The witness to simultaneous celebration and mourning calls the world ‘இன்னாது’ and urges those who understand it to seek sweetness, ‘இனிய காண்க’. The speaker of 192 declines to call life bitter ‘முனிவின்’, giving a different response to grief without denying the harsh conjunction observed in 194."
    ],
    "within_group": true
   },

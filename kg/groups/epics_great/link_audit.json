@@ -20,11 +20,11 @@
   "teaches_failed": 921,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 364,
-   "exact": 259,
-   "exact_pct": 71.2,
-   "kappa_sound": 0.559,
-   "disagreements": 74
+   "grade_pairs": 371,
+   "exact": 260,
+   "exact_pct": 70.1,
+   "kappa_sound": 0.566,
+   "disagreements": 75
   },
   "calibration": {
    "links": 388,
@@ -116,11 +116,11 @@
     "teaches_failed": 81,
     "agreement": {
      "links_graded_more_than_once": 49,
-     "grade_pairs": 90,
-     "exact": 80,
-     "exact_pct": 88.9,
-     "kappa_sound": 0.826,
-     "disagreements": 9
+     "grade_pairs": 97,
+     "exact": 81,
+     "exact_pct": 83.5,
+     "kappa_sound": 0.848,
+     "disagreements": 10
     },
     "calibration": {
      "links": 132,
@@ -135,7 +135,8 @@
     },
     "grader_models": {
      "opus": 388,
-     "sonnet": 8
+     "sonnet": 8,
+     "gpt-6.2-astra": 2
     }
    },
    "silappathikaram": {
@@ -301,11 +302,11 @@
     "teaches_failed": 341,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 131,
-     "exact": 91,
-     "exact_pct": 69.5,
-     "kappa_sound": 0.413,
-     "disagreements": 26
+     "grade_pairs": 138,
+     "exact": 92,
+     "exact_pct": 66.7,
+     "kappa_sound": 0.428,
+     "disagreements": 27
     },
     "calibration": {
      "links": 388,
@@ -52143,8 +52144,8 @@
    "b": "kural:353",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 3,
-   "disagree": false,
+   "graders": 5,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The Kural's ஐயம் is the spiritual doubt that keeps the sky far. Manimekalai's சங்கயம் (274) names a technical fallacy, a reason that admits a contrary reason in a debate about whether sound is eternal. The pair joins two senses of 'doubt', and neither text says that clarity cannot come from matching proofs.",
@@ -52183,12 +52184,32 @@
      "grade": "forced",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave9",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave9",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The Kural's ஐயம் is the spiritual doubt that keeps the sky far. Manimekalai's சங்கயம் (274) names a technical fallacy, a reason that admits a contrary reason in a debate about whether sound is eternal. The pair joins two senses of 'doubt', and neither text says that clarity cannot come from matching proofs.",
     "Kural 353's ஐயம் is the seeker's doubt that bars release. Manimekalai's சங்கயம் (274) is the technical inconclusiveness of a reason that meets a contrary reason in debate. The link stretches a shared word, and the claim that clarity 'cannot come from matching proofs' is in neither text.",
-    "Manimekalai 29 lines 267-280 define a logical fallacy (இரண்டினும் சங்கயம் ஆய்), a technical doubt between proofs; Kural 353 (ஐயத்தின் நீங்கித் தெளிந்தார்க்கு) is about a mind freed from doubt. The link rests on the word 'doubt'."
+    "Manimekalai 29 lines 267-280 define a logical fallacy (இரண்டினும் சங்கயம் ஆய்), a technical doubt between proofs; Kural 353 (ஐயத்தின் நீங்கித் தெளிந்தார்க்கு) is about a mind freed from doubt. The link rests on the word 'doubt'.",
+    "The teacher introduces a defective reason, “திருந்தா ஏது”, quotes the opposed theses about sound, and judges the pair “சங்கயம் ஆய் ஏகாந்தம் அல்ல”. Treating both proofs as valid and the doubt as beyond the reach of further argument misstates that judgment. The couplet says the heavens are near to those “ஐயத்தின் நீங்கித் தெளிந்தார்க்கு” and makes no claim about which proofs can bring them there.",
+    "The teacher calls the reason ‘திருந்தா ஏது’ and gives the outcome of these opposed arguments as ‘இரண்டினும் சங்கயம் ஆய் ஏகாந்தம் அல்ல’. That diagnoses their failure to settle the issue and gives no warrant for saying both proofs hold or that further reasoning is powerless. The Kural's ‘ஐயத்தின் நீங்கித் தெளிந்தார்க்கு’ concerns people who have attained clarity and specifies no method for adjudicating rival proofs."
    ],
    "within_group": false,
    "gains_holds": false

@@ -20,10 +20,10 @@
   "teaches_failed": 958,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 229,
-   "exact": 159,
-   "exact_pct": 69.4,
-   "kappa_sound": 0.659,
+   "grade_pairs": 238,
+   "exact": 163,
+   "exact_pct": 68.5,
+   "kappa_sound": 0.665,
    "disagreements": 56
   },
   "calibration": {
@@ -187,10 +187,10 @@
     "teaches_failed": 113,
     "agreement": {
      "links_graded_more_than_once": 14,
-     "grade_pairs": 19,
-     "exact": 10,
-     "exact_pct": 52.6,
-     "kappa_sound": 0.441,
+     "grade_pairs": 28,
+     "exact": 14,
+     "exact_pct": 50.0,
+     "kappa_sound": 0.462,
      "disagreements": 6
     },
     "calibration": {
@@ -207,7 +207,7 @@
     "grader_models": {
      "sonnet": 170,
      "opus": 14,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 4
     }
    }
   },
@@ -305,10 +305,10 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 82,
-     "exact": 59,
-     "exact_pct": 72.0,
-     "kappa_sound": 0.63,
+     "grade_pairs": 91,
+     "exact": 63,
+     "exact_pct": 69.2,
+     "kappa_sound": 0.639,
      "disagreements": 17
     },
     "calibration": {
@@ -48028,7 +48028,7 @@
    "b": "naladiyar:16",
    "type": "same_image",
    "grade": "forced",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -48077,13 +48077,33 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave9",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave9",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "ND 16 has a lamb nibbling the garland in the slaughter ground (மறிகுளகுண்டன்ன); YK 20 only lists pairs of peacocks, cocks, pigs, goats and buffaloes brought together. No sacrifice, garland or unawareness is said, so there is no shared image.",
     "Naladiyar 16's image is the lamb nibbling the garland in the slaughter-ground (மறி குளகு உண்டன்ன). Yasodhara 20 only lists pairs of peacocks, cocks, pigs, goats and buffalo brought by the king's order (மன்னன் ஆணையின் ... இரட்டைகள்). There is no garland, no grazing and no unawareness, so the shared image is only 'sacrificial animal'. The epic-side gain admits it adds what the verse does not say.",
     "In the quatrain மறிகுள குண்டன்ன makes the lamb's enjoyment of what hangs before it the point of comparison with மன்னா மகிழ்ச்சி, short-lived pleasure. The epic observer sees விலங்கி லிரட்டைகள் gathered at royal command, but the stanza depicts neither a victim enjoying itself nor its ignorance of danger. The sacrificial setting suggested by the note supplies an association without repeating the quatrain's figure.",
-    "The narrator's ‘விலங்கி லிரட்டைகள்’ and ‘கண்டனன்’ place paired animals before an observer at the king's command. The quatrain makes the lamb's own act of eating, ‘மறிகுள குண்டன்ன’, the measure of ‘மன்னா மகிழ்ச்சி’. The gathering supplies a related scene, but gives no incident from which to read the animals' pleasure or unawareness."
+    "The narrator's ‘விலங்கி லிரட்டைகள்’ and ‘கண்டனன்’ place paired animals before an observer at the king's command. The quatrain makes the lamb's own act of eating, ‘மறிகுள குண்டன்ன’, the measure of ‘மன்னா மகிழ்ச்சி’. The gathering supplies a related scene, but gives no incident from which to read the animals' pleasure or unawareness.",
+    "The lamb feeding in “வெறியயர் வெங்களத்து” gives “மன்னா மகிழ்ச்சி” its point: the animal enjoys what is before it in the presence of danger. The epic's observer sees “விலங்கி லிரட்டைகள் … பிறங்கின” at the king's order, but the stanza supplies neither the shrine nor any act of heedless enjoyment by the gathered animals.",
+    "The quatrain's ‘மறிகுள குண்டன்ன’ depends on what the lamb eats in the threatening ‘வெங்களத்து’, making its pleasure intelligible as a figure for ‘மன்னா மகிழ்ச்சி’. The narrator reports ‘மன்னன் ஆணையின்’ and ‘விலங்கி லிரட்டைகள்’ gathering before an observer, but gives neither a shrine nor a sign of what the assembled animals perceive or enjoy."
    ],
    "within_group": false,
    "gains_holds": false
