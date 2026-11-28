@@ -1,5 +1,6 @@
 """Generate docs/report/index.html from repository data. Run from repo root with python3 -I."""
-import json, os, html
+import json, os, html, math
+from pathlib import Path
 
 R = os.getcwd()
 def J(p): return json.load(open(os.path.join(R, p)))
@@ -8,6 +9,11 @@ bridges = J('kg/groups/bridges_summary.json')
 thr = J('kg/science/threshold_summary.json')
 S = lambda f: J(f'kg/themes/sangam_grading/{f}/scores.json')
 e = html.escape
+# The released Atlas registry includes verse counts for the five independently built books.
+atlas_js = Path(R, 'viz/data_core.js').read_text(encoding='utf-8')
+atlas, _ = json.JSONDecoder().raw_decode(atlas_js.removeprefix('window.KG = '))
+active = {group: row for group, row in atlas['groups'].items() if row['books']}
+
 
 def pct(n, d): return 100.0 * n / d if d else 0.0
 
@@ -17,7 +23,7 @@ def svg_open(w, h, label):
 
 # 1. sound% by group (horizontal bars)
 GN = {'ettuthogai_akam': 'Ettuthogai akam', 'ettuthogai_puram': 'Ettuthogai puram', 'ettuthogai_devotional': 'Paripadal',
-      'pattupattu': 'Pattupattu', 'ethics': 'Ethics (10 works)', 'kilkanakku_akam': 'Kilkanakku akam',
+      'pattupattu': 'Pattupattu', 'ethics': 'Ethics', 'kilkanakku_akam': 'Kilkanakku akam',
       'epics_great': 'Great epics', 'epics_minor': 'Minor epics', 'devotional': 'Devotional (kept)',
       'thirumurai': 'Thirumurai', 'prabandham': 'Divya Prabandham', 'modern': 'Vallalar and Bharathiyar'}
 bg = sorted(audit['by_group'].items(), key=lambda kv: -kv[1]['sound_pct'])
@@ -25,9 +31,10 @@ def bar_groups():
     w, lab, top, rowh = 640, 150, 30, 30
     plotw = w - lab - 90
     h = top + rowh * len(bg) + 34
-    x = lambda v: lab + plotw * v / 60.0
+    high = max(60, 10 * math.ceil(max(v["sound_pct"] for _, v in bg) / 10))
+    x = lambda v: lab + plotw * v / high
     s = [svg_open(w, h, 'Sound percent of graded links by group')]
-    for t in range(0, 61, 10):
+    for t in range(0, high + 1, 10):
         s.append(f'<line x1="{x(t):.1f}" y1="{top-6}" x2="{x(t):.1f}" y2="{h-28}" class="grid"/>')
         s.append(f'<text x="{x(t):.1f}" y="{h-12}" class="tick" text-anchor="middle">{t}%</text>')
     overall = audit['summary']['sound_pct']
@@ -46,6 +53,8 @@ def bar_groups():
 HG = [('ettuthogai_akam', 'Ett. akam'), ('kilkanakku_akam', 'Kil. akam'), ('ettuthogai_puram', 'Ett. puram'),
       ('pattupattu', 'Pattupattu'), ('ettuthogai_devotional', 'Paripadal'), ('ethics', 'Ethics'),
       ('devotional', 'Devotional'), ('epics_great', 'Great epics'), ('epics_minor', 'Minor epics')]
+HG.extend((k, GN[k]) for k in active if k not in dict(HG))
+
 def cell(a, b):
     p = bridges['pairs'].get(f'{a}|{b}') or bridges['pairs'].get(f'{b}|{a}')
     return p
@@ -275,9 +284,20 @@ wm = sm['by_marker_model_wave6']
 def src(*paths):
     return '<p class="src">Source: ' + ', '.join(f'<code>{e(p)}</code>' for p in paths) + '</p>'
 
+def metric(value, digits):
+    return '—' if value is None else f'{value:.{digits}f}'
+
+def corpus_row(group, row):
+    books = [atlas['books'][b] for b in row['books']]
+    titles = ', '.join(e(b['name']) for b in books)
+    count = sum(b['verses'] for b in books)
+    links = audit['by_group'].get(group, {}).get('links', 0)
+    return f'<tr><td>{e(row["name"])}</td><td>{titles}</td><td class="n">{count:,}</td><td class="n">{links:,}</td></tr>'
+
+corpus_rows = ''.join(corpus_row(group, row) for group, row in active.items())
 group_rows = ''.join(
     f'<tr><td>{GN[k]}</td><td class="n">{v["links"]:,}</td><td class="n">{v["sound_pct"]:.1f}</td>'
-    f'<td class="n">{v["agreement"]["kappa_sound"]:.2f}</td><td class="n">{v["calibration"]["exact_pct"]:.1f}</td></tr>'
+    f'<td class="n">{metric(v["agreement"]["kappa_sound"], 2)}</td><td class="n">{metric(v["calibration"]["exact_pct"], 1)}</td></tr>'
     for k, v in bg)
 
 strong = [json.loads(l) for l in open(os.path.join(R, 'kg/science/strong_links.jsonl'))]
@@ -298,6 +318,9 @@ rep_total = sum(v.get('changed', 0) for v in repairs.values())
 flags = sum(1 for _ in open(os.path.join(R, 'kg/core/sangam_text_flags.jsonl')))
 
 vals = dict(
+    books=len(atlas['books']), groups=len(active), verses=sum(b['verses'] for b in atlas['books'].values()),
+    concepts=len(atlas['concepts']), all_links=bridges['bridges']['links'] + bridges['within_all']['links'],
+    kept=bridges['bridges']['links'] + bridges['within_all']['links'] - sm['links'],
     links=sm['links'], sound=sm['by_grade']['sound'], weak=sm['by_grade']['weak'], forced=sm['by_grade']['forced'],
     wrong=sm['by_grade']['wrong'], spct=sm['sound_pct'], kap=ag['kappa_sound'], exact=ag['exact_pct'],
     twice=ag['links_graded_more_than_once'], pairs=ag['grade_pairs'], cal=cal['links'], calx=cal['exact_pct'],
@@ -310,7 +333,7 @@ vals = dict(
 )
 
 tpl = open(os.path.join(os.path.dirname(__file__), '..', 'docs', 'report', 'template.html')).read()
-out = tpl
+out = tpl.replace('{{CORPUS_ROWS}}', corpus_rows)
 for k, v in vals.items():
     if isinstance(v, float):
         v = f'{v:.2f}' if v < 1 else f'{v:.1f}'

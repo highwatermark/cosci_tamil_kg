@@ -288,7 +288,7 @@ table.matrix td.none { color: var(--muted); text-align: center; }
 </head>
 <body>
 <header>
-  <h1>தமிழ் இலக்கியம்: சங்கம் முதல் சித்தர் வரை <span>Tamil literary knowledge graph, 40 books in nine groups</span></h1>
+  <h1>தமிழ் இலக்கியம் <span id="atlas-title">Tamil literary knowledge graph</span></h1>
   <div class="stats" id="stats"></div>
   <nav class="hdr-links" aria-label="Elsewhere in the project">
     <a href="../site/nilai/v4/index.html">Nilai</a>
@@ -369,7 +369,7 @@ table.matrix td.none { color: var(--muted); text-align: center; }
       <button id="cm-map" aria-pressed="false">Map</button>
     </div>
     <div id="cview" hidden></div>
-    <svg id="svg" role="img" aria-label="Graph of verses and links across forty Tamil books"></svg>
+    <svg id="svg" role="img" aria-label="Tamil verse graph"></svg>
     <div id="grid" hidden></div>
     <div id="hint"></div>
     <div id="tip"></div>
@@ -419,6 +419,8 @@ for (const p of window.KG_PARTS || []) {
   for (const l of p.links) KG.links.push(l);
 }
 const BOOKS = KG.books;
+for (const b of Object.values(BOOKS)) b.total ??= b.verses;
+const progressOf = b => b.verses < b.total ? `marked ${b.verses.toLocaleString("en")} of ${b.total.toLocaleString("en")}` : "";
 const GROUP_ORDER = ["ettuthogai_akam", "kilkanakku_akam", "ettuthogai_puram", "pattupattu", "ettuthogai_devotional",
   "ethics", "devotional", "thirumurai", "prabandham", "epics_great", "epics_minor", "modern"].filter(g => Object.values(BOOKS).some(m => m.group === g));
 const GROUP_SHORT = { ettuthogai_akam: "Ettuthogai akam", kilkanakku_akam: "Kilkanakku akam", ettuthogai_puram: "Ettuthogai puram",
@@ -426,6 +428,9 @@ const GROUP_SHORT = { ettuthogai_akam: "Ettuthogai akam", kilkanakku_akam: "Kilk
   epics_great: "Great epics", epics_minor: "Minor epics", thirumurai: "Thirumurai",
   prabandham: "Prabandham", modern: "Vallalar and Bharathiyar" };
 const groupName = g => KG.groups[g]?.name || g;
+const nBooks = Object.keys(BOOKS).length, nGroups = Object.values(KG.groups).filter(g => g.books.length).length;
+document.getElementById("atlas-title").textContent = `Tamil literary knowledge graph, ${nBooks} books in ${nGroups} groups`;
+document.getElementById("svg").setAttribute("aria-label", `Graph of verses and links across ${nBooks} Tamil books`);
 // Books in group order, then in the registry's order within a group.
 const BOOK_ORDER = Object.keys(BOOKS).sort((a, b) => GROUP_ORDER.indexOf(BOOKS[a].group) - GROUP_ORDER.indexOf(BOOKS[b].group));
 const BOOK_NAMES = Object.fromEntries(BOOK_ORDER.map(b => [b, BOOKS[b].name]));
@@ -530,7 +535,7 @@ const icon = b => `<svg width="13" height="13" viewBox="-6.5 -6.5 13 13" aria-hi
 document.getElementById("books").innerHTML =
   GROUP_ORDER.map(g => `<label class="gl"><input type="checkbox" id="gb-${g}" checked>${esc(groupName(g))}</label>` +
     BOOK_ORDER.filter(b => GROUP_OF(b) === g).map(b =>
-      `<label class="bk"><input type="checkbox" id="b-${b}" checked>${icon(b)}${esc(BOOK_NAMES[b])} <span class="ta">${esc(BOOK_TAMIL[b])}</span> <span class="ta">${PREFIX[b]}</span></label>`).join("")).join("") +
+      `<label class="bk"><input type="checkbox" id="b-${b}" checked>${icon(b)}${esc(BOOK_NAMES[b])} <span class="ta">${esc(BOOK_TAMIL[b])}</span> <span class="ta">${PREFIX[b]}</span> ${progressOf(BOOKS[b])}</label>`).join("")).join("") +
   `<p class="label" style="margin-top:8px">Colour</p>` +
   Object.values(PARTS).map(([k, name]) => `<div><span class="dot" style="background:var(--${k})"></span>${name} (Kural, Naladiyar)</div>`).join("") +
   `<p class="legend-note">Every other book has its own colour and shape, shown beside its name; the short code after it is its search prefix.</p>`;
@@ -875,7 +880,7 @@ function renderGrid() {
           `<div class="chap"><span>${i ? "" : c.num}</span>${chunk.map(id => cell(id, book)).join("")}</div>`).join("")}</div>`;
       }).join("");
       const total = chs.reduce((s, [cid]) => s + ids(cid).length, 0), hits = chs.reduce((s, [cid]) => s + ids(cid).filter(on).length, 0);
-      html += `<section class="book" style="--bk:var(--${key})"><h3><span class="dot" style="background:var(--${key})"></span>${esc(BOOK_NAMES[book])} · <span${OWN_PART[book] ? ' style="font-family:var(--f-tamil);text-transform:none"' : ""}>${esc(name)}</span><small>${chs.length} chapters · ${hits} of ${total}</small></h3><div class="chaps">${rows}</div></section>`;
+      html += `<section class="book" style="--bk:var(--${key})"><h3><span class="dot" style="background:var(--${key})"></span>${esc(BOOK_NAMES[book])} · <span${OWN_PART[book] ? ' style="font-family:var(--f-tamil);text-transform:none"' : ""}>${esc(name)}</span><small>${progressOf(BOOKS[book]) || (chs.length + " chapters")} · ${hits} of ${total}</small></h3><div class="chaps">${rows}</div></section>`;
     }
   }
   grid.innerHTML = html;

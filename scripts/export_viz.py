@@ -317,6 +317,19 @@ def group_book_verses(group, part, bm, marker, field_sets):
     return links
 
 
+def marking_total(book, bm, marked, chapters):
+    """Count checked reading units plus the source units in chapters still to mark.
+
+    Completed epic and Sangam chapters can have different cuts from the core.
+    Counting their accepted units keeps both sides of the progress fraction comparable.
+    """
+    if book in KEPT:
+        file = bm.FINISHED[book][0]
+        return sum(bool(r.get("tamil")) for r in bm.read_jsonl(bm.CORE / file))
+    source = bm.load_sangam(book)[1] if book in bm.SANGAM else bm.load_new(book)[1]
+    return marked + sum(len(ch["verses"]) for c, ch in source.items() if c not in chapters)
+
+
 def concept_taxonomy(parts, concepts):
     """The concept taxonomy (kg/themes/concept_categories.json) and, per concept, what the Concepts view shows:
     verses by group, sound links touching it, the concepts it most often shares a verse with, and up to eight
@@ -459,6 +472,12 @@ def main():
                     # the Purananuru and Pattupattu are puram, though book_marks.py lists them under SANGAM
                     "fs": "kept" if b in KEPT else field_sets[b].most_common(1)[0][0],
                     "sonnet_verses": marker[b]}
+        marked_chapters = {c["num"] for c in parts[group_of[b]]["chapters"].values() if c["book"] == b}
+        total = marking_total(b, bm, counts[b], marked_chapters)
+        # A missing wire value means a fully marked book. This keeps historical
+        # shards byte-identical while exposing total on every decoded registry entry.
+        if total != counts[b] or b in bm.CANON_FIELDS:
+            books[b]["total"] = total
     gsum = audit["by_group"]
     groups = {g: {"name": e["name"], "books": [b for b in e["books"] if b in books],
                   "sound_pct": (gsum.get(g) or {}).get("sound_pct"), "links": (gsum.get(g) or {}).get("links"),

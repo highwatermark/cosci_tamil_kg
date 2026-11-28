@@ -117,20 +117,21 @@ bridges = list(jsonl(KG / 'groups' / 'bridges.jsonl'))
 index = json.load(open(KG / 'groups' / 'index.json', encoding='utf-8'))
 BOOKS = []   # (group, book, verses)
 for g, v in index.items():
+    if g == 'grammar':
+        continue  # frame references have no marked verses
     for b in v['books']:
         n = (v.get('verses_by_book') or {}).get(b)
-        if n is None:
-            p = KG / b / 'nodes.jsonl'
-            n = sum(1 for d in jsonl(p) if d.get('type') == 'Verse') if p.exists() else 0
+        if n is None and b in v.get('kept_graphs', {}):
+            p = REPO / v['kept_graphs'][b] / 'nodes.jsonl'
+            n = sum(1 for d in jsonl(p) if d.get('type') == 'Verse')
         if n:
             BOOKS.append((g, b, n))
 N_BOOKS = len(BOOKS)
 N_VERSES = sum(b[2] for b in BOOKS)
 SOUND = [x for x in bridges if x['grade'] == 'sound']
 N_SOUND = len(SOUND)
-if N_BOOKS != 40:
-    fail('counts changed: %d books (page text says forty)' % N_BOOKS)
-FMT = {'sound': '{:,}'.format(N_SOUND), 'verses': '{:,}'.format(N_VERSES)}
+FMT = {'books': N_BOOKS, 'sound': '{:,}'.format(N_SOUND), 'verses': '{:,}'.format(N_VERSES)}
+N_CH_VERSES = sum(len(ch['verses']) for ch in CH)
 N_CH_BOOKS = len({v['book'] for ch in CH for v in ch['verses']})
 N_CH_GROUPS = len({v['group'] for ch in CH for v in ch['verses']})
 _VG = {v['id']: v['group'] for ch in CH for v in ch['verses']}
@@ -726,13 +727,11 @@ for ci, ch in enumerate(CH):
         X(E(st['question']), E(tt['question'])), X(E(st['meaning']), E(tt['meaning'])),
         X('not from the corpus · the poems’ question, asked again', E(UI['imag_cite']))))
 N_WITHIN = N_CH_LINKS - N_CH_CROSS
-Z_EN = ('39 verses from %d books in all %d groups, joined by %d links graded sound. %d of them run between groups of books, where the graph holds %s such links%s.'
-        % (N_CH_BOOKS, N_CH_GROUPS, N_CH_LINKS, N_CH_CROSS, '{:,}'.format(N_SOUND),
+Z_EN = ('%d verses from %d books in %d groups, joined by %d links graded sound. %d of them run between groups of books, where the graph holds %s such links%s.'
+        % (N_CH_VERSES, N_CH_BOOKS, N_CH_GROUPS, N_CH_LINKS, N_CH_CROSS, '{:,}'.format(N_SOUND),
            ('; %s inside one group' % ('one runs' if N_WITHIN == 1 else '%d run' % N_WITHIN)) if N_WITHIN else ''))
-Z_TA = (UI['z_count'] % (N_CH_BOOKS, N_CH_LINKS, N_CH_CROSS, '{:,}'.format(N_SOUND))
+Z_TA = (UI['z_count'] % (N_CH_GROUPS, N_CH_BOOKS, N_CH_VERSES, N_CH_LINKS, N_CH_CROSS, '{:,}'.format(N_SOUND))
         + ((UI['z_within_one'] if N_WITHIN == 1 else UI['z_within_n'] % N_WITHIN) if N_WITHIN else ''))
-if N_CH_GROUPS != 9:
-    fail('the Tamil close card says all nine groups; the walks now cover %d' % N_CH_GROUPS)
 cards.append(('<article class="card" data-beat="Z"><p class="kick">%s</p><p class="big">%s</p><p class="rd">%s</p>'
               '<p class="rd sm">%s</p></article>')
              % (X('the walks', E(UI['z_kick'])), X(E(STORY['close']['big']), E(TA['close']['big'])),

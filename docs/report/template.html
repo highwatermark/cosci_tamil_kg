@@ -171,19 +171,19 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 <main>
 <header>
-  <div class="eyebrow">Methodology report · cosci_knowledge_graph · state of 2026-11-27</div>
-  <h1>Marking, grading and bridging 40 classical Tamil books</h1>
-  <p class="lede">This report describes how the project turned the public-domain Tamil text of 40 books into a graded knowledge graph. AI agents mark each chapter against a written brief. Other agents grade every proposed link blind. The lessons from each grading round go back into the briefs. Every number below comes from a file in the repository, named under each figure.</p>
-  <p class="meta">All marking and grading was done by Claude models (Opus and Sonnet). No Tamil scholar has reviewed the results yet.</p>
+  <div class="eyebrow">Methodology report · cosci_knowledge_graph</div>
+  <h1>Marking, grading and bridging {{books}} Tamil books</h1>
+  <p class="lede">This report describes how the project turned the public-domain Tamil text of {{books}} books into a graded knowledge graph. AI agents mark each chapter against a written brief. Other agents grade every proposed link blind. The lessons from each grading round go back into the briefs. Every number below comes from a file in the repository, named under each figure.</p>
+  <p class="meta">Each grading run records its marker and grader models. No Tamil scholar has reviewed the results yet.</p>
 </header>
 
 <section id="summary">
 <h2><span class="no">1</span>Executive summary</h2>
-<p>The project built a knowledge graph over 40 classical Tamil books in nine groups. Every verse carries the Tamil original and an agent's own reading in English. Links between verses are proposed during marking, graded blind with hidden calibration links, and kept with their grade. An explorer draws the graph group by group and shows the bridges between groups.</p>
+<p>The project built a knowledge graph over {{books}} Tamil books in {{groups}} groups. Every verse carries the Tamil original and an agent's own reading in English. Links between verses are proposed during marking, graded blind with hidden calibration links, and kept with their grade. An explorer draws the graph group by group and shows the bridges between groups.</p>
 <div class="kpis">
-  <div class="kpi"><b>40</b><span>books in 9 groups</span></div>
-  <div class="kpi"><b>20,606</b><span>verses or reading units marked</span></div>
-  <div class="kpi"><b>{{links}}</b><span>marking-pass links graded blind (of 6,936)</span></div>
+  <div class="kpi"><b>{{books}}</b><span>books in {{groups}} groups</span></div>
+  <div class="kpi"><b>{{verses}}</b><span>verses or reading units marked</span></div>
+  <div class="kpi"><b>{{links}}</b><span>marking-pass links graded blind</span></div>
   <div class="kpi"><b>{{spct}}%</b><span>graded sound (strictest grade kept)</span></div>
   <div class="kpi"><b>{{kap}}</b><span>inter-grader kappa, sound vs not, on {{pairs}} grade pairs</span></div>
   <div class="kpi"><b>{{cal}}</b><span>hidden calibration links; graders exact {{calx}}%</span></div>
@@ -199,22 +199,14 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 <section id="corpus">
 <h2><span class="no">2</span>Corpus</h2>
-<p>The corpus is read in nine groups. Each group has its own core concerns and its own marking frame. Links are graded within a group and between groups separately, so a bridge can be compared with the baseline of the groups it joins.</p>
+<p>The corpus is read in {{groups}} groups. Each group has its own core concerns and its own marking frame. Links are graded within a group and between groups separately, so a bridge can be compared with the baseline of the groups it joins.</p>
 <div class="tw"><table>
 <thead><tr><th>Group</th><th>Books</th><th class="n">Verses / units</th><th class="n">Links proposed</th></tr></thead>
 <tbody>
-<tr><td>Ettuthogai, akam</td><td>Natrinai, Kuruntokai, Ainkurunuru, Kalittokai, Akananuru</td><td class="n">1,851</td><td class="n">1,220</td></tr>
-<tr><td>Ettuthogai, puram</td><td>Purananuru, Patitruppattu</td><td class="n">490</td><td class="n">452</td></tr>
-<tr><td>Ettuthogai, devotional</td><td>Paripadal</td><td class="n">146</td><td class="n">144</td></tr>
-<tr><td>Pattupattu</td><td>the ten idylls</td><td class="n">207</td><td class="n">122</td></tr>
-<tr><td>Kilkanakku, ethics</td><td>10 short works, plus the Kural (1,330) and Naladiyar (400) as kept graphs</td><td class="n">1,070 (+1,730)</td><td class="n">1,281</td></tr>
-<tr><td>Kilkanakku, akam</td><td>Kar Narpathu, Ainthinai Aimpathu and Ezhupathu, Thinaimozhi Aimpathu, Thinaimalai Nootraimpathu, Kainnilai, Kalavazhi Narpathu</td><td class="n">463</td><td class="n">327</td></tr>
-<tr><td>Epics, great</td><td>Silappathikaram, Manimekalai, Civaka Cintamani, Valayapathi, Kundalakesi</td><td class="n">3,959</td><td class="n">1,897</td></tr>
-<tr><td>Epics, minor</td><td>Soolamani, Neelakesi, Naga Kumara, Udayana Kumara, Yasodhara Kaviyam</td><td class="n">3,881</td><td class="n">1,493</td></tr>
-<tr><td>Devotional and mystic</td><td>Tirumanthiram 2,783, Thiruppugazh 1,325, Siddhar songs 2,701 (kept graphs)</td><td class="n">6,809</td><td class="n">kept</td></tr>
+{{CORPUS_ROWS}}
 <tr><td>Grammar</td><td>Tholkappiyam (1,603 nurpas)</td><td class="n">frame</td><td class="n">none</td></tr>
 </tbody></table></div>
-<p>The explorer holds 14,947 links: 6,936 from the marking pass and 8,011 from the five kept graphs. There are 354 shared concepts, after 12 near-duplicates were merged as aliases.</p>
+<p>The explorer holds {{all_links}} links, including {{links}} from the marking pass and {{kept}} from the five kept graphs. There are {{concepts}} shared concepts, after 12 near-duplicates were merged as aliases.</p>
 {{SRC_CORPUS}}
 
 <h3>Sources and editions</h3>
@@ -250,7 +242,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   <li><strong>Packet.</strong> <code>scripts/make_sangam_packets.py</code> shuffles links into blind packets and hides calibration links of known grade among them.</li>
   <li><strong>Grade and score.</strong> One grader takes every packet, a second takes a sample. <code>scripts/score_sangam_grades.py</code> computes agreement and calibration. Where graders differ, the strictest grade is kept.</li>
   <li><strong>Feed back.</strong> Weak link kinds are named and a rule is written into the brief.</li>
-  <li><strong>Build.</strong> <code>scripts/build_group_graphs.py</code> writes the nine group graphs and the bridge matrix. <code>scripts/export_viz.py</code> feeds the explorer.</li>
+  <li><strong>Build.</strong> <code>scripts/build_group_graphs.py</code> writes the group graphs and the bridge matrix. <code>scripts/export_viz.py</code> feeds the explorer.</li>
 </ol>
 </section>
 

@@ -21,6 +21,7 @@ the landing page. Upload the folder as it is to any static host (GitHub Pages, N
 an S3 bucket); it needs no server code. public/ is built output and is not committed.
 """
 import html
+import json
 import os
 import re
 import shutil
@@ -83,7 +84,15 @@ def versions_pill(depth):
 
 
 def write_page(text, dst_rel, pill=True):
-    """Rewrite artifact links to local relative ones, add the versions link, write the page."""
+    """Rewrite artifact links, supply a favicon, add the versions link and write the page."""
+    head_end = re.search(r"</head\s*>|<body\b", text, re.I)
+    head = text[:head_end.start()] if head_end else text
+    rels = re.findall(r"""<link\b[^>]*?\srel\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", head, re.I)
+    if not any("icon" in "".join(rel).lower().split() for rel in rels):
+        # Earlier reels start at <title>, with an implicit head. Preserve their original markup.
+        prologue = re.match(r"(?:\s+|<!--.*?-->|<!doctype\b[^>]*>|<html\b[^>]*>|<head\b[^>]*>)*", text, re.I | re.S)
+        pos = prologue.end()
+        text = text[:pos] + '<link rel="icon" href="data:,">\n' + text[pos:]
     here = (OUT / dst_rel).parent
     for url, local in ARTIFACTS.items():
         rel = os.path.relpath(OUT / local, here)
@@ -185,6 +194,18 @@ def main():
 
 def landing():
     E = html.escape
+    index = json.loads((ROOT / "kg/groups/index.json").read_text(encoding="utf-8"))
+    verse_counts = {}
+    for key, group in index.items():
+        if key == "grammar":
+            continue
+        verse_counts.update(group.get("verses_by_book", {}))
+        for book, folder in group.get("kept_graphs", {}).items():
+            if book not in verse_counts:
+                with (ROOT / folder / "nodes.jsonl").open(encoding="utf-8") as nodes:
+                    verse_counts[book] = sum(json.loads(line)["type"] == "Verse" for line in nodes if line.strip())
+    books = sum(count > 0 for count in verse_counts.values())
+    verses = sum(verse_counts.values())
     current = {
         "href": "site/nilai/v4/index.html", "ta": "நிலை", "name": "Nilai v4", "tag": "current",
         "title": "Walks through the graph",
@@ -211,7 +232,7 @@ def landing():
     ]
     tools = [
         {"href": "viz/index.html", "name": "Tamil Corpus Atlas", "ta": "தமிழ்த் தொகுப்பு அட்லஸ்",
-         "body": "The whole graph to explore: forty books, every verse, every graded link, the shared concepts and the bridges between groups of books."},
+         "body": f"The Atlas covers {books} books, every verse, every graded link, the shared concepts and the bridges between groups of books."},
         {"href": "research-atlas/dist/index.html", "name": "Tamil Research Atlas", "ta": "ஆய்வு அட்லஸ்",
          "body": "The workbench behind the science parallels: blinded Siddhar-and-science comparisons with their controls, sources and a corpus census."},
         {"href": "docs/report/index.html", "name": "How the graph was built", "ta": "முறையியல்",
@@ -232,7 +253,7 @@ def landing():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nilai · நிலை</title>
-<meta name="description" content="Nilai: what two thousand years of Tamil poetry asks of the future, read from a knowledge graph of forty books. Every version, and the tools behind it.">
+<meta name="description" content="Nilai: what two thousand years of Tamil poetry asks of the future, read from a knowledge graph of %(books)d books. Every version, and the tools behind it.">
 <style>
 :root{--wall:#e6e1d8;--col:#efebe4;--ink:#211e1a;--ink2:#4d463d;--accent:#6c4605;--line:#c3b8a6;
   --serif:"Source Serif 4",Georgia,"Times New Roman",serif;--tamil:"Noto Serif Tamil","Tamil Sangam MN","Tamil MN",serif;
@@ -270,7 +291,7 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);font:40
 <main>
 <p class="kick">நிலை · Nilai</p>
 <h1 lang="ta">நிலை</h1>
-<p class="lede">What two thousand years of Tamil poetry asks of the future, read from a knowledge graph of forty books and %(verses)s verses. Here is the current version, every one before it, and the tools the graph was built and checked with.</p>
+<p class="lede">What two thousand years of Tamil poetry asks of the future, read from a knowledge graph of %(books)d books and %(verses)s verses. Here is the current version, every one before it, and the tools the graph was built and checked with.</p>
 <section class="cur">
 <div>
 <p class="kick">%(cdate)s · current</p>
@@ -290,12 +311,12 @@ Modern commentary in copyright is never quoted. Siddha formulas are history, nev
 </main>
 </body>
 </html>
-""" % {"verses": "{:,}".format(20606), "cdate": E(current["date"]), "ctitle": E(current["title"]), "cta": E(current["ta_title"]),
+""" % {"books": books, "verses": f"{verses:,}", "cdate": E(current["date"]), "ctitle": E(current["title"]), "cta": E(current["ta_title"]),
        "cbody": E(current["body"]), "chref": E(current["href"]), "cimg": E(current["img"]),
        "earlier": "".join(card(v) for v in earlier), "tools": tool_cards}
     if not (OUT / current["img"]).exists():
         fail("landing image %s not in public/" % current["img"])
-    (OUT / "index.html").write_text(page, encoding="utf-8")
+    write_page(page, "index.html", pill=False)
 
 
 if __name__ == "__main__":
