@@ -319,3 +319,20 @@ case: link it to the poem that names him, and say what the ethics work does with
   list form itself adds, such as a grouping, a ranking or a contrast the couplet lacks. Restating the
   shared virtue is not enough.
 - **`parallel_domain`** was 20% sound. Avoid it unless the two verses share a structure of argument.
+
+## Avvaiyar
+
+Use `python3 -I scripts/book_marks.py avvaiyar chapters`, then `show N` and `check N` with the same
+book key. The four works have 274 units across 16 chapters. Aathichudi has 109 one-line sayings,
+Kondrai Vendhan 91. Each saying is one unit. Nalvazhi has 40 numbered venbas and Moodurai 30. Read
+all four lines of a venba for the turn from an image or condition to the counsel. Each work also
+has its own invocation at 0. Preserve the compound verse keys printed by `show`, such as
+`aathichudi:0` and `moodurai:1`. A reference from another book adds the prefix `avvaiyar:`.
+
+Give every unit a `domain`. Follow the invocation and historical `norm` rules above. The alphabet
+orders the sayings. Give `items` only when an individual verse actually enumerates things. In a
+link to the Kural or Naladiyar, use `list_adds` to say what the wording of this saying or venba
+contributes, such as who must act, what prompts the action or what the closing image explains.
+Write from the Tamil in `show`. The modern Shanmuganar and Ramabharathi witnesses are private
+references for a difficult sense. Keep their wording out of readings, packets and exports.
+Use the ethics reply format above.

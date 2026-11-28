@@ -496,3 +496,21 @@ the test, not as settled interpretations.
   though they agreed only moderately with each other (kappa 0.44, few cases). In these shorter
   later works, apply the deletion test case by case rather than leaving iraicchi out by default.
 - `parallel_domain` was 20% sound across all groups. Avoid it.
+
+## Thirukkovaiyar
+
+Use `python3 -I scripts/book_marks.py thirukkovaiyar chapters`, then `show N` and `check N` with
+the same book key. Each of the 400 stanzas is a unit, keyed by its number. The 34 working chapters
+follow 25 athikarams. The sequence passes from களவியல் (1–298) to கற்பியல் (299–400). Read the
+adjacent stanzas to locate a change of circumstance or speaker, then ground each mark in its own
+stanza. Within a lover’s speech, Siva at Tillai can be the hero’s patron. Identify who speaks and
+who hears, and explain what invoking the patron does in this particular exchange.
+
+Use the akam fields above. Copy the printed occasion into `colophon.thurai` and leave
+`colophon.thinai` null throughout. In `thurai_akam`, take `occasion.words` from that printed
+occasion, which can be as short as காட்சி. Establish the speaker and addressee from the Tamil.
+Give a separate `thinai_evidence` for an inferred landscape. At stanza 72 the source gives a
+section title but omits the occasion. Preserve the null `colophon.thurai`, leave `occasion.words`
+null, and record the gap in `source_issues`. Use `uncertain` when a reading or assignment remains
+doubtful. A bridge to another akam work should show how the same speech situation changes in the
+kovai. Use the Sangam reply format above.

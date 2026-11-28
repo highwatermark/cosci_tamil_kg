@@ -309,3 +309,23 @@ link is weak; make it only if `teaches` can still name something specific.
   lacks, not a restatement of the shared topic.
 - **`parallel_domain` links were 20% sound.** Use the type only when the two passages share a
   structure of argument, and say what it is.
+
+## Periya Puranam
+
+Use `python3 -I scripts/book_marks.py periya_puranam chapters`, then `show N` and `check N` with
+the same book key. Sekkizhar’s account of the 63 Nayanmars has 4,286 stanzas in 13 sarukkams.
+The 217 working chapters keep the puranam divisions and split long sections into runs of at most
+25 stanzas. Key each unit by the work-wide number printed by `show`. The opening sections include
+praise of a place and of the gathered devotees. Read the section heading for context and identify
+who actually speaks or acts in each stanza.
+
+Use a chapter `cast` for the saints and other participants. Keep a saint’s id consistent through
+the life. Give `speaker.who` as `narrator` where Sekkizhar tells the scene. Name the participants
+in `agents` and describe a miracle in `event` as the narrative tells it. Pure praise can have
+`event: null`. Record an explicit teaching in `claims` with its speaker, school, stance and line.
+A stanza that only relates an event takes `claims: []`.
+
+Link a life to the saint’s own hymn only where the narrative cites it. Read the marked hymn,
+identify its opening or cited words in the link note, and give `teaches` and both sides of
+`gains`. The narrative `echoes` field takes qualifying verbal matches to the Kural and Naladiyar
+under the rule above. Use the epic reply format above.
