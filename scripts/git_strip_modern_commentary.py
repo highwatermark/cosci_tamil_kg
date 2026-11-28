@@ -9,7 +9,8 @@ The working copy keeps the full text; the blob git commits has it blanked. Wired
   git config filter.strip-modern.required false
 
 Modern commentators: Kalaignar (M. Karunanidhi) on the Kural, and V. Mahadeva Mudaliar and
-Sundara Shanmuganar on the Naladiyar, Nalvazhi and Thirumurugaatruppadai. Parimelazhagar,
+Sundara Shanmuganar on the Naladiyar, Nalvazhi and Thirumurugaatruppadai. Modern translation: the
+Tiruvasagam's `hart` field. Parimelazhagar,
 Manakkudavar, Arumuga Navalar and Pope are public domain and pass through untouched.
 
 Reads stdin, writes stdout, deterministic and idempotent. The format is sniffed:
@@ -36,7 +37,8 @@ OMITTED = "[quotation omitted: in copyright]"
 
 
 def modern_key(key):
-    return bool(NAME.search(key)) and not key.endswith("_edition")
+    # "hart": a modern English translation of the Tiruvasagam, kept in the working copy as a reference
+    return (bool(NAME.search(key)) and not key.endswith("_edition")) or key == "hart"
 
 
 def modern_value(value):
