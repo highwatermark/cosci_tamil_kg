@@ -2,7 +2,7 @@
 
 ## Resume
 
-The three Mudhal Alvars’ andadhis are complete. Begin Wave 16 with Thiruppavai, Prabandham chapters 26–27, covering its thirty pasurams. Freeze the index from the accepted Wave 15 graph before dispatch. Chapter 28 begins Nachiyar Thirumozhi.
+Thiruppavai is complete. Begin Wave 17 with Prabandham chapters 28–29, Andal’s Nachiyar Thirumozhi. Those two chapters contain all 143 printed pasurams in fourteen decades (504–646). Freeze the accepted index before dispatch. Periyalvar Thirumozhi begins at chapter 30.
 
 ## Book ledger
 
@@ -13,7 +13,7 @@ The three Mudhal Alvars’ andadhis are complete. Begin Wave 16 with Thiruppavai
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
-| Prabandham | 1,341 | 400 | 25 / 90 | 256 | 94.9% | wave15 |
+| Prabandham | 1,341 | 430 | 27 / 90 | 274 | 94.9% | wave16 |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
@@ -433,3 +433,48 @@ Each grader rated 146 proposals sound, with 143 of these judgments in common. Th
 The Atlas now gives each of the four marked Prabandham works its Tamil heading. A song’s poet and its speaking voice have separate rows. Chrome opened each of the four poet pivots and found the originating stanza. The 300 new readings, 1,200 source lines and all 154 strictest grades matched the published shards. The complete graph now has 16,072 links and 2,646 sound cross-group bridges.
 
 The first desktop screenshot showed fourteen labels crossing 81 plotted dots. After correcting the constellation layout, all 44 book names and eleven group names were visible in both languages at desktop size. At 375 px, 40 English and 37 Tamil book names fit. All 954 dots remained visible in both languages and at both widths. No label touched a plotted dot or another label. Chrome passed 75 checks, with one skip for the Prabandham’s lack of a marked verbal echo. It followed both actual quotations from Thirumurai 11 stanza 300. The initial and final screenshots and browser measurements are retained.
+
+### wave16 · prabandham chapters 26–27
+
+30 units marked (5 uncertain), 18 links proposed.
+Grades (strictest): 17 sound, 1 weak, 0 forced, 0 wrong (94.4% sound).
+Calibration: g1 2/2, g2 2/2. Agreement: kappa 1.000 on grade, 1.000 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: parai. Text problems: 5 (see chapter source_issues).
+
+2 markers and 4 independent graders across 2 packets. Elapsed through publication checks 17 min 31 s.
+
+#### Ten readings
+
+- **prabandham:474** (chapter 26). On the full-moon day of Margazhi a girl calls the jewel-wearing girls of Ayppadi to come and bathe. Nandagopan's son, Yashodai's young lion, is the dark, red-eyed Narayanan who will give them the parai, and she bids them take part so the world will praise them.
+- **prabandham:477** (chapter 26). The girls call on the rain to hold nothing back. It must draw water from the sea, rise roaring and dark as the first lord, flash like the discus, thunder like the conch and pour like a volley from the Sarnga bow, so the world can live and the girls can enjoy their Margazhi bath.
+- **prabandham:480** (chapter 26). The callers ask a girl whether she has heard the birds chattering to one another and the cowherd women's ornaments rattling as their churns beat the curd. Can she have lain there even through the singing of Kesavan? They ask her to open up.
+- **prabandham:484** (chapter 26). The callers hail a girl as the golden creeper of cowherds who milk great herds and go out to fight their enemies, then call their field peacock to come. All her friends have entered her courtyard and are singing the cloud-coloured lord's name. What can it mean that she sleeps on without stirring or speaking?
+- **prabandham:487** (chapter 26, uncertain). In the pool in the girl's own back garden the red water lilies open their mouths and the ambal lilies close theirs. The girls point to ascetics going to their temple to sound the conch, then remind the sleeper that she had boasted of waking them first. They call on the girl with the ready tongue to get up and sing the lotus-eyed bearer of conch and discus.
+- **prabandham:490** (chapter 27, uncertain). The girls wake Nandagopala by recalling the clothing, water and cooked rice he gives, then call Yasoda the lamp of the clan. They rouse the lord who rose through the sky to measure the world, and finish at Baladeva’s red-gold anklets with a call meant for him and his younger brother.
+- **prabandham:493** (chapter 27, uncertain). The girls call the champion who goes ahead of the thirty-three gods and stills their trembling to wake, then make the same call to Nappinnai. They ask her for a fan, a mirror and the company of her husband, and urge her to bathe them this very moment.
+- **prabandham:497** (chapter 27). The girls acclaim the feet that measured the world, the strength that overcame southern Lanka, the kick that destroyed the cart, the calf hurled as a throwing stick, the hill lifted as an umbrella and the spear that defeats enemies. They have come today for the drum and ask for his pity, promising to praise his prowess always.
+- **prabandham:500** (chapter 27). The girls imagine the honours that will follow when they sing Govinda and receive the drum. They will put on fine clothes and ornaments for their arms, ears and feet, then sit contentedly together over milk-rice covered in enough ghee to run down their elbows.
+- **prabandham:503** (chapter 27, uncertain). Andal names herself as Pattar Piran’s Kōtai of Puduvai and tells how the moon-faced girls went to worship Madhava, Kesava who churned the sea, and received the drum. Those who say her whole Tamil garland of thirty songs without missing any will receive Tirumal’s grace wherever they are and rejoice.
+
+Between the two blind graders, 30 song re-tags gave κ 0.596 for voice, undefined for thinai and 0.930 for claim presence. School-tag Jaccard was 0.917.
+
+The rebuilt Atlas contains 44 books and 23,417 marked units. Chrome loaded all 11 group shards in 0.53 s. Nilai’s first graph beat displayed 955 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for prabandham echo example.
+
+**Brief changes.** The two chapters used the song briefs used for the three andadhis.
+
+All 30 pasurams retain the eight verse lines printed in pmuni0005_02. Twenty-eight stanzas end in எம்பாவாய். The same witness prints எம்பாயாய் at 481 and என்பாவாய் at 482. The three spellings remain in their numbered stanzas. The final song names Kothai, Puduvai and the whole garland of thirty Tamil songs.
+
+In 474 the girls name Narayanan as the one who will give them the parai. At 499 a great drum takes its place beside the conches, lamp, flag and canopy they ask for. At 502 the girls tell Govinda why they came so early. A drum given today cannot exhaust their request to belong to him and serve him through seven times seven births.
+
+Both markers independently proposed பறை and placed the instrument under the arts. The shared entry also indexes its roles in a group observance and in devotion, with the argument in 502 anchored to lines 5–7.
+
+The two readers agreed on all eighteen grades and both calibration links. All fourteen cross-group proposals were sound, including six with the Thirumurai. Three of four proposals within Prabandham were sound. In the one weak link, the girls in 501 rely on their lasting kinship with Govinda when asking pardon for their pet names. In Thiruvaimozhi 3,354–3,364 another girl invokes kinship to hold him to account for taking her doll. Both readers accepted what the comparison adds but found that the second use left the original claim of lasting kinship intact.
+
+At 497 Andal’s girls praise the feet of the god who threw the calf. In Bhoothathalvar 2,200 the same feat earns blame. Both graders accepted the tension in the speakers’ judgments, including the possibility that the second poet rebukes Tirumal affectionately. The target belongs to the preceding wave.
+
+For eight stanzas one reader labelled the chorus “other” and the second “poet”. Both chose “devotee” for thirteen, “other” for eight more, and “poet” for the signature. They agreed that none supplied a determinate thinai. Marker-to-grader voice κ was 0.873 with the first set of returns and 0.495 with the second.
+
+Chrome opened the new Tamil work heading and followed ஆண்டாள் back to the first stanza. The Atlas search opened 502 directly. The two real Kural quotations in Thirumurai 11 stanza 300 supplied the echo-navigation check. Seventy-six browser checks passed and one had no Prabandham echo to exercise. All 44 book names remained visible at desktop size. The English and Tamil constellations had no overlaps between names or with plotted dots at either width. All 30 readings, 240 printed lines and 18 strictest grades matched the rebuilt site. The graph has 16,090 links and 2,660 sound cross-group bridges.
