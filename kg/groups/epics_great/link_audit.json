@@ -20,10 +20,10 @@
   "teaches_failed": 924,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 427,
-   "exact": 289,
-   "exact_pct": 67.7,
-   "kappa_sound": 0.558,
+   "grade_pairs": 432,
+   "exact": 294,
+   "exact_pct": 68.1,
+   "kappa_sound": 0.562,
    "disagreements": 82
   },
   "calibration": {
@@ -47,10 +47,10 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 113,
-     "exact": 70,
-     "exact_pct": 61.9,
-     "kappa_sound": 0.269,
+     "grade_pairs": 118,
+     "exact": 75,
+     "exact_pct": 63.6,
+     "kappa_sound": 0.273,
      "disagreements": 30
     },
     "calibration": {
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 14
+     "gpt-6.2-astra": 16
     }
    },
    "kundalakesi": {
@@ -432,9 +432,9 @@
     "teaches_failed": 14,
     "agreement": {
      "links_graded_more_than_once": 3,
-     "grade_pairs": 3,
-     "exact": 2,
-     "exact_pct": 66.7,
+     "grade_pairs": 8,
+     "exact": 7,
+     "exact_pct": 87.5,
      "kappa_sound": 0.0,
      "disagreements": 1
     },
@@ -23078,12 +23078,12 @@
    "b": "pattupattu:6:380-393",
    "type": "same_image",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "same_image",
    "teaches_holds": false,
    "reason": "The shared image is a rutting elephant that kills its goad-men and breaks its post (பாகரும் கொன்றிட / கோலோர்க் கொன்று ... கந்துநீத்து), but it is a stock set piece. The teaching about two stages of mastery rests on 1839, which the packet does not show, and 'gains' on both sides is influence or story the Tamil does not display.",
-   "text_issue": null,
+   "text_issue": "The note invokes Civaka Cintamani 1839. Only 1831 is supplied. | The note relies on Civaka Cintamani 1839 for the drill. The supplied endpoint contains only 1831.",
    "chapter": 78,
    "book": "civaka_cintamani",
    "target_book": "pattupattu",
@@ -23092,6 +23092,24 @@
    "marker_model": "opus",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -23112,6 +23130,8 @@
     }
    ],
    "reasons": [
+    "The killing of the handlers and escape from the post in «பாகரும் ... கொன்றிடப்» and «கந்தணை வின்றி» closely match «கோலோர்க் கொன்று» and «கந்துநீத் துழிதரும்». The city poem goes on to horses and «மண்டிலத்» training, but 1831 ends with the elephant raging. The proposed second stage of a hero's mastery comes from outside the endpoint.",
+    "The elephant killing its handlers, பாகரும் வெருவரக் கொன்றிட, closely matches கோலோர்க் கொன்று and the elephant leaving its post in the city poem. The latter goes on to horses trained in அடிபடு மண்டிலத்து, but 1831 ends with the elephant raging, so the proposed conversion of riot into a hero's drill lacks its second stage.",
     "The shared image is a rutting elephant that kills its goad-men and breaks its post (பாகரும் கொன்றிட / கோலோர்க் கொன்று ... கந்துநீத்து), but it is a stock set piece. The teaching about two stages of mastery rests on 1839, which the packet does not show, and 'gains' on both sides is influence or story the Tamil does not display.",
     "The elephant image is close: 1831 பாகரும் வெருவரக் கொன்றிட ... கந்து அணைவு இன்றி against Maduraikanchi 381-383 கோலோர்க் கொன்று ... காழ்சாய்த்துக் கந்துநீத் துழிதரும் கடாஅ யானை. But the circling drill and the 'two stages of one hero's mastery' rest on verse 1839, which is not in the packet, and a musth elephant killing its handlers is a stock image. The epic-side gain, that it 'draws on' the Sangam catalogue, is an influence claim the words do not establish."
    ],

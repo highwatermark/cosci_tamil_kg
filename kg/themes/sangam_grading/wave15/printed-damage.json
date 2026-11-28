@@ -1,0 +1,191 @@
+{
+  "scope": "Mudhal, Irandam and Moondram Thiruvandhadi, Prabandham 2082–2381",
+  "text_line_file": "data/text/pmuni0007.txt",
+  "html_line_file": "data/raw/utf8/pmuni0007.html",
+  "core_file": "kg/core/prabandham.jsonl",
+  "method": "Verse and source line numbers are one-based. The four Tamil lines following each printed marker were compared with the core Tamil, decoding HTML layout spaces and removing the final verse number and recitation mark. Chapter checks use the verse number in source_issues and the verse’s uncertain flag.",
+  "checks": {
+    "pasurams": 300,
+    "lines": 1200,
+    "chapters_checked": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "different_tamil_lines_across_the_three_files": 0,
+    "missing_numbered_pasurams": 0,
+    "pasurams_with_other_than_four_lines": 0,
+    "empty_printed_verse_lines": 0,
+    "non_tamil_characters_in_verse_text": [
+      " ",
+      ",",
+      "-",
+      ".",
+      "?",
+      "_"
+    ],
+    "unicode_replacement_characters": 0,
+    "omission_signs_other_than_underscores": 0,
+    "underscores": 11,
+    "pasurams_with_underscores": 9
+  },
+  "printed_gaps": [
+    {
+      "pasuram": 2086,
+      "line": 2,
+      "text_line": 589,
+      "html_line": 606,
+      "printed": "உரை_ல்",
+      "observation": "The missing letter interrupts the item paired with மறை while Hara and Narayana are being compared.",
+      "chapter": 11,
+      "source_issue": true,
+      "uncertain": true,
+      "underscore_count": 1
+    },
+    {
+      "pasuram": 2118,
+      "line": 1,
+      "text_line": 780,
+      "html_line": 797,
+      "printed": "_ண்கேள்வி",
+      "observation": "The initial gap affects the description of the worshippers’ learning or hearing.",
+      "chapter": 12,
+      "source_issue": true,
+      "uncertain": true,
+      "underscore_count": 1
+    },
+    {
+      "pasuram": 2127,
+      "line": 2,
+      "text_line": 835,
+      "html_line": 852,
+      "printed": "வெண்புரி_ல்",
+      "observation": "The gap breaks the name of the white twisted object worn across the chest.",
+      "chapter": 13,
+      "source_issue": true,
+      "uncertain": true,
+      "underscore_count": 1
+    },
+    {
+      "pasuram": 2140,
+      "line": 2,
+      "text_line": 913,
+      "html_line": 930,
+      "printed": "_டங்கிடையை",
+      "observation": "The first part of the expression describing the woman held in Lanka is missing.",
+      "chapter": 13,
+      "source_issue": true,
+      "uncertain": true,
+      "underscore_count": 1
+    },
+    {
+      "pasuram": 2258,
+      "line": 3,
+      "text_line": 1639,
+      "html_line": 1656,
+      "printed": "ஈரைஞ்_ றெப்பொழுதும்",
+      "observation": "The numeral attached to the names recited in praise is incomplete.",
+      "chapter": 19,
+      "source_issue": true,
+      "uncertain": true,
+      "underscore_count": 1
+    },
+    {
+      "pasuram": 2292,
+      "line": 4,
+      "text_line": 1860,
+      "html_line": 1875,
+      "printed": "_ற்கடலான் _ண்ணறிவி னான்",
+      "observation": "The initial gaps affect both the sea-image and the qualification of understanding. The reference to learning is legible in the preceding line.",
+      "chapter": 21,
+      "source_issue": true,
+      "uncertain": true,
+      "underscore_count": 2
+    },
+    {
+      "pasuram": 2295,
+      "line": 2,
+      "text_line": 1876,
+      "html_line": 1891,
+      "printed": "_ற்பால்",
+      "observation": "The object toward which the mind can turn is incomplete.",
+      "chapter": 21,
+      "source_issue": true,
+      "uncertain": true,
+      "underscore_count": 1
+    },
+    {
+      "pasuram": 2313,
+      "line": 2,
+      "text_line": 1984,
+      "html_line": 1999,
+      "printed": "_ற்கடலும் _ண்ணுல",
+      "observation": "Two gaps interrupt the list of places the lord inhabits before the mention of the lotus.",
+      "chapter": 22,
+      "source_issue": true,
+      "uncertain": true,
+      "underscore_count": 2
+    },
+    {
+      "pasuram": 2361,
+      "line": 2,
+      "text_line": 2272,
+      "html_line": 2287,
+      "printed": "ரைஞ்_ றுடன்துணிய",
+      "observation": "The damage is in the number associated with cutting Vanan’s arms.",
+      "chapter": 24,
+      "source_issue": true,
+      "uncertain": true,
+      "underscore_count": 1
+    }
+  ],
+  "possible_damage_without_an_explicit_gap": [
+    {
+      "pasuram": 2112,
+      "line": 3,
+      "text_line": 746,
+      "html_line": 763,
+      "printed": "வண்ண்த்தான்",
+      "observation": "The marked run ண்ண்த்த interrupts a description beginning with the fiery form in line 2. A missing vowel or an extra pulli is possible.",
+      "chapter": 12,
+      "source_issue": true,
+      "uncertain": false
+    },
+    {
+      "pasuram": 2112,
+      "line": 4,
+      "text_line": 747,
+      "html_line": 764,
+      "printed": "றெண்ண்த்தா",
+      "observation": "The same unusual consonant run occurs in the closing question about thinking. The vowel and exact inflection are uncertain.",
+      "chapter": 12,
+      "source_issue": true,
+      "uncertain": false
+    },
+    {
+      "pasuram": 2257,
+      "line": 1,
+      "text_line": 1631,
+      "html_line": 1648,
+      "printed": "னக்குழ்ம்பும்",
+      "observation": "The consonant run ழ்ம்ப compresses the word in the list of sandalwood, ornaments and cloth. An unprinted vowel or extra pulli is possible.",
+      "chapter": 19,
+      "source_issue": true,
+      "uncertain": true
+    }
+  ],
+  "scope_note": "The second list records conspicuously malformed consonant runs whose cause remains uncertain. Word divisions, ordinary metrical contraction and variant readings alone do not establish missing text.",
+  "affected_pasurams_without_either_source_issue_or_uncertainty": []
+}

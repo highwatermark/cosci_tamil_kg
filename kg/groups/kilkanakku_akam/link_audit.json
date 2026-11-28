@@ -19,14 +19,14 @@
   },
   "sound_pct": 36.7,
   "sound_or_weak_pct": 91.7,
-  "teaches_failed": 143,
+  "teaches_failed": 144,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 271,
-   "exact": 185,
-   "exact_pct": 68.3,
-   "kappa_sound": 0.588,
-   "disagreements": 23
+   "grade_pairs": 276,
+   "exact": 186,
+   "exact_pct": 67.4,
+   "kappa_sound": 0.563,
+   "disagreements": 24
   },
   "calibration": {
    "links": 196,
@@ -218,14 +218,14 @@
     },
     "sound_pct": 40.8,
     "sound_or_weak_pct": 91.3,
-    "teaches_failed": 46,
+    "teaches_failed": 47,
     "agreement": {
      "links_graded_more_than_once": 22,
-     "grade_pairs": 43,
-     "exact": 29,
-     "exact_pct": 67.4,
-     "kappa_sound": 0.396,
-     "disagreements": 8
+     "grade_pairs": 48,
+     "exact": 30,
+     "exact_pct": 62.5,
+     "kappa_sound": 0.269,
+     "disagreements": 9
     },
     "calibration": {
      "links": 172,
@@ -240,6 +240,7 @@
     },
     "grader_models": {
      "opus": 133,
+     "gpt-6.2-astra": 2,
      "sonnet": 1
     }
    },
@@ -288,14 +289,14 @@
     },
     "sound_pct": 31.0,
     "sound_or_weak_pct": 92.9,
-    "teaches_failed": 41,
+    "teaches_failed": 42,
     "agreement": {
      "links_graded_more_than_once": 18,
-     "grade_pairs": 83,
-     "exact": 50,
-     "exact_pct": 60.2,
-     "kappa_sound": 0.588,
-     "disagreements": 6
+     "grade_pairs": 88,
+     "exact": 51,
+     "exact_pct": 58.0,
+     "kappa_sound": 0.45,
+     "disagreements": 7
     },
     "calibration": {
      "links": 184,
@@ -7646,10 +7647,10 @@
    "b": "kural:1131",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Thinaimalai 16's இரண்டாவது உண்டோ answers the Kural's மடலல்லது இல்லை, and the venba sets the madal in the street (மடல் மாமேல் நின்றேன் மறுகிடையே) with a single fixed demand (பூண்ஆகம்). The pairing shows the couplet's abstract 'no strength but the madal' as a public act with one condition, which the couplet alone does not.",
    "text_issue": null,
    "chapter": 1,
@@ -7660,6 +7661,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -7680,6 +7699,8 @@
     }
    ],
    "reasons": [
+    "The Kural's ‘மடலல்லது இல்லை வலி’ becomes a public stand in ‘மடல் மாமேல் ... மறுகிடையே’, and the lover makes her granting ‘பூண்ஆகம்’ his condition for leaving. The street makes the demand public, but neither speaker identifies her household as the target or defines the safeguard exclusively as pressure on it.",
+    "The Kural calls the madal the sufferer's sole ‘ஏமம்’ and ‘வலி’. ‘மறுகிடையே’ gives the lover's stand a public setting and ‘நேர்வளவும் போகாது’ makes departure depend on the woman's yielding. This enacts the sole recourse vividly, but the woman is the one asked to grant intimacy, and the claim about pressure specifically on her household goes beyond the words.",
     "Thinaimalai 16's இரண்டாவது உண்டோ answers the Kural's மடலல்லது இல்லை, and the venba sets the madal in the street (மடல் மாமேல் நின்றேன் மறுகிடையே) with a single fixed demand (பூண்ஆகம்). The pairing shows the couplet's abstract 'no strength but the madal' as a public act with one condition, which the couplet alone does not.",
     "The Kural's rule ஏமம் மடலல்லது இல்லை வலி is matched in Thinaimalai 16 by இரண்டாவது உண்டோ, the same denial of any second remedy, with the man standing on the மடல் மா in the மறுகு until she grants பூண் ஆகம். A rule and its instance with the 'no other way' echoed is specific; that the pressure falls on her household is inference, but fair from the public street."
    ],

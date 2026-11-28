@@ -197,12 +197,15 @@ def kept_book(book, folder, part):
 
 
 def chapter_sections(book, bm):
-    """{chapter number: section} for the grid: the kandam or section if a book has few, else its Tamil name."""
+    """Map each grid chapter to its constituent work, kandam, or other named section."""
     chs = bm.load_sangam(book)[1] if book in bm.SANGAM else bm.load_new(book)[1]
+    work_field = {"thiruvisaippa": "work", "prabandham": "work_ta"}.get(book)
+    if work_field:
+        return {c: ch["record"][work_field] for c, ch in chs.items()}
     sec = {}
     for c, ch in chs.items():
         r = ch["record"]
-        sec[c] = r["work"] if book == "thiruvisaippa" else r.get("kandam") or r.get("section") or None
+        sec[c] = r.get("kandam") or r.get("section") or None
     distinct = {s for s in sec.values() if s}
     if book == "akananuru":
         return {c: ch["title"].rsplit(" ", 1)[0] for c, ch in chs.items()}

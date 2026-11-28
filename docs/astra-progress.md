@@ -2,7 +2,7 @@
 
 ## Resume
 
-Thiruvaimozhi is complete. Begin Wave 15 with Prabandham chapters 11–25, the 300 pasurams of the three Mudhal Alvars’ andadhis. Freeze the index from the accepted Wave 14 graph. Thiruppavai, Nachiyar Thirumozhi, Periyalvar Thirumozhi and Periya Thirumozhi follow in the registered order.
+The three Mudhal Alvars’ andadhis are complete. Begin Wave 16 with Thiruppavai, Prabandham chapters 26–27, covering its thirty pasurams. Freeze the index from the accepted Wave 15 graph before dispatch. Chapter 28 begins Nachiyar Thirumozhi.
 
 ## Book ledger
 
@@ -13,7 +13,7 @@ Thiruvaimozhi is complete. Begin Wave 15 with Prabandham chapters 11–25, the 3
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
-| Prabandham | 1,341 | 100 | 10 / 90 | 102 | 98.0% | wave14 |
+| Prabandham | 1,341 | 400 | 25 / 90 | 256 | 94.9% | wave15 |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
@@ -382,3 +382,54 @@ All 102 proposals cross group boundaries. Both graders accepted 22 of the 23 pai
 The independent returns agree on all 102 grades. Both graders accepted what the comparison with Tiruvasagam 397 teaches about repayment, but questioned the proposed `parallel_domain` relation. Both judged the word-garland comparison with Thiruppugazh 299 weak on what the pairing adds. Their five pairs of return files have distinct contents. Both matched nine of twelve calibration grades. They each graded two historical forced controls weak and one historical weak control sound. All 100 decade readings, 1,102 member pasurams and 102 strictest grades matched the published shards.
 
 In the first browser run the local HTTP server reported that it had exhausted its socket buffer and truncated several shard responses. Atlas initialization failed. With the same published files and a fresh server and Chrome process, 65 checks passed. The new corpus contained no marked verbal echo, so the browser also exercised the two quotations in Thirumurai 11 stanza 300. Pasurams 2,791, 2,796 and 2,801 each opened the first decade. Chrome displayed the new Prabandham group and loaded all eleven shards in 0.52 s. The graph has 15,918 links and 2,552 sound cross-group bridges. Both browser results are retained.
+
+### wave15 · prabandham chapters 11–25
+
+300 units marked (92 uncertain), 154 links proposed.
+Grades (strictest): 143 sound, 11 weak, 0 forced, 0 wrong (92.9% sound).
+Calibration: g1 9/16, g2 10/16. Agreement: kappa 0.604 on grade, 0.604 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: niralnirai, thazhumbu, ulagalaththal, vilakku. Text problems: 33 (see chapter source_issues).
+
+15 markers and 30 independent graders across 15 packets. Elapsed through publication checks 27 min 50 s.
+
+#### Ten readings
+
+- **prabandham:2082** (chapter 11). The poet makes the earth his lamp bowl, the vast sea its ghee and the fierce sun its light. He lays a garland of words at the bright discus-bearer's feet and wishes that a sea of troubles might recede.
+- **prabandham:2115** (chapter 12, uncertain). The poet asks the cloud-coloured one, once alone on a banyan leaf with seven worlds swallowed, what anyone could call true about his feeding. A demon-mother offered her breast, and so did a wide-eyed cowherd mother. The resemblance makes even the familiar mother's nursing something he wants explained.
+- **prabandham:2148** (chapter 14). The river seeks the dark sea, a bright flower faces the rising sun, and life looks toward Dharuman, the judge of the dead. The poet gives understanding a direction of its own. It looks to the lotus lady’s consort alone.
+- **prabandham:2182** (chapter 16). Love supplies the bowl of the lamp, ardour its ghee and the mind that melts with joy its wick. The poet lights this flame of knowledge for Narayana and identifies himself as the one who fashioned Tamil imbued with knowledge.
+- **prabandham:2215** (chapter 17). You asked for the earth and measured it. Before those feet the poet offers incense and fragrant flowers, makes the offering an act of deep love, and accounts it his own good fortune that he has now become the god's servant.
+- **prabandham:2248** (chapter 19, uncertain). In a dream the poet sees the sacred body, then the burning discus in its hand. His third ‘I saw’ reaches beyond the visible weapon to the lord’s power, which he credits with driving off affliction and deeds and striking down affliction still to come.
+- **prabandham:2281** (chapter 20). The poet calls Māl by name after name, from lord above the celestials to the cowherd who felled the viḷā fruit with a calf. At last he speaks of himself, finding that the love he calls his own exceeds his power to measure it.
+- **prabandham:2315** (chapter 22, uncertain). Might it have tired him to measure this world long ago? The poet reads that question into the lord's standing, sitting and reclining, names Velukkai, then tells his heart to look at the one who overcame Kamsa.
+- **prabandham:2348** (chapter 24). The bright lotus bud at the lord's navel opens and folds up again. The poet lets the bud do the looking. To it the discus in the lord's hand signals the sun, and the white conch signals the moon in the sky.
+- **prabandham:2381** (chapter 25). Our refuge for all time is Tiru, the long lotus-eyed woman on the honey-filled flower. The poet lets us see her first in the discus-bearer's embrace against his mountain-like chest and its cool tulasi garland, flashing like lightning in a rain-laden sky.
+
+Between the two blind graders, 300 song re-tags gave κ 1.000 for voice, undefined for thinai and 0.932 for claim presence. School-tag Jaccard was 0.944.
+
+The rebuilt Atlas contains 44 books and 23,387 marked units. Chrome loaded all 11 group shards in 0.46 s. Nilai’s first graph beat displayed 954 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for prabandham echo example.
+
+**Brief changes.** The three andadhis use the song marking and grading briefs used for Thiruvaimozhi.
+
+All 1,200 Tamil lines match the printed source at the recorded locations in pmuni0007. Each poet’s hundred stanzas form a circle. Poigai ends by telling his heart to keep the lord in mind, ending on வை and opening again on வையம், the world he takes for a lamp. Bhoothathalvar closes on his own அன்பு and opens with அன்பே, using that affection as the lamp. Peyalvar closes on திரு, the figure on the flower, and opens by saying திருக்கண்டேன், that he saw her. The source receipt records the printed spans and the exact boundary words.
+
+A pre-dispatch check flagged an English overlap in three fields concerning pasuram 2,180. The orchestrator reread the four Tamil lines and Tirumanthiram 299 and independently replaced the reading, claim and link note. The record preserves field fingerprints. No grader received the earlier wording.
+
+In pasuram 2,135, cattle, a tree, wrestlers and a hill occur among ten objects in a row. The verbs follow in another row, in the order needed to match each one with its object. The chapter calls this நிரல்நிறை, a construction the grammar names in Tholkappiyam, Col 9.8–9. In 2,103 the rope that bound the butter thief leaves a mark said to be known throughout the world. The next stanza takes up தழும்பு and uses the god’s palm, foot and fingers to recall different deeds.
+
+Peyalvar 2,321 repeats the opening of Poigai 2,180 in the Tamil, then takes the argument outward to Vengadam and the earth its king measured. A fresh reader supplied only with the twenty Tamil stanzas wrote a new chapter theme. Its first English reading also triggered a wording check, and the orchestrator wrote the final account of the three calls to the heart from the primary lines. The two poems keep separate identities. The comparison is recorded here because both stanzas entered in this wave.
+
+The printed Tamil has eleven underscore gaps across nine pasurams. Each affected stanza has both a note and an uncertainty flag. Two further stanzas have damaged-looking spellings in both local witnesses. The inventory gives the printed line and source location for each. No verse line was lost between the printed HTML, the text extraction and the corpus.
+
+The two opening lamps share a concept in the index. In 2,082 the earth and sea supply the bowl and fuel for Poigai’s word-garland. In 2,182 Bhoothathalvar draws the material from his own affection and the movement of his mind. The terminology review applied the newly declared விளக்கு to both.
+
+Both graders accepted 49 of the 50 proposals to an earlier Prabandham unit (98.0%) and 94 of the 104 proposals to another group (90.4%). Fifteen of the 17 proposals to the Thirumurai passed (88.2%). This falls below the within-Prabandham rate. In one accepted pair, Poigai 2,086 assigns destruction and preservation to two gods and ends with one body. Thirumurai 11 stanza 174 lets the reader see how their emblems can occupy that body, putting the discus and deer on opposite sides of the dancer. In the proposed tension between 2,096 and Tirumanthiram 109, both graders found that the extra premise about the identity of the two givers of grace had to come from a third stanza. They graded the link weak.
+
+Each grader rated 146 proposals sound, with 143 of these judgments in common. They gave the same grade on 148 of 154 links. Agreement on whether the proposed lesson held was lower (κ 0.269). Both readers graded all four historically forced controls weak and two historically sound controls weak. The first grader also marked one historical weak control forced. On the 300 blind re-tags both assigned exactly the same voices and left every thinai indeterminate. Their agreement on whether a stanza made a claim was κ 0.932.
+
+The Atlas now gives each of the four marked Prabandham works its Tamil heading. A song’s poet and its speaking voice have separate rows. Chrome opened each of the four poet pivots and found the originating stanza. The 300 new readings, 1,200 source lines and all 154 strictest grades matched the published shards. The complete graph now has 16,072 links and 2,646 sound cross-group bridges.
+
+The first desktop screenshot showed fourteen labels crossing 81 plotted dots. After correcting the constellation layout, all 44 book names and eleven group names were visible in both languages at desktop size. At 375 px, 40 English and 37 Tamil book names fit. All 954 dots remained visible in both languages and at both widths. No label touched a plotted dot or another label. Chrome passed 75 checks, with one skip for the Prabandham’s lack of a marked verbal echo. It followed both actual quotations from Thirumurai 11 stanza 300. The initial and final screenshots and browser measurements are retained.

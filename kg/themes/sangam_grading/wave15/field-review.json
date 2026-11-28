@@ -1,0 +1,42 @@
+{
+ "primary_units": [
+  "prabandham:2180",
+  "tirumanthiram:299",
+  "prabandham:2320",
+  "prabandham:2321"
+ ],
+ "fields": [
+  {
+   "location": "prabandham:2180.reading",
+   "before_sha256": "888e1ed7e8ce22d96c112124c73cdcbe0719ddfb7480f058a3e74bd4303cf7b5",
+   "after_sha256": "e185fd49144109184a1c2aa58d40b75810f07adb09a53ea59bcf194cad669748"
+  },
+  {
+   "location": "prabandham:2180.claims[0].claim",
+   "before_sha256": "9b5bf703bae5fa935e1645ee613ba72d73f43db570d0796a22bde9eee363923a",
+   "after_sha256": "ea9bb9ccbbdb9fb55ee6e472adb0a2cedd08d21bbbbd764b120330ee53c5d277"
+  },
+  {
+   "location": "prabandham/ch15.links[9].note",
+   "before_sha256": "ec31f52f2b5b19fbf6a6e8e58327050140130d66f8f66f9e8a4e051795736364",
+   "after_sha256": "a2519a9421c1adb0e73dc83a676cb700b75d1e71a3b3d34b7fe94b92e32015f9"
+  },
+  {
+   "location": "prabandham/ch22.chapter_theme",
+   "before_sha256": "5a6a32a66fbbc37232034cf7b218d0b872fe26cda8d76f808d8fc26b51b57b95",
+   "after_sha256": "f62046c56667dde4b230bbc1c958bd6dc1d8eac2985a87650f82944e5b6911fe"
+  },
+  {
+   "location": "prabandham:2321.reading",
+   "before_sha256": "9101148e6f1d67afc553e481f65364c929542824a45495887c633a682fd29a4d",
+   "after_sha256": "9cef342655ad3c7de4fb86b23cd1483a4276f44f1db246e5a5a321641f6ec163"
+  }
+ ],
+ "before_dispatch": true,
+ "additional_primary_reader": {
+  "model": "gpt-6.2-astra",
+  "input": "Prabandham 2302\u20132321, primary Tamil only",
+  "independent_reading_used_whole": false,
+  "input_sha256": "3cea0bb38d544e471a7d8b18ac7c5fd5587978af29263e07a7f160ab1a421d11"
+ }
+}

@@ -16,10 +16,10 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1022,
-   "exact": 998,
+   "grade_pairs": 1047,
+   "exact": 1023,
    "exact_pct": 97.7,
-   "kappa_sound": 0.839,
+   "kappa_sound": 0.848,
    "disagreements": 21
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 550,
-     "exact": 536,
+     "grade_pairs": 570,
+     "exact": 556,
      "exact_pct": 97.5,
-     "kappa_sound": 0.834,
+     "kappa_sound": 0.849,
      "disagreements": 14
     },
     "calibration": {
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 988
+     "gpt-6.2-astra": 996
     }
    },
    "thiruvisaippa": {
@@ -105,9 +105,9 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 255,
-     "grade_pairs": 339,
-     "exact": 332,
-     "exact_pct": 97.9,
+     "grade_pairs": 344,
+     "exact": 337,
+     "exact_pct": 98.0,
      "kappa_sound": 0.852,
      "disagreements": 4
     },
@@ -123,7 +123,7 @@
      "gpt-6.2-astra": 255
     },
     "grader_models": {
-     "gpt-6.2-astra": 542
+     "gpt-6.2-astra": 544
     }
    }
   },
@@ -139,10 +139,10 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 278,
-     "grade_pairs": 347,
-     "exact": 342,
+     "grade_pairs": 357,
+     "exact": 352,
      "exact_pct": 98.6,
-     "kappa_sound": 0.917,
+     "kappa_sound": 0.918,
      "disagreements": 5
     },
     "calibration": {
@@ -314,10 +314,10 @@
     "teaches_failed": 2,
     "agreement": {
      "links_graded_more_than_once": 15,
-     "grade_pairs": 20,
-     "exact": 15,
-     "exact_pct": 75.0,
-     "kappa_sound": 0.167,
+     "grade_pairs": 25,
+     "exact": 20,
+     "exact_pct": 80.0,
+     "kappa_sound": 0.194,
      "disagreements": 2
     },
     "calibration": {
@@ -364,10 +364,10 @@
     "teaches_failed": 9,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 319,
-     "exact": 312,
-     "exact_pct": 97.8,
-     "kappa_sound": 0.845,
+     "grade_pairs": 329,
+     "exact": 322,
+     "exact_pct": 97.9,
+     "kappa_sound": 0.87,
      "disagreements": 7
     },
     "calibration": {
@@ -1110,7 +1110,7 @@
    "b": "tirumanthiram:1798",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -1141,11 +1141,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Tirumantiram asks ‘அருள்எங்கும் கண்ணானது ஆர்அறி வாரே’ after locating grace in ‘ஐங் கருமத்து’. The first-person ‘அருளாலே மெய்ப்பொருளை நோக்கும் விதியுடையேன்’ supplies an instance of such sight from someone who also credits grace with ‘உலகெலாம் ஆள்விப்பது’.",
-    "‘அருள்எங்கும் கண்ணானது ஆர்அறி வாரே’ asks who recognizes grace as the very capacity to see, after naming its subtlety in the five acts. ‘அருளாலே மெய்ப்பொருளை நோக்கும் விதியுடையேன்’ supplies a personal instance, and ‘அருளே உலகெலாம் ஆள்விப்பது’ connects that experience with the ordering of the world."
+    "‘அருள்எங்கும் கண்ணானது ஆர்அறி வாரே’ asks who recognizes grace as the very capacity to see, after naming its subtlety in the five acts. ‘அருளாலே மெய்ப்பொருளை நோக்கும் விதியுடையேன்’ supplies a personal instance, and ‘அருளே உலகெலாம் ஆள்விப்பது’ connects that experience with the ordering of the world.",
+    "«அருள்எங்கும் கண்ணானது ஆர்அறி வாரே» asks who grasps the perceptive power of the grace subtle in the five acts. Ammaiyar's «அருளாலே மெய்ப்பொருளை நோக்கும் விதியுடையேன்» supplies a personal instance. Her earlier «அருளே உலகெலாம் ஆள்விப்பது» connects what enables this very act of looking to what governs the world.",
+    "Tirumular passes from grace's subtlety in ஐங் கருமத்து to asking who knows it as கண்ணானது everywhere. Ammaiyar supplies a personal instance: the grace credited with உலகெலாம் ஆள்விப்பது is the means, அருளாலே, by which she can look on மெய்ப்பொருள்."
    ],
    "within_group": false
   },
@@ -7350,7 +7370,7 @@
    "b": "tiruvasagam:218",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "develops",
    "teaches_holds": true,
@@ -7381,11 +7401,31 @@
      "grade": "weak",
      "better_type": "develops",
      "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘கண்ணிடந்த கண்ணப்பர் … விண்ணுலகம் ஈந்த’ gives the bee singer's comparison a concrete measure, and ‘அன்பின்மை கண்டபின் … என்னையும் ஆட்கொண்டு’ extends the account of favour to someone below that measure. The first hymn never requires a matching offering as a condition of grace and already promises ‘அத்தனடி சேர்வார்கள்’ to those who remember and praise.",
-    "‘கண்ணிடந்த கண்ணப்பர் ... விண்ணுலகம் ஈந்த’ praises a particular gift and reward, and 95–98 already promises others access to the feet through remembrance and praise. ‘ஒப்பதோர் அன்பின்மை ... என்னையும் ஆட்கொண்டருளி’ uses Kannappar as the singer's measure and adds a different instance of grace, without limiting the first account."
+    "‘கண்ணிடந்த கண்ணப்பர் ... விண்ணுலகம் ஈந்த’ praises a particular gift and reward, and 95–98 already promises others access to the feet through remembrance and praise. ‘ஒப்பதோர் அன்பின்மை ... என்னையும் ஆட்கொண்டருளி’ uses Kannappar as the singer's measure and adds a different instance of grace, without limiting the first account.",
+    "கண்ணிடந்த கண்ணப்பர் and விண்ணுலகம் ஈந்த give the bee singer a precise measure of extraordinary love and its recognition. அன்பின்மை கண்டபின் … என்னையும் ஆட்கொண்டருளி applies the example to a lesser lover, but the first poet never makes Kaṇṇappar’s degree of love a requirement and even promises அத்தனடி சேர்வார்கள் to others who praise.",
+    "கண்ணிடந்த கண்ணப்பர் and விண்ணுலகம் ஈந்த give one instance of Siva's love and gift. The bee singer uses that devotee as a measure in கண்ணப்பன் ஒப்பதோர் அன்பின்மை, then reports என்னையும் ஆட்கொண்டருளி before sending the bee. This extends the account of whom Siva claims, although the first poet sets no threshold of love for the second to qualify."
    ],
    "within_group": true
   },
@@ -9502,7 +9542,7 @@
    "b": "tiruvasagam:212",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -9533,11 +9573,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "“பதங்கன் எயிறு பறித்தான்” leads the singer to tell the heart “அஞ்சலிகள் அன்பாலும் ஆக்கு.” The group's “அருக்கன் எயிறு பறித்தல்பாடி” puts the same deed into the beat of a work song that also celebrates “அடியோமை ஆண்டுகொண்ட நயந்தனை” as the singers pound powder together.",
-    "«பதங்கன் எயிறு பறித்தான்» precedes the singer's repeated injunction to the heart to form «அஞ்சலிகள் அன்பாலும்». The chorus sings «அருக்கன் எயிறு பறித்தல்» while pounding powder, and the same repeated «பாடி» takes in the affection with which he claimed «ஏழை அடியோமை»."
+    "«பதங்கன் எயிறு பறித்தான்» precedes the singer's repeated injunction to the heart to form «அஞ்சலிகள் அன்பாலும்». The chorus sings «அருக்கன் எயிறு பறித்தல்» while pounding powder, and the same repeated «பாடி» takes in the affection with which he claimed «ஏழை அடியோமை».",
+    "After «பதங்கன் எயிறு பறித்தான்», the first singer turns to «நெஞ்சே» and calls for «அஞ்சலிகள் அன்பாலும்». The chorus puts «அருக்கன் எயிறு பறித்தல்பாடி» on the same beat as «நயந்தனைப் பாடி», singing both the tooth-pulling and the affection shown to them as they «சுண்ணம் இடித்தும்».",
+    "After பதங்கன் எயிறு பறித்தான் the singer addresses his own நெஞ்சே and twice insists on அஞ்சலிகள் அன்பாலும். The chorus gives அருக்கன் எயிறு பறித்தல் the beat of பாடி, then sings of the affection that claimed அடியோமை while undertaking the shared work சுண்ணம் இடித்தும்நாமே."
    ],
    "within_group": true
   },
@@ -20734,7 +20794,7 @@
    "b": "thinaimalai_nootraimpathu:69",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -20765,11 +20825,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The host in 69 links ‘எம்சீறூர்த் தங்கினிராய்’ to travelling on ‘நாளை’ with the jewelled woman. The hosts in 1383 likewise offer their hamlet for the night, then name what the man and his companion can reach after resting and setting out at dawn, ‘வயற்புகலிப் பதி’.",
-    "The hosts in 69 offer ‘எம்சீறூர்த் தங்கினிராய்’ to the traveller with the jewelled woman and advise departure ‘நாளை’. In 1383 the tracks disappear after dusk, and the hosts extend their invitation through ‘சிரமந் தீர்ந்து’ and ‘விடியச் சென்று’ to an easy arrival at a named destination, ‘வயற்புகலிப் பதி’."
+    "The hosts in 69 offer ‘எம்சீறூர்த் தங்கினிராய்’ to the traveller with the jewelled woman and advise departure ‘நாளை’. In 1383 the tracks disappear after dusk, and the hosts extend their invitation through ‘சிரமந் தீர்ந்து’ and ‘விடியச் சென்று’ to an easy arrival at a named destination, ‘வயற்புகலிப் பதி’.",
+    "The sunset speakers in 69 invite the traveller with the jewelled woman to ‘எம்சீறூர்த் தங்கினிராய்’ and recommend going on ‘நாளை’. The hosts of 1383 similarly offer ‘இன்றிரவிங்கே’ to relieve fatigue, then extend ‘விடியச் சென்று’ to the prospect of reaching Sambandar's ‘வயற்புகலிப் பதி’. The named destination gives the night of shelter a place in a particular journey.",
+    "«எம்சீறூர்த் தங்கினிராய் நாளை ... சேறல்» has the villagers offer the couple shelter and a departure tomorrow. The Pukali speakers likewise offer «இன்றிரவிங்கே சிரமந் தீர்ந்து» and follow «விடியச் சென்று» with a named place to reach, «வயற்புகலிப் பதி». Their hospitality makes the shrine a practicable next stage of the journey."
    ],
    "within_group": false
   },
@@ -35762,7 +35842,7 @@
    "b": "tirumanthiram:2853",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -35776,6 +35856,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave9",
    "grades": [
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave9",
      "grader": "g1",
@@ -35796,6 +35894,8 @@
     }
    ],
    "reasons": [
+    "Tirumantiram locates Siva within the minds of ‘சிந்தை தெளியத் தெளியவல் லார்கட்கு’, describing the condition under which he is manifest. In the Tillai singer's ‘சிந்தைதனைத் தெளிவித்துச் சிவமாக்கி எனையாண்ட’, the one who took possession of him also caused the clarity. The first-person account thus identifies an agent for the change.",
+    "Tirumanthiram speaks of Siva within the mind in relation to «தெளியவல் லார்கட்கு», those capable of growing clear. At Tillai the singer remembers the one who «சிந்தைதனைத் தெளிவித்துச் சிவமாக்கி எனையாண்ட», crediting the transformation to the lord’s action upon him. The change of agent makes the condition intelligible as a gift.",
     "Tirumular identifies the people for whom Siva abides within by their capacity for increasing clarity, “சிந்தை தெளியத் தெளியவல் லார்கட்குச்”. The Tillai singer gives the lord the causative verb “சிந்தைதனைத் தெளிவித்துச்” and includes that act in the account of being claimed. The hymn supplies an agent for the change experienced by the seeker.",
     "Tirumular locates Siva ‘சிந்தையின் உள்ளே’ for those capable of increasing clarity, ‘சிந்தை தெளியத் தெளியவல் லார்கட்குச்’. In the Tillai singer's ‘சிந்தைதனைத் தெளிவித்துச் சிவமாக்கி எனையாண்ட’, the one who takes him into service also causes the clearing. His testimony gives the condition an agent."
    ],

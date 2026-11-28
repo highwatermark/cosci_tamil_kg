@@ -86,7 +86,27 @@ var edgeEls=D.edges.map(function(e,i){
 });
 var NG=D.labels.length;
 var groupEls=D.labels.map(function(l){ return svg('g',{fill:l.ink||'var(--ink2)'},GD); });
-D.dots.forEach(function(d){ svg('circle',{cx:d[0],cy:d[1],r:'2.6'},groupEls[d[2]]); });
+var dotRadius=2.6, dotCell=32, dotBins=new Map();
+function dotCellKey(x,y){ return x+','+y; }
+D.dots.forEach(function(d){
+  svg('circle',{cx:d[0],cy:d[1],r:dotRadius},groupEls[d[2]]);
+  var key=dotCellKey(Math.floor(d[0]/dotCell),Math.floor(d[1]/dotCell));
+  if(!dotBins.has(key)) dotBins.set(key,[]);
+  dotBins.get(key).push(d);
+});
+function coversDot(box,gap){
+  var reach=dotRadius+gap;
+  for(var y=Math.floor((box.top-reach)/dotCell);y<=Math.floor((box.bottom+reach)/dotCell);y++){
+    for(var x=Math.floor((box.left-reach)/dotCell);x<=Math.floor((box.right+reach)/dotCell);x++){
+      var dots=dotBins.get(dotCellKey(x,y));
+      if(dots&&dots.some(function(d){
+        var dx=Math.max(box.left-d[0],0,d[0]-box.right), dy=Math.max(box.top-d[1],0,d[1]-box.bottom);
+        return dx*dx+dy*dy<=reach*reach;
+      })) return true;
+    }
+  }
+  return false;
+}
 var labEls=D.labels.map(function(l){ var t=svg('text',{'class':'gl','text-anchor':l.anchor,'dominant-baseline':'middle'},GL); t.textContent=tx(l.t,l.tt); return t; });
 /* every book named, small, beside its cluster: the first look at the graph should say what is in it */
 var bookEls=D.books.map(function(b){ var t=svg('text',{'class':'bl','text-anchor':b.anchor,'dominant-baseline':'middle',x:b.x,y:b.y},GL); t.textContent=tx(b.t,b.tt); return t; });
@@ -146,6 +166,7 @@ function draw(c){
 var L={}, phone=false;
 var colEl=$('col'), cardsEl=$('cards'), hd=$('hd');
 function layout(){
+  ovKey=null;  // fonts or stage dimensions may have changed
   phone=matchMedia('(max-width:700px),(max-aspect-ratio:9/10)').matches;
   if(phone){ document.documentElement.style.setProperty('--band',Math.max(250,Math.round(innerHeight*.42))+'px'); }
   var W=stage.clientWidth, H=stage.clientHeight;
@@ -449,36 +470,46 @@ function renderFuture(T,W,H){
 }
 var ovKey='';
 function hideOverlaps(groups,books,ppu){
-  var k=L.W+'x'+L.H+':'+groups[0].getAttribute('font-size')+':'+gsvg.getAttribute('viewBox'); if(k===ovKey) return; ovKey=k;
-  var boxes=[], s=stage.getBoundingClientRect();
-  var labels=groups.concat(books);
-  books.forEach(function(t){ t.removeAttribute('transform'); });
-  labels.forEach(function(t){ t.style.display=''; });
-  var natural=labels.map(function(t){ return t.getBoundingClientRect(); });
+  var k=L.W+'x'+L.H+':'+gsvg.getAttribute('viewBox'); if(k===ovKey) return; ovKey=k;
+  var labels=groups.concat(books), models=D.labels.concat(D.books), placed=[];
+  var view=gsvg.viewBox.baseVal, pad=4/ppu, labelX=6/ppu, labelY=2/ppu, dotGap=2/ppu;
+  labels.forEach(function(t){ t.removeAttribute('transform'); t.style.display=''; });
+  var natural=labels.map(function(t){ return t.getBBox(); });
+
   labels.forEach(function(t,i){
-    var r=natural[i], step=Math.ceil(r.height)+3;
-    var offsets=[[0,0]];
-    if(i>=groups.length){
-      // Keep a book near its cluster, trying the rows above and below its original anchor.
-      var inward=Math.max(s.left+4-r.left,Math.min(0,s.right-4-r.right));
-      if(Math.abs(inward)<=24){
-        [0,-step,step,-2*step,2*step].forEach(function(dy){
-          [inward,inward-14,inward+14].forEach(function(dx){ offsets.push([dx,dy]); });
-        });
+    var r=natural[i], m=models[i], book=i>=groups.length;
+    var halfW=r.width/2, halfH=r.height/2;
+    var xmin=view.x+pad, xmax=view.x+view.width-pad-r.width;
+    var ymin=view.y+pad, ymax=view.y+view.height-pad-r.height;
+    if(xmax<xmin||ymax<ymin){ t.style.display='none'; return; }
+
+    // The model point is on the inner edge of this book's dots or outside its group.
+    // Search around that point so a name stays attached to the same part of the ring.
+    var angle=Math.atan2(m.y-500,m.x-500)+(book?Math.PI:0);
+    var reach=(book?52:32)/ppu;
+    function tryPosition(left,top){
+      left=clamp(left,xmin,xmax); top=clamp(top,ymin,ymax);
+      var box={left:left,top:top,right:left+r.width,bottom:top+r.height};
+      var dx=Math.max(left-m.x,0,m.x-box.right), dy=Math.max(top-m.y,0,m.y-box.bottom);
+      if(dx*dx+dy*dy>reach*reach||placed.some(function(a){
+        return box.right>=a.left-labelX&&box.left<=a.right+labelX&&
+               box.bottom>=a.top-labelY&&box.top<=a.bottom+labelY;
+      })||coversDot(box,dotGap)) return false;
+      placed.push(box);
+      t.setAttribute('transform','translate('+(left-r.x)+' '+(top-r.y)+')');
+      return true;
+    }
+    if(tryPosition(r.x,r.y)) return;
+    // Try the near edge first. Additional rows toward the centre make room for long book names.
+    for(var gap=2/ppu;gap<=reach;gap+=6/ppu){
+      for(var turn=0;turn<16;turn++){
+        var a=angle+(turn%2?1:-1)*Math.ceil(turn/2)*Math.PI/8;
+        var ux=Math.cos(a), uy=Math.sin(a);
+        var distance=gap+Math.abs(ux)*halfW+Math.abs(uy)*halfH;
+        if(tryPosition(m.x+ux*distance-halfW,m.y+uy*distance-halfH)) return;
       }
     }
-    var placed=offsets.some(function(d){
-      var b={left:r.left+d[0],right:r.right+d[0],top:r.top+d[1],bottom:r.bottom+d[1]};
-      if(b.left<s.left+4||b.right>s.right-4||b.top<s.top+4||b.bottom>s.bottom-4) return false;
-      var crowded=boxes.some(function(a){
-        return b.right>=a.left-6 && b.left<=a.right+6 && b.bottom>=a.top-2 && b.top<=a.bottom+2;
-      });
-      if(crowded) return false;
-      boxes.push(b);
-      if(d[0]||d[1]) t.setAttribute('transform','translate('+d[0]/ppu+' '+d[1]/ppu+')');
-      return true;
-    });
-    if(!placed) t.style.display='none';
+    t.style.display='none';
   });
 }
 var byId={}; D.beats.forEach(function(b,i){byId[b.id]=b; b._i=i;});

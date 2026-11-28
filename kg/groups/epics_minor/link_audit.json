@@ -20,11 +20,11 @@
   "teaches_failed": 961,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 347,
-   "exact": 230,
-   "exact_pct": 66.3,
-   "kappa_sound": 0.65,
-   "disagreements": 63
+   "grade_pairs": 374,
+   "exact": 239,
+   "exact_pct": 63.9,
+   "kappa_sound": 0.656,
+   "disagreements": 65
   },
   "calibration": {
    "links": 376,
@@ -81,11 +81,11 @@
     "teaches_failed": 132,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 169,
-     "exact": 132,
-     "exact_pct": 78.1,
-     "kappa_sound": 0.66,
-     "disagreements": 23
+     "grade_pairs": 183,
+     "exact": 134,
+     "exact_pct": 73.2,
+     "kappa_sound": 0.675,
+     "disagreements": 25
     },
     "calibration": {
      "links": 132,
@@ -101,7 +101,7 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 12
+     "gpt-6.2-astra": 16
     }
    },
    "soolamani": {
@@ -117,10 +117,10 @@
     "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 109,
-     "exact": 62,
-     "exact_pct": 56.9,
-     "kappa_sound": 0.219,
+     "grade_pairs": 122,
+     "exact": 69,
+     "exact_pct": 56.6,
+     "kappa_sound": 0.224,
      "disagreements": 27
     },
     "calibration": {
@@ -137,7 +137,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 20
+     "gpt-6.2-astra": 22
     }
    },
    "udayana_kumara_kaviyam": {
@@ -226,10 +226,10 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 62,
-     "exact": 43,
-     "exact_pct": 69.4,
-     "kappa_sound": 0.932,
+     "grade_pairs": 75,
+     "exact": 50,
+     "exact_pct": 66.7,
+     "kappa_sound": 0.934,
      "disagreements": 8
     },
     "calibration": {
@@ -306,11 +306,11 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 147,
-     "exact": 102,
-     "exact_pct": 69.4,
-     "kappa_sound": 0.668,
-     "disagreements": 20
+     "grade_pairs": 161,
+     "exact": 104,
+     "exact_pct": 64.6,
+     "kappa_sound": 0.672,
+     "disagreements": 22
     },
     "calibration": {
      "links": 376,
@@ -3461,8 +3461,8 @@
    "b": "naladiyar:121",
    "type": "develops",
    "grade": "forced",
-   "graders": 3,
-   "disagree": false,
+   "graders": 5,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Naladiyar 121 makes the meat-eater's belly a burning ground (புல்லறிவாளர் வயிறு) as a metaphor. Neelakesi 32 describes a literal சுடலை with flesh-eating demons around the shrine of the கூளி தாய், with no word on eating flesh as a fault. The link rests on the shared word 'burning ground'.",
@@ -3475,6 +3475,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -3504,6 +3522,8 @@
     }
    ],
    "reasons": [
+    "Naladiyar makes the eater's ‘வயிறு’ a ‘காடே’ for beasts and birds, turning the cremation ground into an ethical judgment. Neelakesi places ‘சுடலையும் உடலமும்’ beside the eating demon hosts and the shrine ‘கூளி தாய்க்கென’, giving a literal scene for the same association. The stanza stages neither an offering nor a quarrel about one, so that proposed further step depends on material outside it.",
+    "Naladiyar makes the eater’s «வயிறு» a «காடே» for animals and birds, turning a cremation ground into a judgment on the eater. Neelakesi places «உண் பேய்க்கணம்» amid «சுடலையு முடலமும்» around a shrine. This gives the image a literal setting, but the stanza presents neither a flesh offering nor a quarrel that develops the quatrain’s judgment.",
     "Naladiyar 121 makes the meat-eater's belly a burning ground (புல்லறிவாளர் வயிறு) as a metaphor. Neelakesi 32 describes a literal சுடலை with flesh-eating demons around the shrine of the கூளி தாய், with no word on eating flesh as a fault. The link rests on the shared word 'burning ground'.",
     "Naladiyar 121's burning ground is a figure for the meat-eater's belly (புல்லறிவாளர் வயிறு). Neelakesi 32 describes a real cremation ground with demons that eat bodies (யாக்கை ... உண் பேய்க்கணம்) round a goddess's shrine, and says nothing of human flesh-eating. A shared setting is dressed up as the epic literalising the quatrain.",
     "NLD 121 says the meat-eater's வயிறு is a காடு for beasts and birds; Neelakesi 32 only describes a shrine among pyres with demons eating bodies. Nothing in 32 stages the quatrain's metaphor; the pair shares the word for burning ground."
@@ -11120,8 +11140,8 @@
    "b": "kural:355",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 3,
-   "disagree": false,
+   "graders": 5,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Kural 355 asks one to see the மெய்ப்பொருள் whatever a thing's nature. Neelakesi 499 argues that nothing is made known except through its qualities (குணமுகத்தால் அன்றி), against a Buddhist demand to be shown the soul. Turning the couplet's 'whatever its nature' into a Jain method stretches a general maxim to fit a technical point, and the couplet leaves no question open.",
@@ -11134,6 +11154,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -11163,6 +11201,8 @@
     }
    ],
    "reasons": [
+    "எப்பொருள் எத்தன்மைத் தாயினும் extends the Kural’s account of discernment to every kind of thing. Answering the demand to show உயிர், Neelakesi’s குணமுகத் தாலன்றி supplies a method of recognition, but the stanza never specifies knowing and seeing as the soul’s two identifying qualities.",
+    "எத்தன்மைத் தாயினும் gives the Kural's criterion of understanding across objects of every kind. Answering a demand to show the soul, Neelakesi asks how any object could be disclosed குணமுகத் தாலன்றி, supplying a method consistent with that criterion. The stanza never identifies knowing and seeing as the soul's two evidentiary qualities.",
     "Kural 355 asks one to see the மெய்ப்பொருள் whatever a thing's nature. Neelakesi 499 argues that nothing is made known except through its qualities (குணமுகத்தால் அன்றி), against a Buddhist demand to be shown the soul. Turning the couplet's 'whatever its nature' into a Jain method stretches a general maxim to fit a technical point, and the couplet leaves no question open.",
     "Kural 355 (எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள் மெய்ப்பொருள் காண்பது) asks one to see the real thing whatever its outward nature, which points past appearances. Neelakesi 499 says nothing is known except through its qualities (குணமுகத்தாலன்றி). Making the couplet's 'whatever its nature' into the Jain method of reaching a thing through its qualities bends it toward the opposite sense.",
     "Neelakesi 499 argues that nothing is known except through its qualities (குணமுகத்தால் அன்றி), against the Buddha; Kural 355's எப்பொருள் எத்தன்மைத்தாயினும் ... மெய்ப்பொருள் காண்பது is about seeing the true thing. No words are shared except எப்பொருளும், and 'not stripping them away' is not in the Kural."
@@ -23426,12 +23466,12 @@
    "b": "tirumanthiram:494",
    "type": "tension",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "கேவலம் here is one word with two doctrines: the Jain full knowledge as bride (கேவலப் பெண்) and Saiva kevala as the soul's first bound state (கேவலத்தாரது விட்டவர்). Different schools, same word, no claim about one thing; this is not a tension, and 'gains' on the epic side names nothing a Jain verse lacks.",
-   "text_issue": "Tirumanthiram 494.1 compresses the classification in கேவலத் தாரது விட்டவர் and supplies no explicit sequence of stages. | Tirumanthiram 494, first line. How ‘அது விட்டவர்’ attaches to ‘கேவலத் தார்’ affects the proposed account of what the knowers have left. | The division of «கேவலத் தாரது விட்டவர்» in tirumanthiram:494 line 1 complicates the precise classification. Even the proposed reading does not establish a common referent. | The division and reference of «கேவலத் தாரது» in 494.1 affect how precisely the abandoned condition can be specified. | both verses flagged uncertain; TM 494 reading is loose",
+   "text_issue": "Tirumanthiram 494.1 compresses the classification in கேவலத் தாரது விட்டவர் and supplies no explicit sequence of stages. | Tirumanthiram 494, first line. How ‘அது விட்டவர்’ attaches to ‘கேவலத் தார்’ affects the proposed account of what the knowers have left. | The division of «கேவலத் தாரது விட்டவர்» in tirumanthiram:494 line 1 complicates the precise classification. Even the proposed reading does not establish a common referent. | The division and reference of «கேவலத் தாரது» in 494.1 affect how precisely the abandoned condition can be specified. | Tirumanthiram 494, first line. The compressed classification supports departure more directly than it establishes the ordinal description ‘first’. | Tirumanthiram:494 line 1, the division and reference of கேவலத் தாரது affect precisely what விட்டவர் says has been left. | both verses flagged uncertain; TM 494 reading is loose",
    "chapter": 26,
    "book": "soolamani",
    "target_book": "tirumanthiram",
@@ -23477,6 +23517,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -23500,6 +23558,8 @@
     "The wedding story makes ‘கேவலப் பெண்’ a luminous bride received ‘ஆவியுள்’, whereas the classification associates ‘கேவலத் தார்’ with ‘விட்டவர்’. The different uses of the word are worth distinguishing, but they do not establish opposed judgments about the same state. Nor does the classification explicitly number kevala as the soul's first state.",
     "The narrative takes «கேவலப் பெண்» into the soul before the man becomes «அமரர்க்கு மரியன்», whereas the classification in 494 puts «கேவலத் தாரது விட்டவர்» among the knowers. Acquisition and departure give the shared word different values, but the passages never establish that they concern the same condition. Nor does 494 specify here that kevala is the soul's first bound state.",
     "The narrated wedding brings the radiant «கேவலப் பெண்» into the soul, after which the man is «அமரர்க்கு மரியன்». The classification «விஞ்ஞானர் கேவலத் தாரது விட்டவர்» associates kevala with something left behind. The opposite movements give a reason to distinguish the word's uses, but the passages neither identify a common state about which they disagree nor explicitly call the second one the soul's first bound state.",
+    "Taking «கேவலப் பெண்» into his soul elevates the bridegroom, whereas «கேவலத் தாரது விட்டவர்» distinguishes knowers by what they have left. This supports the warning against putting the two uses on one ladder. Their different referents also prevent the verses from giving incompatible answers about a single state.",
+    "The wedding speaker's கேவலப் பெண் is taken into the soul before the man becomes அரியன் even to the gods. கேவலத் தாரது விட்டவர் allows a reading of leaving kevala, but neither the identity of the two states nor the description of this one as the soul's first state follows from the shared word.",
     "கேவலம் here is one word with two doctrines: the Jain full knowledge as bride (கேவலப் பெண்) and Saiva kevala as the soul's first bound state (கேவலத்தாரது விட்டவர்). Different schools, same word, no claim about one thing; this is not a tension, and 'gains' on the epic side names nothing a Jain verse lacks.",
     "The tension is one of words only: Soolamani 560's கேவலப் பெண் is the Jain kevala knowledge, while Tirumanthiram 494's கேவலத்து ஆரது விட்டவர் uses the Siddhanta term for the soul's state under anava alone. The two texts make no claims about the same thing, so this is a homonym across schools, not an incompatible claim. The Tirumanthiram gains nothing about its own doctrine."
    ],

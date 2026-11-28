@@ -1181,6 +1181,7 @@ function claimsAndEchoes(v) {
 function songFrame(v) {
   const akam = v.af ? `${v.af.thinai ? pv("thinai", v.af.thinai) + " · " : ""}${esc(v.af.situation)} (line ${esc(v.af.line)})` : "";
   return `<div class="block"><div class="k">Song frame</div><dl class="frame">
+    ${row("Poet", v.poet ? pv("poet", v.poet) : "")}
     ${row("Voice", pv("voice", v.vo) + (v.vn ? " · " + esc(v.vn) : ""))}
     ${row("Akam situation", akam)}
     ${row("Deity", v.dy ? pv("deity", v.dy) : "")}

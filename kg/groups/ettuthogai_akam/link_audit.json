@@ -20,11 +20,11 @@
   "teaches_failed": 425,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 900,
-   "exact": 652,
-   "exact_pct": 72.4,
-   "kappa_sound": 0.565,
-   "disagreements": 103
+   "grade_pairs": 907,
+   "exact": 655,
+   "exact_pct": 72.2,
+   "kappa_sound": 0.568,
+   "disagreements": 104
   },
   "calibration": {
    "links": 280,
@@ -154,11 +154,11 @@
     "teaches_failed": 77,
     "agreement": {
      "links_graded_more_than_once": 34,
-     "grade_pairs": 74,
-     "exact": 45,
-     "exact_pct": 60.8,
-     "kappa_sound": 0.18,
-     "disagreements": 15
+     "grade_pairs": 81,
+     "exact": 48,
+     "exact_pct": 59.3,
+     "kappa_sound": 0.218,
+     "disagreements": 16
     },
     "calibration": {
      "links": 184,
@@ -173,7 +173,7 @@
     },
     "grader_models": {
      "opus": 276,
-     "gpt-6.2-astra": 2,
+     "gpt-6.2-astra": 4,
      "sonnet": 11
     }
    },
@@ -280,11 +280,11 @@
     "teaches_failed": 207,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 394,
-     "exact": 276,
-     "exact_pct": 70.1,
-     "kappa_sound": 0.468,
-     "disagreements": 52
+     "grade_pairs": 401,
+     "exact": 279,
+     "exact_pct": 69.6,
+     "kappa_sound": 0.479,
+     "disagreements": 53
     },
     "calibration": {
      "links": 280,
@@ -35325,8 +35325,8 @@
    "b": "kuruntokai:73",
    "type": "develops",
    "grade": "weak",
-   "graders": 3,
-   "disagree": false,
+   "graders": 5,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Both Paranar poems use Nannan for the friend's purpose, one as model of hard scheming (நறுமா கொன்று ... கோசர்), one as type of cruelty (பெண்கொலை புரிந்த நன்னன்). But 292 says only புனல்தரு பசுங்காய், not that the fruit was of the mango, so 'two halves of one tale' rests on tradition outside the poems.",
@@ -35339,6 +35339,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -35368,6 +35386,8 @@
     }
    ],
    "reasons": [
+    "In 292 ‘புனல்தரு பசுங்காய்’ leads to ‘பெண்கொலை புரிந்த நன்னன் போல’, the example invoked against the vigilant mother. In 73 the friend offers the Kosar's ‘நறுமா கொன்று’ as an example of ‘வன்கட் சூழ்ச்சி’ to the woman who longs for her lover. Nannan connects the allusions, but neither friend identifies the fruit with that tree or places the felling after the killing.",
+    "«பெண்கொலை புரிந்த நன்னன் போல» furnishes the friend’s curse on the sleepless mother, while «ஒன்று மொழிக் கோசர் போல» furnishes another friend’s advice to practise «வன்கட் சூழ்ச்சி». Both examples concern Nannan, but «புனல்தரு பசுங்காய்» does not identify the fruit as coming from the «நறுமா» of 73. Neither speaker makes the felling a later consequence of the killing.",
     "Both Paranar poems use Nannan for the friend's purpose, one as model of hard scheming (நறுமா கொன்று ... கோசர்), one as type of cruelty (பெண்கொலை புரிந்த நன்னன்). But 292 says only புனல்தரு பசுங்காய், not that the fruit was of the mango, so 'two halves of one tale' rests on tradition outside the poems.",
     "Both are Paranar's and both use Nannan as an exemplum: Kuruntokai 73's Kosar (நறுமா கொன்று நாட்டிற் போக்கிய) as a model of hard scheming, and Kuruntokai 292's பெண்கொலை புரிந்த நன்னன் as a curse. But Kuruntokai 292 says only புனல்தரு பசுங்காய், not that the fruit came from Nannan's mango, and neither poem gives an order of events, so 'both halves of one tale' comes from tradition, not the Tamil. Whom the Kosar drove out (போக்கிய) is also not fixed by the line.",
     "Both are Paranar poems naming Nannan, but 292 mentions only a green fruit (புனல்தரு பசுங்காய்) and 73 only the mango felled (நறுமா கொன்று); that they are two halves of one tale (fruit, then tree) comes from tradition, not the Tamil, and no poem refers to the other."

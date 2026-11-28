@@ -17,10 +17,10 @@
   "teaches_failed": 300,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1352,
-   "exact": 1016,
-   "exact_pct": 75.1,
-   "kappa_sound": 0.674,
+   "grade_pairs": 1367,
+   "exact": 1025,
+   "exact_pct": 75.0,
+   "kappa_sound": 0.669,
    "disagreements": 99
   },
   "calibration": {
@@ -20244,12 +20244,12 @@
    "b": "kural:801",
    "type": "develops",
    "grade": "weak",
-   "graders": 7,
+   "graders": 9,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The shared words are real (கிழமைத் தொன்னட்பு against பழைமை ... கிழமை), but 223's கிழமை is closeness like life's love for the body, while 801's is a friend's claim or liberty. The teaches reads the friends' going to the stone as a liberty the king tolerates, which takes the liberty sense from commentary rather than from 223.",
-   "text_issue": "223 line 2 (தலைப்போ கன்மையிற் சிறுவழி மடங்கி) is compressed and unclear.",
+   "text_issue": "223 line 2 (தலைப்போ கன்மையிற் சிறுவழி மடங்கி) is compressed and unclear. | 223.4–6 leaves the manner of the friends' going unspecified.",
    "chapter": 12,
    "book": "purananuru",
    "target_book": "kural",
@@ -20272,6 +20272,24 @@
      "grader": "g2",
      "model": "opus",
      "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
@@ -20325,6 +20343,8 @@
    "reasons": [
     "The shared words are real (கிழமைத் தொன்னட்பு against பழைமை ... கிழமை), but 223's கிழமை is closeness like life's love for the body, while 801's is a friend's claim or liberty. The teaches reads the friends' going to the stone as a liberty the king tolerates, which takes the liberty sense from commentary rather than from 223.",
     "The shared word is real: 223 has கிழமைத் தொன்னட் புடையார, and the Kural has பழைமை and கிழமையைக் கீழ்ந்திடா. But 223 shows the hero-stone giving room, இடங் கொடுத்து அளிப்ப, to old friends who come. The Kural's point is about liberties taken without offence. 'The right to follow the king into death' comes from the colophon's patron story, not from the poem.",
+    "‘கிழமையைக் கீழ்ந்திடா நட்பு’ gives a precise way to read the welcome ‘இடங் கொடுத்து அளிப்ப’ that even the hero-stone extends to old intimates. ‘தம்உழைச் செலினே’ says that they go to him, which leaves open a visit to the stone and cannot establish a friend's right to die with the king.",
+    "‘கிழமையைக் கீழ்ந்திடா நட்பு’ gives the old friend continuing liberty, and ‘நடுகல் ஆகியக் கண்ணும், இடங் கொடுத்து’ strikingly imagines welcome continuing after the king's death. But ‘தம்உழைச் செலினே’ says what happens if friends go to him. It leaves open whether they themselves die, so the particular right claimed for them exceeds the verse.",
     "கிழமைத் தொன்னட்புடையார் in 223 answers the Kural's கிழமையைக் கீழ்ந்திடா நட்பு. The stone that still gives room (நடுகல் ஆகியக் கண்ணும் இடங் கொடுத்து அளிப்ப) to friends who go to him carries that unbroken intimacy past death on a specific named patron.",
     "Both turn on the rare term கிழமை for old friendship: Puram 223 has கிழமைத் தொன்னட்புடையார, and the Kural defines பழைமை as நட்பு that does not curtail கிழமை. The stone 'giving room' (இடங் கொடுத்து அளிப்ப) to such friends who go to him is a concrete extreme of that liberty, so the pair teaches something specific.",
     "The shared word is used in the same sense: Kural 801's கிழமையைக் கீழ்ந்திடா நட்பு and 223's கிழமைத் தொன்னட்புடையார் whose bond is as close as life to body. 223 has the king, even as a hero-stone, still give room (இடங் கொடுத்து அளிப்ப) to such friends who come to him, so the liberty of old intimacy is honoured past death; this is specific and not in either verse alone.",

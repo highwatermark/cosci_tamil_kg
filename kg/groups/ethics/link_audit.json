@@ -24,11 +24,11 @@
   "teaches_failed": 306,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 669,
-   "exact": 440,
-   "exact_pct": 65.8,
-   "kappa_sound": 0.456,
-   "disagreements": 105
+   "grade_pairs": 696,
+   "exact": 453,
+   "exact_pct": 65.1,
+   "kappa_sound": 0.463,
+   "disagreements": 106
   },
   "calibration": {
    "links": 160,
@@ -84,11 +84,11 @@
     "teaches_failed": 22,
     "agreement": {
      "links_graded_more_than_once": 10,
-     "grade_pairs": 23,
-     "exact": 20,
-     "exact_pct": 87.0,
-     "kappa_sound": 0.511,
-     "disagreements": 2
+     "grade_pairs": 34,
+     "exact": 21,
+     "exact_pct": 61.8,
+     "kappa_sound": 0.532,
+     "disagreements": 3
     },
     "calibration": {
      "links": 84,
@@ -103,7 +103,8 @@
     },
     "grader_models": {
      "opus": 87,
-     "sonnet": 2
+     "sonnet": 2,
+     "gpt-6.2-astra": 2
     }
    },
    "iniyavai_narpathu": {
@@ -221,10 +222,10 @@
     "teaches_failed": 34,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 91,
-     "exact": 52,
-     "exact_pct": 57.1,
-     "kappa_sound": 0.133,
+     "grade_pairs": 102,
+     "exact": 59,
+     "exact_pct": 57.8,
+     "kappa_sound": 0.166,
      "disagreements": 16
     },
     "calibration": {
@@ -241,7 +242,7 @@
     "grader_models": {
      "opus": 187,
      "sonnet": 4,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 6
     }
    },
    "pazhamozhi_nanooru": {
@@ -257,10 +258,10 @@
     "teaches_failed": 72,
     "agreement": {
      "links_graded_more_than_once": 81,
-     "grade_pairs": 158,
-     "exact": 106,
-     "exact_pct": 67.1,
-     "kappa_sound": 0.381,
+     "grade_pairs": 163,
+     "exact": 111,
+     "exact_pct": 68.1,
+     "kappa_sound": 0.39,
      "disagreements": 33
     },
     "calibration": {
@@ -277,7 +278,7 @@
     "grader_models": {
      "opus": 577,
      "sonnet": 21,
-     "gpt-6.2-astra": 6
+     "gpt-6.2-astra": 8
     }
    },
    "sirupanchamoolam": {
@@ -415,11 +416,11 @@
     "teaches_failed": 292,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 644,
-     "exact": 424,
-     "exact_pct": 65.8,
-     "kappa_sound": 0.462,
-     "disagreements": 99
+     "grade_pairs": 671,
+     "exact": 437,
+     "exact_pct": 65.1,
+     "kappa_sound": 0.468,
+     "disagreements": 100
     },
     "calibration": {
      "links": 160,
@@ -4811,8 +4812,8 @@
    "b": "elathi:37",
    "type": "tension",
    "grade": "forced",
-   "graders": 5,
-   "disagree": false,
+   "graders": 7,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "சாவது எளிது in 39 says dying is easy compared with சான்றாண்மை, and 37 says Death (காலன்) cannot be turned back by pleas. 'Easy to die' and 'Death is relentless' are not incompatible claims, and they are not even the same sense of death. The teaches line itself only says the weight shifts, which concedes that there is no conflict.",
@@ -4825,6 +4826,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -4872,6 +4891,8 @@
     }
    ],
    "reasons": [
+    "‘சாவ(து) எளி(து)’ measures the difficulty of dying against attaining ‘சான்றாண்மை’. ‘அலறினால் கேளான்’ measures the futility of resisting Death and leads to the rebuke of idleness in ‘தவமுயலான்’. The change of measure is illuminating, and both judgments can hold at once.",
+    "‘அலறினால் கேளான்’ makes Death impervious to appeals and gives urgency to ‘தவமுயலான் ... இருத்தல் குறை’. ‘சாவ(து) எளி(து)அரிது சான்றாண்மை’ compares the ease of dying with the difficulty of character. The change of measure explains the different emotional weight, and both judgments can hold for the same person.",
     "சாவது எளிது in 39 says dying is easy compared with சான்றாண்மை, and 37 says Death (காலன்) cannot be turned back by pleas. 'Easy to die' and 'Death is relentless' are not incompatible claims, and they are not even the same sense of death. The teaches line itself only says the weight shifts, which concedes that there is no conflict.",
     "சாவது எளிது ranks dying as easy beside சான்றாண்மை; it says nothing against Elathi 37's claim that காலன் heeds no plea, so the two are not incompatible. Teaches itself admits the two views are 'two sides', which makes this no tension, and the 'weight of death' reading stretches the word எளிது.",
     "Elathi 37 says Death heeds no plea (அழப்போகான் ... தொழப்போகான்) and urges penance; Elathi 39 ranks dying as easy beside character (சாவது எளிது அரிது சான்றாண்மை). Death's inexorability and the ease of dying are different claims, and both verses point to effort over passivity, so there is no incompatibility.",
@@ -19035,7 +19056,7 @@
    "b": "kural:226",
    "type": "develops",
    "grade": "sound",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -19049,6 +19070,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -19096,6 +19135,8 @@
     }
    ],
    "reasons": [
+    "கொடுப்பின் அசனங் கொடுக்க singles out food as the thing to give. The Kural supplies both a recipient and a reason in அற்றார் அழிபசி தீர்த்தல் and பொருள்வைப் புழி, but calling this the safest store adds a comparison of security that the couplet does not make.",
+    "கொடுப்பின் அசனங் கொடுக்க selects food as the gift, and அற்றார் அழிபசி தீர்த்தல் specifies whose need gives such spending its value. பொருள்வைப் புழி develops the precept by treating relief as a place to deposit wealth. Calling it the safest deposit adds a comparison of security that the couplet leaves unstated.",
     "கொடுப்பின் அசனங் கொடுக்க names food as the gift to give; Kural 226 makes relieving அழிபசி the place to store wealth. Together they make food the best gift and the best store. Each conditional (கொடுப்பின், விடுப்பின், எடுப்பின், கெடுப்பின்) names its one right object, as list_adds says.",
     "அற்றார் அழிபசி தீர்த்தல் is where wealth is stored (வைப்புழி), and கொடுப்பின் அசனங் கொடுக்க names food as the gift. Store and gift are two different claims, so the pairing teaches something. The four conditionals (கொடுப்பின், விடுப்பின், எடுப்பின், கெடுப்பின்) each with its right object support list_adds.",
     "Both value giving food: கொடுப்பின் அசனங் கொடுக்க and அற்றார் அழிபசி தீர்த்தல் ... பொருள்வைப்புழி. The verse does not name the hungry or the destitute, and adding 'best gift' to 'best store' barely goes beyond the shared topic of feeding as the best use of wealth.",
@@ -23743,7 +23784,7 @@
    "b": "kural:995",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -23757,6 +23798,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/ethics",
    "grades": [
+    {
+     "run": "wave15",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/ethics",
      "grader": "g1",
@@ -23777,6 +23836,8 @@
     }
    ],
    "reasons": [
+    "நகையுள்ளும் இன்னா திகழ்ச்சி identifies the hurt that scorn can give even in play. The proverb’s speaker tells புனற்பொய்கை ஊர that the target takes an ill-judged joke as reviling, வைதாராக் கொண்டு, and தனக்குநோய் gives the resulting harm a second destination in the person who started it.",
+    "நகையுள்ளும் இன்னா திகழ்ச்சி locates the hurt of scorn even within play. The proverb's speaker explains to புனற்பொய்கை ஊர that the target takes such a jest as reviling, வைதாராக் கொண்டு, and carries the consequence back to its author through தனக்குநோய் செய்து விடல்.",
     "Kural 995 says scorn hurts even in jest (நகையுள்ளும் இன்னா திகழ்ச்சி); Pazhamozhi 54 says the hearer takes the unfit jest as abuse (வைதாராக் கொண்டு விடுவர்) and the harm comes back on the jester, like the rat with the lamp (தனக்குநோய் செய்து விடல்). The pair shows the hurt at both ends.",
     "The shared case is the jest: நகையுள்ளும் இன்னாது இகழ்ச்சி in Kural 995 and எய்தா நகைச்சொல் in Pazhamozhi 54, which the hearer takes as abuse (வைதாராக் கொண்டு). The rat with the lamp (விளக்கெலி கொண்டு தனக்குநோய் செய்து) turns the harm back on the jester, so the mocking word wounds both ends."
    ],
