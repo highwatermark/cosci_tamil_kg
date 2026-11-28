@@ -257,6 +257,34 @@ Part B for `song` (blind re-tag by graders, to measure agreement on the new fiel
 
 ---
 
+## 4a. Run markers and graders in parallel
+
+There are about 580 chapters and 125 grading packets. One at a time, that is weeks of running; in
+parallel it is days. You are the orchestrator: you do Stage 0, the briefs, the packets, the merges, the
+rebuilds, the checks and every commit. Markers and graders are **workers** you start in parallel.
+
+- **How to start workers.** Use sub-agents if your environment has them. Otherwise start each worker
+  as its own non-interactive `codex exec` process in the background, with the prompt from section 8.2
+  (marker) or 8.3 (grader), and wait for all of them before the next step. Check `codex exec --help` for
+  the flags that set the working folder, the approval mode and the output file in your version; do not
+  guess them. Log each worker's output to `/tmp/astra/<run>/<worker>.log` (outside the repository).
+- **How many at once.** Start with 6 workers. Raise it to 8-10 if they finish without errors or rate
+  limits; lower it at the first rate-limit error. Never more workers than chapters.
+- **Markers:** one worker per 1-3 chapters of the same book. A worker writes only its own
+  `kg/themes/<book>/chNNN.json` files and **never commits**, so workers cannot conflict. When a worker
+  finishes, run `book_marks.py <book> check` on its chapters yourself; re-run a worker once whose
+  chapters fail, then mark them yourself if it fails again.
+- **Graders:** two workers per packet (`g1`, `g2`), each in its own empty temporary folder holding only
+  the packet and the grader brief (rule 7). All packets of a run can be graded at once. Copy each
+  `packet_N.<g>.json` back into `<run>/graded/` yourself, and check it parses before scoring.
+- **Links across parallel chapters.** A marker can only link to verses already marked. Chapters marked
+  in the same wave do not see each other; that is acceptable (later waves link back to them). Do not
+  hold a wave back to get those links.
+- **Commit once per wave**, after all of the wave's workers are done, checked and graded, and the
+  rebuild in 6.5 passes. Never let a worker commit.
+- **Record** in `docs/astra-progress.md` how many workers ran per wave and the wave's wall time, so the
+  pace can be judged.
+
 ## 5. Stage 0: engineering (one session, before any marking)
 
 Do the steps in order. After each, run the regression check: rebuild with no new marks and confirm
@@ -432,7 +460,7 @@ Periya Puranam (epic addendum) when their turn comes. For each:
 
 ### Stage 3: waves
 
-Marking in parallel (one marker per 1-3 chapters), then grading, then section 6.5, then a commit:
+Marking in parallel (section 4a: one worker per 1-3 chapters), then grading in parallel (two workers per packet), then section 6.5, then a commit:
 
 ```
 Wave <n>: <book> chapters <a>-<b>
