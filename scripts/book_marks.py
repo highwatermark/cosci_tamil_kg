@@ -11,7 +11,9 @@
   book_marks.py kuruntokai show 1               the rest of Ettuthogai, the Pathinenkilkanakku and the
   book_marks.py silappathikaram check 3         epics use the same commands; see NEW below for each
                                                 book's field set (akam, puram, devotional, ethics,
-                                                narrative) and chapters
+                                                narrative, song, frame) and chapters
+  book_marks.py thevaram show 1                  one numbered line per member verse of a pathigam
+  book_marks.py prabandham chapters              one unit per source decade, else per pasuram
 
 Chapters are numbered 1..N in the book's order (BOOKS below says how a record maps to one).
 Links may point within the book (a number, as 13 or "13") or to another book as "kural:N", "naladiyar:N",
@@ -21,6 +23,7 @@ SPLIT[book] verses, so a marking file stays a manageable size. Verses with no te
 import json
 import re
 import sys
+from itertools import groupby
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -186,7 +189,7 @@ def index(out):
                 concepts.setdefault(e["s"], []).append(e["o"].split(":")[1])
     counts = {b: sum(1 for k, _ in lines if k.startswith(b + ":")) for b in graphed}
     for book in [*BOOKS, *SANGAM, *NEW]:
-        if book in graphed or not (THEMES / book).is_dir():
+        if book in graphed or book == "tholkappiyam" or not (THEMES / book).is_dir():
             continue
         n = 0
         for path in sorted((THEMES / book).glob("ch[0-9]*.json")):
@@ -768,6 +771,17 @@ NEW = {
     "yasodhara_kaviyam": ("narrative", ("key", ("section_number",), 25, 25)),
     "valayapathi": ("narrative", ("key", (), 25, 25)),     # the epic brief: runs of 25
     "kundalakesi": ("narrative", ("whole",)),
+    "tiruvasagam": ("song", ("key", ("hymn", "decad_no"), 10, 20)),
+    "thiruvisaippa": ("song", ("key", ("pathigam",), 15, 20)),
+    "thirumurai11": ("song", ("key", ("work_no",), 20, 24)),
+    "thirukkovaiyar": ("akam", ("key", ("athikaram",), 20, 24)),
+    "thevaram": ("song", ("pathigam",)),
+    "periya_puranam": ("narrative", ("key", ("sarukkam", "purana"), 25, 25)),
+    "prabandham": ("song", ("decades",)),
+    "avvaiyar": ("ethics", ("key", ("work",), 20, 24)),
+    "arutpa": ("song", ("pathigam",)),
+    "bharathi": ("song", ("collection",)),
+    "tholkappiyam": ("frame", ("key", ("adhikaram", "iyal_no"), 25, 30)),
 }
 NO_THURAI_AKAM = {"pattupattu", "paripadal"}   # Sangam-field books where thurai_akam is not required
 # ethics brief, "Expected counts": items per verse (a differing count warns); None = items optional
@@ -776,7 +790,9 @@ ITEM_COUNTS = {"thirikadugam": {3}, "nanmanikkadigai": {4}, "innaa_narpathu": {4
 DOMAINS = {"king", "householder", "ascetic", "all", "ritual-conduct"}
 NORM_KINDS = {"purity", "caste", "gender", "ritual", "diet"}
 STORY_KINDS = {"named", "exemplum", "general"}
-SCHOOLS = {"jain", "buddhist", "vedic", "saiva", "vaishnava", "ajivika", "general", "lokayata"}
+SCHOOLS = {"jain", "buddhist", "vedic", "saiva", "vaishnava", "ajivika", "general", "lokayata",
+           "nationalist", "reformist", "smarta", "siddhanta"}
+SONG_VOICES = {"poet", "nayaki", "mother", "friend", "devotee", "god", "other"}
 SCHOOL_DETAILS = {"sankhya", "vaisheshika", "nyaya", "mimamsa", "vedanta", "lokayata"}
 STANCES = {"asserted", "refuted", "reported"}
 ECHO_KINDS = {"quote", "echo"}
@@ -786,6 +802,94 @@ SONG_LINES = 150                                # a Paripadal chapter: at most t
 SHORT_SONG = 15                                 # fragments shorter than this are grouped together
 _NEW_CACHE = {}
 
+# Project source facts only. A shared core file may also contain several full
+# modern translations, uncredited temple notes and editorial paraphrases.
+CANON_FIELDS = {
+    "tiruvasagam": "hymn hymn_title verse_in_hymn ref decad_no decad place",
+    "thevaram": "pathigam pathigam_title verse appendix thalam pan",
+    "thiruvisaippa": "pathigam pathigam_title verse thalam",
+    "thirumurai11": "work_no verse",
+    "thirukkovaiyar": "iyal athikaram athikaram_title turai_no turai",
+    "periya_puranam": "sarukkam sarukkam_title purana purana_title verse",
+    "prabandham": "ayiram work_ta alvar alvar_ta pathu decade decade_title verse verse_in_work",
+    "arutpa": "collection pathigam pathigam_title",
+    "bharathi": "collection collection_title poem poem_title field_set",
+    "avvaiyar": "work_tamil invocation seq",
+    "tholkappiyam": "adhikaram iyal iyal_no",
+}
+VOLUMES = {"thevaram": range(1, 8), "thirukkovaiyar": (8,), "thiruvisaippa": (9,),
+           "thirumurai11": (11,), "periya_puranam": (12,)}
+LINE_UNIT_BOOKS = {"arutpa", "bharathi"}
+PRABANDHAM_FIRST = ("Thiruvaimozhi", "Mudhal Thiruvandhadi", "Irandam Thiruvandhadi", "Moondram Thiruvandhadi",
+                    "Thiruppavai", "Nachiyar Thirumozhi", "Periyalvar Thirumozhi", "Periya Thirumozhi")
+BHARATHI_FIRST = ("gnana", "kannan", "desiya", "deiva", "vinayagar", "palvagai", "suya_sarithai", "kuyil", "panchali")
+
+
+def stanza_group(book, key, records, kind):
+    """A marking unit whose line N is the Tamil of member_ids[N - 1]."""
+    first = records[0]
+    return first | {"id": f"{book}:{key}", "kind": kind, "line_count": len(records),
+                    "member_ids": [r.get("source_id", r["id"]) for r in records],
+                    "tamil": [" ".join(r["tamil"]) for r in records]}
+
+
+def canon_records(book):
+    file = "thirumurai" if book in VOLUMES else book
+    fields = ("id number printed_number work poet thirumurai tamil source " + CANON_FIELDS[book]).split()
+    result = []
+    for r in read_jsonl(CORE / f"{file}.jsonl"):
+        if not r.get("tamil") or (book in VOLUMES and r["thirumurai"] not in VOLUMES[book]):
+            continue
+        if book == "thirukkovaiyar" and r["work"] != "திருக்கோவையார்":
+            continue
+        v = {k: r[k] for k in fields if k in r}
+        if book in VOLUMES:
+            v["source_id"] = r["id"]
+            v["id"] = f"{book}:{r['number']}" if book != "thevaram" else r["id"].replace("thirumurai:", "thevaram:", 1)
+        if book == "thirukkovaiyar":
+            v["thurai"] = r.get("turai")
+        if book == "prabandham":
+            v["poet"] = r["alvar_ta"]
+        if r.get("invocation"):
+            v["kind"] = "invocation"
+        v["title"] = (r.get("poem_title") or r.get("pathigam_title") or r.get("hymn_title") or r.get("purana_title")
+                      or r.get("athikaram_title") or r.get("work_ta") or r.get("work_tamil") or r.get("iyal")
+                      or r.get("work") or book)
+        v["line_count"] = len(r["tamil"])
+        result.append(v)
+    if book == "thevaram":
+        # The three appendix hymns have A1, A2, A3 in their source ids, and
+        # the missing material of volume six leaves a gap in printed hymn ids.
+        return [stanza_group(book, key, list(rs), "pathigam")
+                for key, rs in groupby(result, lambda r: key_of(book, r).rsplit(".", 1)[0])]
+    if book == "prabandham":
+        def decade_key(r):
+            if r["decade"] is None:
+                return r["id"]
+            return r["work"], r["pathu"], r["decade"]
+        out = []
+        for _, rs in groupby(result, decade_key):
+            run = list(rs)
+            if run[0]["decade"] is None:
+                out.extend(run)
+            else:
+                key = f"{run[0]['number']}-{run[-1]['number']}"
+                out.append(stanza_group(book, key, run, "decade"))
+        return out
+    if book == "arutpa":
+        def pathigam_key(r):
+            if r.get("thirumurai") in range(1, 6):
+                return f"pathigam:{r['thirumurai']}.{r['pathigam']}"
+            return None
+        out = []
+        for key, rs in groupby(result, pathigam_key):
+            if key is None:
+                out.extend(rs)
+            else:
+                out.append(stanza_group(book, key, list(rs), "pathigam"))
+        return out
+    return result
+
 
 def key_of(book, record):
     return str(record["id"]).split(":", 1)[1]
@@ -793,7 +897,13 @@ def key_of(book, record):
 
 def core_records(book):
     if book not in _NEW_CACHE:
-        _NEW_CACHE[book] = [r for r in read_jsonl(CORE / f"{book}.jsonl") if r.get("tamil")]
+        if book in CANON_FIELDS:
+            records = canon_records(book)
+            if len({r["id"] for r in records}) != len(records):
+                raise ValueError(f"{book}: duplicate marking-unit id")
+            _NEW_CACHE[book] = records
+        else:
+            _NEW_CACHE[book] = [r for r in read_jsonl(CORE / f"{book}.jsonl") if r.get("tamil")]
     return _NEW_CACHE[book]
 
 
@@ -808,8 +918,60 @@ def new_title(book, rec, first, last):
         return f"{rec['decade']}ஆம் பத்து, {rec.get('patron') or ''}".strip(", ") if rec.get("decade") else "fragments"
     if book == "ainkurunuru":
         return " ".join(x for x in (rec.get("section"), rec.get("decade_title"), f"decade {rec.get('decade')}") if x)
+    if book == "tiruvasagam" and rec.get("decad"):
+        return f"{rec['hymn_title']} · {rec['decad_no']}. {rec['decad']}"
     name = rec.get("chapter") or rec.get("section") or rec.get("title") or book
     return f"{name} {first}-{last}" if first != last else str(name)
+
+
+def canon_chapters(book, records, add):
+    """Keep a decade, poem or pathigam intact. Long poems use their ingested cuts."""
+    cuts = {}
+    if book in LINE_UNIT_BOOKS:
+        for unit in unit_records(book):
+            cuts.setdefault(unit["record_id"], []).append(unit)
+    if book == "prabandham":
+        order = {work: i for i, work in enumerate(PRABANDHAM_FIRST)}
+        records = sorted(records, key=lambda r: order.get(r["work"], len(order)))
+    elif book == "bharathi":
+        order = {coll: i for i, coll in enumerate(BHARATHI_FIRST)}
+        records = sorted(records, key=lambda r: order.get(r["collection"], len(order)))
+    elif book == "arutpa":
+        # The pilot wave starts with the Agaval, then the rest of volume six.
+        records = sorted(records, key=lambda r: (0 if r["id"] in cuts else 1 if r["thirumurai"] == 6
+                                                 else 2 if r["thirumurai"] else 3))
+
+    def chapter_run(r):
+        if r["id"] in cuts:
+            return ("cut", r["id"])
+        if book == "bharathi":
+            return r["collection"], r["collection_title"], 5
+        if book == "prabandham":
+            return (r["work"], r["pathu"]), r["work_ta"], 10 if r.get("kind") == "decade" else 20
+        volume = r["thirumurai"]
+        if book == "thevaram" or r.get("kind") == "pathigam":
+            return (volume, bool(r.get("appendix"))), f"{volume}ஆம் திருமுறை", 8
+        return (volume, r.get("pathigam"), r["title"]), r["title"], 20
+
+    for grouping, rows in groupby(records, chapter_run):
+        run = list(rows)
+        rec = run[0]
+        if rec["id"] in cuts:
+            blocks = balanced(cuts[rec["id"]], 12)
+            for block in blocks:
+                span = (key_of(book, rec), block[0]["start"], block[-1]["end"])
+                add(block, f"{rec['title']} · {span[1]}–{span[2]}", rec, span, [u["id"] for u in block])
+        else:
+            _, title, size = grouping
+            for block in balanced(run, size):
+                first, last = (key_of(book, r) for r in (block[0], block[-1]))
+                add(block, f"{title} {first}–{last}" if first != last else f"{title} {first}", block[0])
+
+
+def chapter_fieldset(book, chapter):
+    if book == "bharathi":
+        return load_new(book)[1][chapter]["record"]["field_set"]
+    return NEW[book][0]
 
 
 def load_new(book):
@@ -827,7 +989,9 @@ def load_new(book):
             verses[k] = r | {"chapter_seq": c}
 
     records = core_records(book)
-    if scheme[0] == "units":
+    if scheme[0] in ("pathigam", "decades", "collection"):
+        canon_chapters(book, records, add)
+    elif scheme[0] == "units":
         by_record, core = {}, {r["id"]: r for r in records}
         for u in unit_records(book):
             by_record.setdefault(u["record_id"], []).append(u)
@@ -871,8 +1035,9 @@ def load_new(book):
         keys = [tuple(r.get(f) for f in fields) for r in records]
         if fields:  # an invocation or payiram with no section joins the nearest run (the next, else the last)
             real = [i for i, r in enumerate(records) if not (r.get("kind") in INTRO_KINDS and all(x is None for x in keys[i]))]
+            real_set = set(real)
             for i, r in enumerate(records):
-                if i not in real and real:
+                if i not in real_set and real:
                     j = next((j for j in real if j > i), real[-1])
                     keys[i] = keys[j]
         runs = []
@@ -902,15 +1067,22 @@ def new_keys(book):
 def span_ok(book, rest):
     """rest = "<record>:<start>-<end>", a line span inside a record of a unit book or a Paripadal song."""
     m = re.fullmatch(r"(.+):(\d+)-(\d+)", rest)
-    if not m or book not in NEW or NEW[book][1][0] not in ("units", "songs"):
+    if not m or book not in NEW:
+        return False
+    if book in LINE_UNIT_BOOKS:
+        if ("cut_records", book) not in _NEW_CACHE:
+            _NEW_CACHE[("cut_records", book)] = {u["record_id"].split(":", 1)[1] for u in unit_records(book)}
+        if m.group(1) not in _NEW_CACHE[("cut_records", book)]:
+            return False
+    elif NEW[book][1][0] not in ("units", "songs"):
         return False
     count = new_keys(book)[1].get(m.group(1))
     return bool(count) and 1 <= int(m.group(2)) <= int(m.group(3)) <= count
 
 
 def new_target_ok(target):
-    m = re.fullmatch(r"([a-z_]+):(.+)", str(target))
-    if not m or m.group(1) not in NEW:
+    m = re.fullmatch(r"([a-z][a-z0-9_]*):(.+)", str(target))
+    if not m or m.group(1) not in NEW or m.group(1) == "tholkappiyam":
         return False
     book, rest = m.groups()
     return rest in new_keys(book)[0] or span_ok(book, rest)
@@ -919,7 +1091,7 @@ def new_target_ok(target):
 def new_text(book, key, v):
     """The record a mark is checked against: lines numbered as show prints them, and the colophon."""
     rec = v
-    if NEW[book][1][0] == "units":
+    if "record_id" in v and (book in LINE_UNIT_BOOKS or NEW[book][1][0] == "units"):
         rec = next(r for r in core_records(book) if r["id"] == v["record_id"])
         lines = {i: rec["tamil"][i - 1] for i in range(v["start"], v["end"] + 1)}
     else:
@@ -931,15 +1103,19 @@ def new_text(book, key, v):
 def show_new(book, numbers):
     verses, chapters = load_new(book)
     flags = sangam_flags(book)
-    fields, scheme = NEW[book][0], NEW[book][1][0]
+    scheme = NEW[book][1][0]
     for c in numbers:
         ch = chapters[c]
+        fields = chapter_fieldset(book, c)
         rec = ch["record"]
-        if scheme == "units":
+        if "span" in ch:
             rk, a, b = ch["span"]
             print(f"# Chapter {c}: {ch['title']} ({book}:{rk}, lines {a}-{b}, {len(ch['verses'])} units)")
-            print(f"KAATHAI: {rec.get('title')} | kandam: {rec.get('kandam') or '-'} | lines {rec['line_count']}"
-                  f" (printed last line {rec.get('printed_last_line')})")
+            if scheme == "units":
+                print(f"KAATHAI: {rec.get('title')} | kandam: {rec.get('kandam') or '-'} | lines {rec['line_count']}"
+                      f" (printed last line {rec.get('printed_last_line')})")
+            else:
+                print(f"POEM: {rec['title']} | lines {rec['line_count']} | field set: {fields}")
             if rec.get("blocks"):
                 print("BLOCKS: " + "; ".join(f"{x.get('label') or '-'} {x['start']}-{x['end']}" for x in rec["blocks"]))
         else:
@@ -947,8 +1123,9 @@ def show_new(book, numbers):
                   + f"  [field set: {fields}]")
         for key in ch["verses"]:
             v = verses[key]
-            if scheme == "units":
-                print(f"\n## {key}  ({v.get('block_label') or v.get('kind')})  break score {v['break_score']}")
+            if "span" in ch:
+                print(f"\n## {key}  ({v.get('block_label') or v.get('kind') or 'unit'})"
+                      + (f"  break score {v['break_score']}" if "break_score" in v else ""))
                 first, own = v["start"], [f for f in flags.get(v["record_id"], []) if f.get("line") and v["start"] <= f["line"] <= v["end"]]
             else:
                 print(f"\n## {key}  ({v['id']}, {v.get('kind') or 'verse'})")
@@ -959,6 +1136,10 @@ def show_new(book, numbers):
                           + (f" | subject: {v.get('title')} | music: {v.get('music')} | pan: {v.get('pan')}" if book == "paripadal" else ""))
                 elif v.get("section") or v.get("chapter"):
                     print(f"SECTION: {v.get('chapter') or v.get('section')}")
+                elif book in CANON_FIELDS:
+                    print(f"TITLE: {v['title']}" + (f" | poet: {v['poet']}" if v.get("poet") else ""))
+                if v.get("member_ids"):
+                    print("SOURCE VERSES (one per numbered line): " + ", ".join(v["member_ids"]))
                 if book == "paripadal" and v["line_count"] >= 2 * UNIT_LINES[0]:
                     print(f"(mark whole as \"{key}\", or in units paripadal:{key}:<start>-<end> of {UNIT_LINES[0]}-{UNIT_LINES[1]} lines covering 1-{v['line_count']})")
             for i, line in enumerate(v["tamil"], first):
@@ -1042,7 +1223,6 @@ def cover(c, spans, lo, hi, errors):
 
 def check_new(book, numbers):
     verses, chapters = load_new(book)
-    fields = NEW[book][0]
     vocabulary = {c["id"] for c in json.loads(CONCEPTS.read_text(encoding="utf-8"))}
     marks_dir = MARKS_DIR or THEMES / book
     if not numbers:
@@ -1052,12 +1232,15 @@ def check_new(book, numbers):
         path = marks_dir / f"ch{c:03d}.json"
         if c not in chapters:
             errors.append(f"ch{c}: no such chapter"); continue
+        fields = chapter_fieldset(book, c)
         if not path.exists():
             errors.append(f"ch{c}: no marks file"); continue
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
         except json.JSONDecodeError as e:
             errors.append(f"ch{c}: not valid JSON ({e})"); continue
+        if not isinstance(data, dict):
+            errors.append(f"ch{c}: chapter must be an object"); continue
         if data.get("chapter_no") != c:
             errors.append(f"ch{c}: wrong chapter_no")
         if not data.get("chapter_theme"):
@@ -1080,6 +1263,10 @@ def check_new(book, numbers):
                 check_sangam_mark(book, where, mark, texts[key], known, errors, None)
             elif fields == "ethics":
                 check_ethics_mark(book, where, mark, texts[key], known, errors, warnings)
+            elif fields == "song":
+                check_song_mark(where, mark, texts[key], known, errors)
+            elif fields == "frame":
+                check_frame_mark(where, mark, texts[key], errors)
             else:
                 check_narrative_mark(where, mark, texts[key], known, errors, cast)
         check_links(book, c, data.get("links", []), texts, marked, errors)
@@ -1090,40 +1277,45 @@ def check_new(book, numbers):
 
 
 def link_book(target):
-    m = re.match(r"([a-z_]+):", str(target))
+    m = re.match(r"([a-z][a-z0-9_]*):", str(target))
     return m.group(1) if m else None
 
 
 def check_links(book, c, links, texts, marked, errors):
     if not isinstance(links, list):
         errors.append(f"ch{c}: links must be a list"); return
-    fields, per_verse = NEW[book][0], {}
+    fields, per_verse = chapter_fieldset(book, c), {}
+    if fields == "frame" and links:
+        errors.append(f"ch{c}: Tholkappiyam nurpas are cited as a frame and have no links")
+        return
     for link in links:
         if not isinstance(link, dict):
             errors.append(f"ch{c}: link is not an object"); continue
         a, b = link.get("a"), link.get("b")
         where = f"ch{c} link {a}-{b}"
-        if link.get("type") not in LINK_TYPES:
+        if not isinstance(link.get("type"), str) or link["type"] not in LINK_TYPES:
             errors.append(f"{where}: unknown type {link.get('type')}")
         if str(a) not in texts:
             errors.append(f"{where}: `a` is not a verse of this chapter")
         per_verse[str(a)] = per_verse.get(str(a), 0) + 1
-        if within(b):  # a verse of this book (13 or "13"); a unit book's links name the unit or span
-            ok = NEW[book][1][0] != "units" and str(int(b)) in new_keys(book)[0]
-        else:
-            ok = new_target_ok(b) or sangam_target_ok("akananuru", str(b), {}, finished_numbers())
+        other = link_book(b)
+        ref = str(b)
+        if other not in NEW and other not in SANGAM and other not in FINISHED:
+            other, ref = book, f"{book}:{b}"
+        ok = new_target_ok(ref) or sangam_target_ok("akananuru", ref, {}, finished_numbers())
+        if NEW[book][1][0] == "units" and within(b):
+            ok = False  # line-based epic links must name a unit or span
         if not ok:
             errors.append(f"{where}: unknown verse {b}")
-        if str(a) == str(b) or f"{book}:{a}" == str(b):
+        if ref == (str(a) if str(a).startswith(book + ":") else f"{book}:{a}"):
             errors.append(f"{where}: links a verse to itself")
-        if not link.get("note"):
+        if not text_str(link.get("note")):
             errors.append(f"{where}: no note")
-        teaches = squeeze(link.get("teaches"))
+        teaches = squeeze(link["teaches"]) if text_str(link.get("teaches")) else ""
         if len(teaches.split()) < 6:
             errors.append(f"{where}: `teaches` must say in a sentence what the pairing teaches")
-        elif teaches == squeeze(link.get("note")):
+        elif text_str(link.get("note")) and teaches == squeeze(link["note"]):
             errors.append(f"{where}: `teaches` repeats the note")
-        other = book if within(b) else link_book(b)
         if fields == "ethics":
             if "item" in link:
                 items = (marked.get(str(a)) or {}).get("items") if isinstance(marked.get(str(a)), dict) else None
@@ -1131,7 +1323,7 @@ def check_links(book, c, links, texts, marked, errors):
                     errors.append(f"{where}: item must be the 1-based position of one of {a}'s items")
             if other in ("kural", "naladiyar") and len(squeeze(link.get("list_adds")).split()) < 4:
                 errors.append(f"{where}: a link to the {other.capitalize()} needs list_adds: what the list does that the {other} verse does not")
-        elif fields == "narrative" and other not in {k for k, v in NEW.items() if v[0] == "narrative"}:
+        elif fields == "narrative" and other != book and other not in {k for k, v in NEW.items() if v[0] == "narrative"}:
             g = link.get("gains")
             if not isinstance(g, dict) or not squeeze(g.get("a")) or not squeeze(g.get("b")):
                 errors.append(f"{where}: a link outside the epics needs gains {{a, b}}: what each side gains")
@@ -1153,7 +1345,7 @@ def cite(text, err):
     def on_line(form, line, what, after=0):
         if not isinstance(form, str) or not tamil_only(form):
             err(f"{what} {form!r} must be Tamil words as written in the verse")
-        elif not isinstance(line, int) or line not in lines:
+        elif type(line) is not int or line not in lines:
             err(f"{what} {form!r}: line {line} is not a line of this verse")
         elif tamil_only(form) not in tamil_only(" ".join(lines.get(i, "") for i in range(line, line + after + 1))):
             err(f"{what} {form!r} is not on line {line}" + (f" (or the {after} after it)" if after else ""))
@@ -1172,7 +1364,7 @@ def check_house(mark, known, err):
     if not isinstance(concepts, list) or not 1 <= len(concepts) <= MAX_CONCEPTS:
         err(f"needs 1 to {MAX_CONCEPTS} concepts"); concepts = []
     for x in concepts:
-        if x not in known:
+        if not isinstance(x, str) or x not in known:
             err(f"unknown concept {x}")
     if mark.get("nuance") is not None and not isinstance(mark.get("nuance"), str):
         err("nuance must be a string")
@@ -1184,6 +1376,148 @@ def check_house(mark, known, err):
 
 def text_str(x):
     return isinstance(x, str) and bool(x.strip())
+
+
+def graph_tamil(ref):
+    """Tamil of a full graph reference; only the public verse lines are returned."""
+    if not isinstance(ref, str) or ":" not in ref:
+        return None
+    book, key = ref.split(":", 1)
+    if book == "pattupattu" and pattupattu_range_ok(ref):
+        poem, start, end = map(int, PATTU_ID.fullmatch(ref).groups())
+        return pattupattu_poems()[poem]["tamil"][start - 1:end]
+    if book in FINISHED:
+        cache_key = ("lines", book)
+        if cache_key not in _NEW_CACHE:
+            filename, number = FINISHED[book]
+            _NEW_CACHE[cache_key] = {str(r[number]): r["tamil"] for r in read_jsonl(CORE / filename) if r.get("tamil")}
+        return _NEW_CACHE[cache_key].get(key)
+    if not new_target_ok(ref):
+        return None
+    cache_key = ("lines", book)
+    if cache_key not in _NEW_CACHE:
+        _NEW_CACHE[cache_key] = {key_of(book, r): r["tamil"] for r in core_records(book)}
+    texts = _NEW_CACHE[cache_key]
+    if key in texts:
+        return texts[key]
+    parent, span = key.rsplit(":", 1)
+    start, end = map(int, span.split("-"))
+    return texts[parent][start - 1:end]
+
+
+def check_song_mark(where, mark, text, known, errors):
+    err = lambda msg: errors.append(f"{where}: {msg}")
+    if not isinstance(mark, dict):
+        return err("mark is not an object")
+    check_house(mark, known, err)
+    on_line, in_text = cite(text, err)
+
+    def check_line(obj, field):
+        n = obj.get("line")
+        if type(n) is not int or n not in text["lines"]:
+            err(f"{field}.line {n!r} must name a numbered line of this unit")
+
+    def entries(field):
+        val = mark.get(field, [])
+        if not isinstance(val, list):
+            err(f"{field} must be a list")
+            return []
+        if any(not isinstance(item, dict) for item in val):
+            err(f"each {field} entry must be an object")
+        return [item for item in val if isinstance(item, dict)]
+
+    def choice(val, allowed):
+        return isinstance(val, str) and val in allowed
+
+    voice = mark.get("voice")
+    if not choice(voice, SONG_VOICES):
+        err(f"voice must be one of {sorted(SONG_VOICES)}")
+    if (voice == "other" or "voice_note" in mark) and not text_str(mark.get("voice_note")):
+        err("voice_note must identify the speaking voice")
+    frame = mark.get("akam_frame")
+    if frame is not None or voice in ("nayaki", "mother", "friend"):
+        if not isinstance(frame, dict) or set(frame) != {"thinai", "situation", "line"}:
+            err("akam_frame requires {thinai, situation, line}")
+        else:
+            if frame["thinai"] is not None and not choice(frame["thinai"], AKAM_THINAI):
+                err("akam_frame.thinai must be an akam thinai or null when indeterminate")
+            if not text_str(frame["situation"]):
+                err("akam_frame.situation must explain the convention")
+            check_line(frame, "akam_frame")
+    for field in ("deity", "place"):
+        value = mark.get(field)
+        if value is not None:
+            if not isinstance(value, str) or re.search(r"[A-Za-z0-9]", value):
+                err(f"{field} must name the Tamil form in the unit")
+            else:
+                in_text(value, field)
+    claims = entries("claims")
+    for claim in claims:
+        if set(claim) != {"claim", "school", "stance", "line"} or not text_str(claim.get("claim")):
+            err("claims entry requires {claim, school, stance, line}")
+        if not choice(claim.get("school"), SCHOOLS):
+            err(f"unknown claim school {claim.get('school')!r}")
+        if not choice(claim.get("stance"), STANCES):
+            err(f"unknown claim stance {claim.get('stance')!r}")
+        check_line(claim, "claims")
+    for echo in entries("echoes"):
+        if set(echo) != {"b", "kind", "words", "line"}:
+            err("echoes entry requires {b, kind, words, line}")
+        if not choice(echo.get("kind"), ECHO_KINDS):
+            err("echo kind must be quote or echo")
+        check_line(echo, "echoes")
+        words = echo.get("words")
+        on_line(words, echo.get("line"), "echo words", after=3)
+        line = echo.get("line")
+        if type(line) is int and line in text["lines"] and text_str(words):
+            excerpt = tamil_only(" ".join(text["lines"].get(i, "") for i in range(line, line + 4)))
+            if excerpt.find(tamil_only(words)) >= len(tamil_only(text["lines"][line])):
+                err("echo words start after the cited line")
+        target = echo.get("b")
+        cited = graph_tamil(target)
+        if not cited:
+            err(f"unknown echo target {target!r}; give a full graph id")
+        elif isinstance(words, str) and tamil_only(words) not in tamil_only(" ".join(cited)):
+            err(f"echo words do not occur together in {target}")
+    polemic = mark.get("polemic")
+    if polemic is not None:
+        if not isinstance(polemic, dict) or set(polemic) != {"target", "line"} or not text_str(polemic.get("target")):
+            err("polemic requires {target, line}")
+        else:
+            check_line(polemic, "polemic")
+        if not claims:
+            err("polemic also needs the claim the voice makes")
+    extra = set(mark) - {"reading", "concepts", "nuance", "uncertain", "voice", "voice_note", "akam_frame",
+                         "deity", "place", "claims", "echoes", "polemic"}
+    if extra:
+        err(f"fields not in the song field set: {sorted(extra)}")
+
+
+def check_frame_mark(where, mark, text, errors):
+    """Frame-only Tholkappiyam tags, in the pilot format; no graph proposals."""
+    err = lambda msg: errors.append(f"{where}: {msg}")
+    if not isinstance(mark, dict):
+        return err("tag must be an object")
+    required = {"akam_puram", "frame_fit", "thinai", "thurai", "mutal", "karu", "uri", "meyppadu",
+                "meyppadu_cause", "other_states", "layers", "comparisons", "uyir_mey", "note"}
+    if not required <= mark.keys() or set(mark) - required - {"id", "book", "uncertain"}:
+        err("expected the frame fields of docs/tholkappiyam-tagging-brief.md")
+    if mark.get("akam_puram") not in ("akam", "puram", "mixed", "neither"):
+        err("unknown akam_puram")
+    if mark.get("frame_fit") not in ("native", "extended", "none"):
+        err("unknown frame_fit")
+    if mark.get("thinai") is not None and mark["thinai"] not in sorted(AKAM_THINAI | PURAM_THINAI):
+        err("unknown thinai")
+    if mark.get("uri") is not None and mark["uri"] not in sorted(URI):
+        err("unknown uri")
+    if mark.get("uyir_mey") not in ("dualist", "union", "identity", "transcended", "absent"):
+        err("unknown uyir_mey")
+    for key in ("karu", "meyppadu", "meyppadu_cause", "other_states", "comparisons"):
+        if not isinstance(mark.get(key), list):
+            err(f"{key} must be a list")
+    layers = mark.get("layers")
+    if not isinstance(layers, dict) or not {"stated", "iraicchi", "kurippu", "ullurai"} <= layers.keys() or not text_str(layers.get("stated")):
+        err("layers requires a stated reading and the three optional senses")
 
 
 def check_ethics_mark(book, where, mark, text, known, errors, warnings):

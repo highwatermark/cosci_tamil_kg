@@ -441,7 +441,8 @@ def main():
     for f in read_jsonl(CORE / "sangam_text_flags.jsonl"):
         flags[f["id"]].append(f)
     texts = Texts()
-    marked = sorted(b for b in set(bm.NEW) | set(bm.SANGAM) if (THEMES / b).is_dir() and any((THEMES / b).glob("ch*.json")))
+    marked = sorted(b for b in set(bm.NEW) | set(bm.SANGAM)
+                    if GROUP[b] != "grammar" and any((THEMES / b).glob("ch*.json")))
     by_group = defaultdict(list)
     for b in marked:
         by_group[GROUP[b]].append(b)
@@ -449,7 +450,8 @@ def main():
     verse_ids, units = marked_units(marked, texts)
     for group in GROUP_NAMES:
         books = by_group.get(group, [])
-        members = sorted(b for b, g in GROUP.items() if g == group)
+        members = sorted(b for b, g in GROUP.items() if g == group and
+                         (b in books or b in EXISTING or group == "grammar"))
         entry = {"name": GROUP_NAMES[group], "books": members, "built_here": books,
                  "kept_graphs": {b: f"kg/{b}/" for b in members if b in EXISTING},
                  "field_sets": sorted({field_set(b) for b in books})}

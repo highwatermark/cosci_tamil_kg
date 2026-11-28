@@ -71,6 +71,10 @@ GROUP = {"akananuru": "ettuthogai_akam", "natrinai": "ettuthogai_akam", "kurunto
          "purananuru": "ettuthogai_puram", "patitruppattu": "ettuthogai_puram",
          "paripadal": "ettuthogai_devotional", "pattupattu": "pattupattu",
          "kural": "ethics", "naladiyar": "ethics",
+         "tiruvasagam": "thirumurai", "thiruvisaippa": "thirumurai", "thirumurai11": "thirumurai",
+         "thirukkovaiyar": "thirumurai", "thevaram": "thirumurai", "periya_puranam": "thirumurai",
+         "prabandham": "prabandham", "avvaiyar": "ethics", "arutpa": "modern", "bharathi": "modern",
+         "tholkappiyam": "grammar",
          "tirumanthiram": "devotional", "thiruppugazh": "devotional", "siddhar": "devotional"}
 for _b, (_fs, _) in NEW.items():
     if _b not in GROUP:
@@ -139,7 +143,7 @@ def parse_args(argv):
         usage()
     out, chs = Path(rest[0]), []
     for spec in rest[1:]:
-        m = re.fullmatch(r"([a-z_]+):(\d+)", spec)
+        m = re.fullmatch(r"([a-z][a-z0-9_]*):(\d+)", spec)
         if not m or m.group(1) not in MARKED_BOOKS:
             usage(f"bad chapter {spec!r}: want BOOK:CH with BOOK a Sangam book or one of book_marks.NEW")
         chs.append((m.group(1), int(m.group(2))))
@@ -150,7 +154,7 @@ def ref(book, x):
     """A link end or verse key as a full id: '12' and 12 -> book:12; 'kural:5' stays; 'thirattu:1'
     (a key of this book that is not another book's id) -> book:thirattu:1."""
     s = str(x)
-    m = re.match(r"([a-z_]+):", s)
+    m = re.match(r"([a-z][a-z0-9_]*):", s)
     if m and m.group(1) in ALL_BOOKS:
         return s
     return f"{book}:{s}"
