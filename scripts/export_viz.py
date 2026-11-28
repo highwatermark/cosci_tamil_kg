@@ -202,7 +202,7 @@ def chapter_sections(book, bm):
     sec = {}
     for c, ch in chs.items():
         r = ch["record"]
-        sec[c] = r.get("kandam") or r.get("section") or None
+        sec[c] = r["work"] if book == "thiruvisaippa" else r.get("kandam") or r.get("section") or None
     distinct = {s for s in sec.values() if s}
     if book == "akananuru":
         return {c: ch["title"].rsplit(" ", 1)[0] for c, ch in chs.items()}

@@ -20,11 +20,11 @@
   "teaches_failed": 924,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 412,
-   "exact": 285,
-   "exact_pct": 69.2,
-   "kappa_sound": 0.547,
-   "disagreements": 79
+   "grade_pairs": 422,
+   "exact": 288,
+   "exact_pct": 68.2,
+   "kappa_sound": 0.555,
+   "disagreements": 81
   },
   "calibration": {
    "links": 388,
@@ -47,11 +47,11 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 98,
-     "exact": 66,
-     "exact_pct": 67.3,
-     "kappa_sound": 0.252,
-     "disagreements": 27
+     "grade_pairs": 108,
+     "exact": 69,
+     "exact_pct": 63.9,
+     "kappa_sound": 0.264,
+     "disagreements": 29
     },
     "calibration": {
      "links": 244,
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 8
+     "gpt-6.2-astra": 12
     }
    },
    "kundalakesi": {
@@ -304,11 +304,11 @@
     "teaches_failed": 341,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 145,
-     "exact": 97,
-     "exact_pct": 66.9,
-     "kappa_sound": 0.441,
-     "disagreements": 27
+     "grade_pairs": 155,
+     "exact": 100,
+     "exact_pct": 64.5,
+     "kappa_sound": 0.457,
+     "disagreements": 29
     },
     "calibration": {
      "links": 388,
@@ -29537,8 +29537,8 @@
    "b": "naladiyar:3",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "2371 is purely a scene of the lion throne and crowned kings (சிங்காசனத்தின்மேல் ... மன்னர் முடிகள் சூழ); ND 3 says kings who rode under the umbrella fall when their deeds turn. Nothing in 2371 hints at a fall or a warning, so reading it as one turn of a wheel is imported.",
@@ -29551,6 +29551,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave13",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave13",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -29571,6 +29589,8 @@
     }
    ],
    "reasons": [
+    "«சிங்கா சனத்தின்மேற் சிங்கம்போற் ... இருந்தான்» shows a king seated in splendour, with no displaced ruler or claim about the duration of his reign. «வினைஉலப்ப வேறாகி வீழ்வர்» gives a condition under which rulers fall, but the identification of this enthronement as one turn in such a reversal requires an event outside the stanza.",
+    "The quatrain places a condition on the security of royal splendour in ‘வினைஉலப்ப வேறாகி வீழ்வர்’. It can lend that perspective to ‘சிங்கா சனத்தின்மேற் ... மன்னர் முடிகள் சூழ’, but the narrator shows the king seated in glory. This stanza supplies neither the predecessor's fall nor a sign that the new king's enthronement is itself being presented as another turn of fortune.",
     "2371 is purely a scene of the lion throne and crowned kings (சிங்காசனத்தின்மேல் ... மன்னர் முடிகள் சூழ); ND 3 says kings who rode under the umbrella fall when their deeds turn. Nothing in 2371 hints at a fall or a warning, so reading it as one turn of a wheel is imported.",
     "2371 is a pure enthronement picture (சிங்காசனத்தின்மேல் சிங்கம்போல் ... இருந்தான்), with no hint of a turning wheel or of a fall to come. The warning comes entirely from Naladiyar 3. The other-side gain is false, because the quatrain already has the rival as agent (மனையாளை மாற்றார் கொள)."
    ],
@@ -30876,12 +30896,12 @@
    "b": "naladiyar:120",
    "type": "tension",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "2502 is a conceit of a pearl necklace with a will of its own (தஞ்சுற்றம் வேண்டாத முலைக்கீழ் வாழ்வு), and NL 120 says deeds alone go with a person and the adorned body is useless. The verse neither praises adornment nor argues for it, so there is no incompatible claim; 'a counter-voice' is imposed on a descriptive verse.",
-   "text_issue": "2502 grammar of lines 2-3 hard | 2502 lines 2-3 are syntactically hard.",
+   "text_issue": "Civaka Cintamani 2502.2–3 is difficult in its account of the necklace at the waist. Its presence as an ornament is clear from அணிந்தார் and மணிவடமே. | Civaka Cintamani 2502.2–3 makes the necklace's precise relation to breasts and waist difficult to construe. Its adornment of the bride is clear. | 2502 grammar of lines 2-3 hard | 2502 lines 2-3 are syntactically hard.",
    "chapter": 107,
    "book": "civaka_cintamani",
    "target_book": "naladiyar",
@@ -30890,6 +30910,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave13",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave13",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -30910,6 +30948,8 @@
     }
    ],
    "reasons": [
+    "ஆகம் எல்லாங் கவர்ந்திருந்து gives the necklace sway over the living figure it adorns. போற்றிப் புனைந்த உடம்பும் பயமின்றே makes upkeep and ornament especially pointed when Death comes, but the wedding narrator makes no competing promise about what adornment can do at death.",
+    "“ஆக மெல்லாங் கவர்ந்திருந்து” gives the wedding necklace a life of its own on the bride, without claiming her finery will serve her at death. “போற்றிப் புனைந்த உடம்பும் பயமின்றே” lets a reader see even this cherished body as an instance of the warning, whose decisive condition is “கூற்றும்கொண் டோ டும் பொழுது”.",
     "2502 is a conceit of a pearl necklace with a will of its own (தஞ்சுற்றம் வேண்டாத முலைக்கீழ் வாழ்வு), and NL 120 says deeds alone go with a person and the adorned body is useless. The verse neither praises adornment nor argues for it, so there is no incompatible claim; 'a counter-voice' is imposed on a descriptive verse.",
     "2502 is a decorative conceit about a necklace and makes no claim. Teaches itself admits 'the festive verse itself does not say' what the quatrain opposes. Naladiyar 120's warning (போற்றிப் புனைந்த உடம்பும் பயமின்றே) has no incompatible claim to meet, so the tension is a shared topic, adornment of the body."
    ],

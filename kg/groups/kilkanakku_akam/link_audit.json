@@ -19,13 +19,13 @@
   },
   "sound_pct": 36.7,
   "sound_or_weak_pct": 91.7,
-  "teaches_failed": 141,
+  "teaches_failed": 142,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 246,
-   "exact": 166,
-   "exact_pct": 67.5,
-   "kappa_sound": 0.613,
+   "grade_pairs": 253,
+   "exact": 169,
+   "exact_pct": 66.8,
+   "kappa_sound": 0.587,
    "disagreements": 23
   },
   "calibration": {
@@ -44,13 +44,13 @@
     },
     "sound_pct": 49.1,
     "sound_or_weak_pct": 100.0,
-    "teaches_failed": 10,
+    "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 8,
-     "grade_pairs": 23,
-     "exact": 15,
-     "exact_pct": 65.2,
-     "kappa_sound": 0.352,
+     "grade_pairs": 30,
+     "exact": 18,
+     "exact_pct": 60.0,
+     "kappa_sound": 0.211,
      "disagreements": 3
     },
     "calibration": {
@@ -66,7 +66,7 @@
     },
     "grader_models": {
      "opus": 64,
-     "gpt-6.2-astra": 2,
+     "gpt-6.2-astra": 4,
      "sonnet": 1
     }
    },
@@ -314,13 +314,13 @@
     },
     "sound_pct": 38.5,
     "sound_or_weak_pct": 90.8,
-    "teaches_failed": 69,
+    "teaches_failed": 70,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 109,
-     "exact": 77,
-     "exact_pct": 70.6,
-     "kappa_sound": 0.584,
+     "grade_pairs": 116,
+     "exact": 80,
+     "exact_pct": 69.0,
+     "kappa_sound": 0.532,
      "disagreements": 13
     },
     "calibration": {
@@ -1223,10 +1223,10 @@
    "b": "akananuru:56",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Both wives turn the husband's bard away by pointing him to the other house: Aka 56 has 'இம்மனை அன்று; அஃது உம்மனை', and the venba has நெறிஅதுகாண் எங்கையர் இற்கு. One tells a comic incident and the other gives a bare taunt, which supports the claim that this was a set refusal move.",
    "text_issue": null,
    "chapter": 3,
@@ -1237,6 +1237,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave13",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave13",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -1266,6 +1284,8 @@
     }
    ],
    "reasons": [
+    "The wife in Akananuru tells தோழி how the charging cow drove the bard to her house, quoting her own இம்மனை அன்று inside the account. The shorter poem addresses பாண்மகனே directly and ends at நெறிஅதுகாண், so the change in dramatic form is demonstrable, while the claim about a historically fixed refusal formula exceeds these two instances.",
+    "The wife telling her friend நகை ஆகின்றே quotes her own retort இம்மனை அன்று; அஃது உம்மனை after the cow has driven the bard indoors. The short poem addresses பாண்மகனே directly and gets its sting from நெறிஅதுகாண் எங்கையர் இற்கு alone. The pair demonstrates how little narrative the taunt needs, but two uses do not establish a fixed refusal formula or its historical transmission.",
     "Both wives turn the husband's bard away by pointing him to the other house: Aka 56 has 'இம்மனை அன்று; அஃது உம்மனை', and the venba has நெறிஅதுகாண் எங்கையர் இற்கு. One tells a comic incident and the other gives a bare taunt, which supports the claim that this was a set refusal move.",
     "The same refusal move in both: the wife points the bard to the other house (இம்மனை அன்று; அஃது உம்மனை in Akananuru 56; நெறி அது காண் எங்கையர் இற்கு in AE 22). Akananuru tells it as a comic incident (the bard flees a cow into her house), the venba uses it bare as a taunt to an envoy (தூதாய்த் திரிதரும் பாண்மகனே), which supports the convention claim.",
     "Both wives send the bard to the other house: 'இம்மனை அன்று; அஃது உம்மனை' in Akananuru 56 and நெறி அது காண் எங்கையர் இற்கு in Ainthinai Aimpathu 22. Neither extends the other; it is the same stock refusal (வாயில் மறுத்தல்) in two books, which is agreement, and teaches adds little beyond that convention."

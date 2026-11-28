@@ -90,7 +90,7 @@ for _b in ("soolamani", "neelakesi", "naga_kumara_kaviyam", "udayana_kumara_kavi
     GROUP[_b] = "epics_minor"
 
 BOOK_NAME = {"akananuru": "Akananuru", "purananuru": "Purananuru", "pattupattu": "Pattupattu",
-             "kural": "Kural", "naladiyar": "Naladiyar"}
+             "kural": "Kural", "naladiyar": "Naladiyar", "thiruvisaippa": "Thiruvisaippa and Thiruppallandu"}
 for _b in NEW:
     BOOK_NAME.setdefault(_b, _b.replace("_", " ").title())
 
@@ -243,7 +243,7 @@ class Corpus:
             return f"{name} {bm.key_of(book, rec)}, {rec.get('title') or 'திரட்டு'}" + ("" if whole else f", lines {a}-{z}")
         num = rec.get("number")
         head = f"{name} {num}" if num is not None else f"{name} {bm.key_of(book, rec)}"
-        sec = rec.get("chapter") or rec.get("section")
+        sec = rec["work"] if book == "thiruvisaippa" else rec.get("chapter") or rec.get("section")
         if sec and book != "pazhamozhi_nanooru":
             head += f", {sec}"
         if rec.get("kind") in bm.INTRO_KINDS:

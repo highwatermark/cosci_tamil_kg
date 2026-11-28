@@ -2,7 +2,7 @@
 
 ## Resume
 
-Thirumurai 11 is complete. Begin Wave 13 with the 29 registered chapters of Thiruvisaippa and Thiruppallandu (301 units), then Prabandham with Thiruvaimozhi first. Freeze the target index from the accepted Wave 12 graph.
+Thiruvisaippa and Thiruppallandu are complete. Begin Wave 14 with Thiruvaimozhi, Prabandham chapters 1–10. The 100 registered decades contain 1,102 pasurams. Freeze the index from the accepted Wave 13 graph.
 
 ## Book ledger
 
@@ -12,7 +12,7 @@ Thirumurai 11 is complete. Begin Wave 13 with the 29 registered chapters of Thir
 |---|---:|---:|---:|---:|---:|---|
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
-| Thiruvisaippa and Thiruppallandu | 301 | 0 | 0 / 29 | 0 | — | — |
+| Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 0 | 0 / 90 | 0 | — | — |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
@@ -296,3 +296,48 @@ Both graders accepted all three comparisons proposed for 1358. In Ainthinai Aimp
 The graders agreed exactly on 83 of 88 proposals. Calibration was lower. Of five controls historically graded sound, the first grader called three weak and the second called four weak. On the distinct question of what each pairing teaches, both said yes on 84 proposals. Each grader said no twice, on different proposals, giving κ −0.023 for that question.
 
 Thirumurai 11 closes at 1,419 stanzas in 92 chapters. Its three waves produced 481 links, of which 438 are sound (91.1%). In the closing wave, 52 of 60 cross-group links and 27 of 28 within-group links were sound. The published shards matched every new stanza, all 1,385 primary lines and all 88 strictest grades. The rebuilt graph has 15,683 links, including 2,394 sound bridges. All 35 Chrome checks passed, including the two Kural quotation links in stanza 300 and the mobile deep link to the procession in stanza 1358.
+
+### wave13 · thiruvisaippa chapters 1–29
+
+301 units marked (111 uncertain), 133 links proposed.
+Grades (strictest): 122 sound, 11 weak, 0 forced, 0 wrong (91.7% sound).
+Calibration: g1 11/16, g2 10/16. Agreement: kappa 0.830 on grade, 0.830 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: elimai, karpagam, paathaathikesam, pallaandu, thamarukam, ullamkudikollal. Text problems: 70 (see chapter source_issues).
+
+13 markers and 32 independent graders across 16 packets. Elapsed through publication checks 20 min 54 s.
+
+#### Ten readings
+
+- **thiruvisaippa:1** (chapter 1, uncertain). The servant calls the dancer a lamp whose light grows, an awareness beyond the reach of awareness, then honey sweet on the mind and fruit ripening in a tender heart. When he comes to the dance in the open hall, he asks the dancer himself to tell him how to speak of it.
+- **thiruvisaippa:34** (chapter 3). The girl calls out to the one who brings joy to the heart. He can gladly take charge of the steadfast three thousand of this Siva-world on earth and of her too. To the lord who shares his body with a woman she adds that he bears with his servants' faults.
+- **thiruvisaippa:68** (chapter 6, uncertain). Milk, nectar and honey give the speaker a way to describe how the destroyer gives joy and sustains life from within. Amid the fish-filled waters of Avaduturai the voice connects the young woman's rapture with the king himself. It ends in the plural, affirming that they now know the girl speaks truly.
+- **thiruvisaippa:101** (chapter 10). Anklets ring on feet bright as young leaves. As the dancer spreads his locks, waves of Ganga fling drops that bud like pearls and his face opens like a flower. Amid the hum of bees and the clamour of Kilkottur he dances in the jewelled hall and mingles with the singer's mind.
+- **thiruvisaippa:134** (chapter 13). He has never stood on earth shouting for help as heart and body softened, set the tinkling feet on his head with a garland of words, melted or done service. How can the three-eyed lord have entered this sinner's very life and stayed in his sight ever since?
+- **thiruvisaippa:168** (chapter 16, uncertain). If birth is a shoot and death a falling leaf in the life of the one great being who encompasses all, the speaker asks, how can the heart break and melt even without reaching the one so hard to conceive? Around his shrine the mansions cast light over pools of water lilies.
+- **thiruvisaippa:201** (chapter 20). The lord who broke the twenty shoulders of Lanka's spear-bearing king when he lifted the mountain gave that same man a sword and length of days. The archer who shot the three cities now holds a young deer in his golden hand. When can the poet see him in the red-gold hall?
+- **thiruvisaippa:234** (chapter 23). She tries out what she will call him, youth who owns heaven, milk-white one of the spreading locks bathed with the five offerings that include milk and ghee. At the jewel-adorned chest of the dancer in honey-groved Tillai her cry becomes personal, asking him to come and show grace to her.
+- **thiruvisaippa:268** (chapter 27, uncertain). At the gods’ request he swallowed the swelling poison. Would that very one take the bright bangles from her unblemished hand? Amid the hum of bees at Tillai he goes on with his dance while she waits for a word.
+- **thiruvisaippa:301** (chapter 29, uncertain). ‘Our father, our mother, all our kin, our lord who is nectar to us’ are words Siva’s devotees keep turning over. Sendanar calls himself the dog at their feet and speaks of the lord who claimed him and cared that the bond on his precious life should come loose. This is the worshipper who takes up ‘let us wish him many years’ one last time.
+
+Between the two blind graders, 301 song re-tags gave κ 0.941 for voice, 0.795 for thinai and 0.953 for claim presence. School-tag Jaccard was 0.948.
+
+The rebuilt Atlas contains 43 books and 22,987 marked units. Chrome loaded all 10 group shards in 0.54 s. Nilai’s first graph beat displayed 931 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for thiruvisaippa echo example.
+
+**Brief changes.** Markers and graders used the song briefs clarified in Wave 11.
+
+The ninth Thirumurai has 288 Thiruvisaippa stanzas in 28 pathigams and 13 Thiruppallandu stanzas in the last pathigam. Nine poets are named across the two works. All 301 registered units match the 1,900 source lines, the poet, shrine, hymn and canonical number. The chapter sections and grading headers now use the work title from the source, so the last 13 stanzas are identified as திருப்பல்லாண்டு. The volume keeps its registered verse numbers 1–301.
+
+Two markers independently identified the ascent from the feet to the head in stanzas 12–21 and 215–224. The heading of the second hymn names the form, பாதாதி கேசம். At 112, Siva settles both in the singer and in the shrine at Mukattalai to relieve his loneliness. At 130, another speaker addresses the god who has settled in the hearts of those who love him. These passages ground the concept `ullamkudikollal`.
+
+At Puvanam, the closing stanza 151 calls the composition ten songs. The source supplies eight, 144–151. The registered sequence and the chapter note preserve both facts. All 16 sealed packets passed two source checks covering 298 primary endpoint occurrences and 301 blind re-tags.
+
+Both graders accepted two cross-group readings. In Purananuru 91, Avvai wishes a mortal giver a life as enduring as that of blue-throated Siva. Sendanar gives the blessing to Siva himself at 292 and acknowledges that the god exceeds the years the devotees can wish for him. At 137, Karuvur extends a list of divine forms to those conceived by worshippers. In Paripadal 4.49–56, a singer addressing Tirumal uses the worshipper’s conception to explain why the god has no fixed form of his own.
+
+The graders agreed exactly on 130 of 133 proposals. They matched the historical sound versus other distinction on 15 of 16 controls each. On all four historically forced controls, the second grader chose weak. The first grader chose weak on three. Their strictest grades accepted 58 of 62 cross-group links and 64 of 71 within-group links.
+
+The markers and graders disagreed more about thinai than about who speaks. The markers supplied a named thinai on four stanzas. Both graders supplied `kaikkilai` on five additional stanzas and `perunthinai` on one. Both left the thinai open at 126, where the marker chose `kaikkilai`. Marker-to-grader κ for thinai was 0.455 and 0.257. The published tags and both blind judgments are retained.
+
+All 301 published stanzas, 1,900 primary lines and 133 strictest proposal grades matched the run. The Atlas has 15,816 links and 2,452 sound cross-group bridges. Chrome passed 63 checks. The ninth volume had no marked verbal echo to open, so the same browser run exercised both attested quotations in Thirumurai 11 stanza 300. The new book’s 20 representative dots and its label were visible on the Nilai screenshot.

@@ -24,10 +24,10 @@
   "teaches_failed": 306,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 641,
-   "exact": 424,
-   "exact_pct": 66.1,
-   "kappa_sound": 0.44,
+   "grade_pairs": 669,
+   "exact": 440,
+   "exact_pct": 65.8,
+   "kappa_sound": 0.456,
    "disagreements": 105
   },
   "calibration": {
@@ -221,10 +221,10 @@
     "teaches_failed": 34,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 80,
-     "exact": 43,
-     "exact_pct": 53.8,
-     "kappa_sound": 0.1,
+     "grade_pairs": 91,
+     "exact": 52,
+     "exact_pct": 57.1,
+     "kappa_sound": 0.133,
      "disagreements": 16
     },
     "calibration": {
@@ -241,7 +241,7 @@
     "grader_models": {
      "opus": 187,
      "sonnet": 4,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 4
     }
    },
    "pazhamozhi_nanooru": {
@@ -292,10 +292,10 @@
     "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 101,
-     "exact": 69,
-     "exact_pct": 68.3,
-     "kappa_sound": 0.648,
+     "grade_pairs": 118,
+     "exact": 76,
+     "exact_pct": 64.4,
+     "kappa_sound": 0.678,
      "disagreements": 9
     },
     "calibration": {
@@ -311,7 +311,7 @@
     },
     "grader_models": {
      "opus": 147,
-     "gpt-6.2-astra": 6,
+     "gpt-6.2-astra": 8,
      "sonnet": 5
     }
    },
@@ -415,10 +415,10 @@
     "teaches_failed": 292,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 616,
-     "exact": 408,
-     "exact_pct": 66.2,
-     "kappa_sound": 0.445,
+     "grade_pairs": 644,
+     "exact": 424,
+     "exact_pct": 65.8,
+     "kappa_sound": 0.462,
      "disagreements": 99
     },
     "calibration": {
@@ -18536,7 +18536,7 @@
    "b": "kural:83",
    "type": "develops",
    "grade": "sound",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": true,
@@ -18550,6 +18550,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave13",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave13",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -18597,6 +18615,8 @@
     }
    ],
    "reasons": [
+    "The Kural assures the person who tends guests «வைகலும்» that such a life will suffer no ruin, «பாழ்படுதல் இன்று». «தான்கொடுக்குஞ் சோற்றான்வீ றெய்தும் குடி» goes further by making food given a source of family distinction. In the preceding analogy it is the herd that gains distinction through its bull, a reversal in the marked gloss that leaves the food comparison intact.",
+    "‘வைகலும் ஓம்புவான் வாழ்க்கை ... பாழ்படுதல் இன்று’ assures the daily host that his way of life can endure. ‘தான்கொடுக்குஞ் சோற்றான்வீ றெய்தும் குடி’ goes further by locating a family's distinction in the food it gives. In the preceding parallel it is the herd that gains distinction through the bull, which also clarifies the construction of the household line.",
     "83 promises only that the host's life does not fall (பாழ்படுதல் இன்று). தான்கொடுக்குஞ் சோற்றான் வீறெய்தும் குடி makes giving food the source of the family's glory, a true step beyond the couplet. In the list the bull's glory comes from its இனநிரை and the town's good from பல்லார் உறையின், which fits list_adds.",
     "தான்கொடுக்குஞ் சோற்றான் வீறெய்தும் குடி claims more than the Kural's பருவந்து பாழ்படுதல் இன்று, that feeding gives a house distinction, not only safety, so develops fits. List_adds is fair: the bull's glory from its herd (இனநிரை) and the town's from its many residents parallel the family's glory from those it feeds.",
     "Kural 83 makes the negative claim பாழ்படுதல் இன்று, and the verse makes the positive one, சோற்றான் வீறெய்தும் குடி. The step from 'not ruined' to 'gains distinction' is specific and is the verse's own word வீறு.",
@@ -41632,12 +41652,12 @@
    "b": "kural:215",
    "type": "develops",
    "grade": "forced",
-   "graders": 8,
+   "graders": 10,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
-   "text_issue": "sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
+   "text_issue": "பார்அறம் in 62.2 is obscure. Its exact sense does not establish a graded sequence. | The sense of பார்அறம் in 62.2 is uncertain. Its wording does not establish the proposed ranking. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
    "chapter": 4,
    "book": "sirupanchamoolam",
    "target_book": "kural",
@@ -41646,6 +41666,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave13",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave13",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -41720,6 +41758,8 @@
     }
    ],
    "reasons": [
+    "ஊருணி நீர்நிறைந் தற்றே likens the wise person's wealth to a full communal water source, while நீர்அறம் நன்று names an actual provision one can make for others. பேரறம் gives the founding of institutions special weight, but the repeated நன்று for water, shade and household giving supplies no ranking of water below the other gifts.",
+    "ஊருணி நீர்நிறைந்தற்றே makes a full communal drinking tank the measure of the wise person’s wealth, while நீர்அறம் நன்று commends supplying water as an actual charity. பேரறம் gives founding institutions special weight, but the repeated நன்று gives no basis for ranking water below shade or shared food.",
     "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a figure for the wise man's wealth that all can draw on. நீர்அறம் is the charity of giving water. The only shared thing is water, and teaches dresses that up as 'making the figure literal'. The list_adds claims (the climb to பேரறம், the condition பாத்து உண்பானேல்) are true of the verse.",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a simile for a wise man's wealth; Sirupanchamoolam 62's நீர்அறம் is the literal charity of giving water. The link turns only on the word water, and the verse does not take up the Kural's image at all.",

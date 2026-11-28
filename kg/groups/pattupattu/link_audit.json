@@ -15,10 +15,10 @@
   "teaches_failed": 45,
   "agreement": {
    "links_graded_more_than_once": 28,
-   "grade_pairs": 81,
-   "exact": 48,
-   "exact_pct": 59.3,
-   "kappa_sound": 0.282,
+   "grade_pairs": 91,
+   "exact": 58,
+   "exact_pct": 63.7,
+   "kappa_sound": 0.315,
    "disagreements": 10
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 45,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 81,
-     "exact": 48,
-     "exact_pct": 59.3,
-     "kappa_sound": 0.282,
+     "grade_pairs": 91,
+     "exact": 58,
+     "exact_pct": 63.7,
+     "kappa_sound": 0.315,
      "disagreements": 10
     },
     "calibration": {
@@ -60,7 +60,7 @@
     },
     "grader_models": {
      "opus": 152,
-     "gpt-6.2-astra": 12,
+     "gpt-6.2-astra": 16,
      "sonnet": 5
     }
    }
@@ -104,10 +104,10 @@
     "teaches_failed": 9,
     "agreement": {
      "links_graded_more_than_once": 8,
-     "grade_pairs": 38,
-     "exact": 22,
-     "exact_pct": 57.9,
-     "kappa_sound": 0.136,
+     "grade_pairs": 43,
+     "exact": 27,
+     "exact_pct": 62.8,
+     "kappa_sound": 0.185,
      "disagreements": 3
     },
     "calibration": {
@@ -181,10 +181,10 @@
     "teaches_failed": 14,
     "agreement": {
      "links_graded_more_than_once": 5,
-     "grade_pairs": 9,
-     "exact": 3,
-     "exact_pct": 33.3,
-     "kappa_sound": 0.053,
+     "grade_pairs": 14,
+     "exact": 8,
+     "exact_pct": 57.1,
+     "kappa_sound": 0.176,
      "disagreements": 4
     },
     "calibration": {
@@ -2521,7 +2521,7 @@
    "b": "purananuru:22",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -2535,6 +2535,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave13",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "parallel_domain",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave13",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "parallel_domain",
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -2555,6 +2573,8 @@
     }
    ],
    "reasons": [
+    "வாள் மருங்கு இலோர் காப்பு உறங்க and நீ துஞ்சாய் praise a king in relation to people who can sleep. The other poet shows guards surrounding the royal quarters, ஏமஞ் சூழ, and timekeepers addressing the king, இனைத்து என்று இசைப்ப, but a guarded bedchamber establishes neither that he sleeps nor that the realm's protection depends on guarding his sleep.",
+    "“வாள் மருங்கு இலோர் காப்பு உறங்க” and “நீ துஞ்சாய்” make the unarmed sleepers and their vigilant king distinct. The idyll moves protection into the royal quarters with “பெருமூ தாள ரேமஞ் சூழ” and “வீரறைப் பள்ளியுள்”, but the timekeepers even address the king. The guarded chamber supplies a parallel at another scale without establishing that he sleeps there or that his people's safety depends on his sleep.",
     "Mullaippattu does set women, Yavanas and Mlecchas round the king's chamber, and Puram 22 does have the unarmed sleep under his umbrella ('வாள் மருங்கு இலோர் காப்பு உறங்க'). But 'நீ துஞ்சாய் மாறே' is praise of tireless campaigning, not of literal sleeplessness, so the reverse-side reading needs a generous construal. Puram 22's unguarded camp ('வாய் காவாது பரந்து பட்ட') would have made the contrast sharper, and the note does not use it.",
     "Purananuru 22 does make the king's wakefulness the guard of others' sleep: 'வாள் மருங்கு இலோர் காப்பு உறங்க' (13) and 'நீ துஞ்சாய் மாறே' (38). But the idyll span shows the guarded chamber at midnight ('நடுநாள்', 50; 'பள்ளி', 64), with hour-keepers hailing the king. It does not say he sleeps, so 'his own sleep needs guarding' is supplied. The sharper contrast, Purananuru 22's camp 'வாய் காவாது', is not the one drawn."
    ],
@@ -3051,7 +3071,7 @@
    "b": "kural:30",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -3065,6 +3085,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave13",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave13",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -3085,6 +3123,8 @@
     }
    ],
    "reasons": [
+    "The city poet characterizes these residents by both «வேதம் விளங்கப் பாடி» and «அறநெறி பிழையா அன்புடை நெஞ்சிற்». The Kural makes kindness «எவ்வுயிர்க்கும்» the explicit reason for the name. That difference in emphasis is real, but the description of one house supplies no general rule of status for the couplet to restrict and no evidence of deliberate revision.",
+    "The idyll describes particular residents through both «சிறந்த வேதம் விளங்கப் பாடி» and «அறநெறி பிழையா அன்புடை நெஞ்சிற்». The Kural makes kindness to «எவ்வுயிர்க்கும்» its explicit reason for the name அந்தணர். That difference in emphasis is real, but the idyll gives no rule of eligibility for the couplet to restrict, and neither text establishes deliberate revision of the other.",
     "Both define அந்தணர, but the idyll already joins right conduct and love ('அறநெறி பிழையா அன்புடை நெஞ்சின் பெரியோர்'), so the Kural's 'அறவோர் ... செந்தண்மை' is no clean move away from Veda and rite. The teaches sentence's 'deliberate redefinition of a status the court poem took for granted' claims an intent and an order the texts do not show.",
     "The shared word is real: the idyll's 'அந்தணர் பள்ளி' (474), and the Kural's 'அந்தணர் என்போர் அறவோர்'. But the idyll already puts 'அறநெறி பிழையா அன்புடை நெஞ்சின் பெரியோர்' (472) into its account, in the middle of the list and not last. So the claim that the couplet moves the definition 'to the one trait the idyll mentions last' misdescribes the idyll, and 'deliberate redefinition' of this poem is unsupported."
    ],
