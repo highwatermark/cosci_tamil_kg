@@ -51,6 +51,12 @@ Each `{a, b, type, note, teaches}` names the local unit, an existing target, and
 
 Use `tension` only if the claims cannot both hold under a stated reading. Use `qualifies` for a limiting condition, `develops` for an extension, `agrees` for the same specific claim, `same_image` for a distinctive shared figure whose use matters, and `parallel_domain` for a shared argument across subjects. Singing the same god's praise, mentioning feet or light, and the divine couple's common emblems do little on their own. For an akam bridge, identify the role of the messenger, friend or mother in each text. For a polemical bridge, compare the actual disputed proposition. For a Saiva–Vaishnava bridge the subsequent audit tests the pair against the within-group baseline.
 
+## Reading a disputed comparison
+
+For each proposed comparison, name the two short Tamil expressions on which it turns in the note, with the relevant action or relation in each text. Say which detail carries the comparison. In a poem with a vocative or a report of speech, distinguish the person speaking, the person addressed and the person who frames the report. If a role rests on a convention or a heading, say where the inference comes from and test whether the comparison survives another plausible assignment. In a unit with quoted speech, identify the subject of the reporting verb before choosing the main voice. Explain an unresolved division of voices in `voice_note`.
+
+In an image comparison, trace what happens to the image on each side. If the effect changes, state the change precisely. When the physical events differ, let each text supply its own event. In a proposed development, name the additional step and which text takes it. If the pairing depends on a doubtful premise, give the evidence and the conditional reading in the note. Continue to choose links on their literary merits.
+
 ## Rights and reply
 
 The mirrored Tamil is the source. Write every reading from it. Pope and Navalar can help check a difficult sense. Hart, Shanmuganar, Ramabharathi, T. N. Ramachandran and other modern or undated witnesses are reference-only. Keep their wording and paraphrases out of readings, reasons, packets and publications. The marking view exposes only primary text and source facts. Use local files alone. Declare a genuinely missing concept with `id`, `tamil`, `gloss` and `label_source` and report its proposed taxonomy placement to the orchestrator.

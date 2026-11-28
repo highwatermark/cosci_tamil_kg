@@ -39,6 +39,12 @@ For each `LINK`, read the two Tamil texts before evaluating the marker’s readi
 
 Evaluate the proposal as written. Use `better_type` for a defensible replacement when the stated type fails. Judge `teaches_holds` independently. Set it to `false` when the sentence depends on a false premise or merely recasts the shared topic. A type error can coexist with a true comparative observation.
 
+### Deciding a close grade
+
+Identify the smallest claim that the stated type, note and `Teaches` jointly require. Locate its support at both ends. For `same_image`, the two physical events can differ. Test whether the note accurately describes each event and whether their difference explains an identifiable change in the image’s work. For `develops`, identify the further step and the text that takes it.
+
+When a role or detail depends on convention, try a second plausible reading. If both readings sustain the stated relation and its gain, an uncertainty in a secondary detail can be recorded in the reason. If the gain requires a role or action the verse leaves open, assess how much the note stretches the evidence. A real resemblance with an unestablished gain is weak. An essential premise at odds with the Tamil can make the proposal forced or wrong under the definitions above.
+
 ### Output for Part A
 
 Put one entry per `LINK` in the `links` array in packet order. Copy the two endpoint strings and uppercase type from the header, preserving all colons and line ranges. The following example shows the shape only.
@@ -73,6 +79,8 @@ Read each `SONG` from its numbered Tamil. Use only the words of this unit to ass
 | `devotee` | The singer addresses fellow worshippers, for example by summoning them to join in worship. A plural pronoun by itself leaves the audience open. |
 | `god` | The deity speaks. Identify the speech turn and its recipient. A divine name in the vocative usually identifies the listener. |
 | `other` | Another persona, an unresolved exchange, or several equally framing voices. Say who speaks or where the voices change in `note`. |
+
+A reporting verb can distinguish the person who frames a song from the one whose words are recited. Read its subject alongside the direct address and explain a genuinely unresolved main voice in `note`.
 
 **Thinai.** Record the thinai of a reused love convention when the situation and setting sustain it. The five landscapes are `kurinji` (mountains, coming together), `mullai` (pastoral waiting), `marutham` (cultivated land, lovers’ quarrel), `neythal` (littoral lament) and `paalai` (perilous journey or separation). The other two values are `kaikkilai` (one-sided love) and `perunthinai` (incongruous or excessive love). A sea by a shrine, a lone flower, or heartache by itself offers too little to fix a thinai. Return JSON `null` when there is no akam convention or when its landscape is indeterminate. A mother or friend can be identifiable even then.
 
