@@ -2,7 +2,7 @@
 
 ## Resume
 
-Thiruppavai is complete. Begin Wave 17 with Prabandham chapters 28–29, Andal’s Nachiyar Thirumozhi. Those two chapters contain all 143 printed pasurams in fourteen decades (504–646). Freeze the accepted index before dispatch. Periyalvar Thirumozhi begins at chapter 30.
+Nachiyar Thirumozhi is complete. Begin Wave 18 with Prabandham chapters 30–34, the full Periyalvar Thirumozhi. Its 43 decades contain 461 pasurams, numbered 13–473. Freeze the new accepted index before dispatch. Periya Thirumozhi begins at chapter 35.
 
 ## Book ledger
 
@@ -13,7 +13,7 @@ Thiruppavai is complete. Begin Wave 17 with Prabandham chapters 28–29, Andal�
 | Tiruvasagam | 661 | 661 | 64 / 64 | 255 | 92.2% | wave9 |
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
-| Prabandham | 1,341 | 430 | 27 / 90 | 274 | 94.9% | wave16 |
+| Prabandham | 1,341 | 444 | 29 / 90 | 292 | 95.2% | wave17 |
 | Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
@@ -478,3 +478,56 @@ At 497 Andal’s girls praise the feet of the god who threw the calf. In Bhootha
 For eight stanzas one reader labelled the chorus “other” and the second “poet”. Both chose “devotee” for thirteen, “other” for eight more, and “poet” for the signature. They agreed that none supplied a determinate thinai. Marker-to-grader voice κ was 0.873 with the first set of returns and 0.495 with the second.
 
 Chrome opened the new Tamil work heading and followed ஆண்டாள் back to the first stanza. The Atlas search opened 502 directly. The two real Kural quotations in Thirumurai 11 stanza 300 supplied the echo-navigation check. Seventy-six browser checks passed and one had no Prabandham echo to exercise. All 44 book names remained visible at desktop size. The English and Tamil constellations had no overlaps between names or with plotted dots at either width. All 30 readings, 240 printed lines and 18 strictest grades matched the rebuilt site. The graph has 16,090 links and 2,660 sound cross-group bridges.
+
+### wave17 · prabandham chapters 28–29
+
+14 units marked (4 uncertain), 18 links proposed.
+Grades (strictest): 18 sound, 0 weak, 0 forced, 0 wrong (100.0% sound).
+Calibration: g1 1/2, g2 1/2. Agreement: kappa undefined on grade, undefined on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: sittril, valampuri. Text problems: 3 (see chapter source_issues).
+
+2 markers and 4 independent graders across 2 packets. Elapsed through publication checks 18 min 37 s.
+
+#### Ten readings
+
+- **prabandham:504-513** (chapter 28, uncertain). The woman spreads fine sand, bathes before dawn and fasts for Kama so that he will shoot her into the target she names, the sea-coloured lord who split the bird’s beak. Her breasts have been pledged to him since youth, and the mere suggestion of a human match would be like a jackal sniffing the gods’ sacrificial portion. By member 9 she calls Kama to account for her offerings if he leaves her unable to live in the beloved’s service, like a plough ox driven away unfed.
+- **prabandham:514-523** (chapter 28). The cowherd girls ask Govinda to look at the little houses they have spent all day bending over, sifting white sand with bangled hands. They say that even if he wrecked their work their hearts would still melt for him, then ask what he gains by hurting children. Once he smiles in the courtyard, their question is whether he means to wreck their thoughts along with their houses, and what the bystanders will say if he catches them in his arms.
+- **prabandham:534-544** (chapter 28). The woman asks the koodal to come together if the bridegroom of Maliruncholai will let her tend his feet, if Vamana will take her hand, if the dancer on Kaliya will come. Even after the cowherd is said to dwell already in the hearts of those who love him, his coming to her stays an open condition. The result she can announce in the last member is what learning the songs will do for others.
+- **prabandham:545-555** (chapter 28, uncertain). Loving Madhavan has cost the woman her bangles, and the lord who entered her heart still withholds the sight of himself. She appeals to the cuckoo singing beside its mate to call him to her, offering the friendship of the parrot she fed by hand. By member 9 the bird must call him or fetch her gold bangles back, and by member 10 she threatens to drive it out of the grove if it fails to call Narayanan today.
+- **prabandham:567-576** (chapter 28, uncertain). The woman asks the white conch how sweet Madhavan’s coral lips taste and whether they smell of camphor or lotus. Born in the sea, the conch now sleeps in his hand and can bathe in the holy water of his mouth without going anywhere. Wonder gives way to a grievance when she pictures sixteen thousand wives watching it drink what they should all share.
+- **prabandham:577-586** (chapter 29). The woman asks the clouds whether Tirumāl came with them from Vēṅkaṭam (577). As they climb and water his hill, she gives them her own words for him, asking after the bangles he took (581) and telling him that one day in his embrace would keep her alive (583). By 585 she wants to know how the world will speak of its refuge if he lets one woman die.
+- **prabandham:597-606** (chapter 29). The woman asks the flowers where the lord who sent them armed against her has gone (597), and tells the cuckoos she can listen to them when he comes to join her (601). In 605 it is the sea she asks to carry her complaint to his serpent couch, since the god who churned and drained its depths has reached inside her too. She ends by telling her friend they may yet see him if Viṭṭucittar of Villipuduvai can bring his own god to them (606).
+- **prabandham:607-616** (chapter 29). Before the ornamented women she sets what the lord loves in his hand, a conch, beside what she loves in hers, the shell bangle that slips away (607–608). Might the dwarf who took all the worlds still have to come begging for her bangle in this very street (610–611)? In 612 she counts what he has taken from her hand and then from her very self, and in 616 asks who can uphold his promise to love those who love him if it fails in his own case.
+- **prabandham:627-636** (chapter 29, uncertain). The woman says that talk from her onlookers stings like sour juice in a wound and asks for something Kannan has touched. They can fan her with his yellow garment (627), give her moisture from his mouth to drink (630), cool her face with water from his flute (631) or rub her with dust from his footprint (632). In 634 she imagines what she could do herself if she saw him, wrenching away her breast and flinging it at his chest to ease her burning, before asking in 635 for one truthful word face to face.
+- **prabandham:637-646** (chapter 29). A woman asks if anyone has seen the young bull who made her ache by parting from her (638). The witnesses say that in Vrindavan they saw him turn the cattle back to water them (637), walk beneath the wing that Vinatai’s son spreads to shade him (639), and sweat at play in his pearl-studded shirt (640). In 646 the repeated ‘we saw’ becomes a report that readers can hold in their hearts as medicine.
+
+Between the two blind graders, 14 song re-tags gave κ 1.000 for voice, 0.859 for thinai and undefined for claim presence. School-tag Jaccard was 1.000.
+
+The rebuilt Atlas contains 44 books and 23,431 marked units. Chrome loaded all 11 group shards in 0.49 s. Nilai’s first graph beat displayed 955 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for prabandham echo example.
+
+**Brief changes.** The Nachiyar Thirumozhi chapters follow the same song marking and grading briefs as Thiruppavai.
+
+The fourteen decades contain 143 pasurams. Decades 4, 5 and 6 have eleven each, and the other eleven have ten. The two chapters account for 984 printed lines across 103 eight-line and forty four-line stanzas. The saved comparison locates every block in the Project Madurai HTML. The text mirror inserts a blank after the numbers of 573 and 574 and leaves a space before the final period in 616.
+
+The printed eighth line of 586 ends with a period followed by the local stanza number `10:`. The parser had treated that number as part of the verse. Re-parsing all 3,961 source records restored `10:` to `printed_ref` in 586. Every other verse and field matched the local source copy.
+
+The preceding Git snapshot contained 1,092 populated Hart reference fields in the Prabandham core. Prabandham now uses the repository’s existing clean filter for modern references. An independent check of the staged Git blob found zero populated Hart fields and preserved every other field apart from the verified correction at 586. All 1,092 local reference values are still available for the private source checks. Earlier commits retain their original contents.
+
+The exporter's passage check also now includes Hart’s Prabandham. Before this wave was dispatched, a separate literal comparison across all twelve current Atlas data files and 331 earlier grading packets found zero twelve-word English runs from those 1,092 translations. Five rights-regression tests passed. The packet writer already screened this source using shorter exclusive fingerprints and an aligned near-copy check.
+
+In the wedding decade the woman tells her friend what she dreamed. In the following decade she asks the conch about a closeness it experiences awake. The new entry for சிற்றில் indexes the girls’ sand houses under play and courtship. வலம்புரி indexes the god’s right-whorled conch, which sounds against his enemies in 568 and draws the wives’ jealousy in 575.
+
+Viṭṭucittar has two distinct roles. In 606 the woman hopes he might bring his own god to her. In 616 she says he heard the god promise to love those who love him. The last decade gives the answers to unnamed people who say they saw him in Vrindavan. The final signature turns what they saw into something the reciter can carry in the heart.
+
+The split in 554 leaves open whether the woman calls him her husband. The stanza endings in 589 and the instruction to the women in 621 have difficult word divisions. At 635 the woman could be asking for an answer or for leave to go.
+
+Both blind graders judged all eighteen proposals sound, including all four within Prabandham and all fourteen outside it. Five connect to the akam collections and three to the Thirumurai. Exact agreement was 18/18. Grade κ and sound κ are undefined because neither grader used a second grade on the proposals. Both matched one of two historical controls. Each graded Sirupanchamoolam 66 and 68 weak, observing that 66 tests an ascetic’s forbearance and then considers household life, while 68 moves from four discarded practices to restraint of the five senses. The archived proposal grade on that control is sound.
+
+The sand house in Kalittokai 51 identifies the boy in a girl’s account to her friend. When he catches her wrist later, she gives her mother an explanation. In Andal’s 514–523 the girls ask Govinda himself what their neighbours will say if he catches them. Both graders also upheld the pairing of 597–606 with Tiruvasagam 350. Manikkavasagar asks the cuckoo to call the lord to him. Andal’s woman tells the cuckoos she will listen to their song when the god comes to her.
+
+The graders agreed on the framing voice in all fourteen decades and on claim presence throughout. They chose different thinai for 627–636, one reading unreturned love (kaikkilai) and the other excessive love (perunthinai). Their agreement on thinai was κ 0.859, but each grader’s agreement with the markers was κ 0.286. Both left the cuckoo and conch decades without the specific landscapes assigned by the marker, and both heard mullai in the final witnesses’ account.
+
+Chrome opened the wedding dream on desktop and at 375px. Searches for 556, 561 and 566 all opened the same complete decade. The Tamil work heading led to ஆண்டாள் and back to its opening stanza. Seventy-seven browser checks passed. Prabandham has no marked verbal echo, so the echo check followed both of the published Kural quotations in Thirumurai 11 stanza 300. All 44 book labels remained visible on desktop, with zero overlaps in either language on desktop and mobile. The independent public-file check found zero twelve-word English matches to Hart’s Prabandham across 333 packet files and all twelve rebuilt Atlas data files. The graph has 16,108 links and 2,674 sound cross-group bridges.

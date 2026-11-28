@@ -26,7 +26,7 @@ HART = re.compile(r"\bHart\b|\bhart['’]s\b")
 MUDALIAR = re.compile(r"\bmudaliy?ar\b", re.IGNORECASE)
 NALA_ATTRIBUTION = re.compile(r"\b(?:commentators?|commentar(?:y|ies)|glossators?)\b|உரையாசிரிய|உரைகார", re.IGNORECASE)
 WORDS = re.compile(r"[a-z]+(?:'[a-z]+)?|[\u0b80-\u0bff]+")
-FIELDS = {"tiruvasagam": ("hart",), "avvaiyar": ("ramabharathi", "shanmuganar"),
+FIELDS = {"tiruvasagam": ("hart",), "prabandham": ("hart",), "avvaiyar": ("ramabharathi", "shanmuganar"),
           "naladiyar": ("mudaliar", "shanmuganar"), "kural": (),
           "commentaries": ("kalaignar",), "thirumurai": ("hart", "sundara_shanmuganar")}
 

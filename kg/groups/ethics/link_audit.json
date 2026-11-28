@@ -21,13 +21,13 @@
   },
   "sound_pct": 52.3,
   "sound_or_weak_pct": 95.9,
-  "teaches_failed": 306,
+  "teaches_failed": 307,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 696,
-   "exact": 453,
-   "exact_pct": 65.1,
-   "kappa_sound": 0.463,
+   "grade_pairs": 703,
+   "exact": 456,
+   "exact_pct": 64.9,
+   "kappa_sound": 0.456,
    "disagreements": 106
   },
   "calibration": {
@@ -290,13 +290,13 @@
     },
     "sound_pct": 45.6,
     "sound_or_weak_pct": 93.9,
-    "teaches_failed": 35,
+    "teaches_failed": 36,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 118,
-     "exact": 76,
-     "exact_pct": 64.4,
-     "kappa_sound": 0.678,
+     "grade_pairs": 125,
+     "exact": 79,
+     "exact_pct": 63.2,
+     "kappa_sound": 0.621,
      "disagreements": 9
     },
     "calibration": {
@@ -312,7 +312,7 @@
     },
     "grader_models": {
      "opus": 147,
-     "gpt-6.2-astra": 8,
+     "gpt-6.2-astra": 10,
      "sonnet": 5
     }
    },
@@ -413,13 +413,13 @@
     },
     "sound_pct": 52.6,
     "sound_or_weak_pct": 96.1,
-    "teaches_failed": 292,
+    "teaches_failed": 293,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 671,
-     "exact": 437,
-     "exact_pct": 65.1,
-     "kappa_sound": 0.468,
+     "grade_pairs": 678,
+     "exact": 440,
+     "exact_pct": 64.9,
+     "kappa_sound": 0.461,
      "disagreements": 100
     },
     "calibration": {
@@ -42164,12 +42164,12 @@
    "b": "sirupanchamoolam:68",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Two verses of one work reject ascetic display in two steps: outward forms (போர்த்தும் உரிந்திட்டும் பூசியும் நீட்டியும்) and then practices that do not remove the stain (நெடுக்கல் குறுக்கல் துறைநீர்நீ டாடல் ... வடுத்தீரா), 68 keeping only ஐந்தடக்கு. teaches is true, though it passes over 66's different close (இல்லறமே வாய்).",
-   "text_issue": "Sirupanchamoolam 68 line 4 (வேகும்பம்) is unclear. | both verses have obscure lines (66 line 2, 68 line 4 வேகும்பம்) | 66 line 2 and 68 line 4 obscure",
+   "text_issue": "66.2 leaves the eating practice obscure. In 68.1 the object of நெடுக்கல் and குறுக்கல் is unstated, and 68.4 has the difficult வேகும்பம். The condition in 66.3 and the two counts in 68.3 remain legible. | The eating phrase in 66.2 and “வேகும்பம்” in 68.4 are obscure. The conditional in 66.3 and the four-to-five wording in 68.3 suffice for the comparison. | Sirupanchamoolam 68 line 4 (வேகும்பம்) is unclear. | both verses have obscure lines (66 line 2, 68 line 4 வேகும்பம்) | 66 line 2 and 68 line 4 obscure",
    "chapter": 4,
    "book": "sirupanchamoolam",
    "target_book": "sirupanchamoolam",
@@ -42178,6 +42178,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -42207,6 +42225,8 @@
     }
    ],
    "reasons": [
+    "Both speakers challenge the sufficiency of visible practices, but 66 tests the ascetic by «சொல்பொறுக்க», the ability to bear what is said, and introduces its judgment for household life with «அன்றேல்». In 68 «நான்கொழிந்(து) ஐந்தடக்கு» expressly moves from abandoning four practices to restraining five. The proposed sequence loses the first speaker’s ethical test and conditional defense of household life.",
+    "Both verses question what outward observances can establish. In 66, “சொல்பொறுக்க அன்றேல்” makes bearing what others say a test of the renunciant, with “இல்லறமே வாய்” as the alternative. In 68, “அந் நான்கொழிந்(து) ஐந்தடக்கு” expressly exchanges four practices for restraint of the five, so treating sense restraint as the sole conclusion of both loses the first verse’s test.",
     "Two verses of one work reject ascetic display in two steps: outward forms (போர்த்தும் உரிந்திட்டும் பூசியும் நீட்டியும்) and then practices that do not remove the stain (நெடுக்கல் குறுக்கல் துறைநீர்நீ டாடல் ... வடுத்தீரா), 68 keeping only ஐந்தடக்கு. teaches is true, though it passes over 66's different close (இல்லறமே வாய்).",
     "66 sets aside the outward forms (போர்த்தும் உரிந்திட்டும் பூசியும் நீட்டியும்). 68 sets aside four practices that do not remove the blemish (வடுத்தீரா ... அந்நான்கு ஒழிந்து) and keeps ஐந்தடக்கு. Together they make the two-step stripping of display that teaches describes.",
     "66 lists the outward forms (போர்த்தும் உரிந்திட்டும் பூசியும் நீட்டியும்), and 68 rejects four practices and keeps 'ஐந்தடக்கு'. The two-step stripping is a fair reading. But 66's own verdict is 'துறவறம்பொய் இல்லறமே வாய்', a judgement for the household that teaches leaves out, and both verses are obscure in places (66 line 2, 68 வேகும்பம்)."

@@ -63,7 +63,7 @@ AYIRAM = [(947, "Mudhalayiram"), (2081, "Periya Thirumozhi (Irandam Ayiram)"),
           (2790, "Iyarpa"), (3892, "Thiruvaimozhi (Nalam Ayiram)"), (4000, "Iyarpa")]
 
 MARKER = re.compile(r"^\s*(\d(?:[\d ]{0,4}\d)?)\s*:?\s*(?:பெரிய திருமொழி)?\s*$")
-TAIL = re.compile(r"^(.*?)[\s,]*([\d().\s-]*\d[\d().\s-]*)$")
+TAIL = re.compile(r"^(.*?)[\s,]*([\d().\s-]*\d[\d().\s-]*:?)$")
 STOP = re.compile(r"^-{3,}|திருவடிகளே|^ஸ்ரீ")
 CONTINUOUS = set(range(2578, 2585)) | {2672}       # long poems printed with blank lines inside
 NON_TAMIL = re.compile(r"[^஀-௿]")
@@ -96,10 +96,10 @@ def work_of(n):
 
 
 def split_tail(lines, source=None, madal=False):
-    """Strip the printed local number ('1.1.1', '(2) 5.', '(45)', '4-10-8') from the end of the
+    """Strip the printed local number ('1.1.1', '(2) 5.', '(45)', '4-10-8', '10:') from the end of the
     verse. A metre heading printed straight after the number, with no blank line, is dropped."""
     lines = list(lines)
-    if not madal and len(lines) >= 2 and not re.search(r"\d", lines[-1]) and re.search(r"\d\.?\)?\s*$", lines[-2]):
+    if not madal and len(lines) >= 2 and not re.search(r"\d", lines[-1]) and TAIL.match(lines[-2]):
         if source:
             problems.append(f"{source}: heading '{lines[-1]}' glued to the end of the verse, dropped")
         lines = lines[:-1]

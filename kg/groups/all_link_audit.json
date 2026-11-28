@@ -14,30 +14,30 @@
     "sonnet"
    ]
   },
-  "links": 8079,
+  "links": 8097,
   "by_grade": {
-   "sound": 3514,
+   "sound": 3532,
    "weak": 3937,
    "forced": 593,
    "wrong": 35
   },
-  "sound_pct": 43.5,
+  "sound_pct": 43.6,
   "sound_or_weak_pct": 92.2,
-  "teaches_failed": 3078,
+  "teaches_failed": 3079,
   "agreement": {
-   "links_graded_more_than_once": 2301,
-   "grade_pairs": 5027,
-   "exact": 3877,
-   "exact_pct": 77.1,
+   "links_graded_more_than_once": 2319,
+   "grade_pairs": 5057,
+   "exact": 3903,
+   "exact_pct": 77.2,
    "kappa_sound": 0.685,
    "disagreements": 489
   },
   "calibration": {
-   "links": 1084,
-   "exact": 701,
-   "stricter": 235,
+   "links": 1088,
+   "exact": 703,
+   "stricter": 237,
    "more_lenient": 148,
-   "exact_pct": 64.7
+   "exact_pct": 64.6
   },
   "by_marker_model_wave6": {
    "opus": {
@@ -65,14 +65,14 @@
   },
   "by_grader_model": {
    "gpt-6.2-astra": {
-    "grades": 2538,
-    "sound_pct": 87.9,
+    "grades": 2578,
+    "sound_pct": 88.0,
     "calibration": {
-     "links": 252,
-     "exact": 155,
-     "stricter": 53,
+     "links": 256,
+     "exact": 157,
+     "stricter": 55,
      "more_lenient": 44,
-     "exact_pct": 61.5
+     "exact_pct": 61.3
     }
    },
    "opus": {
@@ -108,7 +108,7 @@
    "iraicchi_grader_only": 99,
    "ethics_items": 1070,
    "narrative_units": 2561,
-   "song_units": 2811
+   "song_units": 2825
   },
   "runs": [
    {
@@ -796,6 +796,46 @@
       "exact": 18,
       "kappa_grade": 1.0,
       "kappa_sound": 1.0,
+      "kappa_teaches": 1.0
+     }
+    },
+    "problems": []
+   },
+   {
+    "run": "wave17",
+    "brief": "song",
+    "graders": {
+     "g1": "gpt-6.2-astra",
+     "g2": "gpt-6.2-astra"
+    },
+    "packets": {
+     "g1": [
+      1,
+      2
+     ],
+     "g2": [
+      1,
+      2
+     ]
+    },
+    "calibration": {
+     "g1": {
+      "n": 2,
+      "exact": 1,
+      "sound_agree": 1
+     },
+     "g2": {
+      "n": 2,
+      "exact": 1,
+      "sound_agree": 1
+     }
+    },
+    "agreement": {
+     "g1|g2": {
+      "n": 18,
+      "exact": 18,
+      "kappa_grade": null,
+      "kappa_sound": null,
       "kappa_teaches": 1.0
      }
     },
@@ -7630,35 +7670,35 @@
    }
   },
   "prabandham": {
-   "links": 274,
+   "links": 292,
    "by_grade": {
-    "sound": 260,
+    "sound": 278,
     "weak": 14
    },
-   "sound_pct": 94.9,
+   "sound_pct": 95.2,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 7,
    "agreement": {
-    "links_graded_more_than_once": 274,
-    "grade_pairs": 289,
-    "exact": 283,
-    "exact_pct": 97.9,
-    "kappa_sound": 0.716,
+    "links_graded_more_than_once": 292,
+    "grade_pairs": 307,
+    "exact": 301,
+    "exact_pct": 98.0,
+    "kappa_sound": 0.717,
     "disagreements": 6
    },
    "calibration": {
-    "links": 60,
-    "exact": 41,
-    "stricter": 5,
+    "links": 64,
+    "exact": 43,
+    "stricter": 7,
     "more_lenient": 14,
-    "exact_pct": 68.3
+    "exact_pct": 67.2
    },
    "group": "prabandham",
    "marker_models": {
-    "gpt-6.2-astra": 274
+    "gpt-6.2-astra": 292
    },
    "grader_models": {
-    "gpt-6.2-astra": 554
+    "gpt-6.2-astra": 590
    }
   },
   "purananuru": {
@@ -7741,13 +7781,13 @@
    },
    "sound_pct": 45.6,
    "sound_or_weak_pct": 93.9,
-   "teaches_failed": 35,
+   "teaches_failed": 36,
    "agreement": {
     "links_graded_more_than_once": 19,
-    "grade_pairs": 118,
-    "exact": 76,
-    "exact_pct": 64.4,
-    "kappa_sound": 0.678,
+    "grade_pairs": 125,
+    "exact": 79,
+    "exact_pct": 63.2,
+    "kappa_sound": 0.621,
     "disagreements": 9
    },
    "calibration": {
@@ -7763,7 +7803,7 @@
    },
    "grader_models": {
     "opus": 147,
-    "gpt-6.2-astra": 8,
+    "gpt-6.2-astra": 10,
     "sonnet": 5
    }
   },
@@ -7918,9 +7958,9 @@
    "teaches_failed": 15,
    "agreement": {
     "links_graded_more_than_once": 481,
-    "grade_pairs": 570,
-    "exact": 556,
-    "exact_pct": 97.5,
+    "grade_pairs": 575,
+    "exact": 561,
+    "exact_pct": 97.6,
     "kappa_sound": 0.849,
     "disagreements": 14
    },
@@ -7936,7 +7976,7 @@
     "gpt-6.2-astra": 481
    },
    "grader_models": {
-    "gpt-6.2-astra": 996
+    "gpt-6.2-astra": 998
    }
   },
   "thiruvisaippa": {
@@ -8174,13 +8214,13 @@
    },
    "sound_pct": 52.3,
    "sound_or_weak_pct": 95.9,
-   "teaches_failed": 306,
+   "teaches_failed": 307,
    "agreement": {
     "links_graded_more_than_once": 246,
-    "grade_pairs": 696,
-    "exact": 453,
-    "exact_pct": 65.1,
-    "kappa_sound": 0.463,
+    "grade_pairs": 703,
+    "exact": 456,
+    "exact_pct": 64.9,
+    "kappa_sound": 0.456,
     "disagreements": 106
    },
    "calibration": {
@@ -8325,28 +8365,28 @@
    }
   },
   "prabandham": {
-   "links": 274,
+   "links": 292,
    "by_grade": {
-    "sound": 260,
+    "sound": 278,
     "weak": 14
    },
-   "sound_pct": 94.9,
+   "sound_pct": 95.2,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 7,
    "agreement": {
-    "links_graded_more_than_once": 274,
-    "grade_pairs": 289,
-    "exact": 283,
-    "exact_pct": 97.9,
-    "kappa_sound": 0.716,
+    "links_graded_more_than_once": 292,
+    "grade_pairs": 307,
+    "exact": 301,
+    "exact_pct": 98.0,
+    "kappa_sound": 0.717,
     "disagreements": 6
    },
    "calibration": {
-    "links": 60,
-    "exact": 41,
-    "stricter": 5,
+    "links": 64,
+    "exact": 43,
+    "stricter": 7,
     "more_lenient": 14,
-    "exact_pct": 68.3
+    "exact_pct": 67.2
    }
   },
   "thirumurai": {
@@ -8360,8 +8400,8 @@
    "teaches_failed": 29,
    "agreement": {
     "links_graded_more_than_once": 869,
-    "grade_pairs": 1047,
-    "exact": 1023,
+    "grade_pairs": 1052,
+    "exact": 1028,
     "exact_pct": 97.7,
     "kappa_sound": 0.848,
     "disagreements": 21
@@ -8853,13 +8893,13 @@
    },
    "sound_pct": 52.6,
    "sound_or_weak_pct": 96.1,
-   "teaches_failed": 292,
+   "teaches_failed": 293,
    "agreement": {
     "links_graded_more_than_once": 235,
-    "grade_pairs": 671,
-    "exact": 437,
-    "exact_pct": 65.1,
-    "kappa_sound": 0.468,
+    "grade_pairs": 678,
+    "exact": 440,
+    "exact_pct": 64.9,
+    "kappa_sound": 0.461,
     "disagreements": 100
    },
    "calibration": {
@@ -9738,53 +9778,53 @@
    }
   },
   "prabandham|devotional": {
-   "links": 22,
+   "links": 23,
    "by_grade": {
-    "sound": 19,
+    "sound": 20,
     "weak": 3
    },
-   "sound_pct": 86.4,
+   "sound_pct": 87.0,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 2,
    "agreement": {
-    "links_graded_more_than_once": 22,
-    "grade_pairs": 27,
-    "exact": 26,
-    "exact_pct": 96.3,
-    "kappa_sound": 0.78,
+    "links_graded_more_than_once": 23,
+    "grade_pairs": 28,
+    "exact": 27,
+    "exact_pct": 96.4,
+    "kappa_sound": 0.781,
     "disagreements": 1
    },
    "calibration": {
-    "links": 48,
-    "exact": 32,
-    "stricter": 4,
+    "links": 52,
+    "exact": 34,
+    "stricter": 6,
     "more_lenient": 12,
-    "exact_pct": 66.7
+    "exact_pct": 65.4
    }
   },
   "prabandham|epics_great": {
-   "links": 36,
+   "links": 40,
    "by_grade": {
-    "sound": 33,
+    "sound": 37,
     "weak": 3
    },
-   "sound_pct": 91.7,
+   "sound_pct": 92.5,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 1,
    "agreement": {
-    "links_graded_more_than_once": 36,
-    "grade_pairs": 36,
-    "exact": 35,
-    "exact_pct": 97.2,
-    "kappa_sound": 0.786,
+    "links_graded_more_than_once": 40,
+    "grade_pairs": 40,
+    "exact": 39,
+    "exact_pct": 97.5,
+    "kappa_sound": 0.787,
     "disagreements": 1
    },
    "calibration": {
-    "links": 60,
-    "exact": 41,
-    "stricter": 5,
+    "links": 64,
+    "exact": 43,
+    "stricter": 7,
     "more_lenient": 14,
-    "exact_pct": 68.3
+    "exact_pct": 67.2
    }
   },
   "prabandham|epics_minor": {
@@ -9812,51 +9852,51 @@
    }
   },
   "prabandham|ethics": {
-   "links": 29,
+   "links": 30,
    "by_grade": {
-    "sound": 29
+    "sound": 30
    },
    "sound_pct": 100.0,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 0,
    "agreement": {
-    "links_graded_more_than_once": 29,
-    "grade_pairs": 29,
-    "exact": 29,
+    "links_graded_more_than_once": 30,
+    "grade_pairs": 30,
+    "exact": 30,
     "exact_pct": 100.0,
     "kappa_sound": 1.0,
     "disagreements": 0
    },
    "calibration": {
-    "links": 60,
-    "exact": 41,
-    "stricter": 5,
+    "links": 64,
+    "exact": 43,
+    "stricter": 7,
     "more_lenient": 14,
-    "exact_pct": 68.3
+    "exact_pct": 67.2
    }
   },
   "prabandham|ettuthogai_akam": {
-   "links": 24,
+   "links": 28,
    "by_grade": {
-    "sound": 24
+    "sound": 28
    },
    "sound_pct": 100.0,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 0,
    "agreement": {
-    "links_graded_more_than_once": 24,
-    "grade_pairs": 29,
-    "exact": 29,
+    "links_graded_more_than_once": 28,
+    "grade_pairs": 33,
+    "exact": 33,
     "exact_pct": 100.0,
     "kappa_sound": 1.0,
     "disagreements": 0
    },
    "calibration": {
-    "links": 48,
-    "exact": 33,
-    "stricter": 3,
+    "links": 52,
+    "exact": 35,
+    "stricter": 5,
     "more_lenient": 12,
-    "exact_pct": 68.8
+    "exact_pct": 67.3
    }
   },
   "prabandham|ettuthogai_devotional": {
@@ -9909,28 +9949,28 @@
    }
   },
   "prabandham|kilkanakku_akam": {
-   "links": 4,
+   "links": 5,
    "by_grade": {
-    "sound": 3,
+    "sound": 4,
     "weak": 1
    },
-   "sound_pct": 75.0,
+   "sound_pct": 80.0,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 1,
    "agreement": {
-    "links_graded_more_than_once": 4,
-    "grade_pairs": 4,
-    "exact": 3,
-    "exact_pct": 75.0,
+    "links_graded_more_than_once": 5,
+    "grade_pairs": 5,
+    "exact": 4,
+    "exact_pct": 80.0,
     "kappa_sound": 0.0,
     "disagreements": 1
    },
    "calibration": {
-    "links": 32,
-    "exact": 23,
-    "stricter": 1,
+    "links": 36,
+    "exact": 25,
+    "stricter": 3,
     "more_lenient": 8,
-    "exact_pct": 71.9
+    "exact_pct": 69.4
    }
   },
   "prabandham|pattupattu": {
@@ -9958,53 +9998,53 @@
    }
   },
   "prabandham|prabandham": {
-   "links": 54,
+   "links": 58,
    "by_grade": {
-    "sound": 52,
+    "sound": 56,
     "weak": 2
    },
-   "sound_pct": 96.3,
+   "sound_pct": 96.6,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 0,
    "agreement": {
-    "links_graded_more_than_once": 54,
-    "grade_pairs": 54,
-    "exact": 53,
-    "exact_pct": 98.1,
-    "kappa_sound": 0.658,
+    "links_graded_more_than_once": 58,
+    "grade_pairs": 58,
+    "exact": 57,
+    "exact_pct": 98.3,
+    "kappa_sound": 0.659,
     "disagreements": 1
    },
    "calibration": {
-    "links": 36,
-    "exact": 23,
-    "stricter": 5,
+    "links": 40,
+    "exact": 25,
+    "stricter": 7,
     "more_lenient": 8,
-    "exact_pct": 63.9
+    "exact_pct": 62.5
    }
   },
   "prabandham|thirumurai": {
-   "links": 46,
+   "links": 49,
    "by_grade": {
-    "sound": 43,
+    "sound": 46,
     "weak": 3
    },
-   "sound_pct": 93.5,
+   "sound_pct": 93.9,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 2,
    "agreement": {
-    "links_graded_more_than_once": 46,
-    "grade_pairs": 51,
-    "exact": 49,
-    "exact_pct": 96.1,
-    "kappa_sound": 0.48,
+    "links_graded_more_than_once": 49,
+    "grade_pairs": 54,
+    "exact": 52,
+    "exact_pct": 96.3,
+    "kappa_sound": 0.481,
     "disagreements": 2
    },
    "calibration": {
-    "links": 60,
-    "exact": 41,
-    "stricter": 5,
+    "links": 64,
+    "exact": 43,
+    "stricter": 7,
     "more_lenient": 14,
-    "exact_pct": 68.3
+    "exact_pct": 67.2
    }
   },
   "thirumurai|devotional": {
@@ -10118,10 +10158,10 @@
    "teaches_failed": 5,
    "agreement": {
     "links_graded_more_than_once": 100,
-    "grade_pairs": 110,
-    "exact": 107,
-    "exact_pct": 97.3,
-    "kappa_sound": 0.786,
+    "grade_pairs": 115,
+    "exact": 112,
+    "exact_pct": 97.4,
+    "kappa_sound": 0.787,
     "disagreements": 3
    },
    "calibration": {
@@ -174332,12 +174372,12 @@
    "b": "sirupanchamoolam:68",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Two verses of one work reject ascetic display in two steps: outward forms (போர்த்தும் உரிந்திட்டும் பூசியும் நீட்டியும்) and then practices that do not remove the stain (நெடுக்கல் குறுக்கல் துறைநீர்நீ டாடல் ... வடுத்தீரா), 68 keeping only ஐந்தடக்கு. teaches is true, though it passes over 66's different close (இல்லறமே வாய்).",
-   "text_issue": "Sirupanchamoolam 68 line 4 (வேகும்பம்) is unclear. | both verses have obscure lines (66 line 2, 68 line 4 வேகும்பம்) | 66 line 2 and 68 line 4 obscure",
+   "text_issue": "66.2 leaves the eating practice obscure. In 68.1 the object of நெடுக்கல் and குறுக்கல் is unstated, and 68.4 has the difficult வேகும்பம். The condition in 66.3 and the two counts in 68.3 remain legible. | The eating phrase in 66.2 and “வேகும்பம்” in 68.4 are obscure. The conditional in 66.3 and the four-to-five wording in 68.3 suffice for the comparison. | Sirupanchamoolam 68 line 4 (வேகும்பம்) is unclear. | both verses have obscure lines (66 line 2, 68 line 4 வேகும்பம்) | 66 line 2 and 68 line 4 obscure",
    "chapter": 4,
    "book": "sirupanchamoolam",
    "target_book": "sirupanchamoolam",
@@ -174346,6 +174386,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -174375,6 +174433,8 @@
     }
    ],
    "reasons": [
+    "Both speakers challenge the sufficiency of visible practices, but 66 tests the ascetic by «சொல்பொறுக்க», the ability to bear what is said, and introduces its judgment for household life with «அன்றேல்». In 68 «நான்கொழிந்(து) ஐந்தடக்கு» expressly moves from abandoning four practices to restraining five. The proposed sequence loses the first speaker’s ethical test and conditional defense of household life.",
+    "Both verses question what outward observances can establish. In 66, “சொல்பொறுக்க அன்றேல்” makes bearing what others say a test of the renunciant, with “இல்லறமே வாய்” as the alternative. In 68, “அந் நான்கொழிந்(து) ஐந்தடக்கு” expressly exchanges four practices for restraint of the five, so treating sense restraint as the sole conclusion of both loses the first verse’s test.",
     "Two verses of one work reject ascetic display in two steps: outward forms (போர்த்தும் உரிந்திட்டும் பூசியும் நீட்டியும்) and then practices that do not remove the stain (நெடுக்கல் குறுக்கல் துறைநீர்நீ டாடல் ... வடுத்தீரா), 68 keeping only ஐந்தடக்கு. teaches is true, though it passes over 66's different close (இல்லறமே வாய்).",
     "66 sets aside the outward forms (போர்த்தும் உரிந்திட்டும் பூசியும் நீட்டியும்). 68 sets aside four practices that do not remove the blemish (வடுத்தீரா ... அந்நான்கு ஒழிந்து) and keeps ஐந்தடக்கு. Together they make the two-step stripping of display that teaches describes.",
     "66 lists the outward forms (போர்த்தும் உரிந்திட்டும் பூசியும் நீட்டியும்), and 68 rejects four practices and keeps 'ஐந்தடக்கு'. The two-step stripping is a fair reading. But 66's own verdict is 'துறவறம்பொய் இல்லறமே வாய்', a judgement for the household that teaches leaves out, and both verses are obscure in places (66 line 2, 68 வேகும்பம்)."
@@ -281135,6 +281195,798 @@
    "within_group": false
   },
   {
+   "a": "prabandham:504-513",
+   "b": "thiruppugazh:413",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Kodhai’s woman tells Kama to inscribe «கடல்வண்ணன்» and shoot her «இலக்கினில் புக», making the flower arrow a means of reaching the one she has chosen. The woman on the bed already feels «காமன்விடு விஞ்சுகணை» and turns to Murugan with «கடம்பமலர் தந்த ருளுவாயே». The archer supplies the flowers she seeks in the first petition, the beloved the flowers sought for relief in the second.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "thiruppugazh",
+   "group_a": "prabandham",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Kodhai’s woman tells Kama to inscribe «கடல்வண்ணன்» and shoot her «இலக்கினில் புக», making the flower arrow a means of reaching the one she has chosen. The woman on the bed already feels «காமன்விடு விஞ்சுகணை» and turns to Murugan with «கடம்பமலர் தந்த ருளுவாயே». The archer supplies the flowers she seeks in the first petition, the beloved the flowers sought for relief in the second.",
+    "Kodhai’s speaker addresses “காமதேவா” and asks him to take up the “பூங்கணை”, write the beloved’s name and shoot her towards the designated “இலக்கு”. In the Thiruppugazh the woman already feels “காமன்விடு விஞ்சுகணை” on her bed and asks Murugan for “கடம்பமலர்” before the long night undoes her."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:514-523",
+   "b": "kalittokai:51",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The girl telling her friend about «மணல் சிற்றில் காலின் சிதையா» identifies the boy whose later grip she explains away to her mother with «உண்ணு நீர் விக்கினான்». Kodhai’s girls bring the house and the possible embrace together in one address to Govinda. From «சிற்றிலோடெங்கள் சிந்தையும்» they turn to «பக்கம்நின்றவ ரெஞ்சொல்லார்», leaving the witnesses’ words open.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "kalittokai",
+   "group_a": "prabandham",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The girl telling her friend about «மணல் சிற்றில் காலின் சிதையா» identifies the boy whose later grip she explains away to her mother with «உண்ணு நீர் விக்கினான்». Kodhai’s girls bring the house and the possible embrace together in one address to Govinda. From «சிற்றிலோடெங்கள் சிந்தையும்» they turn to «பக்கம்நின்றவ ரெஞ்சொல்லார்», leaving the witnesses’ words open.",
+    "In her account to her friend, “மணல் சிற்றில் காலின் சிதையா” identifies the boy from his earlier street play. When he later grips her wrist, she explains her cry to her mother with “உண்ணு நீர் விக்கினான்”. Kodhai’s girls bring the threatened house and their feelings together in “சிற்றிலோடெங்கள் சிந்தையும்” and ask Govinda what people nearby would say if he caught hold of them."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:524-533",
+   "b": "akananuru:59",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The friend’s comparison joins «தண்தழை உடீஇயர்» to «மரம்செல மிதித்த மாஅல்». Mal lowers the tree so the women can dress, just as the elephant brings shoots within its mate’s reach. Kodhai’s bathers ask Mal himself «குருந்திடைக் கூறை பணியாய்» because he has climbed up with the clothes they need to leave the pool unseen.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "akananuru",
+   "group_a": "prabandham",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The friend’s comparison joins «தண்தழை உடீஇயர்» to «மரம்செல மிதித்த மாஅல்». Mal lowers the tree so the women can dress, just as the elephant brings shoots within its mate’s reach. Kodhai’s bathers ask Mal himself «குருந்திடைக் கூறை பணியாய்» because he has climbed up with the clothes they need to leave the pool unseen.",
+    "The friend’s comparison turns on “தண்தழை உடீஇயர்”: Mal presses the tree down so the women can wear its leaves, just as the elephant bends a tree to feed his mate. Kodhai’s bathers tell Mal that he climbed with their garments, “கொண்டுநீ யேறி”, and their repeated “குருந்திடைக் கூறை பணியாய்” makes getting dressed depend on his response."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:524-533",
+   "b": "civaka_cintamani:209",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Addressing «வேந்தே», the adviser sets «நெடுந் துகில் கவர்ந்து» under the pale elder’s gaze and explicitly introduces blame with «பழி உடைத்து». The bathers address the offender themselves with «நீரிலே நின்றயர்க் கின்றோம் நீதியல் லாதன செய்தாய்». Their weariness and wish to leave «பல்லாரும் காணாமே» give them immediate grounds for the judgment the ruler hears at second hand.",
+   "text_issue": "Cintamani 209.4 says he broke the kurundu for the women. Its precise use is unstated, but the judgment in line 2 is explicit. | Cintamani 209.4 says the kurundu was broken for the bangled women. Its precise use is unstated and the comparison does not depend on it.",
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "civaka_cintamani",
+   "group_a": "prabandham",
+   "group_b": "epics_great",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Addressing «வேந்தே», the adviser sets «நெடுந் துகில் கவர்ந்து» under the pale elder’s gaze and explicitly introduces blame with «பழி உடைத்து». The bathers address the offender themselves with «நீரிலே நின்றயர்க் கின்றோம் நீதியல் லாதன செய்தாய்». Their weariness and wish to leave «பல்லாரும் காணாமே» give them immediate grounds for the judgment the ruler hears at second hand.",
+    "Addressing “வேந்தே”, the epic speaker recalls the stolen “நெடுந் துகில்” and places “பழி” under the pale elder’s gaze before mentioning the broken kurundu. Kodhai’s bathers tell the offender “நீரிலே நின்றயர்க் கின்றோம் நீதியல் லாதன செய்தாய்”. Their exhaustion and their wish to leave unseen give them grounds to judge the theft themselves."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:534-544",
+   "b": "civaka_cintamani:1037",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The epic narrator joins the woman’s spoken «குன்றாது கூடுக» to the action «ஆழி யிழைத்தாளே», tracing a circle on the sand as she hopes for an embrace. Kodhai’s woman matches Vamana’s hoped-for act, «தன்னோடும் கூட்டு மாகில்», to the sign’s «கூடிடு கூடலே». The traced circle makes the correspondence visible where the song conveys it through the repeated verb.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "civaka_cintamani",
+   "group_a": "prabandham",
+   "group_b": "epics_great",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The epic narrator joins the woman’s spoken «குன்றாது கூடுக» to the action «ஆழி யிழைத்தாளே», tracing a circle on the sand as she hopes for an embrace. Kodhai’s woman matches Vamana’s hoped-for act, «தன்னோடும் கூட்டு மாகில்», to the sign’s «கூடிடு கூடலே». The traced circle makes the correspondence visible where the song conveys it through the repeated verb.",
+    "The epic narrator gives both the woman’s wish, “குன்றாது கூடுக”, and her action on the sand, “ஆழி யிழைத்தாளே”. Kodhai gives the woman’s words to the omen, “கூட்டு மாகில்நீ கூடிடு கூடலே”, tying its joining to Vamana’s taking her hand. The drawn circle makes the physical sense of that double use of joining easy to picture."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:534-544",
+   "b": "kural:1109",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural gathers «ஊடல் உணர்தல் புணர்தல்» under the benefit already enjoyed by «கூடியார்». Kodhai’s closing «ஊடல் கூட லுணர்தல் புணர்தலை» gives கூடல் a place in that sequence after the woman has spent ten members addressing it in «கூடிடு கூடலே». The closing singer can thus name joining while the woman’s question about whether he will come still stands.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "kural",
+   "group_a": "prabandham",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural gathers «ஊடல் உணர்தல் புணர்தல்» under the benefit already enjoyed by «கூடியார்». Kodhai’s closing «ஊடல் கூட லுணர்தல் புணர்தலை» gives கூடல் a place in that sequence after the woman has spent ten members addressing it in «கூடிடு கூடலே». The closing singer can thus name joining while the woman’s question about whether he will come still stands.",
+    "The Kural calls “ஊடல் உணர்தல் புணர்தல்” a benefit already gained by “கூடியார்”. After the woman’s repeated “கூடிடு கூடலே”, Kodhai’s closing singer inserts “கூடல்” into that recognizable sequence. The word gathers the omen into the language of lovers’ experience while the sign’s outcome remains open."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:534-544",
+   "b": "thirumurai11:391",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kalatti lover makes the king’s showing himself and joining her conditional in «காட்டுமேல்» and «கூட்டுமேல்», then addresses the sign directly with «கூடலே கூடு». Kodhai’s «என் கைப்பற்றி» likewise depends on what Vamana will do, while «நீ கூடிடு கூடலே» gives the sign its command. Even the dancer on Kaliya comes under «வரில்», leaving his arrival in doubt.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "thirumurai11",
+   "group_a": "prabandham",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kalatti lover makes the king’s showing himself and joining her conditional in «காட்டுமேல்» and «கூட்டுமேல்», then addresses the sign directly with «கூடலே கூடு». Kodhai’s «என் கைப்பற்றி» likewise depends on what Vamana will do, while «நீ கூடிடு கூடலே» gives the sign its command. Even the dancer on Kaliya comes under «வரில்», leaving his arrival in doubt.",
+    "In “கூட்டுமேல் கூடலே கூடு”, the Kalatti king’s joining the lover to himself is the condition, and the omen receives the command. Kodhai gives Vamana the action “என் கைப்பற்றி” and the omen “நீ கூடிடு”. Even the conquest of the worlds ends with “கொண்ட வன்வரில்”, leaving his arrival conditional."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:545-555",
+   "b": "prabandham:3717-3727",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Kodhai’s woman offers «என் கோலக் கிளியை», the parrot she fed, as a companion to the cuckoo she asks to call the lord. In the Tiruvāymoḻi the woman addresses the young cuckoos themselves as the recipients of «பா லடிசிலும்» and speech lessons. Her reproach «கண்ணன் நாம மேகுழ றிக்கொன்றீர்» gives the earlier care a bitter consequence when the birds can pronounce his name yet fail to call him to her.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "prabandham",
+   "group_a": "prabandham",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Kodhai’s woman offers «என் கோலக் கிளியை», the parrot she fed, as a companion to the cuckoo she asks to call the lord. In the Tiruvāymoḻi the woman addresses the young cuckoos themselves as the recipients of «பா லடிசிலும்» and speech lessons. Her reproach «கண்ணன் நாம மேகுழ றிக்கொன்றீர்» gives the earlier care a bitter consequence when the birds can pronounce his name yet fail to call him to her.",
+    "Kodhai’s woman offers the cuckoo the friendship of “என் கோலக் கிளியை”, the parrot she raised on sweet food and milk, as she asks it to call the lord. The other woman addresses “குயிற்பைதல் காள்” themselves about the food and speech lessons she gave them. Their piping “கண்ணன் நாமமே” now hurts because, as she complained at the outset, they fail to call Kannan to come."
+   ],
+   "within_group": true
+  },
+  {
+   "a": "prabandham:545-555",
+   "b": "tiruvasagam:351",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Tiruvācakam singer asks the cuckoo to summon the bridegroom who has already entered the heart and become «என் உணர்வது». Kodhai’s woman pairs «உள்ளம் புகுந்தென்னை நைவித்து» with «எனக்குருக் காட்டான்». His renewing her life «நாளும் உயிர்பெய்து» to watch her distress makes visible arrival an especially urgent request to the bird.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "tiruvasagam",
+   "group_a": "prabandham",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Tiruvācakam singer asks the cuckoo to summon the bridegroom who has already entered the heart and become «என் உணர்வது». Kodhai’s woman pairs «உள்ளம் புகுந்தென்னை நைவித்து» with «எனக்குருக் காட்டான்». His renewing her life «நாளும் உயிர்பெய்து» to watch her distress makes visible arrival an especially urgent request to the bird.",
+    "The Tiruvācakam singer describes the one who entered the heart as “என் உணர்வது வாய வொருத்தன்” and still asks the cuckoo to call him. Kodhai’s speaker says “எனக்குருக் காட்டான்” of the lord already inside her, then adds “நாளும் உயிர்பெய்து கூத்தாட்டுக் காணும்”. His power to keep her alive extends the suffering that makes her ask the bird to summon him."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:556-566",
+   "b": "prabandham:502",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The girls address Govinda together, extending «உற்றோமே ஆவோம் உனக்கே நாம் ஆட்செய்வோம்» through «ஏழ் ஏழ் பிறவிக்கும்». The bride calls Narayanan «பிறவிக்கும் பற்றாவான்» and immediately tells her friend how he took hold of her foot, «தாள்பற்றி», as she stepped on the stone. The repeated language of holding gives enduring reliance a bodily expression in her dream.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "prabandham",
+   "group_a": "prabandham",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The girls address Govinda together, extending «உற்றோமே ஆவோம் உனக்கே நாம் ஆட்செய்வோம்» through «ஏழ் ஏழ் பிறவிக்கும்». The bride calls Narayanan «பிறவிக்கும் பற்றாவான்» and immediately tells her friend how he took hold of her foot, «தாள்பற்றி», as she stepped on the stone. The repeated language of holding gives enduring reliance a bodily expression in her dream.",
+    "The girls tell Govinda “ஏழ் ஏழ் பிறவிக்கும் உன் தன்னோடு” and commit themselves collectively in “உனக்கே நாம் ஆட்செய்வோம்”. In the bride’s account to her friend, “பிறவிக்கும் பற்றாவான்” names Narayanan as her lasting support just before “தாள்பற்றி” shows him holding her foot as she steps on the stone. The dream gives the enduring bond a bodily expression."
+   ],
+   "within_group": true
+  },
+  {
+   "a": "prabandham:556-566",
+   "b": "silappathikaram:1:45-68",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The epic narrator’s «தீவலம் செய்வது காண்பார்க்கண் நோன்புஎன்னை» asks what observance earned the spectators’ eyes this sight of the couple circling the fire. Kodhai’s bride tells her friend «என் கைப்பற்றி» and «தீவலம் செய்யக்க னாக்கண்டேன்». Her dream lets her report the rite as someone who felt the groom take her hand.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "silappathikaram",
+   "group_a": "prabandham",
+   "group_b": "epics_great",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The epic narrator’s «தீவலம் செய்வது காண்பார்க்கண் நோன்புஎன்னை» asks what observance earned the spectators’ eyes this sight of the couple circling the fire. Kodhai’s bride tells her friend «என் கைப்பற்றி» and «தீவலம் செய்யக்க னாக்கண்டேன்». Her dream lets her report the rite as someone who felt the groom take her hand.",
+    "Under the epic’s “நித்திலப்பூம் பந்தர்க்கீழ்”, the narrator wonders what observance earned the spectators’ eyes the sight of the fire circuit, “காண்பார்க்கண் நோன்புஎன்னை”. Kodhai’s bride tells her friend “என் கைப்பற்றி, தீவலம் செய்யக்க னாக்கண்டேன்”, recalling the same rite through the handclasp she experienced in her dream."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:567-576",
+   "b": "kuruntokai:2",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The lover’s «கண்டது மொழிமோ» calls on the bee’s acquaintance with «நீயறியும் பூவே» to test his praise of the woman’s hair. Kodhai’s woman asks the conch for «வாய்ச்சுவையும் நாற்றமும்» because it drinks from Madhavan’s mouth «பன்னாளும்». The experience that qualifies it to answer also gives the watching wives grounds for complaint.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "kuruntokai",
+   "group_a": "prabandham",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The lover’s «கண்டது மொழிமோ» calls on the bee’s acquaintance with «நீயறியும் பூவே» to test his praise of the woman’s hair. Kodhai’s woman asks the conch for «வாய்ச்சுவையும் நாற்றமும்» because it drinks from Madhavan’s mouth «பன்னாளும்». The experience that qualifies it to answer also gives the watching wives grounds for complaint.",
+    "The man asks the pollen-seeking bee for “கண்டது” and sets the woman’s hair against the range of “நீயறியும் பூவே”. The woman’s “சொல்லாழி வெண்சங்கே” likewise calls on firsthand knowledge, acquired here by drinking from Madhavan’s mouth “பன்னாளும்”. That repeated access explains why the wives can quarrel with the very witness she needs."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:567-576",
+   "b": "prabandham:2089",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "In the poet’s question to «திருமாலே», «வலம்புரி வாய்வைத்து» places the conch at Tirumal’s mouth in the middle of a fight. Kodhai’s woman addresses the conch itself, acknowledging its power over enemies in «நடலைப் படமுழங்கும்» and describing its food as «உலகளந்தான் வாயமுதம்». That second account of contact with his mouth explains why the watching women begrudge the conch its privilege.",
+   "text_issue": null,
+   "chapter": 28,
+   "book": "prabandham",
+   "target_book": "prabandham",
+   "group_a": "prabandham",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "In the poet’s question to «திருமாலே», «வலம்புரி வாய்வைத்து» places the conch at Tirumal’s mouth in the middle of a fight. Kodhai’s woman addresses the conch itself, acknowledging its power over enemies in «நடலைப் படமுழங்கும்» and describing its food as «உலகளந்தான் வாயமுதம்». That second account of contact with his mouth explains why the watching women begrudge the conch its privilege.",
+    "Poigai addresses “திருமாலே” about the battle in which he put the conch to his mouth, “வலம்புரி வாய்வைத்து”. Kodhai’s woman addresses the conch itself, recalling how it sounds to the distress of the asuras and calling its food “உலகளந்தான் வாயமுதம்”. The women’s “பெரும்பூசல்” follows from what that contact lets the conch enjoy."
+   ],
+   "within_group": true
+  },
+  {
+   "a": "prabandham:577-586",
+   "b": "prabandham:2824-2834",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The woman asking the small bird for «ஓர் வாசகம்» sets Narayanan’s protection of «பொழிலேழும்» beside her question whether he can extend his care to her. Kodhai’s woman asks the clouds «பாம்பணையான் வார்த்தையென்னே» and imagines «ஓர் பெண்கொடியை வதைசெய்தான்» passing among «வையகத்தார்». Her fate now bears on what people can say of the one they count on as their refuge.",
+   "text_issue": null,
+   "chapter": 29,
+   "book": "prabandham",
+   "target_book": "prabandham",
+   "group_a": "prabandham",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The woman asking the small bird for «ஓர் வாசகம்» sets Narayanan’s protection of «பொழிலேழும்» beside her question whether he can extend his care to her. Kodhai’s woman asks the clouds «பாம்பணையான் வார்த்தையென்னே» and imagines «ஓர் பெண்கொடியை வதைசெய்தான்» passing among «வையகத்தார்». Her fate now bears on what people can say of the one they count on as their refuge.",
+    "The woman who asks the waterbird for “ஓர் வாசகம்” sets Narayanan’s protection of “பொழிலேழும்” beside her question whether he can extend it to her. Kodhai’s speaker asks the clouds “பாம்பணையான் வார்த்தையென்னே” and then imagines “வையகத்தார்” considering the charge that their refuge destroyed one woman. His treatment of her has become a matter on which others may judge him."
+   ],
+   "within_group": true
+  },
+  {
+   "a": "prabandham:587-596",
+   "b": "kar_narpathu:14",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The friend who says «வல்லே வருத றெளிந்தாம்» sees the jasmine’s «இலங்கெயிறு» in a season that smiles sweetly, giving the waiting woman reason to expect his return. Kodhai’s waiting woman sees «தவளநகை» amid laughter she cannot bear and turns to her friend with «ஆர்க்கிடு கோதோழி». The same flowering that sustains the companion’s assurance feels like mockery to the speaker still waiting.",
+   "text_issue": null,
+   "chapter": 29,
+   "book": "prabandham",
+   "target_book": "kar_narpathu",
+   "group_a": "prabandham",
+   "group_b": "kilkanakku_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The friend who says «வல்லே வருத றெளிந்தாம்» sees the jasmine’s «இலங்கெயிறு» in a season that smiles sweetly, giving the waiting woman reason to expect his return. Kodhai’s waiting woman sees «தவளநகை» amid laughter she cannot bear and turns to her friend with «ஆர்க்கிடு கோதோழி». The same flowering that sustains the companion’s assurance feels like mockery to the speaker still waiting.",
+    "The friend in Kār Nāṟpatu tells the waiting woman “வல்லே வருத றெளிந்தாம்” as the jasmine shows bright teeth and the cool season smiles sweetly. Kodhai’s woman sees “தவளநகை” in the jasmine and turns to her friend with “ஆர்க்கிடு கோதோழி” amid laughter she can scarcely bear. The floral smile acquires its force from who reads it and how sure she is of his return."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:597-606",
+   "b": "tiruvasagam:350",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "In «நாயக னைவரக் கூவாய்» the singer identifies the lord at Uttarakosamangai as the one the cuckoo should summon. Kodhai’s woman tells the cuckoos «கூடுவ ராயிடில் கூவிநும் பாட்டுகள் கேட்டுமே», making his coming to join her the condition on which she can listen. When she does commission a messenger later in the decade, she gives that task to the sea.",
+   "text_issue": null,
+   "chapter": 29,
+   "book": "prabandham",
+   "target_book": "tiruvasagam",
+   "group_a": "prabandham",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "In «நாயக னைவரக் கூவாய்» the singer identifies the lord at Uttarakosamangai as the one the cuckoo should summon. Kodhai’s woman tells the cuckoos «கூடுவ ராயிடில் கூவிநும் பாட்டுகள் கேட்டுமே», making his coming to join her the condition on which she can listen. When she does commission a messenger later in the decade, she gives that task to the sea.",
+    "The Tiruvācakam singer identifies the lord at Uttarakosamangai and gives the cuckoo its task in “நாயக னைவரக் கூவாய்”. Kodhai’s woman asks the cuckoos “ஈதென்ன பாடல்” and puts “கூடுவ ராயிடில்” before her promise to listen. His arrival gives her a reason to welcome the song she now finds painful."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:627-636",
+   "b": "silappathikaram:21:40-57",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Speaking to those around her, the woman makes the throw conditional on seeing him, «கண்டக்கால்», and names its destination and purpose in «அவன்மார்வில் எறிந்தென் அழலை தீர்வேனே». Kannaki declares her anger against «கோநகர்», and the narrator follows «இடமுலை கையால் திருகி» through the actual cast to the appearance of the fire god. He reports a prior order to burn the city, and her command directs the flames toward «தீத்திறத்தார்».",
+   "text_issue": null,
+   "chapter": 29,
+   "book": "prabandham",
+   "target_book": "silappathikaram",
+   "group_a": "prabandham",
+   "group_b": "epics_great",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Speaking to those around her, the woman makes the throw conditional on seeing him, «கண்டக்கால்», and names its destination and purpose in «அவன்மார்வில் எறிந்தென் அழலை தீர்வேனே». Kannaki declares her anger against «கோநகர்», and the narrator follows «இடமுலை கையால் திருகி» through the actual cast to the appearance of the fire god. He reports a prior order to burn the city, and her command directs the flames toward «தீத்திறத்தார்».",
+    "Kannaki declares the royal city culpable in “காதலன் தன்னைத் தவறிழைத்த கோநகர்”, casts her breast into its street and directs the fire towards “தீத்திறத்தார்”. Kodhai’s woman makes seeing the beloved a condition, “கண்டக்கால்”, and names both the target and the desired relief in “அவன்மார்வில் எறிந்தென் அழலை தீர்வேனே”. The epic follows an accomplished throw into public judgment, while the imagined throw would end the speaker’s own burning."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "prabandham:637-646",
+   "b": "kalittokai:9",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The mother’s «அன்னார் இருவரை காணிரோ» receives both a sighting, «கண்டனம், கடத்து இடை», and counsel to understand her daughter’s going as «அறம் தலை பிரியா ஆறு». The woman who asks about the cowherd who left her receives «விருந்தா வனத்தே கண்டோ மே» along with the sight of his garland flashing at play, «வனமாலை மினுங்க». Each answer gives the seeker something she could not get from the place-name alone.",
+   "text_issue": null,
+   "chapter": 29,
+   "book": "prabandham",
+   "target_book": "kalittokai",
+   "group_a": "prabandham",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave17",
+   "grades": [
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The mother’s «அன்னார் இருவரை காணிரோ» receives both a sighting, «கண்டனம், கடத்து இடை», and counsel to understand her daughter’s going as «அறம் தலை பிரியா ஆறு». The woman who asks about the cowherd who left her receives «விருந்தா வனத்தே கண்டோ மே» along with the sight of his garland flashing at play, «வனமாலை மினுங்க». Each answer gives the seeker something she could not get from the place-name alone.",
+    "The mother’s “இருவரை காணிரோ” elicits both a sighting on the road and the ascetics’ request “எவ்வம் படரன்மின்”, grounded in their judgment that her daughter followed a virtuous course. Kodhai’s questioner asks about the one who parted from her, and the witnesses’ “கண்டோ மே” comes with the sight of his garland flashing at play, “வனமாலை மினுங்க நின்று விளையாட”."
+   ],
+   "within_group": false
+  },
+  {
    "a": "thirumurai11:1",
    "b": "thiruppugazh:15",
    "type": "same_image",
@@ -299523,12 +300375,12 @@
    "b": "akananuru:207",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "‘ஊறல் பருகுங் கொலாம்’ leaves the drink of ‘எம் கணங்குழை’ imagined, set against Sanbai where conches ‘வெண் முத்தம் சொரி’. In 207 the mother's ‘உண்டனள் கொல்லோ’ likewise leaves the brackish drink uncertain, but ‘தீம்பால் ஏந்திக்’ recalls an offer she herself made and saw the girl refuse.",
-   "text_issue": "1301.3–4, the division around ‘உணக்குழித்த / காட்டுவர் ஊறல்’ complicates the description of the water hole. ‘ஊறல் பருகுங் கொலாம்’ clearly supplies the question. | 1301.3–4, the divisions around ‘உண்ணீர் உணக்குழித்த’ are difficult, but the hunters, digging and question about drinking seepage remain identifiable.",
+   "text_issue": "1301.3–4, the division around ‘உணக்குழித்த / காட்டுவர் ஊறல்’ complicates the description of the water hole. ‘ஊறல் பருகுங் கொலாம்’ clearly supplies the question. | 1301.3–4, the divisions around ‘உண்ணீர் உணக்குழித்த’ are difficult, but the hunters, digging and question about drinking seepage remain identifiable. | Thirumurai 11.1301.4 calls her «எம் கணங்குழை» without naming the speaker’s kinship. The question about what the absent girl might drink holds for a mother or another close caregiver. | Thirumurai 1301.3–4 compresses the description of the hunters’ water hole. “எம் கணங்குழை” leaves the speaker’s precise kinship open, while “கொலாம்” clearly marks conjecture.",
    "chapter": 83,
    "book": "thirumurai11",
    "target_book": "akananuru",
@@ -299554,11 +300406,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘ஊறல் பருகுங் கொலாம்’ leaves the drink of ‘எம் கணங்குழை’ imagined, set against Sanbai where conches ‘வெண் முத்தம் சொரி’. In 207 the mother's ‘உண்டனள் கொல்லோ’ likewise leaves the brackish drink uncertain, but ‘தீம்பால் ஏந்திக்’ recalls an offer she herself made and saw the girl refuse.",
-    "‘ஊறல் பருகுங் கொலாம்’ asks what the absent girl might drink from the hunters' digging, after a picture of conches spilling ‘வெண் முத்தம்’ at Sanbai. In 207 ‘உவரிக் குறைக்குட முகவை’ prompts ‘உண்டனள் கொல்லோ’, and the mother remembers holding out ‘தீம்பால்’ that the girl refused. Only the second speaker recalls personally offering her the better drink."
+    "‘ஊறல் பருகுங் கொலாம்’ asks what the absent girl might drink from the hunters' digging, after a picture of conches spilling ‘வெண் முத்தம்’ at Sanbai. In 207 ‘உவரிக் குறைக்குட முகவை’ prompts ‘உண்டனள் கொல்லோ’, and the mother remembers holding out ‘தீம்பால்’ that the girl refused. Only the second speaker recalls personally offering her the better drink.",
+    "At Sanbai «வெண் முத்தம் சொரி» gives an image of abundance beside the speaker’s anxious «ஊறல் பருகுங் கொலாம்» about the absent girl and the hunters’ water. The Akananuru mother similarly asks «உண்டனள் கொல்லோ» about brackish water her daughter’s companion drew, then remembers holding out «தீம்பால்» that the girl refused. Only the milk belongs to a remembered act of caring for the girl.",
+    "The speaker’s “ஊறல் பருகுங் கொலாம்” imagines what drinking water “எம் கணங்குழை” can find on the hunters’ route, alongside the image of Sanbai spilling “வெண் முத்தம்”. The Akananuru mother likewise asks “உண்டனள் கொல்லோ” about brackish water, but can remember holding out “தீம்பால்” and hearing her daughter refuse. Only the drink at home belongs to the mother’s direct experience."
    ],
    "within_group": false
   },
@@ -412567,6 +413439,104 @@
    "id": "prabandham:503",
    "fieldset": "song",
    "run": "wave16",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:504-513",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:514-523",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:524-533",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:534-544",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:545-555",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:556-566",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:567-576",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:577-586",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:587-596",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:597-606",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:607-616",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:617-626",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:627-636",
+   "fieldset": "song",
+   "run": "wave17",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "prabandham:637-646",
+   "fieldset": "song",
+   "run": "wave17",
    "graders": 2,
    "agree": 2
   },

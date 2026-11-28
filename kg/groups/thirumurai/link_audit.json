@@ -16,8 +16,8 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1047,
-   "exact": 1023,
+   "grade_pairs": 1052,
+   "exact": 1028,
    "exact_pct": 97.7,
    "kappa_sound": 0.848,
    "disagreements": 21
@@ -41,9 +41,9 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 570,
-     "exact": 556,
-     "exact_pct": 97.5,
+     "grade_pairs": 575,
+     "exact": 561,
+     "exact_pct": 97.6,
      "kappa_sound": 0.849,
      "disagreements": 14
     },
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 996
+     "gpt-6.2-astra": 998
     }
    },
    "thiruvisaippa": {
@@ -239,10 +239,10 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 110,
-     "exact": 107,
-     "exact_pct": 97.3,
-     "kappa_sound": 0.786,
+     "grade_pairs": 115,
+     "exact": 112,
+     "exact_pct": 97.4,
+     "kappa_sound": 0.787,
      "disagreements": 3
     },
     "calibration": {
@@ -18770,12 +18770,12 @@
    "b": "akananuru:207",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "‘ஊறல் பருகுங் கொலாம்’ leaves the drink of ‘எம் கணங்குழை’ imagined, set against Sanbai where conches ‘வெண் முத்தம் சொரி’. In 207 the mother's ‘உண்டனள் கொல்லோ’ likewise leaves the brackish drink uncertain, but ‘தீம்பால் ஏந்திக்’ recalls an offer she herself made and saw the girl refuse.",
-   "text_issue": "1301.3–4, the division around ‘உணக்குழித்த / காட்டுவர் ஊறல்’ complicates the description of the water hole. ‘ஊறல் பருகுங் கொலாம்’ clearly supplies the question. | 1301.3–4, the divisions around ‘உண்ணீர் உணக்குழித்த’ are difficult, but the hunters, digging and question about drinking seepage remain identifiable.",
+   "text_issue": "1301.3–4, the division around ‘உணக்குழித்த / காட்டுவர் ஊறல்’ complicates the description of the water hole. ‘ஊறல் பருகுங் கொலாம்’ clearly supplies the question. | 1301.3–4, the divisions around ‘உண்ணீர் உணக்குழித்த’ are difficult, but the hunters, digging and question about drinking seepage remain identifiable. | Thirumurai 11.1301.4 calls her «எம் கணங்குழை» without naming the speaker’s kinship. The question about what the absent girl might drink holds for a mother or another close caregiver. | Thirumurai 1301.3–4 compresses the description of the hunters’ water hole. “எம் கணங்குழை” leaves the speaker’s precise kinship open, while “கொலாம்” clearly marks conjecture.",
    "chapter": 83,
    "book": "thirumurai11",
    "target_book": "akananuru",
@@ -18801,11 +18801,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave17",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘ஊறல் பருகுங் கொலாம்’ leaves the drink of ‘எம் கணங்குழை’ imagined, set against Sanbai where conches ‘வெண் முத்தம் சொரி’. In 207 the mother's ‘உண்டனள் கொல்லோ’ likewise leaves the brackish drink uncertain, but ‘தீம்பால் ஏந்திக்’ recalls an offer she herself made and saw the girl refuse.",
-    "‘ஊறல் பருகுங் கொலாம்’ asks what the absent girl might drink from the hunters' digging, after a picture of conches spilling ‘வெண் முத்தம்’ at Sanbai. In 207 ‘உவரிக் குறைக்குட முகவை’ prompts ‘உண்டனள் கொல்லோ’, and the mother remembers holding out ‘தீம்பால்’ that the girl refused. Only the second speaker recalls personally offering her the better drink."
+    "‘ஊறல் பருகுங் கொலாம்’ asks what the absent girl might drink from the hunters' digging, after a picture of conches spilling ‘வெண் முத்தம்’ at Sanbai. In 207 ‘உவரிக் குறைக்குட முகவை’ prompts ‘உண்டனள் கொல்லோ’, and the mother remembers holding out ‘தீம்பால்’ that the girl refused. Only the second speaker recalls personally offering her the better drink.",
+    "At Sanbai «வெண் முத்தம் சொரி» gives an image of abundance beside the speaker’s anxious «ஊறல் பருகுங் கொலாம்» about the absent girl and the hunters’ water. The Akananuru mother similarly asks «உண்டனள் கொல்லோ» about brackish water her daughter’s companion drew, then remembers holding out «தீம்பால்» that the girl refused. Only the milk belongs to a remembered act of caring for the girl.",
+    "The speaker’s “ஊறல் பருகுங் கொலாம்” imagines what drinking water “எம் கணங்குழை” can find on the hunters’ route, alongside the image of Sanbai spilling “வெண் முத்தம்”. The Akananuru mother likewise asks “உண்டனள் கொல்லோ” about brackish water, but can remember holding out “தீம்பால்” and hearing her daughter refuse. Only the drink at home belongs to the mother’s direct experience."
    ],
    "within_group": false
   },
