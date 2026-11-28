@@ -325,7 +325,7 @@ table.matrix td.none { color: var(--muted); text-align: center; }
         <button id="h-textflag" aria-pressed="false">have text to check</button>
         <button id="h-uncertain" aria-pressed="false">have an uncertain reading</button>
         <button id="h-nuance" aria-pressed="false">have a nuance</button>
-        <button id="h-sonnet" aria-pressed="false">were marked by Sonnet</button>
+        <button id="h-sonnet" aria-pressed="false">show marker model</button>
         <button id="h-science" aria-pressed="false" title="Siddhar verses a blind grader paired with a specific scientific finding, beating negative controls. A correspondence, never a confirmation; many contradict the verse.">have a science correspondence</button>
       </div>
       <p class="legend-note" style="margin-top:8px">To light up a concept, search for it or click a concept on a verse.</p>
@@ -490,6 +490,7 @@ for (const ids of Object.values(CHAPTER_VERSES)) ids.sort((a, b) => verses[a].nu
 const bookOf = id => verses[id].book;
 const groupOf = id => GROUP_OF(verses[id].book);
 const label = id => verses[id].lb || ({ kural: "", naladiyar: "N", tirumanthiram: "T", thiruppugazh: "P", siddhar: "S", akananuru: "A", purananuru: "Pn" })[bookOf(id)] + verses[id].num;
+const markerName = value => value === 1 ? "Sonnet" : String(value);
 const fullName = id => verses[id].who ? `${verses[id].who} (Siddhar ${verses[id].num})` : verses[id].nm || `${BOOK_NAMES[bookOf(id)]} ${verses[id].num}`;
 const state = { view: "grid", grade: "sound", scope: "texts", types: new Set(TYPES), books: new Set(BOOK_ORDER), thread: null, selected: null, pair: null };
 const SCOPES = {
@@ -928,7 +929,7 @@ function showBridge(a, b) {
   detail.innerHTML = `<div><h2>${esc(groupName(a))}${a === b ? " (within the group)" : ` and ${esc(groupName(b))}`}</h2>
       <div class="sub">${fmt(ls.length)} ${state.grade === "sound" ? "sound links" : state.grade === "weak" ? "sound and weak links" : "links of every grade"}${ls.length > shown.length ? `, the first ${shown.length} shown` : ""}</div></div>
     <div class="pills">${Object.entries(byBooks).sort((x, y) => y[1] - x[1]).slice(0, 12).map(([k, n]) => pill("", `${k} ${n}`)).join("")}</div>
-    <div class="list">${shown.map(l => `<button class="lk" data-verse="${l.a}"><span class="top"><span class="swatch" style="background:var(--t-${l.type})"></span>${esc(fullName(l.a))} → ${esc(fullName(l.b))}${gradePill(l.grade)}${l.mm ? pill("weak", "marked by Sonnet") : ""}</span>
+    <div class="list">${shown.map(l => `<button class="lk" data-verse="${l.a}"><span class="top"><span class="swatch" style="background:var(--t-${l.type})"></span>${esc(fullName(l.a))} → ${esc(fullName(l.b))}${gradePill(l.grade)}${l.mm ? pill("weak", "marked by " + markerName(l.mm)) : ""}</span>
       <p>${esc(l.note)}</p>${l.te ? `<p><i>Teaches:</i> ${esc(l.te)}</p>` : ""}</button>`).join("") || '<p class="empty">No links of these grades.</p>'}</div>`;
   detail.scrollTop = 0;
 }
@@ -1176,7 +1177,7 @@ function selectVerse(id, focus) {
   const links = KG.links.filter(l => l.a === id || l.b === id)
     .sort((x, y) => (bookOf(y.a === id ? y.b : y.a) !== v.book) - (bookOf(x.a === id ? x.b : x.a) !== v.book));
   const sci = (KG.sci || {})[id] || [];
-  const flags = [v.x && pill("contested", "commentators differ"), v.u && pill("uncertain", "reading uncertain"), v.f && pill("textflag", "source text to check"), v.mm && pill("weak", "marked by Sonnet"), sci.length && pill("sci", "science correspondence")].filter(Boolean).join("");
+  const flags = [v.x && pill("contested", "commentators differ"), v.u && pill("uncertain", "reading uncertain"), v.f && pill("textflag", "source text to check"), v.mm && pill("weak", "marked by " + markerName(v.mm)), sci.length && pill("sci", "science correspondence")].filter(Boolean).join("");
   const DIR = { supports: ["sound", "finding supports the verse's claim"], contradicts: ["forced", "finding contradicts the verse's claim"], neither: ["weak", "bears on it, neither way"] };
   const sciBlock = sci.length ? `<div class="block"><div class="k">Science correspondence (blind-graded; not a confirmation)</div><div class="list">${sci.map(([claim, dir, grade, strength, domain, src, cipher]) =>
     `<div class="sci"><span>${esc(claim)}</span><span>${pill(DIR[dir]?.[0] || "", DIR[dir]?.[1] || dir)} ${pill("", `finding ${strength}`)} ${pill("", domain)} <small style="color:var(--muted)">mean grade ${grade} of 3${cipher ? ", leans on a gloss the Tamil does not fix" : ""}</small></span>${/^https:\/\//.test(src) ? `<a href="${esc(src)}" target="_blank" rel="noopener">source</a>` : ""}</div>`).join("")}</div>

@@ -20,9 +20,8 @@ Per link:
 - teaches_holds false if any grader failed `teaches`; list_adds_holds and gains_holds the same.
 - better_type and reason come from the grader whose grade was kept; every reason is in `reasons`.
 
-Models: wave6's g1 was Sonnet and its g2 Opus; every other run's graders were Opus. The marker was
-Opus except for wave 6's Civaka Cintamani chapters 102-133, Soolamani and the three minor epics, which
-Sonnet marked (MARKER_SONNET).
+Every run has models.json: marker[book][chapter number as a string] and graders[grader id].
+A failed pilot remains available to score directly. Its proposals do not enter the published graph.
 
 Summaries (per book, per group, per group pair, per run and per marker model): grade counts and
 sound%, teaches failed, calibration (each grader's grade of the hidden known-grade links in the
@@ -35,6 +34,7 @@ Usage: python3 -I scripts/merge_sangam_grades.py
 import importlib.util
 import json
 from collections import Counter, defaultdict
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -57,16 +57,30 @@ packets = load_module("packets", "make_sangam_packets.py")
 GROUP = packets.GROUP
 
 
-def grader_model(run, grader):
-    return "sonnet" if run == "wave6" and grader == "g1" else "opus"
+@lru_cache(None)
+def run_models(run):
+    path = GRADING / run / "models.json"
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+@lru_cache(None)
+def chapter_models():
+    chapters = {}
+    for p in sorted(GRADING.rglob("models.json")):
+        provenance = run_models(str(p.parent.relative_to(GRADING)))
+        if provenance.get("status") == "failed-pilot":
+            continue
+        for book, by_chapter in provenance["marker"].items():
+            for chapter, model in by_chapter.items():
+                key = (book, int(chapter))
+                if key in chapters and chapters[key] != model:
+                    raise ValueError(f"{p}: conflicting marker attribution for {book}:{chapter}")
+                chapters[key] = model
+    return chapters
 
 
 def marker_model(book, chapter):
-    if book in ("soolamani", "naga_kumara_kaviyam", "udayana_kumara_kaviyam", "yasodhara_kaviyam"):
-        return "sonnet"
-    if book == "civaka_cintamani" and int(chapter) >= 102:
-        return "sonnet"
-    return "opus"
+    return chapter_models()[book, int(chapter)]
 
 
 def device_tag(g, field):
@@ -130,6 +144,10 @@ def main():
     for kp in sorted(GRADING.rglob("key.json")):
         rdir = kp.parent
         run = str(rdir.relative_to(GRADING))
+        provenance = run_models(run)
+        if provenance.get("status") == "failed-pilot":
+            runs.append({"run": run, "status": "failed-pilot", "graders": provenance["graders"]})
+            continue
         key, graded, problems = score.load(rdir)
         if not graded:
             runs.append({"run": run, "graders": [], "note": "no graded files"})
@@ -140,7 +158,7 @@ def main():
                 proposals[(k["a"], k["b"])] = (run, k)
                 packet_of[(k["a"], k["b"])].add((run, k["packet"]))
         for grader, got in matched.items():
-            model = grader_model(run, grader)
+            model = provenance["graders"][grader]
             for i, g in got.items():
                 k = key[i]
                 if k["part"] == "A":
@@ -176,7 +194,7 @@ def main():
                         r["agree"] += bool(g.get("claims")) == bool(tags.get("claims"))
         _, out = score.score(rdir)
         runs.append({"run": run, "brief": out.get("brief"),
-                     "graders": {g: grader_model(run, g) for g in sorted(graded)},
+                     "graders": {g: provenance["graders"][g] for g in sorted(graded)},
                      "packets": {g: sorted(graded[g]) for g in sorted(graded)},
                      "calibration": out.get("calibration", {}), "agreement": out.get("between_graders", {}),
                      "problems": problems})
@@ -210,7 +228,7 @@ def main():
             "text_issue": " | ".join(dict.fromkeys(issues)) or None,
             "chapter": k["chapter"], "book": k["book"], "target_book": k["target_book"],
             "group_a": GROUP.get(k["book"]) or k["group_a"], "group_b": GROUP.get(k["target_book"]) or k["group_b"],
-            "marker_model": marker_model(k["book"], k["chapter"]), "proposed_in": run,
+            "marker_model": run_models(run)["marker"][k["book"]][str(k["chapter"])], "proposed_in": run,
             "grades": [{x: g[x] for x in ("run", "grader", "model", "role", "grade", "better_type", "teaches_holds")}
                        for g in gs],
             "reasons": [g["reason"] for g in gs]}
@@ -244,14 +262,15 @@ def main():
     # marker model, judged both by the strictest grade and under one grader (wave 6's g1, Sonnet)
     w6 = [l for l in links if l["proposed_in"] == "wave6"]
     by_marker = {}
-    for m in ("opus", "sonnet"):
+    for m in sorted({l["marker_model"] for l in w6}):
         ls = [l for l in w6 if l["marker_model"] == m]
         g1 = [g["grade"] for l in ls for g in l["grades"] if g["run"] == "wave6" and g["grader"] == "g1"]
         by_marker[m] = {"links": len(ls), "strictest_sound_pct": pct(sum(l["grade"] == "sound" for l in ls), len(ls)),
                         "g1_graded": len(g1), "g1_sound_pct": pct(g1.count("sound"), len(g1)),
                         "books": dict(Counter(l["book"] for l in ls))}
     by_grader_model = {}
-    for m in ("opus", "sonnet"):
+    for m in sorted({g["model"] for l in links for g in l["grades"]} |
+                    {r["model"] for rows in cal_by_packet.values() for r in rows}):
         gs = [g for l in links for g in l["grades"] if g["model"] == m]
         rows = [row for rs in cal_by_packet.values() for row in rs if row["model"] == m]
         c = Counter(r["result"] for r in rows)
@@ -282,6 +301,12 @@ def main():
                    "the corpus. No Tamil scholar has reviewed this."),
     }
     retag_list = sorted(retags.values(), key=lambda r: r["id"])
+    if any(run.get("brief") == "song" for run in runs):
+        summary["run"] = "Blind grading of marked books, all accepted grading runs merged"
+        summary["method"] = summary["method"].replace("ethics- or epic-", "ethics-, epic- or song-")
+        summary["models"] = {"graders": sorted(by_grader_model), "markers": sorted(set(chapter_models().values()))}
+        summary["limits"] = "Model judgments from the Tamil. No Tamil scholar has reviewed this audit."
+        summary["retags"]["song_units"] = sum(r["fieldset"] == "song" for r in part_b_other.values())
     GROUPS_DIR.mkdir(parents=True, exist_ok=True)
 
     def dump(path, obj):

@@ -214,9 +214,10 @@ def group_book_verses(group, part, bm, marker, field_sets):
             v = {"book": b, "num": order[b], "t": n["tamil"], "p": "", "r": n["reading"], "n": n["nuance"] or "",
                  "x": 0, "u": int(n["uncertain"]), "f": int(n["text_needs_review"]), "c": [], "pos": [],
                  "nm": nm, "lb": lb}
-            if n.get("marker_model") == "sonnet":
-                v["mm"] = 1
-                marker[b] += 1
+            model = n["marker_model"]
+            if model != "opus":
+                v["mm"] = 1 if model == "sonnet" else model
+                marker[b] += model == "sonnet"
             if n.get("poet"):
                 v["poet"] = n["poet"]
             fs = n["field_set"]
@@ -406,8 +407,9 @@ def main():
             l["la"] = e["list_adds"]
         if e.get("audit_graders", 0) > 1:
             l["gr"] = e["audit_graders"]
-        if e.get("marker_model") == "sonnet":
-            l["mm"] = 1
+        model = e.get("marker_model")
+        if model and model != "opus":
+            l["mm"] = 1 if model == "sonnet" else model
         parts[group]["links"].append(l)
     threads.sort(key=lambda t: len(t["books"]) == 1)  # threads across books first; sort is stable
     concepts.update({c["id"]: {"tamil": c["tamil"], "gloss": c["gloss"]}
