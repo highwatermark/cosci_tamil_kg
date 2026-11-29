@@ -336,12 +336,29 @@ Part B for `song` (blind re-tag by graders, to measure agreement on the new fiel
   Jain minor epics and Soolamani; their links held at 7-14% sound (10.0% overall), against 18.3% for the
   Opus-marked Civaka Cintamani chapters in the same wave and 30-58% for most other books
   (`kg/groups/all_link_audit.json`: `summary`, `by_book`).
-- **Graders from a second model family** are strongly preferred (for example one GPT grader and one
-  Claude grader per packet), so a marker's blind spots are not shared by both graders. Record the model
-  of every marker and grader (Stage 0, step 6).
-- **Pilot every field set** (3-5 chapters) before marking the rest, and stop to revise the briefs if:
-  either grader matches fewer than 2 of 3 calibration links; kappa on sound/not sound is under 0.5;
-  or the sound rate is under 20%.
+- **From Wave 31: the marker is Astra (GPT 6.2, high effort); the two graders are Claude Opus 5.5
+  (`g1`, high effort) and Gemini 4 Neon (`g2`, high effort).** Astra no longer grades. Neither grader
+  shares the marker's model family. Wave 29's comparison
+  (`docs/report/wave29-model-comparison.html`, `kg/themes/sangam_grading/wave29/opus-comparison/`,
+  `neon-comparison/`) chose this pair: over 62 proposals and 8 controls they agreed on the sound
+  decision for 50/62 (κ 0.613); Gemini fell on the right side of the sound line for 8/8 controls and
+  Opus for 7/8. The Astra–Opus pair (κ 0.226) and Astra–Gemini pair (κ 0.250) failed the gate. Waves
+  8-30 stay as published, graded by Astra; do not regrade them.
+- **Merge the stricter grade, as before.** Expect a lower sound rate than waves 8-30 (the pair accepted
+  29/62 = 47% of Wave 29's proposals against Astra's 89%). That is the intended effect, not a fault. The
+  "Claim no more than the lines show" rule (3.1) is meant to raise it again; report the sound rate per
+  wave so its effect is visible.
+- **If a grader cannot run** (the CLI is signed out, a rate limit, a refusal), retry it once, then pause
+  that wave's grading and say so in the progress log. **Never substitute an Astra or other GPT grader**
+  without the owner's approval, and never publish a wave graded by one model only.
+- Record the model and effort of every marker and grader (Stage 0, step 6) in `<run>/models.json`.
+- **The gate, per wave and per field-set pilot** (3-5 chapters before marking the rest of a new field
+  set): pooled sound κ between `g1` and `g2` at least 0.5 over the wave's proposals; each grader on the
+  right side of the sound line for at least all but one of the wave's controls (an exact four-way match
+  is reported but not required, since weak and forced both reject a link); and a joint sound rate of
+  at least 20%. If a wave fails, do not commit it: read the disagreeing links against the Tamil, and
+  revise the marking brief (usually the `teaches` sentences) before re-marking. Packets with κ under 0.5
+  inside a passing wave are listed in the progress log, not blocked.
 
 ---
 
@@ -362,9 +379,20 @@ rebuilds, the checks and every commit. Markers and graders are **workers** you s
   `kg/themes/<book>/chNNN.json` files and **never commits**, so workers cannot conflict. When a worker
   finishes, run `book_marks.py <book> check` on its chapters yourself; re-run a worker once whose
   chapters fail, then mark them yourself if it fails again.
-- **Graders:** two workers per packet (`g1`, `g2`), each in its own empty temporary folder holding only
-  the packet and the grader brief (rule 7). All packets of a run can be graded at once. Copy each
-  `packet_N.<g>.json` back into `<run>/graded/` yourself, and check it parses before scoring.
+- **Graders:** two workers per packet, each in its own empty temporary folder outside the repository
+  holding only the packet and the grader brief (rule 7), started with the section 8.3 prompt:
+  - `g1` Claude Opus 5.5: the `claude` CLI in print mode (`claude -p`) with the Opus 5.5 model and
+    high effort, run from inside that folder, with tools limited to reading and writing files there and
+    no web access.
+  - `g2` Gemini 4 Neon: the Antigravity CLI `agy` in print mode (`agy --print`) with the Gemini 4 Neon
+    model, `--effort high` and `--sandbox`, with that folder as its only workspace (a fresh project or
+    `--add-dir`), no web access.
+  Check `claude --help` and `agy --help` for the exact flag names and model ids in the installed
+  versions; do not guess them. Confirm each run's model from its own output, and record the run time
+  and any token counts each client reports. Run a one-packet smoke test of both before the first
+  wave. All packets of a run can be graded at once (start with 6 concurrent per provider; lower at the
+  first rate-limit error). Copy each `packet_N.<g>.json` back into `<run>/graded/` yourself, and check
+  it parses and its endpoints match the packet before scoring.
 - **Links across parallel chapters.** A marker can only link to verses already marked. Chapters marked
   in the same wave do not see each other; that is acceptable (later waves link back to them). Do not
   hold a wave back to get those links.
@@ -542,9 +570,9 @@ Periya Puranam (epic addendum) when their turn comes. For each:
 1. one marker per chapter; `check` passes;
 2. `python3 -I scripts/make_sangam_packets.py kg/themes/sangam_grading/<run> <book>:<ch> ...`
    (run names continue the series: `wave8-pilot`, `wave8`, `wave9`, ...);
-3. two blind graders per packet (rule 7); save to `<run>/graded/packet_N.g1.json` and `.g2.json`;
-   write `<run>/models.json`;
-4. score; read the scores and ten readings yourself; revise the briefs if 4's thresholds fail.
+3. two blind graders per packet (rule 7): `g1` Claude Opus 5.5 and `g2` Gemini 4 Neon (4a); save to
+   `<run>/graded/packet_N.g1.json` and `.g2.json`; write `<run>/models.json`;
+4. score; read the scores and ten readings yourself; revise the briefs if section 4's gate fails.
 
 ### Stage 3: waves
 
@@ -602,7 +630,7 @@ problems, and what the briefs got wrong. Update `docs/corpus-summary.md` with th
 > No web search. Edit only your chapter files; do not commit. Reply only with: chapters done, new
 > concept ids, link counts by target book, units marked uncertain, and text problems.
 
-### 8.3 Grader (two per packet; each alone in an empty folder with two files)
+### 8.3 Grader (two per packet, `g1` Claude Opus 5.5 and `g2` Gemini 4 Neon; each alone in an empty folder with two files)
 
 > You are grading links in a knowledge graph of Tamil literature. Your folder holds a packet
 > (`packet_[N].md`) and a brief (`[song|sangam|ethics|epic]-grader-brief.md`). Read the brief, then the
