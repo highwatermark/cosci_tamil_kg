@@ -462,7 +462,7 @@ def verified_tasks(run, digests, receipts):
 def verify_frame_inputs(run, history, number, manifests):
     """Verify the original literary controls, primary-only packets and complete marker chapters."""
     from agreed_controls import retired_pairs, twice_agreed
-    from check_packet_sources import check_header, packet_parts
+    from check_packet_sources import packet_parts
 
     retired = retired_pairs(history, number)
     eligible = {(link_id(row), grade, origin, block) for row, grade, origin, block in twice_agreed(history, number)
@@ -477,7 +477,17 @@ def verify_frame_inputs(run, history, number, manifests):
             prefix, markers, blocks = packet_parts(path.read_text(encoding="utf-8").splitlines())
             rows = sections["A"] + sections["B"]
             require(len(rows) == len(blocks), f"{path}: wrong number of frame packet blocks")
-            check_header(packet, rows, ["tholkappiyam"], prefix, markers)
+            n_links, n_frames = len(sections["A"]), len(sections["B"])
+            brief = "docs/tholkappiyam-grader-brief.md"
+            require(prefix == [f"# Packet {packet}", f"Follow {brief}. Read that brief before you start.",
+                               f"Part A: {n_links} links. Part B: {n_frames} frames.",
+                               'Write one JSON object: {"links": [one object per LINK, in order], '
+                               f'"frames": [one object per FRAME, in order]}}, in the formats of {brief}.'],
+                    f"{path}: unexpected blind frame packet instructions")
+            headings = [(f"# Part A: links ({n_links})", 0)] if n_links else []
+            if n_frames:
+                headings.append((f"# Part B: blind re-tag of Tholkappiyam frame fields ({n_frames} frames)", n_links))
+            require(markers == headings, f"{path}: unexpected frame packet section")
             for row, block in zip(rows, blocks):
                 if row["part"] == "A":
                     lid = link_id(row)

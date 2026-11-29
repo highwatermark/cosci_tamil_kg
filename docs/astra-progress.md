@@ -2,9 +2,9 @@
 
 ## Resume
 
-wave36-pilot passed the grammar calibration gate and release checks. Tholkappiyam now has 59/1,603 frame units in 4/76 chapters, with 1,395 published and 139 withheld fields across accepted waves. The Atlas has 28,008 literary units and 18,119 literary links. The literary queue holds 86 pairs. The frame queue holds 139 unit/field entries, including 139 from this wave. [Release verification](../kg/themes/sangam_grading/wave36-pilot/verified-release.json) · [Browser checks](../kg/themes/sangam_grading/wave36-pilot/browser/checks.json)
+wave37 passed the grammar calibration gate and release checks. Tholkappiyam now has 923/1,603 frame units in 44/76 chapters, with 21,433 published and 2,565 withheld fields across accepted waves. The Atlas has 28,008 literary units and 18,119 literary links. The literary queue holds 86 pairs. The frame queue holds 2,565 unit/field entries, including 2,426 from this wave. [Release verification](../kg/themes/sangam_grading/wave37/verified-release.json) · [Browser checks](../kg/themes/sangam_grading/wave37/browser/checks.json)
 
-Continue with the 72 remaining grammar chapters (3–23, 25–45, 47–76) under the owner’s field rule. [Owner’s grammar rule](astra-brief.md#4-models-and-the-quality-bar)
+Wave 38’s 32 chapters (44–45, 47–76) have passed marking validation. Seal their packets with the current controls and collect Opus and Gemini’s blind returns. Then verify and commit Wave 38, write the Stage 4 report and check the final Atlas. [Owner’s grammar rule](astra-brief.md#4-models-and-the-quality-bar)
 
 ## Book ledger
 
@@ -22,7 +22,7 @@ Continue with the 72 remaining grammar chapters (3–23, 25–45, 47–76) under
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
 | Thevaram | 790 | 0 | 0 / 103 | 0 | — | — |
 | Periya Puranam | 4,286 | 0 | 0 / 217 | 0 | — | — |
-| Tholkappiyam | 1,603 | 59 | 4 / 76 | 0 | — | wave36-pilot |
+| Tholkappiyam | 1,603 | 923 | 44 / 76 | 0 | — | wave37 |
 
 ## Engineering baseline
 
@@ -1689,3 +1689,40 @@ The ten primary-text readings and the original hold are preserved above. Their e
 
 Continue with the 72 remaining grammar chapters (3–23, 25–45, 47–76) under the owner’s field rule.
 <!-- end frame-release wave36-pilot -->
+
+<!-- frame-release wave37 -->
+### wave37 · Tholkappiyam chapters 3–23, 25–43 · accepted
+
+864 units in 40 chapters (3–23, 25–43), 1,875 primary Tamil lines (eluttu 466, col 398). Markers flagged 125 uncertain units and recorded 9 source-issue entries. [Primary Tamil and edition locations](../kg/themes/sangam_grading/wave37/tholkappiyam-source.json) · [Source checks](../kg/themes/sangam_grading/wave37/source-check.txt)
+
+25 marker sessions used gpt-6.2-astra (high effort). claude-opus-5-5 (g1, high effort) and gemini-4-neon-high (g2, high effort) returned 88 sealed ballots over 44 packets. Each reader tagged every unit. Independent grading ran from 2026-11-29 23:14:48 UTC to 2026-11-29 23:44:37 UTC (29 min 49 s). From the recorded marking start at 2026-11-29 23:08:01 UTC to the last returned ballot took 36 min 36 s. [Provider models and receipts](../kg/themes/sangam_grading/wave37/models.json)
+
+g1 matched 4/4 controls exactly and 4/4 at the sound boundary. g2 matched 4/4 controls exactly and 4/4 at the sound boundary. The wave proposed zero literary links. Joint literary sound, grade κ and sound κ are undefined. [Sealed packet scores and controls](../kg/themes/sangam_grading/wave37/scores.json) · [Exact and Cohen κ for every field](../kg/themes/sangam_grading/wave37/gate.json) · [Published field masks](../kg/themes/sangam_grading/wave37/publication.json)
+
+The three readers agreed on 20,038/22,464 individual field values. The release withholds 2,426 values. Each of the 864 units has 26 decisions. 0 units have all fields public, 864 have some, and 0 have none. Of the admitted values, 2,589 are nonempty and 17,449 are explicit nulls, empty sets or empty strings. The graph publishes 0/864 English reading fields and omits the remaining 864. Tholkappiyam now has 923/1,603 frame units in 44/76 chapters, with 21,433 published and 2,565 withheld fields across accepted waves. The Atlas has 28,008 literary units and 18,119 literary links. [Field-level release](../kg/themes/sangam_grading/wave37/publication.json)
+
+The literary queue holds 86 pairs. The frame queue holds 2,565 unit/field entries, including 2,426 from this wave. [Literary contested queue](../kg/themes/sangam_grading/contested/queue.json) · [Withheld frame fields](../kg/themes/sangam_grading/contested/frame-queue.json)
+
+Release verification passed. Browser checks passed 77/77 applicable checks in 8.9 seconds. 2 inapplicable checks were recorded (tholkappiyam song frame, avvaiyar song frame). [Release verification](../kg/themes/sangam_grading/wave37/verified-release.json) · [Browser checks](../kg/themes/sangam_grading/wave37/browser/checks.json)
+
+The archived marker and grader briefs match the files used in wave36-pilot. [Marker brief](../kg/themes/sangam_grading/wave37/briefs/tholkappiyam-tagging-brief.md) · [Grader brief](../kg/themes/sangam_grading/wave37/briefs/tholkappiyam-grader-brief.md) · [Owner’s rule](astra-brief.md#4-models-and-the-quality-bar)
+
+#### Readings from the primary source
+
+The 10 readings below are stratified by source position. A marker sample quotes the archived marker’s reading when the three readers supplied different wording. The Atlas publishes a reading only on exact three-reader agreement.
+
+| Source unit | Chapter | Packet / item | Edition body lines | Status of reading | Reading |
+|---|---:|---:|---:|---|---|
+| `tholkappiyam:eluttu:1:18` | 3 | 43 / 14 | 117 | Marker sample · reading withheld | In a consonant–vowel combination the vowel sounds after the consonant. |
+| `tholkappiyam:eluttu:4:11` | 7 | 35 / 9 | 419–420 | Marker sample · reading withheld | The six case suffixes named here are ஐ, ஒடு, கு, இன், அது and கண். |
+| `tholkappiyam:eluttu:7:7` | 11 | 26 / 14 | 775–776 | Marker sample · reading withheld | சாவ, a participle of the செய pattern, may lose its final வகரம். |
+| `tholkappiyam:eluttu:8:10` | 15 | 17 / 7 | 1049–1051 | Marker sample · reading withheld | In verse, the word விண் for the sky may take the linker அத்து when an expression of action follows. |
+| `tholkappiyam:eluttu:8:106` | 19 | 6 / 17 | 1307 | Marker sample · reading withheld | All verbal nouns ending in ள் follow the verbal-noun joining pattern. |
+| `tholkappiyam:col:1:35` | 25 | 32 / 12 | 1681–1682 | Marker sample · reading withheld | Whatever the item asked about, if the answer takes the form ‘there is nothing except …’, one names a different item from the one in question. |
+| `tholkappiyam:col:4:12` | 30 | 1 / 18 | 1980 | Marker sample · reading withheld | The remaining consonant endings do not admit the vocative. |
+| `tholkappiyam:col:6:28` | 35 | 41 / 14 | 2250–2251 | Marker sample · reading withheld | The remaining expressions can occur with all five gender-number classes as the grammatical person permits. |
+| `tholkappiyam:col:8:25` | 39 | 31 / 18 | 2465 | Marker sample · reading withheld | நளி can also signify density or compactness. |
+| `tholkappiyam:col:9:23` | 43 | 43 / 4 | 2624–2628 | Marker sample · reading withheld | Compound meaning conventionally rests on the first word, on the last, on both together, or on a word outside the expression. |
+
+Wave 38’s 32 chapters (44–45, 47–76) have passed marking validation. Seal their packets with the current controls and collect Opus and Gemini’s blind returns. Then verify and commit Wave 38, write the Stage 4 report and check the final Atlas.
+<!-- end frame-release wave37 -->

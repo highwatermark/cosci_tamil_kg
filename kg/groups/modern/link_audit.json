@@ -97,8 +97,8 @@
     },
     "grader_models": {
      "gpt-6.2-astra": 31,
-     "gemini-4-neon-high": 308,
-     "claude-opus-5-5": 277
+     "gemini-4-neon-high": 312,
+     "claude-opus-5-5": 281
     }
    }
   },
@@ -63217,12 +63217,12 @@
    "b": "kural:968",
    "type": "agrees",
    "grade": "sound",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Song 26.9–12 asks whether those who know 'பிறந்தவர் யாவரும் இறப்ப துறுதி' would think 'மானம் துறந்து ... உயிர்கொண்டு வாழ்வது சுகம்'. This is the Kural's proposition, that 'ஊன்ஓம்பும் வாழ்க்கை' is no 'மருந்து' once dignity is ruined. The mortality premise even matches the medicine figure. The Teaches' further step, 'கை கட்டிப் பிழைப்பாரோ' (26.20), is a fair image of servile survival after the loss of freedom.",
-   "text_issue": "26.11: the division 'துறந்தரம் மறந்தும்' is read as துறந்து அறம் மறந்தும. This is plausible and does not affect the agreement. | 26.11 துறந்தரம்: the word division (perhaps துறந்து அறம்) is unclear, but the sense of abandoning honour holds. | Line 11 துறந்தரம் is a sandhi form that reads as துறந்து அறம் ('renouncing, and forgetting virtue'), not as அரம். | In bharathi:desiya:26 line 11, துறந்தரம் appears to be a transcription error for துறந்தறம் (துறந்து + அறம்).",
+   "text_issue": "26.11: the division 'துறந்தரம் மறந்தும்' is read as துறந்து அறம் மறந்தும. This is plausible and does not affect the agreement. | 26.11 துறந்தரம்: the word division (perhaps துறந்து அறம்) is unclear, but the sense of abandoning honour holds. | Line 11 துறந்தரம் is a sandhi form that reads as துறந்து அறம் ('renouncing, and forgetting virtue'), not as அரம். | In bharathi:desiya:26 line 11, துறந்தரம் appears to be a transcription error for துறந்தறம் (துறந்து + அறம்). | In bharathi:desiya:26 line 11, 'துறந்தரம்' appears to be a misprint for 'துறந்தறம்' (துறந்து அறம்), though the sense remains clear.",
    "chapter": 16,
    "book": "bharathi",
    "target_book": "kural",
@@ -63306,6 +63306,31 @@
      "order": 1,
      "reason": "Both passages use rhetorical questions to reject clinging to bodily survival once honour is lost: Bharathi asks whether one who knows death is certain could abandon honour and still count living on as happiness (மானம் துறந்தரம் மறந்தும்பின் உயிர்கொண்டு வாழ்வது சுகமென்று மதிப்பாரோ), while Kural 968 asks whether a life nursing the flesh is any remedy when noble dignity is on the point of ruin (மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை பெருந்தகைமை பீடழிய வந்த இடத்து). The AGREES relation and note fit both texts closely, and Bharathi's image of servile subsistence after losing freedom (கை கட்டிப் பிழைப்பாரோ) gives that shared rejection a concrete visible consequence.",
      "text_issue": "In bharathi:desiya:26 line 11, துறந்தரம் appears to be a transcription error for துறந்தறம் (துறந்து + அறம்)."
+    },
+    {
+     "run": "wave37",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 33,
+     "order": 1,
+     "reason": "Bharathi sets 'பிறந்தவர் யாவரும் இறப்பது உறுதி' (lines 9–10) against 'மானம் துறந்து … உயிர்கொண்டு வாழ்வது சுகமென்று மதிப்பாரோ' (lines 10–12). The Kural asks 'மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை' when 'பெருந்தகைமை பீடழிய வந்த இடத்து'. Both make one specific claim: once honour is lost, merely keeping the body alive is worth nothing, because death comes anyway. The Teaches line is defensible but somewhat loose. 'கை கட்டிப் பிழைப்பாரோ' (line 20) concerns lost சுதந்திரம rather than lost மானம், although line 7 'இகழுறும் ஈனத்தொண்டு … வாழ்வதற்கு' supports the same picture of servile survival. The Kural's rhetorical மருந்தோ denies the remedy outright, which is stronger than calling it 'doubtful'."
+    },
+    {
+     "run": "wave37",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 33,
+     "order": 1,
+     "reason": "Both passages use rhetorical questions to reject bare physical survival once honour is lost: Bharathi asks whether anyone who knows death is certain ('பிறந்தவர் யாவரும் இறப்ப துறுதி') could abandon honour and count living on as happiness ('மானம் துறந்தரம் மறந்தும்பின் உயிர்கொண்டு வாழ்வது சுகமென்று மதிப்பா ரோ', lines 9-12), while Kural 968 asks whether a life nursing the flesh is any remedy when noble dignity is about to be ruined ('மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை பெருந்தகைமை பீடழிய வந்த இடத்து'). The pairing holds and teaches something specific by showing how Bharathi translates the Kural's general dismissal of dishonourable bodily survival into the concrete political posture of subsisting in subservience after losing freedom ('கண்ணினும் இனிய சுதந்திரம் போனபின் கை கட்டிப் பிழைப்பாரோ', lines 19-20).",
+     "text_issue": "In bharathi:desiya:26 line 11, 'துறந்தரம்' appears to be a misprint for 'துறந்தறம்' (துறந்து அறம்), though the sense remains clear."
     }
    ],
    "reasons": [
@@ -63314,7 +63339,9 @@
     "Both deny that survival without honour is worth having. The song asks whether one who has abandoned honour would count 'உயிர்கொண்டு வாழ்வது சுகமென்று' (26.10–12). The Kural asks whether 'ஊன்ஓம்பும் வாழ்க்கை' is a remedy when dignity is ruined. The song also shares the Kural's underlying reasoning, 'பிறந்தவர் யாவரும் இறப்ப துறுதி' (9). The Teaches fairly reads 'கை கட்டிப் பிழைப்பாரோ' (20) as the concrete servile form of the life that merely tends the flesh.",
     "Both pose rhetorical questions rejecting mere bodily survival once honour is lost: Kural 968 asks மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை when பெருந்தகைமை பீடழிய, and Bharathi 26.9–12 asks whether those who know death is certain could count உயிர்கொண்டு வாழ்வது as happiness after giving up மானம். Teaches accurately highlights how Song 26 gives that dishonourable survival a concrete political face in கை கட்டிப் பிழைப்பாரோ after losing freedom (26.19–20).",
     "Both passages make the same specific claim: once honour is lost, prolonging bodily life gains nothing because death cannot be escaped. Bharathi grounds it in பிறந்தவர் யாவரும் இறப்ப துறுதி (line 9) and asks whether anyone would, மானம் துறந்து, count உயிர்கொண்டு வாழ்வது as சுகம் (lines 10–12). The Kural's மருந்தோ asks whether ஊன்ஓம்பும் வாழ்க்கை is a medicine against death when பீடழிய வந்த இடத்து, which assumes the same certainty of death. The Teaches sentence's move to கை கட்டிப் பிழைப்பாரோ shifts the subject from honour to freedom, but இகழுறும் ஈனத்தொண்டு (line 7) supports reading servile survival as the shared consequence.",
-    "Both passages use rhetorical questions to reject clinging to bodily survival once honour is lost: Bharathi asks whether one who knows death is certain could abandon honour and still count living on as happiness (மானம் துறந்தரம் மறந்தும்பின் உயிர்கொண்டு வாழ்வது சுகமென்று மதிப்பாரோ), while Kural 968 asks whether a life nursing the flesh is any remedy when noble dignity is on the point of ruin (மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை பெருந்தகைமை பீடழிய வந்த இடத்து). The AGREES relation and note fit both texts closely, and Bharathi's image of servile subsistence after losing freedom (கை கட்டிப் பிழைப்பாரோ) gives that shared rejection a concrete visible consequence."
+    "Both passages use rhetorical questions to reject clinging to bodily survival once honour is lost: Bharathi asks whether one who knows death is certain could abandon honour and still count living on as happiness (மானம் துறந்தரம் மறந்தும்பின் உயிர்கொண்டு வாழ்வது சுகமென்று மதிப்பாரோ), while Kural 968 asks whether a life nursing the flesh is any remedy when noble dignity is on the point of ruin (மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை பெருந்தகைமை பீடழிய வந்த இடத்து). The AGREES relation and note fit both texts closely, and Bharathi's image of servile subsistence after losing freedom (கை கட்டிப் பிழைப்பாரோ) gives that shared rejection a concrete visible consequence.",
+    "Bharathi sets 'பிறந்தவர் யாவரும் இறப்பது உறுதி' (lines 9–10) against 'மானம் துறந்து … உயிர்கொண்டு வாழ்வது சுகமென்று மதிப்பாரோ' (lines 10–12). The Kural asks 'மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை' when 'பெருந்தகைமை பீடழிய வந்த இடத்து'. Both make one specific claim: once honour is lost, merely keeping the body alive is worth nothing, because death comes anyway. The Teaches line is defensible but somewhat loose. 'கை கட்டிப் பிழைப்பாரோ' (line 20) concerns lost சுதந்திரம rather than lost மானம், although line 7 'இகழுறும் ஈனத்தொண்டு … வாழ்வதற்கு' supports the same picture of servile survival. The Kural's rhetorical மருந்தோ denies the remedy outright, which is stronger than calling it 'doubtful'.",
+    "Both passages use rhetorical questions to reject bare physical survival once honour is lost: Bharathi asks whether anyone who knows death is certain ('பிறந்தவர் யாவரும் இறப்ப துறுதி') could abandon honour and count living on as happiness ('மானம் துறந்தரம் மறந்தும்பின் உயிர்கொண்டு வாழ்வது சுகமென்று மதிப்பா ரோ', lines 9-12), while Kural 968 asks whether a life nursing the flesh is any remedy when noble dignity is about to be ruined ('மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை பெருந்தகைமை பீடழிய வந்த இடத்து'). The pairing holds and teaches something specific by showing how Bharathi translates the Kural's general dismissal of dishonourable bodily survival into the concrete political posture of subsisting in subservience after losing freedom ('கண்ணினும் இனிய சுதந்திரம் போனபின் கை கட்டிப் பிழைப்பாரோ', lines 19-20)."
    ],
    "publication": "published",
    "proposal": {
@@ -63794,12 +63821,12 @@
    "b": "purananuru:278",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 8,
+   "graders": 10,
    "disagree": false,
    "better_type": "agrees",
    "teaches_holds": true,
    "reason": "Both measure a mother by her son's valour. Bharathi has 'வீரரைப் பெறாத மேன்மைநீர் மங்கையை ஊரவர் மலடியென் றுரைத்திடு நாடு', and the Puram mother vows 'உண்டஎன் முலைஅறுத் திடுவென்'. But this is one domain, martial motherhood, not two. What differs is who passes the verdict, so a shared proposition fits better than a parallel across domains. The Teaches point is accurately grounded at both ends: in Bharathi the town names the woman, while the Puram mother judges herself and rejoices at 'படுமகன் கிடக்கை'.",
-   "text_issue": "Bharathi 32 has numerous print/OCR errors (e.g., தொகுதங்யைத் and கங்ன்றார் l.51, கோத்தங்ர l.52, பெரங்தென l.88, நெஞ்சங்லாத் l.100, மிழேச்சரைத் l.116), though lines 22–23 are clean.",
+   "text_issue": "Bharathi 32 has numerous print/OCR errors (e.g., தொகுதங்யைத் and கங்ன்றார் l.51, கோத்தங்ர l.52, பெரங்தென l.88, நெஞ்சங்லாத் l.100, மிழேச்சரைத் l.116), though lines 22–23 are clean. | The Bharathi text is damaged at lines 51–52 (தொகுதங்யை, கோத்தங்ர), 88 (பெரங்தென) and 100 (சங்லா), and line 124 has a parenthetical (வன்மியை). None of this affects lines 22–23. | bharathi:desiya:32 has OCR/encoding corruption where ங் replaces ி in lines 51–52 (தொகுதங்யைத், கங்ன்றார், கோத்தங்ர), 88 (பெரங்தென), and 100 (நெஞ்சங்லாத்), minor typos such as யாழ்க்கையைப் (73), மறுத்தனர (54), and கால்கள (149), and an uncertain parenthetical reading (வன்மியை) in line 124; the cited lines 22–23 and all of purananuru:278 are intact.",
    "chapter": 17,
    "book": "bharathi",
    "target_book": "purananuru",
@@ -63904,6 +63931,32 @@
      "order": 18,
      "reason": "The connection between calling a mother of non-warriors barren (வீரரைப் பெறாத ... ஊரவர் மலடியென்று உரைத்திடு, 32.22–23) and the old mother's vow to cut off her breasts if her son fled (முலைஅறுத்திடுவென், 278.4–5) is real, and teaches accurately contrasts external public judgment with the mother's own vow and battlefield joy (ஈன்ற ஞான்றினும் பெரிதுஉவந்தனளே). However, PARALLEL_DOMAIN does not fit because both passages inhabit the same martial-motherhood domain rather than parallel spheres; agrees fits better as the same heroic ethos across periods (note also that Shivaji is not named in the printed Tamil lines).",
      "text_issue": "Bharathi 32 has numerous print/OCR errors (e.g., தொகுதங்யைத் and கங்ன்றார் l.51, கோத்தங்ர l.52, பெரங்தென l.88, நெஞ்சங்லாத் l.100, மிழேச்சரைத் l.116), though lines 22–23 are clean."
+    },
+    {
+     "run": "wave37",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true,
+     "packet": 22,
+     "order": 1,
+     "reason": "Bharathi 32.22–23 (வீரரைப் பெறாத மேன்மைநீர் மங்கையை / ஊரவர் மலடியென் றுரைத்திடு நாடு) and Purananuru 278.4–5 (உடைந்தனன் ஆயின், உண்டஎன் / முலைஅறுத் திடுவென்) both judge a mother's motherhood by her son's courage in battle. That is one sphere, martial motherhood, so it is not the same pattern across two different spheres, and the pairing is better described as agrees. The note and teaches are accurate, including the contrast between the town's verdict (ஊரவர்) and the mother's own conditional vow and her joy (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). However, Bharathi's line is only a passing item in his praise of the land.",
+     "text_issue": "The Bharathi text is damaged at lines 51–52 (தொகுதங்யை, கோத்தங்ர), 88 (பெரங்தென) and 100 (சங்லா), and line 124 has a parenthetical (வன்மியை). None of this affects lines 22–23."
+    },
+    {
+     "run": "wave37",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true,
+     "packet": 22,
+     "order": 1,
+     "reason": "Both passages link maternal standing to martial heroism: Bharathi 32.22–23 reports that the townsfolk call a woman who has borne no warrior barren (வீரரைப் பெறாத மேன்மைநீர் மங்கையை ஊரவர் மலடியென் றுரைத்திடு), while Purananuru 278.3–9 has the mother herself answer the crowd's report of retreat (படைஅழிந்து மாறினன் என்று பலர் கூற) by vowing to cut off the breasts that nursed him (உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing more than at his birth on finding him cut down in battle (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). The pairing's contrast between external civic stigma and the mother's self-directed vow and battlefield joy holds, but PARALLEL_DOMAIN does not fit because both passages operate in the same sphere of martial honour judging motherhood rather than in two distinct domains. Because both affirm the same warrior-motherhood standard—with Bharathi's lines forming only a brief two-line aside inside a long battle speech—the connection is real but needs the relation type agrees.",
+     "text_issue": "bharathi:desiya:32 has OCR/encoding corruption where ங் replaces ி in lines 51–52 (தொகுதங்யைத், கங்ன்றார், கோத்தங்ர), 88 (பெரங்தென), and 100 (நெஞ்சங்லாத்), minor typos such as யாழ்க்கையைப் (73), மறுத்தனர (54), and கால்கள (149), and an uncertain parenthetical reading (வன்மியை) in line 124; the cited lines 22–23 and all of purananuru:278 are intact."
     }
    ],
    "reasons": [
@@ -63914,7 +63967,9 @@
     "Both passages make motherhood answerable to a son's valour. Bharathi's line is \"வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு நாடு\". The Puram mother vows \"மண்டுஅமர்க்கு உடைந்தனன் ஆயின், உண்டஎன் முலைஅறுத் திடுவென்\". Both belong to the same martial domain, so parallel_domain does not fit, and agreement on one proposition describes the link better. Teaches makes a true observation: the verdict moves from the townspeople's name for a woman to the mother's own vow and search.",
     "PARALLEL_DOMAIN does not fit because both passages inhabit the same domain of martial honour and warrior motherhood rather than two distinct domains. Nevertheless, both affirm the same heroic norm that motherhood is judged by a son's valour, and the Teaches observation holds: Bharathi 32.22-23 expresses the norm through the townspeople's label for a woman who has borne no warriors (வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு), whereas Purananuru 278.3-9 dramatizes the mother herself vowing to sever her breasts if her son fled (உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing upon finding him slain (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). Labeling the shared ethos as agrees would describe the link accurately.",
     "Both measure a mother by her son's courage in war: வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு, and the vow உண்டஎன் முலைஅறுத் திடுவென். Both are in the martial domain, so parallel_domain does not fit, although the contrast between the town's verdict and the mother's own vow is real and well stated. Line 23 is a reported norm, and the note treats it so.",
-    "The connection between calling a mother of non-warriors barren (வீரரைப் பெறாத ... ஊரவர் மலடியென்று உரைத்திடு, 32.22–23) and the old mother's vow to cut off her breasts if her son fled (முலைஅறுத்திடுவென், 278.4–5) is real, and teaches accurately contrasts external public judgment with the mother's own vow and battlefield joy (ஈன்ற ஞான்றினும் பெரிதுஉவந்தனளே). However, PARALLEL_DOMAIN does not fit because both passages inhabit the same martial-motherhood domain rather than parallel spheres; agrees fits better as the same heroic ethos across periods (note also that Shivaji is not named in the printed Tamil lines)."
+    "The connection between calling a mother of non-warriors barren (வீரரைப் பெறாத ... ஊரவர் மலடியென்று உரைத்திடு, 32.22–23) and the old mother's vow to cut off her breasts if her son fled (முலைஅறுத்திடுவென், 278.4–5) is real, and teaches accurately contrasts external public judgment with the mother's own vow and battlefield joy (ஈன்ற ஞான்றினும் பெரிதுஉவந்தனளே). However, PARALLEL_DOMAIN does not fit because both passages inhabit the same martial-motherhood domain rather than parallel spheres; agrees fits better as the same heroic ethos across periods (note also that Shivaji is not named in the printed Tamil lines).",
+    "Bharathi 32.22–23 (வீரரைப் பெறாத மேன்மைநீர் மங்கையை / ஊரவர் மலடியென் றுரைத்திடு நாடு) and Purananuru 278.4–5 (உடைந்தனன் ஆயின், உண்டஎன் / முலைஅறுத் திடுவென்) both judge a mother's motherhood by her son's courage in battle. That is one sphere, martial motherhood, so it is not the same pattern across two different spheres, and the pairing is better described as agrees. The note and teaches are accurate, including the contrast between the town's verdict (ஊரவர்) and the mother's own conditional vow and her joy (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). However, Bharathi's line is only a passing item in his praise of the land.",
+    "Both passages link maternal standing to martial heroism: Bharathi 32.22–23 reports that the townsfolk call a woman who has borne no warrior barren (வீரரைப் பெறாத மேன்மைநீர் மங்கையை ஊரவர் மலடியென் றுரைத்திடு), while Purananuru 278.3–9 has the mother herself answer the crowd's report of retreat (படைஅழிந்து மாறினன் என்று பலர் கூற) by vowing to cut off the breasts that nursed him (உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing more than at his birth on finding him cut down in battle (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). The pairing's contrast between external civic stigma and the mother's self-directed vow and battlefield joy holds, but PARALLEL_DOMAIN does not fit because both passages operate in the same sphere of martial honour judging motherhood rather than in two distinct domains. Because both affirm the same warrior-motherhood standard—with Bharathi's lines forming only a brief two-line aside inside a long battle speech—the connection is real but needs the relation type agrees."
    ],
    "publication": "rejected",
    "proposal": {
@@ -64509,12 +64564,12 @@
    "b": "arutpa:5297",
    "type": "agrees",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The same proposition stands at both ends: regard another's life as one's own. Bharathi has தன்னுயிர் போலே ... பிறனுயிர் தன்னையும் கணித்தல் and extends it even to someone seeking one's destruction (தனக்கழி வெண்ணும்). Vallalar has எவ்வுயிரும் தம்உயிர்போல் எண்ணி ... ஒத்துரிமை. The pairing specifies two consequences. Bharathi binds the conviction to a politics of போர், கொலை, தண்டம் (22–24). Vallalar makes such hearts the place where the lord dances, நடம்புரியும் இடம், and wants to serve them.",
-   "text_issue": null,
+   "text_issue": "bharathi:desiya:41 line 8 prints பெற்றாய, (missing the pulli on ய் for பெற்றாய்); this does not affect the linked lines.",
    "chapter": 19,
    "book": "bharathi",
    "target_book": "arutpa",
@@ -64570,13 +64625,40 @@
      "packet": 4,
      "order": 4,
      "reason": "Both passages endorse the shared proposition of counting other lives as one's own: Bharathi 41.17–18 praises தன்னுயிர் போலே தனக்கழி வெண்ணும் / பிறனுயிர் தன்னையும் கணித்தல் as மெய்ஞ்ஞானத் துணிவு (21), and Arutpa 5297.1–3 celebrates those who live எத்துணையும் பேதமுறா தெவ்வுயிரும் / தம்உயிர்போல் எண்ணி உள்ளே / ஒத்துரிமை உடையவராய் உவக்கின்றார். Teaches shows the distinct consequences of the shared principle: Bharathi tracks its entry into politics entangled with போர், கொலை, தண்டம் (22–25), while Vallalar recognizes such hearts as எம்பெருமான் நடம்புரியும் இடம் and longs to serve at their feet (வித்தகர்தம் அடிக்கேவல் புரிந்திட, 4–8)."
+    },
+    {
+     "run": "wave37",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 11,
+     "order": 1,
+     "reason": "Bharathi praises counting 'தன்னுயிர் போலே … பிறனுயிர் தன்னையும் கணித்தல்', which extends even to one who plans one's ruin ('தனக்கழி வெண்ணும்'). Vallalar honours those who regard 'எவ்வுயிரும் / தம்உயிர்போல் எண்ணி' without any distinction ('எத்துணையும் பேதமுறா'). Both passages make the same specific claim about regarding another's life as one's own. The Teaches sentence correctly contrasts where each poet places this regard: in Gandhi's politics ('அரசிய லதனில் / பிணைத்திடத் துணிந்தனை') and in the heart where the lord dances ('எம்பெருமான் நடம்புரியும் / இடம்')."
+    },
+    {
+     "run": "wave37",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 11,
+     "order": 1,
+     "reason": "Both passages explicitly affirm the same ethical-spiritual claim in closely matching Tamil: Bharathi treats counting even a hostile other's life as one's own (தன்னுயிர் போலே தனக்கழி வெண்ணும் / பிறனுயிர் தன்னையும் கணித்தல், 17–18) and knowing all beings as forms of God (மன்னுயி ரெல்லாம் கடவுளின் வடிவம், 19) as true wisdom (மெய்ஞ் ஞானத் துணிவு, 21), while Vallalar honours those who without distinction count every life as their own (எத்துணையும் பேதமுறா தெவ்வுயிரும் / தம்உயிர்போல் எண்ணி, 1–2) and rejoice in equal claim (ஒத்துரிமை உடையவராய் உவக்கின்றார், 3). The Teaches claim also holds because Bharathi situates this conviction in Gandhi's political struggle amid war, killing, and punishment (போர், கொலை, தண்டம் / பின்னியே கிடக்கும் அரசிய லதனில், 22–23), whereas Vallalar locates his lord's dance in the hearts of such people (உளந்தான் ... எம்பெருமான் நடம்புரியும் / இடம், 4–6) and longs to serve at their feet (வித்தகர்தம் அடிக்கேவல் புரிந்திட, 7).",
+     "text_issue": "bharathi:desiya:41 line 8 prints பெற்றாய, (missing the pulli on ய் for பெற்றாய்); this does not affect the linked lines."
     }
    ],
    "reasons": [
     "The same proposition stands at both ends: regard another's life as one's own. Bharathi has தன்னுயிர் போலே ... பிறனுயிர் தன்னையும் கணித்தல் and extends it even to someone seeking one's destruction (தனக்கழி வெண்ணும்). Vallalar has எவ்வுயிரும் தம்உயிர்போல் எண்ணி ... ஒத்துரிமை. The pairing specifies two consequences. Bharathi binds the conviction to a politics of போர், கொலை, தண்டம் (22–24). Vallalar makes such hearts the place where the lord dances, நடம்புரியும் இடம், and wants to serve them.",
     "Both poets endorse the same ethical proposition of counting others' lives as one's own: Bharathi 41.17-21 calls தன்னுயிர் போலே தனக்கழி வெண்ணும் பிறனுயிர் தன்னையும் கணித்தல் a conviction of true wisdom (மெய்ஞ் ஞானத் துணிவு), and Arutpa 5297.1-3 praises those who view எத்துணையும் பேதமுறா தெவ்வுயிரும் தம்உயிர்போல் எண்ணி with joyful equal regard (ஒத்துரிமை உடையவராய் உவக்கின்றார்). Teaches draws a sharp, textually grounded contrast in consequences: Bharathi applies this conviction to Gandhi's politics amid war and punishment (41.21-25), while Vallalar identifies such hearts as where his lord dances (எம்பெருமான் நடம்புரியும் இடம், 5297.4-6) and longs to serve them (5297.7-8).",
     "Both state the same proposition, regarding other lives as one's own. Bharathi has தன்னுயிர் போலே தனக்கழி வெண்ணும் / பிறனுயிர் தன்னையும் கணித்தல, which extends it even to one who seeks one's destruction. Vallalar has எத்துணையும் பேதமுறா தெவ்வுயிரும் / தம்உயிர்போல் எண்ணி, which extends it without any distinction. The Teaches draws an exact contrast of consequence. Bharathi binds the conviction to அரசிய லதனில் through Gandhi, while Vallalar finds எம்பெருமான் நடம்புரியும் இடம் in such hearts and longs to serve their feet.",
-    "Both passages endorse the shared proposition of counting other lives as one's own: Bharathi 41.17–18 praises தன்னுயிர் போலே தனக்கழி வெண்ணும் / பிறனுயிர் தன்னையும் கணித்தல் as மெய்ஞ்ஞானத் துணிவு (21), and Arutpa 5297.1–3 celebrates those who live எத்துணையும் பேதமுறா தெவ்வுயிரும் / தம்உயிர்போல் எண்ணி உள்ளே / ஒத்துரிமை உடையவராய் உவக்கின்றார். Teaches shows the distinct consequences of the shared principle: Bharathi tracks its entry into politics entangled with போர், கொலை, தண்டம் (22–25), while Vallalar recognizes such hearts as எம்பெருமான் நடம்புரியும் இடம் and longs to serve at their feet (வித்தகர்தம் அடிக்கேவல் புரிந்திட, 4–8)."
+    "Both passages endorse the shared proposition of counting other lives as one's own: Bharathi 41.17–18 praises தன்னுயிர் போலே தனக்கழி வெண்ணும் / பிறனுயிர் தன்னையும் கணித்தல் as மெய்ஞ்ஞானத் துணிவு (21), and Arutpa 5297.1–3 celebrates those who live எத்துணையும் பேதமுறா தெவ்வுயிரும் / தம்உயிர்போல் எண்ணி உள்ளே / ஒத்துரிமை உடையவராய் உவக்கின்றார். Teaches shows the distinct consequences of the shared principle: Bharathi tracks its entry into politics entangled with போர், கொலை, தண்டம் (22–25), while Vallalar recognizes such hearts as எம்பெருமான் நடம்புரியும் இடம் and longs to serve at their feet (வித்தகர்தம் அடிக்கேவல் புரிந்திட, 4–8).",
+    "Bharathi praises counting 'தன்னுயிர் போலே … பிறனுயிர் தன்னையும் கணித்தல்', which extends even to one who plans one's ruin ('தனக்கழி வெண்ணும்'). Vallalar honours those who regard 'எவ்வுயிரும் / தம்உயிர்போல் எண்ணி' without any distinction ('எத்துணையும் பேதமுறா'). Both passages make the same specific claim about regarding another's life as one's own. The Teaches sentence correctly contrasts where each poet places this regard: in Gandhi's politics ('அரசிய லதனில் / பிணைத்திடத் துணிந்தனை') and in the heart where the lord dances ('எம்பெருமான் நடம்புரியும் / இடம்').",
+    "Both passages explicitly affirm the same ethical-spiritual claim in closely matching Tamil: Bharathi treats counting even a hostile other's life as one's own (தன்னுயிர் போலே தனக்கழி வெண்ணும் / பிறனுயிர் தன்னையும் கணித்தல், 17–18) and knowing all beings as forms of God (மன்னுயி ரெல்லாம் கடவுளின் வடிவம், 19) as true wisdom (மெய்ஞ் ஞானத் துணிவு, 21), while Vallalar honours those who without distinction count every life as their own (எத்துணையும் பேதமுறா தெவ்வுயிரும் / தம்உயிர்போல் எண்ணி, 1–2) and rejoice in equal claim (ஒத்துரிமை உடையவராய் உவக்கின்றார், 3). The Teaches claim also holds because Bharathi situates this conviction in Gandhi's political struggle amid war, killing, and punishment (போர், கொலை, தண்டம் / பின்னியே கிடக்கும் அரசிய லதனில், 22–23), whereas Vallalar locates his lord's dance in the hearts of such people (உளந்தான் ... எம்பெருமான் நடம்புரியும் / இடம், 4–6) and longs to serve at their feet (வித்தகர்தம் அடிக்கேவல் புரிந்திட, 7)."
    ],
    "publication": "published",
    "proposal": {
@@ -65535,12 +65617,12 @@
    "b": "kural:1033",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 8,
+   "graders": 10,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The pairing of plougher and bower is real. The Kural has 'உழுதுண்டு வாழ்வாரே வாழ்வார்' against 'தொழுதுண்டு பின்செல் பவர்'. Bharathi has 'உழுதுவிதைத் தறுப்பாருக் குணவில்லை' against 'பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு'. But Bharathi inverts the Kural's order within one corrupt state, so the same relation is not running in a second domain. 'Parallel domain' misdescribes an overturned norm. The Teaches point about the farmer's labour reaching harvest before 'உணவில்லை' is accurate but thin, and it leaves out the inversion of the bowing figure that gives the pairing its force.",
-   "text_issue": "Bharathi 52 line 23 சிவேரியங்லே is garbled, but the link does not depend on it. | bharathi:desiya:52 has minor text glitches in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), and 38 (புயற்காற்றுங் குறை தன்னில்), none affecting lines 17-20.",
+   "text_issue": "Bharathi 52 line 23 சிவேரியங்லே is garbled, but the link does not depend on it. | bharathi:desiya:52 has minor text glitches in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), and 38 (புயற்காற்றுங் குறை தன்னில்), none affecting lines 17-20. | The Bharathi text shows damage elsewhere: a stray ஈ in நோக்கினாள்ஈ (line 32), the garbled place name சிவேரியங்லே (line 23) and wording the marker flags as insecure in line 38. Lines 17–20, on which the link rests, are clear. | bharathi:desiya:52 has minor transcription corruptions in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), 33 (வீந்ததுபோல்), and 38 (புயற்காற்றுங் குறை தன்னில்), though lines 17–20 and kural:1033 are intact.",
    "chapter": 21,
    "book": "bharathi",
    "target_book": "kural",
@@ -65646,6 +65728,32 @@
      "order": 5,
      "reason": "Bharathi 52.17-20 directly echoes and inverts Kural 1033's contrast between உழுதுண்டு and தொழுதுண்டு: under Tsarist tyranny, those who plough, sow, and reap have no food (உழுதுவிதைத் தறுப்பாருக் குணவில்லை), while those who bow in servitude to falsehood have wealth (பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு). Teaches sharply notes how Bharathi pulls ploughing and eating apart across an entire harvest. The link type PARALLEL_DOMAIN does not fit, however, because both texts inhabit the same domain of farming livelihood and servility, and Bharathi qualifies Kural 1033 by showing a tyrannical political order that breaks its rule.",
      "text_issue": "bharathi:desiya:52 has minor text glitches in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), and 38 (புயற்காற்றுங் குறை தன்னில்), none affecting lines 17-20."
+    },
+    {
+     "run": "wave37",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true,
+     "packet": 44,
+     "order": 1,
+     "reason": "The verbal pairing is real and distinctive: the Kural sets உழுதுண்டு against தொழுதுண்டு பின்செல்பவர், and Bharathi sets உழுதுவிதைத் தறுப்பாருக் குணவில்லை against பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்களுண்டு. Both passages concern the same sphere, livelihood and dependence, so they do not show one pattern in two different domains. Bharathi applies the Kural's plough-versus-bow contrast to indict the Tsar's order, where the ranking is inverted, so the pairing is better read as development than as parallel_domain. The Teaches observation is accurate: the Kural's single form உழுதுண்டு joins ploughing and eating, while Bharathi's உழுது-விதைத்து-அறுப்பார் carries the labour through to harvest and then denies the food.",
+     "text_issue": "The Bharathi text shows damage elsewhere: a stray ஈ in நோக்கினாள்ஈ (line 32), the garbled place name சிவேரியங்லே (line 23) and wording the marker flags as insecure in line 38. Lines 17–20, on which the link rests, are clear."
+    },
+    {
+     "run": "wave37",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "qualifies",
+     "teaches_holds": true,
+     "packet": 44,
+     "order": 1,
+     "reason": "Both passages pair ploughing with bowing in relation to sustenance: Kural 1033 contrasts those who live by ploughing and eating (உழுதுண்டு வாழ்வாரே) with all others who bow to eat and follow behind (தொழுதுண்டு பின்செல்பவர்), while Bharathi 52.17–20 depicts Tsarist Russia where those who plough, sow, and reap have no food (உழுதுவிதைத் தறுப்பாருக் குணவில்லை) and those who bow in servitude to falsehood gain wealth (பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு). Because both passages deal with literal farmers and bowing dependents rather than two separate spheres—and Bharathi inverts Kural's pattern under tyranny instead of repeating it—parallel_domain does not fit, whereas qualifies captures how tyrannical rule limits Kural's premise. The Teaches point holds because Kural fuses ploughing and eating into உழுதுண்டு, while Bharathi extends the farmer's work all the way to harvest before denying food.",
+     "text_issue": "bharathi:desiya:52 has minor transcription corruptions in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), 33 (வீந்ததுபோல்), and 38 (புயற்காற்றுங் குறை தன்னில்), though lines 17–20 and kural:1033 are intact."
     }
    ],
    "reasons": [
@@ -65656,7 +65764,9 @@
     "Bharathi echoes the Kural's paired verbs \"உழுதுண்டு ... தொழுதுண்டு\" in \"உழுதுவிதைத் தறுப்பாருக் குணவில்லை\" and \"பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்களுண்டு\". Under the Tsar he reverses who eats. Because the relation is inverted within the same economic sphere, parallel_domain does not fit, and the echoed ploughing–bowing pair describes the link better. Teaches makes a true but thin point about the compressed \"உழுதுண்டு\" against the extended labour that ends in no food, and it leaves the bowing half aside.",
     "PARALLEL_DOMAIN fails because both passages operate in the same socioeconomic domain of agricultural labour versus servile bowing, and Bharathi 52.17-20 inverts rather than parallels Kural 1033's relation. Still, the shared verbal antithesis (உழுதுண்டு vs தொழுதுண்டு in 1033.1-2 echoed and reversed in உழுதுவிதைத் தறுப்பாருக் குணவில்லை and பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு in 52.17-20) is unmistakable, and the Teaches point holds: the Kural fuses ploughing and eating in a single word (உழுதுண்டு), whereas Bharathi extends the farmer's labour through sowing and reaping only to deny them food. The connection is better captured as same_image.",
     "The connection is strong. Bharathi pairs உழுதுவிதைத் தறுப்பாருக் குணவில்லை with பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்களுண்டு, which inverts the Kural's உழுதுண்டு / தொழுதுண்டு pair. That is not the same pattern in another domain. It is a case the rule does not foresee: under the Tsar the plougher does not eat and the one who bows prospers, which limits the Kural's claim. The teaches sentence makes a true but minor word-level point and leaves the inversion unnamed.",
-    "Bharathi 52.17-20 directly echoes and inverts Kural 1033's contrast between உழுதுண்டு and தொழுதுண்டு: under Tsarist tyranny, those who plough, sow, and reap have no food (உழுதுவிதைத் தறுப்பாருக் குணவில்லை), while those who bow in servitude to falsehood have wealth (பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு). Teaches sharply notes how Bharathi pulls ploughing and eating apart across an entire harvest. The link type PARALLEL_DOMAIN does not fit, however, because both texts inhabit the same domain of farming livelihood and servility, and Bharathi qualifies Kural 1033 by showing a tyrannical political order that breaks its rule."
+    "Bharathi 52.17-20 directly echoes and inverts Kural 1033's contrast between உழுதுண்டு and தொழுதுண்டு: under Tsarist tyranny, those who plough, sow, and reap have no food (உழுதுவிதைத் தறுப்பாருக் குணவில்லை), while those who bow in servitude to falsehood have wealth (பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு). Teaches sharply notes how Bharathi pulls ploughing and eating apart across an entire harvest. The link type PARALLEL_DOMAIN does not fit, however, because both texts inhabit the same domain of farming livelihood and servility, and Bharathi qualifies Kural 1033 by showing a tyrannical political order that breaks its rule.",
+    "The verbal pairing is real and distinctive: the Kural sets உழுதுண்டு against தொழுதுண்டு பின்செல்பவர், and Bharathi sets உழுதுவிதைத் தறுப்பாருக் குணவில்லை against பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்களுண்டு. Both passages concern the same sphere, livelihood and dependence, so they do not show one pattern in two different domains. Bharathi applies the Kural's plough-versus-bow contrast to indict the Tsar's order, where the ranking is inverted, so the pairing is better read as development than as parallel_domain. The Teaches observation is accurate: the Kural's single form உழுதுண்டு joins ploughing and eating, while Bharathi's உழுது-விதைத்து-அறுப்பார் carries the labour through to harvest and then denies the food.",
+    "Both passages pair ploughing with bowing in relation to sustenance: Kural 1033 contrasts those who live by ploughing and eating (உழுதுண்டு வாழ்வாரே) with all others who bow to eat and follow behind (தொழுதுண்டு பின்செல்பவர்), while Bharathi 52.17–20 depicts Tsarist Russia where those who plough, sow, and reap have no food (உழுதுவிதைத் தறுப்பாருக் குணவில்லை) and those who bow in servitude to falsehood gain wealth (பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு). Because both passages deal with literal farmers and bowing dependents rather than two separate spheres—and Bharathi inverts Kural's pattern under tyranny instead of repeating it—parallel_domain does not fit, whereas qualifies captures how tyrannical rule limits Kural's premise. The Teaches point holds because Kural fuses ploughing and eating into உழுதுண்டு, while Bharathi extends the farmer's work all the way to harvest before denying food."
    ],
    "publication": "rejected",
    "proposal": {

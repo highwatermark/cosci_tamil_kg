@@ -1,0 +1,722 @@
+{
+  "expected": {
+    "packets": 44,
+    "proposal": 0,
+    "calibration": 4,
+    "retag": 864
+  },
+  "policy": "tholkappiyam_frame",
+  "status": "pass",
+  "criteria": {
+    "controls_each_all_but_one": true
+  },
+  "calibration": {
+    "g1": {
+      "n": 4,
+      "exact": 4,
+      "sound_agree": 4,
+      "pass": true
+    },
+    "g2": {
+      "n": 4,
+      "exact": 4,
+      "sound_agree": 4,
+      "pass": true
+    }
+  },
+  "pooled": {
+    "n": 0,
+    "kappa_grade": null,
+    "kappa_sound": null,
+    "exact": 0,
+    "sound_agree": 0,
+    "stricter": {
+      "sound": 0,
+      "weak": 0,
+      "forced": 0,
+      "wrong": 0
+    },
+    "joint_sound_pct": null
+  },
+  "packets_below_0_5": {},
+  "packets_unidentifiable": {},
+  "controls": {
+    "total": 4,
+    "active": 4,
+    "retired": 0,
+    "retired_links": [],
+    "original_calibration": {
+      "g1": {
+        "n": 4,
+        "exact": 4,
+        "sound_agree": 4,
+        "pass": true
+      },
+      "g2": {
+        "n": 4,
+        "exact": 4,
+        "sound_agree": 4,
+        "pass": true
+      }
+    }
+  },
+  "frame_agreement": {
+    "units": 864,
+    "fields_per_unit": 26,
+    "decisions": 22464,
+    "published": 20038,
+    "withheld": 2426,
+    "fields": {
+      "akam_puram": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "frame_fit": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "thinai": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "thurai": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "mutal.nilam": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "mutal.pozhudu": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "mutal.negated": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "karu": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "uri": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "meyppadu": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "meyppadu_cause": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "other_states": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "layers.stated": {
+        "n": 864,
+        "all_three_exact": 0,
+        "exact_rate": 0.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 0,
+            "exact_rate": 0.0,
+            "kappa": 0.0
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 0,
+            "exact_rate": 0.0,
+            "kappa": 0.0
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 0,
+            "exact_rate": 0.0,
+            "kappa": 0.0
+          }
+        }
+      },
+      "layers.iraicchi.words": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "layers.iraicchi.sense": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "layers.kurippu.words": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "layers.kurippu.sense": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "layers.ullurai.words": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "layers.ullurai.tenor": {
+        "n": 864,
+        "all_three_exact": 864,
+        "exact_rate": 1.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "comparisons.vehicle": {
+        "n": 864,
+        "all_three_exact": 725,
+        "exact_rate": 0.8391203703703703,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 725,
+            "exact_rate": 0.8391203703703703,
+            "kappa": 0.011929639807151227
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 726,
+            "exact_rate": 0.8402777777777778,
+            "kappa": 0.013143519284886662
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 862,
+            "exact_rate": 0.9976851851851852,
+            "kappa": 0.3328185328185328
+          }
+        }
+      },
+      "comparisons.tenor": {
+        "n": 864,
+        "all_three_exact": 725,
+        "exact_rate": 0.8391203703703703,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 725,
+            "exact_rate": 0.8391203703703703,
+            "kappa": 0.011929639807151227
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 725,
+            "exact_rate": 0.8391203703703703,
+            "kappa": 0.006000612476307898
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 862,
+            "exact_rate": 0.9976851851851852,
+            "kappa": 0.3328185328185328
+          }
+        }
+      },
+      "comparisons.marker": {
+        "n": 864,
+        "all_three_exact": 725,
+        "exact_rate": 0.8391203703703703,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 725,
+            "exact_rate": 0.8391203703703703,
+            "kappa": 0.011929639807151227
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 725,
+            "exact_rate": 0.8391203703703703,
+            "kappa": 0.006000612476307898
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 863,
+            "exact_rate": 0.9988425925925926,
+            "kappa": 0.6662804171494785
+          }
+        }
+      },
+      "comparisons.basis": {
+        "n": 864,
+        "all_three_exact": 726,
+        "exact_rate": 0.8402777777777778,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 727,
+            "exact_rate": 0.8414351851851852,
+            "kappa": 0.02413929560743966
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 726,
+            "exact_rate": 0.8402777777777778,
+            "kappa": 0.012129648041360075
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 863,
+            "exact_rate": 0.9988425925925926,
+            "kappa": 0.6661514683153014
+          }
+        }
+      },
+      "comparisons.type": {
+        "n": 864,
+        "all_three_exact": 726,
+        "exact_rate": 0.8402777777777778,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 727,
+            "exact_rate": 0.8414351851851852,
+            "kappa": 0.023913975657221975
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 726,
+            "exact_rate": 0.8402777777777778,
+            "kappa": 0.012015047811604007
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 863,
+            "exact_rate": 0.9988425925925926,
+            "kappa": 0.6661514683153014
+          }
+        }
+      },
+      "uyir_mey": {
+        "n": 864,
+        "all_three_exact": 859,
+        "exact_rate": 0.9942129629629629,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 859,
+            "exact_rate": 0.9942129629629629,
+            "kappa": 0.0
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 859,
+            "exact_rate": 0.9942129629629629,
+            "kappa": 0.0
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 864,
+            "exact_rate": 1.0,
+            "kappa": null
+          }
+        }
+      },
+      "note": {
+        "n": 864,
+        "all_three_exact": 0,
+        "exact_rate": 0.0,
+        "pairs": {
+          "marker_g1": {
+            "n": 864,
+            "exact": 0,
+            "exact_rate": 0.0,
+            "kappa": 0.0
+          },
+          "marker_g2": {
+            "n": 864,
+            "exact": 0,
+            "exact_rate": 0.0,
+            "kappa": 0.0
+          },
+          "g1_g2": {
+            "n": 864,
+            "exact": 221,
+            "exact_rate": 0.25578703703703703,
+            "kappa": 0.114725885509953
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5559 @@
+{
+  "marker": {
+    "tholkappiyam": {
+      "3": "gpt-6.2-astra",
+      "4": "gpt-6.2-astra",
+      "5": "gpt-6.2-astra",
+      "6": "gpt-6.2-astra",
+      "7": "gpt-6.2-astra",
+      "8": "gpt-6.2-astra",
+      "9": "gpt-6.2-astra",
+      "10": "gpt-6.2-astra",
+      "11": "gpt-6.2-astra",
+      "12": "gpt-6.2-astra",
+      "13": "gpt-6.2-astra",
+      "14": "gpt-6.2-astra",
+      "15": "gpt-6.2-astra",
+      "16": "gpt-6.2-astra",
+      "17": "gpt-6.2-astra",
+      "18": "gpt-6.2-astra",
+      "19": "gpt-6.2-astra",
+      "20": "gpt-6.2-astra",
+      "21": "gpt-6.2-astra",
+      "22": "gpt-6.2-astra",
+      "23": "gpt-6.2-astra",
+      "25": "gpt-6.2-astra",
+      "26": "gpt-6.2-astra",
+      "27": "gpt-6.2-astra",
+      "28": "gpt-6.2-astra",
+      "29": "gpt-6.2-astra",
+      "30": "gpt-6.2-astra",
+      "31": "gpt-6.2-astra",
+      "32": "gpt-6.2-astra",
+      "33": "gpt-6.2-astra",
+      "34": "gpt-6.2-astra",
+      "35": "gpt-6.2-astra",
+      "36": "gpt-6.2-astra",
+      "37": "gpt-6.2-astra",
+      "38": "gpt-6.2-astra",
+      "39": "gpt-6.2-astra",
+      "40": "gpt-6.2-astra",
+      "41": "gpt-6.2-astra",
+      "42": "gpt-6.2-astra",
+      "43": "gpt-6.2-astra"
+    }
+  },
+  "marker_effort": "high",
+  "graders": {
+    "g1": "claude-opus-5-5",
+    "g2": "gemini-4-neon-high"
+  },
+  "grader_effort": {
+    "g1": "high",
+    "g2": "high"
+  },
+  "marker_sessions": [
+    {
+      "chapters": [
+        3,
+        4
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "native subagent",
+      "usage": null,
+      "elapsed_seconds": null,
+      "agent": "/root/thol37_ch003_004"
+    },
+    {
+      "chapters": [
+        5,
+        6
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22991-19e9-77f1-9700-4f319d3f44fa",
+      "usage": {
+        "input_tokens": 213317,
+        "cached_input_tokens": 181120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4695,
+        "reasoning_output_tokens": 902
+      },
+      "elapsed_seconds": 122.933,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        7,
+        8
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22991-19e9-7881-8617-72aba9dbc7fb",
+      "usage": {
+        "input_tokens": 175602,
+        "cached_input_tokens": 155392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5715,
+        "reasoning_output_tokens": 1735
+      },
+      "elapsed_seconds": 147.297,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        9
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22991-19e9-7e51-bdb4-6cb51f0d581e",
+      "usage": {
+        "input_tokens": 194962,
+        "cached_input_tokens": 163712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4131,
+        "reasoning_output_tokens": 950
+      },
+      "elapsed_seconds": 108.293,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        10
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22991-19e9-7031-8ac2-f9dd04d3de14",
+      "usage": {
+        "input_tokens": 200761,
+        "cached_input_tokens": 186880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4755,
+        "reasoning_output_tokens": 1651
+      },
+      "elapsed_seconds": 130.155,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        11
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22991-19e9-7e53-b2f7-33071d122fd7",
+      "usage": {
+        "input_tokens": 250560,
+        "cached_input_tokens": 221568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3825,
+        "reasoning_output_tokens": 1167
+      },
+      "elapsed_seconds": 106.685,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        12
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22991-5483-71d1-9729-8ee5cd957d7e",
+      "usage": {
+        "input_tokens": 192943,
+        "cached_input_tokens": 174592,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3492,
+        "reasoning_output_tokens": 943
+      },
+      "elapsed_seconds": 86.165,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        13
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22991-5483-7452-b5da-da8e9b9d905a",
+      "usage": {
+        "input_tokens": 255611,
+        "cached_input_tokens": 237952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4469,
+        "reasoning_output_tokens": 1421
+      },
+      "elapsed_seconds": 121.333,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        14,
+        15
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22991-5483-7060-a2a7-3adcd72a5f43",
+      "usage": {
+        "input_tokens": 326547,
+        "cached_input_tokens": 304256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6505,
+        "reasoning_output_tokens": 1706
+      },
+      "elapsed_seconds": 162.376,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        16,
+        17
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22991-5483-7633-b4fa-4ae76555a963",
+      "usage": {
+        "input_tokens": 308441,
+        "cached_input_tokens": 287616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6523,
+        "reasoning_output_tokens": 1518
+      },
+      "elapsed_seconds": 158.6,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        18,
+        19
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22992-a71e-7650-80ba-58d14094d6dd",
+      "usage": {
+        "input_tokens": 214967,
+        "cached_input_tokens": 192000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4950,
+        "reasoning_output_tokens": 824
+      },
+      "elapsed_seconds": 123.497,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        20,
+        21
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22992-bd14-7852-a057-3058009eb924",
+      "usage": {
+        "input_tokens": 183606,
+        "cached_input_tokens": 161536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5463,
+        "reasoning_output_tokens": 1651
+      },
+      "elapsed_seconds": 154.275,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        22,
+        23
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22992-c439-73f1-93bc-1f3de8f9b808",
+      "usage": {
+        "input_tokens": 243792,
+        "cached_input_tokens": 226176,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5343,
+        "reasoning_output_tokens": 1737
+      },
+      "elapsed_seconds": 152.186,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        25,
+        26
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22992-c439-7d31-80d9-f8a2f32634ab",
+      "usage": {
+        "input_tokens": 174326,
+        "cached_input_tokens": 154496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5501,
+        "reasoning_output_tokens": 1414
+      },
+      "elapsed_seconds": 148.903,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        27,
+        28
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22992-fd6c-7590-a445-979e0ea277c1",
+      "usage": {
+        "input_tokens": 265817,
+        "cached_input_tokens": 237184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6135,
+        "reasoning_output_tokens": 1547
+      },
+      "elapsed_seconds": 167.866,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        29,
+        30
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22993-1810-7a02-874f-a721270a70f4",
+      "usage": {
+        "input_tokens": 234914,
+        "cached_input_tokens": 215936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5080,
+        "reasoning_output_tokens": 1508
+      },
+      "elapsed_seconds": 135.818,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        31,
+        32
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22993-307c-7ea0-97d6-7fb03e0ccbc3",
+      "usage": {
+        "input_tokens": 258754,
+        "cached_input_tokens": 236288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6267,
+        "reasoning_output_tokens": 1232
+      },
+      "elapsed_seconds": 151.632,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        33,
+        34
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22993-5bce-75b0-852a-d1882396233e",
+      "usage": {
+        "input_tokens": 172734,
+        "cached_input_tokens": 153216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4693,
+        "reasoning_output_tokens": 1060
+      },
+      "elapsed_seconds": 122.875,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        35,
+        36
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22993-c290-7ad0-968e-5728865736c0",
+      "usage": {
+        "input_tokens": 180203,
+        "cached_input_tokens": 163584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3784,
+        "reasoning_output_tokens": 501
+      },
+      "elapsed_seconds": 103.007,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        37
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22993-d084-7ba2-bdfd-e516f5f12007",
+      "usage": {
+        "input_tokens": 237872,
+        "cached_input_tokens": 217856,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3310,
+        "reasoning_output_tokens": 932
+      },
+      "elapsed_seconds": 94.86,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        38
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22994-8bad-7500-90d0-6a951e02cd3e",
+      "usage": {
+        "input_tokens": 190655,
+        "cached_input_tokens": 177024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3223,
+        "reasoning_output_tokens": 708
+      },
+      "elapsed_seconds": 87.143,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        39
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22995-0c81-7d11-abfa-2cfd631bd231",
+      "usage": {
+        "input_tokens": 157787,
+        "cached_input_tokens": 140160,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2097,
+        "reasoning_output_tokens": 174
+      },
+      "elapsed_seconds": 57.408,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        40,
+        41
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22995-1af1-7b51-948e-294cfbaa0bbd",
+      "usage": {
+        "input_tokens": 163405,
+        "cached_input_tokens": 150528,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3126,
+        "reasoning_output_tokens": 248
+      },
+      "elapsed_seconds": 89.336,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        42
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22995-1af1-7681-87c2-82d6e37ccb91",
+      "usage": {
+        "input_tokens": 168336,
+        "cached_input_tokens": 153984,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2870,
+        "reasoning_output_tokens": 640
+      },
+      "elapsed_seconds": 81.306,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        43
+      ],
+      "book": "tholkappiyam",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22995-2d8a-7cd2-861d-6f058eade6e2",
+      "usage": {
+        "input_tokens": 128467,
+        "cached_input_tokens": 96384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3441,
+        "reasoning_output_tokens": 824
+      },
+      "elapsed_seconds": 86.507,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    }
+  ],
+  "grader_sessions": [
+    {
+      "role": "g1",
+      "session_id": "79b800e4-86cc-4fc2-b625-10bc767fcee5",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:14:48.272751+00:00",
+      "input_sha256": {
+        "packet_3.md": "0ee804614d0e7ac1371895a6e1d23795e527c8d9c74bd8c55b789e2e25d4a14b",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "8b39b76ad87a3b56b96d27dd69ba488537eddb014cedb0e86c587eeee2d52bb4",
+      "provider_output_sha256": "20289bb6fc1b6c4690d2d5ce9c4696c6cfea38da733b4084365144a6864c5777",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 3,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5756,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6202,
+          "thinkingTokens": 1202,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6202,
+          "webSearchRequests": 0,
+          "costUSD": 0.164744
+        }
+      },
+      "client_result_id": "d8ab6fca-d125-47eb-9367-2f82bffff4b2",
+      "client_duration_ms": 44316,
+      "elapsed_seconds": 46.041,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6202,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5756,
+        "output_tokens_details": {
+          "thinking_tokens": 1202
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6202,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5756,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6202,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6202
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "8d71be1ad6c9478ed2a7b39dee1d56e796d60731674e51bf7f8d8949ed279435",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "0055f8cf-7ade-4af4-a56e-818d56e0a9ec",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:14:48.272745+00:00",
+      "input_sha256": {
+        "packet_2.md": "77d7bc07379249c8730256402396598b3310fa06437e5d78af524a19b98f4ee5",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "f9bf94aac90eda7d7cfffe406fa180a9da5fbe7422f6f51fe422e768335ac77b",
+      "provider_output_sha256": "d21ee3c805d67edabe44d32225955fcb9fd59122ae021e82ab42b36785330dc4",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 2,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 8132,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6062,
+          "thinkingTokens": 2035,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6062,
+          "webSearchRequests": 0,
+          "costUSD": 0.211144
+        }
+      },
+      "client_result_id": "14ce46e8-b297-4f5c-8ef0-09adb64562ab",
+      "client_duration_ms": 65512,
+      "elapsed_seconds": 67.305,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6062,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 8132,
+        "output_tokens_details": {
+          "thinking_tokens": 2035
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6062,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 8132,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6062,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6062
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "9bf6d310ffca7693da61601564ee3780eed4156f3eae5a2067a011217a777f8e",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "eb319a64-2a6a-4d0f-8f43-914e7a06a4c5",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:14:48.272776+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_1.md": "151a2777a2b4ead12851bb4460e29c0cc5c50199c067d220ff63e49fe699f1a7"
+      },
+      "output_sha256": "06bb6b0cdc30c845b8129a6677243238ef570b5fcf060498500a40a56d938eeb",
+      "provider_output_sha256": "a4047bfa55c2461d8026835eb86ba0a9a6e3aa7b92043fea7b25e00df99056b7",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 1,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 8193,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5837,
+          "thinkingTokens": 2630,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5837,
+          "webSearchRequests": 0,
+          "costUSD": 0.21056400000000003
+        }
+      },
+      "client_result_id": "fd0ba27b-450b-4b5f-aa3c-121c0f704571",
+      "client_duration_ms": 67763,
+      "elapsed_seconds": 69.238,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5837,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 8193,
+        "output_tokens_details": {
+          "thinking_tokens": 2630
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5837,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 8193,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5837,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5837
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "4f93752625e10638bf5f1ce94ed92682c16d7413db719ceefa1f11e75f326693",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "895713c0-5393-474a-91cf-17a95ab47c7b",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:14:49.588996+00:00",
+      "input_sha256": {
+        "packet_2.md": "77d7bc07379249c8730256402396598b3310fa06437e5d78af524a19b98f4ee5",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "dd574beb58a19d15a4537bd2c4de788fe79cddd239b0358ea6a72d569bf5adc9",
+      "provider_output_sha256": "46bcab6a9a5ff2d58d65f7fdcd69e55f4d61d1cf6afbaf36fd3142d3e43e5c0d",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 2,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "49e526b43354c2604d2afe519cb14afc89557a1425cb4af3fc190c844cd48319"
+      },
+      "client_duration_seconds": 94.077375,
+      "elapsed_seconds": 98.843,
+      "usage": {
+        "input_tokens": 5630,
+        "output_tokens": 13423,
+        "thinking_tokens": 9076,
+        "cache_read_tokens": 7846,
+        "total_tokens": 19053
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "49e526b43354c2604d2afe519cb14afc89557a1425cb4af3fc190c844cd48319",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "61b3fccb-4e3b-4fe3-b093-6a31e95becff",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:14:49.589058+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_1.md": "151a2777a2b4ead12851bb4460e29c0cc5c50199c067d220ff63e49fe699f1a7"
+      },
+      "output_sha256": "d0ac1c1b33dc3f6c2be024476ef5dd809d856f39174e00bab3281d26ac0818ee",
+      "provider_output_sha256": "cf3f8dfefb76469b6d00ce05fb8db16046a4e4c5ea817cacc90964fa0c721038",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 1,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "0ee6e297dfd09eafcbdfcbbd9e9a3dd598f508e2c0f3539708088571a13c76f1"
+      },
+      "client_duration_seconds": 95.465095,
+      "elapsed_seconds": 99.737,
+      "usage": {
+        "input_tokens": 5525,
+        "output_tokens": 13583,
+        "thinking_tokens": 9253,
+        "cache_read_tokens": 7841,
+        "total_tokens": 19108
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "0ee6e297dfd09eafcbdfcbbd9e9a3dd598f508e2c0f3539708088571a13c76f1",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "1e985d2d-ac89-406a-b149-f892c57e0004",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:14:49.589164+00:00",
+      "input_sha256": {
+        "packet_3.md": "0ee804614d0e7ac1371895a6e1d23795e527c8d9c74bd8c55b789e2e25d4a14b",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "e91861645820688d4cfc6371f757896066aa26b7564d54769ae83e7592f39cb6",
+      "provider_output_sha256": "d5df24429614ad1315c3db20745cbbf7068375473e938018eec2e763b1ce2f78",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 3,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "2e0d077b05b40eb83aa43c02734383e53b1d426f7cfa0330a6b76e119afb9194"
+      },
+      "client_duration_seconds": 97.78038,
+      "elapsed_seconds": 101.858,
+      "usage": {
+        "input_tokens": 13580,
+        "output_tokens": 14569,
+        "thinking_tokens": 10050,
+        "cache_read_tokens": 0,
+        "total_tokens": 28149
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "2e0d077b05b40eb83aa43c02734383e53b1d426f7cfa0330a6b76e119afb9194",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "8e5da10a-b4d6-456f-bab0-c0eb241e8189",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:15:34.461841+00:00",
+      "input_sha256": {
+        "packet_4.md": "726e2f6d00c6a53e90c6ceb29a6289277503b8e85be0d8125586b5c3fe83a069",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "d1550d3713568c262e30b1310189149d19d593bb0388db9ad9d7b76b1caa2d66",
+      "provider_output_sha256": "cc079f40af98c2319f51b0b36ba1aef33e497c1b4fa19bb98db7092afe7ac115",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 4,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 8419,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5990,
+          "thinkingTokens": 2675,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5990,
+          "webSearchRequests": 0,
+          "costUSD": 0.21630799999999997
+        }
+      },
+      "client_result_id": "6cca11c0-3472-4881-bd9d-5fe8c6587665",
+      "client_duration_ms": 66787,
+      "elapsed_seconds": 67.197,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5990,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 8419,
+        "output_tokens_details": {
+          "thinking_tokens": 2675
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5990,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 8419,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5990,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5990
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "d70a58c1a7e0d4d75ea0f131af2b143754bad6770217549d58b2f768f25235a8",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "4cc35936-75af-4fb3-8bbe-323019ea1846",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:15:57.630052+00:00",
+      "input_sha256": {
+        "packet_6.md": "0fbab8a9e22f3149cf01cdc184c4377db07b4446668f872abd2e1b67fcc8b57e",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "f46473636355c45c85b6124f638a78ba7a964107b8c78a86cbb9cfc1ce0848ad",
+      "provider_output_sha256": "8bc81f084626b08116e3e6c73d7c7d575923e0e433d92d37ce95799cbce0931c",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 6,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6141,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5948,
+          "thinkingTokens": 1489,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5948,
+          "webSearchRequests": 0,
+          "costUSD": 0.170412
+        }
+      },
+      "client_result_id": "a9acd6c5-9f30-4fbe-88ee-fe50f2675d71",
+      "client_duration_ms": 48064,
+      "elapsed_seconds": 48.464,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5948,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6141,
+        "output_tokens_details": {
+          "thinking_tokens": 1489
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5948,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6141,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5948,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5948
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "71ff6e68a52fcac6f7b2065f2fb60683e8b70196478ddc468b7bb8d6132d46e2",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "e6982c51-c90a-4b5d-8cb7-2e6f139031d4",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:15:55.726589+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_5.md": "a358c3cfff29587d0546fe3cdfa55170a13bd4288916b2c504665e3f5f81f490"
+      },
+      "output_sha256": "0f29833ce681b67e339f3bfefa3d9ca9d26a73a068cfa4600ba99507fe1b1118",
+      "provider_output_sha256": "345f0adc52b49ae48c96789bf7d630249a8bdeab15619d7feb799e2237dacf77",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 5,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 7437,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5843,
+          "thinkingTokens": 1650,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5843,
+          "webSearchRequests": 0,
+          "costUSD": 0.19549200000000003
+        }
+      },
+      "client_result_id": "9e4cbb74-d5a2-4757-b08d-e24271b894be",
+      "client_duration_ms": 58592,
+      "elapsed_seconds": 59.01,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5843,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7437,
+        "output_tokens_details": {
+          "thinking_tokens": 1650
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5843,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7437,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5843,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5843
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "c2bad38b38527da952a5c73c923037863dfdb2fbc38105b944533565b9f862cd",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "130864ac-a89c-4719-a984-5158c3b0c24f",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:16:41.798940+00:00",
+      "input_sha256": {
+        "packet_7.md": "2660241c0c1e21a75fcf294759fb6815330ecb34ecbdd373a33a4b918bf4cbde",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "063629e9b7b6ea2499977a5497e6d551bb12db1d3d2b14db8e0d7c029816c92a",
+      "provider_output_sha256": "eccd5063135b05bb5d2482a771f29e5ea1fb2353213134be123576ab99ff1c7f",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 7,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5978,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5953,
+          "thinkingTokens": 1276,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5953,
+          "webSearchRequests": 0,
+          "costUSD": 0.167192
+        }
+      },
+      "client_result_id": "04ec5334-ac68-464b-ac39-4a5b56cc60d6",
+      "client_duration_ms": 47981,
+      "elapsed_seconds": 48.526,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5953,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5978,
+        "output_tokens_details": {
+          "thinking_tokens": 1276
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5953,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5978,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5953,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5953
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "d6889ea2f049aa0d7a2b0b1f51e5eaab315d02aaf565fa0ead0e6d28868a30dc",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "fee1b773-83a5-4979-a00b-29fb13db02cf",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:16:46.228251+00:00",
+      "input_sha256": {
+        "packet_8.md": "4a88c0acc08eb57da0ddb00fca4ed584a15887f5303e866f916fce3a3ef6555e",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "635cb3942a5814ac84d6631166c12a6f6afa9dc78b5fa8c7404d6fa06be265d7",
+      "provider_output_sha256": "50a39bac34324011e8421b795e769fa30b1395d3424168d19730a59e4b297598",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 8,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6973,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6103,
+          "thinkingTokens": 1087,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6103,
+          "webSearchRequests": 0,
+          "costUSD": 0.18829200000000001
+        }
+      },
+      "client_result_id": "c765d3eb-e263-46f6-9bf7-3e87268e2dcb",
+      "client_duration_ms": 54073,
+      "elapsed_seconds": 54.491,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6103,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6973,
+        "output_tokens_details": {
+          "thinking_tokens": 1087
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6103,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6973,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6103,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6103
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "8efe332e041d272d0c5dbeab3de097a0c9a05b3afb79a8e104317d99464ec30e",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "5ca3d31a-87b9-48e3-b8e0-34fe45d57e96",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:16:54.878689+00:00",
+      "input_sha256": {
+        "packet_9.md": "f998357c3794f2a6b8741e38c7fe2b8ebb659ccd4b7d033531bc530f3ffd672b",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "d20c75a2fe047674fa48eb56a1d36136e0ab7b8eb7ead9f9881c7bb9943c5a8d",
+      "provider_output_sha256": "d42dcb6d274c6c86225c58667977d539363bfb87f4ee8c6ff8f1fd770e1eded3",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 9,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 8003,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5793,
+          "thinkingTokens": 2123,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5793,
+          "webSearchRequests": 0,
+          "costUSD": 0.20641199999999998
+        }
+      },
+      "client_result_id": "251a43a2-75e7-4ee1-9a34-3c2de91aa586",
+      "client_duration_ms": 65474,
+      "elapsed_seconds": 66.012,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5793,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 8003,
+        "output_tokens_details": {
+          "thinking_tokens": 2123
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5793,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 8003,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5793,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5793
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "a3a4939d6a33febaf58fd95b0dc1c48231528a39baeb00fbe508569793133a77",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "7364c928-3575-43a2-bf15-8e3598b17526",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:17:30.469858+00:00",
+      "input_sha256": {
+        "packet_10.md": "0c3284d9c70651e3753ddb1f394dad814e6499d298880f9af8b90389962884b7",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "548d260efe7b08718dea0d75a836f01b2cc5eb40d5d9fae42f6ad83c27c8aefe",
+      "provider_output_sha256": "45b1dcb475ccae52bd5c9642722a73572c31549c9c0e9461584d6a94efcf735d",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 10,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5780,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6028,
+          "thinkingTokens": 1272,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6028,
+          "webSearchRequests": 0,
+          "costUSD": 0.163832
+        }
+      },
+      "client_result_id": "f876e0ad-8f91-4103-9650-68b04d8b2ca1",
+      "client_duration_ms": 44811,
+      "elapsed_seconds": 45.217,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6028,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5780,
+        "output_tokens_details": {
+          "thinking_tokens": 1272
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6028,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5780,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6028,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6028
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "c12944847ef1e8f302d986dacdc8e903836ee7e7b4b1cb2d035d4d17db61b005",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "42b66684-0c4a-4627-8756-8b1fb055e753",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:16:29.508360+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_5.md": "a358c3cfff29587d0546fe3cdfa55170a13bd4288916b2c504665e3f5f81f490"
+      },
+      "output_sha256": "bedaf21548ab49063940a6301f466220ad07a6a90ececbe49b58adccaa49cbbd",
+      "provider_output_sha256": "8efc4d874a6aa33d6d77bf92e094ced43f6cad07c3958c387fc72443f75e3f3b",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 5,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "e536959aea2d64d6cc310d04f4526ee86d5552ebb5da8846e264f6b3fb6a68fc"
+      },
+      "client_duration_seconds": 108.486698,
+      "elapsed_seconds": 111.999,
+      "usage": {
+        "input_tokens": 5565,
+        "output_tokens": 15675,
+        "thinking_tokens": 11206,
+        "cache_read_tokens": 7842,
+        "total_tokens": 21240
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "e536959aea2d64d6cc310d04f4526ee86d5552ebb5da8846e264f6b3fb6a68fc",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "93e3e607-44ef-40e3-a0d5-894064620e1a",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:17:40.848860+00:00",
+      "input_sha256": {
+        "packet_11.md": "7604b3d5535c4092643304ad75c5024fcdc235808fa7399e8bd4e4c5fa6eff55",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "03374a2cc6b294b8ba1a2d41b02e999f6c85f7dbcb3744feffd6ec28e2ebbdc3",
+      "provider_output_sha256": "d9495bbfa1cccca7dccdf9932365fb9775ed90463f4dde4cdc04d8a9e50f9b48",
+      "items": {
+        "links": 1,
+        "frames": 20
+      },
+      "packet": 11,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 7057,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 8255,
+          "thinkingTokens": 2365,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 8255,
+          "webSearchRequests": 0,
+          "costUSD": 0.20718799999999998
+        }
+      },
+      "client_result_id": "dd018589-f5ed-4eff-9b5b-38da5590ebea",
+      "client_duration_ms": 56371,
+      "elapsed_seconds": 56.835,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 8255,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7057,
+        "output_tokens_details": {
+          "thinking_tokens": 2365
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 8255,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7057,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 8255,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 8255
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "52ce74ff237a1877cf9a117add549cb408f592905fcac01dd5ffa2a53e8ec3b1",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "dec53a63-e94e-4be6-acf7-1ef60faec8e3",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:18:01.040141+00:00",
+      "input_sha256": {
+        "packet_12.md": "a9f7b388ee15a4cc8800e36c6280c16ad622a0c286aea06191371d9bc7e139db",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "d26321dce0b5993caf868ac6ad1fd57dc6722f3feb9dc1e0eac2b1a53a5bea34",
+      "provider_output_sha256": "f3172e17403e61139ffa93c854eea409165bb07738bd2fe19c5b509dc1861fe1",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 12,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5557,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6139,
+          "thinkingTokens": 312,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6139,
+          "webSearchRequests": 0,
+          "costUSD": 0.16026
+        }
+      },
+      "client_result_id": "a20ce030-450b-4464-a1c2-d8ebdd264309",
+      "client_duration_ms": 43772,
+      "elapsed_seconds": 44.322,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6139,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5557,
+        "output_tokens_details": {
+          "thinking_tokens": 312
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6139,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5557,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6139,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6139
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "d2715f7f811e2771fa4bd1dc292ba5884063248f388f69610c2ffc53c466a97b",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "5226e056-fee6-4c99-aeaa-eaba77183a35",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:16:28.635823+00:00",
+      "input_sha256": {
+        "packet_4.md": "726e2f6d00c6a53e90c6ceb29a6289277503b8e85be0d8125586b5c3fe83a069",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "6cafd51373afd71c9a99c0f03b19031666a221920121bad1cb1e3fb5463a22c2",
+      "provider_output_sha256": "4e51fb14e30bc69e2bb8a81d2139b8f2e8c13d3e90190bda5ef3336cfe4e2ec6",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 4,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "75df2ae10ff914e488d57b218fd5b9efb54972a81a73f4047990780de3011cc4"
+      },
+      "client_duration_seconds": 135.305063,
+      "elapsed_seconds": 138.945,
+      "usage": {
+        "input_tokens": 5620,
+        "output_tokens": 17685,
+        "thinking_tokens": 13087,
+        "cache_read_tokens": 7842,
+        "total_tokens": 23305
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "75df2ae10ff914e488d57b218fd5b9efb54972a81a73f4047990780de3011cc4",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "93098023-68a3-4a0b-8331-71e66c1be729",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:16:31.633302+00:00",
+      "input_sha256": {
+        "packet_6.md": "0fbab8a9e22f3149cf01cdc184c4377db07b4446668f872abd2e1b67fcc8b57e",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "d011d3c756f781f9f401f16de149fee2b1ff3620a6d055c1e06d992b0eefb494",
+      "provider_output_sha256": "7b8581b1c4efa0b8676c20dafb544052862cb7389378ba2dcf944828afa67825",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 6,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "d68f2726784c9489ad3bb5ba005cb647a434730c1a7bc5a936602c5c1ef4e692"
+      },
+      "client_duration_seconds": 137.647614,
+      "elapsed_seconds": 141.228,
+      "usage": {
+        "input_tokens": 5609,
+        "output_tokens": 17374,
+        "thinking_tokens": 12967,
+        "cache_read_tokens": 7842,
+        "total_tokens": 22983
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "d68f2726784c9489ad3bb5ba005cb647a434730c1a7bc5a936602c5c1ef4e692",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "7f4edf33-b18d-4762-89ee-2e3dc1062800",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:18:15.809335+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_13.md": "a9544a3ee56a724f04aadcf90a4355e6e460568b3cd9aa5323c15b6f6b1f29b7"
+      },
+      "output_sha256": "1ee114ad6cb73a0610d6a6dbf350cde5221bb92bf4a6f36d1b1b66dcb7cde07c",
+      "provider_output_sha256": "508a76e3c766133f4383e076e2441b0da04bf6f744bdbf26e6f3c3bb82659227",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 13,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 7664,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6232,
+          "thinkingTokens": 1812,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6232,
+          "webSearchRequests": 0,
+          "costUSD": 0.203144
+        }
+      },
+      "client_result_id": "8a5e5685-6569-40a8-91fb-13a331cbd3e1",
+      "client_duration_ms": 60211,
+      "elapsed_seconds": 60.614,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6232,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7664,
+        "output_tokens_details": {
+          "thinking_tokens": 1812
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6232,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7664,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6232,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6232
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "9d5cc0843598829ca08c3431c09ae57c9b8b489f5e53f93c0c78989f51ec3799",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "b7a65e04-6cb9-4b92-9d6b-c3172954b10f",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:18:45.490130+00:00",
+      "input_sha256": {
+        "packet_15.md": "3a51255678ecd211fd3d07fddd5c3725b99ec20e0730efc86c5d9ecde10020a3",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "8fda3ab267c7dcda2c0976b096abac9d4c04cd593112082e029de41727b2e2ac",
+      "provider_output_sha256": "5932a1b4d54c9737a3e7470d8d1cb2ceb7d3bd0056bb53178580db249f992647",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 15,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5687,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5943,
+          "thinkingTokens": 833,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5943,
+          "webSearchRequests": 0,
+          "costUSD": 0.161292
+        }
+      },
+      "client_result_id": "3305ce5a-d62f-4836-84fb-628f7d9a2080",
+      "client_duration_ms": 44760,
+      "elapsed_seconds": 45.151,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5943,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5687,
+        "output_tokens_details": {
+          "thinking_tokens": 833
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5943,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5687,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5943,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5943
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "bd28efa06e9e015f0d5352da87341f3d0007be8063eafa8d26be4bfe2889b4e9",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "7eacd17c-24f4-4733-897f-1f03c1ffcdf3",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:18:37.819359+00:00",
+      "input_sha256": {
+        "packet_14.md": "72f59ee3ab817b55d744dba1b30115c744b5eeea3a75c40af63fbba75aa7186f",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "b93904c3191e735c014dedf3cddc7f9b214304ca3e8124905a06510c6817f3fd",
+      "provider_output_sha256": "7b491d0142fcac5430ae78182bf4aec72b350e3683d6c7bbfd2db3fc46ff7cb4",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 14,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6839,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5618,
+          "thinkingTokens": 822,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5618,
+          "webSearchRequests": 0,
+          "costUSD": 0.181732
+        }
+      },
+      "client_result_id": "70435826-e11f-4f87-a34f-717c90c7f9d2",
+      "client_duration_ms": 53587,
+      "elapsed_seconds": 54.025,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5618,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6839,
+        "output_tokens_details": {
+          "thinking_tokens": 822
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5618,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6839,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5618,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5618
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "3de4faa805bace618aa63446897fb3f5053bb99d56853021ef25e909e3d69951",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "9d577a55-ce58-4efb-b083-d72970792ed1",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:18:21.690069+00:00",
+      "input_sha256": {
+        "packet_7.md": "2660241c0c1e21a75fcf294759fb6815330ecb34ecbdd373a33a4b918bf4cbde",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "8e86b72a7998a58c6718d56e8619f6de0bb373f7cc202a593e9fe76b49be1817",
+      "provider_output_sha256": "29d245a3ffda99c2d5393eb878d140b4b213c8c10201843bfe50395fdd12ac12",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 7,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "fc97f2e4859a99353f591e145f75de7546a10f6544d5f84f9e97049d45c6b649"
+      },
+      "client_duration_seconds": 100.674162,
+      "elapsed_seconds": 103.961,
+      "usage": {
+        "input_tokens": 13454,
+        "output_tokens": 14378,
+        "thinking_tokens": 9995,
+        "cache_read_tokens": 0,
+        "total_tokens": 27832
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "fc97f2e4859a99353f591e145f75de7546a10f6544d5f84f9e97049d45c6b649",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "bd299127-5fc3-430e-8fb6-feaa72012ce4",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:19:16.568631+00:00",
+      "input_sha256": {
+        "packet_16.md": "61897b37b7854219e3c5d5e64cf455939434b2d3ba3b251db9676b3facd1e3d2",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "88d99af764ad8fb9077451519f04a744523a136ccd7f0ac66edca4ce0133e9ef",
+      "provider_output_sha256": "65e45e1f904ca878af7beac5959f8b131d7a2c23bf28f94aeb4a92cc5aa4c2ec",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 16,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5942,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6020,
+          "thinkingTokens": 1265,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6020,
+          "webSearchRequests": 0,
+          "costUSD": 0.167008
+        }
+      },
+      "client_result_id": "82cf5e65-1e0e-496f-a1cf-cf5cdf297710",
+      "client_duration_ms": 49030,
+      "elapsed_seconds": 49.346,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6020,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5942,
+        "output_tokens_details": {
+          "thinking_tokens": 1265
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6020,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5942,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6020,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6020
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "61087d16765306839b1bc71de904ef92f10e3ae4d2d4da7e2a990d129bf236a9",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "e84a8f24-2e9c-42a1-a61d-31db64de8bf8",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:19:31.980252+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_18.md": "2bbc5db3adaccdd2c4b07ef555e9f40d33a506bcbb987db38aaac6426a40b60b"
+      },
+      "output_sha256": "a9faccd007cfa20822ecd46aeb44dafa39e3775858cf88b871b080984359688d",
+      "provider_output_sha256": "570a95eed7b2a290300dbe55bf0643437a7ae7c6cfc1e9a66d60dd5e00c000c6",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 18,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6056,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6338,
+          "thinkingTokens": 1421,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6338,
+          "webSearchRequests": 0,
+          "costUSD": 0.17183199999999998
+        }
+      },
+      "client_result_id": "42054c00-4566-48ac-89d4-2827116dcdf8",
+      "client_duration_ms": 48964,
+      "elapsed_seconds": 49.283,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6338,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6056,
+        "output_tokens_details": {
+          "thinking_tokens": 1421
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6338,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6056,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6338,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6338
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "d4235a5293579e03cd7a9d4dd56d9676c357ad86954f53fb019f7d14b0cdb42e",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "72ae5381-d6cb-48e2-b89a-eb0e1a4a8b4f",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:19:30.783818+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_17.md": "003b806c3aa717ee662fd6e8f439b15964befdab7086c0ab406e1e7fdbd83f7b"
+      },
+      "output_sha256": "1c04e1c70976cbc37db7dd458d141717b79983402edd202fddd02dacfd7e2a26",
+      "provider_output_sha256": "7f0fce713014bc08671a9e536620619baa5dab555de23a66a5da9b11663eefe3",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 17,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6179,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5967,
+          "thinkingTokens": 1293,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5967,
+          "webSearchRequests": 0,
+          "costUSD": 0.17132399999999998
+        }
+      },
+      "client_result_id": "3fe17d77-f476-45ed-89ba-cc6c788617cc",
+      "client_duration_ms": 50650,
+      "elapsed_seconds": 51.087,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5967,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6179,
+        "output_tokens_details": {
+          "thinking_tokens": 1293
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5967,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6179,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5967,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5967
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "89272d49a4683f653915f37e0a8ed9eb0f73cfb0bb2b3c4f8de88df15f496b36",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "9db5b682-4ad2-4d97-a698-a4f7941328bb",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:18:47.760947+00:00",
+      "input_sha256": {
+        "packet_8.md": "4a88c0acc08eb57da0ddb00fca4ed584a15887f5303e866f916fce3a3ef6555e",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "3332fadb8dcfb689147178305b889df0f63485c867efb465478095f01b357c2c",
+      "provider_output_sha256": "c96141499f4a0add53a5eefe76adf202f7ef150ab1b1fcf9d1c0ccd50481fef3",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 8,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "5c520721c5d4c486f910979b87bb26a7535bb8955a099c521aa22250597d01a0"
+      },
+      "client_duration_seconds": 118.489681,
+      "elapsed_seconds": 121.9,
+      "usage": {
+        "input_tokens": 5692,
+        "output_tokens": 17035,
+        "thinking_tokens": 12280,
+        "cache_read_tokens": 7842,
+        "total_tokens": 22727
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "5c520721c5d4c486f910979b87bb26a7535bb8955a099c521aa22250597d01a0",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "ce193123-5ad6-42cf-af16-3c460f223817",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:18:53.046481+00:00",
+      "input_sha256": {
+        "packet_9.md": "f998357c3794f2a6b8741e38c7fe2b8ebb659ccd4b7d033531bc530f3ffd672b",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "a360c3c4321ad2a9e06a78a6512f3537f83498a3cd7fa164105f675e440cb1a1",
+      "provider_output_sha256": "dcbeaff2b5ab7f1e5c2af4c2da3d37aa045b4db579f220cb2e277f832a626d75",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 9,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "a2cca642cfebb458e7f6a9fbab6da650dde0ef56921b7e7980a61731316622bb"
+      },
+      "client_duration_seconds": 114.860518,
+      "elapsed_seconds": 117.881,
+      "usage": {
+        "input_tokens": 5544,
+        "output_tokens": 15268,
+        "thinking_tokens": 10722,
+        "cache_read_tokens": 7846,
+        "total_tokens": 20812
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "a2cca642cfebb458e7f6a9fbab6da650dde0ef56921b7e7980a61731316622bb",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "a49846ff-b755-4613-ab8c-ea7b8bbbeeee",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:20:06.050558+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_19.md": "167fbec4b9e681caba7cfa5012fcbf042c7bf2ac3ccf638a30b0f91bfdb05ce5"
+      },
+      "output_sha256": "6ec8b253bc91a846491dcd43037b219a85a8ed9f5bc3f483e04a72090025ef51",
+      "provider_output_sha256": "10b698f80a7ba181f8661f985ae78441c0797dcb13fa089ddc790f94d25c19f3",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 19,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 7496,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6038,
+          "thinkingTokens": 1925,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6038,
+          "webSearchRequests": 0,
+          "costUSD": 0.19823200000000002
+        }
+      },
+      "client_result_id": "18bcf794-9413-42a1-9cb5-d19d67fc39e6",
+      "client_duration_ms": 58874,
+      "elapsed_seconds": 59.351,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6038,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7496,
+        "output_tokens_details": {
+          "thinking_tokens": 1925
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6038,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7496,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6038,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6038
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "b80952df8a272afee7f9419766f414954608b8c959ad8f18bafd34676df8ae84",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "00312010-1505-46ad-a284-a6dd95e8e3ef",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:20:21.990320+00:00",
+      "input_sha256": {
+        "packet_21.md": "64d268cb1e08a4111b214dd3938176cd8a4cdd1a5a08bcb423f15ce39b165600",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "a9412d95115270d0818cb91ffaf43ca51477218fa2e3419d97b83106d08ef1c9",
+      "provider_output_sha256": "2cdc2d92d6c44a4bc7c02658d67a2052aed43b9dfb4d28b54b1ad7135615e095",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 21,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5757,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6036,
+          "thinkingTokens": 889,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6036,
+          "webSearchRequests": 0,
+          "costUSD": 0.16343599999999997
+        }
+      },
+      "client_result_id": "73b39982-e32e-4f8b-a8c3-025e08a08dd8",
+      "client_duration_ms": 44721,
+      "elapsed_seconds": 45.413,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6036,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5757,
+        "output_tokens_details": {
+          "thinking_tokens": 889
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6036,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5757,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6036,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6036
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "b48f8b52b8e5508285b3861a9235b19ed1dfbed4e940c87e945e5f4fffdab368",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "64a71982-6725-44ec-a116-5072290ec40d",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:20:21.388309+00:00",
+      "input_sha256": {
+        "packet_20.md": "94f97ae493c6424fb2839053b6865565e5649bee0f0cc3f6499d3a899be5c685",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "75fd019ccf0c3b4b116976194b553fcf84063b98aa797d7f9966aa3a4caf0afd",
+      "provider_output_sha256": "63e46e2d91a95fb7acec06e3e913afd943c4d939fb1f3549435d022d884530ad",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 20,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5965,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5929,
+          "thinkingTokens": 1271,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5929,
+          "webSearchRequests": 0,
+          "costUSD": 0.16674
+        }
+      },
+      "client_result_id": "24dd5ccd-3186-4469-9c22-d4342b012536",
+      "client_duration_ms": 48211,
+      "elapsed_seconds": 48.909,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5929,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5965,
+        "output_tokens_details": {
+          "thinking_tokens": 1271
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5929,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5965,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5929,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5929
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "1a10f901bb811129507f64aa69c1a96cceb5ba1688bd792e70ecdca26b636284",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "e3b5be24-e772-44bc-a9da-ff278734ea3e",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:20:05.846786+00:00",
+      "input_sha256": {
+        "packet_10.md": "0c3284d9c70651e3753ddb1f394dad814e6499d298880f9af8b90389962884b7",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "cfff6367d3b75e90116e7f085804ae5ff17c50d21123d00fcb3db6a7e70950a5",
+      "provider_output_sha256": "f7e693f5ec228a0204b0c298d7c2ed8fd2be6a7d14e6feed795843892e1f0895",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 10,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "b5b16c263bb60cb9d310dff72555bdcbeae9c64228f9e8d3cf14c73883fa6348"
+      },
+      "client_duration_seconds": 115.471968,
+      "elapsed_seconds": 118.638,
+      "usage": {
+        "input_tokens": 5651,
+        "output_tokens": 16724,
+        "thinking_tokens": 12230,
+        "cache_read_tokens": 7841,
+        "total_tokens": 22375
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "b5b16c263bb60cb9d310dff72555bdcbeae9c64228f9e8d3cf14c73883fa6348",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "d3018114-3e19-4b32-a2c8-a7090c79e357",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:21:07.532460+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_23.md": "cbf34be0e618bb0aba0d0090f11966b41559d7ec24a579f384836419702a936b"
+      },
+      "output_sha256": "b57afe8c74a4fe7f9229a8efa9445a986bd854f9e39baa9b219f03470b03277c",
+      "provider_output_sha256": "ddbee2061e4533e17daae244f578c1e1f4e516f91f7913ae8e744f35720b3c86",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 23,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 7353,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6048,
+          "thinkingTokens": 2365,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6048,
+          "webSearchRequests": 0,
+          "costUSD": 0.19545200000000001
+        }
+      },
+      "client_result_id": "6b1042fe-bba5-4feb-a641-1073b698a27b",
+      "client_duration_ms": 61582,
+      "elapsed_seconds": 61.969,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6048,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7353,
+        "output_tokens_details": {
+          "thinking_tokens": 2365
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6048,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7353,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6048,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6048
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "09e116fa165fa58285b5f8110a8046a9d0935021045913882cc1a8cce31324ac",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "3b74211b-1ff4-4259-bdd5-eb6aa2976fcc",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:21:10.419792+00:00",
+      "input_sha256": {
+        "packet_24.md": "a7d64c06e9bd0eb45dacaa8267bb6d340304a733ff9dff96811bd531cef671ad",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "ad8d9fbc8ef07038221b2f616a17c092c95b6af3f9d72cd20207a790d9942336",
+      "provider_output_sha256": "fc5ab0ddfff8baec85c7ca8c258d19cdc756c82f3814664af8a4871e412e06e7",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 24,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 7998,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6062,
+          "thinkingTokens": 2116,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6062,
+          "webSearchRequests": 0,
+          "costUSD": 0.20846399999999998
+        }
+      },
+      "client_result_id": "1c378570-0c70-45cf-8b57-f989c976d4dc",
+      "client_duration_ms": 65762,
+      "elapsed_seconds": 66.191,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6062,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7998,
+        "output_tokens_details": {
+          "thinking_tokens": 2116
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6062,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7998,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6062,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6062
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "3936c81abf5476ba44b2fd5358028fda79bcde655d4e5d721d683e041789be86",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "8d227259-1f6b-47c5-9ff5-dbc09fcaaa04",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:21:05.541081+00:00",
+      "input_sha256": {
+        "packet_22.md": "829d92fe9bd500d8f50e0e4a8bd5a3f6f878dcc4aea7fbba59fc89e5e30cdb33",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "e1b77118ad2e1cae206827130f2dc821c3e2b83cff06151a6b5ad47ac965b41a",
+      "provider_output_sha256": "9a97c6e833440fc2a38aaa960b3462e63302209bfb139cddb408060493e2ccdd",
+      "items": {
+        "links": 1,
+        "frames": 20
+      },
+      "packet": 22,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 9720,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 14062,
+          "thinkingTokens": 3536,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 14062,
+          "webSearchRequests": 0,
+          "costUSD": 0.306904
+        }
+      },
+      "client_result_id": "fc2ee9fe-f35c-4f62-ba52-75cae39cdf80",
+      "client_duration_ms": 81117,
+      "elapsed_seconds": 81.806,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 14062,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 9720,
+        "output_tokens_details": {
+          "thinking_tokens": 3536
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 14062,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 9720,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 14062,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 14062
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "00654b94a1d3e1f302b553b08bcb73a3a11a2e81e3d312f200001ae87f558edd",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "74b96d57-2f22-45cd-8d3a-06c7896fe0f2",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:20:51.094644+00:00",
+      "input_sha256": {
+        "packet_12.md": "a9f7b388ee15a4cc8800e36c6280c16ad622a0c286aea06191371d9bc7e139db",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "73a071f5b28702440331102af39f930fab8b55f4ad921f73382391ea575f17c6",
+      "provider_output_sha256": "45b14c360956bf1a65c547d791a17384279317dfae0fb0618ced68471d782a6f",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 12,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "fabe96ca62d49efbfd968617ed97718f03c80e3b69e00ede0be0f43e282b9666"
+      },
+      "client_duration_seconds": 124.018612,
+      "elapsed_seconds": 127.11,
+      "usage": {
+        "input_tokens": 13548,
+        "output_tokens": 17847,
+        "thinking_tokens": 13137,
+        "cache_read_tokens": 0,
+        "total_tokens": 31395
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "fabe96ca62d49efbfd968617ed97718f03c80e3b69e00ede0be0f43e282b9666",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "c7ecdd98-a02c-4dae-b203-5e153107d3b3",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:22:09.640493+00:00",
+      "input_sha256": {
+        "packet_25.md": "30e31065fbe29f60eddbf8fda27224dce1f86d9fe06aa835090dd4f4b87a0b14",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "83218e9aa338478a2b3acf1fcc3ad750066f6d3df9900e5760904e8e8f058534",
+      "provider_output_sha256": "8a2ab5c8c172b752d816f04a86488a520dcefab956b95221d0bdfb10d72e14a5",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 25,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6305,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5838,
+          "thinkingTokens": 1417,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5838,
+          "webSearchRequests": 0,
+          "costUSD": 0.172812
+        }
+      },
+      "client_result_id": "4dcd8f71-c608-47bc-a8de-def38a954555",
+      "client_duration_ms": 51887,
+      "elapsed_seconds": 52.455,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5838,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6305,
+        "output_tokens_details": {
+          "thinking_tokens": 1417
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5838,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6305,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5838,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5838
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "ba151193f7ecfb6f511eb1331926ebac3e3e7182ff35673b4cabc1bb2b89cf84",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "3b300f81-535d-42e4-9fb5-a68af22b0300",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:20:49.832571+00:00",
+      "input_sha256": {
+        "packet_11.md": "7604b3d5535c4092643304ad75c5024fcdc235808fa7399e8bd4e4c5fa6eff55",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "56656e09ac49de72df8512769215a4122d4fcc4b98deef0e83cda812c70858a0",
+      "provider_output_sha256": "1a659de2c9227fadbbf354badfc5874867af81f3983f27ca0e08daf13c89fbec",
+      "items": {
+        "links": 1,
+        "frames": 20
+      },
+      "packet": 11,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "475637ddc33ac2ecb5ab3b296da59abb41c822608cbbf25b033ab6f8d70c55a8"
+      },
+      "client_duration_seconds": 146.476564,
+      "elapsed_seconds": 149.732,
+      "usage": {
+        "input_tokens": 6993,
+        "output_tokens": 20128,
+        "thinking_tokens": 15344,
+        "cache_read_tokens": 7842,
+        "total_tokens": 27121
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "475637ddc33ac2ecb5ab3b296da59abb41c822608cbbf25b033ab6f8d70c55a8",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "1f02e70f-3cc0-4cbc-a7b9-de0afaff2886",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:22:16.740777+00:00",
+      "input_sha256": {
+        "packet_26.md": "efcccabc1f111cb1367ccb7788f194ffc85873eb02006f8183683ac19e749e12",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "aae5048a678f5ff3c82d00605185a0babfde0b765eace9b68a1b92d5de3b587c",
+      "provider_output_sha256": "5895de64d7dc41a66600e42978c859c0660dafc8f67b50ac6262c97d1dc468e0",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 26,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 7964,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5917,
+          "thinkingTokens": 2103,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5917,
+          "webSearchRequests": 0,
+          "costUSD": 0.20662400000000003
+        }
+      },
+      "client_result_id": "4b3357ae-099d-439d-a64f-a1762db06a91",
+      "client_duration_ms": 64956,
+      "elapsed_seconds": 65.408,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5917,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7964,
+        "output_tokens_details": {
+          "thinking_tokens": 2103
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5917,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7964,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5917,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5917
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "25375f09d47193e84c75c25c68bf9ec2236cd00c7038e3335ab8bb1076803fe7",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "95756f91-1879-4198-b937-1b3abbfa2a55",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:22:27.490843+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_27.md": "446af1ace7fee12139e01345e363680fb2fa5da4e048389ee407fe30286130aa"
+      },
+      "output_sha256": "0c8312db3c14ce7298ed97fc164e3907aea7a6e5de1192eb2fa47a5a0b0ac74d",
+      "provider_output_sha256": "c2fca14236040ffc9ed3f4daf19265cac498f1fec543ede90f835170531d1444",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 27,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 7454,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5735,
+          "thinkingTokens": 1693,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5735,
+          "webSearchRequests": 0,
+          "costUSD": 0.194968
+        }
+      },
+      "client_result_id": "7740d125-f97c-4300-b9d2-4d2f0c0fdda4",
+      "client_duration_ms": 57268,
+      "elapsed_seconds": 57.831,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5735,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7454,
+        "output_tokens_details": {
+          "thinking_tokens": 1693
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5735,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7454,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5735,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5735
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "47c8f9c13ec5b68152bc77e923912ba4e01d30551c6a1194d373a71dae908653",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "8213a507-6c9d-4818-b55c-003e0c6b84ae",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:23:02.230248+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_28.md": "c3de8869efd3f0d5569c37379bb560fa711f3da02b898f87067a98a6e12827f1"
+      },
+      "output_sha256": "e9bed236915bcfc022b40d8c8d58e4dea713f33750ccfb11e4f0702cecdc6081",
+      "provider_output_sha256": "a8753df83b24877c8a98db85b6928703ab1820e8f893dc11e4a9bbc148156f16",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 28,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6497,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5941,
+          "thinkingTokens": 1620,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5941,
+          "webSearchRequests": 0,
+          "costUSD": 0.17747600000000002
+        }
+      },
+      "client_result_id": "2c08702a-2c6c-478f-96ed-0b2fe2a32be0",
+      "client_duration_ms": 52119,
+      "elapsed_seconds": 52.511,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5941,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6497,
+        "output_tokens_details": {
+          "thinking_tokens": 1620
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5941,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6497,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5941,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5941
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "92bff8c1f9eb4811c7f309a4947652a3b4984bef520657e1a6ab34ead1677378",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "6d0c918f-bf8e-4f58-95f6-52db9638893a",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:23:22.286374+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_29.md": "c76c73b63aaf70df81a3d68a90216a353e46f00381ed672e83d54fa2ff0eca25"
+      },
+      "output_sha256": "8edc1a623084014e74cff0336209c4a58d90d3a22d46f78753375a751d76fa44",
+      "provider_output_sha256": "2787383a1cb51ab4e9733915a0b0be25ad185de19e718db19b565ac12a9a5541",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 29,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5819,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5707,
+          "thinkingTokens": 1425,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5707,
+          "webSearchRequests": 0,
+          "costUSD": 0.16204400000000002
+        }
+      },
+      "client_result_id": "3ba4f289-ce43-40dd-a176-0715f77e6e27",
+      "client_duration_ms": 46269,
+      "elapsed_seconds": 46.788,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5707,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5819,
+        "output_tokens_details": {
+          "thinking_tokens": 1425
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5707,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5819,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5707,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5707
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "f8fb528208eeaf15eca8f8a00f2c3fb9ddf37272beb608b3f8a7cc8fb8e19e2b",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "709ca77b-8768-4daa-ab6f-bb12d2cea8f5",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:23:25.451734+00:00",
+      "input_sha256": {
+        "packet_30.md": "113a6487930acd1bf8a5d891d404c1537a50b07f812b13bd33b851b0528e6c82",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "28742594019c992e46cc6606d67779eed14b1fbd5b57ede3aecdbc6f3eeb7e93",
+      "provider_output_sha256": "1d913aaceb79c6776dbb0b5c2b2b9ba862951a36dbb0c9ec9ff2966def75a590",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 30,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6846,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6151,
+          "thinkingTokens": 1418,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6151,
+          "webSearchRequests": 0,
+          "costUSD": 0.186136
+        }
+      },
+      "client_result_id": "8832bcce-f531-4e41-a93f-277d1eed687a",
+      "client_duration_ms": 53013,
+      "elapsed_seconds": 53.531,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6151,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6846,
+        "output_tokens_details": {
+          "thinking_tokens": 1418
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6151,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6846,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6151,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6151
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "cb63300052cb2a1cad22c42d91f84c3f8fcd6d69104bef7922c161a1c4fe81d2",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "2dbe69c0-3941-48a0-b488-8019dbea83ff",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:22:04.685053+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_13.md": "a9544a3ee56a724f04aadcf90a4355e6e460568b3cd9aa5323c15b6f6b1f29b7"
+      },
+      "output_sha256": "c8430b8295b4648321ea1760413f8960be784ffc643a59b21ac30154888a9d84",
+      "provider_output_sha256": "de2d80be07c7c626442715826de73dfced7c3a6a2c221c1fcd0a5a236ff04ec1",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 13,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "0a21547b873842e1c8033b3dfb0a2dc775fb9e504ad5caf72e3a4957832a1a80"
+      },
+      "client_duration_seconds": 137.571273,
+      "elapsed_seconds": 140.9,
+      "usage": {
+        "input_tokens": 13565,
+        "output_tokens": 17441,
+        "thinking_tokens": 12687,
+        "cache_read_tokens": 0,
+        "total_tokens": 31006
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "0a21547b873842e1c8033b3dfb0a2dc775fb9e504ad5caf72e3a4957832a1a80",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "0242ff29-9e02-4649-874c-d0fe3137ccbc",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:23:54.891899+00:00",
+      "input_sha256": {
+        "packet_31.md": "20e1451aea95fb9ae8e58fdc9ce2816283a1ce795738e5df47bb11f7c86c7dee",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "0afbac5f70677cbd0ddb8b869c406ac5dc9144be4c5f90d9db86e2a7ec3a1cdf",
+      "provider_output_sha256": "8e60b4bba402c55a80a7663c7bbf4951084376caf68ba9d5bb01e9ff298e2b43",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 31,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5476,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5707,
+          "thinkingTokens": 1132,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5707,
+          "webSearchRequests": 0,
+          "costUSD": 0.155184
+        }
+      },
+      "client_result_id": "d0a9f03f-9aa3-4a28-96aa-40f45f0878b9",
+      "client_duration_ms": 44941,
+      "elapsed_seconds": 45.453,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5707,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5476,
+        "output_tokens_details": {
+          "thinking_tokens": 1132
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5707,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5476,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5707,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5707
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "572ba3f0ee9480ad274ac7334c0bbf11875899af4e693e3c1a87f437386a9a01",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "588d63ea-b0e1-4eb3-bfde-37a172393b90",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:22:58.405878+00:00",
+      "input_sha256": {
+        "packet_14.md": "72f59ee3ab817b55d744dba1b30115c744b5eeea3a75c40af63fbba75aa7186f",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "983aef241c8eeba99377c2717214f318bd9a96869f4bef6eaedeb842bdf44f11",
+      "provider_output_sha256": "2ab593348f41cf29be43a7de8521896d232fc4ab743bc0b0b316ab7b1205e539",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 14,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "f46f9e98ad9af879cf59707d2b2d8cf42ff78c2ec52c6c83ac33f2bb7bffcd35"
+      },
+      "client_duration_seconds": 107.737988,
+      "elapsed_seconds": 111.236,
+      "usage": {
+        "input_tokens": 5453,
+        "output_tokens": 14111,
+        "thinking_tokens": 9634,
+        "cache_read_tokens": 7842,
+        "total_tokens": 19564
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "f46f9e98ad9af879cf59707d2b2d8cf42ff78c2ec52c6c83ac33f2bb7bffcd35",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "aebaeb6f-db35-41b0-8d30-8f87daa6762d",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:24:09.201844+00:00",
+      "input_sha256": {
+        "packet_32.md": "07968e1767845c2b6a672fcd5f2298ca0a611706828299e44feb2624628c4acc",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "9df38a71a680b83df868d0822367217954343f380be762c0f09fee63dc037181",
+      "provider_output_sha256": "ab231119e8b8ecbdaa11710b5118082f73e7720876fad542f445338faf74b5f2",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 32,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5896,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5969,
+          "thinkingTokens": 1350,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5969,
+          "webSearchRequests": 0,
+          "costUSD": 0.16568
+        }
+      },
+      "client_result_id": "061d9689-4abd-4cfe-8590-9f40d0bbec10",
+      "client_duration_ms": 47711,
+      "elapsed_seconds": 48.14,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5969,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5896,
+        "output_tokens_details": {
+          "thinking_tokens": 1350
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5969,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5896,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5969,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5969
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "a2c6fb958689da6befe058106eeb260e1f91e6444f8292174c16059ac0c7c8c1",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "84a00327-3b17-4287-8cc1-6e5819700917",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:23:19.764541+00:00",
+      "input_sha256": {
+        "packet_15.md": "3a51255678ecd211fd3d07fddd5c3725b99ec20e0730efc86c5d9ecde10020a3",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "15246b8c5d105d2243516a2e2c6092d50b974710527059698d45b5a175ef4603",
+      "provider_output_sha256": "ace2a1545cddfee9f94528394274c411eba592b518e798deedcfa55a1a612f98",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 15,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "84d18602fda93e3871e8f5d5edc01652c987ed27a6f3175bab5bb9ba10c91fa2"
+      },
+      "client_duration_seconds": 110.424349,
+      "elapsed_seconds": 113.506,
+      "usage": {
+        "input_tokens": 5611,
+        "output_tokens": 15356,
+        "thinking_tokens": 10851,
+        "cache_read_tokens": 7842,
+        "total_tokens": 20967
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "84d18602fda93e3871e8f5d5edc01652c987ed27a6f3175bab5bb9ba10c91fa2",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "451c40c4-c6b8-42cb-a518-4a356b210488",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:24:19.112633+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_33.md": "dd28324615c82dcc21ea888c0a804661105c510de1426b9095787349bfc1c703"
+      },
+      "output_sha256": "0865fdd3fac609248642667c6d890d75f081cae16125321cf202b5fc2441a543",
+      "provider_output_sha256": "f2a723e0cf3c1626a46f2320d8569cf590b463bf2ef498fbcc89cc203c62f40e",
+      "items": {
+        "links": 1,
+        "frames": 19
+      },
+      "packet": 33,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 9143,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 7967,
+          "thinkingTokens": 3115,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 7967,
+          "webSearchRequests": 0,
+          "costUSD": 0.246604
+        }
+      },
+      "client_result_id": "6fca6548-950b-4f2e-bd6d-42de50dbb999",
+      "client_duration_ms": 75748,
+      "elapsed_seconds": 76.326,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7967,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 9143,
+        "output_tokens_details": {
+          "thinking_tokens": 3115
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 7967,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 9143,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 7967,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 7967
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "205b3b61e6dc5badacc9335b31a43cb4b87f052d9633b0e229aa993ea1911f68",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "bd183c71-a545-4e19-9d9b-c087160e321d",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:24:40.488993+00:00",
+      "input_sha256": {
+        "packet_34.md": "a4e6f31e6ee12b1207a9dbb6f3a23cbc9cd9b5bb5305c3a79f0fc14ff7c1e12f",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "aa85d004b90bf47493c5596ec7d12b95b81380072ed81da11665a5f5de4447ca",
+      "provider_output_sha256": "703ddfa3c7a0c87165bef23d0ca6a8a6c0b393a2a896a300d6e99306d30cd4fa",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 34,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6997,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6061,
+          "thinkingTokens": 1452,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6061,
+          "webSearchRequests": 0,
+          "costUSD": 0.18843600000000002
+        }
+      },
+      "client_result_id": "a6106ceb-b92e-4662-a8ab-54a23e9cd2e9",
+      "client_duration_ms": 55796,
+      "elapsed_seconds": 56.196,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6061,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6997,
+        "output_tokens_details": {
+          "thinking_tokens": 1452
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6061,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6997,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6061,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6061
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "bec1de3e68148ce5e2c403da862907c5146c8577cfa297978594ab06e8f4c8aa",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "f6fff57f-3fc5-4ca4-a739-d65ffc0e6dc0",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:24:57.475982+00:00",
+      "input_sha256": {
+        "packet_35.md": "e257655cfb367f72ee3241591195c16b0c8de5543f61afc339cd48ffcf36f1a8",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "3ba87351ff83090df317f1be454cf138d5869601e9f3e99c73c70066ef1e6257",
+      "provider_output_sha256": "84ac6ddda3aad20fbecf3cd401c0dac54982df5733cf3a250a6a98c33175b0b0",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 35,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5832,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5762,
+          "thinkingTokens": 1514,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5762,
+          "webSearchRequests": 0,
+          "costUSD": 0.162744
+        }
+      },
+      "client_result_id": "9f706599-4200-41cc-96ee-bed8b7c8f0f3",
+      "client_duration_ms": 47238,
+      "elapsed_seconds": 47.845,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5762,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5832,
+        "output_tokens_details": {
+          "thinking_tokens": 1514
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5762,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5832,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5762,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5762
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "0b09161f1f033e82d3e80d8ce998c6901179cb8f9a054de4b323932f16133602",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "28c1b49a-c7d9-44f3-a14c-a02f10dc2084",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:25:36.831212+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_37.md": "ceb84e6c6d38a19898e75d418141d0fbba150d5a398c46262005310ee44c4992"
+      },
+      "output_sha256": "b7d0e5bcb31731d1453bcd3ea89ba67284cae0eea5e3ef1e9700388f7438722a",
+      "provider_output_sha256": "82f1cc53e105ffe5730f67feaaa3bb163d8e7fdd620a7c1f586fceaa903e71c8",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 37,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5427,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6050,
+          "thinkingTokens": 1103,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6050,
+          "webSearchRequests": 0,
+          "costUSD": 0.156948
+        }
+      },
+      "client_result_id": "85f4e70e-349f-4a68-9bea-e42a581993c1",
+      "client_duration_ms": 40929,
+      "elapsed_seconds": 41.351,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6050,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5427,
+        "output_tokens_details": {
+          "thinking_tokens": 1103
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6050,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5427,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6050,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6050
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "11b9d48a7a03b9e099114d754d093023f676690045ef59b7cad2dc9b44aedfee",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "3ba9631c-ed96-4b32-914f-119e3499794e",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:25:35.584651+00:00",
+      "input_sha256": {
+        "packet_36.md": "828ce7811a38a8b1a7d0542cf9134a2fcc1b198a1b3bdd1bd174dd29cff6509c",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "e63f25f3fcb0bffd5994444cce2a0ca35229eb53bfa050044f2ec1505da966f6",
+      "provider_output_sha256": "32828d17d2f3aef312e4dd051e5f8282524668e571a5a020b8011f4a4c225058",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 36,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5719,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5593,
+          "thinkingTokens": 1085,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5593,
+          "webSearchRequests": 0,
+          "costUSD": 0.159132
+        }
+      },
+      "client_result_id": "0c7f35b6-d361-457d-b4c7-cbd5b76a79ab",
+      "client_duration_ms": 46449,
+      "elapsed_seconds": 46.806,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5593,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5719,
+        "output_tokens_details": {
+          "thinking_tokens": 1085
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5593,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5719,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5593,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5593
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "3c3f5fe9cbbfca995e0a39c2cb86c4a92fc8aca5b18fc5dca87d04268eeb5ff4",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "dcd945be-c47e-4a85-86f4-bd99bceff569",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:24:25.777797+00:00",
+      "input_sha256": {
+        "packet_16.md": "61897b37b7854219e3c5d5e64cf455939434b2d3ba3b251db9676b3facd1e3d2",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "54edc4bdf79b42091863a140e7d73e4612f9c08162836f23e5994a403fc7c2f2",
+      "provider_output_sha256": "6b0af4251ab350ca0a05fd7ee5e8607eeb1f0c9371962810becbc6489352bd29",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 16,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "5f0d04040ba78c32781801d595021c5bd5a6b36b87d5be8d4ea96bd7800a1a8a"
+      },
+      "client_duration_seconds": 116.900106,
+      "elapsed_seconds": 119.801,
+      "usage": {
+        "input_tokens": 13470,
+        "output_tokens": 16952,
+        "thinking_tokens": 12316,
+        "cache_read_tokens": 0,
+        "total_tokens": 30422
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "5f0d04040ba78c32781801d595021c5bd5a6b36b87d5be8d4ea96bd7800a1a8a",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "74c64fcf-7504-4cc5-9383-29416da343cb",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:25:45.447855+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_38.md": "b08c967a72a7bdae3a2c07bf6344dfb09903128487b97b4c0588108437cf158f"
+      },
+      "output_sha256": "35e5c7272186fcb7a7bec7286805989cfc48c1114a6ca80517fc3a82a0d1ba53",
+      "provider_output_sha256": "66337a3b28d74af4eed354b9c5f8ed6d9dce80ce235c3ca16c4c918e781b31d0",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 38,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5948,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5904,
+          "thinkingTokens": 1310,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5904,
+          "webSearchRequests": 0,
+          "costUSD": 0.16620000000000001
+        }
+      },
+      "client_result_id": "1090e5ea-b49c-4c81-ac09-e108d86b6725",
+      "client_duration_ms": 53420,
+      "elapsed_seconds": 53.772,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5904,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5948,
+        "output_tokens_details": {
+          "thinking_tokens": 1310
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5904,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5948,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5904,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5904
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "3d1830e054451d5821a7603475c97fc2712dee0dd0b3706fcc5af3fea650919f",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "47b2bb26-d720-43f1-97ab-809069e0db4f",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:25:13.447316+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_18.md": "2bbc5db3adaccdd2c4b07ef555e9f40d33a506bcbb987db38aaac6426a40b60b"
+      },
+      "output_sha256": "c676c840cd5c334f1073444049371b3bd4835489b5be90b7c55dcfe3ab779c9f",
+      "provider_output_sha256": "f0cac0d7c5281141ba8f8cafc7b2ae565a3c5822236bae0b10af6a0cf58f4052",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 18,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "3b1380504eee6ce3371800ae6195272e5d6f8d159467191c07b3569debec4e8f"
+      },
+      "client_duration_seconds": 95.12075,
+      "elapsed_seconds": 97.793,
+      "usage": {
+        "input_tokens": 13639,
+        "output_tokens": 13437,
+        "thinking_tokens": 8934,
+        "cache_read_tokens": 0,
+        "total_tokens": 27076
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "3b1380504eee6ce3371800ae6195272e5d6f8d159467191c07b3569debec4e8f",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "b87d52ab-889f-41ee-999f-bd05f6e0fbe3",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:24:49.822190+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_17.md": "003b806c3aa717ee662fd6e8f439b15964befdab7086c0ab406e1e7fdbd83f7b"
+      },
+      "output_sha256": "34a02f7b55ae959ac0ed034aa564555ca89d11c684481354be7966af76ecf6a4",
+      "provider_output_sha256": "77372c9e4674ab9104fbd9dbe654377b2d58fdb4947114df29859452b3fdad9a",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 17,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "8430ee89095c9f31d3890cef4fa5921c41f05772b9e95bda4e22823dc6cd9fb9"
+      },
+      "client_duration_seconds": 126.741177,
+      "elapsed_seconds": 130.862,
+      "usage": {
+        "input_tokens": 13483,
+        "output_tokens": 17194,
+        "thinking_tokens": 12556,
+        "cache_read_tokens": 0,
+        "total_tokens": 30677
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "8430ee89095c9f31d3890cef4fa5921c41f05772b9e95bda4e22823dc6cd9fb9",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "12e7109c-6013-4db7-9745-c068d1e77c61",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:26:22.510121+00:00",
+      "input_sha256": {
+        "packet_40.md": "1e612b20c4c10bed069c18565dcdbf93b8d9a9bde2ada88df74e5eb5ee2759c8",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "f716c997bcf2b1ea91ea197328c96fa1709bc03765e4761103306e703f0085a9",
+      "provider_output_sha256": "56a7dfcdc2e1bc860b34413a3778f2b189a04558514c71c98a676ee89b25a6f5",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 40,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5989,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5841,
+          "thinkingTokens": 1357,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5841,
+          "webSearchRequests": 0,
+          "costUSD": 0.166516
+        }
+      },
+      "client_result_id": "684c220a-eb6f-40ed-b013-fe1e23b06528",
+      "client_duration_ms": 48136,
+      "elapsed_seconds": 48.602,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5841,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5989,
+        "output_tokens_details": {
+          "thinking_tokens": 1357
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5841,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5989,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5841,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5841
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "4ddf43d62bf253862300c066625a0dc38f41e45f6575aeba009f45910caf65f7",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "75f9a5bc-c0bf-425d-aeac-72b2875bd1b2",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:26:18.316297+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_39.md": "c83cb83922f1b6904a77206c0adf95cd5404e76e345d5353f18e988069f641cd"
+      },
+      "output_sha256": "350fc6e8e486994688d908dbc8cc99413ee150adef8b459481d5bee45da75b73",
+      "provider_output_sha256": "ae105f550c4a2bf297fe9d265f5500198d7d0252cd4ce74f3ef0ee9934618769",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 39,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6808,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 6067,
+          "thinkingTokens": 2103,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 6067,
+          "webSearchRequests": 0,
+          "costUSD": 0.184704
+        }
+      },
+      "client_result_id": "aadd9b74-b4d8-43ad-bdf7-08e4ad1cb459",
+      "client_duration_ms": 56439,
+      "elapsed_seconds": 57.133,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 6067,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6808,
+        "output_tokens_details": {
+          "thinking_tokens": 2103
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 6067,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6808,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 6067,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6067
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "66d5e364d31e0e7f2c3c40facc683cc81855858bd0621d739ef02d40fed103e2",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "41f5ef23-8c73-45ec-8f66-e3d48e788f3f",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:26:39.348692+00:00",
+      "input_sha256": {
+        "packet_41.md": "19ae70d2358c81072576e94adf7f52e31ed735da3d08b01b2efccc43fd88b62d",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "52e0caf00464708057b0bb22ebcf0e3fb4d1c5fd24f825f45e74d0fbe16b34d5",
+      "provider_output_sha256": "b77f5c2a509000eba44e7d50ccb06018716f269e1f81b65794dd82bca2965c68",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 41,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6700,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5802,
+          "thinkingTokens": 1297,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5802,
+          "webSearchRequests": 0,
+          "costUSD": 0.18042400000000003
+        }
+      },
+      "client_result_id": "254d1ab7-0668-4a93-9817-a14dcc254af8",
+      "client_duration_ms": 51585,
+      "elapsed_seconds": 51.994,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5802,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6700,
+        "output_tokens_details": {
+          "thinking_tokens": 1297
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5802,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6700,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5802,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5802
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "baf0f036f75f2ac4bd284037101c43fdf04cead5d621e7e0c00378390411d021",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "da6b790c-a253-4969-aed3-88d18eafa11c",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:27:11.261403+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_42.md": "c925f75dd41565af73b960632072d261e4e20e5dea6ff382c0c00c54090eb9d0"
+      },
+      "output_sha256": "7b0b61271079e0e316ea42defee30c276d32a02cee6eab73b2461bb73d0db5e4",
+      "provider_output_sha256": "16fc71613d7840c7ec4e860018f6e1d146ba7741984651397088dc6dc081895d",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 42,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 5374,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5604,
+          "thinkingTokens": 1070,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5604,
+          "webSearchRequests": 0,
+          "costUSD": 0.15232
+        }
+      },
+      "client_result_id": "205bd6c8-1314-4c19-a2ba-cdf077a68961",
+      "client_duration_ms": 42688,
+      "elapsed_seconds": 43.082,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5604,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5374,
+        "output_tokens_details": {
+          "thinking_tokens": 1070
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5604,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5374,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5604,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5604
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "daadcca591c6ecf627913151208fa2529eb35afe4afd34175a5dab1f56bda28b",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "e9fcbd43-e7c3-486d-946c-cda5410f1012",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:26:25.762729+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_19.md": "167fbec4b9e681caba7cfa5012fcbf042c7bf2ac3ccf638a30b0f91bfdb05ce5"
+      },
+      "output_sha256": "ef074faed8aeafc04ebe11d9aca7805485d20645208322eb83378af3619ebdee",
+      "provider_output_sha256": "c8b118d234015cc8cc918405abb093d7611d3c17b85c1f9109f59c91a57cf50a",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 19,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "fdd842c500acb732f3648156b8a262275933daaca7fa53a8b792bcddc4110aec"
+      },
+      "client_duration_seconds": 86.782619,
+      "elapsed_seconds": 89.856,
+      "usage": {
+        "input_tokens": 13500,
+        "output_tokens": 11780,
+        "thinking_tokens": 7337,
+        "cache_read_tokens": 0,
+        "total_tokens": 25280
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "fdd842c500acb732f3648156b8a262275933daaca7fa53a8b792bcddc4110aec",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "8c65816c-ca40-4e24-bcba-23241cffb342",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:27:15.573486+00:00",
+      "input_sha256": {
+        "packet_43.md": "3f170222753906604366ac9ef113c84da15cf8640946cd4bde1659bf8d59c82e",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "c835645839abdce7736a278bcce377aca40f094c72f22e77cd83a896c1cb14c9",
+      "provider_output_sha256": "760fa48a092c2c166712afc7106b6c6b4d673817d2e13d139b25a60440323266",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 43,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6512,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 5864,
+          "thinkingTokens": 1971,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 5864,
+          "webSearchRequests": 0,
+          "costUSD": 0.17716000000000004
+        }
+      },
+      "client_result_id": "c99545d2-f006-4007-9f3e-28256a2fae72",
+      "client_duration_ms": 52436,
+      "elapsed_seconds": 52.949,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5864,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6512,
+        "output_tokens_details": {
+          "thinking_tokens": 1971
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5864,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6512,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 5864,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5864
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "2c69d7b0957732d7195aa38161d7ae0e14cb0c352dbddd474864828f3b7d9445",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "2c2caf4b-7aae-49c9-899b-9353dac8fee8",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T23:27:31.472972+00:00",
+      "input_sha256": {
+        "packet_44.md": "7a605044f95346a2b81b09035ab0891c894e409bc5cd85ce5a4e31215fb636cc",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "4976ec07ba60cc22a95315f1ab0f3bc892ff9063b4d997fda046a448b456c15e",
+      "provider_output_sha256": "13f0808acd25f02926ca2865dba90859df0b33732b9ff3da273aa5d27c16e317",
+      "items": {
+        "links": 1,
+        "frames": 19
+      },
+      "packet": 44,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 8109,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 8644,
+          "thinkingTokens": 3245,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 8644,
+          "webSearchRequests": 0,
+          "costUSD": 0.23134
+        }
+      },
+      "client_result_id": "94782973-88c6-469a-8a23-52799dc084ab",
+      "client_duration_ms": 70969,
+      "elapsed_seconds": 71.414,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 8644,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 8109,
+        "output_tokens_details": {
+          "thinking_tokens": 3245
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 8644,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 8109,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 8644,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 8644
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "c937bbbae3246141cfe86b0a2f5b30f3e8aa87d2b8b3ca5412ea49017c5d0ffd",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "79f179ff-3282-4cc0-9d00-db15bc34fda2",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:27:00.853043+00:00",
+      "input_sha256": {
+        "packet_21.md": "64d268cb1e08a4111b214dd3938176cd8a4cdd1a5a08bcb423f15ce39b165600",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "5d0f51d0662f10295c8c7920ee7aece96e0fd6c06efc9251df693be4475da44f",
+      "provider_output_sha256": "d5d64ae56dc736e7704a3aa0257b763a1a9f9c40b525e7ee77f15cfe87997396",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 21,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "8f8df53b6919db0252d38c64a7653ccd7de3c794d9113e780acbe3881296a8be"
+      },
+      "client_duration_seconds": 127.996925,
+      "elapsed_seconds": 131.208,
+      "usage": {
+        "input_tokens": 5647,
+        "output_tokens": 16409,
+        "thinking_tokens": 11734,
+        "cache_read_tokens": 7846,
+        "total_tokens": 22056
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "8f8df53b6919db0252d38c64a7653ccd7de3c794d9113e780acbe3881296a8be",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "bfc260f7-676f-421d-9833-31efddb6bb83",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:26:51.412448+00:00",
+      "input_sha256": {
+        "packet_20.md": "94f97ae493c6424fb2839053b6865565e5649bee0f0cc3f6499d3a899be5c685",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "b3d6f5705a0f2f16b5d0b58d7e8e3405686bd3f2dbbb4e7372ea91e89d568090",
+      "provider_output_sha256": "f022b96b8bbee3fd2a98c62e81d8dca0265a1737f5dcc3dd9a190a3e8355d20f",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 20,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "24dcb325570b454b5bb6a51a5c93e2c5eba02054bf480893fbfa6f08bd15ec6e"
+      },
+      "client_duration_seconds": 148.535915,
+      "elapsed_seconds": 151.752,
+      "usage": {
+        "input_tokens": 13459,
+        "output_tokens": 19828,
+        "thinking_tokens": 15336,
+        "cache_read_tokens": 0,
+        "total_tokens": 33287
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "24dcb325570b454b5bb6a51a5c93e2c5eba02054bf480893fbfa6f08bd15ec6e",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "5937197a-937e-4e2f-bcc1-427b0d08b13b",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:27:55.784279+00:00",
+      "input_sha256": {
+        "packet_22.md": "829d92fe9bd500d8f50e0e4a8bd5a3f6f878dcc4aea7fbba59fc89e5e30cdb33",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "706ebe72571f3f94f1cb030143c44ee4db3987202e6e3a7100846b45454e259c",
+      "provider_output_sha256": "8a5f77b87f6c4ac567073f4cc4a844b74d2dccd46b2e7f4ed410e8c0c0e8895f",
+      "items": {
+        "links": 1,
+        "frames": 20
+      },
+      "packet": 22,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "df9c21ae64f0f85d9120d6b6d4fad19b3b3b033afcae5c7c9e563207de26f80f"
+      },
+      "client_duration_seconds": 157.769273,
+      "elapsed_seconds": 163.44,
+      "usage": {
+        "input_tokens": 18231,
+        "output_tokens": 21115,
+        "thinking_tokens": 16187,
+        "cache_read_tokens": 0,
+        "total_tokens": 39346
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "df9c21ae64f0f85d9120d6b6d4fad19b3b3b033afcae5c7c9e563207de26f80f",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "9a3ee245-fc61-49e5-9842-1cb934894d0e",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:29:12.250811+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_23.md": "cbf34be0e618bb0aba0d0090f11966b41559d7ec24a579f384836419702a936b"
+      },
+      "output_sha256": "40573052f0447028a39411c70300514f31d64567057ac089549e9ec6f5d6c0fe",
+      "provider_output_sha256": "d2b6af47dc0644e158ba480247856ed64c55f1379e3ba29512212cdeea33e17d",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 23,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "709126f524ff3509a9c1a46764a7b815bec4d0b6ecd5a45a1c164cf8fc022266"
+      },
+      "client_duration_seconds": 116.940644,
+      "elapsed_seconds": 120.214,
+      "usage": {
+        "input_tokens": 5647,
+        "output_tokens": 14354,
+        "thinking_tokens": 9862,
+        "cache_read_tokens": 7848,
+        "total_tokens": 20001
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "709126f524ff3509a9c1a46764a7b815bec4d0b6ecd5a45a1c164cf8fc022266",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "d6fa61d6-f6b3-4ec5-b3a1-a3db64d2087f",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:29:23.388787+00:00",
+      "input_sha256": {
+        "packet_24.md": "a7d64c06e9bd0eb45dacaa8267bb6d340304a733ff9dff96811bd531cef671ad",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "ade0d7186da0b3bf6fd953900d9602cd82e9776e19936d759d79e9dc6ec12a00",
+      "provider_output_sha256": "cb8047ac34c3ed593c05c789ffc2e9a5c2f3d387367160b42b94c4b6d47ccf23",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 24,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "0b7ab730de3a1926463898bdb4b0bcc926f2b8af73c2067cbf6a6a360f47fbd2"
+      },
+      "client_duration_seconds": 118.697231,
+      "elapsed_seconds": 122.662,
+      "usage": {
+        "input_tokens": 5685,
+        "output_tokens": 16462,
+        "thinking_tokens": 12074,
+        "cache_read_tokens": 7842,
+        "total_tokens": 22147
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "0b7ab730de3a1926463898bdb4b0bcc926f2b8af73c2067cbf6a6a360f47fbd2",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "829ed573-0521-44e3-a609-f5866bca32f5",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:30:39.413793+00:00",
+      "input_sha256": {
+        "packet_25.md": "30e31065fbe29f60eddbf8fda27224dce1f86d9fe06aa835090dd4f4b87a0b14",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "0d88078d7a773e224e54eb8e0b483bf5c819103dc47f4d57ff3dce92c2347ef9",
+      "provider_output_sha256": "1f158909f8f96d87a6d468649bc1ce0c48d1428a2bee5033be5d74c9de8cfa47",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 25,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "d0f0eba036d848bb9bfd53878b26d808e310033dbb09f512e2fda2b97d589fc8"
+      },
+      "client_duration_seconds": 121.852914,
+      "elapsed_seconds": 126.092,
+      "usage": {
+        "input_tokens": 5559,
+        "output_tokens": 15711,
+        "thinking_tokens": 11294,
+        "cache_read_tokens": 7841,
+        "total_tokens": 21270
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "d0f0eba036d848bb9bfd53878b26d808e310033dbb09f512e2fda2b97d589fc8",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "a8d9ceec-2a1f-45b9-9d40-cdd84d9fcaa0",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:31:26.218902+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_27.md": "446af1ace7fee12139e01345e363680fb2fa5da4e048389ee407fe30286130aa"
+      },
+      "output_sha256": "42574b662bdc65dfd4cb6295fe6b5a55b555f24b53c033c0e52f6c08ae51b544",
+      "provider_output_sha256": "5e1851ada9b3bdedec58c86b88770a5f273fc7d4a92e500a03627645346d30fd",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 27,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "f587f2cded36ad3ca58bfc0f32aff3abf57e948119cb38061a3a5db6c615930e"
+      },
+      "client_duration_seconds": 90.250529,
+      "elapsed_seconds": 94.039,
+      "usage": {
+        "input_tokens": 5494,
+        "output_tokens": 12505,
+        "thinking_tokens": 8180,
+        "cache_read_tokens": 7841,
+        "total_tokens": 17999
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "f587f2cded36ad3ca58bfc0f32aff3abf57e948119cb38061a3a5db6c615930e",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "486431ed-5dcd-4ef1-8025-ce50d6b9e72e",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:31:12.632164+00:00",
+      "input_sha256": {
+        "packet_26.md": "efcccabc1f111cb1367ccb7788f194ffc85873eb02006f8183683ac19e749e12",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "19f0181aebe2e1abda314af42b5bd988f0ac5c7c45d4f3fa67e08d2a6740ec41",
+      "provider_output_sha256": "ee8a913e21104b16b78a862f2594280d4ccb2481ed3881f73f68a7920f7acc35",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 26,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "1aa31c6613568ff05aa93ebf287e28fb0f6b1ef3386684df247fdbf5f2255bb0"
+      },
+      "client_duration_seconds": 142.697419,
+      "elapsed_seconds": 147.715,
+      "usage": {
+        "input_tokens": 5575,
+        "output_tokens": 17786,
+        "thinking_tokens": 13364,
+        "cache_read_tokens": 7842,
+        "total_tokens": 23361
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "1aa31c6613568ff05aa93ebf287e28fb0f6b1ef3386684df247fdbf5f2255bb0",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "315f2be4-d72a-4912-a1c0-954662a5604d",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:32:45.694023+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_28.md": "c3de8869efd3f0d5569c37379bb560fa711f3da02b898f87067a98a6e12827f1"
+      },
+      "output_sha256": "97a1181666a65e64b6bdb43fa2485f175d8c16c43cda2c04ebc4d284fb1ad367",
+      "provider_output_sha256": "891d984ed06448a29c56de534676363826e2287cb7e1c6b59da871935aca45a5",
+      "items": {
+        "links": 0,
+        "frames": 20
+      },
+      "packet": 28,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "6d8915426b5f845843c55d46cd0b8efbd95147bdfaa99209ecb09353e1a4ece8"
+      },
+      "client_duration_seconds": 97.973932,
+      "elapsed_seconds": 102.021,
+      "usage": {
+        "input_tokens": 5607,
+        "output_tokens": 13131,
+        "thinking_tokens": 8630,
+        "cache_read_tokens": 7846,
+        "total_tokens": 18738
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "6d8915426b5f845843c55d46cd0b8efbd95147bdfaa99209ecb09353e1a4ece8",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "62224aea-335f-4d06-8f9b-b91a1b176069",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:33:00.438330+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_29.md": "c76c73b63aaf70df81a3d68a90216a353e46f00381ed672e83d54fa2ff0eca25"
+      },
+      "output_sha256": "13a8f462b377d9af1ec2f9255baf6988a8a718eb6a393a30e7b44324efcc2b5c",
+      "provider_output_sha256": "d1d4a9fa278db7a3b25203adff7252d779bccf9c63cd3fa7d84db9a8f9e595eb",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 29,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "a3f9e4994b8c15524623469068513720b5277bb26f3302ca6af6a5783055233c"
+      },
+      "client_duration_seconds": 93.778559,
+      "elapsed_seconds": 97.386,
+      "usage": {
+        "input_tokens": 5479,
+        "output_tokens": 13119,
+        "thinking_tokens": 8915,
+        "cache_read_tokens": 7841,
+        "total_tokens": 18598
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "a3f9e4994b8c15524623469068513720b5277bb26f3302ca6af6a5783055233c",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "67e4db00-f7eb-48df-9da7-655b2424e832",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:33:40.534220+00:00",
+      "input_sha256": {
+        "packet_30.md": "113a6487930acd1bf8a5d891d404c1537a50b07f812b13bd33b851b0528e6c82",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "198ebc1c75b7873ab7b783b682067592d81364bfbf857ead4f0aa6b9687aa8ac",
+      "provider_output_sha256": "9abb08fc6b22ee77a2f0a1f0076dec4f7e9867871b2083e58c86369245eb097d",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 30,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "9dfc9c7f5116a260133e99a8d26b6c734447c1a74620ce759eda8e849cc83c2d"
+      },
+      "client_duration_seconds": 87.515851,
+      "elapsed_seconds": 91.862,
+      "usage": {
+        "input_tokens": 5677,
+        "output_tokens": 12523,
+        "thinking_tokens": 8320,
+        "cache_read_tokens": 7841,
+        "total_tokens": 18200
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "9dfc9c7f5116a260133e99a8d26b6c734447c1a74620ce759eda8e849cc83c2d",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "f9d3a020-3270-4646-a434-91e2b41bc459",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:34:27.891631+00:00",
+      "input_sha256": {
+        "packet_31.md": "20e1451aea95fb9ae8e58fdc9ce2816283a1ce795738e5df47bb11f7c86c7dee",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "24ac00e393dec971c1d430dac8b71ce046e74a63b5071aa8c885ee5429aa8954",
+      "provider_output_sha256": "07a0d938e106df79728f1c53adad45e3065d03ffb4982fe3335f9b6685e1cf43",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 31,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "6e6d5fb665c26ecd888a86579a7833e179b4ba66325d25ee4286a5d7b24c23d8"
+      },
+      "client_duration_seconds": 101.661327,
+      "elapsed_seconds": 106.294,
+      "usage": {
+        "input_tokens": 5479,
+        "output_tokens": 13910,
+        "thinking_tokens": 9653,
+        "cache_read_tokens": 7846,
+        "total_tokens": 19389
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "6e6d5fb665c26ecd888a86579a7833e179b4ba66325d25ee4286a5d7b24c23d8",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "02145b70-c7fe-4d0a-bff7-2edae5159397",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:34:37.990848+00:00",
+      "input_sha256": {
+        "packet_32.md": "07968e1767845c2b6a672fcd5f2298ca0a611706828299e44feb2624628c4acc",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "f13039afc6e76901f0e30e5a39d40d212593b6e469107d1db334c451d93aeb32",
+      "provider_output_sha256": "1087c6d66ebb1f578e4b709e353f8ed1de3ccd53d0b0585b9ed81002cc5cd6b1",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 32,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "0951e6057185cd7736dcebb35c9ee2c9e57b156a87438a25bca3963904c868d5"
+      },
+      "client_duration_seconds": 107.413077,
+      "elapsed_seconds": 112.638,
+      "usage": {
+        "input_tokens": 5598,
+        "output_tokens": 14375,
+        "thinking_tokens": 10135,
+        "cache_read_tokens": 7846,
+        "total_tokens": 19973
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "0951e6057185cd7736dcebb35c9ee2c9e57b156a87438a25bca3963904c868d5",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "0e18c1b9-64bf-474b-bed5-2dc7ec229be3",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:35:12.579486+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_33.md": "dd28324615c82dcc21ea888c0a804661105c510de1426b9095787349bfc1c703"
+      },
+      "output_sha256": "2d764f3bee091ea58e76440a40289d5090d2aeb456ece98b5202c03ca342729a",
+      "provider_output_sha256": "83e9011584b29554a383743cd07c98e0b484f3fc0a976f742973b79751fd43e4",
+      "items": {
+        "links": 1,
+        "frames": 19
+      },
+      "packet": 33,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "f58aee665f1853c29feb243b2f4778644b0c3c3759ccd92a828cfa1a11f1ac69"
+      },
+      "client_duration_seconds": 145.113586,
+      "elapsed_seconds": 150.923,
+      "usage": {
+        "input_tokens": 6780,
+        "output_tokens": 18911,
+        "thinking_tokens": 14078,
+        "cache_read_tokens": 7846,
+        "total_tokens": 25691
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "f58aee665f1853c29feb243b2f4778644b0c3c3759ccd92a828cfa1a11f1ac69",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "eeb46e3f-d425-4d04-9541-107cb0d4f1c3",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:36:30.813253+00:00",
+      "input_sha256": {
+        "packet_35.md": "e257655cfb367f72ee3241591195c16b0c8de5543f61afc339cd48ffcf36f1a8",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "edaebd48bff8fd8cd212745b3cfdb52454f914f2b35a37f2b2d24349e28eb9a9",
+      "provider_output_sha256": "faf906d9ebedba73f31fb0edd5a6ae31b1fe1faaa3acb87b94286d3a677e9adc",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 35,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "fcdf41460afff4bd6798c2cf626a31ee594a33aa97d4bbf836373c3b244bd493"
+      },
+      "client_duration_seconds": 74.397299,
+      "elapsed_seconds": 77.824,
+      "usage": {
+        "input_tokens": 5510,
+        "output_tokens": 11052,
+        "thinking_tokens": 6911,
+        "cache_read_tokens": 7841,
+        "total_tokens": 16562
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "fcdf41460afff4bd6798c2cf626a31ee594a33aa97d4bbf836373c3b244bd493",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "9f51d29b-f3ec-425a-9b9b-9a466335efa9",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:36:14.362089+00:00",
+      "input_sha256": {
+        "packet_34.md": "a4e6f31e6ee12b1207a9dbb6f3a23cbc9cd9b5bb5305c3a79f0fc14ff7c1e12f",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "be37af6056759deed0544664c898a866669187d3fc6ba0af8712d91d1e02f800",
+      "provider_output_sha256": "8c61b03db6234820344fd7c12c1c1fec8264e87364feb0a090898f16da8a7ce2",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 34,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "82f64fa3feb7286606087a61835b16ed6c6531f5005aad23864cdaef8535bcee"
+      },
+      "client_duration_seconds": 112.779374,
+      "elapsed_seconds": 117.381,
+      "usage": {
+        "input_tokens": 5646,
+        "output_tokens": 15223,
+        "thinking_tokens": 10969,
+        "cache_read_tokens": 7842,
+        "total_tokens": 20869
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "82f64fa3feb7286606087a61835b16ed6c6531f5005aad23864cdaef8535bcee",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "d4bc5ca6-e0d1-4392-847e-2f0da9f48dcc",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:37:43.699287+00:00",
+      "input_sha256": {
+        "packet_36.md": "828ce7811a38a8b1a7d0542cf9134a2fcc1b198a1b3bdd1bd174dd29cff6509c",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "e82af38484a955e44f3c3b848f8f00b49f2759fda3ceebe581e205f532723ae1",
+      "provider_output_sha256": "b2347132efd5c3f7fe9deaaa5ae1fa1846a7df2ede390ecb843290b4465642dd",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 36,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "fae7fdf2821f35ff7b2e6dee4a580ac2358e9795fa9428e9ad37e792a9fdea65"
+      },
+      "client_duration_seconds": 99.043975,
+      "elapsed_seconds": 102.758,
+      "usage": {
+        "input_tokens": 5418,
+        "output_tokens": 13411,
+        "thinking_tokens": 8967,
+        "cache_read_tokens": 7848,
+        "total_tokens": 18829
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "fae7fdf2821f35ff7b2e6dee4a580ac2358e9795fa9428e9ad37e792a9fdea65",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "dc3909fa-a229-45bd-9eb3-971a1e350362",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:37:48.806278+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_37.md": "ceb84e6c6d38a19898e75d418141d0fbba150d5a398c46262005310ee44c4992"
+      },
+      "output_sha256": "b27723af1fb897ad41b05ab5b6f938838f59e07cffcfe9d55e8bdf25fbb77131",
+      "provider_output_sha256": "3235953626781c3c65a1695bbb2c2c201d8b77e013bb397abe5c00c2bb9d6e90",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 37,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "459bbf589fa4892bd459ec7efa0707286f1505f390fb3fc7395f528e61422708"
+      },
+      "client_duration_seconds": 105.869264,
+      "elapsed_seconds": 109.502,
+      "usage": {
+        "input_tokens": 5651,
+        "output_tokens": 15247,
+        "thinking_tokens": 10925,
+        "cache_read_tokens": 7846,
+        "total_tokens": 20898
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "459bbf589fa4892bd459ec7efa0707286f1505f390fb3fc7395f528e61422708",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "39b6ee70-8db1-4661-9b7f-90afb6fb1739",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:38:11.911457+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_38.md": "b08c967a72a7bdae3a2c07bf6344dfb09903128487b97b4c0588108437cf158f"
+      },
+      "output_sha256": "3e4f7809b6ee08948ba997968fc9f66442820567ca14111b5bb8eff2e5d985a8",
+      "provider_output_sha256": "147f3b957f257a01695d10719437e127f676219a68a65c398d78a0c17ae731da",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 38,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "1432af5c4e4c482a319bb26a81c9fbc2ee727306ff512bccf526aad3ffdecca8"
+      },
+      "client_duration_seconds": 128.735919,
+      "elapsed_seconds": 133.701,
+      "usage": {
+        "input_tokens": 5555,
+        "output_tokens": 16281,
+        "thinking_tokens": 11841,
+        "cache_read_tokens": 7848,
+        "total_tokens": 21836
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "1432af5c4e4c482a319bb26a81c9fbc2ee727306ff512bccf526aad3ffdecca8",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "beeb944e-1f9e-4878-b931-1d1c5ce298bc",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:39:26.626546+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_39.md": "c83cb83922f1b6904a77206c0adf95cd5404e76e345d5353f18e988069f641cd"
+      },
+      "output_sha256": "723a56f596348b91d31ba870baa60fe485f3420cb9436a46344ffb4257a27d39",
+      "provider_output_sha256": "934b308315365ac8eebb06ced3566e451725093ca542bf061e1e954e39aceaaa",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 39,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "ba6832d489e293360f14f933fe32efb3b09a951cf1a2f7d4bf1d2473393b8b00"
+      },
+      "client_duration_seconds": 93.12102,
+      "elapsed_seconds": 97.038,
+      "usage": {
+        "input_tokens": 5658,
+        "output_tokens": 13733,
+        "thinking_tokens": 9417,
+        "cache_read_tokens": 7841,
+        "total_tokens": 19391
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "ba6832d489e293360f14f933fe32efb3b09a951cf1a2f7d4bf1d2473393b8b00",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "edd94578-32a4-482b-b8dc-ade4ff510918",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:39:38.459678+00:00",
+      "input_sha256": {
+        "packet_40.md": "1e612b20c4c10bed069c18565dcdbf93b8d9a9bde2ada88df74e5eb5ee2759c8",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "a38f8d4a27c160872309d0a8866cf45957efe2c16103a963621ea8bfb757f8d5",
+      "provider_output_sha256": "2346e8d91249913400052ef5968e77777cb1fc878e6dc4135dd4ea6eeff9ec24",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 40,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "70f6e4230fa6e84cd81dcfa86ba4d27ccef556a2422c3b80204a451d84b69ac4"
+      },
+      "client_duration_seconds": 98.367682,
+      "elapsed_seconds": 103.149,
+      "usage": {
+        "input_tokens": 5525,
+        "output_tokens": 13199,
+        "thinking_tokens": 9097,
+        "cache_read_tokens": 7846,
+        "total_tokens": 18724
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "70f6e4230fa6e84cd81dcfa86ba4d27ccef556a2422c3b80204a451d84b69ac4",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "1cddb37d-32e8-45d7-9f7f-99e784671f13",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:40:25.783891+00:00",
+      "input_sha256": {
+        "packet_41.md": "19ae70d2358c81072576e94adf7f52e31ed735da3d08b01b2efccc43fd88b62d",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "cdfe53c82e48d33cac79e564ab1615421e99b3af15b2682d994e7ecd8ff005c7",
+      "provider_output_sha256": "1531b256f5d1cf12fa13b56ab66d3c34387c909d70c1bb7a9789247fb944666d",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 41,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "c58909ca9db038034ca1522e68f128385e792f6b1548b4833157f040b4d5646f"
+      },
+      "client_duration_seconds": 99.232916,
+      "elapsed_seconds": 103.507,
+      "usage": {
+        "input_tokens": 5544,
+        "output_tokens": 13771,
+        "thinking_tokens": 9486,
+        "cache_read_tokens": 7842,
+        "total_tokens": 19315
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "c58909ca9db038034ca1522e68f128385e792f6b1548b4833157f040b4d5646f",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "0920e48c-4ebb-47dd-8132-ce875b5aa705",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:41:03.841597+00:00",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_42.md": "c925f75dd41565af73b960632072d261e4e20e5dea6ff382c0c00c54090eb9d0"
+      },
+      "output_sha256": "23a60ae7e4f3a4fe0c8cf28ffb9a508ad08fe904485c4c704960ef646dd45034",
+      "provider_output_sha256": "8eb26143747289a64d93a6ff8f84831027870f8c7981290d509c4723e00c71e6",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 42,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "813f8b78092252f0f2d51c85db35825d0b210728d1e3567b677d90a5915c9e00"
+      },
+      "client_duration_seconds": 90.548441,
+      "elapsed_seconds": 95.149,
+      "usage": {
+        "input_tokens": 5437,
+        "output_tokens": 12765,
+        "thinking_tokens": 8533,
+        "cache_read_tokens": 7846,
+        "total_tokens": 18202
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "813f8b78092252f0f2d51c85db35825d0b210728d1e3567b677d90a5915c9e00",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "d2df3cff-8f05-44f5-8df2-d9f008641645",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:41:21.776059+00:00",
+      "input_sha256": {
+        "packet_43.md": "3f170222753906604366ac9ef113c84da15cf8640946cd4bde1659bf8d59c82e",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "72ec5c0aad4603533f1514c757ad2a7c090fe12fac2552513bd33256a284ef60",
+      "provider_output_sha256": "6e21382aa6949f313637f218ddce5e3f62756a054ba5f7a44c200075a47ac251",
+      "items": {
+        "links": 0,
+        "frames": 19
+      },
+      "packet": 43,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "149134fdae058cc6cdb8c0cbe77d3f3800923ea208d7ada5c3571c3290fa064a"
+      },
+      "client_duration_seconds": 117.432947,
+      "elapsed_seconds": 122.26,
+      "usage": {
+        "input_tokens": 5554,
+        "output_tokens": 15199,
+        "thinking_tokens": 10826,
+        "cache_read_tokens": 7846,
+        "total_tokens": 20753
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "149134fdae058cc6cdb8c0cbe77d3f3800923ea208d7ada5c3571c3290fa064a",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "6a430fac-4a09-4f54-86dc-7603b817d1d9",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T23:42:09.465143+00:00",
+      "input_sha256": {
+        "packet_44.md": "7a605044f95346a2b81b09035ab0891c894e409bc5cd85ce5a4e31215fb636cc",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "output_sha256": "006de836948ec2972bae7099302fca7b3df1ad04bc2d8570d398b0a7d0978237",
+      "provider_output_sha256": "f2df1181fcdb9341f3fb3126850e7128025e29f7ea426f117e297e4f5ba37929",
+      "items": {
+        "links": 1,
+        "frames": 19
+      },
+      "packet": 44,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "045e04efcff9908b1356f12d5b0ed3910f08dd56e7fa56474826e70ee0d761f6"
+      },
+      "client_duration_seconds": 144.536996,
+      "elapsed_seconds": 148.186,
+      "usage": {
+        "input_tokens": 7228,
+        "output_tokens": 20390,
+        "thinking_tokens": 15339,
+        "cache_read_tokens": 7846,
+        "total_tokens": 27618
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "045e04efcff9908b1356f12d5b0ed3910f08dd56e7fa56474826e70ee0d761f6",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    }
+  ],
+  "status": "accepted"
+}

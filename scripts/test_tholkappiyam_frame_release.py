@@ -185,6 +185,19 @@ class SealedFramePilot(unittest.TestCase):
         self.assertIn("signed output digest", str(result["problems"]))
         self.assertEqual(result["status"], "incomplete")
 
+    def test_primary_only_verification_rejects_extra_instructions_or_an_extra_line(self):
+        path = self.run / "packet_1.md"
+        original = path.read_bytes()
+        seal_path = self.run / "blind-inputs.json"
+        seals = gate.read_json(seal_path)
+        for data, reason in ((b"Marker commentary.\n" + original, "unexpected blind frame packet instructions"),
+                             (original + b"Marker commentary.\n", "complete numbered primary Tamil")):
+            path.write_bytes(data)
+            seals[path.name][path.name] = sha256(data).hexdigest()
+            seal_path.write_text(json.dumps(seals))
+            with self.assertRaisesRegex(ValueError, reason):
+                gate.verify_frame_inputs(self.run, self.history, 36, gate.run_models(self.run))
+
 
 if __name__ == "__main__":
     unittest.main()
