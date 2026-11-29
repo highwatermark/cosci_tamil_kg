@@ -17,14 +17,14 @@
   },
   "sound_pct": 45.2,
   "sound_or_weak_pct": 95.7,
-  "teaches_failed": 425,
+  "teaches_failed": 426,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 919,
-   "exact": 665,
-   "exact_pct": 72.4,
-   "kappa_sound": 0.57,
-   "disagreements": 104
+   "grade_pairs": 924,
+   "exact": 666,
+   "exact_pct": 72.1,
+   "kappa_sound": 0.563,
+   "disagreements": 105
   },
   "calibration": {
    "links": 280,
@@ -44,14 +44,14 @@
     },
     "sound_pct": 37.5,
     "sound_or_weak_pct": 93.8,
-    "teaches_failed": 139,
+    "teaches_failed": 140,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 118,
-     "exact": 85,
-     "exact_pct": 72.0,
-     "kappa_sound": 0.494,
-     "disagreements": 19
+     "grade_pairs": 123,
+     "exact": 86,
+     "exact_pct": 69.9,
+     "kappa_sound": 0.436,
+     "disagreements": 20
     },
     "calibration": {
      "links": 184,
@@ -67,7 +67,7 @@
     "grader_models": {
      "opus": 418,
      "sonnet": 13,
-     "gpt-6.2-astra": 6
+     "gpt-6.2-astra": 8
     }
    },
    "akananuru": {
@@ -277,14 +277,14 @@
     },
     "sound_pct": 43.4,
     "sound_or_weak_pct": 96.0,
-    "teaches_failed": 207,
+    "teaches_failed": 208,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 408,
-     "exact": 284,
-     "exact_pct": 69.6,
-     "kappa_sound": 0.477,
-     "disagreements": 53
+     "grade_pairs": 413,
+     "exact": 285,
+     "exact_pct": 69.0,
+     "kappa_sound": 0.464,
+     "disagreements": 54
     },
     "calibration": {
      "links": 280,
@@ -10695,10 +10695,10 @@
    "b": "akananuru:195",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Akananuru 195 ends on the mother's question எம்மனை முந்துறத் தருமோ? தன்மனை உய்க்குமோ?, and Ainkurunuru 399 proposes dividing the rites: நும்மனைச் சிலம்பு கழீஇ அயரினும் எம்மனை வதுவை. The pair shows the receiving house as a matter for settlement between families, which the single poems only imply.",
    "text_issue": null,
    "chapter": 40,
@@ -10709,6 +10709,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -10729,6 +10747,8 @@
     }
    ],
    "reasons": [
+    "The mother asks the diviner எம்மனை முந்துறத் தருமோ ... தன்மனை உய்க்குமோ about the youth's intended destination. நும்மனைச் சிலம்பு கழீஇ அயரினும் and எம்மனை வதுவை supply a possible division of ceremonies, but சொல்லின் எவனோ asks about proposing it to his mother. No agreed settlement, rule of family standing or answer about the couple's actual first stop follows.",
+    "The mother asks the diviner ‘எம்மனை முந்துறத் தருமோ? தன்மனை உய்க்குமோ?’ to learn the youth’s intention and ease her sleeplessness. The other speaker’s ‘நும்மனைச் சிலம்பு கழீஇ அயரினும்’ and ‘எம்மனை வதுவை’ make a concrete proposal for sharing the rites, but ‘சொல்லின் எவனோ’ asks about conveying it to his mother. This develops the question of the two houses without establishing a settlement or family standing as its motive.",
     "Akananuru 195 ends on the mother's question எம்மனை முந்துறத் தருமோ? தன்மனை உய்க்குமோ?, and Ainkurunuru 399 proposes dividing the rites: நும்மனைச் சிலம்பு கழீஇ அயரினும் எம்மனை வதுவை. The pair shows the receiving house as a matter for settlement between families, which the single poems only imply.",
     "Akananuru 195's mother asks எம்மனை முந்துறத் தருமோ? தன்மனை உய்க்குமோ?, and Ainkurunuru 399 proposes exactly a division: நும்மனைச் சிலம்பு கழீஇ அயரினும் எம்மனை வதுவை நன்மணம் கழிக, as a message to the youth's mother. The pairing shows the question of houses settled as a negotiated split of rites, which neither poem shows alone."
    ],

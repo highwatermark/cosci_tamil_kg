@@ -1,0 +1,140 @@
+{
+ "book": "arutpa",
+ "run": "wave22",
+ "strictest": {
+  "sound": 53,
+  "weak": 4,
+  "wrong": 1
+ },
+ "within_and_across": {
+  "across": {
+   "sound": 53,
+   "weak": 4,
+   "wrong": 1
+  }
+ },
+ "target_books": {
+  "kural": {
+   "sound": 5,
+   "wrong": 1
+  },
+  "manimekalai": {
+   "sound": 2,
+   "weak": 1
+  },
+  "neelakesi": {
+   "weak": 1
+  },
+  "prabandham": {
+   "sound": 4
+  },
+  "siddhar": {
+   "sound": 10
+  },
+  "thiruppugazh": {
+   "sound": 2
+  },
+  "tirumanthiram": {
+   "sound": 17,
+   "weak": 1
+  },
+  "tiruvasagam": {
+   "sound": 13,
+   "weak": 1
+  }
+ },
+ "siddhar_pairs": [
+  {
+   "source": "arutpa:4615:241-264",
+   "target": "siddhar:1539",
+   "type": "tension",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4615:673-696",
+   "target": "siddhar:2332",
+   "type": "develops",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4615:1449-1476",
+   "target": "siddhar:324",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4615:193-216",
+   "target": "siddhar:2078",
+   "type": "develops",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4615:1321-1336",
+   "target": "siddhar:1011",
+   "type": "tension",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4615:1177-1200",
+   "target": "siddhar:1259",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4615:217-240",
+   "target": "siddhar:1011",
+   "type": "tension",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4615:1303-1320",
+   "target": "siddhar:1882",
+   "type": "agrees",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4615:1225-1254",
+   "target": "siddhar:2326",
+   "type": "agrees",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4615:1553-1576",
+   "target": "siddhar:765",
+   "type": "develops",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  }
+ ],
+ "controls": {
+  "g1": {
+   "n": 6,
+   "exact": 4,
+   "binary": 5
+  },
+  "g2": {
+   "n": 6,
+   "exact": 4,
+   "binary": 5
+  }
+ }
+}

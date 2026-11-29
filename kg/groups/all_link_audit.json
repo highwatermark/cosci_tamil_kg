@@ -14,29 +14,29 @@
     "sonnet"
    ]
   },
-  "links": 8586,
+  "links": 8644,
   "by_grade": {
-   "sound": 3974,
-   "weak": 3983,
+   "sound": 4027,
+   "weak": 3987,
    "forced": 593,
-   "wrong": 36
+   "wrong": 37
   },
-  "sound_pct": 46.3,
+  "sound_pct": 46.6,
   "sound_or_weak_pct": 92.7,
-  "teaches_failed": 3104,
+  "teaches_failed": 3106,
   "agreement": {
-   "links_graded_more_than_once": 2808,
-   "grade_pairs": 5986,
-   "exact": 4712,
-   "exact_pct": 78.7,
-   "kappa_sound": 0.714,
-   "disagreements": 512
+   "links_graded_more_than_once": 2866,
+   "grade_pairs": 6094,
+   "exact": 4804,
+   "exact_pct": 78.8,
+   "kappa_sound": 0.717,
+   "disagreements": 515
   },
   "calibration": {
-   "links": 1200,
-   "exact": 787,
-   "stricter": 247,
-   "more_lenient": 166,
+   "links": 1212,
+   "exact": 795,
+   "stricter": 249,
+   "more_lenient": 168,
    "exact_pct": 65.6
   },
   "by_marker_model_wave6": {
@@ -65,13 +65,13 @@
   },
   "by_grader_model": {
    "gpt-6.2-astra": {
-    "grades": 3668,
+    "grades": 3796,
     "sound_pct": 87.9,
     "calibration": {
-     "links": 368,
-     "exact": 241,
-     "stricter": 65,
-     "more_lenient": 62,
+     "links": 380,
+     "exact": 249,
+     "stricter": 67,
+     "more_lenient": 64,
      "exact_pct": 65.5
     }
    },
@@ -108,7 +108,7 @@
    "iraicchi_grader_only": 99,
    "ethics_items": 1070,
    "narrative_units": 2561,
-   "song_units": 3722
+   "song_units": 3789
   },
   "runs": [
    {
@@ -1077,6 +1077,50 @@
       "kappa_grade": 0.6676258992805755,
       "kappa_sound": 0.6666666666666666,
       "kappa_teaches": 0.8055555555555554
+     }
+    },
+    "problems": []
+   },
+   {
+    "run": "wave22",
+    "brief": "song",
+    "graders": {
+     "g1": "gpt-6.2-astra",
+     "g2": "gpt-6.2-astra"
+    },
+    "packets": {
+     "g1": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "g2": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "calibration": {
+     "g1": {
+      "n": 6,
+      "exact": 4,
+      "sound_agree": 5
+     },
+     "g2": {
+      "n": 6,
+      "exact": 4,
+      "sound_agree": 5
+     }
+    },
+    "agreement": {
+     "g1|g2": {
+      "n": 58,
+      "exact": 56,
+      "kappa_grade": 0.7351598173515985,
+      "kappa_sound": 0.7314814814814817,
+      "kappa_teaches": 0.0
      }
     },
     "problems": []
@@ -7077,14 +7121,14 @@
    },
    "sound_pct": 37.5,
    "sound_or_weak_pct": 93.8,
-   "teaches_failed": 139,
+   "teaches_failed": 140,
    "agreement": {
     "links_graded_more_than_once": 56,
-    "grade_pairs": 118,
-    "exact": 85,
-    "exact_pct": 72.0,
-    "kappa_sound": 0.494,
-    "disagreements": 19
+    "grade_pairs": 123,
+    "exact": 86,
+    "exact_pct": 69.9,
+    "kappa_sound": 0.436,
+    "disagreements": 20
    },
    "calibration": {
     "links": 184,
@@ -7100,7 +7144,7 @@
    "grader_models": {
     "opus": 418,
     "sonnet": 13,
-    "gpt-6.2-astra": 6
+    "gpt-6.2-astra": 8
    }
   },
   "ainthinai_aimpathu": {
@@ -7204,6 +7248,39 @@
     "opus": 443,
     "sonnet": 19,
     "gpt-6.2-astra": 12
+   }
+  },
+  "arutpa": {
+   "links": 58,
+   "by_grade": {
+    "sound": 53,
+    "weak": 4,
+    "wrong": 1
+   },
+   "sound_pct": 91.4,
+   "sound_or_weak_pct": 98.3,
+   "teaches_failed": 1,
+   "agreement": {
+    "links_graded_more_than_once": 58,
+    "grade_pairs": 58,
+    "exact": 56,
+    "exact_pct": 96.6,
+    "kappa_sound": 0.731,
+    "disagreements": 2
+   },
+   "calibration": {
+    "links": 12,
+    "exact": 8,
+    "stricter": 2,
+    "more_lenient": 2,
+    "exact_pct": 66.7
+   },
+   "group": "modern",
+   "marker_models": {
+    "gpt-6.2-astra": 58
+   },
+   "grader_models": {
+    "gpt-6.2-astra": 116
    }
   },
   "civaka_cintamani": {
@@ -7923,8 +8000,8 @@
    "teaches_failed": 29,
    "agreement": {
     "links_graded_more_than_once": 781,
-    "grade_pairs": 853,
-    "exact": 828,
+    "grade_pairs": 868,
+    "exact": 843,
     "exact_pct": 97.1,
     "kappa_sound": 0.751,
     "disagreements": 25
@@ -7941,7 +8018,7 @@
     "gpt-6.2-astra": 781
    },
    "grader_models": {
-    "gpt-6.2-astra": 1586
+    "gpt-6.2-astra": 1592
    }
   },
   "purananuru": {
@@ -8027,10 +8104,10 @@
    "teaches_failed": 36,
    "agreement": {
     "links_graded_more_than_once": 19,
-    "grade_pairs": 146,
-    "exact": 90,
-    "exact_pct": 61.6,
-    "kappa_sound": 0.647,
+    "grade_pairs": 171,
+    "exact": 105,
+    "exact_pct": 61.4,
+    "kappa_sound": 0.666,
     "disagreements": 9
    },
    "calibration": {
@@ -8046,7 +8123,7 @@
    },
    "grader_models": {
     "opus": 147,
-    "gpt-6.2-astra": 12,
+    "gpt-6.2-astra": 14,
     "sonnet": 5
    }
   },
@@ -8098,10 +8175,10 @@
    "teaches_failed": 47,
    "agreement": {
     "links_graded_more_than_once": 22,
-    "grade_pairs": 48,
-    "exact": 30,
-    "exact_pct": 62.5,
-    "kappa_sound": 0.269,
+    "grade_pairs": 53,
+    "exact": 35,
+    "exact_pct": 66.0,
+    "kappa_sound": 0.324,
     "disagreements": 9
    },
    "calibration": {
@@ -8117,7 +8194,7 @@
    },
    "grader_models": {
     "opus": 133,
-    "gpt-6.2-astra": 2,
+    "gpt-6.2-astra": 4,
     "sonnet": 1
    }
   },
@@ -8462,10 +8539,10 @@
    "teaches_failed": 307,
    "agreement": {
     "links_graded_more_than_once": 246,
-    "grade_pairs": 736,
-    "exact": 479,
-    "exact_pct": 65.1,
-    "kappa_sound": 0.477,
+    "grade_pairs": 761,
+    "exact": 494,
+    "exact_pct": 64.9,
+    "kappa_sound": 0.489,
     "disagreements": 106
    },
    "calibration": {
@@ -8486,14 +8563,14 @@
    },
    "sound_pct": 45.2,
    "sound_or_weak_pct": 95.7,
-   "teaches_failed": 425,
+   "teaches_failed": 426,
    "agreement": {
     "links_graded_more_than_once": 249,
-    "grade_pairs": 919,
-    "exact": 665,
-    "exact_pct": 72.4,
-    "kappa_sound": 0.57,
-    "disagreements": 104
+    "grade_pairs": 924,
+    "exact": 666,
+    "exact_pct": 72.1,
+    "kappa_sound": 0.563,
+    "disagreements": 105
    },
    "calibration": {
     "links": 280,
@@ -8569,10 +8646,10 @@
    "teaches_failed": 145,
    "agreement": {
     "links_graded_more_than_once": 68,
-    "grade_pairs": 305,
-    "exact": 203,
-    "exact_pct": 66.6,
-    "kappa_sound": 0.556,
+    "grade_pairs": 310,
+    "exact": 208,
+    "exact_pct": 67.1,
+    "kappa_sound": 0.559,
     "disagreements": 25
    },
    "calibration": {
@@ -8581,6 +8658,32 @@
     "stricter": 19,
     "more_lenient": 23,
     "exact_pct": 78.6
+   }
+  },
+  "modern": {
+   "links": 58,
+   "by_grade": {
+    "sound": 53,
+    "weak": 4,
+    "wrong": 1
+   },
+   "sound_pct": 91.4,
+   "sound_or_weak_pct": 98.3,
+   "teaches_failed": 1,
+   "agreement": {
+    "links_graded_more_than_once": 58,
+    "grade_pairs": 58,
+    "exact": 56,
+    "exact_pct": 96.6,
+    "kappa_sound": 0.731,
+    "disagreements": 2
+   },
+   "calibration": {
+    "links": 12,
+    "exact": 8,
+    "stricter": 2,
+    "more_lenient": 2,
+    "exact_pct": 66.7
    }
   },
   "pattupattu": {
@@ -8621,8 +8724,8 @@
    "teaches_failed": 29,
    "agreement": {
     "links_graded_more_than_once": 781,
-    "grade_pairs": 853,
-    "exact": 828,
+    "grade_pairs": 868,
+    "exact": 843,
     "exact_pct": 97.1,
     "kappa_sound": 0.751,
     "disagreements": 25
@@ -9142,10 +9245,10 @@
    "teaches_failed": 293,
    "agreement": {
     "links_graded_more_than_once": 235,
-    "grade_pairs": 711,
-    "exact": 463,
-    "exact_pct": 65.1,
-    "kappa_sound": 0.481,
+    "grade_pairs": 736,
+    "exact": 478,
+    "exact_pct": 64.9,
+    "kappa_sound": 0.494,
     "disagreements": 100
    },
    "calibration": {
@@ -9292,14 +9395,14 @@
    },
    "sound_pct": 43.4,
    "sound_or_weak_pct": 96.0,
-   "teaches_failed": 207,
+   "teaches_failed": 208,
    "agreement": {
     "links_graded_more_than_once": 109,
-    "grade_pairs": 408,
-    "exact": 284,
-    "exact_pct": 69.6,
-    "kappa_sound": 0.477,
-    "disagreements": 53
+    "grade_pairs": 413,
+    "exact": 285,
+    "exact_pct": 69.0,
+    "kappa_sound": 0.464,
+    "disagreements": 54
    },
    "calibration": {
     "links": 280,
@@ -9754,10 +9857,10 @@
    "teaches_failed": 72,
    "agreement": {
     "links_graded_more_than_once": 39,
-    "grade_pairs": 139,
-    "exact": 95,
-    "exact_pct": 68.3,
-    "kappa_sound": 0.525,
+    "grade_pairs": 144,
+    "exact": 100,
+    "exact_pct": 69.4,
+    "kappa_sound": 0.534,
     "disagreements": 14
    },
    "calibration": {
@@ -9842,6 +9945,154 @@
     "stricter": 0,
     "more_lenient": 0,
     "exact_pct": 100.0
+   }
+  },
+  "modern|devotional": {
+   "links": 30,
+   "by_grade": {
+    "sound": 29,
+    "weak": 1
+   },
+   "sound_pct": 96.7,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 30,
+    "grade_pairs": 30,
+    "exact": 30,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 12,
+    "exact": 8,
+    "stricter": 2,
+    "more_lenient": 2,
+    "exact_pct": 66.7
+   }
+  },
+  "modern|epics_great": {
+   "links": 3,
+   "by_grade": {
+    "sound": 2,
+    "weak": 1
+   },
+   "sound_pct": 66.7,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 1,
+   "agreement": {
+    "links_graded_more_than_once": 3,
+    "grade_pairs": 3,
+    "exact": 2,
+    "exact_pct": 66.7,
+    "kappa_sound": 0.0,
+    "disagreements": 1
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 4,
+    "stricter": 2,
+    "more_lenient": 0,
+    "exact_pct": 66.7
+   }
+  },
+  "modern|epics_minor": {
+   "links": 1,
+   "by_grade": {
+    "weak": 1
+   },
+   "sound_pct": 0.0,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 1,
+    "grade_pairs": 1,
+    "exact": 1,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 4,
+    "stricter": 2,
+    "more_lenient": 0,
+    "exact_pct": 66.7
+   }
+  },
+  "modern|ethics": {
+   "links": 6,
+   "by_grade": {
+    "sound": 5,
+    "wrong": 1
+   },
+   "sound_pct": 83.3,
+   "sound_or_weak_pct": 83.3,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 6,
+    "grade_pairs": 6,
+    "exact": 6,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 4,
+    "stricter": 0,
+    "more_lenient": 2,
+    "exact_pct": 66.7
+   }
+  },
+  "modern|prabandham": {
+   "links": 4,
+   "by_grade": {
+    "sound": 4
+   },
+   "sound_pct": 100.0,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 4,
+    "grade_pairs": 4,
+    "exact": 4,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
+    "disagreements": 0
+   },
+   "calibration": {
+    "links": 12,
+    "exact": 8,
+    "stricter": 2,
+    "more_lenient": 2,
+    "exact_pct": 66.7
+   }
+  },
+  "modern|thirumurai": {
+   "links": 14,
+   "by_grade": {
+    "sound": 13,
+    "weak": 1
+   },
+   "sound_pct": 92.9,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 0,
+   "agreement": {
+    "links_graded_more_than_once": 14,
+    "grade_pairs": 14,
+    "exact": 13,
+    "exact_pct": 92.9,
+    "kappa_sound": 0.0,
+    "disagreements": 1
+   },
+   "calibration": {
+    "links": 12,
+    "exact": 8,
+    "stricter": 2,
+    "more_lenient": 2,
+    "exact_pct": 66.7
    }
   },
   "pattupattu|devotional": {
@@ -10183,8 +10434,8 @@
    "teaches_failed": 0,
    "agreement": {
     "links_graded_more_than_once": 12,
-    "grade_pairs": 12,
-    "exact": 12,
+    "grade_pairs": 17,
+    "exact": 17,
     "exact_pct": 100.0,
     "kappa_sound": 1.0,
     "disagreements": 0
@@ -10258,8 +10509,8 @@
    "teaches_failed": 11,
    "agreement": {
     "links_graded_more_than_once": 328,
-    "grade_pairs": 361,
-    "exact": 352,
+    "grade_pairs": 366,
+    "exact": 357,
     "exact_pct": 97.5,
     "kappa_sound": 0.81,
     "disagreements": 9
@@ -10283,10 +10534,10 @@
    "teaches_failed": 3,
    "agreement": {
     "links_graded_more_than_once": 85,
-    "grade_pairs": 90,
-    "exact": 86,
-    "exact_pct": 95.6,
-    "kappa_sound": 0.478,
+    "grade_pairs": 95,
+    "exact": 91,
+    "exact_pct": 95.8,
+    "kappa_sound": 0.479,
     "disagreements": 4
    },
    "calibration": {
@@ -174551,12 +174802,12 @@
    "b": "kural:215",
    "type": "develops",
    "grade": "forced",
-   "graders": 12,
+   "graders": 14,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
-   "text_issue": "பார்அறம் in 62.2 is obscure. Its exact sense does not establish a graded sequence. | The sense of பார்அறம் in 62.2 is uncertain. Its wording does not establish the proposed ranking. | 62.2 ‘பார்அறம்’ leaves the exact description of the household gift uncertain. It supplies no explicit ranking of the first two gifts. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
+   "text_issue": "பார்அறம் in 62.2 is obscure. Its exact sense does not establish a graded sequence. | The sense of பார்அறம் in 62.2 is uncertain. Its wording does not establish the proposed ranking. | 62.2 ‘பார்அறம்’ leaves the exact description of the household gift uncertain. It supplies no explicit ranking of the first two gifts. | Sirupanchamoolam 62.1–2, ‘தன்இல்லுள் பார்அறம்’, leaves the precise home charity uncertain. The repeated ‘நன்று’ is clear. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
    "chapter": 4,
    "book": "sirupanchamoolam",
    "target_book": "kural",
@@ -174594,6 +174845,24 @@
     },
     {
      "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave22",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -174679,6 +174948,8 @@
     "ஊருணி நீர்நிறைந்தற்றே makes a full communal drinking tank the measure of the wise person’s wealth, while நீர்அறம் நன்று commends supplying water as an actual charity. பேரறம் gives founding institutions special weight, but the repeated நன்று gives no basis for ranking water below shade or shared food.",
     "‘ஊருணி நீர்நிறைந் தற்றே’ gives the wise person's wealth the public usefulness of drinking water, and ‘நீர்அறம் நன்று’ commends giving water directly. The list does distinguish ‘பேரறம்’, but water and shade both receive ‘நன்று’. First place in the list does not establish water as the lowest charity.",
     "The Kural compares the wise person's wealth to a full public drinking tank, “ஊருணி நீர்நிறைந் தற்றே.” The list makes water-giving a concrete good, “நீர்அறம் நன்று,” alongside shade and sharing food. “பேரறம்” singles out a great act, but the repeated “நன்று” gives no basis for making water the lowest of several ranked steps.",
+    "“ஊருணி நீர்நிறைந் தற்றே” makes a full communal water source the comparison for a wise person's wealth, and “நீர்அறம் நன்று” gives the provision of water a literal ethical application. The latter verse opens by calling water and shade equally “நன்று”. Its later “பேரறம்” singles out a great charity without establishing water as the lowest rank or specifying a tank.",
+    "The simile ‘ஊருணி நீர்நிறைந் தற்றே’ makes publicly available water a figure for the wise person's wealth, while ‘நீர்அறம் நன்று’ commends providing water directly. ‘பேரறம்’ can mark out founding a temple or hall as especially great, but water and shade alike receive ‘நன்று’, with no basis for ranking water lowest or specifying a tank as the charity.",
     "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a figure for the wise man's wealth that all can draw on. நீர்அறம் is the charity of giving water. The only shared thing is water, and teaches dresses that up as 'making the figure literal'. The list_adds claims (the climb to பேரறம், the condition பாத்து உண்பானேல்) are true of the verse.",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a simile for a wise man's wealth; Sirupanchamoolam 62's நீர்அறம் is the literal charity of giving water. The link turns only on the word water, and the verse does not take up the Kural's image at all.",
@@ -192275,10 +192546,10 @@
    "b": "akananuru:195",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Akananuru 195 ends on the mother's question எம்மனை முந்துறத் தருமோ? தன்மனை உய்க்குமோ?, and Ainkurunuru 399 proposes dividing the rites: நும்மனைச் சிலம்பு கழீஇ அயரினும் எம்மனை வதுவை. The pair shows the receiving house as a matter for settlement between families, which the single poems only imply.",
    "text_issue": null,
    "chapter": 40,
@@ -192289,6 +192560,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -192309,6 +192598,8 @@
     }
    ],
    "reasons": [
+    "The mother asks the diviner எம்மனை முந்துறத் தருமோ ... தன்மனை உய்க்குமோ about the youth's intended destination. நும்மனைச் சிலம்பு கழீஇ அயரினும் and எம்மனை வதுவை supply a possible division of ceremonies, but சொல்லின் எவனோ asks about proposing it to his mother. No agreed settlement, rule of family standing or answer about the couple's actual first stop follows.",
+    "The mother asks the diviner ‘எம்மனை முந்துறத் தருமோ? தன்மனை உய்க்குமோ?’ to learn the youth’s intention and ease her sleeplessness. The other speaker’s ‘நும்மனைச் சிலம்பு கழீஇ அயரினும்’ and ‘எம்மனை வதுவை’ make a concrete proposal for sharing the rites, but ‘சொல்லின் எவனோ’ asks about conveying it to his mother. This develops the question of the two houses without establishing a settlement or family standing as its motive.",
     "Akananuru 195 ends on the mother's question எம்மனை முந்துறத் தருமோ? தன்மனை உய்க்குமோ?, and Ainkurunuru 399 proposes dividing the rites: நும்மனைச் சிலம்பு கழீஇ அயரினும் எம்மனை வதுவை. The pair shows the receiving house as a matter for settlement between families, which the single poems only imply.",
     "Akananuru 195's mother asks எம்மனை முந்துறத் தருமோ? தன்மனை உய்க்குமோ?, and Ainkurunuru 399 proposes exactly a division: நும்மனைச் சிலம்பு கழீஇ அயரினும் எம்மனை வதுவை நன்மணம் கழிக, as a message to the youth's mother. The pairing shows the question of houses settled as a negotiated split of rites, which neither poem shows alone."
    ],
@@ -263409,12 +263700,12 @@
    "b": "natrinai:380",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Both refuse the bard and both bring in the son, and எங்கையர் is the wife's barbed courtesy. But in the Thinaimalai the son's mud and dust (சேறாடும், நீறாடும்) is his play, not the household's grime set against decked rivals as in Natrinai 380's நெய்யும் குய்யும் ஆடி. The 'humble or proud by whom the dirt is laid on' lesson stretches the venba.",
-   "text_issue": "thinaimalai_nootraimpathu:151 sense flagged uncertain by marker | Thinaimalai 151 and Natrinai 380 lines 10-11 are flagged uncertain.",
+   "text_issue": "Thinaimalai 151. The subjects of ஆடுமோ and ஆடலாம் in lines 3–4 are implicit, making the precise transition from child's play to the man's conduct uncertain. | Thinaimalai 151.2–4. The subjects of ஆடுமோ and ஆடலாம் are left implicit. The allocation of play to other women’s children and then to the husband requires inference. | thinaimalai_nootraimpathu:151 sense flagged uncertain by marker | Thinaimalai 151 and Natrinai 380 lines 10-11 are flagged uncertain.",
    "chapter": 9,
    "book": "thinaimalai_nootraimpathu",
    "target_book": "natrinai",
@@ -263423,6 +263714,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -263443,6 +263752,8 @@
     }
    ],
    "reasons": [
+    "The friend's ஒத்தனெம் அல்லேம் turns stained shoulders and the smell of holding the newborn into a pointed dismissal, கொண்டு செல் பாண. The other address to பாண்மகனே also uses domestic dirt in சேறாடுங் கிண்கிணிக்கால், then sends the suggestion of play toward எங்கையர். The child's gold ornament complicates an opposition between dirty household and adorned rivals, and the placement of dirt alone does little to distinguish humility from pride.",
+    "The friend’s ‘மாசு பட்டன்றே கலிங்கமும் தோளும்’ and ‘ஒத்தனெம் அல்லேம்’ turn the marks of caring for the newborn into an ironic dismissal addressed to the bard. The other speaker points the bard to ‘இவன்’ playing in mud and dust and ends with ‘எங்கையரின் ஆடலாம்’. That gives domestic dirt a different bearer, but neither the subject of the final invitation nor a change from humility to pride is settled by it.",
     "Both refuse the bard and both bring in the son, and எங்கையர் is the wife's barbed courtesy. But in the Thinaimalai the son's mud and dust (சேறாடும், நீறாடும்) is his play, not the household's grime set against decked rivals as in Natrinai 380's நெய்யும் குய்யும் ஆடி. The 'humble or proud by whom the dirt is laid on' lesson stretches the venba.",
     "Both are bard refusals in marutham, and எங்கையர் is shared with other poems. But the Thinaimalai's son is a gold-browed boy playing in mud and dust (சேறாடுங் கிண்கிணிக்கால் செம்பொன்செய் பட்டத்து), not household grime set against decked rivals, and the 'humble or proud' contrast is the proposer's construction on a verse whose sense is uncertain."
    ],
@@ -265247,6 +265558,2558 @@
    ],
    "reasons": [
     "Akananuru 282's ivory, gold, gems and pearls describe the hill lord's country (... இழிதரும் நாடற்கு); the Tamil does not make them what wins எந்தையும் எதிர்ந்தனன் கொடையே. Thinaimozhi 50's coral and pearls heaped புகழக் கொணர்ந்து are not tied to the man at all. Reading them as awaited bride-wealth stretches both."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1-24",
+   "b": "kural:10",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural sets “நீந்துவர் நீந்தார்” against the condition expressed by “இறைவன் அடிசேரா தார்”, asking who can swim the sea of births. Vallalar uses the causative “பிறப்பெனு மிருங்கடல் கடத்தி” in thanking the Light that removed “என் அல்லலை”, making his own passage its accomplishment.",
+   "text_issue": null,
+   "chapter": 1,
+   "book": "arutpa",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural sets “நீந்துவர் நீந்தார்” against the condition expressed by “இறைவன் அடிசேரா தார்”, asking who can swim the sea of births. Vallalar uses the causative “பிறப்பெனு மிருங்கடல் கடத்தி” in thanking the Light that removed “என் அல்லலை”, making his own passage its accomplishment.",
+    "‘பிறவிப் பெருங்கடல் நீந்துவர் நீந்தார்’ distinguishes swimmers by their relation to ‘இறைவன் அடி’. Vallalar retains birth as a sea but addresses the Light with the causative ‘கடத்தியென் அல்லலை நீக்கிய’, crediting it with his own completed passage and relief."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:121-144",
+   "b": "prabandham:2791-2801",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "In member 4, அவளிவளுவளெவள் runs through the women one might indicate or ask about before யாய்நின்ற அவரே gathers the referents under one subject. Vallalar's அவனுக் கவனா, அவளுக் கவளா and அதனுக் கதுவா make each referent the one to whom the Light is present in that very form. The development lies in this dative construction, even though member 5 already considers devotion from each person's standpoint.",
+   "text_issue": null,
+   "chapter": 1,
+   "book": "arutpa",
+   "target_book": "prabandham",
+   "group_a": "modern",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "In member 4, அவளிவளுவளெவள் runs through the women one might indicate or ask about before யாய்நின்ற அவரே gathers the referents under one subject. Vallalar's அவனுக் கவனா, அவளுக் கவளா and அதனுக் கதுவா make each referent the one to whom the Light is present in that very form. The development lies in this dative construction, even though member 5 already considers devotion from each person's standpoint.",
+    "The Alvar gathers ‘அவளிவளுவளெவள்’ and the other pronouns under ‘ஆய்நின்ற அவரே’, so each person pointed out exemplifies the lord’s presence. Vallalar’s ‘அவளுக் கவளா’ gives the feminine pronoun both a recipient’s place and a predicate’s place, as the neighbouring pairs do for him and it. The development lies in this way of expressing presence to each being, even though the Alvar also speaks of individual worshippers in member 5."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:145-168",
+   "b": "kural:666",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "“திண்ணியர் ஆகப் பெறின்” tells the Kural's hearer when the people who plan will attain exactly what they planned. In “எண்ணிய வெண்ணியாங் கியற்றுக வென்றெனை” the Light directs the singer to enact what he conceives, and “தொழிலைந்தையு மெனக்கருள்” identifies the authority he says he received.",
+   "text_issue": null,
+   "chapter": 1,
+   "book": "arutpa",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "“திண்ணியர் ஆகப் பெறின்” tells the Kural's hearer when the people who plan will attain exactly what they planned. In “எண்ணிய வெண்ணியாங் கியற்றுக வென்றெனை” the Light directs the singer to enact what he conceives, and “தொழிலைந்தையு மெனக்கருள்” identifies the authority he says he received.",
+    "‘திண்ணியர் ஆகப் பெறின்’ makes the Kural's exact attainment depend on the planners' firmness. In ‘எண்ணிய வெண்ணியாங் கியற்றுக வென்றெனை’ the Light tells the singer to enact what he conceived, and the grant of ‘தொழில் ஐந்தையும்’ to him gives that imperative the force of authorization."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:193-216",
+   "b": "siddhar:2078",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Speaking to the snake, the singer assigns the பேதங்கள் to சகத்தோர்க்கே and challenges their hold on true sadhus with சாதுக் களுக்கோ. Vallalar says the Light taught him சாதியு மதமுஞ் சமயமும் பொய்யென. The predicate பொய் adds a judgment about the distinctions themselves to the earlier question about who observes them.",
+   "text_issue": null,
+   "chapter": 1,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Speaking to the snake, the singer assigns the பேதங்கள் to சகத்தோர்க்கே and challenges their hold on true sadhus with சாதுக் களுக்கோ. Vallalar says the Light taught him சாதியு மதமுஞ் சமயமும் பொய்யென. The predicate பொய் adds a judgment about the distinctions themselves to the earlier question about who observes them.",
+    "The singer addressing the snake asks whose religious and caste distinctions these are in ‘சகத்தோர்க்கே யல்லாதுசற் சாதுக் களுக்கோ’. Vallalar reports what the Light taught him in ‘சாதியு மதமுஞ் சமயமும் பொய்யென’. The further step is an explicit judgment of falsity about the categories whose hold on a true sadhu the question denies."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:217-240",
+   "b": "siddhar:1011",
+   "type": "tension",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Light is credited with giving “மாய்ந்தவர் மீட்டும் வருநெறி” and telling the singer “ஆய்ந்திட”, so the investigation concerns a way of return already presented to him. On the proposed bodily reading, “உயிர்களும் உடற்புகா” rules out what that way would allow, just as the fallen fruit cannot go back to its tree.",
+   "text_issue": "Agaval 231 says the dead return without specifying the body to which they return. The conflict concerns the stated bodily reading. | Arutpa 231–232 names a way for the dead to return but leaves the body and the manner of return unstated.",
+   "chapter": 1,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Light is credited with giving “மாய்ந்தவர் மீட்டும் வருநெறி” and telling the singer “ஆய்ந்திட”, so the investigation concerns a way of return already presented to him. On the proposed bodily reading, “உயிர்களும் உடற்புகா” rules out what that way would allow, just as the fallen fruit cannot go back to its tree.",
+    "‘உயிர்களும் உடற்புகா’ rules out bodily re-entry as firmly as ‘மீண்டுபோய் மரம்புகா’ rules out a return to the tree. On that bodily reading of ‘மாய்ந்தவர் மீட்டும் வருநெறி’, Vallalar credits the Light with giving a way back and telling him ‘ஆய்ந்திட’, which presupposes the possibility without narrating a return."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:241-264",
+   "b": "siddhar:1539",
+   "type": "tension",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The teacher's closing முத்திபெறச் சித்திவிளை makes release the purpose for which siddhi bears fruit. The poet reports the Light giving the reverse order in சித்தியின் பொருட்டே முத்தியை and explaining it through முன்னுறு சாதனம் and சேர்ந்த வநுபவம். The tension holds on the note's stated condition that siddhi denotes a comparable attainment.",
+   "text_issue": "Siddhar 1539, final line. The purpose construction is legible, but the compressed ending பத்து முற்றே gives no definition of siddhi to match the Agaval's. | Siddhar 1539, final line. The purpose construction is intelligible, but the compressed ending does not define siddhi as precisely as Agaval 251.",
+   "chapter": 1,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The teacher's closing முத்திபெறச் சித்திவிளை makes release the purpose for which siddhi bears fruit. The poet reports the Light giving the reverse order in சித்தியின் பொருட்டே முத்தியை and explaining it through முன்னுறு சாதனம் and சேர்ந்த வநுபவம். The tension holds on the note's stated condition that siddhi denotes a comparable attainment.",
+    "The teacher addressing the would-be yogi ends with ‘முத்திபெறச் சித்திவிளை’, giving release as the purpose of siddhi’s ripening. The Agaval singer reports the Light’s reverse ordering in ‘சித்தியின் பொருட்டே முத்தியை’ and explains it through ‘முன்னுறு சாதனம்’ and ‘சேர்ந்த வநுபவம்’. The conflict holds on the stated condition that siddhi names the same attainment in both."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:25-48",
+   "b": "tirumanthiram:2370",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular gathers the named ends, including “நாதத்தின் அந்தமும் நற்போத அந்தமும்”, into “ஆறந்தம் ஆமே”. Vallalar works through the six across 33–44, giving each an expanse and returning to the hall of the Light, particularly clearly in the paired addresses for “சுத்தவேதாந்தத்” and “சுத்த சித்தாந்த”.",
+   "text_issue": "Agaval 39–40 have damaged modifiers, but “நாதந்தப்” and “சிற்றம்பலத்” preserve the end of sound and the hall. | Arutpa 33 and 39–40 contain damaged letters around the kalā and sound terms. The recognizable terms, hall refrain and intact final pairs support the comparison.",
+   "chapter": 1,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular gathers the named ends, including “நாதத்தின் அந்தமும் நற்போத அந்தமும்”, into “ஆறந்தம் ஆமே”. Vallalar works through the six across 33–44, giving each an expanse and returning to the hall of the Light, particularly clearly in the paired addresses for “சுத்தவேதாந்தத்” and “சுத்த சித்தாந்த”.",
+    "Tirumular gathers his list, from ‘வேதத்தின் அந்தமும்’ to ‘கலாந்தமும்’, into ‘ஆறந்தம் ஆமே’. Vallalar redistributes the six across successive descriptions of space, with ‘சுத்தவேதாந்தத் துரியமேல்வெளி’ and ‘சுத்த சித்தாந்த சுகப்பெருவெளி’ each leading to the hall and the Light addressed there."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:289-312",
+   "b": "tiruvasagam:498",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "“குற்றங்கள் குணமா மென்றே நீகொண்டால்” puts the reception of faults as virtues in an appeal to the three-eyed Lord, even though his earlier compassion is already acknowledged. Vallalar places “குற்றமுங் குணங்கொண்” among the Light's completed favours, while “நாயினேன்” and “பாத்திர மல்லேன்” preserve the recipient's sense of unworthiness.",
+   "text_issue": null,
+   "chapter": 2,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "“குற்றங்கள் குணமா மென்றே நீகொண்டால்” puts the reception of faults as virtues in an appeal to the three-eyed Lord, even though his earlier compassion is already acknowledged. Vallalar places “குற்றமுங் குணங்கொண்” among the Light's completed favours, while “நாயினேன்” and “பாத்திர மல்லேன்” preserve the recipient's sense of unworthiness.",
+    "The Tiruvācakam speaker calls himself ‘நாயேனை’ and makes his appeal depend on ‘குற்றங்கள் குணமா மென்றே நீகொண்டால்’. Vallalar addresses the Light with the completed action ‘குற்றமுங் குணங்கொண் டாற்றன்மிக் களித்த’, yet still calls himself ‘நாயினுங் கடையே’ and ‘பாத்திர மல்லேன்’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:313-336",
+   "b": "tirumanthiram:602",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "“மனத்து விளக்கினை மாண்பட ஏற்றிச்” makes lighting the mind's lamp part of a practice that also subdues “சினத்து விளக்கினை”. Vallalar calls the Light his “அருட்குரு” and gives it the act “வினையிரு ணீக்கியுள் அருள்விளக் கேற்றிய”, locating the teacher's work inside the pupil.",
+   "text_issue": null,
+   "chapter": 2,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "“மனத்து விளக்கினை மாண்பட ஏற்றிச்” makes lighting the mind's lamp part of a practice that also subdues “சினத்து விளக்கினை”. Vallalar calls the Light his “அருட்குரு” and gives it the act “வினையிரு ணீக்கியுள் அருள்விளக் கேற்றிய”, locating the teacher's work inside the pupil.",
+    "‘மனத்து விளக்கினை மாண்பட ஏற்றிச்’ belongs with pressing down anger's lamp and tending the wicks, actions assigned to the practitioner. Vallalar calls the Light his ‘அருட்குரு’ and credits it with ‘வினையிரு ணீக்கியுள் அருள்விளக் கேற்றிய’, making the pupil the one lit within."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:337-360",
+   "b": "tirumanthiram:2464",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular repeats வெளிகால் கனல்அப்பு மேவுமண் நின்ற in full before identifying Sakti as அவன்வடி வாமே. After finding the Light as each element, Vallalar pairs விண்ணிலை with சிவத்தின் வியனிலை and வளிநிலை with சத்தியின் வளர்நிலை. The pairings distinguish two attributes within a sequence that had expressed their common presence.",
+   "text_issue": null,
+   "chapter": 2,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular repeats வெளிகால் கனல்அப்பு மேவுமண் நின்ற in full before identifying Sakti as அவன்வடி வாமே. After finding the Light as each element, Vallalar pairs விண்ணிலை with சிவத்தின் வியனிலை and வளிநிலை with சத்தியின் வளர்நிலை. The pairings distinguish two attributes within a sequence that had expressed their common presence.",
+    "Tirumular repeats ‘வெளிகால் கனல்அப்பு மேவுமண் நின்ற’ for the supreme one and for Sakti, whom he identifies as ‘அவன்வடி’. After tracing the Light through all five, Vallalar pairs ‘விண்ணிலை’ with Siva’s ‘வியனிலை’ and ‘வளிநிலை’ with Sakti’s ‘வளர்நிலை’. These particular correspondences add a distinction within their shared presence in the elements."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:361-384",
+   "b": "tiruvasagam:3",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "“நீரில் இன்சுவை” and “மண்ணில் திண்மை வைத்தோன்” distinguish water and earth through properties Siva gives them. Vallalar starts his account of earth with “திண்மையை வகுத்ததிற் கிடக்கை”, then distinguishes varieties of scent, “பல்பயன்”, and the powers belonging to earth's nature and activity.",
+   "text_issue": null,
+   "chapter": 2,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "“நீரில் இன்சுவை” and “மண்ணில் திண்மை வைத்தோன்” distinguish water and earth through properties Siva gives them. Vallalar starts his account of earth with “திண்மையை வகுத்ததிற் கிடக்கை”, then distinguishes varieties of scent, “பல்பயன்”, and the powers belonging to earth's nature and activity.",
+    "‘நீரில் இன்சுவை’ and ‘மண்ணில் திண்மை வைத்தோன்’ distinguish water and earth by what the poet says Siva assigned to each. Vallalar starts his sustained address about earth with ‘திண்மையை வகுத்ததிற் கிடக்கை’ and goes on to varieties of scent, ‘பல்பயன்’ and the distinction between ‘மண்ணியற் சத்திகள்’ and ‘மண்செயற் சத்திகள்’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:385-408",
+   "b": "manimekalai:27:120-141",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The poet credits the Light with water's றண்மையும் ... ஒழுக்கமும். The speaker explaining the elements gives water சீதத்தொடு சுவை and specifies its movement in நிலம் சேர்ந்து ஆழ்வது நீர். Coolness and characteristic motion support the agreement even though only the latter speaker goes on to distinguish enduring kinds of atom.",
+   "text_issue": null,
+   "chapter": 2,
+   "book": "arutpa",
+   "target_book": "manimekalai",
+   "group_a": "modern",
+   "group_b": "epics_great",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The poet credits the Light with water's றண்மையும் ... ஒழுக்கமும். The speaker explaining the elements gives water சீதத்தொடு சுவை and specifies its movement in நிலம் சேர்ந்து ஆழ்வது நீர். Coolness and characteristic motion support the agreement even though only the latter speaker goes on to distinguish enduring kinds of atom.",
+    "The singer credits the Light with water’s ‘தண்மையும்’ and ‘ஒழுக்கமும்’. The Ajivika speaker specifies coldness in ‘சீதத்தொடு சுவை’ and gives the movement a direction in ‘நிலம் சேர்ந்து ஆழ்வது நீர்’, before explaining why a water atom never turns into an earth atom. The shared observation has a distinct purpose in each account."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:433-456",
+   "b": "prabandham:752",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "தீநிலாய மூன்றுமாய்ச் is one term in the Alvar's descending count, which ends by asking யார்நினைக்க வல்லரே of the one addressed through all the differences. Vallalar pauses at தீயிடை மூவியல் and immediately adds அதிற்பல, going on to powers, உயிர்பல and சேர்குணம் இயற்குணம். The development concerns what each singer does with three and requires no identification of three unnamed properties.",
+   "text_issue": null,
+   "chapter": 2,
+   "book": "arutpa",
+   "target_book": "prabandham",
+   "group_a": "modern",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "தீநிலாய மூன்றுமாய்ச் is one term in the Alvar's descending count, which ends by asking யார்நினைக்க வல்லரே of the one addressed through all the differences. Vallalar pauses at தீயிடை மூவியல் and immediately adds அதிற்பல, going on to powers, உயிர்பல and சேர்குணம் இயற்குணம். The development concerns what each singer does with three and requires no identification of three unnamed properties.",
+    "For the Alvar, ‘தீநிலாய மூன்றுமாய்ச்’ is one term in a descending count that culminates in the question ‘நின்னை யார்நினைக்க வல்லரே?’ The Agaval stays with fire after ‘மூவியல்’, immediately adds ‘அதிற்பல’, and finds powers, lives and qualities there. The development concerns the use of the count without requiring the unnamed three to be identified."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:505-528",
+   "b": "tiruvasagam:4",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "பார்இடை ஐந்தாய்ப் opens a count in praise of Siva that reaches its last element in வெளியிடை ஒன்றாய் விளைந்தாய். Vallalar begins at வெளியிடை யொன்றே, finds அதிற் பற்பல, and repeats விரித்த with பலவே. What completed the first poet's progression becomes the occasion for a fresh count.",
+   "text_issue": null,
+   "chapter": 2,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "பார்இடை ஐந்தாய்ப் opens a count in praise of Siva that reaches its last element in வெளியிடை ஒன்றாய் விளைந்தாய். Vallalar begins at வெளியிடை யொன்றே, finds அதிற் பற்பல, and repeats விரித்த with பலவே. What completed the first poet's progression becomes the occasion for a fresh count.",
+    "The worshipper’s count from ‘பார்இடை ஐந்தாய்ப்’ reaches its last term in ‘வெளியிடை ஒன்றாய் விளைந்தாய் போற்றி’. The Agaval singer begins with ‘வெளியிடை யொன்றே’, finds ‘அதிற் பற்பல’, then repeats ‘விரித்த’ with ‘பலவே’. The point at which one count closes becomes the place where another plurality unfolds."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:529-552",
+   "b": "manimekalai:27:202-226",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The speaker introduced by இது சாங்கிய மதம் traces space, wind, fire, water and earth through அதன்கண் and வெளிப்பட்டு, then explicitly reverses the journey in வந்த வழியே இவை சென்று அடங்கி. Vallalar gives the same order from வானிடைக் காற்றும் to நீரிடைப் புவியும். His repeated வகுத்த credits the Light with the arrangement one can contemplate.",
+   "text_issue": "Manimekalai 208–211 prints வெளிப்பட்டு with the stated vowel repair. The element names and the return in 224 also support the sequence. | Manimekalai 27.208–211. The packet marks the spelling of the repeated வெளிப்பட்டு as repaired. The element names and the return in line 224 support the comparison.",
+   "chapter": 2,
+   "book": "arutpa",
+   "target_book": "manimekalai",
+   "group_a": "modern",
+   "group_b": "epics_great",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The speaker introduced by இது சாங்கிய மதம் traces space, wind, fire, water and earth through அதன்கண் and வெளிப்பட்டு, then explicitly reverses the journey in வந்த வழியே இவை சென்று அடங்கி. Vallalar gives the same order from வானிடைக் காற்றும் to நீரிடைப் புவியும். His repeated வகுத்த credits the Light with the arrangement one can contemplate.",
+    "‘வானிடைக் காற்றும் காற்றிடை நெருப்பும்’ continues through water to earth in the singer’s praise of the Light. The speaker introduced by ‘இது சாங்கிய மதம்’ gives the same order with ‘அதன்கண்’ and ‘வெளிப்பட்டு’, then makes the sequence reversible in ‘வந்த வழியே இவை சென்று அடங்கி’. Agreement on the order leaves each speaker’s account of its cause intact."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:553-576",
+   "b": "tirumanthiram:1805",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular includes கரணம், ஐம்பூதமும் and இந்திரியம் in what he calls அருட் செய்கையே. Vallalar places மனமுதற் கருவிகள் in மன்னுயிர் வெளியிடை and காலமே முதலிய கருவிகள் in கலைவெளி. Those two destinations add a distinction that a common origin in grace leaves open.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular includes கரணம், ஐம்பூதமும் and இந்திரியம் in what he calls அருட் செய்கையே. Vallalar places மனமுதற் கருவிகள் in மன்னுயிர் வெளியிடை and காலமே முதலிய கருவிகள் in கலைவெளி. Those two destinations add a distinction that a common origin in grace leaves open.",
+    "Tirumular gathers ‘கரணம்’, ‘ஐம்பூதமும்’ and the senses under ‘அருட் செய்கையே’. The Agaval singer specifies where instruments belong in the Light’s arrangement, placing ‘மனமுதற் கருவிகள்’ among lives and ‘காலமே முதலிய கருவிகள்’ in ‘கலைவெளி’. That placement adds information to their common attribution to grace."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:577-600",
+   "b": "tirumanthiram:1809",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular repeats “தானே” through creating, sustaining, destroying, concealing and granting release, locating all these acts in one Lord. In Vallalar's “காவல்செய் தலைவரைக் காவலண் டங்களை ... அமைத்த” both the guardians and their worlds are objects of the Light's ordering, explaining how differentiated offices depend on a single source.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular repeats “தானே” through creating, sustaining, destroying, concealing and granting release, locating all these acts in one Lord. In Vallalar's “காவல்செய் தலைவரைக் காவலண் டங்களை ... அமைத்த” both the guardians and their worlds are objects of the Light's ordering, explaining how differentiated offices depend on a single source.",
+    "Tirumular repeats ‘தானே’ through creation, protection, destruction, concealment and the granting of release, attributing them to the one lord. Vallalar's ‘காவல்செய் தலைவரைக் காவலண் டங்களை … அமைத்த’ explains how both particular protectors and the worlds they protect owe their places to the Light."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:601-624",
+   "b": "tirumanthiram:2297",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "எறிகடல் ஏழின் மணல்அள வாகப் measures differentiated worlds by the grains in seven seas. Vallalar turns from எண்ணிலண் டங்களை to the பல்லுயிர் within கடலிடை, then to ஒன்றிடை யாயிரம். The sea changes from an aid to imagining a number into an instance of many lives contained in one place.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "எறிகடல் ஏழின் மணல்அள வாகப் measures differentiated worlds by the grains in seven seas. Vallalar turns from எண்ணிலண் டங்களை to the பல்லுயிர் within கடலிடை, then to ஒன்றிடை யாயிரம். The sea changes from an aid to imagining a number into an instance of many lives contained in one place.",
+    "‘எறிகடல் ஏழின் மணல்அள வாகப்’ invites the hearer to count worlds in grains of sea sand. The Agaval singer looks into the sea itself in ‘கடலிடைப் பல்வளங் கணித்ததிற் பல்லுயிர்’, then says ‘ஒன்றிடை யாயிரம்’. The sea that furnished a measure of cosmic number becomes a habitat in which to see many within one."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:625-648",
+   "b": "tirumanthiram:1932",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "வித்தினில் அன்றி முளையில்லை makes the seed necessary for the sprout's appearance, and வித்தும் முளையும் உடனன்றி வேறில்லை brings the two together for the reader of Hara's way. Vallalar continues the relation with முளையிடை விளைவும். His வித்திய லொன்றா விளைவியல் பலவா makes the diversity of the eventual yield part of what the Light has arranged in the seed.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "வித்தினில் அன்றி முளையில்லை makes the seed necessary for the sprout's appearance, and வித்தும் முளையும் உடனன்றி வேறில்லை brings the two together for the reader of Hara's way. Vallalar continues the relation with முளையிடை விளைவும். His வித்திய லொன்றா விளைவியல் பலவா makes the diversity of the eventual yield part of what the Light has arranged in the seed.",
+    "Tirumular leads the hearer toward ‘அரன்நெறி’ through the sprout’s dependence on the seed and their inseparability in ‘வித்தும் முளையும் உடனன்றி வேறில்லை’. The Agaval singer follows the sprout into ‘முளையிடை விளைவும்’ and credits the Light with enclosing all the varieties of yield in the seed, ‘விளைவிய லனைத்தும் வித்திடை யடங்க’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:649-672",
+   "b": "tirumanthiram:1764",
+   "type": "parallel_domain",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular locates “அருவுரு” between lower forms and an upper formless four, whereas Vallalar's “உருவதி லருவும் மருவதி லுருவும்” puts each within the other. The comparison accurately distinguishes two uses of the same terms, but the middle member of a hierarchy has no corresponding place in the reciprocal arrangement.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular locates “அருவுரு” between lower forms and an upper formless four, whereas Vallalar's “உருவதி லருவும் மருவதி லுருவும்” puts each within the other. The comparison accurately distinguishes two uses of the same terms, but the middle member of a hierarchy has no corresponding place in the reciprocal arrangement.",
+    "Tirumular's ‘கீழது உருவம்’, ‘மேலான நான்கும் அருவம்’ and intervening ‘அருவுரு’ place a combined term in an ordered series. Vallalar's ‘உருவதி லருவும் மருவதி லுருவும்’ reverses container and contained, as with ‘உறவினிற் பகையும்’ and ‘பகையினி லுறவும்’. The difference is instructive, but a middle position has no corresponding operation in reciprocal inclusion."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:673-696",
+   "b": "siddhar:2332",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The teacher addresses வாசிமுனி and distinguishes ஏழுவகைத் தோற்றம் from நாலுவகை யோனி without naming the four. Vallalar's பாரிடை வேர்வையிற் பையிடை முட்டையில் gives four sites for அமைக்கும் ஆருயிர். Earth and sweat make concrete the wider sense of a source of birth in this reckoning.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The teacher addresses வாசிமுனி and distinguishes ஏழுவகைத் தோற்றம் from நாலுவகை யோனி without naming the four. Vallalar's பாரிடை வேர்வையிற் பையிடை முட்டையில் gives four sites for அமைக்கும் ஆருயிர். Earth and sweat make concrete the wider sense of a source of birth in this reckoning.",
+    "The instruction ‘வாசிமுனி கருவாய்க் கேளு’ introduces an account of life’s origins that distinguishes ‘ஏழுவகைத் தோற்றம்’ from ‘நாலுவகை யோனி’ without naming the four. ‘பாரிடை வேர்வையிற் பையிடை முட்டையில்’ supplies four sites in which the Agaval singer says the Light establishes life. Earth and sweat make the breadth of this conception of birth particularly clear."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:697-720",
+   "b": "neelakesi:78",
+   "type": "parallel_domain",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": "develops",
+   "teaches_holds": true,
+   "reason": "இருபொறி யையறி வெல்லையவாய் bounds the faculties of moving beings, and நாவின் மூக்கில நந்து tests a particular placement by the snail's tongue and lack of nose. Vallalar's அறிவொரு வகைமுத லைவகை யறுவகை reaches six without specifying a sixth faculty. The difference in range and evidence is instructive, but both counts concern kinds of awareness in living beings.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "neelakesi",
+   "group_a": "modern",
+   "group_b": "epics_minor",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "இருபொறி யையறி வெல்லையவாய் bounds the faculties of moving beings, and நாவின் மூக்கில நந்து tests a particular placement by the snail's tongue and lack of nose. Vallalar's அறிவொரு வகைமுத லைவகை யறுவகை reaches six without specifying a sixth faculty. The difference in range and evidence is instructive, but both counts concern kinds of awareness in living beings.",
+    "The Jain teacher gives ‘இருபொறி யையறி வெல்லையவாய்’ for moving beings and brings the count down to the snail through ‘நாவின் மூக்கில நந்து’. Vallalar’s ‘அறிவொரு வகைமுத லைவகை யறுவகை’ extends the numerical range without naming a sixth faculty. Both count capacities for awareness among living beings, so the change of religious speaker does not supply a second domain."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:721-744",
+   "b": "kural:11",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "“உலகம் வழங்கி வருதலால்” gives the world's continuance as the reason to recognize rain as “அமிழ்தம்”. Vallalar's “மழைபொழி வித்து” comes under the same “காத்தருள்” that governs lives in “தாய்கருப் பையினுட்” and “முட்டைவாய்”, making rain one exercise of a care that reaches even a developing life.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "“உலகம் வழங்கி வருதலால்” gives the world's continuance as the reason to recognize rain as “அமிழ்தம்”. Vallalar's “மழைபொழி வித்து” comes under the same “காத்தருள்” that governs lives in “தாய்கருப் பையினுட்” and “முட்டைவாய்”, making rain one exercise of a care that reaches even a developing life.",
+    "‘உலகம் வழங்கி வருதலால்’ gives the continuing life of the world as the reason to recognize rain as ‘அமிழ்தம்’. Vallalar's ‘மழைபொழி வித்து’ takes the same refrain ‘காத்தருள்’ as the lives sheltered in ‘தாய்கருப் பையினுட்’, making rainfall and care before birth acts of one protector."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:745-768",
+   "b": "tirumanthiram:1799",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular includes “பொறிவழி யாசை புகுத்திப்” in the sequence leading to knowledge and “அடியருள் நல்கும்”. Vallalar's “விச்சையை யிச்சயை விளைவித்” likewise attributes the arising of desire to divine agency, and the repeated “காத்தருள்” places it alongside enjoyment as part of the Light's care.",
+   "text_issue": "Tirumanthiram 1799, lines 2–3, leave the object of “அறிவது ஆக்கி” implicit. The comparison requires the introduction of desire and the movement toward knowledge, both of which are explicit. | Tirumanthiram 1799 leaves the object of ‘அறிவது ஆக்கி’ implicit. The passage moves from desire to knowledge, but the precise transformation of desire is less explicit.",
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular includes “பொறிவழி யாசை புகுத்திப்” in the sequence leading to knowledge and “அடியருள் நல்கும்”. Vallalar's “விச்சையை யிச்சயை விளைவித்” likewise attributes the arising of desire to divine agency, and the repeated “காத்தருள்” places it alongside enjoyment as part of the Light's care.",
+    "‘பொறிவழி யாசை புகுத்திப்’ includes the introduction of sensory desire among the acts that culminate in ‘அடியருள் நல்கும்’. Vallalar's ‘இச்சயை விளைவித்து’ likewise gives desire a divine agent, while ‘போகமுங் களிப்பும் பொருந்துவித்து’ makes enjoyment part of the Light's continuing care."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:769-792",
+   "b": "tiruvasagam:501",
+   "type": "qualifies",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": "develops",
+   "teaches_holds": true,
+   "reason": "‘எவ்வுயி ரெண்ணின’ and ‘அத்தகை யளித்தருள்’ describe the correspondence between a being’s thought and the gift. The servant affirms that correspondence in ‘வேண்டமுழுதுந் தருவோய்நீ’, then asks whether even his wish is ‘உன்றன் விருப்பன்றே’. This takes the inquiry back to the origin of desire without limiting which wishes the Light answers.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "எவ்வுயி ரெண்ணின ... அத்தகை யளித்தருள் describes the fit between the being's thought and the Light's gift. After வேண்டமுழுதுந் தருவோய்நீ, the other singer recalls that the Lord first wanted him, வேண்டி என்னைப் பணிகொண்டாய். His final அதுவும் உன்றன் விருப்பன்றே limits how independently the servant can claim a wish as his own.",
+    "‘எவ்வுயி ரெண்ணின’ and ‘அத்தகை யளித்தருள்’ describe the correspondence between a being’s thought and the gift. The servant affirms that correspondence in ‘வேண்டமுழுதுந் தருவோய்நீ’, then asks whether even his wish is ‘உன்றன் விருப்பன்றே’. This takes the inquiry back to the origin of desire without limiting which wishes the Light answers."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1063-1086",
+   "b": "tiruvasagam:544",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "பால்நினைத் தூட்டும் தாயினுஞ்சாலப் பரிந்து measures Siva's care by a mother's attentiveness, before யானுனைத் தொடர்ந்து சிக்கெனப் பிடித்தேன் gives the singer the pursuing role. Vallalar addresses the mother who bore him and came பசித்திடு தோறும், each time hunger returned. The counts beginning ஐவகை யமுதமும் keep him in the position of the child receiving her food.",
+   "text_issue": null,
+   "chapter": 4,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "பால்நினைத் தூட்டும் தாயினுஞ்சாலப் பரிந்து measures Siva's care by a mother's attentiveness, before யானுனைத் தொடர்ந்து சிக்கெனப் பிடித்தேன் gives the singer the pursuing role. Vallalar addresses the mother who bore him and came பசித்திடு தோறும், each time hunger returned. The counts beginning ஐவகை யமுதமும் keep him in the position of the child receiving her food.",
+    "‘பால்நினைத் தூட்டும் தாயினுஞ்சாலப் பரிந்து’ measures Siva’s care by the nursing mother’s attentiveness, before the recipient takes up the pursuit in ‘யானுனைத் தொடர்ந்து சிக்கெனப் பிடித்தேன்’. Vallalar addresses the mother who comes to his side ‘பசித்திடு தோறும்’ and counts her gifts from ‘ஐவகை யமுதமும்’ through eight and nine. The same attention to the child’s need produces different movements by giver and recipient."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:817-840",
+   "b": "tirumanthiram:1802",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular makes grace the agent in both “பாசத்தில் இட்டது அருள்” and “நேசத்தை விட்டது அருள்”, with attachment to the bond at issue in the second phrase. Vallalar assigns “தனித்தனித் திரையால்” concealing the tattvas and “திரைமறைப் பெல்லாந் தீர்த்து” showing them in their places to the same Light.",
+   "text_issue": null,
+   "chapter": 4,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular makes grace the agent in both “பாசத்தில் இட்டது அருள்” and “நேசத்தை விட்டது அருள்”, with attachment to the bond at issue in the second phrase. Vallalar assigns “தனித்தனித் திரையால்” concealing the tattvas and “திரைமறைப் பெல்லாந் தீர்த்து” showing them in their places to the same Light.",
+    "‘பாசத்தில் இட்டது அருள்’ and ‘நேசத்தை விட்டது அருள்’ assign both binding and the loosening of attachment to grace. Vallalar likewise addresses one Light as hiding the tattvas behind ‘தனித்தனித் திரையால்’ and then ‘திரைமறைப் பெல்லாந் தீர்த்து’ showing each in its place."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:841-864",
+   "b": "thiruppugazh:15",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "In the address “தனிவேலா”, “படைக்கப் பங்கயன் துடைக்கச் சங்கரன்” leads into “பணியாகப் பணித்துத்”, crediting Murugan with assigning duties to the gods. Vallalar's “படைக்குந் தலைவர்கள் ... படைக்கும்” and “காக்குந் தலைவர்கள் ... காக்கு” make each officeholder the object of the very act he performs.",
+   "text_issue": null,
+   "chapter": 4,
+   "book": "arutpa",
+   "target_book": "thiruppugazh",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "In the address “தனிவேலா”, “படைக்கப் பங்கயன் துடைக்கச் சங்கரன்” leads into “பணியாகப் பணித்துத்”, crediting Murugan with assigning duties to the gods. Vallalar's “படைக்குந் தலைவர்கள் ... படைக்கும்” and “காக்குந் தலைவர்கள் ... காக்கு” make each officeholder the object of the very act he performs.",
+    "‘படைக்கப் பங்கயன்’ and ‘பணியாகப் பணித்துத்’ make the assignment of tasks an act of the god addressed as ‘தனிவேலா’, the bearer of the peerless spear. Vallalar's ‘படைக்குந் தலைவர்கள் … படைக்கும்’ and ‘காக்குந் தலைவர்கள் … காக்கும்’ make each class of officeholder itself undergo the act it performs, extending dependence beyond appointment."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:865-880",
+   "b": "thiruppugazh:693",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "நீய ணைக்க வரவேணும் asks Kumaresa for an embrace, while வனிதையுயிர் மீள ழைப்ப ... பாடல் சொற்ற names him as the one who sang for the woman's life to return. Vallalar's செத்தவ ரெழுகவெனச் செப்பி gives the utterance to the petitioner, and அத்திற லெனக்கருள் asks the Light for that capacity. Both the change of agent and the extension to the dead in the plural are explicit.",
+   "text_issue": null,
+   "chapter": 4,
+   "book": "arutpa",
+   "target_book": "thiruppugazh",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "நீய ணைக்க வரவேணும் asks Kumaresa for an embrace, while வனிதையுயிர் மீள ழைப்ப ... பாடல் சொற்ற names him as the one who sang for the woman's life to return. Vallalar's செத்தவ ரெழுகவெனச் செப்பி gives the utterance to the petitioner, and அத்திற லெனக்கருள் asks the Light for that capacity. Both the change of agent and the extension to the dead in the plural are explicit.",
+    "In the plea ‘நீய ணைக்க வரவேணும்’, the lover addresses Kumaresa as the one who uttered a song ‘வனிதையுயிர் மீள ழைப்ப’. Vallalar places ‘செத்தவ ரெழுக’ in his own prospective speech and follows it with ‘அத்திற லெனக்கருள்’. The power exercised for one woman becomes the gift the petitioner seeks for use on behalf of the dead."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:865-880",
+   "b": "tirumanthiram:2077",
+   "type": "qualifies",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular limits the assertion that the One stands as one and two by specifying for whom it does so, distinguishing “ஒன்றிஒன் றாயினோர்க்கு” from “உரைதரு வோர்க்கெலாம்”. That condition matters when reading Vallalar's numerical assertions, since the same worshipper says both “ஒன்றினு ளொன்றது” and “ஒன்றினு ளொன்றல” while sustaining the address “ஒன்றெனு மொன்றே”.",
+   "text_issue": null,
+   "chapter": 4,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular limits the assertion that the One stands as one and two by specifying for whom it does so, distinguishing “ஒன்றிஒன் றாயினோர்க்கு” from “உரைதரு வோர்க்கெலாம்”. That condition matters when reading Vallalar's numerical assertions, since the same worshipper says both “ஒன்றினு ளொன்றது” and “ஒன்றினு ளொன்றல” while sustaining the address “ஒன்றெனு மொன்றே”.",
+    "Tirumular distinguishes ‘ஒன்றிஒன் றாயினோர்க்கு’ from ‘உரைதரு வோர்க்கெலாம்’, specifying for whom the One stands as one and two. Vallalar can affirm ‘ஒன்றினு ளொன்றது’ and deny ‘ஒன்றினு ளொன்றல’ in the same voice because both clauses return to the vocative ‘ஒன்றெனு மொன்றே’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:959-984",
+   "b": "kural:324",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural's “யாதொன்றும் கொல்லாமை சூழும் நெறி” makes avoiding harm by killing any creature the defining concern of the good path. On the supplied negative reading at 967, Siva teaches this to the singer and adds “உயிர்த்திர ளொன்றென” despite the many faculties, giving grounds for the further command “உயிர்நலம் பரவுக”.",
+   "text_issue": "Agaval 967 prints “கொல்ல”; the reported variant “கொல்லா” supplies the essential negative. The commands concerning all lives in 969–974 support that reading. | Arutpa 967 prints ‘கொல்ல’. The cited variant ‘கொல்லா’ supplies the essential negative and fits the commands in 969–974.",
+   "chapter": 4,
+   "book": "arutpa",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural's “யாதொன்றும் கொல்லாமை சூழும் நெறி” makes avoiding harm by killing any creature the defining concern of the good path. On the supplied negative reading at 967, Siva teaches this to the singer and adds “உயிர்த்திர ளொன்றென” despite the many faculties, giving grounds for the further command “உயிர்நலம் பரவுக”.",
+    "‘யாதொன்றும் கொல்லாமை சூழும் நெறி’ defines good conduct by its regard for anything that might be killed. On the supplied reading ‘கொல்லா’, the poet reports Siva teaching him that path and grounding the injunction ‘உயிர்நலம் பரவுக’ in ‘உயிர்த்திர ளொன்றென’ despite the many differences of faculty."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:985-1014",
+   "b": "tirumanthiram:1806",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular's அருளே சகலமும் and அருளே சராசர மாய identify grace throughout the elemental, moving and still world. Vallalar addresses the Siva who spoke, என்றசிவமே, and quotes him saying அருளே நந்தொழில் and அருளே நம்பெயர். The first-person possessives turn the identification into a disclosure by the speaker to his hearer.",
+   "text_issue": null,
+   "chapter": 4,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular's அருளே சகலமும் and அருளே சராசர மாய identify grace throughout the elemental, moving and still world. Vallalar addresses the Siva who spoke, என்றசிவமே, and quotes him saying அருளே நந்தொழில் and அருளே நம்பெயர். The first-person possessives turn the identification into a disclosure by the speaker to his hearer.",
+    "‘அருளே சகலமும்’ and ‘அருளே சராசர மாய’ identify grace throughout elemental, moving and motionless existence. Vallalar’s address ‘சிவமே’ frames Siva’s own repeated ‘நம்’, reaching ‘அருளே நந்தொழில்’ and ‘அருளே நம்பெயர்’. Grace thus becomes the name by which the hearer can know the very one making the declaration."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1087-1110",
+   "b": "tiruvasagam:647",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The singer who calls Siva தாயாய் முலையைத் தருவானே imagines the nursing interrupted in தாரா தொழிந்தாற் and appeals to the prior bond in ஆண்டாய் நான்தான் வேண்டாவோ. Vallalar thanks his mother for உற்றுண வளித்தருள் and says that when he faltered she தரியா தணைத்த. The second child experiences the intervention the first has to ask for.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The singer who calls Siva தாயாய் முலையைத் தருவானே imagines the nursing interrupted in தாரா தொழிந்தாற் and appeals to the prior bond in ஆண்டாய் நான்தான் வேண்டாவோ. Vallalar thanks his mother for உற்றுண வளித்தருள் and says that when he faltered she தரியா தணைத்த. The second child experiences the intervention the first has to ask for.",
+    "The singer who has already cried ‘தாயே’ at the feet asks what will become of him ‘தாரா தொழிந்தாற்’, making the mother’s continued nursing the point of his appeal. Vallalar addresses the mother who gave him nectar ‘உற்றுண’ and recalls her response to his failing in ‘தரியா தணைத்த’. The embrace supplies, unprompted, the kind of sustaining care the other child must ask for."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1111-1130",
+   "b": "tirumanthiram:1601",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular sets முடிமன்னர் beside அடிமன்னர் and calls the crowned gods ஈசன் குடிமன்னர், placing their kingship under the Lord. Vallalar repeats சூட்டிய for the father's placing his feet on the singer's head and bestowing the ஜோதிமா மகுடம். The same recipient can bear both honours because the father confers both.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular sets முடிமன்னர் beside அடிமன்னர் and calls the crowned gods ஈசன் குடிமன்னர், placing their kingship under the Lord. Vallalar repeats சூட்டிய for the father's placing his feet on the singer's head and bestowing the ஜோதிமா மகுடம். The same recipient can bear both honours because the father confers both.",
+    "Tirumular sets ‘முடிமன்னர்’ beside ‘அடிமன்னர்’ and calls crowned gods ‘ஈசன் குடிமன்னர்’, making service to the lord part of the reckoning of royalty. Vallalar repeats ‘சூட்டிய தந்தையே’ for the feet laid on his head and for ‘ஜோதிமா மகுடம்’. His dignity as a crowned recipient comes from the father whose feet he bears."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1131-1154",
+   "b": "tiruvasagam:397",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Addressing Sankara, the speaker sets “தந்ததுன் தன்னைக் கொண்டதென் றன்னைச்” beside the question “யாதுநீ பெற்றதொன் றென்பால்”, weighing the exchange from each side. Vallalar likewise distinguishes the two hands in “தன்கையிற் பிடித்த” and “என்கையிற் கொடுத்த”, then credits the father with making even “தன்னுரை யென்னுரை” correspond.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Addressing Sankara, the speaker sets “தந்ததுன் தன்னைக் கொண்டதென் றன்னைச்” beside the question “யாதுநீ பெற்றதொன் றென்பால்”, weighing the exchange from each side. Vallalar likewise distinguishes the two hands in “தன்கையிற் பிடித்த” and “என்கையிற் கொடுத்த”, then credits the father with making even “தன்னுரை யென்னுரை” correspond.",
+    "The question to Sankara, ‘யாதுநீ பெற்றதொன் றென்பால்’, weighs his gain against the singer's endless joy. Vallalar also distinguishes the two parties as the Light passes from ‘தன்கையிற்’ to ‘என்கையிற்’, then credits the father with making even ‘தன்னுரை யென்னுரை’ correspond."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1131-1154",
+   "b": "tiruvasagam:53",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "“பட்டி மண்டபம் ஏற்றினை” culminates in the beneficiary's admission “எட்டி னோடிரண் டும் அறி யேனையே”, heightening his wonder at public elevation. In “எட்டிரண் டறிவித் ... பட்டிமண் டபத்திற் பதித்த” the father gives him that knowledge before seating him, adding instruction to the act of admission without making it a general entrance requirement.",
+   "text_issue": "Neither Tiruvācakam 53.4 nor Agaval 1131 decodes ‘eight and two’. The shared wording and the change from ignorance to instruction are clear. | Neither Tiruvācakam 53.4 nor Arutpa 1131 explains eight and two. Their different verbs of knowing establish the development independently of the numbers' referent.",
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "“பட்டி மண்டபம் ஏற்றினை” culminates in the beneficiary's admission “எட்டி னோடிரண் டும் அறி யேனையே”, heightening his wonder at public elevation. In “எட்டிரண் டறிவித் ... பட்டிமண் டபத்திற் பதித்த” the father gives him that knowledge before seating him, adding instruction to the act of admission without making it a general entrance requirement.",
+    "‘பட்டி மண்டபம் ஏற்றினை ஏற்றினை’ is followed by the admission ‘எட்டி னோடிரண் டும் அறி யேனையே’, making the ignorant speaker's public elevation remarkable. Vallalar's father first ‘எட்டிரண் டறிவித்’ and then ‘பட்டிமண் டபத்திற் பதித்த’, adding instruction to elevation without requiring a general admission rule."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1155-1176",
+   "b": "tiruvasagam:120",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The wanderer's அஞ்சல் என்பவர் இன்றி explains his appeal to the one he calls அன்னை ஒப்பாய் and அத்தன் ஒப்பாய். Vallalar remembers a companion who actually said சற்றுமஞ் சேல், supported him and relieved his weakness. The subsequent நீசெயும் முறையிது makes reassurance the beginning of instruction.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The wanderer's அஞ்சல் என்பவர் இன்றி explains his appeal to the one he calls அன்னை ஒப்பாய் and அத்தன் ஒப்பாய். Vallalar remembers a companion who actually said சற்றுமஞ் சேல், supported him and relieved his weakness. The subsequent நீசெயும் முறையிது makes reassurance the beginning of instruction.",
+    "‘அஞ்சல் என்பவர் இன்றி’ gives the weary wanderer’s reason for appealing to the lord he calls both motherlike and fatherlike. In ‘சற்றுமஞ் சேலெனத் தாங்கிய துணையே’ the frightened singer recalls a companion actually speaking and supporting him. ‘நீசெயும் முறையிது’ gives the reassurance a practical sequel."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1177-1200",
+   "b": "prabandham:2122",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Poigai's “குற்றஞ் செயினும் குணங்கொள்ளும்” allows the discus-bearer to recognize good despite wrongdoing, giving “என்னெஞ்சே” reason to begin thinking of his worth “இன்று முதலாக”. Vallalar's “நான் செய்த குற்றமுங் குணமாக் கொண்ட” makes his own fault the object received as a virtue, in a direct address to the friend who has already done this.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "prabandham",
+   "group_a": "modern",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Poigai's “குற்றஞ் செயினும் குணங்கொள்ளும்” allows the discus-bearer to recognize good despite wrongdoing, giving “என்னெஞ்சே” reason to begin thinking of his worth “இன்று முதலாக”. Vallalar's “நான் செய்த குற்றமுங் குணமாக் கொண்ட” makes his own fault the object received as a virtue, in a direct address to the friend who has already done this.",
+    "The Alvar's concessive ‘குற்றஞ் செயினும் குணங்கொள்ளும்’ gives his own heart grounds to attend to the discus-bearer's worth ‘இன்று முதலாக’. Vallalar's ‘நான் செய்த குற்றமுங் குணமாக் கொண்ட’ explicitly makes his fault itself what the friend has already received as good."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1177-1200",
+   "b": "siddhar:1259",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Siddhar's “எள்ளில்எண்ணெய் போலநின்று” describes the Lord throughout the world, and the same Lord is the natural subject of “என்னுட்புகுந்து மெய்த்தவம் புரிந்தபின்”. Vallalar brings the sesame oil directly into his address to the indwelling friend, immediately after “நான்புரி வனவெலாந் தான்புரிந்”, which extends the friend's agency to everything the singer does.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Siddhar's “எள்ளில்எண்ணெய் போலநின்று” describes the Lord throughout the world, and the same Lord is the natural subject of “என்னுட்புகுந்து மெய்த்தவம் புரிந்தபின்”. Vallalar brings the sesame oil directly into his address to the indwelling friend, immediately after “நான்புரி வனவெலாந் தான்புரிந்”, which extends the friend's agency to everything the singer does.",
+    "The Siddhar's ‘எள்ளில்எண்ணெய் போலநின்று’ describes the lord present everywhere, and ‘என்னுட்புகுந்து மெய்த்தவம் புரிந்தபின்’ follows that same lord into an act within the speaker. Vallalar brings the oil directly into his address to the inward friend, ‘எள்ளுறு நெய்யிலென் னுள்ளுறு நட்பே’, after saying that the friend performs ‘நான்புரி வனவெலாந்’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1201-1224",
+   "b": "tirumanthiram:2863",
+   "type": "qualifies",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular's “சொல்லறும் பாழாம்” leads to the specific difficulty of describing form there, “உரைப்பது எவ்வாறே”. Vallalar retains the difficulty of identifying Being as “இதுவென” while attributing “துரியமுங் கடந்ததோர் பெரியவான் பொருளென” to the Vedas, showing how far a description can reach by naming what Being exceeds.",
+   "text_issue": "Agaval 1208 has damaged characters in “கா஢தா”. The difficulty of saying ‘this’ is independently legible at 1205–1206.",
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular's “சொல்லறும் பாழாம்” leads to the specific difficulty of describing form there, “உரைப்பது எவ்வாறே”. Vallalar retains the difficulty of identifying Being as “இதுவென” while attributing “துரியமுங் கடந்ததோர் பெரியவான் பொருளென” to the Vedas, showing how far a description can reach by naming what Being exceeds.",
+    "‘சொல்லறும் பாழாம்’ leads to ‘உரைப்பது எவ்வாறே’, a question about articulating the form there. Vallalar retains the difficulty of specifying ‘இதுவென’ while attributing ‘துரியமுங் கடந்ததோர் பெரியவான் பொருளென’ to the Vedas, allowing words to indicate what they cannot fully identify."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1225-1254",
+   "b": "siddhar:2326",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The invocation's “யனந்தனந்தம் உயிரு மாகி” belongs to the one Being-Consciousness-Bliss whom the singers invite others to honour in “பணிகு வோமே”. Vallalar similarly joins “உயிர்வகை பலவாய்” to the singular “சித்தே”, then addresses bliss as “எல்லா வுயிருறும் எல்லா வின்புமாம்”, carrying that unity into the joys those beings experience.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The invocation's “யனந்தனந்தம் உயிரு மாகி” belongs to the one Being-Consciousness-Bliss whom the singers invite others to honour in “பணிகு வோமே”. Vallalar similarly joins “உயிர்வகை பலவாய்” to the singular “சித்தே”, then addresses bliss as “எல்லா வுயிருறும் எல்லா வின்புமாம்”, carrying that unity into the joys those beings experience.",
+    "‘யனந்தனந்தம் உயிரு மாகி’ belongs to the one Being-Consciousness-Bliss to whom the invocation bids its hearers bow. Vallalar likewise addresses one Consciousness as ‘உயிர்வகை பலவாய்’, then turns to Bliss and calls it ‘எல்லா வுயிருறும் எல்லா வின்பும்’, extending the identification to what those beings experience."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1255-1278",
+   "b": "tirumanthiram:2831",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "பாலொடு தேனும் பழத்துள் இரதமும் supplies a likeness for துரியம் whose bodily reach is marked by மயிர்க்கால் தொறும். Vallalar combines those tastes with கரும்புறு சாறு, then interrupts the likeness with பல்கா லுரைக்கினு நிகரா. The sweetness he attributes to the nectar extends through உயிருள முடம்புடன் even as the imagined food falls short.",
+   "text_issue": "Tirumanthiram 2831, line 3. The precise manner conveyed by பொடிபடி is uncertain, but உள்புக and மயிர்க்கால் தொறும் establish entry and extent.",
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "பாலொடு தேனும் பழத்துள் இரதமும் supplies a likeness for துரியம் whose bodily reach is marked by மயிர்க்கால் தொறும். Vallalar combines those tastes with கரும்புறு சாறு, then interrupts the likeness with பல்கா லுரைக்கினு நிகரா. The sweetness he attributes to the nectar extends through உயிருள முடம்புடன் even as the imagined food falls short.",
+    "Tirumular’s ‘பாலொடு தேனும் பழத்துள் இரதமும்’ supplies the likeness for turiya entering and filling ‘மயிர்க்கால் தொறும்’. Vallalar combines those tastes with cane juice, yet ‘பல்கா லுரைக்கினு நிகரா’ checks the comparison before ‘உயிருள முடம்புடன் எல்லா மினிப்ப’ names the extent of the sweetness. One singer pursues the likeness to the hair root, while the other names the limit of what even a compounded taste can convey."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1279-1302",
+   "b": "kural:666",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural measures attainment by the original intention in “எண்ணிய எண்ணியாங்கு எய்து” and makes it conditional on “திண்ணியர் ஆகப் பெறின்”. Vallalar keeps that measure in “நினைத்தாங் கெய்துற” while “அனைத்தையுந் தருமோ ரரும்பெறன் மணியே” credits the jewel he addresses with providing the result.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural measures attainment by the original intention in “எண்ணிய எண்ணியாங்கு எய்து” and makes it conditional on “திண்ணியர் ஆகப் பெறின்”. Vallalar keeps that measure in “நினைத்தாங் கெய்துற” while “அனைத்தையுந் தருமோ ரரும்பெறன் மணியே” credits the jewel he addresses with providing the result.",
+    "The Kural measures attainment by ‘எண்ணியாங்கு’ and attaches the condition ‘திண்ணியர் ஆகப் பெறின்’ to the planners. Vallalar preserves the correspondence in ‘நினைத்தாங் கெய்துற’, but the decisive verb in his address to the jewel is ‘அனைத்தையுந் தரும்’, making exact fulfilment a gift."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1303-1320",
+   "b": "siddhar:1882",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "“ஐந்தென வெட்டென” gives two of the counts under which scriptural usage names the single addressee “மந்திரமே”. In the address to “வாலைப்பெண்ணே”, “அஞ்செழுத் தானதும் எட்டெழுத்தாம் பின்னும்” and “தானாச்சு” carry those shared counts forward into a succession ending in fifty-one.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "“ஐந்தென வெட்டென” gives two of the counts under which scriptural usage names the single addressee “மந்திரமே”. In the address to “வாலைப்பெண்ணே”, “அஞ்செழுத் தானதும் எட்டெழுத்தாம் பின்னும்” and “தானாச்சு” carry those shared counts forward into a succession ending in fifty-one.",
+    "Vallalar addresses a single ‘மந்திரமே’ under the several scriptural counts ‘ஐந்தென வெட்டென வாறென நான்கென’. The speaker addressing ‘வாலைப்பெண்ணே’ likewise joins five letters to eight, but ‘பின்னும்’ and ‘ஐம்பத்தோர் அட்சரந் தானாச்சு’ carry the count forward as a becoming."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1321-1336",
+   "b": "siddhar:1011",
+   "type": "tension",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The worshipper attributes to the medicine of grace the power to make “இறந்தவ ரெல்லா மெழுந்திட”, distinguishing those already dead from those whose death it forestalls in 1327. If rising entails life returning to the body, “உயிர்களும் உடற்புகா” denies precisely that return before the Siddhar reaches the separate wording “இறந்தவர் பிறப்பதில்லை”.",
+   "text_issue": "Arutpa 1325 says the dead rise. Re-entry of their lives into their former bodies is the bodily interpretation on which the conflict depends.",
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The worshipper attributes to the medicine of grace the power to make “இறந்தவ ரெல்லா மெழுந்திட”, distinguishing those already dead from those whose death it forestalls in 1327. If rising entails life returning to the body, “உயிர்களும் உடற்புகா” denies precisely that return before the Siddhar reaches the separate wording “இறந்தவர் பிறப்பதில்லை”.",
+    "Vallalar addresses the medicine of grace as able to make ‘இறந்தவ ரெல்லா மெழுந்திட’, in a sequence that also speaks of bodily illness, death and age. If rising means restoration to the body, ‘உயிர்களும் உடற்புகா’ explicitly denies the return that this power would accomplish, before the Siddhar reaches his separate wording about birth."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1321-1336",
+   "b": "tiruvasagam:446",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "பிறவிப் பிணிக்கோர் மருந்தே addresses the Lord as the remedy for birth in a question about when the singer may approach his feet. Vallalar's இறந்தவ ரெல்லா மெழுந்திடப் concerns those already dead, while மரணப் பெரும்பிணி வாரா and நரைதிரை மூப்பவை நண்ணா concern what the living might be spared. These distinct effects are powers the poet ascribes to the medicine of grace.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "பிறவிப் பிணிக்கோர் மருந்தே addresses the Lord as the remedy for birth in a question about when the singer may approach his feet. Vallalar's இறந்தவ ரெல்லா மெழுந்திடப் concerns those already dead, while மரணப் பெரும்பிணி வாரா and நரைதிரை மூப்பவை நண்ணா concern what the living might be spared. These distinct effects are powers the poet ascribes to the medicine of grace.",
+    "The Tiruvasagam petitioner calls the lord ‘பிறவிப் பிணிக்கோர் மருந்தே’ while asking when he may join him at his feet. Vallalar’s ‘மரணப் பெரும்பிணி’ changes the illness named, and ‘இறந்தவ ரெல்லா மெழுந்திடப்’ extends the medicine’s claimed reach to those already dead. ‘இளமையோ டிருக்க’ gives another distinct meaning to recovery in his catalogue."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1337-1360",
+   "b": "kural:666",
+   "type": "parallel_domain",
+   "grade": "wrong",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural's “எண்ணிய எண்ணியாங்கு எய்து” and Vallalar's “எண்ணிய வெண்ணியாங் கெய்திட” do measure fulfilment against intention, and “நின்னையாம் விட்டுப் போகேம்” is the gold's promise to stay. The note reverses the actor in “எண்ணிய தோறு மியற்றுக வென்றெனை”: the gold tells the singer to carry out what he conceives, while the Kural makes fulfilment depend on the planners' firmness.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural's “எண்ணிய எண்ணியாங்கு எய்து” and Vallalar's “எண்ணிய வெண்ணியாங் கெய்திட” do measure fulfilment against intention, and “நின்னையாம் விட்டுப் போகேம்” is the gold's promise to stay. The note reverses the actor in “எண்ணிய தோறு மியற்றுக வென்றெனை”: the gold tells the singer to carry out what he conceives, while the Kural makes fulfilment depend on the planners' firmness.",
+    "The Kural's ‘எண்ணிய எண்ணியாங்கு எய்து’ and Vallalar's ‘எண்ணிய வெண்ணியாங் கெய்திட’ do measure attainment against the intention. But ‘இயற்றுக வென்றெனை’ is the gold telling the poet to act, so the note assigns execution to the wrong party. The comparison in Teaches survives because ‘நின்னையாம் விட்டுப் போகேம்’ explicitly promises the giver's continuing presence."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1361-1384",
+   "b": "manimekalai:17:1-16",
+   "type": "same_image",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": false,
+   "reason": "The narrator measures the bowl's abundance by வாங்கு கை வருந்த and தான் தொலைவு இல்லாத் தகைமை before Kayasandigai speaks. Vallalar's treasure goes further in continuing to grow, but குதவினு முலவா தோங்கு says it grows even when repeatedly drawn upon. Calling growth a consequence of the giving overstates that concessive wording.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "manimekalai",
+   "group_a": "modern",
+   "group_b": "epics_great",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The narrator measures the bowl's abundance by வாங்கு கை வருந்த and தான் தொலைவு இல்லாத் தகைமை before Kayasandigai speaks. Vallalar's treasure goes further in continuing to grow, but குதவினு முலவா தோங்கு says it grows even when repeatedly drawn upon. Calling growth a consequence of the giving overstates that concessive wording.",
+    "Before Kayasandigai speaks, the narrator measures the giving by ‘வாங்கு கை வருந்த’ and the supply by ‘தான் தொலைவு இல்லாத் தகைமை’. The singer’s ‘எடுத்தெடுத் துலகோர்க் குதவினு’ likewise tests the store by repeated withdrawals, and ‘ஓங்குநன் னிதியே’ pictures it continuing to grow even as people receive help."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1385-1408",
+   "b": "tiruvasagam:31",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "பணை பிடித்துக் கிடக்கின்றேனை puts the speaker on the five-letter raft at the moment recalled in கரைகாட்டி ஆட்கொண்டாய். Vallalar's கடந்துநான் பார்த்தபோது places his look after the crossing, and கரையே addresses the shore itself. The succeeding addresses to the grove, shade, water and food give substance to the relief he finds there.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "பணை பிடித்துக் கிடக்கின்றேனை puts the speaker on the five-letter raft at the moment recalled in கரைகாட்டி ஆட்கொண்டாய். Vallalar's கடந்துநான் பார்த்தபோது places his look after the crossing, and கரையே addresses the shore itself. The succeeding addresses to the grove, shade, water and food give substance to the relief he finds there.",
+    "The Tiruvasagam singer recalls himself ‘அஞ்சு எழுத்தின் பணை பிடித்துக்’ when the lord intervened, ‘கரைகாட்டி ஆட்கொண்டாய்’. Vallalar’s ‘பவக்கடல் கடந்துநான் பார்த்தபோ’ puts the crossing behind him, and ‘கரையே’ addresses the very shore he sees. The grove, ‘கருணைநன் னீரே’ and ‘வின்சுவை யுணவே’ give that arrival the felt relief of shelter and refreshment."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1409-1426",
+   "b": "tiruvasagam:42",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "தேனை ஆன்நெயைக் கரும்பின் இன் தேறலைச் names Siva with sensuous precision even as குறுகிலேன் நெடுங்காலம் confesses the speaker's distance. Vallalar addresses cane juice, தேனே and நெய்யே, then moves through மணமே and யாழுறு மிசையே to அவளொடுங் கூடி. The shared tastes thus introduce two different accounts of closeness.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "தேனை ஆன்நெயைக் கரும்பின் இன் தேறலைச் names Siva with sensuous precision even as குறுகிலேன் நெடுங்காலம் confesses the speaker's distance. Vallalar addresses cane juice, தேனே and நெய்யே, then moves through மணமே and யாழுறு மிசையே to அவளொடுங் கூடி. The shared tastes thus introduce two different accounts of closeness.",
+    "The singer can name Siva as ‘தேனை ஆன்நெயைக் கரும்பின் இன் தேறலைச்’ even while confessing ‘குறுகிலேன் நெடுங்காலம்’. Vallalar addresses cane juice, ‘முயர்மலைத் தேனே’ and ‘விளம்பசு நெய்யே’, then passes through fragrance and ‘யாழுறு மிசையே’ to ‘அவளொடுங் கூடி யடைந்ததோர் சுகமே’. The shared tastes make the difference between confessed distance and experienced intimacy perceptible."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1427-1448",
+   "b": "tirumanthiram:2317",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "பாடி எழுகின்ற வேதாக மங்களும் belongs with the drum and dancing foot in what the speaker says he saw நாடியின் உள்ளாக. Vallalar hears the song in வேதகீதம் and ஆகமம், and also on நன்மார்க்கர் நாவி and in the சன்மார்க்க சங்கம். The move from shared singing to என்மனக் கண்ணே and என்றனி யறிவே gives the song both communal and personal bearers.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "பாடி எழுகின்ற வேதாக மங்களும் belongs with the drum and dancing foot in what the speaker says he saw நாடியின் உள்ளாக. Vallalar hears the song in வேதகீதம் and ஆகமம், and also on நன்மார்க்கர் நாவி and in the சன்மார்க்க சங்கம். The move from shared singing to என்மனக் கண்ணே and என்றனி யறிவே gives the song both communal and personal bearers.",
+    "‘பாடி எழுகின்ற வேதாக மங்களும்’ belongs to the vision Tirumular locates in ‘நாடியின் உள்ளாக நான்கண்ட’. Vallalar addresses the song in Vedic chant and Agama, but also hears it on ‘நன்மார்க்கர் நாவி’ and calls it ‘சன்மார்க்க சங்கந் தழுவிய பாட்டே’. Those human voices and their assembly give the song a shared setting before ‘என்மனக் கண்ணே’ draws it inward again."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1449-1476",
+   "b": "siddhar:324",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The question கிடைப்ப தென்றோ governs both யுரோமஞ்சிலிர்த் and the tears flowing ஆறாய்ப் during meditation on the addressee's feet. Vallalar joins வுரோமம் பொடித்திடக் directly to கண்ணினீர் பெருகிக், then carries the sequence through தத்துவ மனைத்துந் தாமொருங் கொழிந்திட. His final என்னுளத் தோங்கிய என்றனி யன்பே identifies the love in which he has experienced these signs.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The question கிடைப்ப தென்றோ governs both யுரோமஞ்சிலிர்த் and the tears flowing ஆறாய்ப் during meditation on the addressee's feet. Vallalar joins வுரோமம் பொடித்திடக் directly to கண்ணினீர் பெருகிக், then carries the sequence through தத்துவ மனைத்துந் தாமொருங் கொழிந்திட. His final என்னுளத் தோங்கிய என்றனி யன்பே identifies the love in which he has experienced these signs.",
+    "The Kailasa petitioner joins ‘யுரோமஞ்சிலிர்த்’ to tears flooding his chest, and ‘கிடைப்ப தென்றோ?’ makes that absorption at the feet a hoped-for gift. Vallalar joins ‘வுரோமம் பொடித்திடக்’ directly to ‘கண்ணினீர் பெருகிக்’, then carries the experience through ‘தத்துவ மனைத்துந் தாமொருங் கொழிந்திடச்’ to the love he addresses as already risen within him."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1477-1502",
+   "b": "prabandham:2182",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Alvar supplies the lamp's materials, beginning with “அன்பே தளியா”, and “ஏற்றினேன் நாரணற்கு” identifies both the person who lights it and the recipient. Vallalar's “என்னுளே நிறைந்த” locates love within him, and “இருளற வென்னுளத் தேற்றிய விளக்கே” addresses the lamp kindled there to dispel darkness.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "prabandham",
+   "group_a": "modern",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Alvar supplies the lamp's materials, beginning with “அன்பே தளியா”, and “ஏற்றினேன் நாரணற்கு” identifies both the person who lights it and the recipient. Vallalar's “என்னுளே நிறைந்த” locates love within him, and “இருளற வென்னுளத் தேற்றிய விளக்கே” addresses the lamp kindled there to dispel darkness.",
+    "The Alvar makes love a component of the lamp in ‘அன்பே தளியா’ and names both the lighter and the beneficiary in ‘ஏற்றினேன் நாரணற்கு’. Vallalar's ‘என்னுளே நிறைந்த’ prepares for ‘என்னுளத் தேற்றிய விளக்கே’, where his heart is the place lit and the lamp that dispels darkness is the one he addresses."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1477-1502",
+   "b": "tiruvasagam:397",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The worshipper tells Sankara “தந்ததுன் தன்னை” and ends with “இலன்ஓர்கைம் மாறே”, unable to repay that gift. Vallalar addresses love as giving “தன்னையே யெனக்குத்” and follows its growth within him until “என்வசங் கடந்த” describes the very love he still calls his own.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The worshipper tells Sankara “தந்ததுன் தன்னை” and ends with “இலன்ஓர்கைம் மாறே”, unable to repay that gift. Vallalar addresses love as giving “தன்னையே யெனக்குத்” and follows its growth within him until “என்வசங் கடந்த” describes the very love he still calls his own.",
+    "‘தந்ததுன் தன்னைக்’ makes Sankara himself the gift, whose recipient ends by confessing ‘இலன்ஓர்கைம் மாறே’. Vallalar addresses love in ‘தன்னையே யெனக்குத் தந்து’ and follows its growth within him until ‘என்வசங் கடந்த என்னுடை யன்பே’ makes the love he calls his own exceed his command."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1503-1528",
+   "b": "tiruvasagam:3",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The cloud is acclaimed after அன்புவித்து is sown in the அருச்சனை வயல் and the servants appear as தொண்ட உழவர். Vallalar addresses கருணை மழை as the rain that enters him in என்னையும் பணிகொண் டென்னுளே நிரம்ப. The revival of his heart leads to நல்லறி ... மலர்ந்திட, giving the rain an inward flowering as specific as the earlier act of sowing.",
+   "text_issue": "Agaval 1525 has an uncertain division before நல்லறி. The noun and மலர்ந்திட in 1526 sustain the comparison.",
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The cloud is acclaimed after அன்புவித்து is sown in the அருச்சனை வயல் and the servants appear as தொண்ட உழவர். Vallalar addresses கருணை மழை as the rain that enters him in என்னையும் பணிகொண் டென்னுளே நிரம்ப. The revival of his heart leads to நல்லறி ... மலர்ந்திட, giving the rain an inward flowering as specific as the earlier act of sowing.",
+    "The Tiruvasagam poet praises the cloud through ‘அருச்சனை வயல் உள் அன்புவித்து இட்டுத்’ and ‘தொண்ட உழவர்’, giving the servants a farmer’s part in what grace makes fruitful. The Agaval singer addresses the rain that took him into service, ‘என்னையும் பணிகொண் டென்னுளே நிரம்ப’, and names what blossoms there in ‘நல்லறி வெனக்கே மலர்ந்திடக்’."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1529-1552",
+   "b": "tirumanthiram:2791",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "சிவமாடும் வேதாந்தச் சித்தாந்தத் துள்ளே locates Siva's dance in the paired teachings after even the sky has joined the dance. Vallalar repeats சுடரே across two addresses, giving the Vedanta light இரவொடு பகலிலா and the Siddhanta light பொதுவிடை ... திரு நடம். Their succession lets the same light be contemplated through two different features.",
+   "text_issue": "Agaval 1549. ‘நடுமிடு’ is difficult to divide. The comparison rests on the clear absence of night and day and the explicit dance at 1551, without requiring dance to be absent from 1549.",
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "சிவமாடும் வேதாந்தச் சித்தாந்தத் துள்ளே locates Siva's dance in the paired teachings after even the sky has joined the dance. Vallalar repeats சுடரே across two addresses, giving the Vedanta light இரவொடு பகலிலா and the Siddhanta light பொதுவிடை ... திரு நடம். Their succession lets the same light be contemplated through two different features.",
+    "‘சிவமாடும் வேதாந்தச் சித்தாந்தத் துள்ளே’ gathers both teachings into the cosmic dance already shared by Sakti, sky and tattvas. Vallalar gives each teaching its own address ending ‘சுடரே’, placing ‘இரவொடு பகலிலா’ beside Vedanta and making ‘பொதுவிடை வளர்திரு நடம்புரி’ explicit beside Siddhanta. The successive addresses let the reader attend to two aspects of the one light."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1553-1576",
+   "b": "siddhar:765",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "In the address to “பூரணமே”, the divine look in “பார்க்கிற்” can wipe away “பிரமாவெழுத்தை” and make someone “சிரஞ்சீவி”. Vallalar's “சாகாக் கல்வியின் றரமெலா முணர்த்திச்” and “சாகா வரத்தையுந் தந்து” distinguish instruction in deathlessness from his claimed receipt of the boon.",
+   "text_issue": "Siddhar 765 leaves the exact span implied by “சிரஞ்சீவி” open. Agaval 1568 has an obscure ending, but the giving of the boon is legible before it. | Siddhar 765 does not fix the exact duration or mode of being ‘சிரஞ்சீவி’. The comparison needs only the undoing of the allotted span.",
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "In the address to “பூரணமே”, the divine look in “பார்க்கிற்” can wipe away “பிரமாவெழுத்தை” and make someone “சிரஞ்சீவி”. Vallalar's “சாகாக் கல்வியின் றரமெலா முணர்த்திச்” and “சாகா வரத்தையுந் தந்து” distinguish instruction in deathlessness from his claimed receipt of the boon.",
+    "In the address ‘பூரணமே’, ‘பார்க்கிற்’ introduces the gaze that wipes away ‘பிரமாவெழுத்தை’ and makes someone ‘சிரஞ்சீவி’. Vallalar explicitly names deathlessness twice, distinguishing ‘சாகாக் கல்வியின் றரமெலா முணர்த்தி’ from ‘சாகா வரத்தையுந் தந்து’, so instruction accompanies the claimed gift."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "arutpa:4615:1577-1596",
+   "b": "tirumanthiram:686",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular's repeated “தானே” emphasizes the recipient's capacity to create, protect and preside over dissolution. Vallalar gives the five acts a beneficiary in “உலகுயிர்த் திரளெலா மொளிநெறி பெற்றிட”, and “விலக்குக ... வென்றனை” reports the Light directing him to remove the obstacles those beings face.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "arutpa",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave22",
+   "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular's repeated “தானே” emphasizes the recipient's capacity to create, protect and preside over dissolution. Vallalar gives the five acts a beneficiary in “உலகுயிர்த் திரளெலா மொளிநெறி பெற்றிட”, and “விலக்குக ... வென்றனை” reports the Light directing him to remove the obstacles those beings face.",
+    "Tirumular's ‘தானே படைத்திட வல்லவன்’ begins a description of a person's capacity to exercise three cosmic functions. Vallalar says ‘ஐந் தொழிலையும் யான்செயத் தந்தனை’ for the sake of ‘உலகுயிர்த் திரளெலாம்’, and reports the Light's imperative ‘விலக்குக’ concerning the hindrances those beings encounter."
    ],
    "within_group": false
   },
@@ -279533,7 +282396,7 @@
    "b": "prabandham:3849-3859",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -279564,11 +282427,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "என் சிந்தையும் stands beside the serpent and the shrines under the promise தாம்கடவார். The decade includes வாக்கே கருமமே among the things he never leaves, and யானாய்த் தன்னைத் தான்பாடி gives that presence in speech a specific expression in the song being sung.",
-    "சிறந்தவென் சிந்தையும் puts the poet's mind among the shrines covered by தாம்கடவார். The decade extends that continuing presence to மனமே வாக்கே கருமமே, and யானாய்த் தன்னைத் தான்பாடி gives a concrete instance in the very speech the poet produces."
+    "சிறந்தவென் சிந்தையும் puts the poet's mind among the shrines covered by தாம்கடவார். The decade extends that continuing presence to மனமே வாக்கே கருமமே, and யானாய்த் தன்னைத் தான்பாடி gives a concrete instance in the very speech the poet produces.",
+    "“சிறந்தவென் சிந்தையும்” puts the singer's mind among the dwellings covered by “தாம்கடவார்”. The decade extends that assurance to “மனமே வாக்கே கருமமே” with “ஒருமா நொடியும் பிரியான்”, and “யானாய்த் தன்னைத் தான்பாடி” gives an instance of what divine presence in speech means for the singer.",
+    "‘சிறந்தவென் சிந்தையும்’ puts the singer's mind in the list of places covered by ‘தாம்கடவார்’. Member 8 extends that abiding presence to ‘மனமே வாக்கே கருமமே’, and member 5 gives speech a particular consequence in ‘யானாய்த் தன்னைத் தான்பாடி’, the lord becoming the singer and singing of himself."
    ],
    "within_group": true
   },
@@ -289009,7 +291892,7 @@
    "b": "tiruvasagam:113",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -289040,11 +291923,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘இன்னம் புகப்பெய்து’ is the prospect that terrifies the petitioner addressing ‘ஊழி முதல்வா’, and the ant in the burning brand figures what his heart feels already. ‘நினைப்பிரிந்த’ makes separation an existing condition for the ant-like speaker who asks the spear-bearer ‘விடுதி கண்டாய்’.",
-    "‘உள்எறும்பு ஒத்து நினைப்பிரிந்த’ describes the spear-bearer's petitioner as parted already when he asks ‘விடுதி கண்டாய்’. The petitioner who calls ‘ஊழி முதல்வா’ is distressed now by a prospective decision, ‘பிறவிக்க ளின்னம் புகப்பெய்து’. His melting heart is the ant inside the wood burning on both sides."
+    "‘உள்எறும்பு ஒத்து நினைப்பிரிந்த’ describes the spear-bearer's petitioner as parted already when he asks ‘விடுதி கண்டாய்’. The petitioner who calls ‘ஊழி முதல்வா’ is distressed now by a prospective decision, ‘பிறவிக்க ளின்னம் புகப்பெய்து’. His melting heart is the ant inside the wood burning on both sides.",
+    "In the decade, “இன்னம் புகப்பெய்து” and “அதற் கஞ்சி” make the ant in the doubly burning brand an image of present fear at the prospect of another birth. The spear-bearing Lord hears “உள்எறும்பு ஒத்து நினைப்பிரிந்த” from someone already parted from him, who asks “விடுதி” from within that predicament.",
+    "The speaker addressing the spear-bearing lord joins ‘உள்எறும்பு ஒத்து’ to ‘நினைப்பிரிந்த’ and asks ‘விடுதி’, fearing abandonment in a separation he already experiences. In member 4 the petitioner imagines ‘பிறவிக்க ளின்னம் புகப்பெய்து’ before likening his melting heart to ‘இருபா டெரிகொள் ளியினுள் எறும்பு’, so the fear is present while the return to birth is prospective."
    ],
    "within_group": false
   },
@@ -294353,12 +297256,12 @@
    "b": "purananuru:21",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The praise of the conqueror specifies the smith’s fire and says the fort is “இரும்புஉண் நீரினும், மீட்டற்கு அரிது”, making the absorbed water a measure of irrecoverability. The Arangam singer places “உண்ட நீரும் போதரும்” beside “பாவ மெல்லாம் அகன்றன என்னை விட்டு”. The fort poem explains why the prospect of that water coming out could express astonishment at deliverance.",
-   "text_issue": "2044.1–2, “போதரும் கொள்க”, leaves the exact force of the comparison open. The reading as a marvel draws support from the explicit standard of difficulty in Purananuru 21.8. | 2044.1–2, “நீரும் போதரும் கொள்க,” leaves the force of the water’s coming forth uncertain. The comparison illuminates a possible reading.",
+   "text_issue": "2044.1–2, “போதரும் கொள்க”, leaves the exact force of the comparison open. The reading as a marvel draws support from the explicit standard of difficulty in Purananuru 21.8. | 2044.1–2, “நீரும் போதரும் கொள்க,” leaves the force of the water’s coming forth uncertain. The comparison illuminates a possible reading. | Prabandham 2044, lines 1–2. The compressed இரும்பனன் றுண்ட and the construction போதரும் கொள்க leave the modality of the comparison uncertain. | Prabandham 2044.1–2. The grammatical force of ‘போதரும் கொள்க’ is compressed. The comparison illuminates the opening without settling whether the water’s return is asserted or entertained as a marvel.",
    "chapter": 60,
    "book": "prabandham",
    "target_book": "purananuru",
@@ -294384,11 +297287,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The praise of the conqueror specifies the smith’s fire and says the fort is “இரும்புஉண் நீரினும், மீட்டற்கு அரிது”, making the absorbed water a measure of irrecoverability. The Arangam singer places “உண்ட நீரும் போதரும்” beside “பாவ மெல்லாம் அகன்றன என்னை விட்டு”. The fort poem explains why the prospect of that water coming out could express astonishment at deliverance.",
-    "The praise of the king makes the comparison explicit in “இரும்புஉண் நீரினும், மீட்டற்கு அரிது,” measuring recovery of the fort against recovery of the water. The Arangam singer puts the water the iron drank next to “போதரும்,” then gives an unambiguous departure in “பாவ மெல்லாம் அகன்றன.” The fort poem explains why the prospect of such water coming forth can convey the wonder of his deliverance."
+    "The praise of the king makes the comparison explicit in “இரும்புஉண் நீரினும், மீட்டற்கு அரிது,” measuring recovery of the fort against recovery of the water. The Arangam singer puts the water the iron drank next to “போதரும்,” then gives an unambiguous departure in “பாவ மெல்லாம் அகன்றன.” The fort poem explains why the prospect of such water coming forth can convey the wonder of his deliverance.",
+    "In the address to the victor, செந்தீ மாட்டிய இரும்புஉண் நீரினும், மீட்டற்கு அரிது makes the smith's iron a measure of how hard the fort is to recover. The hymn sets உண்ட நீரும் போதரும் beside the singer's பாவ மெல்லாம் அகன்றன. The praise poem supplies a reason to hear wonder in the water's coming forth, while the hymn leaves the exact force of that opening open.",
+    "In the address to the victorious king, ‘இரும்புஉண் நீரினும், மீட்டற்கு அரிதுஎன’ makes water swallowed by hot iron the standard of difficulty in recovering the fort. The hymn places ‘போதரும்’ after the iron-drunk water and then declares of the singer’s sins ‘அகன்றன என்னை விட்டு’. The royal poem explains why the prospect of such water coming forth can convey the wonder of that departure."
    ],
    "within_group": false
   },
@@ -416307,6 +419230,475 @@
    "run": "wave5/ethics",
    "graders": 1,
    "agree": 0
+  },
+  {
+   "id": "arutpa:4615:1-24",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1015-1038",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1039-1062",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1063-1086",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1087-1110",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1111-1130",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1131-1154",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1155-1176",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1177-1200",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "arutpa:4615:1201-1224",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:121-144",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1225-1254",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1255-1278",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1279-1302",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1303-1320",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1321-1336",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1337-1360",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1361-1384",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1385-1408",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1409-1426",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1427-1448",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "arutpa:4615:1449-1476",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "arutpa:4615:145-168",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1477-1502",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1503-1528",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1529-1552",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1553-1576",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:1577-1596",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:169-192",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:193-216",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:217-240",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:241-264",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:25-48",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:265-288",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:289-312",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:313-336",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:337-360",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:361-384",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:385-408",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:409-432",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:433-456",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:457-480",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:481-504",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:49-72",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:505-528",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:529-552",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:553-576",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:577-600",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:601-624",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:625-648",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:649-672",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:673-696",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:697-720",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:721-744",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:73-96",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:745-768",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:769-792",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:793-816",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:817-840",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:841-864",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:865-880",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:881-904",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:905-928",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:929-958",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:959-984",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:97-120",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "arutpa:4615:985-1014",
+   "fieldset": "song",
+   "run": "wave22",
+   "graders": 2,
+   "agree": 2
   },
   {
    "id": "civaka_cintamani:10",

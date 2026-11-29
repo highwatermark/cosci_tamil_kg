@@ -43,7 +43,9 @@ The `number` and ID identify the place in the continuous edition. `printed_numbe
 | 3330 | 3320 |
 | 3763 | 3 763 |
 
-The Agaval in pmuni0031 has a checkpoint at each tenth line and at the closing 1596. These match the verse lines throughout. The integrated edition pmuni0146_01 has divergent checkpoints, for instance the 20 at source line 149 follows 22 verse lines there. `arutpa:4615` uses the standalone witness and records the integrated witness and the source of its canonical number. The sidecar divides the base at complete couplets and preserves continuous one-based line numbers. The long address to love, lines 1449–1476, stays together through its final vocative.
+The Agaval in pmuni0031 has a checkpoint at each tenth line and at the closing 1596. All 160 agree with the verse count. The integrated edition pmuni0146_01 also has 1,596 verse lines. Its span contains 42 additional lines of editorial apparatus, including two before the counter 20 at source line 149. Its counter for verse line 400 is at the end of an adjacent note. It prints 530 at line 520 and 6000 at line 600. The 20 lines with damaged characters in the standalone printing have legible counterparts in the integrated printing. [Witness locations for the 20 damaged lines](../../kg/themes/sangam_grading/wave22/agaval-parallel-witness.json)
+
+`arutpa:4615` uses the standalone witness and records the integrated witness and the source of its canonical number. The sidecar divides the base at complete couplets and preserves continuous one-based line numbers. The long address to love, lines 1449–1476, stays together through its final vocative.
 
 The Malai’s numbered base occupies 1385–1486 in pmuni0136_01, including its invocation. The standalone witness in pmuni0031 skips label 79. Its next stanza, marked 80, opens like the canon’s 1464. It passes over 1465 and agrees again at 1466. Witness locations accompany each of the 101 alignments. The miscellany’s closing venba duplicates I 570 after spaces and punctuation are removed. Both transmitted positions keep their own IDs.
 

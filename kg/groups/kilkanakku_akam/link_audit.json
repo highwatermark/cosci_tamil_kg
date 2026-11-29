@@ -22,10 +22,10 @@
   "teaches_failed": 145,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 305,
-   "exact": 203,
-   "exact_pct": 66.6,
-   "kappa_sound": 0.556,
+   "grade_pairs": 310,
+   "exact": 208,
+   "exact_pct": 67.1,
+   "kappa_sound": 0.559,
    "disagreements": 25
   },
   "calibration": {
@@ -221,10 +221,10 @@
     "teaches_failed": 47,
     "agreement": {
      "links_graded_more_than_once": 22,
-     "grade_pairs": 48,
-     "exact": 30,
-     "exact_pct": 62.5,
-     "kappa_sound": 0.269,
+     "grade_pairs": 53,
+     "exact": 35,
+     "exact_pct": 66.0,
+     "kappa_sound": 0.324,
      "disagreements": 9
     },
     "calibration": {
@@ -240,7 +240,7 @@
     },
     "grader_models": {
      "opus": 133,
-     "gpt-6.2-astra": 2,
+     "gpt-6.2-astra": 4,
      "sonnet": 1
     }
    },
@@ -320,10 +320,10 @@
     "teaches_failed": 72,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 139,
-     "exact": 95,
-     "exact_pct": 68.3,
-     "kappa_sound": 0.525,
+     "grade_pairs": 144,
+     "exact": 100,
+     "exact_pct": 69.4,
+     "kappa_sound": 0.534,
      "disagreements": 14
     },
     "calibration": {
@@ -11120,12 +11120,12 @@
    "b": "natrinai:380",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Both refuse the bard and both bring in the son, and எங்கையர் is the wife's barbed courtesy. But in the Thinaimalai the son's mud and dust (சேறாடும், நீறாடும்) is his play, not the household's grime set against decked rivals as in Natrinai 380's நெய்யும் குய்யும் ஆடி. The 'humble or proud by whom the dirt is laid on' lesson stretches the venba.",
-   "text_issue": "thinaimalai_nootraimpathu:151 sense flagged uncertain by marker | Thinaimalai 151 and Natrinai 380 lines 10-11 are flagged uncertain.",
+   "text_issue": "Thinaimalai 151. The subjects of ஆடுமோ and ஆடலாம் in lines 3–4 are implicit, making the precise transition from child's play to the man's conduct uncertain. | Thinaimalai 151.2–4. The subjects of ஆடுமோ and ஆடலாம் are left implicit. The allocation of play to other women’s children and then to the husband requires inference. | thinaimalai_nootraimpathu:151 sense flagged uncertain by marker | Thinaimalai 151 and Natrinai 380 lines 10-11 are flagged uncertain.",
    "chapter": 9,
    "book": "thinaimalai_nootraimpathu",
    "target_book": "natrinai",
@@ -11134,6 +11134,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -11154,6 +11172,8 @@
     }
    ],
    "reasons": [
+    "The friend's ஒத்தனெம் அல்லேம் turns stained shoulders and the smell of holding the newborn into a pointed dismissal, கொண்டு செல் பாண. The other address to பாண்மகனே also uses domestic dirt in சேறாடுங் கிண்கிணிக்கால், then sends the suggestion of play toward எங்கையர். The child's gold ornament complicates an opposition between dirty household and adorned rivals, and the placement of dirt alone does little to distinguish humility from pride.",
+    "The friend’s ‘மாசு பட்டன்றே கலிங்கமும் தோளும்’ and ‘ஒத்தனெம் அல்லேம்’ turn the marks of caring for the newborn into an ironic dismissal addressed to the bard. The other speaker points the bard to ‘இவன்’ playing in mud and dust and ends with ‘எங்கையரின் ஆடலாம்’. That gives domestic dirt a different bearer, but neither the subject of the final invitation nor a change from humility to pride is settled by it.",
     "Both refuse the bard and both bring in the son, and எங்கையர் is the wife's barbed courtesy. But in the Thinaimalai the son's mud and dust (சேறாடும், நீறாடும்) is his play, not the household's grime set against decked rivals as in Natrinai 380's நெய்யும் குய்யும் ஆடி. The 'humble or proud by whom the dirt is laid on' lesson stretches the venba.",
     "Both are bard refusals in marutham, and எங்கையர் is shared with other poems. But the Thinaimalai's son is a gold-browed boy playing in mud and dust (சேறாடுங் கிண்கிணிக்கால் செம்பொன்செய் பட்டத்து), not household grime set against decked rivals, and the 'humble or proud' contrast is the proposer's construction on a verse whose sense is uncertain."
    ],

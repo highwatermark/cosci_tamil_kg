@@ -2,7 +2,7 @@
 
 ## Resume
 
-Begin Wave 22 with Vallalar’s Arutperunjothi Agaval, Arutpa chapters 1–6, covering 67 marked spans and 1,596 printed lines. Freeze the accepted graph for the markers, then complete the sixth Thirumurai before beginning books I–V.
+Continue with Wave 23, Arutpa chapters 7–45, containing 513 stanzas of Thirumurai VI (3267–3779). Freeze Wave 22’s accepted index for the new markers. The remaining sixth-book stanzas come before the first five Thirumurai.
 
 ## Book ledger
 
@@ -14,7 +14,7 @@ Begin Wave 22 with Vallalar’s Arutperunjothi Agaval, Arutpa chapters 1–6, co
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
-| Arutpa | 3,016 | 0 | 0 / 248 | 0 | — | — |
+| Arutpa | 3,016 | 67 | 6 / 248 | 58 | 91.4% | wave22 |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
@@ -739,3 +739,48 @@ The first browser check opened the correct 155-line madal at the requested deep 
 After that change all 107 Chrome checks passed. The page, verse detail and book grid fit the 375-pixel viewport. Searches for the beginning, interior and end of the smaller madal opened its 155 Tamil lines. The next printed number opened the larger madal. The last published work and the 4,000th pasuram opened at their own verse. All 25 work sections linked to the right poet. Independently, the shipped resolver passed 5,624 checks against the complete dataset and 4,000 against the earlier partial dataset. All 382 new readings, 1,747 lines and 168 grades matched the published shards. The graph now has 24,328 marked units, 16,597 links and 2,869 sound cross-group bridges. The twelve Atlas data files occupy 47.40 MB.
 
 The sealed chapter files contain 133 uncertain readings. The interim count of 132 was taken before the last markers signed their checks.
+
+### wave22 · arutpa chapters 1–6
+
+67 units marked (34 uncertain), 58 links proposed.
+Grades (strictest): 53 sound, 4 weak, 0 forced, 1 wrong (91.4% sound).
+Calibration: g1 4/6, g2 4/6. Agreement: kappa 0.735 on grade, 0.731 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: aimpootham, ponnudambu, saagaakkalvi, saagaavaram, sachchithaanandham, thiraimaraippu, viththu. Text problems: 33 (see chapter source_issues).
+
+6 markers and 8 independent graders across 4 packets. Elapsed through publication checks 19 min 55 s.
+
+#### Ten readings
+
+- **arutpa:4615:1-24** (chapter 1). Four utterances of the name lead to a light that stands above the crowns of Veda and Agama and rules a space beyond speech and mind. The singer credits it with giving him strength, awareness and a luminous body, carrying him across the sea of births and showing him the six sixes. After trying out one, two, and one-and-two as names for it, he says this same light let him understand without reciting and became his support.
+- **arutpa:4615:169-192** (chapter 1, uncertain). Wherever a living being wants something, the singer finds the light already there. He names it in the letters ci, va, u and a and in the lotus of the heart, then calls body and enjoyment its gifts to its servants and the bliss of Siva’s fourth state its gift to those who love it. He ends with what he says it gave him personally, a form made of Om and a gift that answered his own thought exactly.
+- **arutpa:4615:361-384** (chapter 2). After measuring fire, wave-bearing water and earth, the light gives earth its firmness and its capacity to lie in place. Smell already has many varieties there. The poet counts five natures with many uses, then distinguishes powers of earth's nature from powers of its activity.
+- **arutpa:4615:529-552** (chapter 2, uncertain). The poet traces a series of middles outward, then locates the source of the inner middle in an indivisible full centre beyond telling. After joining ends to beginnings at several levels, the light places wind in sky, fire in wind, water in fire and earth in water. The terms change once more when the poet places fire above water.
+- **arutpa:4615:697-720** (chapter 3, uncertain). The poet counts kinds of knowing from one through five and six, then turns to the male in the female and the female in the male. He pairs feminine nature with mind and masculine nature with understanding, yet says that the distinct forms each carry male and female natures. He closes by including seven kinds of life among all that the Light has ordered.
+- **arutpa:4615:881-904** (chapter 4). What shines within the poet makes a true path visible for the world. He locates it at the summits and centres of successively numbered levels, from the sixfold level through the twice-eight, then finds it present at every level, lighting up flesh and life and dancing in the common space.
+- **arutpa:4615:1063-1086** (chapter 4, uncertain). The guru makes the poet eat, teaches him the degrees of deathless learning and, in his account, confers Siva’s powers on him. When he turns to the good mother who bore him, nourishment comes whenever he is hungry and clarity whenever he falters. He closes by counting her nectars in groups of five, seven, eight and nine.
+- **arutpa:4615:1225-1254** (chapter 5). Consciousness lights up kinds of life and body, then the poem pairs different forms of knowing, remembering, seeing and doing. At the change to bliss, the list of distinctions breaks off. Bliss passes beyond all states and still fills every state, from the joy of the liberated and the siddhas to every joy that any living creature feels.
+- **arutpa:4615:1409-1426** (chapter 6, uncertain). The poet follows the sweetness of cane through juice, jaggery syrup, sugar and candy, then savours honey, milk and melted ghee. The scent of an unwilting flower delights beings in every world, the harp sounds its notes, and the last two addresses are to a woman and to the pleasure of union with her.
+- **arutpa:4615:1577-1596** (chapter 6, uncertain). The poet says the light entrusted the five acts to him so that all living beings could reach the path of light, and gave him what even the gods, the liberated and the Siddhas had never received. He praises the light for disclosing the powers and granting him the state of truth, then quotes its charge to go and remove the hindrances that afflict beings, rejoice and flourish in the pure Sanmarga. After his fourth refrain of praise, only the name of the great light of grace is heard, four times.
+
+Between the two blind graders, 67 song re-tags gave κ undefined for voice, undefined for thinai and 1.000 for claim presence. School-tag Jaccard was 0.824.
+
+The rebuilt Atlas contains 45 books and 24,395 marked units. Chrome loaded all 12 group shards in 0.54 s. Nilai’s first graph beat displayed 982 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for arutpa echo example, arutpa akam frame example.
+
+**Brief changes.** The Arutperunjothi Agaval used the previously piloted song field set.
+
+The standalone Tamil printing in PM0031 supplies all 1,596 verse lines, in 67 spans ending at couplet boundaries. Its 160 printed line counters agree with the transcription. Twenty lines contain unassigned Unicode characters. The same lines have legible Tamil in the second printing, PM0146_01. The archive records both physical locations so a reader can check each case. In that second printing the counter for line 400 follows an editorial note. Line 520 is labelled 530 and line 600 is labelled 6000. The Atlas follows the standalone printing’s numbering.
+
+Two readings turn on a single vowel or consonant. At line 967 the standalone printing reads கொல்ல நெறியே, while the second prints கொல்லா நெறியே, a way of refraining from killing. At 1122 one printing has பிறவிலா and the other பிறிவிலா, bringing birth and separation into different possible readings of the term. The notes identify which witness supports each sense.
+
+The title pages of the six numbered books name இராமலிங்க அடிகள் (வள்ளலார்). Their graph records now carry that attribution, so a reader can follow the poet from the Agaval in the Atlas.
+
+All 58 links cross graph groups. This was the first wave in the modern group, so it has no within-group comparison yet. Both graders accepted all ten links to Siddhar songs, including the question of whether life can return to the body in Agaval 217–240 and Siddhar 1011. The Agaval speaker reports being invited to investigate the possibility. The Siddhar verse compares the return with milk or fallen fruit going back to its source. Four of four links to Prabandham and 13 of 14 to Tiruvasagam were sound. Both control sets had 4/6 exact matches and 5/6 matches on sound versus other grades.
+
+The three comparisons with Kural 666 follow the relation between an intention and its fulfilment. Both graders accepted the comparisons at 145–168 and 1279–1302. Both graded the one at 1337–1360 wrong. They agreed that the gold promises its continuing presence. At 1355, however, it instructs the poet to carry out what he conceives. The link note assigns that action to the gold. The chapter reading identifies the speaker and listener correctly. The proposed note and both judgments are preserved.
+
+The Agaval names an art of deathlessness at 51, learning at 955, 1065 and 1567, and a boon at 1568. The registry distinguishes learning from the grant itself. The markers recorded 213 claims in 66 spans and identified the poet as the principal voice in all 67. The blind voice and thinai comparisons each had a single value, so neither κ is defined. The two graders agreed on claim presence in every span. For each grader, agreement with the markers on claim presence was κ 0.385. No formal verbal echoes were marked.
+
+The new modern group appears in the Atlas and Nilai. The 75 applicable browser checks passed. The Agaval contains no akam frame or formal echo to click. The comparison book supplied both controls. English, Tamil and short-prefix references opened the beginning, the middle and the end of the poem, and all 1,596 line numbers resolved to their source span. The graph now has 45 books in 12 groups, 24,395 marked units, 16,655 links and 2,922 sound cross-group bridges. Its 13 Atlas data files occupy 47.70 MB.

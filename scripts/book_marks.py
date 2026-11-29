@@ -850,6 +850,9 @@ def canon_records(book):
             v["thurai"] = r.get("turai")
         if book == "prabandham":
             v["poet"] = r["alvar_ta"]
+        elif book == "arutpa" and r.get("thirumurai"):
+            # The title pages of all six numbered books give this attribution.
+            v["poet"] = "இராமலிங்க அடிகள் (வள்ளலார்)"
         if r.get("invocation"):
             v["kind"] = "invocation"
         v["title"] = (r.get("poem_title") or r.get("pathigam_title") or r.get("hymn_title") or r.get("purana_title")

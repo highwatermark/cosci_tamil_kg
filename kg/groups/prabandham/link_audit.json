@@ -15,8 +15,8 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 781,
-   "grade_pairs": 853,
-   "exact": 828,
+   "grade_pairs": 868,
+   "exact": 843,
    "exact_pct": 97.1,
    "kappa_sound": 0.751,
    "disagreements": 25
@@ -41,8 +41,8 @@
     "teaches_failed": 29,
     "agreement": {
      "links_graded_more_than_once": 781,
-     "grade_pairs": 853,
-     "exact": 828,
+     "grade_pairs": 868,
+     "exact": 843,
      "exact_pct": 97.1,
      "kappa_sound": 0.751,
      "disagreements": 25
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 781
     },
     "grader_models": {
-     "gpt-6.2-astra": 1586
+     "gpt-6.2-astra": 1592
     }
    }
   },
@@ -224,8 +224,8 @@
     "teaches_failed": 0,
     "agreement": {
      "links_graded_more_than_once": 12,
-     "grade_pairs": 12,
-     "exact": 12,
+     "grade_pairs": 17,
+     "exact": 17,
      "exact_pct": 100.0,
      "kappa_sound": 1.0,
      "disagreements": 0
@@ -299,8 +299,8 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 328,
-     "grade_pairs": 361,
-     "exact": 352,
+     "grade_pairs": 366,
+     "exact": 357,
      "exact_pct": 97.5,
      "kappa_sound": 0.81,
      "disagreements": 9
@@ -324,10 +324,10 @@
     "teaches_failed": 3,
     "agreement": {
      "links_graded_more_than_once": 85,
-     "grade_pairs": 90,
-     "exact": 86,
-     "exact_pct": 95.6,
-     "kappa_sound": 0.478,
+     "grade_pairs": 95,
+     "exact": 91,
+     "exact_pct": 95.8,
+     "kappa_sound": 0.479,
      "disagreements": 4
     },
     "calibration": {
@@ -9966,7 +9966,7 @@
    "b": "prabandham:3849-3859",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -9997,11 +9997,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "என் சிந்தையும் stands beside the serpent and the shrines under the promise தாம்கடவார். The decade includes வாக்கே கருமமே among the things he never leaves, and யானாய்த் தன்னைத் தான்பாடி gives that presence in speech a specific expression in the song being sung.",
-    "சிறந்தவென் சிந்தையும் puts the poet's mind among the shrines covered by தாம்கடவார். The decade extends that continuing presence to மனமே வாக்கே கருமமே, and யானாய்த் தன்னைத் தான்பாடி gives a concrete instance in the very speech the poet produces."
+    "சிறந்தவென் சிந்தையும் puts the poet's mind among the shrines covered by தாம்கடவார். The decade extends that continuing presence to மனமே வாக்கே கருமமே, and யானாய்த் தன்னைத் தான்பாடி gives a concrete instance in the very speech the poet produces.",
+    "“சிறந்தவென் சிந்தையும்” puts the singer's mind among the dwellings covered by “தாம்கடவார்”. The decade extends that assurance to “மனமே வாக்கே கருமமே” with “ஒருமா நொடியும் பிரியான்”, and “யானாய்த் தன்னைத் தான்பாடி” gives an instance of what divine presence in speech means for the singer.",
+    "‘சிறந்தவென் சிந்தையும்’ puts the singer's mind in the list of places covered by ‘தாம்கடவார்’. Member 8 extends that abiding presence to ‘மனமே வாக்கே கருமமே’, and member 5 gives speech a particular consequence in ‘யானாய்த் தன்னைத் தான்பாடி’, the lord becoming the singer and singing of himself."
    ],
    "within_group": true
   },
@@ -19442,7 +19462,7 @@
    "b": "tiruvasagam:113",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -19473,11 +19493,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘இன்னம் புகப்பெய்து’ is the prospect that terrifies the petitioner addressing ‘ஊழி முதல்வா’, and the ant in the burning brand figures what his heart feels already. ‘நினைப்பிரிந்த’ makes separation an existing condition for the ant-like speaker who asks the spear-bearer ‘விடுதி கண்டாய்’.",
-    "‘உள்எறும்பு ஒத்து நினைப்பிரிந்த’ describes the spear-bearer's petitioner as parted already when he asks ‘விடுதி கண்டாய்’. The petitioner who calls ‘ஊழி முதல்வா’ is distressed now by a prospective decision, ‘பிறவிக்க ளின்னம் புகப்பெய்து’. His melting heart is the ant inside the wood burning on both sides."
+    "‘உள்எறும்பு ஒத்து நினைப்பிரிந்த’ describes the spear-bearer's petitioner as parted already when he asks ‘விடுதி கண்டாய்’. The petitioner who calls ‘ஊழி முதல்வா’ is distressed now by a prospective decision, ‘பிறவிக்க ளின்னம் புகப்பெய்து’. His melting heart is the ant inside the wood burning on both sides.",
+    "In the decade, “இன்னம் புகப்பெய்து” and “அதற் கஞ்சி” make the ant in the doubly burning brand an image of present fear at the prospect of another birth. The spear-bearing Lord hears “உள்எறும்பு ஒத்து நினைப்பிரிந்த” from someone already parted from him, who asks “விடுதி” from within that predicament.",
+    "The speaker addressing the spear-bearing lord joins ‘உள்எறும்பு ஒத்து’ to ‘நினைப்பிரிந்த’ and asks ‘விடுதி’, fearing abandonment in a separation he already experiences. In member 4 the petitioner imagines ‘பிறவிக்க ளின்னம் புகப்பெய்து’ before likening his melting heart to ‘இருபா டெரிகொள் ளியினுள் எறும்பு’, so the fear is present while the return to birth is prospective."
    ],
    "within_group": false
   },
@@ -24786,12 +24826,12 @@
    "b": "purananuru:21",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The praise of the conqueror specifies the smith’s fire and says the fort is “இரும்புஉண் நீரினும், மீட்டற்கு அரிது”, making the absorbed water a measure of irrecoverability. The Arangam singer places “உண்ட நீரும் போதரும்” beside “பாவ மெல்லாம் அகன்றன என்னை விட்டு”. The fort poem explains why the prospect of that water coming out could express astonishment at deliverance.",
-   "text_issue": "2044.1–2, “போதரும் கொள்க”, leaves the exact force of the comparison open. The reading as a marvel draws support from the explicit standard of difficulty in Purananuru 21.8. | 2044.1–2, “நீரும் போதரும் கொள்க,” leaves the force of the water’s coming forth uncertain. The comparison illuminates a possible reading.",
+   "text_issue": "2044.1–2, “போதரும் கொள்க”, leaves the exact force of the comparison open. The reading as a marvel draws support from the explicit standard of difficulty in Purananuru 21.8. | 2044.1–2, “நீரும் போதரும் கொள்க,” leaves the force of the water’s coming forth uncertain. The comparison illuminates a possible reading. | Prabandham 2044, lines 1–2. The compressed இரும்பனன் றுண்ட and the construction போதரும் கொள்க leave the modality of the comparison uncertain. | Prabandham 2044.1–2. The grammatical force of ‘போதரும் கொள்க’ is compressed. The comparison illuminates the opening without settling whether the water’s return is asserted or entertained as a marvel.",
    "chapter": 60,
    "book": "prabandham",
    "target_book": "purananuru",
@@ -24817,11 +24857,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The praise of the conqueror specifies the smith’s fire and says the fort is “இரும்புஉண் நீரினும், மீட்டற்கு அரிது”, making the absorbed water a measure of irrecoverability. The Arangam singer places “உண்ட நீரும் போதரும்” beside “பாவ மெல்லாம் அகன்றன என்னை விட்டு”. The fort poem explains why the prospect of that water coming out could express astonishment at deliverance.",
-    "The praise of the king makes the comparison explicit in “இரும்புஉண் நீரினும், மீட்டற்கு அரிது,” measuring recovery of the fort against recovery of the water. The Arangam singer puts the water the iron drank next to “போதரும்,” then gives an unambiguous departure in “பாவ மெல்லாம் அகன்றன.” The fort poem explains why the prospect of such water coming forth can convey the wonder of his deliverance."
+    "The praise of the king makes the comparison explicit in “இரும்புஉண் நீரினும், மீட்டற்கு அரிது,” measuring recovery of the fort against recovery of the water. The Arangam singer puts the water the iron drank next to “போதரும்,” then gives an unambiguous departure in “பாவ மெல்லாம் அகன்றன.” The fort poem explains why the prospect of such water coming forth can convey the wonder of his deliverance.",
+    "In the address to the victor, செந்தீ மாட்டிய இரும்புஉண் நீரினும், மீட்டற்கு அரிது makes the smith's iron a measure of how hard the fort is to recover. The hymn sets உண்ட நீரும் போதரும் beside the singer's பாவ மெல்லாம் அகன்றன. The praise poem supplies a reason to hear wonder in the water's coming forth, while the hymn leaves the exact force of that opening open.",
+    "In the address to the victorious king, ‘இரும்புஉண் நீரினும், மீட்டற்கு அரிதுஎன’ makes water swallowed by hot iron the standard of difficulty in recovering the fort. The hymn places ‘போதரும்’ after the iron-drunk water and then declares of the singer’s sins ‘அகன்றன என்னை விட்டு’. The royal poem explains why the prospect of such water coming forth can convey the wonder of that departure."
    ],
    "within_group": false
   },

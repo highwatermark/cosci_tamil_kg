@@ -24,10 +24,10 @@
   "teaches_failed": 307,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 736,
-   "exact": 479,
-   "exact_pct": 65.1,
-   "kappa_sound": 0.477,
+   "grade_pairs": 761,
+   "exact": 494,
+   "exact_pct": 64.9,
+   "kappa_sound": 0.489,
    "disagreements": 106
   },
   "calibration": {
@@ -294,10 +294,10 @@
     "teaches_failed": 36,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 146,
-     "exact": 90,
-     "exact_pct": 61.6,
-     "kappa_sound": 0.647,
+     "grade_pairs": 171,
+     "exact": 105,
+     "exact_pct": 61.4,
+     "kappa_sound": 0.666,
      "disagreements": 9
     },
     "calibration": {
@@ -313,7 +313,7 @@
     },
     "grader_models": {
      "opus": 147,
-     "gpt-6.2-astra": 12,
+     "gpt-6.2-astra": 14,
      "sonnet": 5
     }
    },
@@ -417,10 +417,10 @@
     "teaches_failed": 293,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 711,
-     "exact": 463,
-     "exact_pct": 65.1,
-     "kappa_sound": 0.481,
+     "grade_pairs": 736,
+     "exact": 478,
+     "exact_pct": 64.9,
+     "kappa_sound": 0.494,
      "disagreements": 100
     },
     "calibration": {
@@ -41754,12 +41754,12 @@
    "b": "kural:215",
    "type": "develops",
    "grade": "forced",
-   "graders": 12,
+   "graders": 14,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
-   "text_issue": "பார்அறம் in 62.2 is obscure. Its exact sense does not establish a graded sequence. | The sense of பார்அறம் in 62.2 is uncertain. Its wording does not establish the proposed ranking. | 62.2 ‘பார்அறம்’ leaves the exact description of the household gift uncertain. It supplies no explicit ranking of the first two gifts. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
+   "text_issue": "பார்அறம் in 62.2 is obscure. Its exact sense does not establish a graded sequence. | The sense of பார்அறம் in 62.2 is uncertain. Its wording does not establish the proposed ranking. | 62.2 ‘பார்அறம்’ leaves the exact description of the household gift uncertain. It supplies no explicit ranking of the first two gifts. | Sirupanchamoolam 62.1–2, ‘தன்இல்லுள் பார்அறம்’, leaves the precise home charity uncertain. The repeated ‘நன்று’ is clear. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
    "chapter": 4,
    "book": "sirupanchamoolam",
    "target_book": "kural",
@@ -41797,6 +41797,24 @@
     },
     {
      "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave22",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave22",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -41882,6 +41900,8 @@
     "ஊருணி நீர்நிறைந்தற்றே makes a full communal drinking tank the measure of the wise person’s wealth, while நீர்அறம் நன்று commends supplying water as an actual charity. பேரறம் gives founding institutions special weight, but the repeated நன்று gives no basis for ranking water below shade or shared food.",
     "‘ஊருணி நீர்நிறைந் தற்றே’ gives the wise person's wealth the public usefulness of drinking water, and ‘நீர்அறம் நன்று’ commends giving water directly. The list does distinguish ‘பேரறம்’, but water and shade both receive ‘நன்று’. First place in the list does not establish water as the lowest charity.",
     "The Kural compares the wise person's wealth to a full public drinking tank, “ஊருணி நீர்நிறைந் தற்றே.” The list makes water-giving a concrete good, “நீர்அறம் நன்று,” alongside shade and sharing food. “பேரறம்” singles out a great act, but the repeated “நன்று” gives no basis for making water the lowest of several ranked steps.",
+    "“ஊருணி நீர்நிறைந் தற்றே” makes a full communal water source the comparison for a wise person's wealth, and “நீர்அறம் நன்று” gives the provision of water a literal ethical application. The latter verse opens by calling water and shade equally “நன்று”. Its later “பேரறம்” singles out a great charity without establishing water as the lowest rank or specifying a tank.",
+    "The simile ‘ஊருணி நீர்நிறைந் தற்றே’ makes publicly available water a figure for the wise person's wealth, while ‘நீர்அறம் நன்று’ commends providing water directly. ‘பேரறம்’ can mark out founding a temple or hall as especially great, but water and shade alike receive ‘நன்று’, with no basis for ranking water lowest or specifying a tank as the charity.",
     "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a figure for the wise man's wealth that all can draw on. நீர்அறம் is the charity of giving water. The only shared thing is water, and teaches dresses that up as 'making the figure literal'. The list_adds claims (the climb to பேரறம், the condition பாத்து உண்பானேல்) are true of the verse.",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a simile for a wise man's wealth; Sirupanchamoolam 62's நீர்அறம் is the literal charity of giving water. The link turns only on the word water, and the verse does not take up the Kural's image at all.",
