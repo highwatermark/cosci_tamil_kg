@@ -151,26 +151,21 @@ files, follow the headings, not the file boundaries, and record what you found i
 6. **Bharathiyar**: Gnana Paadalgal and Kannan Paattu first, then the national and devotional songs,
    Kuyil Paattu, Panchali Sabatham.
 7. **Avvaiyar** (ethics field set, one batch).
-8. **Thirukkovaiyar** (akam field set).
-9. **Thevaram** (per pathigam; the largest batch).
-10. **Periya Puranam** (narrative field set).
-11. **Tholkappiyam** frame tags (`docs/tholkappiyam-tagging-brief.md`; pilot in `kg/themes/tholkappiyam_pilot/`).
-12. **The minor genres** (small books; quick waves).
-13. **Kumaraguruparar, Thayumanavar and the Siddhanta sastras.**
-14. **Kamba Ramayanam** (the largest; Ayodhya and Yuddha kandams first).
-15. **Kanda Puranam, Thiruvilaiyadal Puranam, Villi Bharatam, Nalavenba.**
-16. **Seerapuranam and Thembavani.**
-17. **Bharathidasan** (only after the copyright check above).
-18. **Nannul and Yapparungalakkarikai** frame tags.
-19. **Census** of `data/text/` (2.5), before the first ingest of 2.4.
-20. **Puranams** (2.5): Koyil Puranam and Kanchi Puranam first, then Perur, Pattinathar, Seekazhi and the sthala puranams.
-21. **Single works and the minor genres in bulk** (2.5), in the order given there.
-22. **"Find source" works** once an edition is mirrored, and every `add` row of the census.
+8. **Tholkappiyam** frame tags (`docs/tholkappiyam-tagging-brief.md`; pilot in `kg/themes/tholkappiyam_pilot/`).
+9. **Stop.** When Tholkappiyam is committed the project is complete. Write the Stage 4 report
+   (section 7), rebuild and check the atlas one last time, leave the contested queue logged as it is,
+   and start no further book.
+
+**Scope cut, 29 November 2026 (owner's decision).** Only steps 6-8 remain: finish Bharathiyar
+(chapters 50-69, Kuyil Paattu and Panchali Sabatham), then Avvaiyar, then Tholkappiyam. Everything else
+is deferred and must not be started: Thirukkovaiyar, Thevaram and Periya Puranam (in `kg/core/` but
+unmarked), every book in sections 2.4 and 2.5, and the census. Do not regrade Waves 8-30 or grade the
+contested queue. Keep the deferred sections below as a record for a possible later phase.
 
 Waves of up to ~40 chapters, each graded and built before the next is marked. Update the atlas after
 every wave (section 6), so the work is visible as it grows.
 
-### 2.4 The rest of the corpus (after step 11)
+### 2.4 The rest of the corpus (deferred: out of scope since 29 November 2026; do not start)
 
 Added 28 November 2026. These complete the Tamil literary corpus through the 19th century, plus
 Bharathidasan. Each needs an ingest first (section 8.4 prompt, one ingest worker per book), its own
@@ -208,7 +203,7 @@ the Kanda Puranam and Thiruppugazh share Murugan's legend; Kumaraguruparar's Nee
 belongs beside the ethics group; Seerapuranam and Thembavani are Islamic and Christian epics in the
 Tamil epic form. Link across, never merge.
 
-### 2.5 The puranams, the remaining genres and a full census
+### 2.5 The puranams, the remaining genres and a full census (deferred: out of scope since 29 November 2026; do not start)
 
 Added 28 November 2026, to close the corpus. Same rules as 2.4: ingest first, original text only,
 candidates checked by header.
@@ -615,8 +610,8 @@ Write, modelled on the existing ones (same sections, same reply formats):
 
 ### Stage 2: pilot of each new field set or brief
 
-`song` (Tiruvasagam, 3-5 chapters), then Avvaiyar (ethics addendum), Thirukkovaiyar (akam addendum),
-Periya Puranam (epic addendum) when their turn comes. For each:
+`song` (Tiruvasagam, 3-5 chapters), then Avvaiyar (ethics addendum) and the Tholkappiyam frame tags
+when their turn comes (Thirukkovaiyar and Periya Puranam are deferred, 2.3). For each:
 1. one marker per chapter; `check` passes;
 2. `python3 -I scripts/make_sangam_packets.py kg/themes/sangam_grading/<run> <book>:<ch> ...`
    (run names continue the series: `wave8-pilot`, `wave8`, `wave9`, ...);
@@ -710,18 +705,17 @@ problems, and what the briefs got wrong. Update `docs/corpus-summary.md` with th
 
 ## 9. Will this complete the Tamil corpus?
 
-Sections 2.1-2.3 complete the **classical and devotional canon to about the 12th century**, plus Vallalar and
-Bharathiyar: all of the Sangam (Ettuthogai 8 of 8, Pattupattu 10 of 10), the Pathinenkilkanakku (18 of
-18), the five great and five minor epics, the whole Thirumurai (1-12), the whole Nalayira Divya
-Prabandham, the Tirumanthiram, the Thiruppugazh, the Siddhars, Avvaiyar, the Tholkappiyam, Vallalar's
-Thiruvarutpa and Bharathiyar's poetry.
+No, by the owner's decision of 29 November 2026. When Tholkappiyam is committed the graph will hold
+all of the Sangam (Ettuthogai 8 of 8, Pattupattu 10 of 10), the Pathinenkilkanakku (18 of 18), the
+five great and five minor epics, the Tirumanthiram, the Thiruppugazh, the Siddhars, Tiruvasagam,
+Thirumurai 11, Thiruvisaippa and Thiruppallandu, the whole Nalayira Divya Prabandham, Vallalar's
+Thiruvarutpa, Bharathiyar's poetry, Avvaiyar and the Tholkappiyam.
 
-With section 2.4 it covers the rest of the literary corpus through the 19th century: Kamban, Villi,
-the Kanda and Thiruvilaiyadal Puranams, Nalavenba, Seerapuranam and Thembavani, the minor genres,
-Kumaraguruparar, Thayumanavar, the Siddhanta sastras, the later grammars and Bharathidasan. Section 2.5
-adds the puranams (Koyil, Kanchi, Perur and the sthala puranams), Kalladam, Kalamegam, Manonmaniyam,
-the minor genres in bulk, and a census of every mirrored file, so completeness can be checked file by
-file. Still outside it by design: prose, folk song, and writers whose work is still in copyright.
+Left out: Thevaram (Thirumurai 1-7), Thirukkovaiyar and Periya Puranam (Thirumurai 12), which are
+parsed in `kg/core/` but unmarked, and everything in sections 2.4 and 2.5 (Kamban, Villi, the
+puranams, the minor genres, Kumaraguruparar, Thayumanavar, the Siddhanta sastras, the later grammars,
+Bharathidasan) with the census. The Stage 4 report must say so plainly, so no reader takes the graph
+for the whole corpus. Also outside it by design: prose, folk song, and writers still in copyright.
 
 Overlaps to keep separate: Pattinathar appears in the Siddhar songs and in Thirumurai 11 (Pattinathu
 Pillaiyar) with different attributions; Bharathi's Puthiya Aathichudi answers Avvaiyar's Aathichudi;
