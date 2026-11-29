@@ -427,6 +427,8 @@ the test, not as settled interpretations.
   akam's apparatus. Within the Sangam books, the same king, battle or town in a Purananuru poem and
   an Akananuru simile is a real `same_image` link when it tells us how akam poets used puram fame.
 
+**Name the roles, the feature and the added step.** For a `parallel_domain` link, name who acts, what they do, and who or what receives the action in each passage. Keep the roles distinct when a threat changes direction, when one speaker wishes and another vows, or when bereavement and separation have different causes. For `same_image`, identify the feature that does the work in both passages. A fort's defensive strength and the things placed within its walls can support different claims. Two adjacent addresses to a god support a statement about their juxtaposition. A claim about one address preparing the other needs further words. For `develops`, locate the added thought in a specific line. Verse numbering alone gives no date or direction of influence. If the gain survives but the proposed relation does not, change the type or leave out the link. (Added to the song brief for the Wave 31 revision.)
+
 ## Rules
 
 - Read the Tamil first. Nothing in the corpus explains it for you.
