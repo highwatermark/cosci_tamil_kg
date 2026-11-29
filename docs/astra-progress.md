@@ -2,7 +2,7 @@
 
 ## Resume
 
-Continue with Wave 29, Arutpa chapters 237–248. Mark the 163 pieces of the miscellany in its seven separately numbered sections. Check its printed gaps, its long poem with joined metrical lines, and the closing venba also transmitted at I 570. Then continue to Bharathiyar.
+Wave 29 completes Vallalar, all 3,016 literary units in 248 chapters. The owner requested a joint review of the [Astra–Sol HTML comparison](report/wave29-model-comparison.html) before choosing the production model for Wave 30. Its two independent Sol returns per packet are archived alongside the original Astra grades. Both cohorts matched 6/8 exact calibration grades per grader. At equal high effort Sol used 10.1% more total tokens. The next unmarked work is Bharathiyar chapters 1–10, the 48 songs of Gnana Paadalgal and Kannan Paattu. Continue with the remaining Bharathi songs, then Kuyil Paattu and Panchali Sabatham, in the order in section 2.3 of the brief.
 
 ## Book ledger
 
@@ -14,7 +14,7 @@ Continue with Wave 29, Arutpa chapters 237–248. Mark the 163 pieces of the mis
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
-| Arutpa | 3,016 | 2,853 | 236 / 248 | 1,265 | 92.8% | wave28 |
+| Arutpa | 3,016 | 3,016 | 248 / 248 | 1,327 | 92.6% | wave29 |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
@@ -1094,3 +1094,52 @@ Of 29 comparisons within Vallalar, 28 were sound. Of 190 across groups, 173 were
 The two graders gave the same grade on 216 of the 219 proposals. On the 24 historical controls, they agreed with the sound or non-sound classification on 21 and 22 respectively, and matched the exact grade on 16 and 18. Three links previously graded forced were called weak by each grader. The historical grades stand. Both grader roles and the chapter markers used GPT-6.2 Astra. The graders’ agreement with each other on landscape (κ 0.946) exceeded their agreement with the markers (κ 0.325 and 0.455). The markers gave three hymns a named landscape, while the graders assigned a named thinai to nine and ten hymns. Eleven hymns have an identical blind judgment on voice or thinai that differs from the published marking. The two raw returns remain available for each.
 
 All 95 Chrome checks passed on the published site. The new book total is 2,853 marked Arutpa units. All 3,261 stanza texts matched their published hymn members and all 219 strictest grades matched the data shards. The Atlas ships 17,862 links, of which 3,684 are sound cross-group links. Its startup data occupies 55.22 MB.
+
+### wave29 · arutpa chapters 237–248
+
+163 units marked (43 uncertain), 62 links proposed.
+Grades (strictest): 55 sound, 7 weak, 0 forced, 0 wrong (88.7% sound).
+Calibration: g1 6/8, g2 6/8. Agreement: kappa 0.816 on grade, 0.816 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: achchuppathippu, avaiyadakkam, piramasariyam, poomaalai, saatrukkavi, thirumukam, upanayanam. Text problems: 25 (see chapter source_issues).
+
+10 markers and 22 independent graders across 11 packets. Elapsed through publication checks 29 min 6 s.
+
+#### Ten readings
+
+- **arutpa:thani:1:1** (chapter 237). The poet invites us to praise the five-handed divine elephant who makes a heaven of the great ascetics’ hearts, the six-faced nectar whom the three worlds praise, and the three-eyed king. He expects our own afflictions from past deeds to yield as we give them voice.
+- **arutpa:thani:1:19** (chapter 237, uncertain). The place takes hold of everyone who sees it and possesses the calm of a cool Tamil poem. The poet invokes the stations of Vishnu and Ayan as a measure of its desirability, then pictures immeasurable austerity reigning there.
+- **arutpa:thani:1:37** (chapter 238, uncertain). The boy asks what he can call the Sivaguru before him. Is he an ocean of compassion, the god seated beneath the banyan, the six-faced teacher who graced Arunagiri, nectar, a medicine against rebirth, or the jewel of the boy's own eye? The boy turns from these questions to address Sivaguru directly just where the surviving words break off.
+- **arutpa:thani:1:55** (chapter 239). The guru turns to the pupils and asks them to teach the boy kindly each day, without treating him as a stranger to their company. Ignorance is the darkness inside him that their teaching can dispel. Sanchalan hears the instruction with joy.
+- **arutpa:thani:1:73** (chapter 240). Sañcalan's hair rises all over his body, his heart melts, his eyes well with a whole sea of joy, and his hands and feet tremble. As delight opens his face like a flower unfolding all its petals and the mass of bonds falls away, he stands ready to praise, with love itself for his form.
+- **arutpa:thani:1:91** (chapter 241). Going outside, Sanjalan inspects the ground beyond the temple wall, around the sacred tank and along the street of mansions. He removes thorns, stones and grass that might catch a foot, then lovingly undertakes errands for Siva’s devotees, whose worship cuts attachment and whose conduct follows virtue.
+- **arutpa:thani:1:109** (chapter 242, uncertain). Seated with a string of sacred beads, Sanchalan recites the mantra called the root of the path. He completes the count set for his recitation and holds it in thought.
+- **arutpa:thani:2:11** (chapter 243, uncertain). Where is their service, the poet asks. When the guru speaks, the pupils stand like a palmyra that will not bend, then talk deceitfully, disparage and swagger away laughing. The damaged middle brings a claim to finished learning into contact with this performance.
+- **arutpa:thani:6:1** (chapter 247). The writer reminds Sundaram how well he knows the good of learning and of love growing strong for the lord in the hall. Then he calls him his friend, demands his attention and twice adjures him on the writer's own account to stop hitting the children.
+- **arutpa:thani:7:12** (chapter 248, uncertain). Saminathan of Erakam tells the pupil that if he recognizes his own condition through the teacher's grace and subsides in it, he will reach the teacher's condition in that very state. The pupil names the speaker only after the instruction has been given, calling him my true guru.
+
+Between the two blind graders, 163 song re-tags gave κ 1.000 for voice, undefined for thinai and 0.889 for claim presence. School-tag Jaccard was 0.774.
+
+The rebuilt Atlas contains 45 books and 27,344 marked units. Chrome loaded all 12 group shards in 0.56 s. Nilai’s first graph beat displayed 1,036 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** The markers and blind graders used the published song briefs.
+
+The separate miscellany contains 163 pieces in seven sections. Every one of its 1,810 physical text lines matched the local Tamil HTML. Its longest piece is a single poem in section 3. The mirror joins some metrical lines on the same physical line, and the printed checkpoint 410 has two closing lines after it. The graph preserves the 371 physical lines for stable citations. Section 4 has a single 71-line piece. The apparatus in section 5.2 quotes a verse from the Naladiyar between pieces of Vallalar’s poem. It is outside the graded text.
+
+The closing venba is also stanza 570, member 21 of I.52. Swaminathan of Erakam speaks within a poem in which the singer names him as his true teacher. All four lines recur in the same order with the same Tamil letters. The source receipt records the place in each printing. A full-line comparison against 27,181 eligible earlier units found the first three lines independently. The fourth, the short signature naming Swaminathan, fell below the search length and was checked directly against the two printed endings. A separate scan of 3,866 complete Kural lines or couplets of at least sixteen Tamil characters found no literal full-line matches.
+
+Nine pieces in section 2 contain 38 places where the later editor supplied a conjectural reading. The bracketed ellipses in the Tamil preserve those locations. One piece has seven gaps across five physical lines. The last two pieces of section 5 separately retain the dots that the printing relates to damaged leaves.
+
+In section 7’s long commendation of the Chidambara Puranam, the poem itself names the Naladi at line 42. Lines 40–41 adapt Naladiyar 11’s account of people who renounce in childhood at the thought of grey hair. The hymn has என்றெணி where the earlier verse has என்றெண்ணி, and adds இரைவுறு before குழவி யிடத்தே துறந்தார். Those three consecutive words fall short of the formal echo threshold. The complete Naladiyar stanza printed after the commendation belongs to an editorial note. The verse and the note are distinguished in the source receipt.
+
+In 5.5 the speaker calls himself an instance of the teaching that begins பொன்னே கொடுத்தும். These two words identify Naladiyar 162. They are present in Vallalar’s verse, distinct from the editor’s fuller quotation. The graph can compare how each text treats the chance to meet someone precious, while the short incipit stays below the formal echo threshold.
+
+Two markers independently distinguished letters as material objects. In 5.1 the worshipper bows to a letter from his teacher, then reads it. In 6.4 the sender’s letter is held, crowned, kissed and worshipped before it is read. The editions call both sections திருமுகம். They share the genre tag `thirumukam`. The latter poem’s own word கடிதம் remains in its line commentary.
+
+The production graders agreed on 60 of 62 proposed links. Both put all eight hidden controls on the historical side of the sound threshold, and both matched six exact historical grades. All eight within-group comparisons and 47 of 54 cross-group comparisons were sound, including all three Siddhar links. Both graders accepted the two specific Naladiyar comparisons in sections 5 and 7. In 5.5 a general warning about wasting the chance to meet another person becomes a pupil’s admission that he already has access to his teacher and still delays. In 7.3 the printed-book editor becomes a named instance of the maxim about early renunciation. In the long household allegory of section 3, the poet’s daily payment of food for his rented body gave both readers grounds for the comparison with Thirumurai 11 stanza 240.
+
+The eleven complete packets preserve the same grading items as the original nine-packet layout. The longest packet declined from 138,910 to 69,649 characters. All 104 Chrome checks passed, including the boundaries of the seven miscellany sections, the shared venba’s echo link and the 375-pixel view. The rebuilt Atlas contains 17,924 links and 3,731 sound bridges. Its startup data occupies 55.59 MB. This completes all 3,016 Arutpa units in 248 chapters.
+
+**Independent Sol regrade.** At the owner’s request a Sol subagent coordinated two fresh GPT-6.2 Sol graders per packet. All 22 isolated Sol sessions returned on their first attempt. They worked from the same packet and brief hashes as the 22 Astra sessions, at the same high reasoning setting. The Sol pair gave 48 sound, 14 weak, zero forced and zero wrong (77.4% sound). Both Sol graders matched six of eight exact calibration grades and all eight sound thresholds, just as the Astra graders did. Within Sol, 59/62 proposal grades matched and κ was 0.850 for grade and for sound. Within Astra, 60/62 matched and κ was 0.816. Across the two models’ strictest grades, 55/62 matched (κ 0.608). All seven differences were Astra sound and Sol weak. All four readers accepted the proposed insight in five of those seven cases. Speaker re-tags matched on 163/163 poems within Astra and 144/163 within Sol. Neither model assigned a landscape in this wave, so landscape κ is undefined.
+
+Across the 22 grader turns, Astra recorded 664,746 input tokens and 94,725 output, including 35,048 reasoning tokens. Sol recorded 672,548 input and 163,797 output, including 107,640 reasoning tokens. The combined totals were 759,471 and 836,345, so Sol used 10.1% more. Its visible output was 3,520 tokens shorter. The [HTML comparison](report/wave29-model-comparison.html) gives all 62 pairs, the four judgments and both original Tamil texts. It also compares the share of cached input and the disputed relationship types. The paired results and grader-session provenance are under `kg/themes/sangam_grading/wave29/sol-comparison/`. The production graph uses the original Astra grades. The comparison warrants keeping Astra at high effort when conserving tokens. A lower-effort Sol grading trial and Sol-authored chapter readings would answer separate questions. The owner requested a review of the report before Wave 30’s model choice.

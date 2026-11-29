@@ -1,0 +1,823 @@
+{
+ "packet_seals": {
+  "packet_1.md": {
+   "packet_1.md": "22f569387130a639ae3b9d11aa49a6d94e0b0b7f026a45a903702df45431a31c",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_10.md": {
+   "packet_10.md": "1ceac8dff7ca79f0359e9f9c517e396ac9d47b5085b7fe82d9d380ed13781e59",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_11.md": {
+   "packet_11.md": "fd07710740e01ad693cbe39c910f390c99bef4452c09265e297aef935962494a",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_2.md": {
+   "packet_2.md": "becefd6208d61aa344b441b0a3930c225f525d8e8a4387a7a033b001823845e8",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_3.md": {
+   "packet_3.md": "7515b6fa6b5f40257c587267f118bd6ab4e598a3253d29aec94535d6db6f10d7",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_4.md": {
+   "packet_4.md": "7445708f2ba0b447c37c38c586f1c8fcf553dc26cd4e9e07807675ad93510b9c",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_5.md": {
+   "packet_5.md": "6a482c817c07cd0441aefcbd0ff067413376f05cd8776a345fca6c7c61494d3a",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_6.md": {
+   "packet_6.md": "7a1e607df1d0f4bf15b8f3f9659357038dbb8131e37ca5dbe6e420d3d606e396",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_7.md": {
+   "packet_7.md": "8655ef380d3f21f7870288fb2487fda21644bae594d20798cdcda98ee31605d4",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_8.md": {
+   "packet_8.md": "06f53d83c044da01cbb54439fec77447ce9cf1595c1feb5a7b0d0ccc97048349",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  },
+  "packet_9.md": {
+   "packet_9.md": "de0be8f406e7a91ee3a5e1c1a3e092eba5167022358a452f7ec18f0d4f4c79a7",
+   "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+  }
+ },
+ "sessions": {
+  "astra": [
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 1,
+    "grader": "g1",
+    "thread_id": "01a2254d-33b6-7561-95c3-10ccbe7641fa",
+    "usage": {
+     "input_tokens": 41847,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 6375,
+     "reasoning_output_tokens": 2272
+    },
+    "return_sha256": "0b6e8fd17687893c03e49eb2212d34f8a4a7d7e80037059180a27fd8b8ce1dc0",
+    "trace_sha256": "d3d2a5b69f178f554f7a4f77be85df0ae18f1cdafb992414fcaec19863a71c74",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 10,
+    "grader": "g1",
+    "thread_id": "01a2254f-8e6f-7340-9c71-a3f295e5f5c0",
+    "usage": {
+     "input_tokens": 30185,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 2926,
+     "reasoning_output_tokens": 1127
+    },
+    "return_sha256": "fa63e171c06b411e0c70bc3d95f1f97397ddc47dbfc371b575040fc99a01e9df",
+    "trace_sha256": "3cd5d13b1846f4bda7f8aa9be0936c86922c6663fbb72b5083f8e16dcd6afaab",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 11,
+    "grader": "g1",
+    "thread_id": "01a2254f-b163-7573-8bb2-f7033619c181",
+    "usage": {
+     "input_tokens": 24586,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 3543,
+     "reasoning_output_tokens": 1624
+    },
+    "return_sha256": "48da0bdcd8fb3aad53bc021eb650b48f38dba762f0d37621f815a86ca1040959",
+    "trace_sha256": "443fca5c3363492cdd63ec40eb988c690d06993b6c0d58c2b25216fb9b8f88a7",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 2,
+    "grader": "g1",
+    "thread_id": "01a2254d-33b5-7d32-8bcb-611bd5cdc9ec",
+    "usage": {
+     "input_tokens": 41433,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 6519,
+     "reasoning_output_tokens": 2267
+    },
+    "return_sha256": "83cd4114734618be0e2e74a1f132a5b8e4b0ef8b8661603e4e83129897de945e",
+    "trace_sha256": "c6aab8ff660cfe283c2af2c1547daec98dd004c052ffc5b7ff28d370215ab150",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 3,
+    "grader": "g1",
+    "thread_id": "01a2254d-33b6-75f1-a091-71cecdd70a60",
+    "usage": {
+     "input_tokens": 43429,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 4857,
+     "reasoning_output_tokens": 958
+    },
+    "return_sha256": "192253c60cee38350ebae242635b42552daf101c4401f33def42e632a213987e",
+    "trace_sha256": "8453003270b3edf1879fb5a1b8ff21e28dc61e94023fd99ba54f9e0802664aed",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 4,
+    "grader": "g1",
+    "thread_id": "01a2254d-6e2b-7241-b48d-82b7a60c3451",
+    "usage": {
+     "input_tokens": 44021,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 6492,
+     "reasoning_output_tokens": 2106
+    },
+    "return_sha256": "06e48b58b96d22b1d081c97fa8f5b03d3150afdf2b9fa49610ea3ac4af68f098",
+    "trace_sha256": "ffcf3add1fce91f8a0cc2e4a11fb437a7adb2041752327f31d21f579464fe7f4",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 5,
+    "grader": "g1",
+    "thread_id": "01a2254d-6e2b-7c40-9d0d-0fc2c8ad6689",
+    "usage": {
+     "input_tokens": 22980,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 3284,
+     "reasoning_output_tokens": 1335
+    },
+    "return_sha256": "75e0b8b5f183d340c608372442781557052bcc34fe600f1682e4cafa63576ec5",
+    "trace_sha256": "e7dcc772c31493cb716fd77f81aaeea95a9d0ec6aee7c2bf23dba1b00c8f7bdb",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 6,
+    "grader": "g1",
+    "thread_id": "01a2254e-7cb9-7c90-ac5c-32698eb278cc",
+    "usage": {
+     "input_tokens": 21647,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 3172,
+     "reasoning_output_tokens": 1367
+    },
+    "return_sha256": "e69054f60251e62e8e441369157b91030217ad66e8d0fbadcd8f23b349588947",
+    "trace_sha256": "aab22ead2eeeb8f7dad961e6d3eb0ad8bd0200a2ed036366d1989e4eababb88a",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 7,
+    "grader": "g1",
+    "thread_id": "01a2254e-c05f-70e2-b4be-588fee3e3720",
+    "usage": {
+     "input_tokens": 18780,
+     "cached_input_tokens": 10752,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 2895,
+     "reasoning_output_tokens": 1006
+    },
+    "return_sha256": "75e5e266f0a1303e7665f65f355941f00a3221e44d6d10db980611815612bc9a",
+    "trace_sha256": "137634a2e991510d5e9584a700789aa30416787ce63518923e81142629a288f6",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 8,
+    "grader": "g1",
+    "thread_id": "01a2254f-1f01-78c2-903a-49b5197d607d",
+    "usage": {
+     "input_tokens": 21621,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 4059,
+     "reasoning_output_tokens": 2114
+    },
+    "return_sha256": "5f6f3b0bef6fbab4dac42623215ed16c1f8fb1bcc50f2f05f3d6cc99b430131a",
+    "trace_sha256": "2592553d3ac31d24630e113a28804befb96587bf398349ddd594453262899d3c",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 9,
+    "grader": "g1",
+    "thread_id": "01a2254f-5d53-7c40-8723-911d99e0b0ba",
+    "usage": {
+     "input_tokens": 21844,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 3043,
+     "reasoning_output_tokens": 1310
+    },
+    "return_sha256": "14d152f10cbde7069690c6fdf76ee0ee62ce17de56489e44715cc8dfc2f6de1b",
+    "trace_sha256": "0eb280f2396b49194a2b3201432e522d2888013b4bfea0d7e64c709e4642f413",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 1,
+    "grader": "g2",
+    "thread_id": "01a2254d-33b6-7663-b21f-b97ac1d5d701",
+    "usage": {
+     "input_tokens": 41847,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 5646,
+     "reasoning_output_tokens": 1445
+    },
+    "return_sha256": "87e3b077b5d5970c6d2eca7ef73aef5b70d075e6951379d2a20ea8ecfec8a165",
+    "trace_sha256": "b6bdb68f40dc0c5066958a91a7421be12d21e0fa289886038f9a7db0e5eb7c9d",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 10,
+    "grader": "g2",
+    "thread_id": "01a2254f-b01f-7213-9a5b-c72f79fa3cdd",
+    "usage": {
+     "input_tokens": 30185,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 2990,
+     "reasoning_output_tokens": 1160
+    },
+    "return_sha256": "083154d303826604d5a7ccea60e85e34e7c9536d693893cee8031a9fb51f98ed",
+    "trace_sha256": "76bc245c9f7893b90e4fa73b43a0f372fe4828cabf7b24f0dc6e5a0c6fc611f3",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 11,
+    "grader": "g2",
+    "thread_id": "01a2254f-b533-7e71-bc30-3e9360943657",
+    "usage": {
+     "input_tokens": 24586,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 2886,
+     "reasoning_output_tokens": 1034
+    },
+    "return_sha256": "fb453044b634aa59a24d6de8f921ef7838b1021c419c167b97ff00e0578b05c3",
+    "trace_sha256": "66d2e6f3d19dd938cadd15a4e8a669ef3bbdcad8752188455dd06b930be13a9b",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 2,
+    "grader": "g2",
+    "thread_id": "01a2254d-33b5-7803-a7c0-6412c6beca4b",
+    "usage": {
+     "input_tokens": 41433,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 6411,
+     "reasoning_output_tokens": 2120
+    },
+    "return_sha256": "1817a17e694bceb3145f97a8cc5cf60994e6a433460564dca72a051f39d0a527",
+    "trace_sha256": "67993ea5f7c7cf4854972281115c992432663e9ae8a9d61ff52ca96eff5722a8",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 3,
+    "grader": "g2",
+    "thread_id": "01a2254d-33b6-7cc2-97cc-d7acf9fbe3de",
+    "usage": {
+     "input_tokens": 40265,
+     "cached_input_tokens": 10752,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 5767,
+     "reasoning_output_tokens": 1725
+    },
+    "return_sha256": "ff975e1f9e7494d3e2f2e3f1ca508929e88cb3f9239db44df31ca86e96493462",
+    "trace_sha256": "cc6a60022c1ec72c15e88b386a88e0f34e9eeacd7a0212832d217535aec14430",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 4,
+    "grader": "g2",
+    "thread_id": "01a2254d-6e2c-70c3-b9d0-e72875708002",
+    "usage": {
+     "input_tokens": 44021,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 6519,
+     "reasoning_output_tokens": 2094
+    },
+    "return_sha256": "5e6bd41b1b4481faa5a7b8284ef54aabaa1b97e23d87c6f227b184ec78491cc8",
+    "trace_sha256": "8a5c5515d7455384c0eda633158fcd0723311cb2ddf51affc65b4b177644a301",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 5,
+    "grader": "g2",
+    "thread_id": "01a2254d-6e2c-7691-8808-1cfd01f37b16",
+    "usage": {
+     "input_tokens": 22980,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 3208,
+     "reasoning_output_tokens": 1238
+    },
+    "return_sha256": "2d9fdfbb5dd9b23fb4450bb506bd29bd97a59e20a8e021acbfbb7417fc713c99",
+    "trace_sha256": "f826a96d6230a4b9666b3ea2475af0cb9dcb23e1f8837699ec89bec313a59694",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 6,
+    "grader": "g2",
+    "thread_id": "01a2254e-9dc0-75e1-9f39-1e8b5b01f1ef",
+    "usage": {
+     "input_tokens": 21647,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 3174,
+     "reasoning_output_tokens": 1427
+    },
+    "return_sha256": "c80e245c1eb430cdd10ba6ef1006f99a8a9e7c47b253aef1def859e23a121e93",
+    "trace_sha256": "e81ce3bf6a48c9e46a0253507cca62f8a235ca2f40eb8c121e19a4c565471d6d",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 7,
+    "grader": "g2",
+    "thread_id": "01a2254f-0090-76f1-b9e6-7463f87843cc",
+    "usage": {
+     "input_tokens": 21944,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 3338,
+     "reasoning_output_tokens": 1391
+    },
+    "return_sha256": "ea6ed802f181077f5f60ed87ed98076d1363a38a89d86070a7e13f7da2d49108",
+    "trace_sha256": "d4a4f6d09634eb69304eb3cb7877d1038551400fdcf2de613747deb37358c689",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 8,
+    "grader": "g2",
+    "thread_id": "01a2254f-5a0d-77f0-8984-58c1280ecfa1",
+    "usage": {
+     "input_tokens": 21621,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 3505,
+     "reasoning_output_tokens": 1667
+    },
+    "return_sha256": "7ece6b42cd3761a5cb417bfa325586ea956d1fdb719ed77c339793ce2b1b2402",
+    "trace_sha256": "7dd5d7c7138e4756a2783a9f440bf02ce50073bad35d1067436b1646d8482462",
+    "success": true
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "packet": 9,
+    "grader": "g2",
+    "thread_id": "01a2254f-730c-7542-826e-0083d44d8c23",
+    "usage": {
+     "input_tokens": 21844,
+     "cached_input_tokens": 15616,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 4116,
+     "reasoning_output_tokens": 2261
+    },
+    "return_sha256": "5ba280a3105b3ffdfa3e5bfc06b6179c3e01cf1c255a2efdaedb3ae7803a442a",
+    "trace_sha256": "0c6ecf8e3f6d4f262c605ee4a6e9df0ef0f5962ca6d5de238d229a285f619efb",
+    "success": true
+   }
+  ],
+  "sol": [
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 1,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-0dfe-70e2-80c0-bb0bcd89ca48"
+    ],
+    "usage": {
+     "input_tokens": 41914,
+     "cached_input_tokens": 10624,
+     "output_tokens": 8325,
+     "reasoning_output_tokens": 3996
+    },
+    "success": true,
+    "wall_seconds": 169.805,
+    "trace_sha256": "d17c99733dc0c2a65605a27f7d80eb36273ba88dd476c531c7c2c2b64d63006d",
+    "return_sha256": "1e2c6155e4bf6429e59fe505d9255794bb9acefb97adab3b84d4840049616925"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 10,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22554-9120-7f82-9b8f-a0d33e33d3e1"
+    ],
+    "usage": {
+     "input_tokens": 30252,
+     "cached_input_tokens": 15744,
+     "output_tokens": 4459,
+     "reasoning_output_tokens": 2858
+    },
+    "success": true,
+    "wall_seconds": 92.194,
+    "trace_sha256": "c3fad7974d47e119b3aabf453e5065ff9ef623c53df95fd39c8f29b80e358f26",
+    "return_sha256": "076aeb55de7123cf0a4b98a2e1b5d406784439259e9e68c5f5e8ce154ba8d3ad"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 11,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22555-2131-7472-89f2-de2851044d4e"
+    ],
+    "usage": {
+     "input_tokens": 24653,
+     "cached_input_tokens": 15744,
+     "output_tokens": 6410,
+     "reasoning_output_tokens": 4723
+    },
+    "success": true,
+    "wall_seconds": 131.512,
+    "trace_sha256": "9e976995250805a8b111bca4c6f9d82a780c0dad68e52baa17a570f051f846fc",
+    "return_sha256": "1fd95d15237ce74498eb8b6e49a02b4a61dbeb2b9685eb62fda5b5b8434cf152"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 2,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-0dfe-7ce0-ac99-61c194339b15"
+    ],
+    "usage": {
+     "input_tokens": 41500,
+     "cached_input_tokens": 10624,
+     "output_tokens": 11253,
+     "reasoning_output_tokens": 7081
+    },
+    "success": true,
+    "wall_seconds": 228.984,
+    "trace_sha256": "dee85250d3b2cf84e82a923b6ea4d945f0536330879d024699cad3549f5a4998",
+    "return_sha256": "4f00a818a4cbc1e0ddd8de66f8d1a0ecacab000c12d99330b043c4480cc56a81"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 3,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-0dfe-75b3-8e2b-db0d9a7aef71"
+    ],
+    "usage": {
+     "input_tokens": 43496,
+     "cached_input_tokens": 15744,
+     "output_tokens": 7792,
+     "reasoning_output_tokens": 4012
+    },
+    "success": true,
+    "wall_seconds": 159.016,
+    "trace_sha256": "28658ae40fe3fdc137e374bcffcc0d847eff8bca72ecf57439c8665a579bdee7",
+    "return_sha256": "df02370296a2860e42b83393ad2f8cd0fd1ae5c18fe7be66ac3b3c02b274514c"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 4,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-4c6f-77c0-b801-6b9ddb5d07e9"
+    ],
+    "usage": {
+     "input_tokens": 44088,
+     "cached_input_tokens": 3968,
+     "output_tokens": 10548,
+     "reasoning_output_tokens": 6392
+    },
+    "success": true,
+    "wall_seconds": 214.249,
+    "trace_sha256": "68210771ad66c460b10f1330650090888a9afbf942ee4d0b4793f699790736a6",
+    "return_sha256": "9b86d9ded02b3ffc6983a6c4f78ea5e3334d40cd94fb0ba42812084e286f52a8"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 5,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-4c66-7863-ac37-464c38a19a16"
+    ],
+    "usage": {
+     "input_tokens": 23047,
+     "cached_input_tokens": 10624,
+     "output_tokens": 6702,
+     "reasoning_output_tokens": 4916
+    },
+    "success": true,
+    "wall_seconds": 137.388,
+    "trace_sha256": "0949d300b0de43076b81576ad34682636863f17679f1dd1e09712757f2fbc7da",
+    "return_sha256": "7981e3e9fd7fb28607e2828b35b07408dcc5103833030a4ba85dd67285329599"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 6,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22553-64e3-7450-a223-620f770371fb"
+    ],
+    "usage": {
+     "input_tokens": 21714,
+     "cached_input_tokens": 10624,
+     "output_tokens": 5512,
+     "reasoning_output_tokens": 3954
+    },
+    "success": true,
+    "wall_seconds": 113.733,
+    "trace_sha256": "4d8ea881a3dc1ad4477c787c4ded36fbd2603b72e3faed7d6a2fb13d1d9df0b1",
+    "return_sha256": "78f96543ab517d4e7a14d5b3c7168f8b159f54f563a66f0f512b1997ba63adb4"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 7,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22553-a4e2-7820-bfc9-ebbcb77d34f9"
+    ],
+    "usage": {
+     "input_tokens": 22011,
+     "cached_input_tokens": 10624,
+     "output_tokens": 7002,
+     "reasoning_output_tokens": 5178
+    },
+    "success": true,
+    "wall_seconds": 143.229,
+    "trace_sha256": "fc168e43f1a0c26c523b7c993015b22026e641002d6db28cea25b141e5ed3130",
+    "return_sha256": "e5ea8ff58d9e80a059bc265be914efe58244c4c8b29ade453b074f4d5967dd2c"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 8,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22553-f815-7bd2-b7bf-9bcfa5c692e8"
+    ],
+    "usage": {
+     "input_tokens": 21688,
+     "cached_input_tokens": 10624,
+     "output_tokens": 6883,
+     "reasoning_output_tokens": 5099
+    },
+    "success": true,
+    "wall_seconds": 141.066,
+    "trace_sha256": "1f8040a346b0f029684d9c4faf83f3605d215332f6459c98581f1e0d8401b8af",
+    "return_sha256": "4f4f8aeeee408a080b9e12cbd3402d7093124496372a1d3b9e18d81715512b60"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 9,
+    "grader": "g1",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22554-6bef-7022-9d56-bb2876d8ceda"
+    ],
+    "usage": {
+     "input_tokens": 21911,
+     "cached_input_tokens": 10624,
+     "output_tokens": 6414,
+     "reasoning_output_tokens": 4865
+    },
+    "success": true,
+    "wall_seconds": 131.568,
+    "trace_sha256": "1aaddad80d45519861f7b2271c9165891000c458e4ee77bcd196166ccb249762",
+    "return_sha256": "234590b3b1d1f3d6bf6ad3dca0f60eaa22d78921223f10d63af9a3c259fdbe5d"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 1,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-0dfe-76d1-9f66-643843e5e559"
+    ],
+    "usage": {
+     "input_tokens": 41914,
+     "cached_input_tokens": 3456,
+     "output_tokens": 9403,
+     "reasoning_output_tokens": 5553
+    },
+    "success": true,
+    "wall_seconds": 191.107,
+    "trace_sha256": "015dc70caec3f87b56d2fd22203253121f7f78543865f8b69c4adbb981922f16",
+    "return_sha256": "761358b22f4fa45773345da5ded301137898743333d8e9e13672d1c7c043923f"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 10,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22554-fd8e-7413-8abc-082ae514976b"
+    ],
+    "usage": {
+     "input_tokens": 30252,
+     "cached_input_tokens": 10624,
+     "output_tokens": 4189,
+     "reasoning_output_tokens": 2494
+    },
+    "success": true,
+    "wall_seconds": 86.847,
+    "trace_sha256": "3a6ed72461fa5f4964afaa77985275231741c982e32d33e8d31ad4a3c4c2c151",
+    "return_sha256": "e171c83e465e5098f34c7319e26848e7b59743cf82ad0951767de3545fa36882"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 11,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22555-437d-7120-a1f7-1ccc3f3d051f"
+    ],
+    "usage": {
+     "input_tokens": 24653,
+     "cached_input_tokens": 10624,
+     "output_tokens": 5007,
+     "reasoning_output_tokens": 3375
+    },
+    "success": true,
+    "wall_seconds": 103.919,
+    "trace_sha256": "ab926ad8b26b3e3966ecf52954ce496f45f0ad7cd4a62d0280bb526156e13cab",
+    "return_sha256": "eeabae59e28295b0ae55b883b15307e727f076115d98ebd5517033e14d3883d4"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 2,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-0dfe-71c1-9db9-0f8d15951c53"
+    ],
+    "usage": {
+     "input_tokens": 41500,
+     "output_tokens": 10839,
+     "reasoning_output_tokens": 6598
+    },
+    "success": true,
+    "wall_seconds": 220.762,
+    "trace_sha256": "b33c284e536d3fdec584c8a930916897454adf83b3472069fc1f4f3e80189625",
+    "return_sha256": "02f3cf475eca45e79db3d819dc2e3aa3e237cf1a115768f122b763d7713e8bd1"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 3,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-0dff-7eb3-aa12-109f9c6fd0be"
+    ],
+    "usage": {
+     "input_tokens": 43496,
+     "cached_input_tokens": 10624,
+     "output_tokens": 9868,
+     "reasoning_output_tokens": 6176
+    },
+    "success": true,
+    "wall_seconds": 200.667,
+    "trace_sha256": "1b42b540314d0eb69d3f92f72675ab5278f9afa315a4fc856b2553fdc271a51c",
+    "return_sha256": "bd16a09cbfd00d6f9635af67aa0c73a41086aa33f9e4b6ade5088891c5f5ceba"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 4,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-4c6c-7881-83c6-346e2094d8a8"
+    ],
+    "usage": {
+     "input_tokens": 44088,
+     "cached_input_tokens": 10624,
+     "output_tokens": 11939,
+     "reasoning_output_tokens": 7768
+    },
+    "success": true,
+    "wall_seconds": 241.97,
+    "trace_sha256": "7381a07ef01f48d84cf3355d7441bf4caf4b68edd5db2d06d76bffa3f9bb0169",
+    "return_sha256": "e86e562ef57d6b8c3041ba7b52856a0cf1cf8a119e09678979f13826ff71e710"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 5,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22551-4c66-7e50-90b6-3d6bc5eb36a2"
+    ],
+    "usage": {
+     "input_tokens": 23047,
+     "cached_input_tokens": 10624,
+     "output_tokens": 7532,
+     "reasoning_output_tokens": 5708
+    },
+    "success": true,
+    "wall_seconds": 153.995,
+    "trace_sha256": "438aaac1973c7e06007a07cacd0a311e244e30bc48dfad587c504380e103a013",
+    "return_sha256": "f76014a2264257e5fc4f22a0b6c34349daadf53ce5f023f1dec6e976c0c2806b"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 6,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22553-7abd-79e0-9af6-58e86d52e4d5"
+    ],
+    "usage": {
+     "input_tokens": 21714,
+     "cached_input_tokens": 10624,
+     "output_tokens": 5687,
+     "reasoning_output_tokens": 4043
+    },
+    "success": true,
+    "wall_seconds": 116.912,
+    "trace_sha256": "f907e1ae91fb8d20cb549f51cb0385f7d74f349fcfe2cfdd57ffd56ec2483798",
+    "return_sha256": "ff5f74a04486b4dbbc52c5b4714b25fd062dc7839e7f951d992da479ae73dd23"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 7,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22553-a5b6-7c42-8247-b061a1aed35e"
+    ],
+    "usage": {
+     "input_tokens": 22011,
+     "cached_input_tokens": 10624,
+     "output_tokens": 6824,
+     "reasoning_output_tokens": 4973
+    },
+    "success": true,
+    "wall_seconds": 139.711,
+    "trace_sha256": "c4e73471622703b42f069dac13098a55c42e14f09f2587cb4bd08da5fb08d9bc",
+    "return_sha256": "f1474f2108be0f1a98fd983e2c1df6c6318779410eeef91a5ecaac20c73cdc5f"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 8,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22554-1d7f-7c62-aee1-c5d79cc55ea6"
+    ],
+    "usage": {
+     "input_tokens": 21688,
+     "cached_input_tokens": 15744,
+     "output_tokens": 6021,
+     "reasoning_output_tokens": 4292
+    },
+    "success": true,
+    "wall_seconds": 123.986,
+    "trace_sha256": "89c2f6d9e7b4890d3bd1952c3bf8fc7865015b6de148ff9e449413bb34956c98",
+    "return_sha256": "9eeccaaceec20dc3bacea92421ea2be3f9291253da89faea0d66936733f21a45"
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "packet": 9,
+    "grader": "g2",
+    "attempt": 1,
+    "thread_ids": [
+     "01a22554-8c07-7613-b7a9-e4c4838430f0"
+    ],
+    "usage": {
+     "input_tokens": 21911,
+     "cached_input_tokens": 15744,
+     "output_tokens": 5188,
+     "reasoning_output_tokens": 3586
+    },
+    "success": true,
+    "wall_seconds": 106.916,
+    "trace_sha256": "ccb85627c2b3c68884bcdf2276039b5c4898dac17c1d8ce0f6992a69d601af20",
+    "return_sha256": "464cbf940c619316366df850f314227ed6d015c6e87e3ec6e9e5bbed534b7c88"
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "packets": 11,
+  "completed": 22,
+  "distinct_threads": 22,
+  "successful_first_pass": 22,
+  "retries": 0,
+  "tool_events": 0,
+  "rate_limits": 0,
+  "coverage": {
+    "links": 140,
+    "songs": 326
+  },
+  "usage_total": {
+    "input_tokens": 672548,
+    "cached_input_tokens": 234880,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 163797,
+    "reasoning_output_tokens": 107640
+  },
+  "elapsed_seconds": 398.682,
+  "per_turn_wall_seconds": {
+    "min": 86.847,
+    "median": 140.38850000000002,
+    "max": 241.97
+  }
+}

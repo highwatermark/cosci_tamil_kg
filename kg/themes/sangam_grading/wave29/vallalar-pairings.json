@@ -1,0 +1,100 @@
+{
+ "book": "arutpa",
+ "run": "wave29",
+ "strictest": {
+  "sound": 55,
+  "weak": 7
+ },
+ "within_and_across": {
+  "across": {
+   "sound": 47,
+   "weak": 7
+  },
+  "within": {
+   "sound": 8
+  }
+ },
+ "target_books": {
+  "acharakkovai": {
+   "sound": 3,
+   "weak": 1
+  },
+  "arutpa": {
+   "sound": 8
+  },
+  "civaka_cintamani": {
+   "sound": 2
+  },
+  "kural": {
+   "sound": 8,
+   "weak": 2
+  },
+  "manimekalai": {
+   "sound": 1
+  },
+  "naladiyar": {
+   "sound": 2
+  },
+  "prabandham": {
+   "weak": 1,
+   "sound": 1
+  },
+  "siddhar": {
+   "sound": 3
+  },
+  "silappathikaram": {
+   "sound": 2
+  },
+  "thirumurai11": {
+   "sound": 6
+  },
+  "thiruppugazh": {
+   "sound": 2
+  },
+  "tirumanthiram": {
+   "sound": 12,
+   "weak": 3
+  },
+  "tiruvasagam": {
+   "sound": 5
+  }
+ },
+ "siddhar_pairs": [
+  {
+   "source": "arutpa:thani:1:73",
+   "target": "siddhar:324",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:thani:1:31",
+   "target": "siddhar:4",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:thani:3:1",
+   "target": "siddhar:183",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  }
+ ],
+ "controls": {
+  "g1": {
+   "n": 8,
+   "exact": 6,
+   "binary": 8
+  },
+  "g2": {
+   "n": 8,
+   "exact": 6,
+   "binary": 8
+  }
+ }
+}

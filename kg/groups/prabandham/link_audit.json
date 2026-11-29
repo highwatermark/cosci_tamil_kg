@@ -15,8 +15,8 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 781,
-   "grade_pairs": 933,
-   "exact": 908,
+   "grade_pairs": 943,
+   "exact": 918,
    "exact_pct": 97.3,
    "kappa_sound": 0.772,
    "disagreements": 25
@@ -41,8 +41,8 @@
     "teaches_failed": 29,
     "agreement": {
      "links_graded_more_than_once": 781,
-     "grade_pairs": 933,
-     "exact": 908,
+     "grade_pairs": 943,
+     "exact": 918,
      "exact_pct": 97.3,
      "kappa_sound": 0.772,
      "disagreements": 25
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 781
     },
     "grader_models": {
-     "gpt-6.2-astra": 1618
+     "gpt-6.2-astra": 1622
     }
    }
   },
@@ -75,10 +75,10 @@
     "teaches_failed": 3,
     "agreement": {
      "links_graded_more_than_once": 64,
-     "grade_pairs": 74,
-     "exact": 70,
-     "exact_pct": 94.6,
-     "kappa_sound": 0.787,
+     "grade_pairs": 79,
+     "exact": 75,
+     "exact_pct": 94.9,
+     "kappa_sound": 0.789,
      "disagreements": 4
     },
     "calibration": {
@@ -299,9 +299,9 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 328,
-     "grade_pairs": 396,
-     "exact": 387,
-     "exact_pct": 97.7,
+     "grade_pairs": 401,
+     "exact": 392,
+     "exact_pct": 97.8,
      "kappa_sound": 0.812,
      "disagreements": 9
     },
@@ -26630,7 +26630,7 @@
    "b": "prabandham:534-544",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -26661,11 +26661,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave29",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave29",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The first-person இழைப்பன் திருக்கூடல் கூட gives the speaker something to do in longing for a sight of the lord, before the verse turns to the அருவி on his hill. In member 2 என் கைப்பற்றி assigns the hoped-for gesture to Vamana, while நீ கூடிடு கூடலே asks the sign itself to join if he will take her hand.",
-    "அழைப்பன் and இழைப்பன் give the seeker both a call and a drawing to make in hope of union, before the verse turns to வெற்பு. In the decade என் கைப்பற்றி assigns the hoped-for initiative to Vamana, while நீ கூடிடு கூடலே directly asks the sign to join if he will."
+    "அழைப்பன் and இழைப்பன் give the seeker both a call and a drawing to make in hope of union, before the verse turns to வெற்பு. In the decade என் கைப்பற்றி assigns the hoped-for initiative to Vamana, while நீ கூடிடு கூடலே directly asks the sign to join if he will.",
+    "‘இழைப்பன் திருக்கூடல் கூட’ gives the drawing to the person longing to see the lord, whose hill then fills the rest of the verse. In the decade, ‘என் கைப்பற்றி’ makes the hoped-for meeting depend on the beloved's action, while ‘நீ கூடிடு கூடலே’ gives the woman a sign she can address again and again without receiving a verdict.",
+    "“இழைப்பன் திருக்கூடல் கூட” gives the speaker the making of the sign, after which the verse follows the waterfall down the beloved's hill. In the decade “என் கைப்பற்றி” gives Vamana the hoped-for initiative, while “நீ கூடிடு கூடலே” gives the sign a repeated command to join. Neither speaker announces the result of the omen."
    ],
    "within_group": true
   },
@@ -30170,7 +30190,7 @@
    "b": "tirumanthiram:2624",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -30201,11 +30221,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave29",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave29",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘அடியவர்க் கினிநாம் ஆளாகவே இசையுங்கொல்’ asks whether service to the churner’s devotees may be granted. The other singer recounts undertaking such service and expressly credits ‘அடியார் அருளால்’ before reporting the god’s words ‘அடியா னிவன்’. The devotees thus have a part in the acceptance the first singer can only ask about.",
-    "“அடியவர்க் கினிநாம் ஆளாகவே இசையுங்கொல்” asks whether service to the god's devotees can be granted. The other servant recounts the outcome in his own case, giving the devotees agency in “அடியார் அருளால்” before quoting the god who claimed him, “அடியா னிவன்.”"
+    "“அடியவர்க் கினிநாம் ஆளாகவே இசையுங்கொல்” asks whether service to the god's devotees can be granted. The other servant recounts the outcome in his own case, giving the devotees agency in “அடியார் அருளால்” before quoting the god who claimed him, “அடியா னிவன்.”",
+    "‘அடியவர்க் கினிநாம் ஆளாகவே இசையுங்கொல்’ leaves open whether the singer and those included in ‘நாம்’ may serve the sea-churning lord's devotees. Tirumular recounts the outcome in his own case: ‘அடியார் அருளால்’ assigns the devotees a part in his reaching the feet, and ‘அடியா னிவனென் றடிமைகொண் டானே’ gives the final recognition to the god.",
+    "The first poet's “அடியவர்க் கினிநாம் ஆளாகவே இசையுங்கொல்” leaves permission to serve the sea-churner's devotees an open question. Tirumular speaks from within just such a chain of service and credits “அடியார் அருளால்” with bringing him to the feet of the god who claims him as “அடியா னிவன்.” This gives the first petition a possible devotional outcome across the two traditions."
    ],
    "within_group": false
   },

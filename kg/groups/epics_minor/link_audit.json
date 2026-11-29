@@ -20,10 +20,10 @@
   "teaches_failed": 962,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 634,
-   "exact": 395,
-   "exact_pct": 62.3,
-   "kappa_sound": 0.658,
+   "grade_pairs": 663,
+   "exact": 420,
+   "exact_pct": 63.3,
+   "kappa_sound": 0.66,
    "disagreements": 69
   },
   "calibration": {
@@ -82,10 +82,10 @@
     "teaches_failed": 132,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 282,
-     "exact": 200,
-     "exact_pct": 70.9,
-     "kappa_sound": 0.679,
+     "grade_pairs": 298,
+     "exact": 216,
+     "exact_pct": 72.5,
+     "kappa_sound": 0.684,
      "disagreements": 26
     },
     "calibration": {
@@ -102,7 +102,7 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 34
+     "gpt-6.2-astra": 38
     }
    },
    "soolamani": {
@@ -118,10 +118,10 @@
     "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 268,
-     "exact": 152,
-     "exact_pct": 56.7,
-     "kappa_sound": 0.248,
+     "grade_pairs": 281,
+     "exact": 161,
+     "exact_pct": 57.3,
+     "kappa_sound": 0.249,
      "disagreements": 28
     },
     "calibration": {
@@ -138,7 +138,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 42
+     "gpt-6.2-astra": 44
     }
    },
    "udayana_kumara_kaviyam": {
@@ -227,9 +227,9 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 173,
-     "exact": 110,
-     "exact_pct": 63.6,
+     "grade_pairs": 184,
+     "exact": 121,
+     "exact_pct": 65.8,
      "kappa_sound": 0.938,
      "disagreements": 10
     },
@@ -253,10 +253,10 @@
     "teaches_failed": 66,
     "agreement": {
      "links_graded_more_than_once": 22,
-     "grade_pairs": 61,
-     "exact": 37,
-     "exact_pct": 60.7,
-     "kappa_sound": 0.43,
+     "grade_pairs": 74,
+     "exact": 46,
+     "exact_pct": 62.2,
+     "kappa_sound": 0.466,
      "disagreements": 9
     },
     "calibration": {
@@ -280,10 +280,10 @@
     "teaches_failed": 365,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 84,
-     "exact": 52,
-     "exact_pct": 61.9,
-     "kappa_sound": 0.515,
+     "grade_pairs": 89,
+     "exact": 57,
+     "exact_pct": 64.0,
+     "kappa_sound": 0.533,
      "disagreements": 26
     },
     "calibration": {
@@ -9708,12 +9708,12 @@
    "b": "neelakesi:403",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "403 answers the Buddhist challenge of 392 ('கெடுவது தோற்றம் நிலையுதல் ... யாதின் பவத்தது') by separating states from a persisting substance ('முதலுண்மை'), so a reply relation exists. But the horn on which both note and teaches rest is not in 403's Tamil, which speaks only of the bull (ஏறு) and the young calf (குழக்கன்று), and 'கலைக்கு' in line 4 is unclear.",
-   "text_issue": "403 is uncertain throughout and line 4 'கலைக்கு' is unclear. | 403 flagged uncertain; கலைக்கு (line 4) unclear and the horn is supplied by the marker.",
+   "text_issue": "403.4 ‘கலைக்கு’ is unclear and cannot establish the horn reading. Verse 393, invoked in the teaching sentence, is outside the printed units. | Neelakesi 403 line 4 has the uncertain கலைக்குண்மையு. The proposed horn depends on interpretation, and the cited intervening verse 393 is outside the supplied endpoints. | 403 is uncertain throughout and line 4 'கலைக்கு' is unclear. | 403 flagged uncertain; கலைக்கு (line 4) unclear and the horn is supplied by the marker.",
    "chapter": 19,
    "book": "neelakesi",
    "target_book": "neelakesi",
@@ -9722,6 +9722,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave29",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave29",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -9742,6 +9760,8 @@
     }
    ],
    "reasons": [
+    "The question ending ‘பொருளெனவும் ... யாதின் பவத்ததென்றான்’ asks what thing undergoes the three changes, and the woman's reply moves to ‘ஏறாய காலத்’ and ‘குழக்கன்றினுக் கின்மை’ alongside ‘முதலுண்மை’. This supports testing persistence through the calf and bull, but the proposal singles out a horn as the newly arisen feature without a secure word for it in 403.",
+    "In 392 the interlocutor asks what “பொருள்” can bear “கெடுவன தோன்றுவ நிற்பன” if these are qualities. The respondent's bull and calf in 403 give substance and prior absence a concrete application through “குழக்கன்றினுக் கின்மை” and “முதலுண்மை,” but the printed words do not securely identify a horn as the particular thing that arises.",
     "403 answers the Buddhist challenge of 392 ('கெடுவது தோற்றம் நிலையுதல் ... யாதின் பவத்தது') by separating states from a persisting substance ('முதலுண்மை'), so a reply relation exists. But the horn on which both note and teaches rest is not in 403's Tamil, which speaks only of the bull (ஏறு) and the young calf (குழக்கன்று), and 'கலைக்கு' in line 4 is unclear.",
     "392 is Mokkalan's demand for the bearer of arising, persisting and perishing, and 403 is a Jain reply using the calf and the bull (ஏறாய காலத்து ... எழாத குழக்கன்றினுக்கு இன்மை முன்னா). The horn on which the note and teaches rest is not named in 403's Tamil, and the verse is too unclear to say it answers 392 specifically."
    ],
@@ -16964,12 +16984,12 @@
    "b": "tirumanthiram:1805",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 5,
+   "graders": 7,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Neelakesi 878 only asks what cause ('ஏது') joins the elements, against the materialist. Tirumanthiram 1805 calls maya, the instruments, elements and senses 'அருள் ஐந்தும் ஆம் அருட் செய்கை', and does not argue against self-assembling matter. Neither 'the Jain leaves the cause in the soul and its deeds' nor 'the materialist opponent it presupposes' is in either verse; it is a shared topic dressed as a qualification.",
-   "text_issue": "Tirumanthiram 1805, “ஆயும் அறிவோடு.” Identifying the knowing principle specifically as the soul is an interpretation. Even on that reading, the Jain verse supplies no causal role for deeds. | Tirumanthiram 1805 contrasts knowing with unknowing maya. Identifying «அறிவு» specifically as the individual soul is interpretive. | Tirumanthiram 1805 line 1 is uncertain (whether ஆயும் அறிவு is the soul). | Tirumanthiram 1805 flagged uncertain.",
+   "text_issue": "Tirumanthiram 1805, “ஆயும் அறிவோடு.” Identifying the knowing principle specifically as the soul is an interpretation. Even on that reading, the Jain verse supplies no causal role for deeds. | Tirumanthiram 1805 contrasts knowing with unknowing maya. Identifying «அறிவு» specifically as the individual soul is interpretive. | Tirumanthiram’s “ஆயும் அறிவோடு” names knowing or discerning awareness. Identifying a distinct soul there is interpretive. | Tirumanthiram 1805, ‘ஆயும் அறிவோடு’, identifies knowing alongside unknowing maya. Taking the knowing term specifically as the soul is interpretive. | Tirumanthiram 1805 line 1 is uncertain (whether ஆயும் அறிவு is the soul). | Tirumanthiram 1805 flagged uncertain.",
    "chapter": 40,
    "book": "neelakesi",
    "target_book": "tirumanthiram",
@@ -16989,6 +17009,24 @@
     },
     {
      "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave29",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave29",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -17027,6 +17065,8 @@
    "reasons": [
     "Neelakesi asks her opponent “பூதங்கள் சேர்வதற் கேதுவென்” and makes her concession conditional on his explaining their combination. She gives no account here of a soul and its deeds causing that combination. Tirumular distinguishes “அறியாத மாமாயை” from knowing and calls the apparatus of elements and senses “அருட் செய்கையே,” supplying a Saiva answer to a related causal question without placing a condition on the debater’s objection.",
     "Neelakesi asks her opponent «பூதங்கள் சேர்வதற் கேதுவென்» and makes acceptance of his account conditional on his proposed combination. Tirumular sets «அறிவோடு அறியாத மாமாயை» alongside the elements and senses and calls their ordering «அருட் செய்கையே». This supplies a possible answer to the causal question, but Neelakesi never names the soul and its deeds as the cause whose scope grace would qualify.",
+    "Neelakesi challenges her opponent with “பூதங்கள் சேர்வதற் கேதுவென்” and offers a conditional concession in “நினதென நேர்வல்யான்.” Tirumular’s “அறியாத மாமாயை” and “அருட் செய்கையே” supply a Saiva answer to the causal question, but Neelakesi gives no account here of a soul and its deeds for that answer to qualify.",
+    "Neelakesi presses her opponent with ‘பூதங்கள் சேர்வதற் கேதுவென்’ and offers to concede ‘நினதென நேர்வல்யான்’ if his account works. She supplies no account of a soul's deeds here. Tirumular's ‘அறியாத மாமாயை’ and ‘அருட் செய்கையே’ offer a positive account of the elements and faculties that can be read as an answer to the causal question, but establish no exception to a Jain explanation stated in this verse.",
     "Neelakesi 878 only asks what cause ('ஏது') joins the elements, against the materialist. Tirumanthiram 1805 calls maya, the instruments, elements and senses 'அருள் ஐந்தும் ஆம் அருட் செய்கை', and does not argue against self-assembling matter. Neither 'the Jain leaves the cause in the soul and its deeds' nor 'the materialist opponent it presupposes' is in either verse; it is a shared topic dressed as a qualification.",
     "Neelakesi 878 asks what cause joins the elements (பூதங்கள் சேர்வதற்கு ஏது என்); Tirumanthiram 1805 calls maya, the instruments, elements and senses the fivefold work of grace (அருள்ஐந்து மாம் அருட் செய்கையே). Neither verse says the Jain leaves the cause 'in the soul and its deeds', and 1805 is not addressed to materialists, so the qualification and both gains are built on what the texts leave unsaid.",
     "878 asks what cause joins the elements (பூதங்கள் சேர்வதற்கு ஏது), mocking the materialist; 1805 says maya that does not know and the elements it makes are grace's fivefold work. 878 does not say the cause lies in the soul and its deeds, and 1805 says nothing of unknowing matter failing to assemble into a knower, so 'both deny' is read in. No gains line was given."
@@ -20249,7 +20289,7 @@
    "b": "civaka_cintamani:206",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -20274,6 +20314,24 @@
     },
     {
      "run": "wave14",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave29",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave29",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -20321,6 +20379,8 @@
    "reasons": [
     "The king's «என்னைநீர் இறைவனாக்கி யிராப்பகல் இயற்ற» credits the ministers' sustained work with his kingship, without identifying an occasion when he welcomed unwelcome advice. «குறிப்பு அன்றேனும் ... கேண்மோ» shows a counsellor asking for a hearing despite possible reluctance. The king's response is still open, and the first king's acknowledgment supplies no rule about listening for the second speech to limit.",
     "The king's «என்னைநீர் இறைவனாக்கி» credits the ministers' day-and-night work with his kingship, but the scene gives no particular advice for him to accept. «குறிப்பு அன்றேனும் … கேண்மோ» does show a counsellor pressing for a hearing, and «சொல் கொண்டார்க்கு» makes taking advice consequential. This brings out two attitudes within a council without establishing willingness to listen as a condition on the first king's claim.",
+    "The Soolamani king credits the ministers’ day-and-night work with making him ruler in ‘யென்னைநீ ரிறைவ னாக்கி யிராப்பக லியற்ற’. The counsellor’s ‘குறிப்பு அன்றேனும் … கேண்மோ’ allows for unwelcome advice, and ‘சொல் கொண்டார்க்கு’ identifies who benefits from it. Gratitude for the ministers’ work gives too little evidence about the first king’s reception of advice for the second speech to qualify it.",
+    "The Soolamani king credits the ministers with making him ruler through their work ‘இராப்பகல்’. In the Cintamani the counsellor asks ‘குறிப்பு அன்றேனும் … கேண்மோ’ and promises good to those who heed learned words. The speeches illuminate the two sides of a council, but gratitude for past service establishes no rule about willingness, and the request leaves the king’s response open.",
     "254 has the king thank his ministers for his kingship (என்னை நீர் இறைவன் ஆக்கி), not welcome unwanted counsel; 206 is a counsellor urging a king bent on pleasure. Two kings of different epics and different scenes are joined by the word 'counsel', and 'the ideal depends on a willing king' is not in 254.",
     "Soolamani 254 is a king thanking ministers for their service (என்னைநீர் இறைவனாக்கி), and CC 206 is a counsellor pressing an absorbed king (காவல குறிப்பு அன்றேனும் ... கேண்மோ). These are different situations sharing only the theme of king and counsel. Neither limits the other, and the 'willing king' moral is read into the pair.",
     "என்னைநீர் இறைவனாக்கி credits the ministers’ day-and-night work with sustaining the king’s rule, without showing him accepting a particular piece of advice. குறிப்பு அன்றேனும் and அருளிக் கேண்மோ show the counsellor asking a hearing for unwelcome words, but the king’s refusal to listen is never given.",

@@ -190,8 +190,9 @@ def main():
             copy(str(f.relative_to(ROOT)))
     write_page((ra / "index.html").read_text(encoding="utf-8"), "research-atlas/dist/index.html")
 
-    # the methods report
-    write_page((ROOT / "docs/report/index.html").read_text(encoding="utf-8"), "docs/report/index.html")
+    # The methods report and its matched Wave 29 grader comparison.
+    for report in ("docs/report/index.html", "docs/report/wave29-model-comparison.html"):
+        write_page((ROOT / report).read_text(encoding="utf-8"), report)
 
     landing()
 

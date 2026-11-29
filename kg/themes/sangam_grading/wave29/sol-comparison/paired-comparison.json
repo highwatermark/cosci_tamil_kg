@@ -1,0 +1,535 @@
+{
+ "original_run": "wave29",
+ "marker_model": "gpt-6.2-astra",
+ "reasoning_effort_both": "high",
+ "identical_sealed_packets": 11,
+ "independent_proposals": 62,
+ "hidden_controls": 8,
+ "blind_song_retags": 163,
+ "cohorts": {
+  "astra": {
+   "scored_proposals": {
+    "proposed": 62,
+    "paired": 62,
+    "by_grade": {
+     "sound": 55,
+     "weak": 7
+    },
+    "sound_pct": 88.70967741935483
+   },
+   "calibration": {
+    "g1": {
+     "n": 8,
+     "exact": 6,
+     "sound_agree": 8
+    },
+    "g2": {
+     "n": 8,
+     "exact": 6,
+     "sound_agree": 8
+    }
+   },
+   "within_model": {
+    "n": 62,
+    "exact": 60,
+    "kappa_grade": 0.8160237388724036,
+    "kappa_sound": 0.8160237388724036,
+    "kappa_teaches": 1.0
+   },
+   "part_b": {
+    "n": 163,
+    "kappa_voice": 1.0,
+    "kappa_thinai": null,
+    "kappa_claims": 0.8885004180284259,
+    "schools_intersection": 72,
+    "schools_union": 93,
+    "jaccard_schools": 0.7741935483870968
+   },
+   "all_measured_attempt_tokens": {
+    "input_tokens": 664746,
+    "cached_input_tokens": 333824,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 94725,
+    "reasoning_output_tokens": 35048,
+    "observed_input_plus_output": 759471,
+    "uncached_input": 330922,
+    "visible_output": 59677
+   },
+   "attempts": 22,
+   "successful_returns": 22
+  },
+  "sol": {
+   "scored_proposals": {
+    "proposed": 62,
+    "paired": 62,
+    "by_grade": {
+     "sound": 48,
+     "weak": 14
+    },
+    "sound_pct": 77.41935483870968
+   },
+   "calibration": {
+    "g1": {
+     "n": 8,
+     "exact": 6,
+     "sound_agree": 8
+    },
+    "g2": {
+     "n": 8,
+     "exact": 6,
+     "sound_agree": 8
+    }
+   },
+   "within_model": {
+    "n": 62,
+    "exact": 59,
+    "kappa_grade": 0.8502415458937199,
+    "kappa_sound": 0.8502415458937199,
+    "kappa_teaches": 0.7824561403508774
+   },
+   "part_b": {
+    "n": 163,
+    "kappa_voice": 0.62018641157714,
+    "kappa_thinai": null,
+    "kappa_claims": 0.8692023752206709,
+    "schools_intersection": 62,
+    "schools_union": 76,
+    "jaccard_schools": 0.8157894736842105
+   },
+   "all_measured_attempt_tokens": {
+    "input_tokens": 672548,
+    "cached_input_tokens": 234880,
+    "output_tokens": 163797,
+    "reasoning_output_tokens": 107640,
+    "observed_input_plus_output": 836345,
+    "uncached_input": 437668,
+    "visible_output": 56157
+   },
+   "attempts": 22,
+   "successful_returns": 22
+  }
+ },
+ "strictest_pair_comparison": {
+  "grade": {
+   "n": 62,
+   "exact": 55,
+   "kappa": 0.6075949367088608
+  },
+  "sound": {
+   "n": 62,
+   "exact": 55,
+   "kappa": 0.6075949367088608
+  },
+  "table": {
+   "sound": {
+    "sound": 48,
+    "weak": 7
+   },
+   "weak": {
+    "weak": 7
+   }
+  }
+ },
+ "pairwise_individual_proposals": {
+  "astra-g1|astra-g2": {
+   "grade": {
+    "n": 62,
+    "exact": 60,
+    "kappa": 0.8160237388724036
+   },
+   "sound": {
+    "n": 62,
+    "exact": 60,
+    "kappa": 0.8160237388724036
+   },
+   "table": {
+    "sound": {
+     "sound": 55
+    },
+    "weak": {
+     "weak": 5,
+     "sound": 2
+    }
+   },
+   "teaches": {
+    "n": 62,
+    "exact": 62,
+    "kappa": 1.0
+   }
+  },
+  "astra-g1|sol-g1": {
+   "grade": {
+    "n": 62,
+    "exact": 55,
+    "kappa": 0.6075949367088608
+   },
+   "sound": {
+    "n": 62,
+    "exact": 55,
+    "kappa": 0.6075949367088608
+   },
+   "table": {
+    "sound": {
+     "sound": 48,
+     "weak": 7
+    },
+    "weak": {
+     "weak": 7
+    }
+   },
+   "teaches": {
+    "n": 62,
+    "exact": 58,
+    "kappa": 0.467811158798283
+   }
+  },
+  "astra-g1|sol-g2": {
+   "grade": {
+    "n": 62,
+    "exact": 56,
+    "kappa": 0.6133056133056133
+   },
+   "sound": {
+    "n": 62,
+    "exact": 56,
+    "kappa": 0.6133056133056133
+   },
+   "table": {
+    "sound": {
+     "sound": 50,
+     "weak": 5
+    },
+    "weak": {
+     "weak": 6,
+     "sound": 1
+    }
+   },
+   "teaches": {
+    "n": 62,
+    "exact": 60,
+    "kappa": 0.7339055793991419
+   }
+  },
+  "astra-g2|sol-g1": {
+   "grade": {
+    "n": 62,
+    "exact": 53,
+    "kappa": 0.46242774566474
+   },
+   "sound": {
+    "n": 62,
+    "exact": 53,
+    "kappa": 0.46242774566474
+   },
+   "table": {
+    "sound": {
+     "sound": 48,
+     "weak": 9
+    },
+    "weak": {
+     "weak": 5
+    }
+   },
+   "teaches": {
+    "n": 62,
+    "exact": 58,
+    "kappa": 0.467811158798283
+   }
+  },
+  "astra-g2|sol-g2": {
+   "grade": {
+    "n": 62,
+    "exact": 54,
+    "kappa": 0.43764172335600915
+   },
+   "sound": {
+    "n": 62,
+    "exact": 54,
+    "kappa": 0.43764172335600915
+   },
+   "table": {
+    "sound": {
+     "sound": 50,
+     "weak": 7
+    },
+    "weak": {
+     "weak": 4,
+     "sound": 1
+    }
+   },
+   "teaches": {
+    "n": 62,
+    "exact": 60,
+    "kappa": 0.7339055793991419
+   }
+  },
+  "sol-g1|sol-g2": {
+   "grade": {
+    "n": 62,
+    "exact": 59,
+    "kappa": 0.8502415458937199
+   },
+   "sound": {
+    "n": 62,
+    "exact": 59,
+    "kappa": 0.8502415458937199
+   },
+   "table": {
+    "sound": {
+     "sound": 48
+    },
+    "weak": {
+     "sound": 3,
+     "weak": 11
+    }
+   },
+   "teaches": {
+    "n": 62,
+    "exact": 60,
+    "kappa": 0.7824561403508774
+   }
+  }
+ },
+ "pairwise_individual_field_retags": {
+  "astra-g1|astra-g2": {
+   "voice": {
+    "n": 163,
+    "exact": 163,
+    "kappa": 1.0
+   },
+   "thinai": {
+    "n": 163,
+    "exact": 163,
+    "kappa": null
+   },
+   "claims": {
+    "n": 163,
+    "exact": 154,
+    "kappa": 0.8885004180284259
+   },
+   "schools": {
+    "intersection": 72,
+    "union": 93,
+    "jaccard": 0.7741935483870968
+   }
+  },
+  "astra-g1|sol-g1": {
+   "voice": {
+    "n": 163,
+    "exact": 151,
+    "kappa": 0.7458089668615984
+   },
+   "thinai": {
+    "n": 163,
+    "exact": 163,
+    "kappa": null
+   },
+   "claims": {
+    "n": 163,
+    "exact": 141,
+    "kappa": 0.722703371481596
+   },
+   "schools": {
+    "intersection": 53,
+    "union": 95,
+    "jaccard": 0.5578947368421052
+   }
+  },
+  "astra-g1|sol-g2": {
+   "voice": {
+    "n": 163,
+    "exact": 154,
+    "kappa": 0.7933802816901407
+   },
+   "thinai": {
+    "n": 163,
+    "exact": 163,
+    "kappa": null
+   },
+   "claims": {
+    "n": 163,
+    "exact": 147,
+    "kappa": 0.7997235447703887
+   },
+   "schools": {
+    "intersection": 59,
+    "union": 95,
+    "jaccard": 0.6210526315789474
+   }
+  },
+  "astra-g2|sol-g1": {
+   "voice": {
+    "n": 163,
+    "exact": 151,
+    "kappa": 0.7458089668615984
+   },
+   "thinai": {
+    "n": 163,
+    "exact": 163,
+    "kappa": null
+   },
+   "claims": {
+    "n": 163,
+    "exact": 142,
+    "kappa": 0.7343422584400465
+   },
+   "schools": {
+    "intersection": 60,
+    "union": 89,
+    "jaccard": 0.6741573033707865
+   }
+  },
+  "astra-g2|sol-g2": {
+   "voice": {
+    "n": 163,
+    "exact": 154,
+    "kappa": 0.7933802816901407
+   },
+   "thinai": {
+    "n": 163,
+    "exact": 163,
+    "kappa": null
+   },
+   "claims": {
+    "n": 163,
+    "exact": 146,
+    "kappa": 0.7866327866327867
+   },
+   "schools": {
+    "intersection": 65,
+    "union": 90,
+    "jaccard": 0.7222222222222222
+   }
+  },
+  "sol-g1|sol-g2": {
+   "voice": {
+    "n": 163,
+    "exact": 144,
+    "kappa": 0.62018641157714
+   },
+   "thinai": {
+    "n": 163,
+    "exact": 163,
+    "kappa": null
+   },
+   "claims": {
+    "n": 163,
+    "exact": 153,
+    "kappa": 0.8692023752206709
+   },
+   "schools": {
+    "intersection": 62,
+    "union": 76,
+    "jaccard": 0.8157894736842105
+   }
+  }
+ },
+ "strictest_grade_disagreements": [
+  {
+   "a": "arutpa:thani:5:3",
+   "b": "tiruvasagam:661",
+   "type": "parallel_domain",
+   "packet": 1,
+   "order": 2,
+   "astra_strictest": "sound",
+   "sol_strictest": "weak",
+   "judgments": {
+    "astra-g1": "sound",
+    "astra-g2": "sound",
+    "sol-g1": "weak",
+    "sol-g2": "sound"
+   }
+  },
+  {
+   "a": "arutpa:thani:2:13",
+   "b": "tirumanthiram:1703",
+   "type": "parallel_domain",
+   "packet": 2,
+   "order": 3,
+   "astra_strictest": "sound",
+   "sol_strictest": "weak",
+   "judgments": {
+    "astra-g1": "sound",
+    "astra-g2": "sound",
+    "sol-g1": "weak",
+    "sol-g2": "weak"
+   }
+  },
+  {
+   "a": "arutpa:thani:5:1",
+   "b": "thiruppugazh:1162",
+   "type": "parallel_domain",
+   "packet": 2,
+   "order": 9,
+   "astra_strictest": "sound",
+   "sol_strictest": "weak",
+   "judgments": {
+    "astra-g1": "sound",
+    "astra-g2": "sound",
+    "sol-g1": "weak",
+    "sol-g2": "weak"
+   }
+  },
+  {
+   "a": "arutpa:thani:1:94",
+   "b": "arutpa:pathigam:2.30",
+   "type": "same_image",
+   "packet": 3,
+   "order": 15,
+   "astra_strictest": "sound",
+   "sol_strictest": "weak",
+   "judgments": {
+    "astra-g1": "sound",
+    "astra-g2": "sound",
+    "sol-g1": "weak",
+    "sol-g2": "sound"
+   }
+  },
+  {
+   "a": "arutpa:thani:1:105",
+   "b": "acharakkovai:74",
+   "type": "agrees",
+   "packet": 3,
+   "order": 16,
+   "astra_strictest": "sound",
+   "sol_strictest": "weak",
+   "judgments": {
+    "astra-g1": "sound",
+    "astra-g2": "sound",
+    "sol-g1": "weak",
+    "sol-g2": "weak"
+   }
+  },
+  {
+   "a": "arutpa:thani:1:77",
+   "b": "tirumanthiram:2766",
+   "type": "parallel_domain",
+   "packet": 4,
+   "order": 13,
+   "astra_strictest": "sound",
+   "sol_strictest": "weak",
+   "judgments": {
+    "astra-g1": "sound",
+    "astra-g2": "sound",
+    "sol-g1": "weak",
+    "sol-g2": "weak"
+   }
+  },
+  {
+   "a": "arutpa:thani:1:25",
+   "b": "kural:91",
+   "type": "develops",
+   "packet": 4,
+   "order": 16,
+   "astra_strictest": "sound",
+   "sol_strictest": "weak",
+   "judgments": {
+    "astra-g1": "sound",
+    "astra-g2": "sound",
+    "sol-g1": "weak",
+    "sol-g2": "weak"
+   }
+  }
+ ],
+ "usage_unit": "Provider-reported tokens across every recorded grader attempt. Cached input is included in input tokens, and reasoning is included in output tokens. No price or token count for chapter marking is inferred."
+}

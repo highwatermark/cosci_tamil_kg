@@ -14,14 +14,14 @@
   },
   "sound_pct": 46.9,
   "sound_or_weak_pct": 94.7,
-  "teaches_failed": 170,
+  "teaches_failed": 171,
   "agreement": {
    "links_graded_more_than_once": 148,
-   "grade_pairs": 940,
-   "exact": 675,
-   "exact_pct": 71.8,
-   "kappa_sound": 0.641,
-   "disagreements": 64
+   "grade_pairs": 945,
+   "exact": 676,
+   "exact_pct": 71.5,
+   "kappa_sound": 0.643,
+   "disagreements": 65
   },
   "calibration": {
    "links": 268,
@@ -76,14 +76,14 @@
     },
     "sound_pct": 45.8,
     "sound_or_weak_pct": 94.5,
-    "teaches_failed": 144,
+    "teaches_failed": 145,
     "agreement": {
      "links_graded_more_than_once": 122,
-     "grade_pairs": 860,
-     "exact": 621,
-     "exact_pct": 72.2,
-     "kappa_sound": 0.655,
-     "disagreements": 53
+     "grade_pairs": 865,
+     "exact": 622,
+     "exact_pct": 71.9,
+     "kappa_sound": 0.656,
+     "disagreements": 54
     },
     "calibration": {
      "links": 84,
@@ -99,7 +99,7 @@
     "grader_models": {
      "opus": 639,
      "sonnet": 25,
-     "gpt-6.2-astra": 34
+     "gpt-6.2-astra": 36
     }
    }
   },
@@ -137,14 +137,14 @@
     },
     "sound_pct": 50.0,
     "sound_or_weak_pct": 93.8,
-    "teaches_failed": 70,
+    "teaches_failed": 71,
     "agreement": {
      "links_graded_more_than_once": 68,
-     "grade_pairs": 566,
-     "exact": 403,
-     "exact_pct": 71.2,
-     "kappa_sound": 0.654,
-     "disagreements": 29
+     "grade_pairs": 571,
+     "exact": 404,
+     "exact_pct": 70.8,
+     "kappa_sound": 0.657,
+     "disagreements": 30
     },
     "calibration": {
      "links": 176,
@@ -4553,12 +4553,12 @@
    "b": "kural:234",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "27 reports as hearsay (என்ப ... எனக் கேட்பல்) that those whom poets praise reach a sky-car, and 234 ties earthly fame (நிலவரை நீள்புகழ்) to the gods' world. The premise link is real. But 234 is elliptical and turns on who the புலவர் are, a sense the couplet does not fix, so the 'premise the Kural leaves out' is one reading.",
-   "text_issue": "Kural 234 sense uncertain (marker's flag).",
+   "text_issue": "Kural 234 sense uncertain (marker's flag). | Kural 234 leaves the identity of புலவர் and the alternative recipient of heavenly honour open. | Kural 234 leaves the identity of புலவர் open and does not name anyone whom the divine world honours in their place. Neither gap establishes the proposed premise.",
    "chapter": 2,
    "book": "purananuru",
    "target_book": "kural",
@@ -4584,11 +4584,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave29",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave29",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "27 reports as hearsay (என்ப ... எனக் கேட்பல்) that those whom poets praise reach a sky-car, and 234 ties earthly fame (நிலவரை நீள்புகழ்) to the gods' world. The premise link is real. But 234 is elliptical and turns on who the புலவர் are, a sense the couplet does not fix, so the 'premise the Kural leaves out' is one reading.",
-    "27 reports as hearsay that 'புலவர் பாடும் புகழுடையோர் விசும்பின் வலவன் ஏவா வான ஊர்தி எய்துப', and 234 ties earthly fame to honour in 'புத்தேள் உலகு'. The premise fits one reading of the couplet, but 234 is elliptical and its புலவர் is uncertain, so the link depends on that one reading."
+    "27 reports as hearsay that 'புலவர் பாடும் புகழுடையோர் விசும்பின் வலவன் ஏவா வான ஊர்தி எய்துப', and 234 ties earthly fame to honour in 'புத்தேள் உலகு'. The premise fits one reading of the couplet, but 234 is elliptical and its புலவர் is uncertain, so the link depends on that one reading.",
+    "The poet tells Nalankilli he has heard (“எனக் கேட்பல்”) that people praised by poets reach the “வலவன் ஏவா வான ஊர்தி.” The Kural connects earthly “நீள்புகழ்” with whom the gods' world honours, but makes “புலவரைப்” the object of “போற்றாது.” Nothing in that clause requires either a poet to have conferred the earthly fame or its bearer to have travelled to heaven.",
+    "In addressing Nalankilli, the poet marks the driverless chariot as something he has heard, ‘எய்துப என்ப … எனக் கேட்பல்’, about people of ‘புலவர் பாடும் புகழ்’. The Kural makes earthly renown the condition for ‘புலவரைப் போற்றாது புத்தேள் உலகு’, where புலவர் are the object of honour withheld. The couplet gives no reason to supply poets' praise or a journey to heaven as its missing premise."
    ],
    "within_group": false
   },
