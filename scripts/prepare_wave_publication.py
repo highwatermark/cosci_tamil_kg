@@ -223,6 +223,9 @@ def publication(run):
                 and len(queue) == 18, 'the specified Wave 32 release requires 49 admissions and 18 splits of 83')
         manifest['supplementary_calibration'] = bind_wave32_calibration(run, result, evidence[run.name])
         manifest['retired_controls'] = result['controls']['retired_links']
+    if number >= 33 and result['controls']['retired_links']:
+        manifest['retired_controls'] = result['controls']['retired_links']
+        evidence[run.name]['control-retirements.json'] = hashlib.sha256((run/'control-retirements.json').read_bytes()).hexdigest()
     return manifest, queue
 
 

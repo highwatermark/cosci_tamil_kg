@@ -1,7 +1,7 @@
 """Blind grading packets for marked chapters of any registered book.
 
 Usage (from the repository root):
-  python3 -I scripts/make_sangam_packets.py OUTDIR BOOK:CH [BOOK:CH ...] [--seed N] [--pilot] [--max-song-packet-chars N] [--controls-from PRIOR_RUN]
+  python3 -I scripts/make_sangam_packets.py OUTDIR BOOK:CH [BOOK:CH ...] [--seed N] [--pilot] [--max-packet-chars N] [--controls-from PRIOR_RUN]
   e.g. python3 -I scripts/make_sangam_packets.py /tmp/out akananuru:3 thirikadugam:1 silappathikaram:26
   Use --wave-number N when a temporary output path does not identify its wave.
 
@@ -42,7 +42,8 @@ On a retry, --controls-from PRIOR_RUN uses every hidden control from that run's 
 with its original grade and evidence, in its original brief. It replaces the usual and pilot
 control counts. When the prior packet Markdown is available, each full control block must
 also reproduce its original wording. Supply a separate output directory. The seed determines placement.
---max-song-packet-chars N subdivides completed song packets at item boundaries. The limit
+--max-packet-chars N subdivides completed packets at item boundaries. The older
+--max-song-packet-chars option still applies only to song packets. The limit
 counts Unicode characters in the packet Markdown, including headings and both sections.
 An indivisible item above the limit is reported before any output is written.
 Part B items go to a packet whose Part A does not print them. For ethics and narrative, whose Part A
@@ -691,7 +692,8 @@ def divide_song_packet(links, retags, sizes):
     return result
 
 
-def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packet_chars=None, fixed_controls=None):
+def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packet_chars=None, fixed_controls=None,
+             *, max_packet_chars=None):
     """Render one brief without changing the destination."""
     props, retags, books = [], [], []
     for book, c in chs:
@@ -840,11 +842,12 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
                 starts.append(len(lines))
                 lines += part_b_lines(corpus, q, j)
         text = "\n".join(lines)
-        if brief == "song" and max_song_packet_chars is not None and len(text) > max_song_packet_chars:
+        limit = max_packet_chars if max_packet_chars is not None else (max_song_packet_chars if brief == "song" else None)
+        if limit is not None and len(text) > limit:
             if len(starts) == 1:
                 item = f"{pk[0]['a']} -> {pk[0]['b']}" if pk else pp[0]["id"]
-                sys.exit(f"Complete song item {item} requires {len(text)} packet characters; "
-                         f"--max-song-packet-chars is {max_song_packet_chars}.")
+                flag = "--max-packet-chars" if max_packet_chars is not None else "--max-song-packet-chars"
+                sys.exit(f"Complete {brief} item {item} requires {len(text)} packet characters; {flag} is {limit}.")
             ends = starts[1:] + [len(lines)]
             sizes = [sum(len(line) + 1 for line in lines[a:z]) for a, z in zip(starts, ends)]
             pending.extend(reversed(divide_song_packet(pk, pp, sizes)))
@@ -862,13 +865,17 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
 
 def main():
     parser = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
-    parser.add_argument("--max-song-packet-chars", type=int)
+    limits = parser.add_mutually_exclusive_group()
+    limits.add_argument("--max-song-packet-chars", type=int)
+    limits.add_argument("--max-packet-chars", type=int)
     parser.add_argument("--controls-from", type=Path, metavar="PRIOR_RUN")
     parser.add_argument("--wave-number", type=int)
     options, args = parser.parse_known_args()
     limit = options.max_song_packet_chars
     if limit is not None and limit <= 0:
         usage("--max-song-packet-chars needs a positive integer")
+    if options.max_packet_chars is not None and options.max_packet_chars <= 0:
+        usage("--max-packet-chars needs a positive integer")
     pilot = "--pilot" in args
     out, chs, seed = parse_args([arg for arg in args if arg != "--pilot"])
     named_wave = agreed_controls.wave_number(out)
@@ -915,7 +922,8 @@ def main():
         if brief in by_brief:
             dest = out / brief if len(by_brief) > 1 else out
             controls = fixed[brief] if fixed is not None else None
-            files, key, summary = assemble(dest, by_brief[brief], rng, corpus, pool, brief, pilot, chapters, limit, controls)
+            files, key, summary = assemble(dest, by_brief[brief], rng, corpus, pool, brief, pilot, chapters, limit, controls,
+                                           max_packet_chars=options.max_packet_chars)
             if controls is not None:
                 if control_inventory(key) != control_inventory(controls):
                     sys.exit(f"--controls-from: the final {brief} key does not reproduce the prior controls")

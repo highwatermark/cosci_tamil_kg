@@ -14,6 +14,22 @@ import witness_rights as rights
 
 
 class WitnessRightsTest(unittest.TestCase):
+    def test_narrative_heading_requires_its_printed_title_range_and_field(self):
+        section = packets.bm.load_new("bharathi")[1][58]
+        title = section["record"]["poem_title"]
+        chapter = {"book": "bharathi", "num": 58, "title": section["title"], "theme": "Independent reading."}
+        witness = Mock()
+        witness.unconfirmed_hits.side_effect = lambda value, ids: ["synthetic"] if title in value else []
+        part = {"modern": {"verses": {}, "chapters": {"bh:58": chapter}}}
+        with patch.object(export_viz.source_audit, "start_run", return_value=witness):
+            export_viz.check_public_sources({}, part)
+            chapter["title"] = title + " · 1–263"
+            with self.assertRaisesRegex(ValueError, "unapproved witness text"):
+                export_viz.check_public_sources({}, part)
+            chapter.update(title=section["title"], theme=title)
+            with self.assertRaisesRegex(ValueError, "unapproved witness text"):
+                export_viz.check_public_sources({}, part)
+
     def test_bharathi_credit_is_limited_to_the_verified_byline(self):
         role, name = packets.bm.BHARATHI_SOURCES["bharathi:desiya:18"]
         witness = Mock()

@@ -266,7 +266,8 @@ def archive(destination, payload, models_path, updated_models):
 def extract_saved_ballot(job, receipt):
     """Recover the structured answer from a successful CLI call rejected by the old JSON reader."""
     require(receipt.get("state") == "failed" and receipt.get("exit_code") == 0
-            and str(receipt.get("error", "")).startswith(("Expecting value:", "Extra data:")),
+            and str(receipt.get("error", "")).startswith(("Expecting value:", "Extra data:",
+                                                         "Unexpected content after the ballot's closing fence")),
             "saved result is not a completed session with a JSON formatting error")
     raw = job / "logs/result.log"
     require(digest(raw) == receipt["provider_output_sha256"], "original provider output digest differs")

@@ -44,6 +44,24 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def count_summary_line(line):
+    """Recognize count labels and numerical summaries; a revision is not a count summary."""
+    if re.fullmatch(r"- \*\*Part [AB](?: [\w -]+)?:\*\* [^{}`\[\]]*\d[^{}`\[\]]*", line):
+        return True
+    label = line.strip(" *-").replace("**", "").casefold()
+    if label == "there were no links to grade in this packet, so no grade, `teaches` or `gains` counts apply.":
+        return True
+    if re.fullmatch(r"part b \(\d+ units?\)", label):
+        return True
+    if re.fullmatch(r"(?:claims|rejected candidates|echoes): (?:\d+(?: in total|, one per unit)?|none found)\.", label):
+        return True
+    schools = r"(?:jain|buddhist|vedic|saiva|vaishnava|ajivika|lokayata|general)"
+    stances = r"(?:asserted|reported|refuted)"
+    return any(re.fullmatch("by "+kind+r": "+name+r" \d+(?:, "+name+r" \d+)*\.(?: no "+name+
+                            r"(?:(?:, | or )"+name+r")* claims\.)?", label)
+               for kind, name in (("school", schools), ("stance", stances)))
+
+
 def decode_answer(text):
     """Read one JSON ballot, including a fenced ballot followed by the brief's count summary."""
     body = text.strip()
@@ -53,7 +71,7 @@ def decode_answer(text):
         if not newline or opening.strip().lower() not in ("```", "```json") or not closing:
             raise ValueError("Expected a complete JSON code block")
         for line in summary.strip().splitlines():
-            if line.strip() and not re.fullmatch(r"- \*\*Part [AB](?: [\w -]+)?:\*\* [^{}`\[\]]*\d[^{}`\[\]]*", line.strip()):
+            if line.strip() and not count_summary_line(line.strip()):
                 raise ValueError("Unexpected content after the ballot's closing fence")
     answer = json.loads(body)
     if not isinstance(answer, dict) or not isinstance(answer.get("links"), list):

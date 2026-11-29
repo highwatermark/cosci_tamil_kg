@@ -522,6 +522,14 @@ def check_public_sources(core, parts):
                         check(item, (vid,), f"{group}.verses[{short_id}].{name}")
             elif field == "chapters":
                 for cid, chapter in value.items():
+                    if chapter.get("book") == "bharathi":
+                        section = bm.load_new("bharathi")[1][chapter["num"]]
+                        if "span" in section:
+                            _, start, end = section["span"]
+                            title, sep, numbers = chapter["title"].rpartition(" · ")
+                            if sep and numbers == f"{start}–{end}" and source_audit.printed_bharathi_title(title, section["record"]):
+                                # Only the primary heading with its verified line range is bibliographic.
+                                chapter = {k: v for k, v in chapter.items() if k != "title"}
                     check(chapter, chapter_members[cid], f"{group}.chapters[{cid}]")
             elif field == "links":
                 for i, link in enumerate(value):

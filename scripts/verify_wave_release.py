@@ -92,12 +92,13 @@ def check_audit(run, manifest, previous, current):
     return decisions, dict(strictest), len(old), sum(map(len, votes.values()))
 
 
-def check_wave32_controls(run, manifest, audit):
-    """Verify both studies' complete control vote histories, including the retired returns."""
-    check = manifest['supplementary_calibration']
-    sources = (run.name, check['run'])
-    retired = {(r['a'], r['b']) for r in manifest['retired_controls']}
-    require(len(retired) == 2, 'Wave 32 requires two retired controls')
+def check_control_history(run, manifest, audit):
+    """Verify each calibration vote, retirement and tally against its sealed return."""
+    check = manifest.get('supplementary_calibration')
+    sources = (run.name, check['run']) if check else (run.name,)
+    retired = {(r['a'], r['b']) for r in manifest.get('retired_controls', [])}
+    if check:
+        require(len(retired) == 2, 'Wave 32 requires two retired controls')
     fields = ('grade', 'better_type', 'teaches_holds', 'gains_holds', 'list_adds_holds', 'reason', 'text_issue')
     expected, recorded = {}, {}
     for name in sources:
@@ -120,20 +121,27 @@ def check_wave32_controls(run, manifest, audit):
                 slot = vote['run'], vote['packet'], vote['order'], vote['grader']
                 require(slot not in recorded, f'duplicate control vote in audit {slot}')
                 recorded[slot] = (link_id(row), vote.get('retired_control', False), tuple(vote.get(f) for f in fields))
-            else:
+            elif check:
                 require(vote['run'] != check['run'], 'qualifying packet contributed a proposal to the audit')
     require(expected == recorded, 'audit control votes differ from their original sealed ballots')
     totals = Counter(slot[0] for slot in recorded)
     retired_n = sum(retired_flag for _, retired_flag, _ in recorded.values())
-    require((totals[run.name], totals[check['run']], retired_n) == (18, 24, 4),
-            'Wave 32 control history must contain 18 original and 24 qualifying votes, including four retired votes')
+    if check:
+        require((totals[run.name], totals[check['run']], retired_n) == (18, 24, 4),
+                'Wave 32 control history must contain 18 original and 24 qualifying votes, including four retired votes')
+        studies = [(run.name, check['active_original_calibration']), (check['run'], check['calibration'])]
+    else:
+        studies = [(run.name, read_json(run/'gate.json')['calibration'])]
     runs = {r['run']: r for r in audit['summary']['runs']}
-    for name, metrics in ((run.name, check['active_original_calibration']), (check['run'], check['calibration'])):
+    for name, metrics in studies:
         for role in prep.gate.ROLES:
             require(runs[name]['calibration'][role] == {k:metrics[role][k] for k in ('n','exact','sound_agree')},
                     f'{name}: audit calibration summary differs for {role}')
     return dict(original_individual_votes=totals[run.name], retired_individual_votes=retired_n,
-                supplementary_individual_votes=totals[check['run']])
+                supplementary_individual_votes=totals[check['run']] if check else 0)
+
+
+check_wave32_controls = check_control_history
 
 
 def check_shards(base):
@@ -173,7 +181,7 @@ def verify(run, base):
     previous = git("show", f"{base}:kg/groups/all_link_audit.json")
     current = read_json(audit)
     decisions, grades, prior, raw = check_audit(run, manifest, json.loads(previous), current)
-    controls = check_wave32_controls(run, manifest, current) if 'supplementary_calibration' in manifest else None
+    controls = check_control_history(run, manifest, current) if manifest['wave'] >= 32 else None
     expected = {k for k, v in decisions.items() if v == "published"}
     verses, shipped, old_shipped, hashes = check_shards(base)
     graph, all_marking, bridges, short_links = Counter(), Counter(), Counter(), Counter()
@@ -203,13 +211,19 @@ def verify(run, base):
     require(shipped == old_shipped + short_links, "Atlas link membership or grades differ from baseline plus admissions")
     corpus = packets.Corpus()
     chapters = {(b, int(c)) for d in prep.gate.run_models(run).values() for b, ch in d["marker"].items() for c in ch}
-    wave_nodes = {node["id"]: node for name in {packets.GROUP[b] for b, _ in chapters}
-                  for node in rows(groups / name / "nodes.jsonl") if node["type"] == "Verse"
-                  and (node["book"], node["chapter"]) in chapters}
+    wave_nodes, cast_names = {}, {}
+    for group in {packets.GROUP[b] for b, _ in chapters}:
+        for node in rows(groups / group / "nodes.jsonl"):
+            if node["type"] == "Person":
+                cast_names[node["book"], node["cast_id"]] = node.get("tamil") or node["cast_id"]
+            elif node["type"] == "Verse" and (node["book"], node["chapter"]) in chapters:
+                wave_nodes[node["id"]] = node
     checked_units = set()
     count = Counter()
     for book, n in sorted(chapters):
         ch = read_json(ROOT / "kg/themes" / book / f"ch{n:03}.json")
+        def person(pid):
+            return cast_names.get((book, pid), pid) or ""
         for k, mark in ch["verses"].items():
             vid = packets.ref(book, k)
             public = verses[viz.short(vid)]
@@ -224,6 +238,23 @@ def verify(run, base):
             for field, wire in (("voice", "vo"), ("deity", "dy"), ("place", "pl")):
                 if "voice" in mark:
                     require(public.get(wire) == mark.get(field), f"published {field} differs at {vid}")
+            if wave_nodes[vid]["field_set"] == "narrative":
+                speaker = mark["speaker"]
+                named = [person(speaker["who"]), person(speaker.get("addressee"))] if speaker["who"] != "narrator" else None
+                require(wave_nodes[vid]["speaker"] == speaker and public.get("spk") == named,
+                        f"published speaker differs at {vid}")
+                require(public.get("ev") == viz.public_note(mark.get("event") or "", book), f"published event differs at {vid}")
+                require(Counter(public["ag"]) == Counter(person(a["id"]) for a in mark.get("agents", [])),
+                        f"published agents differ at {vid}")
+                claims = [(viz.public_note(c["claim"], book), c["school"], c["stance"], c["line"], c["voiced_by"])
+                          for c in mark.get("claims", [])]
+                echoes = [(viz.short(e["b"]), e["kind"]) for e in mark.get("echoes", [])]
+                require(Counter(map(tuple, public["cl"])) == Counter(claims), f"published claims differ at {vid}")
+                require(Counter(map(tuple, public["ec"])) == Counter(echoes), f"published echoes differ at {vid}")
+                require(book != "bharathi" or public.get("fs") == "narrative", f"missing narrative field set at {vid}")
+                count["narrative_units"] += 1
+                count["narrative_claims"] += len(claims)
+                count["narrative_echoes"] += len(echoes)
             count["units"] += 1
             count["tamil_lines"] += len(lines)
     require(checked_units == wave_nodes.keys(), "unexpected graph verses in the published chapters")

@@ -2,11 +2,9 @@
 
 ## Resume
 
-> **Agreement flag.** Rolling sound κ is 0.4957 across 220 paired proposal ratings. Section 4 flags values below 0.5 for owner review.
+wave33 passed §4 with 25 jointly sound links from 66 proposals. 10 sound/weak splits entered the owner’s queue, which now contains 44 entries. [Gate](../kg/themes/sangam_grading/wave33/gate.json) · [Browser checks](../kg/themes/sangam_grading/wave33/browser/checks.json)
 
-Wave 32 passed the owner’s 12-link blind check. Opus and Gemini both matched 12/12 on the sound decision. The Atlas includes 49 jointly sound links from 83 proposals and the contested queue holds 34, including 18 from this wave. The two retired Vallalar controls and both graders’ reasons are in the final gate. All 130 new Bharathiyar songs and their 4,196 Tamil lines passed release checks. [Calibration review](../kg/themes/sangam_grading/wave32/calibration-check/review.md) · [Final gate](../kg/themes/sangam_grading/wave32/gate.json) · [Release verification](../kg/themes/sangam_grading/wave32/verified-release.json)
-
-Next in §2.3 is Wave 33, Bharathiyar narrative chapters 50–69. From Wave 33 onward, hidden controls must have matching judgments from both models in two independent rounds. The Avvaiyar pilot follows Bharathiyar. There are 1,382 source text files. The full census remains due before ingesting the §2.4 works. [Wave 31 control source](../kg/themes/sangam_grading/wave32/calibration-check/selection.json) · [Order of work](astra-brief.md)
+Next is the Avvaiyar ethics pilot in chapters 1, 8, 13 and 16. These 67 units sample Aathichudi, Kondrai Vendhan, Nalvazhi and Moodurai. Freeze the eligible targets from this accepted Bharathiyar wave and assign one marker per chapter. The census of 1,382 source text files remains due before the next ingest.
 
 ## Book ledger
 
@@ -19,7 +17,7 @@ Next in §2.3 is Wave 33, Bharathiyar narrative chapters 50–69. From Wave 33 o
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
 | Arutpa | 3,016 | 3,016 | 248 / 248 | 1,327 | 92.6% | wave29 |
-| Bharathiyar | 390 | 231 | 49 / 69 | 161 | 57.8% | wave32 |
+| Bharathiyar | 390 | 390 | 69 / 69 | 227 | 52.0% | wave33 |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
 | Thevaram | 790 | 0 | 0 / 103 | 0 | — | — |
@@ -1465,3 +1463,47 @@ The rebuilt Atlas contains 46 books, 27,575 units and 18,028 links. The 9,991 pr
 - **bharathi:vinayagar:24** (chapter 42). Even the breaking of the cosmos gives the speaker nothing to fear. He counts food, companionship, song and Ganapati’s name among the things already here, then asks his own poor heart to take courage.
 - **bharathi:palvagai:8** (chapter 47). The people addressed melt iron, press cane, dive for pearls, build houses and make clothes. By the time poets and dancers join their company, the singer can point to a deity visible in the people before him.
 - **bharathi:suya_sarithai:2** (chapter 49, uncertain). The poet who says Sakti writes from within him asks people who call all life divine to recognise the wife beside them. Later Kullachami’s question about carrying rubbish turns the poet’s attention to what he carries inside.
+
+### wave33 · bharathi chapters 50–69
+
+159 units marked (28 uncertain), 66 links proposed.
+Grades (strictest): 25 sound, 33 weak, 8 forced, 0 wrong (37.9% jointly sound).
+Calibration: g1 7/7 exact and 7/7 on sound, g2 6/7 exact and 7/7 on sound. Agreement: kappa 0.604 on grade, 0.695 on sound.
+Markers: gpt-6.2-astra high. Graders: g1 claude-opus-5-5 high, g2 gemini-4-neon-high high.
+New concepts: none. Text problems: 47 (see chapter source_issues).
+
+15 markers and 20 independent graders across 10 packets. Elapsed through publication checks 34 min 14 s.
+
+The wave passed the pooled Section 4 gate.
+Packets below the 0.5 sound κ threshold: packet_1 (0.474, 15 proposals).
+Sound κ was undefined in packet_5 (0 proposals), packet_6 (0 proposals), packet_7 (0 proposals), packet_8 (0 proposals), packet_9 (0 proposals), packet_10 (0 proposals).
+The mirror contains 1,382 text files. The file-by-file census is scheduled after the remaining §2.1 books.
+
+#### Ten readings
+
+- **bharathi:kuyil:1:1-16** (chapter 50). On a festival morning when the hunters stay away, the female cuckoo sits high in their usual hunting grove while the male cuckoos tremble and the gathered birds forget their morning duties.
+- **bharathi:kuyil:2:1-30** (chapter 51). The cuckoo sings love's departure as death, then makes the ear hear a series of losses in the same three-line pattern, from the failure of a rhythm to the wilting that follows a young lover's departure.
+- **bharathi:kuyil:3:51-75** (chapter 52). While the cuckoo's refrain fills the poet's heart like the sound of a veena, the other birds return and her voice turns to an appointment, the four days before it already stretching in her imagination to ten ages.
+- **bharathi:kuyil:5:58-83** (chapter 54, uncertain). The monkey answers the cuckoo’s song by beating time and declaring his love, until the listening narrator throws his sword and loses sight of both animals.
+- **bharathi:kuyil:9:247-262** (chapter 58). The woman and grove disappear together, and the narrator recognises his own room by his writing things before asking Tamil poets whether his imagining admits a Vedantic reading.
+- **bharathi:panchali:1:445-460** (chapter 60, uncertain). Sakuni offers his nephew a way to bring the Pandavas to the gaming floor by inviting them to see a magnificent hall, and stakes his promise of their servitude on his own skill at dice.
+- **bharathi:panchali:1:1139-1162** (chapter 63, uncertain). Dharuman finds a duty waiting in each moment for worm, king and beggar alike, then presses his brothers on the particular obligation a royal son owes his elders.
+- **bharathi:panchali:2:547-566** (chapter 68, uncertain). Prepared to risk his life, the charioteer resolves to await an answer before summoning Panchali again and tells the court of her condition, while the king looks to the shaken Pandavas.
+- **bharathi:panchali:2:815-830** (chapter 69). Vikarna puts Panchali’s question about what an enslaved man can still possess to the assembled kings, and some rise to denounce Shakuni, oppose her humiliation and warn of bloodshed in battle.
+- **bharathi:panchali:2:975-998** (chapter 69). Arjuna swears to kill Karna in battle, and Panchali swears to leave her hair unbound until she has anointed it with the mingled blood of Dushasana and Duryodhana and bathed. The gods voice Om, the five elements testify to Dharman’s lordship, and the narrator ends by wishing the world joy.
+
+Opus and Gemini agreed on sound for 56 of 66 proposals. Rolling sound κ is 0.5709 across 286 paired proposals. The Atlas gained 25 sound links, including 22 across group boundaries. The contested queue holds 44 entries, including 10 from this release. [Grading results](../kg/themes/sangam_grading/wave33/scores.json) · [Publication](../kg/themes/sangam_grading/wave33/publication.json) · [Release checks](../kg/themes/sangam_grading/wave33/verified-release.json)
+
+The independent narrative re-tags gave κ 0.775 for the presence of a claim. On matched claims, κ was 0.835 for school and 0.828 for stance.
+
+The rebuilt Atlas contains 46 books and 27,734 marked units. Chrome loaded all 12 group shards in 0.55 s. Nilai’s first graph beat displayed 1,059 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The marking and grader briefs carried forward. Reconciliation across the two narratives kept Karna and Krishna distinct and distinguished the Pandavas’ sacrifice from the dice assembly at Hastinapura. All 3,363 Tamil lines match the local primary editions. A search of 11,976 complete lines or consecutive four-word sequences from the Kural and Naladiyar found no exact verbal match. [Cast and source references](../kg/themes/sangam_grading/wave33/cast-review.json) · [Printed Tamil](../kg/themes/sangam_grading/wave33/bharathi-source.json) · [Verbal comparison](../kg/themes/sangam_grading/wave33/ethics-echo-screen.json)
+
+Two section titles in the primary Tamil edition also appear in the modern translator’s volume. Packet validation checked the bibliographic titles against the printed Tamil headings. In the initial packet layout two packets exceeded 150,000 characters. Splitting complete entries brought the largest to 82,890 characters. The same 66 proposals, eight controls and 159 re-tags went to both models. Opus omitted one link from its first return on packet 1. Its fresh session graded all 18, and the first session’s usage is recorded separately. [Packet sizes](../kg/themes/sangam_grading/wave33/packet-layout.json) · [Independent session receipts](../kg/themes/sangam_grading/wave33/models.json)
+
+The graph now preserves an explicit action by the narrator as an actor edge, with the cited form and line number. This also restores seven previously marked actions across five early epics. Narrative release verification checks the speaker, addressee, actors, event, claims and echoes against the public Atlas.
+
+Both readers initially matched seven of eight controls on the sound decision. They agreed that the earth measures forbearance in Bharathiyar’s national song 9 and Arutpa 3845, and both found the figure too conventional to sustain this particular same-image link. Kural 151 offers another explicit example. The control was retired under §4. On the seven active controls Opus matched all seven exactly, and Gemini matched six exactly and all seven on sound. The 16 original control votes remain in the audit. [Both readers’ reasons](../kg/themes/sangam_grading/wave33/gate.json) · [Editorial review](../kg/themes/sangam_grading/wave33/control-retirements.json)
+
+Opus’s packet 9 contained all 20 requested unit records, followed by the count summary requested in the epic grader brief. The reader initially rejected the trailing Markdown. Collection recovered the original signed response. Its structured records contain 16 claims, although the prose summary counted 17. The published counts use the individual records. [Packet 9 ballot](../kg/themes/sangam_grading/wave33/graded/packet_9.g1.json)

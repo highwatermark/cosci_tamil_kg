@@ -320,14 +320,14 @@
   "node_counts": {
    "Chapter": 209,
    "Verse": 3959,
-   "Person": 815,
+   "Person": 816,
    "School": 8
   },
   "edge_counts": {
    "IN_CHAPTER": 3959,
    "EXPRESSES": 10555,
    "CLAIMS": 1289,
-   "ACTS": 4266,
+   "ACTS": 4267,
    "SPEAKS": 1613,
    "ECHOES": 2,
    "LINK": 1897
@@ -373,14 +373,14 @@
   "node_counts": {
    "Chapter": 177,
    "Verse": 3881,
-   "Person": 642,
+   "Person": 646,
    "School": 7
   },
   "edge_counts": {
    "IN_CHAPTER": 3881,
    "EXPRESSES": 9803,
+   "ACTS": 3453,
    "CLAIMS": 1645,
-   "ACTS": 3447,
    "SPEAKS": 1951,
    "LINK": 1493
   },
@@ -511,33 +511,37 @@
   ],
   "kept_graphs": {},
   "field_sets": [
+   "narrative",
    "song"
   ],
   "nodes": "kg/groups/modern/nodes.jsonl",
   "edges": "kg/groups/modern/edges.jsonl",
   "audit": "kg/groups/modern/link_audit.json",
   "node_counts": {
-   "Chapter": 297,
-   "Verse": 3247,
+   "Chapter": 317,
+   "Verse": 3406,
    "Entity": 2245,
+   "Person": 133,
    "School": 9
   },
   "edge_counts": {
-   "IN_CHAPTER": 3247,
-   "EXPRESSES": 11515,
+   "IN_CHAPTER": 3406,
+   "EXPRESSES": 12033,
    "NAMES": 3883,
-   "CLAIMS": 4147,
+   "CLAIMS": 4289,
    "POLEMIC": 239,
    "ECHOES": 41,
-   "LINK": 1431
+   "ACTS": 475,
+   "SPEAKS": 100,
+   "LINK": 1456
   },
   "verses_by_book": {
    "arutpa": 3016,
-   "bharathi": 231
+   "bharathi": 390
   },
-  "links": 1431,
+  "links": 1456,
   "links_by_grade": {
-   "sound": 1322,
+   "sound": 1347,
    "weak": 106,
    "wrong": 2,
    "forced": 1

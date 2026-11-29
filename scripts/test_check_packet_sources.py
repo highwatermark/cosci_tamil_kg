@@ -127,6 +127,24 @@ class PacketSourceTest(unittest.TestCase):
         self.assertIn("ineligible Part B line", self.reasons())
 
 
+    def test_printed_bharathi_heading_is_exempt_only_in_its_bibliographic_field(self):
+        corpus = audit.packets.Corpus()
+        for vid in ("bharathi:kuyil:9:1-30", "bharathi:panchali:2:763-782"):
+            with self.subTest(vid=vid):
+                audit.issues.clear()
+                row = {"id": vid, "book": "bharathi", "fieldset": "narrative", "order": 1}
+                blind = audit.packets.part_b_lines(corpus, row, 1)[:-1]
+                title = corpus.new_resolve(vid)[0]["poem_title"]
+                self.witness.add(title, "synthetic")
+                audit.check_blind(row, blind, corpus, "narrative", set(), self.witness)
+                self.assertFalse(audit.issues)
+                self.witness.check(title, (vid,), "note")
+                self.assertIn("exclusive overlap synthetic", self.reasons())
+                audit.issues.clear()
+                blind[1] += " extra"
+                audit.check_blind(row, blind, corpus, "narrative", set(), self.witness)
+                self.assertIn("exclusive overlap synthetic", self.reasons())
+
     def test_mixed_brief_generation_checks_before_writing(self):
         packets = audit.packets
         corpus = packets.Corpus()

@@ -27,6 +27,16 @@ class PrintedBallotTest(unittest.TestCase):
             with self.subTest(text=text), self.assertRaises(ValueError):
                 decode_answer(text)
 
+    def test_epic_counts_after_the_ballot_do_not_replace_its_unit_records(self):
+        ballot = {"links": [], "units": [{"id": "test:1", "claims": [], "claims_rejected": [], "echoes": []}]}
+        fenced = "```json\n" + json.dumps(ballot) + "\n```"
+        summary = ("\n\n**Part B (1 unit)**\n* **Claims:** 1 in total.\n"
+                   "  * By school: general 1. No jain, buddhist or vedic claims.\n"
+                   "  * By stance: asserted 1, reported 0, refuted 0.\n* **Echoes:** none found.")
+        self.assertEqual(decode_answer(fenced + summary), ballot)
+        with self.assertRaises(ValueError):
+            decode_answer(fenced + summary + "\nCorrection to test:1 follows.")
+
 
 if __name__ == "__main__":
     unittest.main()

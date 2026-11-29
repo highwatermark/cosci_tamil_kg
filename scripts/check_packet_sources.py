@@ -414,6 +414,27 @@ def check_header(number, rows, other_books, prefix, markers):
     return kind, {r[side] for r in a for side in ("a", "b")}
 
 
+@lru_cache(maxsize=3)
+def bharathi_edition_headings(source):
+    """Printed Tamil headings of the three primary narrative witnesses."""
+    if source not in {"pmuni0049", "pmuni0091", "pmuni0888"}:
+        return frozenset()
+    headings = set()
+    with (ROOT / "data/text" / (source + ".txt")).open(encoding="utf-8") as f:
+        for n, line in enumerate(f, 1):
+            if line.startswith("#"):
+                headings.add(line.lstrip("#").strip())
+            elif source == "pmuni0049" and 1552 <= n < 2500:
+                numbered = re.fullmatch(r"[1-9]\.\s+(.+)", line.strip())
+                if numbered:
+                    headings.add(numbered[1])
+    return frozenset(headings)
+
+
+def printed_bharathi_title(title, record):
+    return title == record.get("poem_title") and title in bharathi_edition_headings(record.get("source"))
+
+
 def check_blind(row, block, corpus, kind, shown, witness):
     vid = safe_ref(row["book"], row["id"])
     require(row["fieldset"] == kind, "mixed Part B fieldsets", vid)
@@ -424,7 +445,16 @@ def check_blind(row, block, corpus, kind, shown, witness):
     for line in block[1:]:
         require(PRIMARY_LINE.match(line) or line.startswith(context), "ineligible Part B line", vid)
         if line.startswith(("WORK:", "HEADING:", "BOOK:", "COLOPHON:")):
-            witness.check(line.partition(":")[2].strip(), (vid,), f"{vid}.PartB.metadata")
+            metadata = line.partition(":")[2].strip()
+            if row["book"] == "bharathi" and kind == "narrative" and line.startswith("BOOK:"):
+                record = corpus.new_resolve(vid)[0]
+                label, sep, title = metadata.partition(" | SECTION: ")
+                if sep and printed_bharathi_title(title, record):
+                    # A modern translation can repeat the original title. Verify the complete
+                    # bibliographic field at the primary witness and still screen the book label.
+                    metadata = label
+                    counts["Part B bibliographic titles verified in printed Tamil headings"] += 1
+            witness.check(metadata, (vid,), f"{vid}.PartB.metadata")
     title, primary, _, _ = corpus.unit_text(vid)
     require(block[0] == f"## {packets.PART_B_HEAD[kind]} {vid} ({title})", "Part B heading", vid)
     neighbors = []

@@ -517,6 +517,38 @@ def wave32_retirements(root, result, controls, digests):
     return retired
 
 
+def reviewed_retirements(root, controls, digests):
+    """Apply editorially reviewed reversals only to controls on the exact sealed ballots."""
+    path = root / "control-retirements.json"
+    if not path.is_file():
+        return []
+    reviews = read_json(path)
+    require(isinstance(reviews, list), "control retirement review must be an array")
+    by_pair = {(r["a"], r["b"]): r for r in controls}
+    retired, seen = [], set()
+    for review in reviews:
+        a, b, relation = link_id(review)
+        require((a, b) in by_pair and (a, b) not in seen, f"unknown or duplicate retired control {a} -> {b}")
+        seen.add((a, b))
+        row = by_pair[a, b]
+        require(all((row[g] == "sound") != (row["known"] == "sound") for g in ROLES),
+                f"both graders must reverse the sound decision to retire {a} -> {b}")
+        assessment = review.get("assessment")
+        require(isinstance(assessment, str) and assessment.strip(), f"missing literary assessment for {a} -> {b}")
+        packet = root / (row["packet"] + ".md")
+        require(review.get("input_sha256") == sealed_inputs(root, packet), f"{packet}: reviewed inputs changed")
+        reasons = {}
+        for role in ROLES:
+            ballot = packet.parent / "graded" / f"{packet.stem}.{role}.json"
+            require(review.get("ballot_sha256", {}).get(role) == digests[ballot], f"{ballot}: reviewed vote changed")
+            vote = read_json(ballot)["links"][row["order"] - 1]
+            require(link_id(vote) == (a, b, relation) and grade_of(vote) == row[role],
+                    f"{ballot}: retired control differs from reviewed entry")
+            reasons[role] = vote["reason"]
+        retired.append(dict(row, type=relation, assessment=assessment, reasons=reasons))
+    return retired
+
+
 def wave32_calibration(root, original_manifests):
     # Imported here because the stable pool uses this module to verify its two source rounds.
     from stable_control_pool import wave32_packet
@@ -611,7 +643,10 @@ def wave_gate(root, history_root=None, number=None):
             require(len(retired) == 1, "Wave 31 release requires exactly one original Arutpa 4367 / Tiruvasagam 270 control")
         elif number == 32:
             retired = wave32_retirements(root, result, controls, digests)
-        active = [r for r in controls if r not in retired]
+        elif number >= 33:
+            retired = reviewed_retirements(root, controls, digests)
+        retired_slots = {(r["packet"], r["order"]) for r in retired}
+        active = [r for r in controls if (r["packet"], r["order"]) not in retired_slots]
         require(bool(active), "no active calibration controls")
         result["controls"] = {"total": len(controls), "active": len(active), "retired": len(retired),
                               "retired_links": retired, "original_calibration": result["calibration"]}

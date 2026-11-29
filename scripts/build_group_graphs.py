@@ -360,8 +360,11 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
                     edges.append({"s": pid, "p": "SPEAKS", "o": vid, "form": sp.get("form"), "line": sp.get("line"),
                                   "addressee": sp.get("addressee"), "basis": "text", "status": "proposed"})
                 for ag in (mark.get("agents") or []) if fs == "narrative" else []:
-                    if isinstance(ag, dict) and ag.get("id") in cast:
+                    if isinstance(ag, dict) and (ag.get("id") in cast or ag.get("id") == "narrator"):
                         pid = f"person:{book}:{ag['id']}"
+                        if ag["id"] == "narrator":
+                            aux_node(pid, {"id": pid, "type": "Person", "book": book, "cast_id": "narrator",
+                                           "tamil": "கதைசொல்லி", "role": "The narrator acting in the scene"})
                         aux[pid]["verses"].add(vid)
                         edges.append({"s": pid, "p": "ACTS", "o": vid, "form": ag.get("form"), "line": ag.get("line"),
                                       "basis": "text", "status": "proposed"})

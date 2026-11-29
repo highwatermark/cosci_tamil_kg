@@ -1,0 +1,277 @@
+{
+  "expected": {
+    "packets": 10,
+    "proposal": 66,
+    "calibration": 8,
+    "retag": 159
+  },
+  "status": "pass",
+  "criteria": {
+    "joint_sound_at_least_20_percent": true,
+    "controls_each_all_but_one": true,
+    "no_severe_sound_splits": true
+  },
+  "pooled": {
+    "n": 66,
+    "kappa_grade": 0.6038415366146458,
+    "kappa_sound": 0.6947271045328399,
+    "exact": 51,
+    "sound_agree": 56,
+    "stricter": {
+      "sound": 25,
+      "weak": 33,
+      "forced": 8,
+      "wrong": 0
+    },
+    "joint_sound_pct": 37.878787878787875
+  },
+  "calibration": {
+    "g1": {
+      "n": 7,
+      "exact": 7,
+      "sound_agree": 7,
+      "pass": true
+    },
+    "g2": {
+      "n": 7,
+      "exact": 6,
+      "sound_agree": 7,
+      "pass": true
+    }
+  },
+  "packets_below_0_5": {
+    "packet_1": {
+      "proposals": 15,
+      "kappa_sound": 0.47368421052631576
+    }
+  },
+  "packets_unidentifiable": {
+    "packet_5": {
+      "proposals": 0
+    },
+    "packet_6": {
+      "proposals": 0
+    },
+    "packet_7": {
+      "proposals": 0
+    },
+    "packet_8": {
+      "proposals": 0
+    },
+    "packet_9": {
+      "proposals": 0
+    },
+    "packet_10": {
+      "proposals": 0
+    }
+  },
+  "controls": {
+    "total": 8,
+    "active": 7,
+    "retired": 1,
+    "retired_links": [
+      {
+        "a": "bharathi:desiya:9",
+        "b": "arutpa:3845",
+        "known": "sound",
+        "g1": "weak",
+        "g2": "weak",
+        "packet": "packet_2",
+        "order": 12,
+        "type": "same_image",
+        "assessment": "Desiya 9.21 measures the mother’s patience against the earth, then depicts her confronting wrongdoers in lines 23–24. In Arutpa 3845.2–4 the speaker asks who will bear his fault. Both readers accept that difference of position. Both find the shared figure too conventional for the epic brief’s same_image definition. Kural 151 independently compares forbearance with the earth bearing those who dig it. The current brief supports the reversal.",
+        "reasons": {
+          "g1": "The wording is close: 'பூமி யி னும்பொறை மிக்குடை யாள்' and 'பாரினும் பெரிதாம் பொறுமையோய்'. But earth as the measure of forbearance is a stock figure, not a distinctive image. Teaches does name a real difference of position: praise of a patience that coexists with Durga-like fierceness ('கொடுந் துர்க்கை யனையவள்') against a petition from one whose fault needs bearing ('என்பிழை பொறுப்பவர் யாரே').",
+          "g2": "Both use the hyperbole of patience exceeding the earth—பூமி யி னும்பொறை மிக்குடை யாள் in Desiya 9.21 and பாரினும் பெரிதாம் பொறுமையோய் in Arutpa 3845.3—and the contrast between Bharathi pairing patience with Durga-like wrath against wrongdoers (தோமிழைப்பார் முன்... கொடுந் துர்க்கை யனையவள், 23–24) and Vallalar pleading as a sinner needing forgiveness (பாவியேன் பிழைபொறுத்திலையேல், 4) is true. Still, earth-as-forbearance is a stock Tamil commonplace rather than a distinctive image, and in Desiya 9 lines 21–24 are just one antithetical stanza among many praising the motherland, making the connection thin."
+        }
+      }
+    ],
+    "original_calibration": {
+      "g1": {
+        "n": 8,
+        "exact": 7,
+        "sound_agree": 7,
+        "pass": true
+      },
+      "g2": {
+        "n": 8,
+        "exact": 6,
+        "sound_agree": 7,
+        "pass": true
+      }
+    }
+  },
+  "contested": {
+    "n": 10,
+    "links": [
+      {
+        "packet": "packet_1",
+        "order": 8,
+        "brief": "epic",
+        "a": "bharathi:panchali:1:565-588",
+        "b": "kural:171",
+        "type": "qualifies",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "9229a85147aa318eab3348dfc4c4d5e7662416839f393096bb3323d90e5caaf6"
+      },
+      {
+        "packet": "packet_1",
+        "order": 15,
+        "brief": "epic",
+        "a": "bharathi:panchali:1:797-826",
+        "b": "naladiyar:321",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "7cda33a27da2558b154de1e78c5e3376ad036e4d38d17ccf2123ea8bde1d8896"
+      },
+      {
+        "packet": "packet_1",
+        "order": 16,
+        "brief": "epic",
+        "a": "bharathi:panchali:2:815-830",
+        "b": "kural:723",
+        "type": "develops",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "105e8775bf21370430ad079ecd72e034a480fc54263dbf7b96e0b3009b2d1508"
+      },
+      {
+        "packet": "packet_1",
+        "order": 17,
+        "brief": "epic",
+        "a": "bharathi:panchali:1:773-796",
+        "b": "kural:178",
+        "type": "develops",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "7cda698ea9f8163b3b322fd710d033568ff9a23d1113f11141711fd4785ba8f0"
+      },
+      {
+        "packet": "packet_2",
+        "order": 5,
+        "brief": "epic",
+        "a": "bharathi:panchali:1:1139-1162",
+        "b": "kural:379",
+        "type": "develops",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "b6dce455871404e5e8ed6e2674b36749fc284f150dd63e7e20d4d0c026e41c64"
+      },
+      {
+        "packet": "packet_2",
+        "order": 7,
+        "brief": "epic",
+        "a": "bharathi:panchali:2:697-719",
+        "b": "bharathi:palvagai:7",
+        "type": "parallel_domain",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "d12ec5b1e9343bc3cf38deaf92255729a349eb18c14a0f6042003bccd4f69b13"
+      },
+      {
+        "packet": "packet_2",
+        "order": 10,
+        "brief": "epic",
+        "a": "bharathi:kuyil:9:247-262",
+        "b": "kuruntokai:30",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "26bd94fe3b525a7d57e689ae3d918fb14cf166fe3c683f286be93ec598f45721"
+      },
+      {
+        "packet": "packet_2",
+        "order": 17,
+        "brief": "epic",
+        "a": "bharathi:kuyil:9:60-80",
+        "b": "kural:1100",
+        "type": "same_image",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "c9128122cb8b1fe3e8d3041d162d32fb3f367773a9d3012e0f748cc99af0db59"
+      },
+      {
+        "packet": "packet_4",
+        "order": 14,
+        "brief": "epic",
+        "a": "bharathi:panchali:1:353-368",
+        "b": "purananuru:121",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "a4498c7ddcee8dec31c50be1f8a28346e2f9cc3790dd4cf8bda6d0144cc9b208"
+      },
+      {
+        "packet": "packet_4",
+        "order": 15,
+        "brief": "epic",
+        "a": "bharathi:panchali:1:1139-1162",
+        "b": "silappathikaram:14:25-49",
+        "type": "parallel_domain",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "9fd4ab194b20457333687897eb698305d96b2bb0b0bae7b7aa568b945720dee1"
+      }
+    ]
+  },
+  "severe_splits": {
+    "n": 0,
+    "links": []
+  },
+  "rolling": {
+    "status": "reported",
+    "n": 286,
+    "minimum_for_warning": 100,
+    "kappa_sound": 0.5709387055293613,
+    "warning": false,
+    "unique_endpoint_pairs": 198,
+    "repeated_endpoint_ratings": 88,
+    "unique_proposals": 238,
+    "repeated_proposal_ratings": 48,
+    "waves": [
+      {
+        "wave": 31,
+        "run": "wave31",
+        "proposals": 43,
+        "completed_utc": "2026-11-29T08:25:50.923951+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-retry",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T08:49:02.617213+00:00",
+        "repeated_proposal_ratings": 1,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-regrade",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T16:06:39.695012+00:00",
+        "repeated_proposal_ratings": 47,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 32,
+        "run": "wave32",
+        "proposals": 83,
+        "completed_utc": "2026-11-29T18:24:40.022904+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 33,
+        "run": "wave33",
+        "proposals": 66,
+        "completed_utc": "2026-11-29T20:38:40.199537+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      }
+    ],
+    "duplicate_copies": []
+  }
+}

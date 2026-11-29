@@ -66,6 +66,30 @@ class WaveGateTest(unittest.TestCase):
         self.history = self.work / "history"
         self.history.mkdir()
 
+    def test_reviewed_retirement_uses_only_two_reversals_on_the_sealed_ballots(self):
+        run = write_run(self.work, "wave33", binary_table(3, 1, 1, 2), 1,
+                        controls=[("check:1", "other:1", "sound", "weak", "weak"),
+                                  ("check:2", "other:2", "sound", "sound", "weak")])
+        packet = "packet_1"
+        original = gate.read_json(run / "key.json")[-2]
+        review = {k: original[k] for k in ("a", "b", "type")}
+        review.update(assessment="The proposed distinction requires a detail absent from the lines.",
+                      input_sha256=gate.sealed_inputs(run, run / (packet+".md")),
+                      ballot_sha256={g: hashlib.sha256((run/"graded"/f"{packet}.{g}.json").read_bytes()).hexdigest()
+                                     for g in gate.ROLES})
+        path = run / "control-retirements.json"
+        path.write_text(json.dumps([review]))
+        result = gate.wave_gate(run, self.history)
+        self.assertEqual(result["status"], "pass")
+        self.assertEqual(result["controls"]["active"], 1)
+        reasons = result["controls"]["retired_links"][0]["reasons"]
+        self.assertEqual(reasons, {g:gate.read_json(run/"graded"/f"{packet}.{g}.json")["links"][-2]["reason"]
+                                   for g in gate.ROLES})
+        path.write_text(json.dumps([dict(review, a="check:2", b="other:2")]))
+        self.assertEqual(gate.wave_gate(run, self.history)["status"], "incomplete")
+        path.write_text(json.dumps([dict(review, ballot_sha256={})]))
+        self.assertEqual(gate.wave_gate(run, self.history)["status"], "incomplete")
+
     def test_kappa_is_diagnostic_including_undefined_and_exactly_half(self):
         for name, table, kappa in (("low", (3, 2, 2, 3), .2), ("constant", (7, 0, 0, 0), None),
                                    ("boundary", (7, 0, 8, 20), .5)):
