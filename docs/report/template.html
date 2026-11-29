@@ -180,7 +180,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 <section id="summary">
 <h2><span class="no">1</span>Executive summary</h2>
-<p>The project built a knowledge graph over {{books}} Tamil books in {{groups}} groups. Every verse carries the Tamil original and an agent's own reading in English. Links between verses are proposed during marking, graded blind with hidden calibration links, and kept with their grade. An explorer draws the graph group by group and shows the bridges between groups.</p>
+<p>The project built a knowledge graph over {{books}} Tamil books in {{groups}} groups. Every verse carries the Tamil original and an agent's own reading in English. The audit keeps each proposed link with its blind grades. From Wave 31, the explorer publishes a new link only when both readers grade it sound.</p>
 <div class="kpis">
   <div class="kpi"><b>{{books}}</b><span>books in {{groups}} groups</span></div>
   <div class="kpi"><b>{{verses}}</b><span>verses or reading units marked</span></div>
@@ -207,7 +207,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 {{CORPUS_ROWS}}
 <tr><td>Grammar</td><td>Tholkappiyam (1,603 nurpas)</td><td class="n">frame</td><td class="n">none</td></tr>
 </tbody></table></div>
-<p>The explorer holds {{all_links}} links, including {{links}} from the marking pass and {{kept}} from the five kept graphs. There are {{concepts}} shared concepts, after 12 near-duplicates were merged as aliases.</p>
+<p>The explorer holds {{all_links}} links, including {{published_marking}} from chapter marking and {{kept}} from the five earlier graphs. The marking audit covers {{links}} proposals in all. There are {{concepts}} shared concepts, after 12 near-duplicates were merged as aliases.</p>
 {{SRC_CORPUS}}
 
 <h3>Sources and editions</h3>
@@ -289,11 +289,12 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <h3 id="wave-agreement">Joint sound rate by wave</h3>
 <p>A link counts as jointly sound when both independent graders accept it. The denominator includes every proposal and excludes hidden controls. Wave 30 retained its completed Astra G1 returns. From Wave 31, Opus and Gemini grade links under a marking rule that limits each claim to what words in both passages establish.</p>
 <div class="tw"><table>
-<thead><tr><th>Wave</th><th>Book</th><th>G1 / G2</th><th class="n">Jointly sound</th><th class="n">Sound κ</th><th class="n">Controls<br>sound decision</th><th class="n">Controls<br>exact grade</th></tr></thead>
+<thead><tr><th>Wave and grading round</th><th>Book</th><th>G1 / G2</th><th class="n">Jointly sound</th><th class="n">Sound κ</th><th class="n">Pooled κ<br>(rating pairs)</th><th class="n">Controls<br>sound decision</th><th class="n">Controls<br>exact grade</th><th class="n">Published</th><th class="n">Queued</th></tr></thead>
 <tbody>{{WAVE_AGREEMENT_ROWS}}</tbody>
 </table></div>
-<p>Each control column gives G1’s count first and G2’s second. A wave passes when pooled sound κ reaches 0.5, joint sound reaches 20%, and each grader matches the known sound decision on all but at most one control.</p>
-<p class="src">Figures come from each wave’s <code>gate.json</code> and <code>models.json</code>. The <a href="wave29-model-comparison.html#opus-neon">Wave 29 comparison</a> records how the new pair graded the same links before the marking rule changed.</p>
+<p>The control columns give Opus’s result first and Gemini’s second from Wave 31. Each must match the known sound decision on all but at most one active control. At least 20% of proposals must be jointly sound. A proposal that one reader calls sound and the other forced or wrong blocks publication of the wave. A sound/weak split goes into the owner’s review queue with both reasons and both passages.</p>
+<p>Pooled κ includes every completed Opus–Gemini proposal rating pair from Wave 31 through the named round. A fresh regrade of the same proposal contributes a second observation. A pooled value below 0.5 after 100 pairs flags the pattern for review. Wave 31 admitted only the 24 links both readers accepted in both gradings of the revised marks. The revised rounds exclude the retired banyan-teacher control from their five active controls.</p>
+<p class="src">The figures come from each run’s <code>gate.json</code> or <code>section4-gate.json</code>, its grader receipts and the wave’s <code>publication.json</code>. The earlier pair comparison is available in the <a href="wave29-model-comparison.html#opus-neon">Wave 29 report</a>.</p>
 </section>
 
 <section id="results">
@@ -312,7 +313,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 {{SRC_GROUPS}}
 
 <h3>6.2 The bridge matrix</h3>
-<p>Each cell is sound links over graded links, in both directions, for a pair of groups. The diagonal is the within-group baseline that a bridge has to beat.</p>
+<p>Each cell gives sound links as a share of the published graded links in both directions for a pair of groups. The diagonal gives the within-group baseline. The wave table above uses all proposals, including those held out of the graph.</p>
 <figure>
 <div class="fig heat">{{HEAT}}</div>
 <figcaption>Ethics and devotional cells include the five kept graphs, which were graded earlier under their own briefs. That is why the ethics diagonal (72%) and the ethics–devotional cell (59%) are high, and they are not directly comparable with the marking-pass cells.</figcaption>

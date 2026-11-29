@@ -16,11 +16,11 @@
   "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1337,
-   "exact": 1302,
-   "exact_pct": 97.4,
-   "kappa_sound": 0.858,
-   "disagreements": 24
+   "grade_pairs": 1351,
+   "exact": 1311,
+   "exact_pct": 97.0,
+   "kappa_sound": 0.838,
+   "disagreements": 25
   },
   "calibration": {
    "links": 192,
@@ -41,11 +41,11 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 790,
-     "exact": 772,
-     "exact_pct": 97.7,
-     "kappa_sound": 0.855,
-     "disagreements": 15
+     "grade_pairs": 804,
+     "exact": 781,
+     "exact_pct": 97.1,
+     "kappa_sound": 0.821,
+     "disagreements": 16
     },
     "calibration": {
      "links": 106,
@@ -60,7 +60,8 @@
     },
     "grader_models": {
      "gpt-6.2-astra": 1066,
-     "gemini-4-neon-high": 2
+     "gemini-4-neon-high": 4,
+     "claude-opus-5-5": 2
     }
    },
    "thiruvisaippa": {
@@ -290,11 +291,11 @@
     "teaches_failed": 1,
     "agreement": {
      "links_graded_more_than_once": 14,
-     "grade_pairs": 14,
-     "exact": 14,
-     "exact_pct": 100.0,
-     "kappa_sound": 1.0,
-     "disagreements": 0
+     "grade_pairs": 28,
+     "exact": 23,
+     "exact_pct": 82.1,
+     "kappa_sound": 0.186,
+     "disagreements": 1
     },
     "calibration": {
      "links": 68,
@@ -16519,8 +16520,8 @@
    "b": "purananuru:106",
    "type": "parallel_domain",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The Tillai petitioners have already placed their leaves and buds at the dancer’s feet when they ask “ஏயுங்கொல்” beside the celestial shower. Kapilar answers the corresponding doubt with “எருக்கம் ஆயினும் ... கடவுள் பேணேம் என்னா,” then uses “ஆங்கு” and “கடவன்” to bind Pāri to welcome even the least imposing people who approach him.",
@@ -16550,11 +16551,63 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave31-regrade",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 13,
+     "reason": "Both texts present a humble vegetal offering to a god. The Tillai worshippers ask whether 'முகிழ்சூழ் இலையும் முகைகளும் ஏயுங்கொல்' beside the karpaka shower. Kapilar asserts that even 'புல்லிலை எருக்கம்' is not refused, 'கடவுள் பேணேம் என்னா'. The Teaches' contrast between the donor's doubt and the god's acceptance holds. The stated type is not a good fit, however. 1080 belongs to the same domain as 106's premise, which is worship. The note does not map 1080 onto the patronage side, Pari's obligation 'கடவன், பாரி கை வண்மையே'. The connection is better described as a shared image used once as a worried question and once as a settled premise."
+    },
+    {
+     "run": "wave31-regrade",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 13,
+     "reason": "The same relation of an exalted recipient accepting a humble offering or petitioner links temple devotion and courtly patronage. At Tillai the worshippers ask whether their simple leaves and buds (இலையும் முகைகளும் ஏயுங்கொல், 1080.2) can suit feet showered with celestial கற்பகம் blossoms, whereas Kapilar treats divine acceptance of humble leaves (புல்லிலை எருக்கம் ஆயினும்... கடவுள் பேணேம் என்னா, 106.2–3) as the settled premise for Pari's duty (கடவன், 106.5) toward weak and foolish suppliants (மடவர் மெல்லியர்). The note and Teaches capture both the cross-domain correspondence and the shift from donor's doubt to patron's obligation."
+    },
+    {
+     "run": "wave31-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 13,
+     "reason": "The worshippers doubt whether their humble offering suits feet showered with celestial flowers. They ask whether 'இலையும் முகைகளும் ஏயுங்கொல்' beside 'கற்பகத்தின் ... மலர்மழை' (1080.2–3). Kapilar's premise answers that doubt: even 'புல்லிலை எருக்கம்', the gods 'பேணேம் என்னா' (106.2–3). He then carries the same relation into patronage, 'கடவன், பாரி கை வண்மையே' (5). The Teaches correctly pairs the offerer's doubt in one text with the receiver's acceptance in the other, which grounds Pari's obligation."
+    },
+    {
+     "run": "wave31-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 13,
+     "reason": "In Thirumurai 11.1080 the Tillai worshippers doubt whether their humble offering of இலையும் முகைகளும் will suit Siva’s feet (ஏயுங்கொல்) beside the immortals’ Kalpaka flower-rain (1080.1–4). In Purananuru 106 Kapilar takes the divine refusal to reject even mean-leaved erukkam (புல்லிலை எருக்கம் ஆயினும்... கடவுள் பேணேம் என்னா, 106.1–3) as his premise for Pari’s bound duty (கடவன்) to welcome weak petitioners (106.3–5), cleanly linking temple devotion and royal patronage while contrasting the giver’s doubt with the recipient’s settled norm."
     }
    ],
    "reasons": [
     "The Tillai petitioners have already placed their leaves and buds at the dancer’s feet when they ask “ஏயுங்கொல்” beside the celestial shower. Kapilar answers the corresponding doubt with “எருக்கம் ஆயினும் ... கடவுள் பேணேம் என்னா,” then uses “ஆங்கு” and “கடவன்” to bind Pāri to welcome even the least imposing people who approach him.",
-    "The Tillai worshippers ask ‘இலையும் முகைகளும் ஏயுங்கொல்’ of the dancer whose feet receive celestial flowers. Kapilar's ‘எருக்கம் ஆயினும் ... கடவுள் பேணேம் என்னா’ answers the analogous doubt and supplies the premise for ‘கடவன், பாரி கை வண்மையே’. A god's willingness to receive a humble offering becomes the measure of a patron's duty to give to a humble visitor."
+    "The Tillai worshippers ask ‘இலையும் முகைகளும் ஏயுங்கொல்’ of the dancer whose feet receive celestial flowers. Kapilar's ‘எருக்கம் ஆயினும் ... கடவுள் பேணேம் என்னா’ answers the analogous doubt and supplies the premise for ‘கடவன், பாரி கை வண்மையே’. A god's willingness to receive a humble offering becomes the measure of a patron's duty to give to a humble visitor.",
+    "Both texts present a humble vegetal offering to a god. The Tillai worshippers ask whether 'முகிழ்சூழ் இலையும் முகைகளும் ஏயுங்கொல்' beside the karpaka shower. Kapilar asserts that even 'புல்லிலை எருக்கம்' is not refused, 'கடவுள் பேணேம் என்னா'. The Teaches' contrast between the donor's doubt and the god's acceptance holds. The stated type is not a good fit, however. 1080 belongs to the same domain as 106's premise, which is worship. The note does not map 1080 onto the patronage side, Pari's obligation 'கடவன், பாரி கை வண்மையே'. The connection is better described as a shared image used once as a worried question and once as a settled premise.",
+    "The same relation of an exalted recipient accepting a humble offering or petitioner links temple devotion and courtly patronage. At Tillai the worshippers ask whether their simple leaves and buds (இலையும் முகைகளும் ஏயுங்கொல், 1080.2) can suit feet showered with celestial கற்பகம் blossoms, whereas Kapilar treats divine acceptance of humble leaves (புல்லிலை எருக்கம் ஆயினும்... கடவுள் பேணேம் என்னா, 106.2–3) as the settled premise for Pari's duty (கடவன், 106.5) toward weak and foolish suppliants (மடவர் மெல்லியர்). The note and Teaches capture both the cross-domain correspondence and the shift from donor's doubt to patron's obligation.",
+    "The worshippers doubt whether their humble offering suits feet showered with celestial flowers. They ask whether 'இலையும் முகைகளும் ஏயுங்கொல்' beside 'கற்பகத்தின் ... மலர்மழை' (1080.2–3). Kapilar's premise answers that doubt: even 'புல்லிலை எருக்கம்', the gods 'பேணேம் என்னா' (106.2–3). He then carries the same relation into patronage, 'கடவன், பாரி கை வண்மையே' (5). The Teaches correctly pairs the offerer's doubt in one text with the receiver's acceptance in the other, which grounds Pari's obligation.",
+    "In Thirumurai 11.1080 the Tillai worshippers doubt whether their humble offering of இலையும் முகைகளும் will suit Siva’s feet (ஏயுங்கொல்) beside the immortals’ Kalpaka flower-rain (1080.1–4). In Purananuru 106 Kapilar takes the divine refusal to reject even mean-leaved erukkam (புல்லிலை எருக்கம் ஆயினும்... கடவுள் பேணேம் என்னா, 106.1–3) as his premise for Pari’s bound duty (கடவன்) to welcome weak petitioners (106.3–5), cleanly linking temple devotion and royal patronage while contrasting the giver’s doubt with the recipient’s settled norm."
    ],
    "within_group": false
   },

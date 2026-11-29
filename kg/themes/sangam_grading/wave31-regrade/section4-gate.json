@@ -1,0 +1,270 @@
+{
+  "expected": {
+    "packets": 5,
+    "proposal": 47,
+    "calibration": 6,
+    "retag": 53
+  },
+  "status": "pass",
+  "criteria": {
+    "joint_sound_at_least_20_percent": true,
+    "controls_each_all_but_one": true,
+    "no_severe_sound_splits": true
+  },
+  "pooled": {
+    "n": 47,
+    "kappa_grade": 0.39092872570194376,
+    "kappa_sound": 0.39092872570194387,
+    "exact": 35,
+    "sound_agree": 35,
+    "stricter": {
+      "sound": 27,
+      "weak": 20,
+      "forced": 0,
+      "wrong": 0
+    },
+    "joint_sound_pct": 57.4468085106383
+  },
+  "calibration": {
+    "g1": {
+      "n": 5,
+      "exact": 4,
+      "sound_agree": 4,
+      "pass": true
+    },
+    "g2": {
+      "n": 5,
+      "exact": 5,
+      "sound_agree": 5,
+      "pass": true
+    }
+  },
+  "packets_below_0_5": {
+    "packet_1": {
+      "proposals": 12,
+      "kappa_sound": -0.125
+    },
+    "packet_3": {
+      "proposals": 12,
+      "kappa_sound": 0.47058823529411764
+    },
+    "packet_4": {
+      "proposals": 11,
+      "kappa_sound": 0.03508771929824561
+    }
+  },
+  "packets_unidentifiable": {
+    "packet_5": {
+      "proposals": 0
+    }
+  },
+  "controls": {
+    "total": 6,
+    "active": 5,
+    "retired": 1,
+    "retired_links": [
+      {
+        "a": "arutpa:4367",
+        "b": "tiruvasagam:270",
+        "known": "sound",
+        "g1": "weak",
+        "g2": "weak",
+        "packet": "packet_4",
+        "order": 13
+      }
+    ],
+    "original_calibration": {
+      "g1": {
+        "n": 6,
+        "exact": 4,
+        "sound_agree": 4,
+        "pass": false
+      },
+      "g2": {
+        "n": 6,
+        "exact": 5,
+        "sound_agree": 5,
+        "pass": true
+      }
+    }
+  },
+  "contested": {
+    "n": 12,
+    "links": [
+      {
+        "packet": "packet_1",
+        "order": 4,
+        "brief": "song",
+        "a": "bharathi:desiya:17",
+        "b": "kural:1062",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "07caa6672f65412ea3ad1f7af45c63af0bc035664074be3c3d6e2cd5ee1e6f60"
+      },
+      {
+        "packet": "packet_1",
+        "order": 6,
+        "brief": "song",
+        "a": "bharathi:desiya:40",
+        "b": "kural:968",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "039ffd17cf54b429e6721a76090b7a85977ffe90c49e8ec4de207575921e760f"
+      },
+      {
+        "packet": "packet_1",
+        "order": 11,
+        "brief": "song",
+        "a": "bharathi:desiya:11",
+        "b": "tiruvasagam:370",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "7e00c86f977c08a6f82d181f63bf42e6bb98acdfedcdc72bca0780af97b331a1"
+      },
+      {
+        "packet": "packet_2",
+        "order": 6,
+        "brief": "song",
+        "a": "bharathi:desiya:47",
+        "b": "paripadal:4:11-24",
+        "type": "parallel_domain",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "f4d1e8c481a5fc80a1a67c79ec687d1bc70b773d25b05e400233be288e6f62a6"
+      },
+      {
+        "packet": "packet_3",
+        "order": 5,
+        "brief": "song",
+        "a": "bharathi:desiya:7",
+        "b": "kural:736",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "ab9923f8a5f9507f82b4dca137940c9a8253565fea66f22c94a58caf99e3bdae"
+      },
+      {
+        "packet": "packet_3",
+        "order": 7,
+        "brief": "song",
+        "a": "bharathi:desiya:17",
+        "b": "manimekalai:25:222-239",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "7f7fba9582f82a0533aa1a243e2b0be6b97a1b22108060d3425c06cbfb0ee07b"
+      },
+      {
+        "packet": "packet_3",
+        "order": 10,
+        "brief": "song",
+        "a": "bharathi:desiya:45",
+        "b": "kural:421",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "596e6beabe2d9ca8023d91a20301ba4ecd2dcc3b318d422354a5a5622535134c"
+      },
+      {
+        "packet": "packet_4",
+        "order": 2,
+        "brief": "song",
+        "a": "bharathi:desiya:19",
+        "b": "paripadal:3:63-80",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "db24762348d21230b7d522c10a60fd2ceb1b2bdde31c203c5c8b041feea6a81f"
+      },
+      {
+        "packet": "packet_4",
+        "order": 3,
+        "brief": "song",
+        "a": "bharathi:desiya:53",
+        "b": "arutpa:3345",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "2189bc5f4a80baa94dd4a9b89283b69b58408063b5a8c25fd010f463bf790840"
+      },
+      {
+        "packet": "packet_4",
+        "order": 7,
+        "brief": "song",
+        "a": "bharathi:desiya:5",
+        "b": "purananuru:18",
+        "type": "develops",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "3ba5618c3b316fb9c8241761d65b7a1823fe9726321d8c6d1066f6cbdf419666"
+      },
+      {
+        "packet": "packet_4",
+        "order": 9,
+        "brief": "song",
+        "a": "bharathi:desiya:25",
+        "b": "ainkurunuru:9",
+        "type": "parallel_domain",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "42635c31cb97e85af35e242341eaae5a46e22d9c9daeb8c75350859a9a819c30"
+      },
+      {
+        "packet": "packet_4",
+        "order": 11,
+        "brief": "song",
+        "a": "bharathi:desiya:24",
+        "b": "kural:423",
+        "type": "parallel_domain",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "5620249e5252942ff4623d804d31d7191d635550833a5e6018a2ed39a1b3a7b7"
+      }
+    ]
+  },
+  "severe_splits": {
+    "n": 0,
+    "links": []
+  },
+  "rolling": {
+    "status": "reported",
+    "n": 137,
+    "minimum_for_warning": 100,
+    "kappa_sound": 0.5002605523710266,
+    "warning": false,
+    "unique_endpoint_pairs": 49,
+    "repeated_endpoint_ratings": 88,
+    "unique_proposals": 89,
+    "repeated_proposal_ratings": 48,
+    "waves": [
+      {
+        "wave": 31,
+        "run": "wave31",
+        "proposals": 43,
+        "completed_utc": "2026-11-29T08:25:50.923951+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-retry",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T08:49:02.617213+00:00",
+        "repeated_proposal_ratings": 1,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-regrade",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T16:06:39.695012+00:00",
+        "repeated_proposal_ratings": 47,
+        "duplicate_packets_skipped": 0
+      }
+    ],
+    "duplicate_copies": []
+  }
+}

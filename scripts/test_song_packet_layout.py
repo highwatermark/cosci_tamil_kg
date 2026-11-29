@@ -48,6 +48,16 @@ def render_fixture(pilot=False, **options):
 
 
 class PacketBudgetTest(unittest.TestCase):
+    def test_wave32_controls_use_agreed_external_ballots(self):
+        grading = packets.THEMES / "sangam_grading"
+        pool = packets.agreed_controls.pools(grading, 32, random.Random(32), packets.public_link_field)
+        for grade, expected in (("sound", (29, 24)), ("weak", (19, 7))):
+            origins = [e["_control_fields"]["calibration_source"] for e in pool[grade]]
+            self.assertEqual(origins.count("wave31-regrade"), expected[1])
+            self.assertEqual(sum(source.startswith("wave29/") for source in origins), expected[0])
+            self.assertTrue(origins[-1].startswith("wave29/"))
+            self.assertNotIn(("arutpa:4367", "tiruvasagam:270"), [(e["s"], e["o"]) for e in pool[grade]])
+
     def test_legacy_default_fingerprint(self):
         files, key, _ = render_fixture()
         digest = hashlib.sha256()

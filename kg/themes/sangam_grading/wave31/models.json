@@ -1,0 +1,750 @@
+{
+  "marker": {
+    "bharathi": {
+      "11": "gpt-6.2-astra",
+      "12": "gpt-6.2-astra",
+      "13": "gpt-6.2-astra",
+      "14": "gpt-6.2-astra",
+      "15": "gpt-6.2-astra",
+      "16": "gpt-6.2-astra",
+      "17": "gpt-6.2-astra",
+      "18": "gpt-6.2-astra",
+      "19": "gpt-6.2-astra",
+      "20": "gpt-6.2-astra",
+      "21": "gpt-6.2-astra"
+    }
+  },
+  "marker_effort": "high",
+  "graders": {
+    "g1": "claude-opus-5-5",
+    "g2": "gemini-4-neon-high"
+  },
+  "grader_effort": {
+    "g1": "high",
+    "g2": "high"
+  },
+  "marker_sessions": [
+    {
+      "chapters": [
+        11,
+        12
+      ],
+      "book": "bharathi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "native subagent",
+      "usage": null,
+      "elapsed_seconds": null
+    },
+    {
+      "chapters": [
+        13
+      ],
+      "book": "bharathi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22652-bcd8-7ad2-af1e-ec84a7f97051",
+      "usage": {
+        "input_tokens": 827653,
+        "cached_input_tokens": 779264,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8965,
+        "reasoning_output_tokens": 1187
+      },
+      "elapsed_seconds": 286.772,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        14
+      ],
+      "book": "bharathi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22652-bcd8-7f62-8f0f-2002805f9bd4",
+      "usage": {
+        "input_tokens": 651430,
+        "cached_input_tokens": 576128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7484,
+        "reasoning_output_tokens": 786
+      },
+      "elapsed_seconds": 229.147,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        15
+      ],
+      "book": "bharathi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22652-bcd8-7620-a2b1-5e9be8fa5d5f",
+      "usage": {
+        "input_tokens": 535683,
+        "cached_input_tokens": 487168,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7660,
+        "reasoning_output_tokens": 1206
+      },
+      "elapsed_seconds": 221.383,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        16
+      ],
+      "book": "bharathi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22652-f776-7022-88c6-0b188eff1eee",
+      "usage": {
+        "input_tokens": 594020,
+        "cached_input_tokens": 553984,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6619,
+        "reasoning_output_tokens": 973
+      },
+      "elapsed_seconds": 196.193,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        17
+      ],
+      "book": "bharathi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "native subagent",
+      "usage": null,
+      "elapsed_seconds": null
+    },
+    {
+      "chapters": [
+        18
+      ],
+      "book": "bharathi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22652-f776-7b51-acc5-4e34aeb19dbb",
+      "usage": {
+        "input_tokens": 661968,
+        "cached_input_tokens": 618880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7891,
+        "reasoning_output_tokens": 894
+      },
+      "elapsed_seconds": 238.48,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    },
+    {
+      "chapters": [
+        19
+      ],
+      "book": "bharathi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "native subagent",
+      "usage": null,
+      "elapsed_seconds": null
+    },
+    {
+      "chapters": [
+        20,
+        21
+      ],
+      "book": "bharathi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "worker": "codex exec",
+      "session_id": "01a22652-f776-7c23-9546-e36aa0465d8c",
+      "usage": {
+        "input_tokens": 987983,
+        "cached_input_tokens": 950144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12302,
+        "reasoning_output_tokens": 2330
+      },
+      "elapsed_seconds": 354.733,
+      "elapsed_basis": "Approximate, local worker log creation to final modification."
+    }
+  ],
+  "grader_sessions": [
+    {
+      "role": "g1",
+      "session_id": "cb1e84e9-81ed-43f9-8f87-c1b5092c83fe",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T08:11:19.248673+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_1.md": "4271180d7cde88e2098f117fdc4307001b6f422c7011d5ea5801b22af6d7cb61"
+      },
+      "output_sha256": "82f60ee6786aa4b73092765c4ba95016fc0e356bc11211704caa7a55d44326b8",
+      "provider_output_sha256": "07c123727afcae36706660715a6a97e77721559ec201045c2308798e144c59e6",
+      "items": {
+        "links": 13,
+        "songs": 9
+      },
+      "packet": 1,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 15756,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 49556,
+          "thinkingTokens": 9866,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 49556,
+          "webSearchRequests": 0,
+          "costUSD": 0.711576
+        }
+      },
+      "client_result_id": "4b2b26f7-6dab-4175-945a-2944cd7de25c",
+      "client_duration_ms": 142988,
+      "elapsed_seconds": 143.691,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 49556,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 15756,
+        "output_tokens_details": {
+          "thinking_tokens": 9866
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 49556,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 15756,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 49556,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 49556
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "88e0fa54bc966c15b556e5f75ff91946f40be8445c5eb7cd0210845da079b509",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "ac8e588c-d259-4ae1-96dd-0497db2190fa",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T08:11:19.248508+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_2.md": "62803867e4c7be324145bafa303ae2a80b3bcd8ecb99063daf438376152e6bcd"
+      },
+      "output_sha256": "d2eda07165420601e2caf48cec887f7220be3d8e398e74ba816f89634e9d13b6",
+      "provider_output_sha256": "8a3a77c72b93c0d3fadfe6001c0fd73db084537878ffc0e097823f3cc8e3ebb1",
+      "items": {
+        "links": 12,
+        "songs": 11
+      },
+      "packet": 2,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 16307,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 51609,
+          "thinkingTokens": 10617,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 51609,
+          "webSearchRequests": 0,
+          "costUSD": 0.73902
+        }
+      },
+      "client_result_id": "f8716c6d-4b53-402b-b0cf-3a129de68223",
+      "client_duration_ms": 151108,
+      "elapsed_seconds": 151.79,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 51609,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 16307,
+        "output_tokens_details": {
+          "thinking_tokens": 10617
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 51609,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 16307,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 51609,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 51609
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "55166fe48ad8804ffa385552d6a44d312aee3c3497c4a88856818f4540eeb3fb",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "6afa8461-b861-4eaa-a8d5-ab78ce66c1d6",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T08:11:19.248531+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_3.md": "5807af5b78b3c93248a5acb41d99377000abdfffd496a686caef03e7cbb68b3f"
+      },
+      "output_sha256": "f44f9edbb03f783d140debdfde9b90233476ff18e9793004677eee745b15fbc2",
+      "provider_output_sha256": "346c50ef509e983845260f00be733d27f372807a732fd2e7ee4ff1d47d02181d",
+      "items": {
+        "links": 13,
+        "songs": 9
+      },
+      "packet": 3,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 16338,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 47741,
+          "thinkingTokens": 10143,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 47741,
+          "webSearchRequests": 0,
+          "costUSD": 0.708696
+        }
+      },
+      "client_result_id": "8f48299b-d408-46ad-820d-cd69f02171dd",
+      "client_duration_ms": 149661,
+      "elapsed_seconds": 150.386,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 47741,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 16338,
+        "output_tokens_details": {
+          "thinking_tokens": 10143
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 47741,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 16338,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 47741,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 47741
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "04934596b6fe5ac141ffcf92ee90d8bf08425abb4ea62d6f0865625e2cc74371",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "ac3a0b04-c519-4e96-bbb7-be402a3ad9ca",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T08:14:11.638756+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_5.md": "5e4e75f37851eaef178cfea6be07f20775639badde17776e29a3c7a48735dec7"
+      },
+      "output_sha256": "c56d1dbf1ff2886f013033fe835593eded10af57b1f63cfddd2047f889380050",
+      "provider_output_sha256": "6f86c084f2e42fbaef98a2f0241a0928f2699ed3568e9bec30125fc28d263b59",
+      "items": {
+        "links": 0,
+        "songs": 13
+      },
+      "packet": 5,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 6980,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 20731,
+          "thinkingTokens": 3852,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 20731,
+          "webSearchRequests": 0,
+          "costUSD": 0.305456
+        }
+      },
+      "client_result_id": "40310d33-7914-4e13-a352-42df963bf580",
+      "client_duration_ms": 61510,
+      "elapsed_seconds": 61.934,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 20731,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6980,
+        "output_tokens_details": {
+          "thinking_tokens": 3852
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 20731,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6980,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 20731,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 20731
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "fce6bb3b1bb0b52671a3dcd0fa9c1c1b16ad490ec925baddf2fcb28ae51b322c",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "1c420c54-f1cd-4a1e-8d06-437888061dba",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T08:11:19.537785+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_1.md": "4271180d7cde88e2098f117fdc4307001b6f422c7011d5ea5801b22af6d7cb61"
+      },
+      "output_sha256": "bba00a204ee972bb334f0cea2440edc5a5f541303555c0aad02818e8fe2a2482",
+      "provider_output_sha256": "71c0946251b4fe25f91eb5528d8b55c4cdf21c67e05e88a6e6b2ed89bf0976fc",
+      "items": {
+        "links": 13,
+        "songs": 9
+      },
+      "packet": 1,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "1c5db1be578a3a93b8db27ee51b5616dc217ca18876a2d7066806a79e870c3d8"
+      },
+      "client_duration_seconds": 323.893836,
+      "elapsed_seconds": 326.891,
+      "usage": {
+        "input_tokens": 30820,
+        "output_tokens": 41725,
+        "thinking_tokens": 36617,
+        "cache_read_tokens": 7982,
+        "total_tokens": 72545
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "1c5db1be578a3a93b8db27ee51b5616dc217ca18876a2d7066806a79e870c3d8",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g1",
+      "session_id": "7edaf046-7e8b-4930-892f-6f2082505021",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T08:14:11.638744+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_4.md": "3a2176a17b578593ec99b9691d54abe85d40b0b9518777a21c3366f7b711c855"
+      },
+      "output_sha256": "3f34fec7fb4191fac2412046612b2e1355e4b200e916fc86bcb1d0f1b3661c84",
+      "provider_output_sha256": "1ed01085e4721f905e64f4c92f5a5e5743ea32c10669181f0a2e005aeca119c0",
+      "items": {
+        "links": 11,
+        "songs": 11
+      },
+      "packet": 4,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 19828,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 50552,
+          "thinkingTokens": 13707,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 50552,
+          "webSearchRequests": 0,
+          "costUSD": 0.8009839999999999
+        }
+      },
+      "client_result_id": "627b1865-6998-4372-a0f0-053eadd4035c",
+      "client_duration_ms": 185708,
+      "elapsed_seconds": 186.076,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 50552,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 19828,
+        "output_tokens_details": {
+          "thinking_tokens": 13707
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 50552,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 19828,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 50552,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 50552
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "9f50539f5644ed7feedf49a752743f1231b04a648eda3442c11c094cc03fa350",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "41b445a8-d8f7-4e8a-88ea-d5f467a91eef",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T08:11:19.537829+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_2.md": "62803867e4c7be324145bafa303ae2a80b3bcd8ecb99063daf438376152e6bcd"
+      },
+      "output_sha256": "83f435cab7eaa61910b3f8ce8c9791832a85c65edd4e65dfc92dd1caa625f0e2",
+      "provider_output_sha256": "32d7efc2d49cb92c086f9be52ad6735fa01023a8ba691509a75aa5aaacbbe124",
+      "items": {
+        "links": 12,
+        "songs": 11
+      },
+      "packet": 2,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "f8b5c31f13ada2e3066f4b82c5479a1f5fa9c62be348703c8350bf67cbef4f14"
+      },
+      "client_duration_seconds": 418.387776,
+      "elapsed_seconds": 421.488,
+      "usage": {
+        "input_tokens": 39544,
+        "output_tokens": 50321,
+        "thinking_tokens": 45819,
+        "cache_read_tokens": 0,
+        "total_tokens": 89865
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "f8b5c31f13ada2e3066f4b82c5479a1f5fa9c62be348703c8350bf67cbef4f14",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "70d84f3d-5e4c-452f-8ad9-59e0d409909c",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T08:11:19.537668+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_3.md": "5807af5b78b3c93248a5acb41d99377000abdfffd496a686caef03e7cbb68b3f"
+      },
+      "output_sha256": "f9bd23e7a39d0a6fc1fd2cb5736bb91dac0a9feba63f927633fd664ceb5f0c78",
+      "provider_output_sha256": "5a2ef6b3e1ec042e0623ee2b934f63ec521cdfb7b946260293ce0af1fac11709",
+      "items": {
+        "links": 13,
+        "songs": 9
+      },
+      "packet": 3,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "2068589ded05bce9d76b5eab8b35b4d89c03d44d8e34970d222ba741941db2ee"
+      },
+      "client_duration_seconds": 412.679796,
+      "elapsed_seconds": 415.585,
+      "usage": {
+        "input_tokens": 37655,
+        "output_tokens": 52801,
+        "thinking_tokens": 47329,
+        "cache_read_tokens": 0,
+        "total_tokens": 90456
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "2068589ded05bce9d76b5eab8b35b4d89c03d44d8e34970d222ba741941db2ee",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "8d848d07-8ccf-4096-9e8f-b222daa5a473",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T08:17:24.490166+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_4.md": "3a2176a17b578593ec99b9691d54abe85d40b0b9518777a21c3366f7b711c855"
+      },
+      "output_sha256": "9ddac018f004cf04c849eb5e42290b9ff875c769049bd47f1ffb6659d204ab95",
+      "provider_output_sha256": "f05f9e98e4d81101bfa66092210a5d58d11b6c1483aeef3b5cc8b1f8a2c13d37",
+      "items": {
+        "links": 11,
+        "songs": 11
+      },
+      "packet": 4,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "e6b02bd8274f14d9941df83714f19277e889dbec04b70b981781fe300dbcb615"
+      },
+      "client_duration_seconds": 439.611405,
+      "elapsed_seconds": 442.359,
+      "usage": {
+        "input_tokens": 39053,
+        "output_tokens": 55776,
+        "thinking_tokens": 50990,
+        "cache_read_tokens": 0,
+        "total_tokens": 94829
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "e6b02bd8274f14d9941df83714f19277e889dbec04b70b981781fe300dbcb615",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "04e098dc-a169-4de9-9ffb-29e7e36e7b57",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T08:18:32.886951+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_5.md": "5e4e75f37851eaef178cfea6be07f20775639badde17776e29a3c7a48735dec7"
+      },
+      "output_sha256": "ba82f79ec792fa8197910a0f334336a373653e435b996d1af001f3bad04facc1",
+      "provider_output_sha256": "9a4e8aa385f152e830c08495e27464050a5e6ec1cd569432282007ce612a6081",
+      "items": {
+        "links": 0,
+        "songs": 13
+      },
+      "packet": 5,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "6faa66c868e618a09d69ad124892f711a7d4753c7c2296353485ed186844d596"
+      },
+      "client_duration_seconds": 435.352347,
+      "elapsed_seconds": 438.037,
+      "usage": {
+        "input_tokens": 21618,
+        "output_tokens": 50426,
+        "thinking_tokens": 47766,
+        "cache_read_tokens": 0,
+        "total_tokens": 72044
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "6faa66c868e618a09d69ad124892f711a7d4753c7c2296353485ed186844d596",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    }
+  ],
+  "status": "failed-wave"
+}

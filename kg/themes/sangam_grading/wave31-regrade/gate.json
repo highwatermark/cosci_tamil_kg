@@ -1,0 +1,204 @@
+{
+  "expected": {
+    "packets": 5,
+    "proposal": 47,
+    "calibration": 6,
+    "retag": 53
+  },
+  "status": "fail",
+  "criteria": {
+    "pooled_sound_kappa_at_least_0.5": false,
+    "joint_sound_at_least_20_percent": true,
+    "controls_each_all_but_one": false,
+    "no_severe_sound_splits": true
+  },
+  "pooled": {
+    "n": 47,
+    "kappa_grade": 0.39092872570194376,
+    "kappa_sound": 0.39092872570194387,
+    "exact": 35,
+    "sound_agree": 35,
+    "stricter": {
+      "sound": 27,
+      "weak": 20,
+      "forced": 0,
+      "wrong": 0
+    },
+    "joint_sound_pct": 57.4468085106383
+  },
+  "calibration": {
+    "g1": {
+      "n": 6,
+      "exact": 4,
+      "sound_agree": 4,
+      "pass": false
+    },
+    "g2": {
+      "n": 6,
+      "exact": 5,
+      "sound_agree": 5,
+      "pass": true
+    }
+  },
+  "packets_below_0_5": {
+    "packet_1": {
+      "proposals": 12,
+      "kappa_sound": -0.125
+    },
+    "packet_3": {
+      "proposals": 12,
+      "kappa_sound": 0.47058823529411764
+    },
+    "packet_4": {
+      "proposals": 11,
+      "kappa_sound": 0.03508771929824561
+    }
+  },
+  "packets_unidentifiable": {
+    "packet_5": {
+      "proposals": 0
+    }
+  },
+  "contested": {
+    "n": 12,
+    "links": [
+      {
+        "packet": "packet_1",
+        "order": 4,
+        "brief": "song",
+        "a": "bharathi:desiya:17",
+        "b": "kural:1062",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak"
+      },
+      {
+        "packet": "packet_1",
+        "order": 6,
+        "brief": "song",
+        "a": "bharathi:desiya:40",
+        "b": "kural:968",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak"
+      },
+      {
+        "packet": "packet_1",
+        "order": 11,
+        "brief": "song",
+        "a": "bharathi:desiya:11",
+        "b": "tiruvasagam:370",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound"
+      },
+      {
+        "packet": "packet_2",
+        "order": 6,
+        "brief": "song",
+        "a": "bharathi:desiya:47",
+        "b": "paripadal:4:11-24",
+        "type": "parallel_domain",
+        "g1": "weak",
+        "g2": "sound"
+      },
+      {
+        "packet": "packet_3",
+        "order": 5,
+        "brief": "song",
+        "a": "bharathi:desiya:7",
+        "b": "kural:736",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak"
+      },
+      {
+        "packet": "packet_3",
+        "order": 7,
+        "brief": "song",
+        "a": "bharathi:desiya:17",
+        "b": "manimekalai:25:222-239",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak"
+      },
+      {
+        "packet": "packet_3",
+        "order": 10,
+        "brief": "song",
+        "a": "bharathi:desiya:45",
+        "b": "kural:421",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound"
+      },
+      {
+        "packet": "packet_4",
+        "order": 2,
+        "brief": "song",
+        "a": "bharathi:desiya:19",
+        "b": "paripadal:3:63-80",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak"
+      },
+      {
+        "packet": "packet_4",
+        "order": 3,
+        "brief": "song",
+        "a": "bharathi:desiya:53",
+        "b": "arutpa:3345",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound"
+      },
+      {
+        "packet": "packet_4",
+        "order": 7,
+        "brief": "song",
+        "a": "bharathi:desiya:5",
+        "b": "purananuru:18",
+        "type": "develops",
+        "g1": "weak",
+        "g2": "sound"
+      },
+      {
+        "packet": "packet_4",
+        "order": 9,
+        "brief": "song",
+        "a": "bharathi:desiya:25",
+        "b": "ainkurunuru:9",
+        "type": "parallel_domain",
+        "g1": "weak",
+        "g2": "sound"
+      },
+      {
+        "packet": "packet_4",
+        "order": 11,
+        "brief": "song",
+        "a": "bharathi:desiya:24",
+        "b": "kural:423",
+        "type": "parallel_domain",
+        "g1": "weak",
+        "g2": "sound"
+      }
+    ]
+  },
+  "severe_splits": {
+    "n": 0,
+    "links": []
+  },
+  "rolling": {
+    "status": "pending",
+    "minimum_proposals": 100,
+    "n": 47,
+    "kappa_sound": null,
+    "waves": [
+      {
+        "wave": 31,
+        "run": "wave31-regrade",
+        "proposals": 47
+      }
+    ]
+  }
+}

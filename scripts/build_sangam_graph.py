@@ -30,8 +30,12 @@ Edges
 import importlib.util
 import json
 import re
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import merge_sangam_grades as merge
 
 ROOT = Path(__file__).resolve().parent.parent
 THEMES = ROOT / "kg" / "themes"
@@ -91,7 +95,7 @@ def main():
     pending_links = []
     for book in BOOKS:
         _, chapters = bm.load_sangam(book)
-        for path in sorted((THEMES / book).glob("ch*.json")):
+        for path in merge.published_chapters(book, THEMES / book):
             chapter = json.loads(path.read_text(encoding="utf-8"))
             number = chapter["chapter_no"]
             ch = chapters[number]
@@ -213,6 +217,8 @@ def main():
     for book, number, link in pending_links:
         s, o = ref(book, link["a"]), ref(book, link["b"])
         grade = grades.get((s, o), {})
+        if not merge.graph_link(grade, link):
+            continue
         ga, gb = GROUP.get(book_of(s)), GROUP.get(book_of(o))
         edge = {"s": s, "p": link["type"].upper(), "o": o, "note": link["note"], "teaches": link.get("teaches"),
                 "basis": "interpretation", "status": "proposed", "pass": "marking",
@@ -231,6 +237,7 @@ def main():
                 edge["audit_text_issue"] = grade["text_issue"]
         edges.append(edge)
 
+    merge.check_published_edges(grades.values(), BOOKS, edges)
     for kn in karu_nodes.values():
         kn["kind"] = kn["kinds"].most_common(1)[0][0]
         kn["kinds"], kn["roles"], kn["senses"] = dict(kn["kinds"]), dict(kn["roles"]), dict(kn["senses"])

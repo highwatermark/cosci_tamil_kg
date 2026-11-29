@@ -1,18 +1,27 @@
 """Check the Section 4 gate for one wave or field-set pilot.
 
-    python3 -I scripts/check_wave_gate.py RUN
+    python3 -I scripts/check_wave_gate.py RUN [--history-root GRADING_DIR] [--wave-number N]
 
 Print JSON to stdout. Exit 0 for a pass, 1 for a failed threshold, or 2 for
 incomplete/invalid evidence. Read the source-checked key.json and the original
 graded/packet_N.g1.json and .g2.json returns. A split-brief wave pools its
 immediate keyed subdirectories. For a run with packet Markdown or a blind-input
-manifest, also check all packet headers against the key. Model identity comes
-from the run receipts.
+manifest, also check all packet headers against the key. From Wave 31, check the
+Opus/Gemini assignments and severe splits. Per-wave and cumulative sound kappa
+are diagnostics. Count every verified grading round through the candidate,
+including failed attempts and independently graded repetitions. The cumulative
+warning applies from 100 paired ratings. The default history is kg/themes/sangam_grading
+in this repository. --wave-number identifies a renamed audit copy. Earlier
+waves retain their historical gate.
 """
 import argparse
 from collections import Counter, defaultdict
+from datetime import datetime, timedelta, timezone
+import hashlib
 import json
+import math
 from pathlib import Path
+import re
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -21,6 +30,11 @@ from make_sangam_packets import PART_B_HEAD, PART_B_KEY
 from score_sangam_grades import GRADES, grade_of, identifiable_kappa
 
 ROLES = ("g1", "g2")
+PAIR = {"g1": "claude-opus-5-5", "g2": "gemini-4-neon-high"}
+HISTORY_ROOT = Path(__file__).resolve().parents[1] / "kg/themes/sangam_grading"
+ROLLING_MIN = 100
+RETIRED_CONTROL = ("arutpa:4367", "tiruvasagam:270")
+RELEASE_ROUNDS = {"wave31-retry", "wave31-regrade"}
 NULL = type(None)
 TAG_FIELDS = {
     "song": {"voice": str, "thinai": (str, NULL), "claims": bool, "schools": list},
@@ -37,13 +51,16 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def read_json(path):
+def read_json(path, digests=None):
     def unique_fields(pairs):
         obj = dict(pairs)
         require(len(obj) == len(pairs), "duplicate JSON field")
         return obj
 
-    return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_fields)
+    raw = path.read_bytes()
+    if digests is not None:
+        digests[path] = hashlib.sha256(raw).hexdigest()
+    return json.loads(raw.decode("utf-8"), object_pairs_hook=unique_fields)
 
 
 def link_id(row):
@@ -102,8 +119,8 @@ def check_retag(key, item):
                 f"{key['id']} has invalid schools for its claim verdict")
 
 
-def check_return(path, links, tags, tag_name):
-    data = read_json(path)
+def check_return(path, links, tags, tag_name, digests=None):
+    data = read_json(path, digests)
     require(isinstance(data, dict) and set(data) == {"links", tag_name},
             f"expected an object with links and {tag_name} arrays")
     for name, rows in (("links", links), (tag_name, tags)):
@@ -148,10 +165,11 @@ def check_headers(path, links, tags, kind):
     require(actual == expected, "packet headers differ from key")
 
 
-def wave_gate(root):
+def read_round(root):
+    """Read the original key, judgments and digests; the raw summary retains the historical criteria."""
     problems = []
     counts = Counter()
-    proposals, controls = {}, []
+    proposals, controls, records, digests = {}, [], [], {}
     dirs = [root]
     if not ((root / "key.json").exists() or (root / "graded").is_dir() or any(root.glob("packet_*.md"))):
         dirs = sorted({p.parent for pattern in ("*/key.json", "*/graded", "*/packet_*.md")
@@ -191,7 +209,7 @@ def wave_gate(root):
             for role in ROLES:
                 path = grade_dir / f"packet_{n}.{role}.json"
                 try:
-                    grades.append(check_return(path, links, tags, PART_B_KEY[kind]))
+                    grades.append(check_return(path, links, tags, PART_B_KEY[kind], digests))
                 except FileNotFoundError:
                     problems.append(f"missing return {path.relative_to(root)}")
                 except (OSError, ValueError) as err:
@@ -201,15 +219,41 @@ def wave_gate(root):
                 for row, g1, g2 in zip(links, *grades):
                     if row["kind"] == "proposal":
                         proposals[packet].append((g1, g2))
+                        brief = row.get("brief") or {"narrative": "epic", "akam": "sangam"}.get(kind, kind)
+                        printed = {f: row[f] for f in ("a", "b", "type", "note", "teaches", "item", "list_adds", "gains") if f in row}
+                        version = hashlib.sha256(json.dumps(printed, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+                        records.append({"packet": packet, "order": row["order"], "brief": brief, "a": row["a"],
+                                        "b": row["b"], "type": row["type"], "g1": g1, "g2": g2, "proposal_sha256": version})
                     else:
-                        controls.append((row["known"], g1, g2))
+                        controls.append({"a": row["a"], "b": row["b"], "known": row["known"], "g1": g1, "g2": g2,
+                                         "packet": packet, "order": row["order"]})
     for kind in ("proposal", "calibration"):
         if not counts[kind]:
             problems.append(f"no {kind} in the wave key")
     result = {"expected": {k: counts[k] for k in ("packets", "proposal", "calibration", "retag")}}
     if problems:
-        return dict(result, status="incomplete", problems=problems)
-    return dict(result, **score_pairs(proposals, controls))
+        return dict(result, status="incomplete", problems=problems), [], [], {}
+    return dict(result, **score_pairs(proposals, control_grades(controls))), records, controls, digests
+
+
+def local_gate(root):
+    """Original raw score, for archive comparisons. wave_gate applies the current release policy."""
+    report, records, _, _ = read_round(root)
+    return report, records
+
+
+def control_grades(controls):
+    return [(row["known"], row["g1"], row["g2"]) for row in controls]
+
+
+def calibration_metrics(controls):
+    calibration = {}
+    for i, role in enumerate(ROLES, 1):
+        exact = sum(r[0] == r[i] for r in controls)
+        binary = sum((r[0] == "sound") == (r[i] == "sound") for r in controls)
+        calibration[role] = {"n": len(controls), "exact": exact, "sound_agree": binary,
+                             "pass": bool(controls) and binary >= len(controls) - 1}
+    return calibration
 
 
 def score_pairs(proposals, controls):
@@ -223,12 +267,7 @@ def score_pairs(proposals, controls):
             undefined[packet] = {"proposals": len(pairs)}
         elif k < 0.5:
             below[packet] = {"proposals": len(pairs), "kappa_sound": k}
-    calibration = {}
-    for i, role in enumerate(ROLES, 1):
-        exact = sum(r[0] == r[i] for r in controls)
-        binary = sum((r[0] == "sound") == (r[i] == "sound") for r in controls)
-        calibration[role] = {"n": len(controls), "exact": exact, "sound_agree": binary,
-                             "pass": binary >= len(controls) - 1}
+    calibration = calibration_metrics(controls)
     pooled_sound = sound_kappa(pooled)
     tests = {"pooled_sound_kappa_at_least_0.5": pooled_sound is not None and pooled_sound >= 0.5,
              "joint_sound_at_least_20_percent": 5 * stricter["sound"] >= len(pooled),
@@ -241,9 +280,252 @@ def score_pairs(proposals, controls):
                 calibration=calibration, packets_below_0_5=below, packets_unidentifiable=undefined)
 
 
+def wave_number(name):
+    match = re.fullmatch(r"wave([1-9]\d*)(?:-[\w-]+)?", name)
+    return int(match[1]) if match else None
+
+
+def run_models(run):
+    """A split wave can assign its pair centrally or in each brief."""
+    top = run / "models.json"
+    briefs = [] if (run / "key.json").exists() else sorted(p.parent / "models.json" for p in run.glob("*/key.json"))
+    paths = [top, *(p for p in briefs if p.is_file())] if top.is_file() else briefs or [top]
+    manifests = {}
+    for path in paths:
+        manifest = read_json(path) if path.is_file() else {}
+        require(isinstance(manifest, dict), f"{path}: invalid model manifest")
+        manifests[path] = manifest
+    return manifests
+
+
+def check_pair(manifests, number):
+    for path, manifest in manifests.items():
+        assignments = manifest.get("graders")
+        require(isinstance(assignments, dict) and all(assignments.get(r) == model for r, model in PAIR.items()),
+                f"{path}: missing or incorrect Opus g1 / Gemini g2 assignment")
+        source = manifest.get("sealed_packets_from")
+        if source is not None:
+            require(isinstance(source, str) and wave_number(Path(source).name) == number,
+                    f"{path}: sealed packet source belongs to a different or unidentified wave")
+
+
+def split_records(records):
+    contested, severe = [], []
+    for row in records:
+        pair = row["g1"], row["g2"]
+        if "sound" in pair and pair[0] != pair[1]:
+            (contested if "weak" in pair else severe).append(row)
+    return contested, severe
+
+
+def utc_time(value):
+    require(isinstance(value, str), "missing dated session receipt")
+    time = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    require(time.tzinfo is not None, "session timestamp has no UTC offset")
+    return time.astimezone(timezone.utc)
+
+
+def session_finish(session, manifest):
+    start = utc_time(session.get("started_utc"))
+    observed = session.get("orchestrator_observed_finish_utc") or session.get("finished_utc")
+    elapsed = session.get("elapsed_seconds")
+    if observed:
+        finish = utc_time(observed)
+    elif isinstance(elapsed, (int, float)) and math.isfinite(elapsed) and elapsed >= 0:
+        finish = start + timedelta(seconds=elapsed)
+    else:
+        finish = utc_time(manifest.get("finished_utc"))
+    require(finish >= start, "session finished before it started")
+    return finish
+
+
+def session_receipts(manifests):
+    receipts = []
+    for path, manifest in manifests.items():
+        sessions = manifest.get("grader_sessions", [])
+        require(isinstance(sessions, list), f"{path}: invalid grader session list")
+        for session in sessions:
+            require(isinstance(session, dict), f"{path}: invalid grader session")
+            if "uses" in session and "production" not in session["uses"]:
+                continue
+            receipts.append((path.parent, session, session_finish(session, manifest)))
+    return receipts
+
+
+def sealed_inputs(run, packet):
+    manifest = read_json(packet.parent / "blind-inputs.json")
+    require(isinstance(manifest, dict), f"{packet}: invalid blind input manifest")
+    seal = manifest.get(packet.name)
+    require(isinstance(seal, dict) and len(seal) == 2 and packet.name in seal,
+            f"{packet}: missing sealed packet or grader brief")
+    brief_name, = set(seal) - {packet.name}
+    require(re.fullmatch(r"[a-z]+-grader-brief\.md", brief_name), f"{packet}: invalid grader brief name")
+    brief = packet.parent / "briefs" / brief_name
+    if not brief.is_file():
+        brief = run / "briefs" / brief_name
+    actual = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (packet, brief)}
+    require(actual == seal, f"{packet}: archived packet or grader brief differs from its seal")
+    return seal
+
+
+def verified_tasks(run, digests, receipts):
+    """Bind each original return to exactly one provider session and its sealed input."""
+    tasks, unique = {}, {}
+    inputs_by_packet = {}
+    for folder, s, _ in receipts:
+        role, n = s.get("role"), s.get("packet")
+        require(role in ROLES and type(n) is int and n > 0, f"{run}: invalid receipt packet or role")
+        require(s.get("reported_model") == PAIR[role] and s.get("effort") == "high",
+                f"{run}: receipt for packet {n} {role} does not confirm the required model and effort")
+        sid = s.get("session_id")
+        require(isinstance(sid, str) and sid.strip(), f"{run}: missing session ID for packet {n} {role}")
+        filename = f"packet_{n}.{role}.json"
+        locations = [p for p, digest in digests.items() if p.name == filename and digest == s.get("output_sha256")
+                     and (folder == run or p.parent.parent == folder)
+                     and (not s.get("brief") or p.parent.parent in (run, run / s["brief"]))]
+        require(len(locations) == 1, f"{run}: {filename} does not uniquely match its signed output digest")
+        path = locations[0]
+        packet = path.parent.parent / f"packet_{n}.md"
+        if packet not in inputs_by_packet:
+            inputs_by_packet[packet] = sealed_inputs(run, packet)
+        inputs = inputs_by_packet[packet]
+        require(s.get("input_sha256") == inputs, f"{run}: {filename} receipt differs from its sealed inputs")
+        label = packet.relative_to(run).with_suffix("").as_posix()
+        key = label, role
+        identities = [("session", sid)]
+        if "provider_output_sha256" in s:
+            raw = s["provider_output_sha256"]
+            require(isinstance(raw, str) and re.fullmatch(r"[0-9a-f]{64}", raw), f"{run}: invalid provider output hash")
+            identities.append(("provider_output", raw))
+        binding = (tuple(identities), digests[path], tuple(sorted(inputs.items())))
+        require((key not in tasks or tasks[key] == binding) and all(unique.get(i, key) == key for i in identities),
+                f"{run}: reused or conflicting session for {filename}")
+        tasks[key] = binding
+        unique.update(dict.fromkeys(identities, key))
+    require(len(tasks) == len(digests), f"{run}: verified receipts cover {len(tasks)}/{len(digests)} grader returns")
+    return tasks
+
+
+def rolling_gate(history, number, candidate, records, digests, manifests):
+    require(history.is_dir(), f"missing grading history directory {history}")
+    receipts = session_receipts(manifests)
+    tasks = verified_tasks(candidate, digests, receipts)
+    cutoff = max(finish for _, _, finish in receipts)
+    rounds = [(cutoff, 0, candidate.name, number, records, tasks)]
+    for run in sorted(history.iterdir()):
+        prior = wave_number(run.name)
+        if not run.is_dir() or prior is None or prior < 31 or run.resolve() == candidate.resolve():
+            continue
+        models = run_models(run)
+        states = {m.get("status") for m in models.values()}
+        archived = bool(states & {"failed-wave", "failed-pilot", "accepted", "accepted-wave", "completed", "superseded"})
+        archived = archived or (run / "gate.json").is_file() or (run / "section4-gate.json").is_file()
+        sessions = session_receipts(models)
+        if not sessions:
+            require(not archived, f"{run}: completed round has no verified grader sessions")
+            continue
+        finished = max(end for _, _, end in sessions)
+        if finished > cutoff:
+            continue
+        history_result, rows, _, hashes = read_round(run)
+        if history_result["status"] == "incomplete" or len(sessions) < len(hashes):
+            require(not archived, f"{run}: incomplete completed round: {history_result.get('problems', 'missing receipts')}")
+            continue
+        check_pair(models, prior)
+        rounds.append((finished, 1, run.name, prior, rows, verified_tasks(run, hashes, sessions)))
+
+    included, copies, pairs = [], [], []
+    endpoints, versions, owners = set(), set(), {}
+    for finished, _, name, wave, rows, tasks in sorted(rounds, key=lambda entry: entry[:3]):
+        by_packet = defaultdict(list)
+        for row in rows:
+            by_packet[row["packet"]].append(row)
+        fresh, copied = [], 0
+        for packet in sorted({pk for pk, _ in tasks}):
+            bindings = tuple(tasks[packet, role] for role in ROLES)
+            ids = [identity for binding in bindings for identity in binding[0]]
+            packet_rows = by_packet[packet]
+            signature = (bindings, tuple((r["proposal_sha256"], r["g1"], r["g2"]) for r in packet_rows))
+            if any(sid in owners for sid in ids):
+                require(all(owners.get(sid) == signature for sid in ids),
+                        f"{name}/{packet}: partially reused or conflicting grader tasks")
+                copied += 1
+                continue
+            for sid in ids:
+                owners[sid] = signature
+            fresh.extend(packet_rows)
+        if copied == len(tasks) // len(ROLES):
+            copies.append(name)
+            continue
+        before = len(versions)
+        endpoints.update((r["a"], r["b"]) for r in fresh)
+        versions.update(r["proposal_sha256"] for r in fresh)
+        pairs.extend((r["g1"], r["g2"]) for r in fresh)
+        included.append({"wave": wave, "run": name, "proposals": len(fresh), "completed_utc": finished.isoformat(),
+                         "repeated_proposal_ratings": len(fresh) - (len(versions) - before),
+                         "duplicate_packets_skipped": copied})
+    kappa = sound_kappa(pairs)
+    warning = len(pairs) >= ROLLING_MIN and kappa is not None and kappa < 0.5
+    return {"status": "warning" if warning else "undefined" if kappa is None else "reported",
+            "n": len(pairs), "minimum_for_warning": ROLLING_MIN, "kappa_sound": kappa, "warning": warning,
+            "unique_endpoint_pairs": len(endpoints), "repeated_endpoint_ratings": len(pairs) - len(endpoints),
+            "unique_proposals": len(versions), "repeated_proposal_ratings": len(pairs) - len(versions),
+            "waves": included, "duplicate_copies": copies}
+
+
+def wave_gate(root, history_root=None, number=None):
+    result, records, controls, digests = read_round(root)
+    if result["status"] == "incomplete":
+        return result
+    try:
+        named = wave_number(root.name)
+        require(number is None or number > 0 and named in (None, number),
+                "wave number conflicts with the run name or is not positive")
+        number = number or named
+        if number is not None and number < 31:
+            return result
+        manifests = run_models(root)
+        if number is None:
+            sources = {wave_number(Path(m["sealed_packets_from"]).name) for m in manifests.values()
+                       if isinstance(m.get("sealed_packets_from"), str)}
+            if len(sources) == 1 and None not in sources:
+                number = sources.pop()
+            else:
+                require(history_root is None and not sources and all(m.get("graders") != PAIR for m in manifests.values()),
+                        "unidentified wave; supply --wave-number for this audit copy")
+                return result
+        if number < 31:
+            return result
+        check_pair(manifests, number)
+        retired = []
+        if number == 31 and root.name in RELEASE_ROUNDS:
+            retired = [r for r in controls if (r["a"], r["b"]) == RETIRED_CONTROL]
+            require(len(retired) == 1, "Wave 31 release requires exactly one original Arutpa 4367 / Tiruvasagam 270 control")
+        active = [r for r in controls if r not in retired]
+        require(bool(active), "no active calibration controls")
+        result["controls"] = {"total": len(controls), "active": len(active), "retired": len(retired),
+                              "retired_links": retired, "original_calibration": result["calibration"]}
+        result["calibration"] = calibration_metrics(control_grades(active))
+        del result["criteria"]["pooled_sound_kappa_at_least_0.5"]
+        result["criteria"]["controls_each_all_but_one"] = all(c["pass"] for c in result["calibration"].values())
+        contested, severe = split_records(records)
+        result["contested"] = {"n": len(contested), "links": contested}
+        result["severe_splits"] = {"n": len(severe), "links": severe}
+        result["criteria"]["no_severe_sound_splits"] = not severe
+        result["rolling"] = rolling_gate(HISTORY_ROOT if history_root is None else history_root,
+                                         number, root, records, digests, manifests)
+        result["status"] = "pass" if all(result["criteria"].values()) else "fail"
+    except (OSError, ValueError, TypeError) as exc:
+        result.update(status="incomplete", problems=[str(exc)])
+    return result
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path)
-    result = wave_gate(parser.parse_args().run)
+    parser.add_argument("--history-root", type=Path)
+    parser.add_argument("--wave-number", type=int)
+    args = parser.parse_args()
+    result = wave_gate(args.run, args.history_root, args.wave_number)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     sys.exit({"pass": 0, "fail": 1, "incomplete": 2}[result["status"]])

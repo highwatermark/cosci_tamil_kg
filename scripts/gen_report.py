@@ -296,34 +296,45 @@ def corpus_row(group, row):
 
 def wave_agreement_rows():
     root = Path(R, 'kg/themes/sangam_grading')
-    labels = {'gpt-6.2-astra': 'Astra 6.2', 'claude-opus-5-5': 'Opus 5.5',
-              'gemini-4-neon-high': 'Gemini 4 Neon'}
-    waves = []
-    for path in root.glob('wave*/gate.json'):
-        run = path.parent
-        number = run.name[4:].partition('-')[0]
-        if not number.isdigit() or int(number) < 30:
+    names = {'gpt-6.2-astra': 'Astra 6.2', 'claude-opus-5-5': 'Opus 5.5',
+             'gemini-4-neon-high': 'Gemini 4 Neon'}
+    publications = {p.parent.name: J(p) for p in root.glob('wave*/publication.json')}
+    released = {p['wave'] for p in publications.values() if p['status'] == 'accepted'}
+    rows = []
+    for run in root.glob('wave*'):
+        num, _, suffix = run.name[4:].partition('-')
+        if not num.isdigit() or not (run.name == 'wave30' or int(num) in released):
+            continue
+        path = run / 'section4-gate.json'
+        if not path.is_file():
+            path = run / 'gate.json'
+        if not path.is_file():
             continue
         gate = J(path)
-        transition = run.name == 'wave30'
-        if not transition and gate['status'] != 'pass':
+        if gate.get('status') not in ('pass', 'fail'):
             continue
-        grades = gate['pooled']
-        assignments = J(run / 'models.json')
-        models = assignments['graders']
-        graders = ' / '.join(e(labels.get(models[role], models[role])) for role in ('g1', 'g2'))
+        publication = publications.get(run.name, {})
+        manifests = [run / 'models.json'] if (run / 'models.json').is_file() else sorted(run.glob('*/models.json'))
+        books = sorted({book for m in manifests for book in J(m)['marker']})
+        pair = J(manifests[0])['graders']
+        graders = ' / '.join(names.get(pair[role], pair[role]) for role in ('g1', 'g2'))
+        label = num + ((' · ' + suffix.replace('-', ' ')) if suffix else '')
         controls = [gate['calibration'][role] for role in ('g1', 'g2')]
-        binary = ' · '.join(f'{c["sound_agree"]}/{c["n"]}' for c in controls)
-        exact = ' · '.join(f'{c["exact"]}/{c["n"]}' for c in controls)
-        label = run.name.removeprefix('wave').replace('-pilot', ' pilot')
-        books = ', '.join(e(atlas['books'][b]['name']) if b in atlas['books'] else e(b)
-                          for b in assignments['marker'])
-        row = (f'<tr><td>{e(label)}</td><td>{books}</td><td>{graders}</td>'
-               f'<td class="n">{grades["stricter"]["sound"]}/{grades["n"]} ({grades["joint_sound_pct"]:.1f}%)</td>'
-               f'<td class="n">{metric(grades["kappa_sound"], 3)}</td><td class="n">{binary}</td>'
-               f'<td class="n">{exact}</td></tr>')
-        waves.append((int(number), 'pilot' not in run.name, run.name, row))
-    return ''.join(row for *_, row in sorted(waves))
+        counts = lambda key: ' · '.join(f'{c[key]}/{c["n"]}' for c in controls)
+        grades = gate['pooled']
+        roll = gate.get('rolling', {})
+        cumulative = f'{metric(roll.get("kappa_sound"), 4)} ({roll["n"]})' if roll else '—'
+        published = len(publication['published']) if publication else grades['n'] if run.name == 'wave30' else '—'
+        queued = len(publication['contested']) if publication else '—'
+        values = [label, ', '.join(atlas['books'].get(b, {}).get('name', b) for b in books), graders,
+                  f'{grades["stricter"]["sound"]}/{grades["n"]} ({grades["joint_sound_pct"]:.1f}%)',
+                  metric(grades['kappa_sound'], 3), cumulative, counts('sound_agree'), counts('exact'),
+                  published, queued]
+        cells = ''.join('<td' + (' class="n"' if i >= 3 else '') + '>' + e(str(v)) + '</td>'
+                        for i, v in enumerate(values))
+        rows.append((int(num), roll.get('n', 0), run.name,
+                     f'<tr data-run="{e(run.name)}">{cells}</tr>'))
+    return ''.join(row for *_, row in sorted(rows))
 
 corpus_rows = ''.join(corpus_row(group, row) for group, row in active.items())
 group_rows = ''.join(
@@ -348,10 +359,12 @@ rep_rows = ''.join(f'<tr><td>{b.capitalize()}</td><td class="n">{v.get("changed"
 rep_total = sum(v.get('changed', 0) for v in repairs.values())
 flags = sum(1 for _ in open(os.path.join(R, 'kg/core/sangam_text_flags.jsonl')))
 
+published_marking = sum(g.get('links', 0) for g in J('kg/groups/index.json').values())
+
 vals = dict(
     books=len(atlas['books']), groups=len(active), verses=sum(b['verses'] for b in atlas['books'].values()),
     concepts=len(atlas['concepts']), all_links=bridges['bridges']['links'] + bridges['within_all']['links'],
-    kept=bridges['bridges']['links'] + bridges['within_all']['links'] - sm['links'],
+    published_marking=published_marking, kept=bridges['bridges']['links'] + bridges['within_all']['links'] - published_marking,
     links=sm['links'], sound=sm['by_grade']['sound'], weak=sm['by_grade']['weak'], forced=sm['by_grade']['forced'],
     wrong=sm['by_grade']['wrong'], spct=sm['sound_pct'], kap=ag['kappa_sound'], exact=ag['exact_pct'],
     twice=ag['links_graded_more_than_once'], pairs=ag['grade_pairs'], cal=cal['links'], calx=cal['exact_pct'],

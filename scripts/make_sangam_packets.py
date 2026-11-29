@@ -1,8 +1,9 @@
 """Blind grading packets for marked chapters of any registered book.
 
 Usage (from the repository root):
-  python3 -I scripts/make_sangam_packets.py OUTDIR BOOK:CH [BOOK:CH ...] [--seed N] [--pilot] [--max-song-packet-chars N]
+  python3 -I scripts/make_sangam_packets.py OUTDIR BOOK:CH [BOOK:CH ...] [--seed N] [--pilot] [--max-song-packet-chars N] [--controls-from PRIOR_RUN]
   e.g. python3 -I scripts/make_sangam_packets.py /tmp/out akananuru:3 thirikadugam:1 silappathikaram:26
+  Use --wave-number N when a temporary output path does not identify its wave.
 
 BOOK is one of the Sangam books (akananuru, purananuru, pattupattu) or a book registered in NEW of
 scripts/book_marks.py; CH is the chapter number of kg/themes/BOOK/chNNN.json.
@@ -18,7 +19,8 @@ A packet never mixes briefs, so its Part B is always of one field set.
 
 Part A: every link of the chapters, shuffled, in packets of at most PER_PACKET, with hidden
 calibration links of known grade mixed in (CAL_PER_40 per 40 links, rounded up). Calibration links
-are Sangam links two blind graders graded alike (preferred), then graded Kural and Naladiyar links
+from Wave 32 on come from matching sound or weak Opus and Gemini votes, first in the Wave 29
+comparison, then in accepted waves. Earlier runs use Sangam links two blind graders graded alike, then graded Kural and Naladiyar links
 whose note is split into a note and a `teaches` sentence. Each end prints its Tamil (numbered lines
 for poems, units and line spans) and its marked reading; a Sangam-field end also its colophon, text
 flags and the marker's thinai, akam/puram and uri; an ethics end its domain, items and Pazhamozhi
@@ -35,6 +37,10 @@ Part B, by field set (the marker's tags are never printed; they go to key.json):
   puram and devotional books have no Part B.
   song       voice, akam thinai, whether the unit asserts a claim and the schools it names.
 --pilot distributes exactly three hidden controls across the link packets for each brief.
+On a retry, --controls-from PRIOR_RUN uses every hidden control from that run's key(s),
+with its original grade and evidence, in its original brief. It replaces the usual and pilot
+control counts. When the prior packet Markdown is available, each full control block must
+also reproduce its original wording. Supply a separate output directory. The seed determines placement.
 --max-song-packet-chars N subdivides completed song packets at item boundaries. The limit
 counts Unicode characters in the packet Markdown, including headings and both sections.
 An indivisible item above the limit is reported before any output is written.
@@ -59,6 +65,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import book_marks as bm  # noqa: E402
 import witness_rights as rights  # noqa: E402
+import agreed_controls
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE = ROOT / "kg" / "core"
@@ -176,8 +183,14 @@ def book_of(vid):
 
 
 def flag_lines_of(flags):
-    return [f"FLAG {f['kind']}" + (f" line {f['line']}" if f.get("line") else "")
-            + f": {' '.join(str(f.get('detail') or '').split())}" for f in flags if rights.public_passage(str(f.get('detail') or ''))]
+    lines = []
+    for flag in flags:
+        label = f"FLAG {flag['kind']}" + (f" line {flag['line']}" if flag.get("line") else "")
+        detail = str(flag.get("detail") or "")
+        if rights.public_passage(detail):
+            label += ": " + " ".join(detail.split())
+        lines.append(label)
+    return lines
 
 
 def colophon_line(col):
@@ -476,9 +489,13 @@ def calibration_pool(rng, current_run):
     # Sangam links that two blind graders graded alike go on top, so calibration looks like the
     # links around it (popped first). Any key.json under sangam_grading counts (rounds and pilots).
     sangam = {g: [] for g in pool}
-    for kp in sorted((ROOT / "kg" / "themes" / "sangam_grading").rglob("key.json")):
-        models = kp.parent / "models.json"
-        if kp.parent.resolve() == current_run.resolve() or (models.is_file() and json.loads(models.read_text()).get("status") == "failed-pilot"):
+    grading = ROOT / "kg" / "themes" / "sangam_grading"
+    for kp in sorted(grading.rglob("key.json")):
+        # A failed split-brief run can carry its status at either the run or the brief.
+        manifests = (grading / parent / "models.json" for parent in kp.relative_to(grading).parents if parent.parts)
+        if kp.parent.resolve() == current_run.resolve() or any(
+                p.is_file() and json.loads(p.read_text(encoding="utf-8")).get("status") in ("failed-pilot", "failed-wave")
+                for p in manifests):
             continue
         grades = {}
         for f in kp.parent.glob("graded/packet_*.json"):
@@ -502,6 +519,76 @@ def calibration_pool(rng, current_run):
         rng.shuffle(sangam[g])
         pool[g] = pool[g] + sangam[g]
     return pool
+
+
+def prior_controls(prior, out, by_brief, proposals):
+    """Load only the historical controls, keeping all key fields including ancillary evidence."""
+    key = prior if prior.is_file() else prior / "key.json"
+    keys = [key] if key.is_file() else sorted(prior.glob("*/key.json"))
+    if not keys:
+        sys.exit(f"--controls-from: no grading key found in {prior}")
+    outputs = {(out / b if len(by_brief) > 1 else out).resolve() for b in by_brief}
+    if out.resolve() == prior.resolve() or any(p.parent.resolve() in outputs for p in keys):
+        sys.exit("--controls-from: the retry would overwrite the prior run; use a separate output directory")
+    proposal_pairs = {(a, b) for a, b, _ in proposals}
+    seen, result, original_blocks = set(), {}, {}
+    for path in keys:
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(rows, list) or not rows or not all(isinstance(row, dict) for row in rows):
+            sys.exit(f"--controls-from: invalid key array in {path}")
+        briefs = {row["brief"] for row in rows if row.get("brief")}
+        if not briefs:  # Early Sangam keys predate the brief field; re-tag-only keys omit it too.
+            briefs = {brief_of(row["book"], row["chapter"]) for row in rows if "chapter" in row}
+        if len(briefs) != 1 or not briefs <= BRIEF.keys():
+            sys.exit(f"--controls-from: cannot identify one grader brief in {path}")
+        brief = briefs.pop()
+        controls = result.setdefault(brief, [])
+        for row in rows:
+            if row.get("kind") != "calibration":
+                continue
+            if (row.get("part") != "A" or row.get("known") not in ("sound", "weak", "forced", "wrong") or
+                    not all(isinstance(row.get(f), str) and row[f] for f in ("a", "b", "type", "note", "teaches"))):
+                sys.exit(f"--controls-from: malformed calibration item in {path}")
+            pair = row["a"], row["b"]
+            if pair in proposal_pairs:
+                sys.exit(f"--controls-from: fixed control {pair[0]} -> {pair[1]} is also a retry proposal")
+            if pair in seen:
+                sys.exit(f"--controls-from: duplicate fixed control {pair[0]} -> {pair[1]} in the prior run")
+            seen.add(pair)
+            controls.append(row if "brief" in row else row | {"brief": brief})
+        if any(path.parent.glob("packet_*.md")) or (path.parent / "blind-inputs.json").exists():
+            original_blocks.update(control_blocks(rows, lambda name: (path.parent / name).read_text(encoding="utf-8")))
+    if result.keys() != by_brief.keys():
+        sys.exit(f"--controls-from: prior briefs {sorted(result)} differ from retry briefs {sorted(by_brief)}")
+    return result, original_blocks
+
+
+def control_inventory(rows):
+    """All control evidence, down to nested fields, ignoring only new packet coordinates."""
+    return Counter(json.dumps({k: v for k, v in r.items() if k not in ("packet", "order")}, sort_keys=True)
+                   for r in rows if r["kind"] == "calibration")
+
+
+def control_blocks(rows, read_packet):
+    """Recover complete grader-visible LINK blocks without packet headings or surrounding spacing."""
+    from check_packet_sources import packet_parts
+
+    blocks, packets = {}, {}
+    for row in rows:
+        if row["kind"] != "calibration":
+            continue
+        name, order = f"packet_{row['packet']}.md", row["order"]
+        if name not in packets:
+            try:
+                packets[name] = packet_parts(read_packet(name).splitlines())[2]
+            except FileNotFoundError:
+                sys.exit(f"--controls-from: missing prior control packet {name}")
+        pair = row["a"], row["b"]
+        header = f"## LINK {row['a']} -> {row['b']} type={row['type'].upper()}"
+        if type(order) is not int or not 1 <= order <= len(packets[name]) or packets[name][order - 1][0] != header:
+            sys.exit(f"--controls-from: {name} differs from its key for fixed control {pair[0]} -> {pair[1]}")
+        blocks[pair] = packets[name][order - 1]
+    return blocks
 
 
 # ---- Part B: the proposer's tags, in the shape the grader's output takes ----
@@ -603,7 +690,7 @@ def divide_song_packet(links, retags, sizes):
     return result
 
 
-def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packet_chars=None):
+def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packet_chars=None, fixed_controls=None):
     """Render one brief without changing the destination."""
     props, retags, books = [], [], []
     for book, c in chs:
@@ -629,26 +716,38 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
                     raise ValueError(f"{a} -> {b} needs an independent {field} before grading")
             props.append(item)
         retags += part_b_items(book, c, d)
-    if not props and not retags:
+    if not props and not retags and not fixed_controls:
         return {}, [], [f"[{brief}] nothing to grade"]
     rng.shuffle(props)
     rng.shuffle(retags)
-    if "pool" not in pool:  # drawn after the first shuffles, so a one-brief run keeps the old random sequence
-        pool["pool"] = calibration_pool(rng, out)
-    cal = pool["pool"]
+    if fixed_controls is None and "pool" not in pool:  # draw after the first shuffles for legacy seeds
+        if pool.get("wave_number", 0) >= 32:
+            pool["pool"] = agreed_controls.pools(THEMES / "sangam_grading", pool["wave_number"], rng, public_link_field)
+        else:
+            pool["pool"] = calibration_pool(rng, out)
     n = max(1, math.ceil(len(props) / PER_PACKET))
-    link_packets = [props[i::n] for i in range(n)] if props else [[]]
-    n = len(link_packets)
+    if fixed_controls:
+        n = max(n, math.ceil((len(props) + len(fixed_controls)) / (PER_PACKET + CAL_PER_40)))
+    link_packets = [props[i::n] for i in range(n)]
+    fixed_ends = [set() for _ in range(n)]
+    if fixed_controls:
+        shuffled = list(fixed_controls)
+        rng.shuffle(shuffled)
+        for i, control in enumerate(shuffled):
+            slot = i % n
+            link_packets[slot].append(control)
+            fixed_ends[slot].update((control["a"], control["b"]))
     shown = [{v for l in pk for v in (l["a"], l["b"])} for pk in link_packets]
     b_packets = [[] for _ in range(n)]
     overflow = []
     for q in retags:
-        free = [i for i in range(n) if q["id"] not in shown[i] and len(b_packets[i]) < PER_PACKET_B[q["fieldset"]]]
+        eligible = [i for i in range(n) if q["id"] not in fixed_ends[i] and len(b_packets[i]) < PER_PACKET_B[q["fieldset"]]]
+        free = [i for i in eligible if q["id"] not in shown[i]]
         if free:
             i = min(free, key=lambda i: len(b_packets[i]))
             b_packets[i].append(q | {"reading_in_own_packet": False})
-        elif q["fieldset"] == "akam" and any(len(p) < PER_PACKET_B["akam"] for p in b_packets):
-            i = min(range(n), key=lambda i: len(b_packets[i]))
+        elif q["fieldset"] == "akam" and eligible:
+            i = min(eligible, key=lambda i: len(b_packets[i]))
             b_packets[i].append(q | {"reading_in_own_packet": True})
         else:
             overflow.append(q | {"reading_in_own_packet": False})
@@ -664,15 +763,18 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
     used_pairs = {(l["a"], l["b"]) for l in props}
     summary = []
     for pi, (pk, pp) in enumerate(zip(link_packets, b_packets), 1):
-        ncal = math.ceil(CAL_PER_40 * len(pk) / PER_PACKET) if pk else 0
-        if pilot:
+        if fixed_controls is not None:
+            ncal = 0  # Already placed before the re-tags, including when a retry changes packet count.
+        elif pilot:
             ncal = (3 // n + (pi <= 3 % n)) if pi <= n else 0
+        else:
+            ncal = math.ceil(CAL_PER_40 * len(pk) / PER_PACKET) if pk else 0
         for _ in range(ncal):
-            mix = ["sound", "weak", "forced"] if pilot else CAL_MIX
+            mix = ("sound", "weak") if pool.get("wave_number", 0) >= 32 else (["sound", "weak", "forced"] if pilot else CAL_MIX)
             g = mix[mixi % len(mix)]
             mixi += 1
             hidden = {q["id"] for q in pp}
-            candidates = cal[g]
+            candidates = pool["pool"][g]
             pick = next((j for j in reversed(range(len(candidates)))
                          if (candidates[j]["s"], candidates[j]["o"]) not in used_pairs
                          and not (hidden & {candidates[j]["s"], candidates[j]["o"]})), None)
@@ -684,7 +786,7 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
             pk.append({"a": e["s"], "b": e["o"], "type": e["p"].lower(), "note": e["_note"],
                        "teaches": e["_teaches"], "kind": "calibration", "known": e["audit"], "brief": brief,
                        "teaches_derived": not e.get("_sangam"), "book": book_of(e["s"]), "target_book": book_of(e["o"]),
-                       "group_a": ga, "group_b": gb, "within_group": ga == gb})
+                       "group_a": ga, "group_b": gb, "within_group": ga == gb, **e.get("_control_fields", {})})
         rng.shuffle(pk)
     # Controls and blind assignments are now fixed. A subdivision cannot add an overlap.
     pending = list(reversed(list(zip(link_packets, b_packets))))
@@ -754,12 +856,18 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
 def main():
     parser = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
     parser.add_argument("--max-song-packet-chars", type=int)
+    parser.add_argument("--controls-from", type=Path, metavar="PRIOR_RUN")
+    parser.add_argument("--wave-number", type=int)
     options, args = parser.parse_known_args()
     limit = options.max_song_packet_chars
     if limit is not None and limit <= 0:
         usage("--max-song-packet-chars needs a positive integer")
     pilot = "--pilot" in args
     out, chs, seed = parse_args([arg for arg in args if arg != "--pilot"])
+    named_wave = agreed_controls.wave_number(out)
+    if options.wave_number is not None and (options.wave_number < 1 or named_wave not in (None, options.wave_number)):
+        usage("--wave-number must be positive and agree with the output directory name")
+    number = options.wave_number or named_wave or 0
     rng = random.Random(seed)
     # The external checker uses the packet schema from this module. Load it only after initialization.
     import check_packet_sources as audit
@@ -780,14 +888,34 @@ def main():
     if audit.issues:
         audit.report_issues()
         return 1
+    fixed, original_blocks = None, {}
+    if options.controls_from is not None:
+        fixed, original_blocks = prior_controls(options.controls_from, out, by_brief, expected_a)
+        if number >= 32:
+            eligible = agreed_controls.pools(THEMES / "sangam_grading", number, random.Random(seed), public_link_field)
+            allowed = {(c["s"], c["o"], c["p"], c["audit"], c["_note"], c["_teaches"]) for rows in eligible.values() for c in rows}
+            for rows in fixed.values():
+                for c in rows:
+                    if (c["a"], c["b"], c["type"], c["known"], c["note"], c["teaches"]) not in allowed:
+                        raise ValueError(f"Fixed control lacks an agreed Opus/Gemini source: {c['a']} -> {c['b']}")
     corpus = Corpus()
-    pool = {}  # one calibration pool for all briefs, so no calibration link is used twice
+    pool = {"wave_number": number}  # one calibration pool across the wave's briefs
     pending = []
     seen_a, seen_b = Counter(), Counter()
     for brief in BRIEF:
         if brief in by_brief:
             dest = out / brief if len(by_brief) > 1 else out
-            files, key, summary = assemble(dest, by_brief[brief], rng, corpus, pool, brief, pilot, chapters, limit)
+            controls = fixed[brief] if fixed is not None else None
+            files, key, summary = assemble(dest, by_brief[brief], rng, corpus, pool, brief, pilot, chapters, limit, controls)
+            if controls is not None:
+                if control_inventory(key) != control_inventory(controls):
+                    sys.exit(f"--controls-from: the final {brief} key does not reproduce the prior controls")
+                if original_blocks:
+                    for pair, block in control_blocks(key, files.__getitem__).items():
+                        if pair in original_blocks and block != original_blocks[pair]:
+                            sys.exit(f"--controls-from: printed evidence changed for fixed control {pair[0]} -> {pair[1]}")
+                if any(p.name not in files for p in dest.glob("packet_*.md")):
+                    sys.exit(f"--controls-from: {dest} contains stale packet files; use a separate retry directory")
             other_books = sorted({book for book, _ in by_brief[brief]} - set(SANGAM))
             audit.check_packet_set(key, files, files.__getitem__, corpus, witness, seen_a, seen_b, other_books)
             if audit.issues:

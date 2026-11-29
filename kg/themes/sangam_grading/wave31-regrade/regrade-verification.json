@@ -1,0 +1,59 @@
+{
+  "sealed_source": "wave31-retry",
+  "sealed_source_key_sha256": "66e3eb8e0d430be42b943b7b336329505d427e02986244f6edb34af8ae736540",
+  "candidate_key_sha256": "66e3eb8e0d430be42b943b7b336329505d427e02986244f6edb34af8ae736540",
+  "same_packet_and_grader_brief_hashes": true,
+  "archived_mark_hashes": {
+    "ch011.json": "934f31f398d60e364c5959a78eedc00b9db04fd869b4f39c54d4d29a4aa9dab8",
+    "ch012.json": "457ae01a9ceea807bee3899e4d9bdffa315299445eaad50501181cd8d30c072b",
+    "ch013.json": "a98e1c4b48885c44bf8c93342d7c4253ecf8d0085bbb674166b4ee182ca8e864",
+    "ch014.json": "1ca312b69d1e6fb030791750c52a3c124bd8014765fbc1a338a41ac351cba1a1",
+    "ch015.json": "a763d1717b069aec1ce10b7754bfa7c8669319d266fbc01afc853752c5bcdf5d",
+    "ch016.json": "fe11889ea349e9236eb47098f9cb1580f580f56ff641eb9fc7db00be812cb9b2",
+    "ch017.json": "f9daa76df471fba263c9bf02caf35670a74fa841c13d5fe215ccf8260093a10c",
+    "ch018.json": "908c91d4e742d6dee2b753848dbdbcdde5658601e801b870a5efd9cc7d6215a2",
+    "ch019.json": "d32c94f56ff6b1120709698d32f6281fb57cc06026dc2d4ef42c00b285de4161",
+    "ch020.json": "b8e37c12f22f9fef38c869eb6a441db75e9e0c4669a7c571d1516eee1194b918",
+    "ch021.json": "8934be8c5da8415bd71c8e6c4a3a31d87d89837abf67cfc0c96c18a8a3f1610a"
+  },
+  "unchanged_marked_units": 53,
+  "unchanged_printed_lines": 2264,
+  "retained_controls": 6,
+  "prior_session_ids_checked": 20,
+  "new_distinct_sessions": 10,
+  "grader_return_hashes": {
+    "packet_1.g1.json": "ad4b18c08fafd552b00945b269368ceecb4c0ad4ab1a466a3024a39644e1f85e",
+    "packet_1.g2.json": "bb4056083ea07387bc87977b7d4e290b8cfc2cea23ae793e3f44c103bf0fa0b6",
+    "packet_2.g1.json": "a854b30b549a983333925234035371539f17acd2c20952159fe9c1fe6a3dfb69",
+    "packet_2.g2.json": "d1e0d2df0667942df6a874b09a68adaa86616d9e92f42d1fb0ff4d37107d5d1e",
+    "packet_3.g1.json": "ca5f558ce2854934af8f1901dee863f71f2d53b592cafb5e5ba5017ac5889868",
+    "packet_3.g2.json": "807dfb69100c7567bc9ec53077b7ff35794146aadc868d8afc13b540236b3147",
+    "packet_4.g1.json": "8c110e854f65a5d57a42caae3de7a583537d7cc9549d0eba48fe250329907956",
+    "packet_4.g2.json": "1fdda55a0ab5d30461197035123b39a4d2607d9c32564188afe579f93cb01d59",
+    "packet_5.g1.json": "bd395906c385292b70eb8df4249676d9e3a2a02911da0e669609de69f8cbd587",
+    "packet_5.g2.json": "161373d73dd47cd2b4a15c4c2db4eecdaf920aada76eb7f4f771567d3d44efe9"
+  },
+  "concurrency_basis": "Each pool had three slots. Peak was independently checked with the recorded wall-clock start and the completed wrapper log write after each worker exited. CLI elapsed_seconds uses a separate monotonic clock.",
+  "checks": "Verified both sealed inputs and return hashes for every assignment, including model identity, session freshness, endpoint and re-tag order. An independent calculation from the final paired returns reproduced the gate.",
+  "independent_result": {
+    "proposals": 47,
+    "matrix": {
+      "sound/sound": 27,
+      "sound/weak": 5,
+      "weak/sound": 7,
+      "weak/weak": 8
+    },
+    "exact": 35,
+    "kappa_grade": 0.39092872570194387,
+    "kappa_sound": 0.39092872570194387,
+    "peak_concurrency": {
+      "g1": 3,
+      "g2": 3
+    },
+    "provider_tokens": {
+      "g1": 331895,
+      "g2": 440329
+    },
+    "elapsed_seconds": 920.714174
+  }
+}

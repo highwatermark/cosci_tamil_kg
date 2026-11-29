@@ -511,8 +511,15 @@ def check_public_sources(core, parts):
             if field == "verses":
                 for short_id, verse in value.items():
                     for name, item in verse.items():
-                        if name != "t":
-                            check(item, (ids[short_id],), f"{group}.verses[{short_id}].{name}")
+                        if name == "t":
+                            continue
+                        vid = ids[short_id]
+                        if name == "source_poet" and verse["book"] == "bharathi":
+                            # The Tamil edition credits these authors in its headings, outside the verse lines.
+                            if (verse.get("poet_role"), item) != bm.BHARATHI_SOURCES.get(vid):
+                                raise ValueError(f"unverified source poet for {vid}")
+                            continue
+                        check(item, (vid,), f"{group}.verses[{short_id}].{name}")
             elif field == "chapters":
                 for cid, chapter in value.items():
                     check(chapter, chapter_members[cid], f"{group}.chapters[{cid}]")

@@ -170,7 +170,7 @@ def marked_units(books, texts):
     into another group's line span resolves to the unit marked there."""
     ids, units = set(), defaultdict(list)
     for book in books:
-        for path in sorted((THEMES / book).glob("ch*.json")):
+        for path in merge.published_chapters(book, THEMES / book):
             for key in json.loads(path.read_text(encoding="utf-8"))["verses"]:
                 vid = ref(book, key)
                 res = texts.resolve(vid)
@@ -190,7 +190,7 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
 
     for book in books:
         chs = chapters_of(book)
-        for path in sorted((THEMES / book).glob("ch*.json")):
+        for path in merge.published_chapters(book, THEMES / book):
             ch = json.loads(path.read_text(encoding="utf-8"))
             number = ch["chapter_no"]
             meta = chs.get(number, {})
@@ -387,6 +387,8 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
     for book, number, link in pending:
         s, o = ref(book, link["a"]), ref(book, link["b"])
         g = audit.get((s, o), {})
+        if not merge.graph_link(g, link):
+            continue
         ga, gb = GROUP.get(book_of(s)), GROUP.get(book_of(o))
         edge = {"s": s, "p": str(link.get("type", "")).upper(), "o": o, "note": link.get("note"),
                 "teaches": link.get("teaches"), "basis": "interpretation", "status": "proposed", "pass": "marking",
@@ -413,6 +415,7 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
             edge["audit_disagree"] = g.get("disagree")
         edges.append(edge)
         links.append(edge)
+    merge.check_published_edges(audit.values(), books, links)
     for n in aux.values():
         for f in ("kinds", "roles", "senses"):
             if f in n:
@@ -465,7 +468,7 @@ def main():
         flags[f["id"]].append(f)
     texts = Texts()
     marked = sorted(b for b in set(bm.NEW) | set(bm.SANGAM)
-                    if GROUP[b] != "grammar" and any((THEMES / b).glob("ch*.json")))
+                    if GROUP[b] != "grammar" and merge.published_chapters(b, THEMES / b))
     by_group = defaultdict(list)
     for b in marked:
         by_group[GROUP[b]].append(b)

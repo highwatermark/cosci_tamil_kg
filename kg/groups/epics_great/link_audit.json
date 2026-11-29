@@ -20,11 +20,11 @@
   "teaches_failed": 926,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 664,
-   "exact": 439,
-   "exact_pct": 66.1,
-   "kappa_sound": 0.635,
-   "disagreements": 88
+   "grade_pairs": 686,
+   "exact": 454,
+   "exact_pct": 66.2,
+   "kappa_sound": 0.64,
+   "disagreements": 89
   },
   "calibration": {
    "links": 388,
@@ -47,11 +47,11 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 219,
-     "exact": 145,
-     "exact_pct": 66.2,
-     "kappa_sound": 0.318,
-     "disagreements": 34
+     "grade_pairs": 241,
+     "exact": 160,
+     "exact_pct": 66.4,
+     "kappa_sound": 0.322,
+     "disagreements": 35
     },
     "calibration": {
      "links": 244,
@@ -68,7 +68,9 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 42
+     "gpt-6.2-astra": 42,
+     "claude-opus-5-5": 2,
+     "gemini-4-neon-high": 2
     }
    },
    "kundalakesi": {
@@ -253,11 +255,11 @@
     "teaches_failed": 426,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 200,
-     "exact": 142,
-     "exact_pct": 71.0,
-     "kappa_sound": 0.65,
-     "disagreements": 37
+     "grade_pairs": 222,
+     "exact": 157,
+     "exact_pct": 70.7,
+     "kappa_sound": 0.68,
+     "disagreements": 38
     },
     "calibration": {
      "links": 388,
@@ -7202,12 +7204,12 @@
    "b": "civaka_cintamani:29",
    "type": "tension",
    "grade": "forced",
-   "graders": 4,
-   "disagree": false,
+   "graders": 8,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "467 is the city women's wonder (அண்ணலைத் தவத்திற் றந்தார்); 29 has Civakan as one who tasted nectar and no longer wants women, but it does not use தவம் at all. The 'turned against the hope' needs a word the second verse lacks, and a crowd's remark is not set against the narrator's.",
-   "text_issue": "467.3–4 leaves the agent of the penance and the beneficiaries of the giving uncertain. | 467.3–4 leaves open who performed the penance and who benefits from it. Verse 29 closes a patikam summary. | 467 sense flagged uncertain",
+   "text_issue": "467.3–4 leaves the agent of the penance and the beneficiaries of the giving uncertain. | 467.3–4 leaves open who performed the penance and who benefits from it. Verse 29 closes a patikam summary. | 467.4: the Tamil does not say whose penance is meant. | 467 sense flagged uncertain",
    "chapter": 21,
    "book": "civaka_cintamani",
    "target_book": "civaka_cintamani",
@@ -7235,6 +7237,55 @@
      "teaches_holds": false
     },
     {
+     "run": "wave31-regrade",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 7,
+     "reason": "In 467 the city women wonder which fortunate women were given the hero through penance ('அண்ணலைத் தவத்திற் றந்தார் யார்கொலோ'). In 29 Civakan, 'அமிர்து உண்டவன் போன்று', no longer wants 'முலை போகம்'. These answer different questions, so they do not conflict under the same conditions. The Teaches claims that the close makes Civakan's penance the end of pleasure and turns the word தவம் against the women's hope. Verse 29 contains no தவம் and presents a satiety simile, not a penance. The Teaches also reverses the order: 29 is the patikam, which comes before 467."
+    },
+    {
+     "run": "wave31-regrade",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 7,
+     "reason": "The two verses do not give incompatible answers to the same question under the same conditions: 467.3–4 voices onlookers wondering who by penance gave or obtained the hero (அண்ணலைத் தவத்திற் றந்தார் யார்கொலோ) for women to enjoy his beauty, while 29.1–2 narrates that Civakan, like one who has tasted nectar (தேன் வாய் உமிழ்ந்த அமிர்து உண்டவன் போன்று), no longer wants women's pleasure (முலை போகம் வேண்டான்). Stretching தவத்திற் றந்தார் into a doctrinal claim about union and setting it in tension with Civakan's later detachment forces a contradiction the texts do not make. Teaches fails because verse 29 never mentions தவம் or penance at all, attributing his renunciation instead to tasting higher bliss."
+    },
+    {
+     "run": "wave31-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 7,
+     "reason": "Verse 467 says the women who drink his beauty obtained him through penance, 'அண்ணலைத் தவத்திற் றந்தார்'. Verse 29 contains no தவம். There Civakan stops wanting women, 'முலை போகம் வேண்டான்', because he has tasted a greater sweetness, 'அமிர்து உண்டவன் போன்று'. The two texts do not answer one question incompatibly. One is about how women come to have him, and the other is about his later loss of desire. The Teaches claim that the word தவம் is turned against itself rests on a word absent from verse 29.",
+     "text_issue": "467.4: the Tamil does not say whose penance is meant."
+    },
+    {
+     "run": "wave31-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 7,
+     "reason": "Teaches claims that the epic’s close turns the word தவம் into the end of sensual pleasure, contradicting civaka_cintamani:29, which is the end of the opening patikam (பதிகத்துள் இயன்ற வாறே) and never contains the word தவம்—instead attributing Civakan’s indifference to முலை போகம் to having tasted higher nectar (தேன் வாய் உமிழ்ந்த அமிர்து உண்டவன் போன்று, 29.1–2). Moreover, 467.4 (அண்ணலைத் தவத்திற் றந்தார் யார்கொலோ) wonders whose penance brought forth or gave the hero rather than stating that union with him is a reward of penance, so the two passages do not give incompatible answers to the same question."
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -7256,6 +7307,10 @@
    "reasons": [
     "The reported question ‘அண்ணலைத் தவத்திற் றந்தார் யார்கொலோ’ expresses the onlookers’ wonder about gaining such a man. ‘முலை போகம் வேண்டான்’ describes the hero’s own desire after bliss likened to tasting nectar. The desires can coexist, and verse 29 supplies no words making his own penance the cause of the change.",
     "The women's ‘தவத்திற் றந்தார் யார்கொலோ’ wonders whose penance secured the hero, whereas the narrator's ‘முலை போகம் வேண்டான்’ concerns what the hero himself desires after a bliss likened to nectar. Those judgments can coexist, and 29 supplies neither the word தவம் nor a statement that his own penance ended his desire.",
+    "In 467 the city women wonder which fortunate women were given the hero through penance ('அண்ணலைத் தவத்திற் றந்தார் யார்கொலோ'). In 29 Civakan, 'அமிர்து உண்டவன் போன்று', no longer wants 'முலை போகம்'. These answer different questions, so they do not conflict under the same conditions. The Teaches claims that the close makes Civakan's penance the end of pleasure and turns the word தவம் against the women's hope. Verse 29 contains no தவம் and presents a satiety simile, not a penance. The Teaches also reverses the order: 29 is the patikam, which comes before 467.",
+    "The two verses do not give incompatible answers to the same question under the same conditions: 467.3–4 voices onlookers wondering who by penance gave or obtained the hero (அண்ணலைத் தவத்திற் றந்தார் யார்கொலோ) for women to enjoy his beauty, while 29.1–2 narrates that Civakan, like one who has tasted nectar (தேன் வாய் உமிழ்ந்த அமிர்து உண்டவன் போன்று), no longer wants women's pleasure (முலை போகம் வேண்டான்). Stretching தவத்திற் றந்தார் into a doctrinal claim about union and setting it in tension with Civakan's later detachment forces a contradiction the texts do not make. Teaches fails because verse 29 never mentions தவம் or penance at all, attributing his renunciation instead to tasting higher bliss.",
+    "Verse 467 says the women who drink his beauty obtained him through penance, 'அண்ணலைத் தவத்திற் றந்தார்'. Verse 29 contains no தவம். There Civakan stops wanting women, 'முலை போகம் வேண்டான்', because he has tasted a greater sweetness, 'அமிர்து உண்டவன் போன்று'. The two texts do not answer one question incompatibly. One is about how women come to have him, and the other is about his later loss of desire. The Teaches claim that the word தவம் is turned against itself rests on a word absent from verse 29.",
+    "Teaches claims that the epic’s close turns the word தவம் into the end of sensual pleasure, contradicting civaka_cintamani:29, which is the end of the opening patikam (பதிகத்துள் இயன்ற வாறே) and never contains the word தவம்—instead attributing Civakan’s indifference to முலை போகம் to having tasted higher nectar (தேன் வாய் உமிழ்ந்த அமிர்து உண்டவன் போன்று, 29.1–2). Moreover, 467.4 (அண்ணலைத் தவத்திற் றந்தார் யார்கொலோ) wonders whose penance brought forth or gave the hero rather than stating that union with him is a reward of penance, so the two passages do not give incompatible answers to the same question.",
     "467 is the city women's wonder (அண்ணலைத் தவத்திற் றந்தார்); 29 has Civakan as one who tasted nectar and no longer wants women, but it does not use தவம் at all. The 'turned against the hope' needs a word the second verse lacks, and a crowd's remark is not set against the narrator's.",
     "467 has the city women wonder whose penance won them the hero (அண்ணலைத் தவத்திற் றந்தார் யார்கொலோ), and 29 says Civakan, having tasted a greater sweetness, no longer wants women (முலை போகம் வேண்டான்). These do not make incompatible claims about one thing. 29 never uses தவம், so 'the word தவம் is turned against the hope' is false."
    ],

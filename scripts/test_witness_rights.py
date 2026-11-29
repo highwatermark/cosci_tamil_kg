@@ -5,6 +5,7 @@ Run from the repository root with python3 -I scripts/test_witness_rights.py.
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import export_viz
@@ -13,6 +14,21 @@ import witness_rights as rights
 
 
 class WitnessRightsTest(unittest.TestCase):
+    def test_bharathi_credit_is_limited_to_the_verified_byline(self):
+        role, name = packets.bm.BHARATHI_SOURCES["bharathi:desiya:18"]
+        witness = Mock()
+        witness.unconfirmed_hits.side_effect = lambda value, ids: ["synthetic"] if value == name else []
+        verse = {"book": "bharathi", "ch": "bh:14", "source_poet": name, "poet_role": role}
+        part = {"modern": {"verses": {"bh:desiya:18": verse}}}
+        with patch.object(export_viz.source_audit, "start_run", return_value=witness):
+            export_viz.check_public_sources({}, part)
+            verse["source_poet"] = "unverified attribution"
+            with self.assertRaisesRegex(ValueError, "unverified source poet"):
+                export_viz.check_public_sources({}, part)
+            verse.update(source_poet=name, reading=name)
+            with self.assertRaisesRegex(ValueError, "unapproved witness text"):
+                export_viz.check_public_sources({}, part)
+
     def test_interpretations_and_historical_names(self):
         for name in ("Shanmuganar", "Mudaliar", "Kalaignar", "Sengalvaraya"):
             self.assertFalse(rights.public_passage(f"{name} gives this clause a second interpretation.", "naladiyar"))

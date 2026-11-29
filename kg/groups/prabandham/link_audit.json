@@ -15,9 +15,9 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 781,
-   "grade_pairs": 943,
-   "exact": 918,
-   "exact_pct": 97.3,
+   "grade_pairs": 957,
+   "exact": 932,
+   "exact_pct": 97.4,
    "kappa_sound": 0.772,
    "disagreements": 25
   },
@@ -41,9 +41,9 @@
     "teaches_failed": 29,
     "agreement": {
      "links_graded_more_than_once": 781,
-     "grade_pairs": 943,
-     "exact": 918,
-     "exact_pct": 97.3,
+     "grade_pairs": 957,
+     "exact": 932,
+     "exact_pct": 97.4,
      "kappa_sound": 0.772,
      "disagreements": 25
     },
@@ -59,7 +59,9 @@
      "gpt-6.2-astra": 781
     },
     "grader_models": {
-     "gpt-6.2-astra": 1622
+     "gpt-6.2-astra": 1622,
+     "claude-opus-5-5": 2,
+     "gemini-4-neon-high": 2
     }
    }
   },
@@ -299,8 +301,8 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 328,
-     "grade_pairs": 401,
-     "exact": 392,
+     "grade_pairs": 415,
+     "exact": 406,
      "exact_pct": 97.8,
      "kappa_sound": 0.812,
      "disagreements": 9
@@ -31178,7 +31180,7 @@
    "b": "prabandham:3618-3628",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -31209,11 +31211,63 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave31-regrade",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 4,
+     "order": 10,
+     "reason": "Both texts set the lord's dwelling in the heart against his other homes, Vaikuntha included. In 2652 the entry is exclusive and the other homes seem left desolate: உள்புகுந்து நீங்கான் ... புல்லென் றழிந்தனகொல் ஏபாவம். In the decade the dwelling is simultaneous: ஒருக்கடுத் துள்ளே உறையும், and கோயில்கொண் டானத னேடுமென் னெஞ்சகம் ... வைகுந்தம் கோயில்கொண்ட. The Teaches correctly draws out how the image's work changes."
+    },
+    {
+     "run": "wave31-regrade",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 4,
+     "order": 10,
+     "reason": "Both poems use the figure of the Lord taking up residence inside the devotee's heart alongside his recognized abodes, including Vaikuntha. In Prabandham 2652, because the Lord has entered and will not leave the servant's heart (உள்புகுந்து நீங்கான் அடியேன துள்ளத் தகம்), the speaker cries out in pity imagining his other seats left desolate (கல்லும் கனைகடலும் வைகுந்த வானாடும் புல்லென் றழிந்தனகொல் ஏபாவம்); in member 5 of Prabandham 3618-3628, the repeated verb கோயில்கொண்டான் holds Tirukkadittanam, the poet's heart (அதனேடுமென் னெஞ்சகம்), and Vaikuntha as simultaneous temples. The note is exact and Teaches brings out how the same indwelling image produces two contrasting views of sacred places."
+    },
+    {
+     "run": "wave31-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 4,
+     "order": 10,
+     "reason": "In both passages the lord takes up residence in the heart. In 2652, உள்புகுந்து நீங்கான் ... உள்ளத் தகம் leads to the pitying surmise that கல்லும் கனைகடலும் வைகுந்த வானாடும் புல்லென் றழிந்தனகொல். In the decade, கோயில்கொண் டானத னேடுமென் னெஞ்சகம் and ஒருக்கடுத் துள்ளே உறையும் keep heart, town and Vaikuntha all occupied at once. Line 8 (என் நெஞ்சும் திருக்கடித் தான நகரும், தனதாயப் பதியே) confirms the decade's view. The Teaches' contrast between abandoned abodes and simultaneous abodes is exact."
+    },
+    {
+     "run": "wave31-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 4,
+     "order": 10,
+     "reason": "Both poems use the image of Vishnu taking up permanent residence in the devotee's heart alongside his other abodes, including Vaikuntha: Prabandham 2652 wonders whether கல்லும் கனைகடலும் வைகுந்த வானாடும் have grown bleak (புல்லென் றழிந்தனகொல் ஏபாவம்) since நெடியான் has entered the servant's heart without leaving (உள்புகுந்து நீங்கான், அடியேன துள்ளத் தகம்), whereas Tiruvaymoli 3618–3628 member 5 repeats கோயில்கொண் டான் across திருக்கடித் தானத்தை, என் னெஞ்சகம் (அத னேடும்), and வைகுந்தம் (supported by ஒருக்கடுத் துள்ளே உறையும் in 2). The note and Teaches faithfully show how the same indwelling image yields playful pity for deserted shrines in one hymn and simultaneous occupation of many homes in the other."
     }
    ],
    "reasons": [
     "‘உள்புகுந்து நீங்கான்’ is certain for the servant in 2652, while ‘அழிந்தனகொல்’ makes the desolation of the other dwellings his conjecture. In the decade ‘கோயில்கொண் டான்’ takes Tirukkadittanam, ‘என் நெஞ்சகம்’ and Vaikuntha in succession, and member 2 explicitly joins shrine and thought as simultaneous homes.",
-    "‘உள்புகுந்து நீங்கான்’ is what the servant knows of his own heart, while ‘அழிந்தனகொல்’ makes the fate of rock, sea and Vaikuntha a question. Member 5 of the decade repeats ‘கோயில்கொண்டான்’ for Tirukkadittanam, ‘என் நெஞ்சகம்’ and Vaikuntha. The repetition answers the first speaker’s affectionate surmise with an experience of simultaneous residence."
+    "‘உள்புகுந்து நீங்கான்’ is what the servant knows of his own heart, while ‘அழிந்தனகொல்’ makes the fate of rock, sea and Vaikuntha a question. Member 5 of the decade repeats ‘கோயில்கொண்டான்’ for Tirukkadittanam, ‘என் நெஞ்சகம்’ and Vaikuntha. The repetition answers the first speaker’s affectionate surmise with an experience of simultaneous residence.",
+    "Both texts set the lord's dwelling in the heart against his other homes, Vaikuntha included. In 2652 the entry is exclusive and the other homes seem left desolate: உள்புகுந்து நீங்கான் ... புல்லென் றழிந்தனகொல் ஏபாவம். In the decade the dwelling is simultaneous: ஒருக்கடுத் துள்ளே உறையும், and கோயில்கொண் டானத னேடுமென் னெஞ்சகம் ... வைகுந்தம் கோயில்கொண்ட. The Teaches correctly draws out how the image's work changes.",
+    "Both poems use the figure of the Lord taking up residence inside the devotee's heart alongside his recognized abodes, including Vaikuntha. In Prabandham 2652, because the Lord has entered and will not leave the servant's heart (உள்புகுந்து நீங்கான் அடியேன துள்ளத் தகம்), the speaker cries out in pity imagining his other seats left desolate (கல்லும் கனைகடலும் வைகுந்த வானாடும் புல்லென் றழிந்தனகொல் ஏபாவம்); in member 5 of Prabandham 3618-3628, the repeated verb கோயில்கொண்டான் holds Tirukkadittanam, the poet's heart (அதனேடுமென் னெஞ்சகம்), and Vaikuntha as simultaneous temples. The note is exact and Teaches brings out how the same indwelling image produces two contrasting views of sacred places.",
+    "In both passages the lord takes up residence in the heart. In 2652, உள்புகுந்து நீங்கான் ... உள்ளத் தகம் leads to the pitying surmise that கல்லும் கனைகடலும் வைகுந்த வானாடும் புல்லென் றழிந்தனகொல். In the decade, கோயில்கொண் டானத னேடுமென் னெஞ்சகம் and ஒருக்கடுத் துள்ளே உறையும் keep heart, town and Vaikuntha all occupied at once. Line 8 (என் நெஞ்சும் திருக்கடித் தான நகரும், தனதாயப் பதியே) confirms the decade's view. The Teaches' contrast between abandoned abodes and simultaneous abodes is exact.",
+    "Both poems use the image of Vishnu taking up permanent residence in the devotee's heart alongside his other abodes, including Vaikuntha: Prabandham 2652 wonders whether கல்லும் கனைகடலும் வைகுந்த வானாடும் have grown bleak (புல்லென் றழிந்தனகொல் ஏபாவம்) since நெடியான் has entered the servant's heart without leaving (உள்புகுந்து நீங்கான், அடியேன துள்ளத் தகம்), whereas Tiruvaymoli 3618–3628 member 5 repeats கோயில்கொண் டான் across திருக்கடித் தானத்தை, என் னெஞ்சகம் (அத னேடும்), and வைகுந்தம் (supported by ஒருக்கடுத் துள்ளே உறையும் in 2). The note and Teaches faithfully show how the same indwelling image yields playful pity for deserted shrines in one hymn and simultaneous occupation of many homes in the other."
    ],
    "within_group": true
   },

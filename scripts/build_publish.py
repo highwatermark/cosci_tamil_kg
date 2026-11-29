@@ -258,7 +258,7 @@ def landing():
     ]
     tools = [
         {"href": "viz/index.html", "name": "Tamil Corpus Atlas", "ta": "தமிழ்த் தொகுப்பு அட்லஸ்",
-         "body": f"The Atlas covers {books} books, every verse, every graded link, the shared concepts and the bridges between groups of books."},
+         "body": f"Read the marked verses from {books} books and follow their shared concepts and published literary links across the corpus."},
         {"href": "research-atlas/dist/index.html", "name": "Tamil Research Atlas", "ta": "ஆய்வு அட்லஸ்",
          "body": "The workbench behind the science parallels: blinded Siddhar-and-science comparisons with their controls, sources and a corpus census."},
         {"href": "docs/report/index.html", "name": "How the graph was built", "ta": "முறையியல்",

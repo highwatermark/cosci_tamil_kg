@@ -24,10 +24,10 @@
   "teaches_failed": 312,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 925,
-   "exact": 604,
-   "exact_pct": 65.3,
-   "kappa_sound": 0.504,
+   "grade_pairs": 951,
+   "exact": 630,
+   "exact_pct": 66.2,
+   "kappa_sound": 0.512,
    "disagreements": 110
   },
   "calibration": {
@@ -295,10 +295,10 @@
     "teaches_failed": 37,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 242,
-     "exact": 154,
-     "exact_pct": 63.6,
-     "kappa_sound": 0.672,
+     "grade_pairs": 268,
+     "exact": 180,
+     "exact_pct": 67.2,
+     "kappa_sound": 0.678,
      "disagreements": 9
     },
     "calibration": {
@@ -315,7 +315,9 @@
     "grader_models": {
      "opus": 147,
      "gpt-6.2-astra": 20,
-     "sonnet": 5
+     "sonnet": 5,
+     "claude-opus-5-5": 2,
+     "gemini-4-neon-high": 2
     }
    },
    "thirikadugam": {
@@ -418,10 +420,10 @@
     "teaches_failed": 298,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 900,
-     "exact": 588,
-     "exact_pct": 65.3,
-     "kappa_sound": 0.507,
+     "grade_pairs": 926,
+     "exact": 614,
+     "exact_pct": 66.3,
+     "kappa_sound": 0.515,
      "disagreements": 104
     },
     "calibration": {
@@ -41080,12 +41082,12 @@
    "b": "kural:51",
    "type": "develops",
    "grade": "weak",
-   "graders": 5,
+   "graders": 9,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "வருவாய்க்குத் தக்க வழக்கறிந்து and வளத்தக்காள் do meet on living within means. But the teaches says 'both works put income first'; Kural 51 opens with மனைத்தக்க மாண்புடையள் and puts வளத்தக்காள் second. The rest is a gender-role list reported as the verse's, which is acceptable.",
-   "text_issue": "sirupanchamoolam:42 line 2 திருவாக்கும் may qualify தெய்வதை or name the husband. | 42.2–3 திருவாக்கும் may qualify தெய்வதை, leaving one object of worship rather than two. Worship belongs to the list on either division. | 42.2–3 ‘திருவாக்கும் தெய்வதையும்’ permits different constructions of the object of worship. Worship itself is explicit.",
+   "text_issue": "sirupanchamoolam:42 line 2 திருவாக்கும் may qualify தெய்வதை or name the husband. | sirupanchamoolam:42 line 2: திருவாக்கும் may name the husband or qualify தெய்வதை; the developed list holds on either construal. | sirupanchamoolam:42:2 prints வெகுவாமை (apparently a variant or corruption of வெகுளாமை), on which the 'kin kept content' item relies; kural:51:1 also prints மனைக்தக்க for மனைத்தக்க, which does not affect the sense. | sirupanchamoolam:42 line 2 திருவாக்கும் may name the husband or may qualify தெய்வதை. This changes the item count but not the shared point about means. | sirupanchamoolam:42.2 prints வெகுவாமை (for வெகுளாமை, on which the reading 'not angering kin' depends) and 42.2-3 திருவாக்கும் தெய்வதையும் is syntactically ambiguous; kural:51.1 prints மனைக்தக்க (for மனைத்தக்க). | 42.2–3 திருவாக்கும் may qualify தெய்வதை, leaving one object of worship rather than two. Worship belongs to the list on either division. | 42.2–3 ‘திருவாக்கும் தெய்வதையும்’ permits different constructions of the object of worship. Worship itself is explicit.",
    "chapter": 3,
    "book": "sirupanchamoolam",
    "target_book": "kural",
@@ -41111,6 +41113,58 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave31-regrade",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 2,
+     "order": 1,
+     "reason": "The verse's வருவாய்க்குத் தக்க வழக்கறிந்து matches the couplet's கொண்டான் வளத்தக்காள். Its list of kin (சுற்றம் வெகுவாமை), guests (விருந் தோம்பி) and worship plausibly fills out a wife's excellence, so a develops relation survives. The Teaches claim that 'both works put income first' is false for the Kural, which opens with மனைக்தக்க மாண்புடையள் and only then turns to the husband's means. The kin, guests and worship also extend the wife's virtues in general; the couplet does not tie them to its மனை phrase.",
+     "text_issue": "sirupanchamoolam:42 line 2: திருவாக்கும் may name the husband or qualify தெய்வதை; the developed list holds on either construal."
+    },
+    {
+     "run": "wave31-regrade",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 2,
+     "order": 1,
+     "reason": "Sirupanchamoolam 42 does elaborate Kural 51's general definition of a wife (மனைக்தக்க மாண்புடையள் and தற்கொண்டான் வளத்தக்காள்) into concrete domestic duties: வருவாய்க்குத் தக்க வழக்கறிந்து (line 1), சுற்றம் வெகுவாமை, வீழ்ந்துவிருந் தோம்பித் (line 2), and வழிபாடு செய்வதே (lines 3-4). However, Teaches falsely asserts that both works put income first; Kural 51 places மனைக்தக்க மாண்புடையள் first and வளத்தக்காள் second, while only verse 42 opens with income.",
+     "text_issue": "sirupanchamoolam:42:2 prints வெகுவாமை (apparently a variant or corruption of வெகுளாமை), on which the 'kin kept content' item relies; kural:51:1 also prints மனைக்தக்க for மனைத்தக்க, which does not affect the sense."
+    },
+    {
+     "run": "wave31-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 2,
+     "order": 1,
+     "reason": "The verse's வருவாய்க்குத் தக்க வழக்கறிந்து does match the couplet's வளத்தக்காள். It then adds kin (சுற்றம் வெகுவாமை), guests (விருந் தோம்பி) and worship, so a development of மனைத்தக்க மாண்பு is recognizable. However, the Kural opens with மனைத்தக்க மாண்புடையள் and mentions means only afterwards. The Teaches claim that both works put income first is therefore false for the couplet. The verse also never says its list explains the Kural's term.",
+     "text_issue": "sirupanchamoolam:42 line 2 திருவாக்கும் may name the husband or may qualify தெய்வதை. This changes the item count but not the shared point about means."
+    },
+    {
+     "run": "wave31-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 2,
+     "order": 1,
+     "reason": "Sirupanchamoolam 42 does elaborate Kural 51's paired general criteria (மனைக்தக்க மாண்புடையள் and தற்கொண்டான் வளத்தக்காள்) into concrete domestic practices: வருவாய்க்குத் தக்க வழக்கறிந்து, சுற்றம் வெகுவாமை, வீழ்ந்துவிருந் தோம்பித், and வழிபாடு. However, Teaches misstates Kural 51 by claiming both works put income first, when Kural 51 places மனைக்தக்க மாண்புடையள் before தற்கொண்டான் வளத்தக்காள், and the Note omits the kin, guest, and worship items that carry the development.",
+     "text_issue": "sirupanchamoolam:42.2 prints வெகுவாமை (for வெகுளாமை, on which the reading 'not angering kin' depends) and 42.2-3 திருவாக்கும் தெய்வதையும் is syntactically ambiguous; kural:51.1 prints மனைக்தக்க (for மனைத்தக்க)."
     },
     {
      "run": "wave4",
@@ -41143,6 +41197,10 @@
    "reasons": [
     "வருவாய்க்குத் தக்க வழக்கறிந்து and வளத்தக்காள் do meet on living within means. But the teaches says 'both works put income first'; Kural 51 opens with மனைத்தக்க மாண்புடையள் and puts வளத்தக்காள் second. The rest is a gender-role list reported as the verse's, which is acceptable.",
     "வருவாய்க்குத் தக்க வழக்கறிந்து does answer the couplet's கொண்டான் வளத்தக்காள். But the Kural puts மனைத்தக்க மாண்பு first, so 'both works put income first' is false of the Kural. The rest of teaches (சுற்றம் வெகுவாமை, விருந்தோம்பல், worship) is true of the verse.",
+    "The verse's வருவாய்க்குத் தக்க வழக்கறிந்து matches the couplet's கொண்டான் வளத்தக்காள். Its list of kin (சுற்றம் வெகுவாமை), guests (விருந் தோம்பி) and worship plausibly fills out a wife's excellence, so a develops relation survives. The Teaches claim that 'both works put income first' is false for the Kural, which opens with மனைக்தக்க மாண்புடையள் and only then turns to the husband's means. The kin, guests and worship also extend the wife's virtues in general; the couplet does not tie them to its மனை phrase.",
+    "Sirupanchamoolam 42 does elaborate Kural 51's general definition of a wife (மனைக்தக்க மாண்புடையள் and தற்கொண்டான் வளத்தக்காள்) into concrete domestic duties: வருவாய்க்குத் தக்க வழக்கறிந்து (line 1), சுற்றம் வெகுவாமை, வீழ்ந்துவிருந் தோம்பித் (line 2), and வழிபாடு செய்வதே (lines 3-4). However, Teaches falsely asserts that both works put income first; Kural 51 places மனைக்தக்க மாண்புடையள் first and வளத்தக்காள் second, while only verse 42 opens with income.",
+    "The verse's வருவாய்க்குத் தக்க வழக்கறிந்து does match the couplet's வளத்தக்காள். It then adds kin (சுற்றம் வெகுவாமை), guests (விருந் தோம்பி) and worship, so a development of மனைத்தக்க மாண்பு is recognizable. However, the Kural opens with மனைத்தக்க மாண்புடையள் and mentions means only afterwards. The Teaches claim that both works put income first is therefore false for the couplet. The verse also never says its list explains the Kural's term.",
+    "Sirupanchamoolam 42 does elaborate Kural 51's paired general criteria (மனைக்தக்க மாண்புடையள் and தற்கொண்டான் வளத்தக்காள்) into concrete domestic practices: வருவாய்க்குத் தக்க வழக்கறிந்து, சுற்றம் வெகுவாமை, வீழ்ந்துவிருந் தோம்பித், and வழிபாடு. However, Teaches misstates Kural 51 by claiming both works put income first, when Kural 51 places மனைக்தக்க மாண்புடையள் before தற்கொண்டான் வளத்தக்காள், and the Note omits the kin, guest, and worship items that carry the development.",
     "The verbal parallel is real (வருவாய்க்குத் தக்க / மனைக்தக்க ... வளத்தக்காள்), and the verse does list household duties. But the Kural puts the home's excellence (மனைக்தக்க மாண்பு) first and means second, so 'both put income first' is false for the couplet.",
     "The list does open with வருவாய்க்குத் தக்க and makes household excellence concrete through சுற்றம், விருந்தோம்பி and வழிபாடு. The Kural puts மனைக்தக்க மாண்புடையள் first and வளத்தக்காள் second, so the expansion is defensible but the claimed common priority of income is not.",
     "Verse 42 opens ‘வருவாய்க்குத் தக்க’ and gives concrete household duties in ‘சுற்றம் வெகுவாமை’, tending guests and ‘வழிபாடு’. The couplet opens with ‘மனைக்தக்க மாண்புடையள்’ and only then introduces ‘வளத்தக்காள்’. The specific duties develop its account of domestic excellence, but income comes first in just one of the texts."

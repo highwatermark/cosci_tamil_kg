@@ -19,6 +19,8 @@ Per link:
   calibration; only grades given to the proposal itself determine its merged grade and reason.
 - teaches_holds false if any grader failed `teaches`; list_adds_holds and gains_holds the same.
 - better_type and reason come from the grader whose grade was kept; every reason is in `reasons`.
+- Beginning with Wave 31, the accepted publication manifest selects the grading evidence.
+  All proposals enter the audit; only the verified unanimously sound ones enter a graph.
 
 Every run has models.json: marker[book][chapter number as a string] and graders[grader id].
 A failed pilot remains available to score directly. Its proposals do not enter the published graph.
@@ -33,6 +35,7 @@ Usage: python3 -I scripts/merge_sangam_grades.py
 """
 import importlib.util
 import json
+import re
 from collections import Counter, defaultdict
 from functools import lru_cache
 from pathlib import Path
@@ -55,6 +58,100 @@ def load_module(name, file):
 score = load_module("score", "score_sangam_grades.py")
 packets = load_module("packets", "make_sangam_packets.py")
 GROUP = packets.GROUP
+FAILED_RUNS = {"failed-pilot", "failed-wave"}
+CLAIM_FIELDS = ("type", "note", "teaches", "gains", "list_adds", "item")
+RETIRED_CONTROL = ("arutpa:4367", "tiruvasagam:270")
+
+
+def wave_number(run):
+    match = re.match(r"^wave(\d+)(?:[-/]|$)", run)
+    return int(match[1]) if match else 0
+
+
+def link_id(row):
+    return row["a"], row["b"], row["type"].lower()
+
+
+@lru_cache(None)
+def releases():
+    """Index accepted Wave 31+ manifests by the actual keyed grading source."""
+    sources = {}
+    for path in sorted(GRADING.glob("wave*/**/publication.json")):
+        release = json.loads(path.read_text(encoding="utf-8"))
+        if release["status"] != "accepted":
+            continue
+        run = path.parent.relative_to(GRADING).as_posix()
+        wave = wave_number(run)
+        if run != release["run"] or wave < 31 or wave != release["wave"]:
+            raise ValueError(f"{path}: inconsistent accepted wave or run")
+        names = release["grading_runs"]
+        if not names or len(names) != len(set(names)):
+            raise ValueError(f"{path}: invalid grading sources")
+        if wave == 31 and (run != "wave31-regrade" or set(names) != {"wave31-retry", "wave31-regrade"}):
+            raise ValueError(f"{path}: Wave 31 requires the sealed retry and its regrade")
+        for name in names:
+            if ".." in Path(name).parts or wave_number(name) != wave:
+                raise ValueError(f"{path}: invalid grading source {name}")
+            directory = GRADING / name
+            if (directory / "key.json").is_file():
+                keys = [directory / "key.json"]
+            else:
+                keys = sorted(p for p in directory.glob("*/key.json") if p.parent.name in packets.BRIEF)
+            if not keys:
+                raise ValueError(f"{path}: missing key for {name}")
+            for key in keys:
+                source = key.parent.relative_to(GRADING).as_posix()
+                if source in sources:
+                    raise ValueError(f"{path}: repeated grading source {source}")
+                sources[source] = release
+    return sources
+
+
+def published_chapters(book, directory):
+    return [p for p in sorted(directory.glob("ch*.json")) if (book, int(p.stem[2:])) in chapter_models()]
+
+
+def graph_link(audit, link):
+    """A graded historical edge, or the exact claim admitted by the newer regime."""
+    if not audit:
+        return False
+    if wave_number(audit["proposed_in"]) < 31:
+        return True
+    if audit.get("publication") != "published" or audit["grade"] != "sound":
+        return False
+    if audit["proposal"] != {k: link[k] for k in CLAIM_FIELDS if k in link}:
+        raise ValueError(f"{audit['a']} -> {audit['b']}: chapter link differs from accepted claim")
+    return True
+
+
+def check_published_edges(audit_rows, books, edges):
+    required = {(r["a"], r["b"], r["type"].upper()) for r in audit_rows
+                if r.get("publication") == "published" and r["book"] in books}
+    actual = Counter((e["s"], e["o"], e["p"]) for e in edges if "audit" in e)
+    missing_or_repeated = [link for link in sorted(required) if actual[link] != 1]
+    if missing_or_repeated:
+        raise ValueError(f"accepted links must occur exactly once in the graph: {missing_or_repeated}")
+
+
+def validate_publications(sources, outcomes, source_proposals):
+    """Check the admission manifest against the votes, including its denominator."""
+    for run, release in {r["run"]: r for r in sources.values()}.items():
+        found = outcomes[run]
+        all_ids = set().union(*found.values())
+        if len(all_ids) != release["proposals"]:
+            raise ValueError(f"{run}: proposal denominator differs from publication manifest")
+        for status in ("published", "contested"):
+            expected = [link_id(row) for row in release[status]]
+            if len(expected) != len(set(expected)) or set(expected) != found[status]:
+                raise ValueError(f"{run}: {status} list differs from proposal votes")
+        inventories = [source_proposals[s] for s, r in sources.items() if r["run"] == run]
+        if release["wave"] == 31:
+            if (len(all_ids), len(found["published"]), len(found["contested"])) != (47, 24, 16):
+                raise ValueError(f"{run}: the Wave 31 decision requires 24 published and 16 contested of 47")
+            if any(ids != all_ids for ids in inventories):
+                raise ValueError(f"{run}: the retry and regrade must cover identical proposals")
+        elif sum(map(len, inventories)) != len(all_ids):
+            raise ValueError(f"{run}: grading sources overlap")
 
 
 @lru_cache(None)
@@ -67,8 +164,11 @@ def run_models(run):
 def chapter_models():
     chapters = {}
     for p in sorted(GRADING.rglob("models.json")):
-        provenance = run_models(str(p.parent.relative_to(GRADING)))
-        if provenance.get("status") == "failed-pilot":
+        run = p.parent.relative_to(GRADING).as_posix()
+        if run.startswith("contested/") or (wave_number(run) >= 31 and run not in releases()):
+            continue
+        provenance = run_models(run)
+        if run not in releases() and provenance.get("status") in FAILED_RUNS:
             continue
         for book, by_chapter in provenance["marker"].items():
             for chapter, model in by_chapter.items():
@@ -109,13 +209,16 @@ def summarise(links, cal_rows):
     pairs_exact = pairs = 0
     xs, ys = [], []
     for l in multi:
-        gs = [g["grade"] for g in l["grades"]]
-        for i in range(len(gs)):
-            for j in range(i + 1, len(gs)):
+        gs = l["grades"]
+        for i, first in enumerate(gs):
+            for second in gs[i + 1:]:
+                if "publication" in l and (first["run"] != second["run"] or
+                        first["role"] != "proposal" or second["role"] != "proposal"):
+                    continue
                 pairs += 1
-                pairs_exact += gs[i] == gs[j]
-                xs.append(gs[i] == "sound")
-                ys.append(gs[j] == "sound")
+                pairs_exact += first["grade"] == second["grade"]
+                xs.append(first["grade"] == "sound")
+                ys.append(second["grade"] == "sound")
     k = score.kappa(xs, ys) if xs else None
     cal = Counter()
     for row in cal_rows:
@@ -141,21 +244,44 @@ def main():
     cal_by_packet = defaultdict(list)  # (run, packet) -> [calibration result]
     retags, part_b_other = {}, {}
     runs = []
+    accepted = releases()
+    outcomes = defaultdict(lambda: defaultdict(set))
+    source_proposals = defaultdict(set)
     for kp in sorted(GRADING.rglob("key.json")):
         rdir = kp.parent
         run = str(rdir.relative_to(GRADING))
+        publication = accepted.get(run)
+        if run.startswith("contested/"):
+            continue
+        if wave_number(run) >= 31 and not publication:
+            continue
         provenance = run_models(run)
-        if provenance.get("status") == "failed-pilot":
-            runs.append({"run": run, "status": "failed-pilot", "graders": provenance["graders"]})
+        if not publication and provenance.get("status") in FAILED_RUNS:
+            runs.append({"run": run, "status": provenance["status"], "graders": provenance["graders"]})
             continue
         key, graded, problems = score.load(rdir)
+        if publication and set(graded) != {"g1", "g2"}:
+            raise ValueError(f"{run}: accepted publication needs both grader returns")
         if not graded:
             runs.append({"run": run, "graders": [], "note": "no graded files"})
             continue
         matched = score.match(key, graded, problems)
+        if publication and (problems or any(len(rows) != len(key) for rows in matched.values())):
+            raise ValueError(f"{run}: invalid or incomplete accepted source: {problems}")
         for k in key:
             if k["part"] == "A" and k["kind"] == "proposal":
-                proposals[(k["a"], k["b"])] = (run, k)
+                pair = (k["a"], k["b"])
+                if publication:
+                    identity = link_id(k)
+                    if identity in source_proposals[run]:
+                        raise ValueError(f"{run}: duplicate proposal {identity}")
+                    source_proposals[run].add(identity)
+                    if pair in proposals:
+                        prior, other = proposals[pair]
+                        fields = (*CLAIM_FIELDS, "book", "target_book", "chapter", "brief")
+                        if accepted.get(prior) != publication or any(other.get(f) != k.get(f) for f in fields):
+                            raise ValueError(f"{run}: different proposals for {pair}")
+                proposals[pair] = (run, k)
                 packet_of[(k["a"], k["b"])].add((run, k["packet"]))
         for grader, got in matched.items():
             model = provenance["graders"][grader]
@@ -164,7 +290,10 @@ def main():
                 if k["part"] == "A":
                     gr = score.grade_of(g)
                     role = k["kind"]
-                    if role == "calibration":
+                    if publication and (gr not in ORDER or link_id(k) != link_id(g)):
+                        raise ValueError(f"{run}: invalid vote for {link_id(k)}")
+                    retired = publication and (k["a"], k["b"]) == RETIRED_CONTROL and role == "calibration"
+                    if role == "calibration" and not retired:
                         d = ORDER.get(gr, 9) - ORDER[k["known"]]
                         cal_by_packet[(run, k["packet"])].append({
                             "grader": grader, "model": model, "known": k["known"], "grade": gr,
@@ -173,7 +302,9 @@ def main():
                         "run": run, "grader": grader, "model": model, "role": role, "grade": gr,
                         "better_type": g.get("better_type"), "teaches_holds": g.get("teaches_holds"),
                         "list_adds_holds": g.get("list_adds_holds"), "gains_holds": g.get("gains_holds"),
-                        "reason": g.get("reason"), "text_issue": g.get("text_issue")})
+                        "reason": g.get("reason"), "text_issue": g.get("text_issue"),
+                        **({"packet": k["packet"], "order": k["order"]} if publication else {}),
+                        **({"retired_control": True} if retired else {})})
                 elif "ullurai_present" in k:
                     r = retags.setdefault(k["id"], {
                         "id": k["id"], "chapter": k["chapter"], "round": run,
@@ -186,14 +317,24 @@ def main():
                 else:
                     tags = k.get("tags") or {}
                     r = part_b_other.setdefault(k["id"], {"id": k["id"], "fieldset": k.get("fieldset"),
-                                                          "run": run, "graders": 0, "agree": 0})
+                                                          "run": publication["run"] if publication else run,
+                                                          "graders": 0, "agree": 0})
                     r["graders"] += 1
                     if k.get("fieldset") == "ethics":
                         r["agree"] += str(g.get("domain")) == str(tags.get("domain"))
                     else:
                         r["agree"] += bool(g.get("claims")) == bool(tags.get("claims"))
         _, out = score.score(rdir)
+        if publication:
+            cal = [row for (name, _), rows in cal_by_packet.items() if name == run for row in rows]
+            out["calibration"] = {}
+            for grader in graded:
+                rows = [r for r in cal if r["grader"] == grader]
+                out["calibration"][grader] = {
+                    "n": len(rows), "exact": sum(r["known"] == r["grade"] for r in rows),
+                    "sound_agree": sum((r["known"] == "sound") == (r["grade"] == "sound") for r in rows)}
         runs.append({"run": run, "brief": out.get("brief"),
+                     **({"publication_run": publication["run"], "status": "grading-source"} if publication else {}),
                      "graders": {g: provenance["graders"][g] for g in sorted(graded)},
                      "packets": {g: sorted(graded[g]) for g in sorted(graded)},
                      "calibration": out.get("calibration", {}), "agreement": out.get("between_graders", {}),
@@ -218,12 +359,13 @@ def main():
         if not proposal_grades:
             continue
         kept = max(proposal_grades, key=lambda g: ORDER.get(g["grade"], 9))
+        evidence = proposal_grades if run in accepted else [g for g in gs if not g.get("retired_control")]
         issues = [g["text_issue"] for g in gs if g.get("text_issue")]
         rec = {
             "a": a, "b": b, "type": k["type"], "grade": kept["grade"],
             "graders": len(gs), "disagree": len({g["grade"] for g in gs}) > 1,
             "better_type": kept.get("better_type"),
-            "teaches_holds": holds(gs, "teaches_holds"),
+            "teaches_holds": holds(evidence, "teaches_holds"),
             "reason": kept.get("reason"),
             "text_issue": " | ".join(dict.fromkeys(issues)) or None,
             "chapter": k["chapter"], "book": k["book"], "target_book": k["target_book"],
@@ -232,12 +374,32 @@ def main():
             "grades": [{x: g[x] for x in ("run", "grader", "model", "role", "grade", "better_type", "teaches_holds")}
                        for g in gs],
             "reasons": [g["reason"] for g in gs]}
+        if publication := accepted.get(run):
+            votes = [g["grade"] for g in proposal_grades]
+            if all(v == "sound" for v in votes):
+                status = "published"
+            elif "sound" in votes:
+                status = "contested"
+            else:
+                status = "rejected"
+            rec["publication"] = status
+            rec["proposed_in"] = publication["run"]
+            rec["proposal"] = {f: k[f] for f in CLAIM_FIELDS if f in k}
+            outcomes[publication["run"]][status].add(link_id(k))
+        for details, vote in zip(rec["grades"], gs):
+            if vote["run"] in accepted:
+                for field in ("packet", "order", "reason", "text_issue", "gains_holds", "list_adds_holds"):
+                    if field in vote and vote[field] is not None:
+                        details[field] = vote[field]
+                if vote.get("retired_control"):
+                    details["retired_control"] = True
         rec["within_group"] = rec["group_a"] == rec["group_b"]
         if "list_adds" in k:
-            rec["list_adds_holds"] = holds(gs, "list_adds_holds")
+            rec["list_adds_holds"] = holds(evidence, "list_adds_holds")
         if k.get("bridge") or k.get("gains"):
-            rec["gains_holds"] = holds(gs, "gains_holds")
+            rec["gains_holds"] = holds(evidence, "gains_holds")
         links.append(rec)
+    validate_publications(accepted, outcomes, source_proposals)
     links.sort(key=lambda l: (l["group_a"] or "", l["book"], l["chapter"], l["a"], l["b"]))
 
     def cal_rows(ls):
@@ -307,6 +469,14 @@ def main():
         summary["models"] = {"graders": sorted(by_grader_model), "markers": sorted(set(chapter_models().values()))}
         summary["limits"] = "Model judgments from the Tamil. No Tamil scholar has reviewed this audit."
         summary["retags"]["song_units"] = sum(r["fieldset"] == "song" for r in part_b_other.values())
+    if accepted:
+        summary["publications"] = {
+            run: {status: len(states[status]) for status in ("published", "contested", "rejected")}
+            for run, states in sorted(outcomes.items())}
+        summary["method"] += (
+            " From Wave 31, accepted release manifests select the grading runs. Their proposal votes "
+            "determine each new link's holds and disposition. Only published links enter the graph. "
+            "Retired calibration votes remain in the history and are excluded from active control results.")
     GROUPS_DIR.mkdir(parents=True, exist_ok=True)
 
     def dump(path, obj):

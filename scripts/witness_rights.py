@@ -18,8 +18,8 @@ COMMENTATOR = re.compile(
     r"\b(?:shanmuganar|sanmuganar|caṇmukaṉār|shaṇmuganār|sundara\s+shanmuganar|"
     r"kalaignar|kalaingar|kalainjar|karunanidhi|karunanithi|ram[ai][ -]?bharat[hiy]+|"
     r"ramachandr[ae]n|(?:s|ch)engalvar[aā]ya(?:n)?(?:\s+pillai)?|"
-    r"mahadeva\s+mudaliar|george\s+(?:l\.\s*)?hart)\b|"
-    r"சண்முகனார்|கலைஞர்|கருணாநிதி|ராமபாரதி|செங்கல்வராய",
+    r"mahadeva\s+mudaliar|george\s+(?:l\.\s*)?hart|durai[sc][aā]m[yi]|turaic[aā]mi)\b|"
+    r"சண்முகனார்|கலைஞர்|கருணாநிதி|ராமபாரதி|செங்கல்வராய|துரைசாமி",
     re.IGNORECASE,
 )
 HART = re.compile(r"\bHart\b|\bhart['’]s\b")
@@ -120,7 +120,8 @@ def public_reading(verse_id, reading):
 
 
 def public_nuance(verse_id, value):
-    """Omit an interpretation whose only verified local source is a restricted witness."""
-    if "nuance" in public_annotations().get(verse_id, {}).get("withhold_fields", []):
+    """Publish an independent primary-text note when available, or withhold restricted prose."""
+    entry = public_annotations().get(verse_id, {})
+    if "nuance" in entry.get("withhold_fields", []):
         return ""
-    return public_note(value, verse_id.partition(":")[0])
+    return public_note(entry.get("nuance", value), verse_id.partition(":")[0])
