@@ -2,7 +2,7 @@
 
 ## Resume
 
-Wave 29 is the last accepted graph wave. The [Gemini 4 Neon sample](report/wave29-model-comparison.html#gemini-neon) adds one independent Gemini grader on 15 proposals to the existing [Astra–Sol–Opus comparison](report/wave29-model-comparison.html#opus-full). Opus graded all 62 real proposals and all eight controls. On the 31 links accepted by both Astra G1 and Opus, the mixed pair’s sound rate would be 50.0%. The current published graph uses the original Astra grades.
+Wave 29 is the last accepted graph wave. The [Gemini–Opus review](report/wave29-model-comparison.html#opus-neon) covers all 62 Arutpa proposals, all eight hidden controls and 40 blind song re-tags. Gemini accepted 39 proposals and Opus accepted 31. The two agreed on 29 sound links (46.8%, sound κ 0.613). The graph uses the original Wave 29 Astra grades.
 
 Wave 30, Bharathiyar chapters 1–10, has all 48 poems marked and validated. Four sealed packets hold 31 proposed links, four hidden controls and 48 blind song re-tags. All four Astra G1 returns are checked and saved in `kg/themes/sangam_grading/wave30/graded/` (170,730 tokens total). The owner requested a review of Wave 29 before switching the second grader. Resume with that choice, record the chosen model in Wave 30’s `models.json`, and dispatch only G2 into the prepared two-file folders under `/private/tmp/astra/wave30/`. Collect both sets of returns, run §6.5, update the ledger and commit the wave. Next are Bharathiyar’s national songs, chapters 11–21.
 
@@ -1212,3 +1212,37 @@ These ten marked readings follow the packet’s ten blind song re-tags in order.
 10. `arutpa:thani:7:2` · other. This single line announces praise of the feet of the sage Chidambara for his care in correcting the Chidambara Puranam.
 
 [Read the 15 link comparisons](report/wave29-model-comparison.html?grade=neon#readings) · [Blind return, scores and provenance](../kg/themes/sangam_grading/wave29/neon-pilot/)
+
+### wave29 · four-packet Gemini–Opus comparison
+
+Three independent Gemini 4 Neon High workers graded the remaining link-bearing packets (1, 3, 4) in parallel in Antigravity. The first sample, packet 2, and the four Claude Opus 5.5 High returns came from their original blind sessions. All four models’ archived input seals matched. The three new desktop receipts showed packet 1 9 min, packet 3 9 min, packet 4 11 min, rounded. From the first dispatch to the last new JSON file took 17.3 minutes, including staggered starts. The Antigravity CLI catalog now exposes `gemini-4-neon-high`. The three returns came from the desktop sessions.
+
+| Packet | Proposals | Opus grades (sound / weak / forced / wrong) | Gemini grades | Exact controls (Opus / Gemini) | Sound-boundary controls (Opus / Gemini) | Same grade | Sound κ | Both sound |
+|---|---:|---|---|---|---|---:|---:|---:|
+| 1 | 16 | 6 / 9 / 1 / 0 | 11 / 5 / 0 / 0 | 1/1 · 1/1 | 1/1 · 1/1 | 10/16 | 0.429 | 6/16 (37.5%) |
+| 2 | 15 | 8 / 7 / 0 / 0 | 10 / 5 / 0 / 0 | 1/3 · 3/3 | 2/3 · 3/3 | 13/15 | 0.727 | 8/15 (53.3%) |
+| 3 | 17 | 9 / 8 / 0 / 0 | 10 / 6 / 1 / 0 | 1/1 · 0/1 | 1/1 · 1/1 | 15/17 | 0.881 | 9/17 (52.9%) |
+| 4 | 14 | 8 / 6 / 0 / 0 | 8 / 6 / 0 / 0 | 3/3 · 2/3 | 3/3 · 3/3 | 10/14 | 0.417 | 6/14 (42.9%) |
+| New packets | 47 | 23 / 23 / 1 / 0 | 29 / 17 / 1 / 0 | 5/5 · 3/5 | 5/5 · 5/5 | 35/47 | 0.577 | 21/47 (44.7%) |
+| All | 62 | 31 / 30 / 1 / 0 | 39 / 22 / 1 / 0 | 6/8 · 6/8 | 7/8 · 8/8 | 48/62 | 0.613 | 29/62 (46.8%) |
+
+The stricter of the two grades was 29 sound, 31 weak, 2 forced, 0 wrong. Sound decisions matched on 50/62, and four-grade κ was 0.560. Only Opus accepted 2 links and only Gemini accepted 10. On the initial three hidden controls, Opus matched 1/3 exact grades. The review retains the eight historical grades and separately reports matches across the sound boundary. For 40 re-tags, voice κ was 0.526, thinai κ undefined, claim-presence κ 0.793, and school Jaccard 0.571.
+
+For the same four packets the two Astra roles originally used 386,882 Codex tokens and Opus used 272,390 Claude tokens. The Gemini receipts had no token total. Brief changes for this comparison were zero. The archived Wave 29 brief was used in all four packets. Wave 30 G2 awaits owner review. All four Wave 30 Astra G1 returns are available.
+
+#### Ten readings from the three additional packets
+
+These original Wave 29 readings are sampled from the blind re-tag units. The two voice assignments come from the independent returns, in Opus / Gemini order.
+
+1. `arutpa:thani:1:97` · other / other. On reaching the hermitage, Sanjalan bows at his guru’s feet with his head to the earth, then joins his hands above his head. Addressing his teacher as Sivaguru and Kumaraguru, he presents what he has received in alms in obedience to the teacher’s gracious word.
+2. `arutpa:thani:1:1` · poet / poet. The poet invites us to praise the five-handed divine elephant who makes a heaven of the great ascetics’ hearts, the six-faced nectar whom the three worlds praise, and the three-eyed king. He expects our own afflictions from past deeds to yield as we give them voice.
+3. `arutpa:thani:6:6` · poet / poet. The writer calls the growing child a jewel and twice reassures the carer about a swelling on the child's thigh that he expects will open. He has put sacred ash inside the letter. His account of care then distinguishes the applications he envisages before and after the swelling opens.
+4. `arutpa:thani:6:7` · poet / poet. The writer cherishes the learned and affectionate addressee like his own two eyes, then extends the blessing to the addressee's family. He wishes them long life, growing means, health and a good name, as well as knowledge of Siva and attainment. The repeated வாழ்க sustains the blessing after the list has ended.
+5. `arutpa:thani:1:42` · poet / poet. Youngest in his family, Sanchalan calls himself last in learning too. Sent to buy provisions, he finds a third sense for the name he gives himself. Meanwhile, with all that feeding and tending, his body has shot up like the ōti tree.
+6. `arutpa:thani:2:12` · poet / poet. Instead of offering courtesies to their guru, the pupils make a joke of his title, asking whether their guru is a sweat bump or a pimple on the face. The poet tells Siva that their muttered abuse sounds like Vedic recitation, before likening their noise to the chatter of sparrows.
+7. `arutpa:thani:1:29` · poet / poet. Last come those who have put away every kind of bewilderment and approach the four states spoken of in the books of wisdom and grace. With the praise of the paired feet, the people enumerated at such length can finally be seen gathered round someone.
+8. `arutpa:thani:5:4` · poet / poet. Imagine the medicine the gods laboured to churn coming of its own accord to a little dog. Tandavaraya, the jewel of Turaisai, has likewise come within the poet's reach, and the poet calls himself a sinner for failing to draw any benefit from the encounter.
+9. `arutpa:thani:7:10` · poet / poet. The poet calls to people who go from forge to forge to melt iron. A single sugarcane-sweet song that Devanathan of Kudal sings in love of the Supreme, he says, can melt even an unyielding stone in an instant. He invites the listeners to sing one aloud and see for themselves.
+10. `arutpa:thani:2:18` · poet / poet. Seeing a teacher doze sitting up, the pupils stretch out to sleep. The teacher rests his eyes on a woman's breasts and, watching him, the pupils lay a broad hand there. By the time the teacher starts talking, his pupils are playing, and the poet calls on the three-eyed lord who has taken his heart.
+
+[Full matched comparison](report/wave29-model-comparison.html#opus-neon) · [Read the disagreements](report/wave29-model-comparison.html?grade=opus-neon-different#readings) · [Original returns, scored cohorts and receipt hashes](../kg/themes/sangam_grading/wave29/neon-comparison/)

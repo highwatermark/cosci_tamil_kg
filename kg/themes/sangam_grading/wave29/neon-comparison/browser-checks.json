@@ -1,0 +1,22 @@
+{
+  "url": "http://localhost:8821/docs/report/wave29-model-comparison.html",
+  "checks": {
+    "The exact localhost report renders the full comparison": true,
+    "Both the initial sample and extension are shown": true,
+    "All 62 distinct cases retain six judgments and two primary passages": true,
+    "All 62 Gemini grades, full reasons and lesson flags match their raw returns": true,
+    "All 62 Opus grades and full reasons match their raw returns": true,
+    "All eight historical controls include both sourced rationales": true,
+    "Example case-temple-service opens the correct disagreement": true,
+    "Example case-pittu opens the correct disagreement": true,
+    "The new disagreements link returns the expected count": true,
+    "Expanded Tamil text and comparison fit a 375px viewport": true,
+    "A disputed proposal opens its original verse in the Atlas": true,
+    "Filter opus-neon-sound shows 12 expected cases": true,
+    "Filter neon shows 15 expected cases": true,
+    "Filter opus-different shows 25 expected cases": true,
+    "Filter different shows 7 expected cases": true,
+    "Filter same shows 55 expected cases": true,
+    "Report and linked Atlas verse load without browser errors": true
+  }
+}

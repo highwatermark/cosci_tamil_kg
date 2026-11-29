@@ -1,0 +1,277 @@
+{
+  "original_wave_commit": "caa4aa9",
+  "original_gemini_sample_commit": "8c0269b",
+  "selection": {
+    "run": "wave29",
+    "first_sample_commit": "8c0269b",
+    "first_sample_packet": 2,
+    "requested_model": "Gemini 4 Neon High",
+    "selection": "All remaining original packets containing hidden controls, selected before reading any new Gemini return.",
+    "channels": "One separate local Antigravity project and fresh conversation per packet. Each project contains the archived packet and brief.",
+    "primary_comparison": "Compare one original blind Gemini return with one original blind Opus return for every proposal and all eight historical controls. Report exact as well as sound-boundary calibration, agreement, strictest grades, tenability of paired readings, and available usage measurements.",
+    "packets": {
+      "1": {
+        "folder": "Tamil packet 1",
+        "counts": {
+          "proposal": 16,
+          "calibration": 1,
+          "retag": 10
+        },
+        "input_sha256": {
+          "packet_1.md": "22f569387130a639ae3b9d11aa49a6d94e0b0b7f026a45a903702df45431a31c",
+          "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+        }
+      },
+      "3": {
+        "folder": "Tamil packet 3",
+        "counts": {
+          "proposal": 17,
+          "calibration": 1,
+          "retag": 8
+        },
+        "input_sha256": {
+          "packet_3.md": "7515b6fa6b5f40257c587267f118bd6ab4e598a3253d29aec94535d6db6f10d7",
+          "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+        }
+      },
+      "4": {
+        "folder": "Tamil packet 4",
+        "counts": {
+          "proposal": 14,
+          "calibration": 3,
+          "retag": 12
+        },
+        "input_sha256": {
+          "packet_4.md": "7445708f2ba0b447c37c38c586f1c8fcf553dc26cd4e9e07807675ad93510b9c",
+          "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+        }
+      }
+    }
+  },
+  "assignment": "One fresh workspace and conversation per packet. The grader received the same one-turn assignment as the original Gemini pilot, with the packet number substituted. It was asked to read the original two inputs, use only their Tamil, write the requested JSON, and use only isolated standard-library Python for optional validation.",
+  "client": "Google Antigravity desktop",
+  "client_version": "2.36.0",
+  "model": "Gemini 4 Neon High",
+  "new_sessions": {
+    "1": {
+      "project_id": "57614982-13ad-4349-846c-754592a77713",
+      "conversation_id": "204de9ba-ddfb-43a3-aa07-a6721d8e0e6a",
+      "dispatched_utc": "2026-11-29T06:54:01.793Z",
+      "model": "Gemini 4 Neon High",
+      "ui_elapsed_minutes": 9,
+      "visible_file_reads": {
+        "song-grader-brief.md": [
+          [
+            1,
+            118
+          ]
+        ],
+        "packet_1.md": [
+          [
+            1,
+            800
+          ],
+          [
+            1,
+            800
+          ],
+          [
+            800,
+            1059
+          ]
+        ]
+      },
+      "validation": [
+        "validate packet_1.g2.json schema and counts"
+      ],
+      "input_sha256": {
+        "packet_1.md": "22f569387130a639ae3b9d11aa49a6d94e0b0b7f026a45a903702df45431a31c",
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+      },
+      "output_file": "packet_1.g2.json",
+      "output_sha256": "f503c7879043cfcf279bb99071c9c407df7209455e2d0bee2044128bd232acae",
+      "link_count_including_controls": 17,
+      "song_count": 10,
+      "output_file_modified_utc": "2026-11-29T07:03:47.654092+00:00",
+      "provider_total_tokens": null
+    },
+    "3": {
+      "project_id": "bc5d8aff-04d7-4d4b-a54b-784c143be93b",
+      "conversation_id": "6ef92822-e173-4955-bd6c-4fb3ce083688",
+      "dispatched_utc": "2026-11-29T06:59:59.806Z",
+      "model": "Gemini 4 Neon High",
+      "ui_elapsed_minutes": 9,
+      "visible_file_reads": {
+        "song-grader-brief.md": [
+          [
+            1,
+            118
+          ]
+        ],
+        "packet_3.md": [
+          [
+            1,
+            800
+          ],
+          [
+            1,
+            800
+          ],
+          [
+            1,
+            800
+          ],
+          [
+            801,
+            1073
+          ]
+        ]
+      },
+      "validation": [
+        "validate packet_3.g2.json against packet_3.md: first validation command exited with code 1",
+        "validate packet_3.g2.json against packet_3.md: retried in the same conversation"
+      ],
+      "input_sha256": {
+        "packet_3.md": "7515b6fa6b5f40257c587267f118bd6ab4e598a3253d29aec94535d6db6f10d7",
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+      },
+      "output_file": "packet_3.g2.json",
+      "output_sha256": "98f5656843a80f28b6f921e5bb2603f33be437b9853693eea36064777affb7e7",
+      "link_count_including_controls": 18,
+      "song_count": 8,
+      "output_file_modified_utc": "2026-11-29T07:09:03.634359+00:00",
+      "provider_total_tokens": null
+    },
+    "4": {
+      "project_id": "f9cb64b6-ff4e-479f-981b-ea6b9e54cffe",
+      "conversation_id": "0e2e7ac0-45c6-4c4b-88ae-13d21adf2b3e",
+      "dispatched_utc": "2026-11-29T07:00:40.885Z",
+      "model": "Gemini 4 Neon High",
+      "ui_elapsed_minutes": 11,
+      "visible_file_reads": {
+        "song-grader-brief.md": [
+          [
+            1,
+            118
+          ]
+        ],
+        "packet_4.md": [
+          [
+            1,
+            800
+          ],
+          [
+            1,
+            800
+          ],
+          [
+            1,
+            800
+          ],
+          [
+            801,
+            1098
+          ]
+        ]
+      },
+      "validation": [
+        "validate packet_4.g2.json schema and counts"
+      ],
+      "input_sha256": {
+        "packet_4.md": "7445708f2ba0b447c37c38c586f1c8fcf553dc26cd4e9e07807675ad93510b9c",
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+      },
+      "output_file": "packet_4.g2.json",
+      "output_sha256": "8696206a1c754325c6912f83f47f1ccda84bc6f137e660d53403e3f59cb42be1",
+      "link_count_including_controls": 17,
+      "song_count": 12,
+      "output_file_modified_utc": "2026-11-29T07:11:21.149319+00:00",
+      "provider_total_tokens": null
+    }
+  },
+  "original_gemini_packet_2": {
+    "return": "../neon-pilot/packet_2.g2.json",
+    "provenance": "../neon-pilot/provenance.json",
+    "sha256": "fb68b03d57e4eb93376d12019564a05cc4c2c909a29c86d3c9319d80426e5d00"
+  },
+  "opus_returns": {
+    "2": "../opus-pilot/packet_2.g2.json",
+    "1": "../opus-comparison/packet_1.g2.json",
+    "3": "../opus-comparison/packet_3.g2.json",
+    "4": "../opus-comparison/packet_4.g2.json"
+  },
+  "opus_provenance": "../opus-comparison/provenance.json",
+  "source_grade_sha256": {
+    "1": {
+      "Astra G1": "0b6e8fd17687893c03e49eb2212d34f8a4a7d7e80037059180a27fd8b8ce1dc0",
+      "Astra G2": "87e3b077b5d5970c6d2eca7ef73aef5b70d075e6951379d2a20ea8ecfec8a165",
+      "Sol G1": "1e2c6155e4bf6429e59fe505d9255794bb9acefb97adab3b84d4840049616925",
+      "Sol G2": "761358b22f4fa45773345da5ded301137898743333d8e9e13672d1c7c043923f",
+      "Opus": "00aade2c5df04900932ec4e97c9ebc2038c34aed78752ab6ff4afabe7926db10",
+      "Gemini": "f503c7879043cfcf279bb99071c9c407df7209455e2d0bee2044128bd232acae"
+    },
+    "2": {
+      "Astra G1": "83cd4114734618be0e2e74a1f132a5b8e4b0ef8b8661603e4e83129897de945e",
+      "Astra G2": "1817a17e694bceb3145f97a8cc5cf60994e6a433460564dca72a051f39d0a527",
+      "Sol G1": "4f00a818a4cbc1e0ddd8de66f8d1a0ecacab000c12d99330b043c4480cc56a81",
+      "Sol G2": "02f3cf475eca45e79db3d819dc2e3aa3e237cf1a115768f122b763d7713e8bd1",
+      "Opus": "ebfa9152007a17370a9d83b0bba9cb928edf510228edbda8e39ee25c46e94e04",
+      "Gemini": "fb68b03d57e4eb93376d12019564a05cc4c2c909a29c86d3c9319d80426e5d00"
+    },
+    "3": {
+      "Astra G1": "192253c60cee38350ebae242635b42552daf101c4401f33def42e632a213987e",
+      "Astra G2": "ff975e1f9e7494d3e2f2e3f1ca508929e88cb3f9239db44df31ca86e96493462",
+      "Sol G1": "df02370296a2860e42b83393ad2f8cd0fd1ae5c18fe7be66ac3b3c02b274514c",
+      "Sol G2": "bd16a09cbfd00d6f9635af67aa0c73a41086aa33f9e4b6ade5088891c5f5ceba",
+      "Opus": "13ea875b88f0a5e34a549987ece76a608712496cd93e3b27f104b08cfab7b5f3",
+      "Gemini": "98f5656843a80f28b6f921e5bb2603f33be437b9853693eea36064777affb7e7"
+    },
+    "4": {
+      "Astra G1": "06e48b58b96d22b1d081c97fa8f5b03d3150afdf2b9fa49610ea3ac4af68f098",
+      "Astra G2": "5e6bd41b1b4481faa5a7b8284ef54aabaa1b97e23d87c6f227b184ec78491cc8",
+      "Sol G1": "9b86d9ded02b3ffc6983a6c4f78ea5e3334d40cd94fb0ba42812084e286f52a8",
+      "Sol G2": "e86e562ef57d6b8c3041ba7b52856a0cf1cf8a119e09678979f13826ff71e710",
+      "Opus": "97ec6404b1c25c1000a38bd7aa7dd3d3f24dcab372213c6f9f083d5dcedfe8f2",
+      "Gemini": "8696206a1c754325c6912f83f47f1ccda84bc6f137e660d53403e3f59cb42be1"
+    }
+  },
+  "scoring": {
+    "script": "scripts/score_sangam_grades.py",
+    "g1": "archived independent Claude Opus 5.5 High",
+    "g2": "independent Gemini 4 Neon High",
+    "scores.json": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "extension-scores.json": [
+      1,
+      3,
+      4
+    ],
+    "excluded_from_proposal_metrics": "The eight calibration links are scored separately. Packets 5–11 have no candidate links or calibration controls.",
+    "additional_checks": "All six graders matched the original packet order and IDs. Separate contingency calculations reproduced the standard scorer’s strictest counts, exact and binary calibration, exact agreement and proposal kappas."
+  },
+  "usage": {
+    "reported_tokens": {
+      "astra": {
+        "g1": 194973,
+        "g2": 191909
+      },
+      "sol": {
+        "g1": 208916,
+        "g2": 213047
+      },
+      "opus": 272390,
+      "gemini": null
+    },
+    "codex_source": "../sol-comparison/session-provenance.json",
+    "gemini_meter": "No comparable per-assignment token count was available in the four desktop receipts.",
+    "cli_catalog_only": {
+      "client": "Antigravity CLI 1.5.20",
+      "confirmed_available_model": "gemini-4-neon-high",
+      "grading_runs": 0
+    }
+  }
+}
