@@ -162,6 +162,10 @@ files, follow the headings, not the file boundaries, and record what you found i
 16. **Seerapuranam and Thembavani.**
 17. **Bharathidasan** (only after the copyright check above).
 18. **Nannul and Yapparungalakkarikai** frame tags.
+19. **Census** of `data/text/` (2.5), before the first ingest of 2.4.
+20. **Puranams** (2.5): Koyil Puranam and Kanchi Puranam first, then Perur, Pattinathar, Seekazhi and the sthala puranams.
+21. **Single works and the minor genres in bulk** (2.5), in the order given there.
+22. **"Find source" works** once an edition is mirrored, and every `add` row of the census.
 
 Waves of up to ~40 chapters, each graded and built before the next is marked. Update the atlas after
 every wave (section 6), so the work is visible as it grows.
@@ -184,11 +188,11 @@ edition, and mirror it to `data/text/` before parsing.
 | `kamba_ramayanam` | Kamban, Iramavataram (6 kandams) | ~10,500 verses | pmuni0052, 0154, 0202, 0205, 0321, 0414_01-02, 0422_01-02, 0430, 0455, 0478, 0539, 0541_01-02, 0545_01-02, 0558_01-02, 0561_01-02, 0748 and later hits for "kampa" | `narrative`, units of 10-20 verses at sense breaks (padalam boundaries kept) | `epics_later` |
 | `villi_bharatam` | Villiputhurar, Bharatam | ~4,350 | find source | `narrative` | `epics_later` |
 | `kanda_puranam` | Kachiyappa Sivachariyar, Kanda Puranam | ~10,300 | pmuni0239, 0241, 0249, 0251, 0268, 0273, 0286_01-02, 0289_01-03, 0293_01-03, 0304, 0307_01-02, 0318_01-02 | `narrative` | `epics_later` |
-| `thiruvilaiyadal` | Paranjothi, Thiruvilaiyadal Puranam | ~3,360 | pmuni0853_01 (and its other parts) | `narrative` | `epics_later` |
+| `thiruvilaiyadal` | Paranjothi, Thiruvilaiyadal Puranam | ~3,360 | pmuni0463_01-02, 0474_01-02, 0497 (pmuni0853_01 is a modern prose retelling: exclude) | `narrative` | `epics_later` |
 | `nalavenba` | Pugazhendhi, Nalavenba | ~430 | pmuni0015 | `narrative` | `epics_later` |
 | `seerapuranam` | Umaru Pulavar, Seerapuranam | ~5,000 | pmuni0167, 0168, 0174, 0175, 0178, 0184, 0190, 0203 | `narrative` | `epics_later` |
 | `thembavani` | Veeramamunivar (Beschi), Thembavani | ~3,600 | find source | `narrative` | `epics_later` |
-| `minor_genres` | Kalingattupparani; Nandikkalambakam; Muvar Ula; Kumaraguruparar's kalambakam and pillaitamil; other ula, parani, kovai, kalambakam and pillaitamil poems | one book key per poem | Kalingattupparani pmuni0123, 0730, 0970; Nandikkalambakam pmuni0142; Muvar Ula find source; Kumaraguruparar below | `song`; kovai poems `akam`; parani battle sections `narrative` | `prabandha_minor` |
+| `minor_genres` | Kalingattupparani; Nandikkalambakam; Muvar Ula; Kumaraguruparar's kalambakam and pillaitamil; other ula, parani, kovai, kalambakam and pillaitamil poems | one book key per poem | Kalingattupparani pmuni0123, 0730, 0970; Nandikkalambakam pmuni0142; Muvar Ula pmuni0116 (Ottakkuthar); Thakkayagapparani pmuni1016_01-02, 1038; Kumaraguruparar below | `song`; kovai poems `akam`; parani battle sections `narrative` | `prabandha_minor` |
 | `kumaraguruparar` | Kumaraguruparar's works (Kandar Kalivenba, Meenakshi Ammai Pillaitamil, Madurai Kalambakam, Neethineri Vilakkam and the rest) | ~1,500 | pmuni0034_01, 0043, 0045, 0163, 0164, 0170, 0171, 0176, 0197_01-03, 0702 | `song`; Neethineri Vilakkam `ethics` | `devotional_later` |
 | `thayumanavar` | Thayumanavar's songs | ~1,450 | pmuni0303, 0305, 0308_01-02, 0560 | `song` | `devotional_later` |
 | `siddhanta` | The 14 Saiva Siddhanta sastras (Sivagnana Bodham, Sivagnana Siddhiyar, Thiruvarutpayan, Unmai Vilakkam and the rest), one book key each | ~2,000 in all | pmuni0068, 0080, 0081, 0255; find the others by header | `song` with `claims` marked closely (these are doctrine) | `siddhanta` |
@@ -203,6 +207,43 @@ Overlaps to keep separate: Kamban and Villi tell stories the Silappathikaram and
 the Kanda Puranam and Thiruppugazh share Murugan's legend; Kumaraguruparar's Neethineri Vilakkam
 belongs beside the ethics group; Seerapuranam and Thembavani are Islamic and Christian epics in the
 Tamil epic form. Link across, never merge.
+
+### 2.5 The puranams, the remaining genres and a full census
+
+Added 28 November 2026, to close the corpus. Same rules as 2.4: ingest first, original text only,
+candidates checked by header.
+
+**Puranams** (field set `narrative`, group `puranam`, one book key each):
+
+| Book key | Work | Candidates in `data/text/` |
+|---|---|---|
+| `koyil_puranam` | Umapathi Sivachariyar, Koyil Puranam (Chidambaram) | pmuni0447_01-02 |
+| `kanchi_puranam` | Sivagnana Swamigal (part 1) and Kachiyappa Munivar (part 2), Kanchi Puranam | pmuni0292, 0294, 0299, 0302_01-02, 0486, 0491, 0498, 0501, 0520, 0527 |
+| `perur_puranam` | Kachiyappa Munivar, Perur Puranam | pmuni0319_01-02, 0324_01-02 |
+| `pattinathar_puranam` | Pattinathu Pillaiyar Puranam | pmuni0480 |
+| `seekazhi_puranam` | Arunachala Kavirayar, Seekazhi Sthala Puranam | pmuni0472, 0477 |
+| `sthala_puranams` | Thirunallaru, Thirukkuvam, Thiruppasur, Kandadevi, Veeravanam (Meenakshisundaram Pillai), Thiruvaiyaru, Thirumayilai, one book key each | pmuni0290, 0354, 0370, 0382, 0891, 1074_01-02, 1084 |
+| find source | Thiruvathavurar Puranam, Thanigai Puranam, Naidatham, Arichandra Puranam, the Tamil Bhagavatam, Arunagirinathar's Kandar Anubhuti, Kandar Alangaram and Thiruvaguppu, Iratchaniya Yathrigam, Gopalakrishna Bharathi's Nandanar Charithiram, Arunachala Kavirayar's Rama Natakam | not in the mirror |
+
+**Single works:** Kalladam (pmuni0244, `akam`), Kalamegam's songs (pmuni0220, 0765, `song`),
+Ottakkuthar's Eetti Ezhupathu (pmuni0313), Vetri Verkai and Nanneri (pmuni0139, `ethics`, group
+`ethics`), Manonmaniyam (pmuni0105, Sundaram Pillai, 1891, `narrative`, group `modern`).
+
+**The minor genres in bulk** (group `prabandha_minor`). The mirror holds many more of these than 2.4
+names: about 21 kalambakam, 39 pillaitamil, 33 kovai, 18 thoothu, 8 kuravanji, 3 pallu, 7 parani, 34
+satakam, 24 anthathi and many malai files (by header search). Mark them in this order: the poems
+with a named classical author before the 18th century; then the kuravanji, pallu and thoothu poems
+(Kutrala Kuravanji, Mukkoodar Pallu, Thamizh Vidu Thoothu); then the satakams (`ethics` where they
+argue conduct); then the rest. Kovai poems use `akam`.
+
+**The census (do this before ingesting 2.4 or 2.5).** Write `docs/ingest/census.md`: one row for every
+file in `data/text/` (about 1,380) giving its id, work, author, date if stated, and one status:
+`in graph` (already a book), `planned` (a row of 2.4 or 2.5), `add` (original public-domain poetry not
+yet listed: give it a book key and group, and add it to 2.5), `prose` (excluded), `modern study or
+commentary` (excluded), or `in copyright` (excluded; give the author's death year). Prose plays such
+as Pammal Sambandha Mudaliar's are `prose`. The census is the record that the corpus is complete:
+when every row is `in graph` or excluded with a reason, the work is done. Update its counts in
+`docs/astra-progress.md` after each wave.
 
 ---
 
@@ -599,9 +640,10 @@ Thiruvarutpa and Bharathiyar's poetry.
 
 With section 2.4 it covers the rest of the literary corpus through the 19th century: Kamban, Villi,
 the Kanda and Thiruvilaiyadal Puranams, Nalavenba, Seerapuranam and Thembavani, the minor genres,
-Kumaraguruparar, Thayumanavar, the Siddhanta sastras, the later grammars and Bharathidasan. Still
-outside it: prose, folk song, the later chronicles and sthala puranams, and 20th-century writers whose
-work is still in copyright.
+Kumaraguruparar, Thayumanavar, the Siddhanta sastras, the later grammars and Bharathidasan. Section 2.5
+adds the puranams (Koyil, Kanchi, Perur and the sthala puranams), Kalladam, Kalamegam, Manonmaniyam,
+the minor genres in bulk, and a census of every mirrored file, so completeness can be checked file by
+file. Still outside it by design: prose, folk song, and writers whose work is still in copyright.
 
 Overlaps to keep separate: Pattinathar appears in the Siddhar songs and in Thirumurai 11 (Pattinathu
 Pillaiyar) with different attributions; Bharathi's Puthiya Aathichudi answers Avvaiyar's Aathichudi;
