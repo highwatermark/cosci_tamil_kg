@@ -2,9 +2,9 @@
 
 ## Resume
 
-wave33 passed §4 with 25 jointly sound links from 66 proposals. 10 sound/weak splits entered the owner’s queue, which now contains 44 entries. [Gate](../kg/themes/sangam_grading/wave33/gate.json) · [Browser checks](../kg/themes/sangam_grading/wave33/browser/checks.json)
+wave34-pilot passed §4 with 16 jointly sound links from 31 proposals. 8 sound/weak splits entered the owner’s queue, which now contains 52 entries. [Gate](../kg/themes/sangam_grading/wave34-pilot/gate.json) · [Browser checks](../kg/themes/sangam_grading/wave34-pilot/browser/checks.json)
 
-Next is the Avvaiyar ethics pilot in chapters 1, 8, 13 and 16. These 67 units sample Aathichudi, Kondrai Vendhan, Nalvazhi and Moodurai. Freeze the eligible targets from this accepted Bharathiyar wave and assign one marker per chapter. The census of 1,382 source text files remains due before the next ingest.
+Next is Wave 35, the 207 remaining Avvaiyar units in chapters 2–7, 9–12 and 14–15. Pilot chapters 1, 8, 13 and 16 are complete. The Thirukkovaiyar pilot follows the full Avvaiyar release.
 
 ## Book ledger
 
@@ -18,7 +18,7 @@ Next is the Avvaiyar ethics pilot in chapters 1, 8, 13 and 16. These 67 units sa
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
 | Arutpa | 3,016 | 3,016 | 248 / 248 | 1,327 | 92.6% | wave29 |
 | Bharathiyar | 390 | 390 | 69 / 69 | 227 | 52.0% | wave33 |
-| Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
+| Avvaiyar | 274 | 67 | 4 / 16 | 31 | 51.6% | wave34-pilot |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
 | Thevaram | 790 | 0 | 0 / 103 | 0 | — | — |
 | Periya Puranam | 4,286 | 0 | 0 / 217 | 0 | — | — |
@@ -1507,3 +1507,43 @@ The graph now preserves an explicit action by the narrator as an actor edge, wit
 Both readers initially matched seven of eight controls on the sound decision. They agreed that the earth measures forbearance in Bharathiyar’s national song 9 and Arutpa 3845, and both found the figure too conventional to sustain this particular same-image link. Kural 151 offers another explicit example. The control was retired under §4. On the seven active controls Opus matched all seven exactly, and Gemini matched six exactly and all seven on sound. The 16 original control votes remain in the audit. [Both readers’ reasons](../kg/themes/sangam_grading/wave33/gate.json) · [Editorial review](../kg/themes/sangam_grading/wave33/control-retirements.json)
 
 Opus’s packet 9 contained all 20 requested unit records, followed by the count summary requested in the epic grader brief. The reader initially rejected the trailing Markdown. Collection recovered the original signed response. Its structured records contain 16 claims, although the prose summary counted 17. The published counts use the individual records. [Packet 9 ballot](../kg/themes/sangam_grading/wave33/graded/packet_9.g1.json)
+
+### wave34-pilot · avvaiyar chapters 1, 8, 13, 16
+
+67 units marked (13 uncertain), 31 links proposed.
+Grades (strictest): 16 sound, 15 weak, 0 forced, 0 wrong (51.6% jointly sound).
+Calibration: g1 3/3 exact and 3/3 on sound, g2 3/3 exact and 3/3 on sound. Agreement: kappa 0.459 on grade, 0.459 on sound.
+Markers: gpt-6.2-astra high. Graders: g1 claude-opus-5-5 high, g2 gemini-4-neon-high high.
+New concepts: none. Text problems: 5 (see chapter source_issues).
+
+4 markers and 6 independent graders across 3 packets. Elapsed through publication checks 16 min 8 s.
+
+The wave passed the pooled Section 4 gate.
+Packets below the 0.5 sound κ threshold: packet_1 (0.459, 31 proposals).
+Sound κ was undefined in packet_2 (0 proposals), packet_3 (0 proposals).
+The mirror contains 1,382 text files. The file-by-file census is scheduled after the remaining §2.1 books.
+
+#### Ten readings
+
+- **avvaiyar:aathichudi:7** (chapter 1). The saying forbids treating either numbers or letters with contempt.
+- **avvaiyar:aathichudi:9** (chapter 1). The saying puts giving alms before taking one's own meal.
+- **avvaiyar:aathichudi:15** (chapter 1, uncertain). The hearer is told to bend like the letter ங.
+- **avvaiyar:kondrai_vendhan:22** (chapter 8). Measured against the goods one has in hand, learning is one's true possession.
+- **avvaiyar:kondrai_vendhan:26** (chapter 8, uncertain). The saying appears to make freedom from childlessness an honour to a family line.
+- **avvaiyar:nalvazhi:17** (chapter 13, uncertain). The verse asks what riches blaming a god can bring while one's own harmful deed stands, and whether an empty pot will boil over today for someone who gave nothing then.
+- **avvaiyar:nalvazhi:22** (chapter 13). Addressing those who have worked hard for money and buried it, the speaker asks who will enjoy that very money once their life has left its nest.
+- **avvaiyar:moodurai:16** (chapter 16). The heron at the sluice lets fish pass until a large one comes, a warning to anyone who takes a self-restrained person for a fool and thinks to get the better of them.
+- **avvaiyar:moodurai:23** (chapter 16). The angry base person is compared to a split in stone, others to a split in gold, while the anger of the worthy disappears like the mark an arrow makes in water.
+- **avvaiyar:moodurai:30** (chapter 16). Even when someone keeps doing them harm to the point of death, the wise protect that person as far as they can, like a tree that continues to shelter the people cutting it with its cool shade.
+
+Opus and Gemini agreed on sound for 23 of 31 proposals. Rolling sound κ is 0.5587 across 317 paired proposals. The Atlas gained 16 sound links, including 3 across group boundaries. The contested queue holds 52 entries, including 8 from this release. [Grading results](../kg/themes/sangam_grading/wave34-pilot/scores.json) · [Publication](../kg/themes/sangam_grading/wave34-pilot/publication.json) · [Release checks](../kg/themes/sangam_grading/wave34-pilot/verified-release.json)
+
+The blind ethics re-tags gave κ 0.652 for domain. The Jaccard index for marked list items was 0.683.
+
+The rebuilt Atlas contains 47 books and 27,801 marked units. Chrome loaded all 12 group shards in 0.55 s. Nilai’s first graph beat displayed 1,068 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for avvaiyar song frame.
+
+The four chapters cover 19 Aathichudi units, 19 Kondrai Vendhan units, 14 Nalvazhi venbas and 15 Moodurai venbas. Both local copies of the Tamil base edition reproduce all 155 lines exactly. The edition prints 11 beside Nalvazhi 10, outside this pilot. [Primary witness](../kg/themes/sangam_grading/wave34-pilot/avvaiyar-source.json)
+
+The pilot used the existing Avvaiyar addendum and ethics grader brief. Atlas release checks compare the audience for each saying, list items in their printed order, count words, and historical norms with the chapter marks.

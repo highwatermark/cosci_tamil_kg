@@ -16,30 +16,30 @@
     "sonnet"
    ]
   },
-  "links": 10140,
+  "links": 10171,
   "by_grade": {
-   "sound": 5321,
-   "weak": 4178,
+   "sound": 5337,
+   "weak": 4193,
    "forced": 603,
    "wrong": 38
   },
   "sound_pct": 52.5,
   "sound_or_weak_pct": 93.7,
-  "teaches_failed": 3198,
+  "teaches_failed": 3202,
   "agreement": {
-   "links_graded_more_than_once": 4362,
-   "grade_pairs": 8885,
-   "exact": 7184,
-   "exact_pct": 80.9,
-   "kappa_sound": 0.762,
-   "disagreements": 631
+   "links_graded_more_than_once": 4393,
+   "grade_pairs": 8916,
+   "exact": 7207,
+   "exact_pct": 80.8,
+   "kappa_sound": 0.761,
+   "disagreements": 639
   },
   "calibration": {
-   "links": 1580,
-   "exact": 1073,
+   "links": 1586,
+   "exact": 1079,
    "stricter": 275,
    "more_lenient": 232,
-   "exact_pct": 67.9
+   "exact_pct": 68.0
   },
   "by_marker_model_wave6": {
    "opus": {
@@ -67,25 +67,25 @@
   },
   "by_grader_model": {
    "claude-opus-5-5": {
-    "grades": 284,
-    "sound_pct": 58.8,
+    "grades": 318,
+    "sound_pct": 58.5,
     "calibration": {
-     "links": 36,
-     "exact": 33,
+     "links": 39,
+     "exact": 36,
      "stricter": 2,
      "more_lenient": 1,
-     "exact_pct": 91.7
+     "exact_pct": 92.3
     }
    },
    "gemini-4-neon-high": {
-    "grades": 319,
-    "sound_pct": 65.2,
+    "grades": 353,
+    "sound_pct": 66.0,
     "calibration": {
-     "links": 40,
-     "exact": 35,
+     "links": 43,
+     "exact": 38,
      "stricter": 3,
      "more_lenient": 2,
-     "exact_pct": 87.5
+     "exact_pct": 88.4
     }
    },
    "gpt-6.2-astra": {
@@ -130,7 +130,7 @@
    "iraicchi_confirmed": 180,
    "iraicchi_not_confirmed": 41,
    "iraicchi_grader_only": 99,
-   "ethics_items": 1070,
+   "ethics_items": 1137,
    "narrative_units": 2720,
    "song_units": 6969
   },
@@ -2172,6 +2172,50 @@
       "kappa_grade": 0.6038415366146458,
       "kappa_sound": 0.69472710453284,
       "kappa_teaches": 0.4707903780068728
+     }
+    },
+    "problems": []
+   },
+   {
+    "run": "wave34-pilot",
+    "brief": "ethics",
+    "publication_run": "wave34-pilot",
+    "status": "grading-source",
+    "graders": {
+     "g1": "claude-opus-5-5",
+     "g2": "gemini-4-neon-high"
+    },
+    "packets": {
+     "g1": [
+      1,
+      2,
+      3
+     ],
+     "g2": [
+      1,
+      2,
+      3
+     ]
+    },
+    "calibration": {
+     "g1": {
+      "n": 3,
+      "exact": 3,
+      "sound_agree": 3
+     },
+     "g2": {
+      "n": 3,
+      "exact": 3,
+      "sound_agree": 3
+     }
+    },
+    "agreement": {
+     "g1|g2": {
+      "n": 31,
+      "exact": 23,
+      "kappa_grade": 0.45851528384279483,
+      "kappa_sound": 0.45851528384279483,
+      "kappa_teaches": 0.3673469387755102
      }
     },
     "problems": []
@@ -8044,6 +8088,11 @@
     "published": 25,
     "contested": 10,
     "rejected": 31
+   },
+   "wave34-pilot": {
+    "published": 16,
+    "contested": 8,
+    "rejected": 7
    }
   }
  },
@@ -8257,6 +8306,39 @@
     "gemini-4-neon-high": 13
    }
   },
+  "avvaiyar": {
+   "links": 31,
+   "by_grade": {
+    "sound": 16,
+    "weak": 15
+   },
+   "sound_pct": 51.6,
+   "sound_or_weak_pct": 100.0,
+   "teaches_failed": 4,
+   "agreement": {
+    "links_graded_more_than_once": 31,
+    "grade_pairs": 31,
+    "exact": 23,
+    "exact_pct": 74.2,
+    "kappa_sound": 0.459,
+    "disagreements": 8
+   },
+   "calibration": {
+    "links": 6,
+    "exact": 6,
+    "stricter": 0,
+    "more_lenient": 0,
+    "exact_pct": 100.0
+   },
+   "group": "ethics",
+   "marker_models": {
+    "gpt-6.2-astra": 31
+   },
+   "grader_models": {
+    "claude-opus-5-5": 31,
+    "gemini-4-neon-high": 31
+   }
+  },
   "bharathi": {
    "links": 227,
    "by_grade": {
@@ -8288,8 +8370,8 @@
    },
    "grader_models": {
     "gpt-6.2-astra": 31,
-    "gemini-4-neon-high": 294,
-    "claude-opus-5-5": 263
+    "gemini-4-neon-high": 297,
+    "claude-opus-5-5": 266
    }
   },
   "civaka_cintamani": {
@@ -9547,30 +9629,30 @@
    }
   },
   "ethics": {
-   "links": 1281,
+   "links": 1312,
    "by_grade": {
-    "sound": 670,
-    "weak": 558,
+    "sound": 686,
+    "weak": 573,
     "forced": 50,
     "wrong": 3
    },
    "sound_pct": 52.3,
-   "sound_or_weak_pct": 95.9,
-   "teaches_failed": 312,
+   "sound_or_weak_pct": 96.0,
+   "teaches_failed": 316,
    "agreement": {
-    "links_graded_more_than_once": 246,
-    "grade_pairs": 951,
-    "exact": 630,
-    "exact_pct": 66.2,
-    "kappa_sound": 0.512,
-    "disagreements": 110
+    "links_graded_more_than_once": 277,
+    "grade_pairs": 982,
+    "exact": 653,
+    "exact_pct": 66.5,
+    "kappa_sound": 0.514,
+    "disagreements": 118
    },
    "calibration": {
-    "links": 160,
-    "exact": 121,
+    "links": 166,
+    "exact": 127,
     "stricter": 22,
     "more_lenient": 17,
-    "exact_pct": 75.6
+    "exact_pct": 76.5
    }
   },
   "ettuthogai_akam": {
@@ -10204,80 +10286,80 @@
    }
   },
   "ethics|devotional": {
-   "links": 11,
+   "links": 12,
    "by_grade": {
-    "sound": 4,
+    "sound": 5,
     "weak": 5,
     "forced": 2
    },
-   "sound_pct": 36.4,
-   "sound_or_weak_pct": 81.8,
+   "sound_pct": 41.7,
+   "sound_or_weak_pct": 83.3,
    "teaches_failed": 4,
    "agreement": {
-    "links_graded_more_than_once": 4,
-    "grade_pairs": 9,
-    "exact": 4,
-    "exact_pct": 44.4,
-    "kappa_sound": -0.364,
+    "links_graded_more_than_once": 5,
+    "grade_pairs": 10,
+    "exact": 5,
+    "exact_pct": 50.0,
+    "kappa_sound": -0.316,
     "disagreements": 3
    },
    "calibration": {
-    "links": 36,
-    "exact": 30,
+    "links": 42,
+    "exact": 36,
     "stricter": 4,
     "more_lenient": 2,
-    "exact_pct": 83.3
+    "exact_pct": 85.7
    }
   },
   "ethics|epics_great": {
-   "links": 1,
+   "links": 2,
    "by_grade": {
-    "sound": 1
+    "sound": 2
    },
    "sound_pct": 100.0,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 0,
    "agreement": {
-    "links_graded_more_than_once": 0,
-    "grade_pairs": 0,
-    "exact": 0,
-    "exact_pct": null,
-    "kappa_sound": null,
+    "links_graded_more_than_once": 1,
+    "grade_pairs": 1,
+    "exact": 1,
+    "exact_pct": 100.0,
+    "kappa_sound": 1.0,
     "disagreements": 0
    },
    "calibration": {
-    "links": 4,
-    "exact": 2,
+    "links": 10,
+    "exact": 8,
     "stricter": 1,
     "more_lenient": 1,
-    "exact_pct": 50.0
+    "exact_pct": 80.0
    }
   },
   "ethics|ethics": {
-   "links": 1239,
+   "links": 1267,
    "by_grade": {
-    "sound": 652,
-    "weak": 539,
+    "sound": 665,
+    "weak": 554,
     "forced": 45,
     "wrong": 3
    },
-   "sound_pct": 52.6,
-   "sound_or_weak_pct": 96.1,
-   "teaches_failed": 298,
+   "sound_pct": 52.5,
+   "sound_or_weak_pct": 96.2,
+   "teaches_failed": 302,
    "agreement": {
-    "links_graded_more_than_once": 235,
-    "grade_pairs": 926,
-    "exact": 614,
-    "exact_pct": 66.3,
+    "links_graded_more_than_once": 263,
+    "grade_pairs": 954,
+    "exact": 634,
+    "exact_pct": 66.5,
     "kappa_sound": 0.515,
-    "disagreements": 104
+    "disagreements": 112
    },
    "calibration": {
-    "links": 160,
-    "exact": 121,
+    "links": 166,
+    "exact": 127,
     "stricter": 22,
     "more_lenient": 17,
-    "exact_pct": 75.6
+    "exact_pct": 76.5
    }
   },
   "ethics|ettuthogai_akam": {
@@ -10305,29 +10387,29 @@
    }
   },
   "ethics|ettuthogai_puram": {
-   "links": 28,
+   "links": 29,
    "by_grade": {
-    "sound": 12,
+    "sound": 13,
     "weak": 14,
     "forced": 2
    },
-   "sound_pct": 42.9,
-   "sound_or_weak_pct": 92.9,
+   "sound_pct": 44.8,
+   "sound_or_weak_pct": 93.1,
    "teaches_failed": 9,
    "agreement": {
-    "links_graded_more_than_once": 6,
-    "grade_pairs": 15,
-    "exact": 11,
-    "exact_pct": 73.3,
-    "kappa_sound": 0.455,
+    "links_graded_more_than_once": 7,
+    "grade_pairs": 16,
+    "exact": 12,
+    "exact_pct": 75.0,
+    "kappa_sound": 0.475,
     "disagreements": 3
    },
    "calibration": {
-    "links": 92,
-    "exact": 69,
+    "links": 98,
+    "exact": 75,
     "stricter": 11,
     "more_lenient": 12,
-    "exact_pct": 75.0
+    "exact_pct": 76.5
    }
   },
   "ethics|pattupattu": {
@@ -138596,6 +138678,1859 @@
     "Item 1 (சூதர் கழகம்) does meet Elathi 12's வார்குத்துச் சூதாடும் எல்லை, so the shared point is avoiding the gambling place, little more than a shared vice. The contrast in teaches is not in the Tamil: Elathi gives no reason beyond நன்று, so 'a moral reason' is supplied, and 'Jain' comes from tradition, not the verse."
    ],
    "within_group": true
+  },
+  {
+   "a": "avvaiyar:aathichudi:2",
+   "b": "naladiyar:68",
+   "type": "develops",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": "same_image",
+   "teaches_holds": true,
+   "reason": "ஆறுவது is the verb for hot liquid cooling, and this is what really links the saying to நீர்கொண்ட வெப்பம்போல் தானே தணியுமே. The note does not draw on it. The teaches sentence, from a general precept to a typology of persons, is true but rests on the shared topic of anger. The list_adds point names only something the saying lacks.",
+   "text_issue": null,
+   "chapter": 1,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 28,
+     "reason": "ஆறுவது is the verb for hot liquid cooling, and this is what really links the saying to நீர்கொண்ட வெப்பம்போல் தானே தணியுமே. The note does not draw on it. The teaches sentence, from a general precept to a typology of persons, is true but rests on the shared topic of anger. The list_adds point names only something the saying lacks.",
+     "list_adds_holds": false
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 28,
+     "reason": "Both speak of anger subsiding (ஆறுவது சினம் and தானே தணியுமே சீர்கொண்ட சான்றோர் சினம்), and teaches accurately notes how Naladiyar turns anger's cooling into a character contrast between நீசர் and சான்றோர் rather than a universal precept. However, the link from a two-word maxim on anger is thin, and list_adds fails because Aathichudi 2 has no list and 'leaving the hearer's character unclassified' only names an omission.",
+     "list_adds_holds": false
+    }
+   ],
+   "reasons": [
+    "ஆறுவது is the verb for hot liquid cooling, and this is what really links the saying to நீர்கொண்ட வெப்பம்போல் தானே தணியுமே. The note does not draw on it. The teaches sentence, from a general precept to a typology of persons, is true but rests on the shared topic of anger. The list_adds point names only something the saying lacks.",
+    "Both speak of anger subsiding (ஆறுவது சினம் and தானே தணியுமே சீர்கொண்ட சான்றோர் சினம்), and teaches accurately notes how Naladiyar turns anger's cooling into a character contrast between நீசர் and சான்றோர் rather than a universal precept. However, the link from a two-word maxim on anger is thin, and list_adds fails because Aathichudi 2 has no list and 'leaving the hearer's character unclassified' only names an omission."
+   ],
+   "publication": "rejected",
+   "proposal": {
+    "type": "develops",
+    "note": "ஆறுவது சினம் singles out anger's cooling. The quatrain likens the worthy person's subsiding anger to the heat going out of water and contrasts it with anger that keeps spreading.",
+    "teaches": "What one saying commends to any hearer serves in the quatrain to distinguish two kinds of people by how long their anger lasts.",
+    "list_adds": "The saying names the change any hearer can attend to, leaving the hearer's character unclassified."
+   },
+   "within_group": true,
+   "list_adds_holds": false
+  },
+  {
+   "a": "avvaiyar:aathichudi:5",
+   "b": "acharakkovai:71",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": "qualifies",
+   "teaches_holds": true,
+   "reason": "உடையது விளம்பேல் is unrestricted, while the Acharakkovai rule applies only இறைவர்முன். It also gives its own reason, பகைவர்போல், and its own subject, குலமுடையார். Since the courtly verse adds a condition and a narrower audience, the relation is qualifies, not agrees. The teaches sentence correctly notes the audience difference.",
+   "text_issue": null,
+   "chapter": 1,
+   "book": "avvaiyar",
+   "target_book": "acharakkovai",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "qualifies",
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 16,
+     "reason": "உடையது விளம்பேல் is unrestricted, while the Acharakkovai rule applies only இறைவர்முன். It also gives its own reason, பகைவர்போல், and its own subject, குலமுடையார். Since the courtly verse adds a condition and a narrower audience, the relation is qualifies, not agrees. The teaches sentence correctly notes the audience difference."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 16,
+     "reason": "Both counsel against proclaiming one's possessions (உடையது விளம்பேல் and இறைவர்முன் செல்வமும் ... கூறார்). The teaches sentence accurately shows the shift in domain and scope: Aathichudi states a universal two-word prohibition, while Acharakkovai 71 sets wealth alongside learning, lustre, and virtue (கல்வியும் தேசும் குணனும்) as courtly restraint before a lord (இறைவர்முன்) lest one appear like a rival (பகைவர்போல்), and the note properly reports குலமுடையார் without endorsing it."
+    }
+   ],
+   "reasons": [
+    "உடையது விளம்பேல் is unrestricted, while the Acharakkovai rule applies only இறைவர்முன். It also gives its own reason, பகைவர்போல், and its own subject, குலமுடையார். Since the courtly verse adds a condition and a narrower audience, the relation is qualifies, not agrees. The teaches sentence correctly notes the audience difference.",
+    "Both counsel against proclaiming one's possessions (உடையது விளம்பேல் and இறைவர்முன் செல்வமும் ... கூறார்). The teaches sentence accurately shows the shift in domain and scope: Aathichudi states a universal two-word prohibition, while Acharakkovai 71 sets wealth alongside learning, lustre, and virtue (கல்வியும் தேசும் குணனும்) as courtly restraint before a lord (இறைவர்முன்) lest one appear like a rival (பகைவர்போல்), and the note properly reports குலமுடையார் without endorsing it."
+   ],
+   "publication": "contested",
+   "proposal": {
+    "type": "agrees",
+    "note": "உடையது விளம்பேல் forbids publicizing one's possessions. Acharakkovai includes one's wealth among the things people of lineage refrain from rehearsing in their lord's presence.",
+    "teaches": "The short prohibition applies whoever may be listening, while the courtly rule groups a display of wealth with displays of learning and personal qualities before a superior."
+   },
+   "within_group": true
+  },
+  {
+   "a": "avvaiyar:aathichudi:7",
+   "b": "kural:392",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "எண் எழுத்து இகழேல் echoes the pair and order of எண்ணென்ப ஏனை எழுத்தென்ப. The prohibition against the image of eyes is a real but slight difference. The list_adds point claims something the Kural also does, since இவ்விரண்டும் covers both just as one prohibition does.",
+   "text_issue": null,
+   "chapter": 1,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 20,
+     "reason": "எண் எழுத்து இகழேல் echoes the pair and order of எண்ணென்ப ஏனை எழுத்தென்ப. The prohibition against the image of eyes is a real but slight difference. The list_adds point claims something the Kural also does, since இவ்விரண்டும் covers both just as one prohibition does.",
+     "list_adds_holds": false
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 20,
+     "reason": "Both pair number and letter in the same order (எண் எழுத்து இகழேல் and எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண்டும் கண்ணென்ப), and teaches accurately contrasts Aathichudi's warning against scorn (இகழேல்) with Kural's metaphor of vital sight (கண்ணென்ப வாழும் உயிர்க்கு). However, list_adds is empty: saying one prohibition covers both objects adds nothing that Kural's இவ்விரண்டும் கண்ணென்ப does not already do by binding the two as a pair of eyes.",
+     "list_adds_holds": false
+    }
+   ],
+   "reasons": [
+    "எண் எழுத்து இகழேல் echoes the pair and order of எண்ணென்ப ஏனை எழுத்தென்ப. The prohibition against the image of eyes is a real but slight difference. The list_adds point claims something the Kural also does, since இவ்விரண்டும் covers both just as one prohibition does.",
+    "Both pair number and letter in the same order (எண் எழுத்து இகழேல் and எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண்டும் கண்ணென்ப), and teaches accurately contrasts Aathichudi's warning against scorn (இகழேல்) with Kural's metaphor of vital sight (கண்ணென்ப வாழும் உயிர்க்கு). However, list_adds is empty: saying one prohibition covers both objects adds nothing that Kural's இவ்விரண்டும் கண்ணென்ப does not already do by binding the two as a pair of eyes."
+   ],
+   "publication": "rejected",
+   "proposal": {
+    "type": "agrees",
+    "note": "Both name number and letter in that order. The saying puts both under இகழேல், while the couplet calls the two the eyes of living beings.",
+    "teaches": "The same pair of studies is presented to a learner as something one might scorn and, through the image of eyes, as a means of seeing.",
+    "list_adds": "One prohibition covers both objects, so to dismiss either would go against the saying."
+   },
+   "within_group": true,
+   "list_adds_holds": false
+  },
+  {
+   "a": "avvaiyar:aathichudi:8",
+   "b": "kural:222",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "ஏற்பது இகழ்ச்சி and கொளல்தீது make the same judgment on taking. The teaches sentence marks a real difference of frame: disgrace in the saying, and in the Kural the hypothetical நல்லாறு எனினும paired with praise of giving. The list_adds point, a two-word verdict, names nothing the saying does that the couplet's கொளல்தீது does not.",
+   "text_issue": null,
+   "chapter": 1,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 5,
+     "reason": "ஏற்பது இகழ்ச்சி and கொளல்தீது make the same judgment on taking. The teaches sentence marks a real difference of frame: disgrace in the saying, and in the Kural the hypothetical நல்லாறு எனினும paired with praise of giving. The list_adds point, a two-word verdict, names nothing the saying does that the couplet's கொளல்தீது does not.",
+     "list_adds_holds": false
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 5,
+     "reason": "Both condemn receiving or begging (ஏற்பது இகழ்ச்சி and கொளல் தீது), and teaches accurately notes the contrast between Aathichudi's appeal to disgrace (இகழ்ச்சி) and Kural's hypothetical test pairing கொளல் தீது with ஈதலே நன்று even if மேலுலகம் இல்லெனினும். However, list_adds says nothing substantive: calling a two-word proverb 'its own two-word verdict' names no grouping effect and adds nothing beyond Kural's own concise கொளல் தீது.",
+     "list_adds_holds": false
+    }
+   ],
+   "reasons": [
+    "ஏற்பது இகழ்ச்சி and கொளல்தீது make the same judgment on taking. The teaches sentence marks a real difference of frame: disgrace in the saying, and in the Kural the hypothetical நல்லாறு எனினும paired with praise of giving. The list_adds point, a two-word verdict, names nothing the saying does that the couplet's கொளல்தீது does not.",
+    "Both condemn receiving or begging (ஏற்பது இகழ்ச்சி and கொளல் தீது), and teaches accurately notes the contrast between Aathichudi's appeal to disgrace (இகழ்ச்சி) and Kural's hypothetical test pairing கொளல் தீது with ஈதலே நன்று even if மேலுலகம் இல்லெனினும். However, list_adds says nothing substantive: calling a two-word proverb 'its own two-word verdict' names no grouping effect and adds nothing beyond Kural's own concise கொளல் தீது."
+   ],
+   "publication": "rejected",
+   "proposal": {
+    "type": "agrees",
+    "note": "ஏற்பது இகழ்ச்சி attaches disgrace to receiving. The couplet calls taking bad even if accounted a good path, then commends giving even on the supposition that there is no world above.",
+    "teaches": "The saying judges receiving in terms of honour, while the couplet tests its adverse judgment of taking alongside a favourable judgment of giving.",
+    "list_adds": "The saying gives the recipient's act its own two-word verdict."
+   },
+   "within_group": true,
+   "list_adds_holds": false
+  },
+  {
+   "a": "avvaiyar:aathichudi:9",
+   "b": "naladiyar:94",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": false,
+   "reason": "ஐயம் இட்டு உண் and இம்மி யரிசித் துணையானும் வைகலும் ... கொடுத்துண்மின் make the same claim about giving before eating. The added specification, alms against a minimal daily measure, is true but thin.",
+   "text_issue": null,
+   "chapter": 1,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 29,
+     "reason": "ஐயம் இட்டு உண் and இம்மி யரிசித் துணையானும் வைகலும் ... கொடுத்துண்மின் make the same claim about giving before eating. The added specification, alms against a minimal daily measure, is true but thin.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 29,
+     "reason": "ஐயம் இட்டு உண் and நும்மில் இயைவ கொடுத்துண்மின் both state the same commonplace householder maxim of giving before eating. The teaches sentence merely juxtaposes the word ஐயம் with Naladiyar's small daily measure (இம்மி அரிசித் துணையானும் வைகலும்), and list_adds is trivial since Aathichudi 9 has no list and giving a bit of rice before eating in Naladiyar is already almsgiving.",
+     "list_adds_holds": false
+    }
+   ],
+   "reasons": [
+    "ஐயம் இட்டு உண் and இம்மி யரிசித் துணையானும் வைகலும் ... கொடுத்துண்மின் make the same claim about giving before eating. The added specification, alms against a minimal daily measure, is true but thin.",
+    "ஐயம் இட்டு உண் and நும்மில் இயைவ கொடுத்துண்மின் both state the same commonplace householder maxim of giving before eating. The teaches sentence merely juxtaposes the word ஐயம் with Naladiyar's small daily measure (இம்மி அரிசித் துணையானும் வைகலும்), and list_adds is trivial since Aathichudi 9 has no list and giving a bit of rice before eating in Naladiyar is already almsgiving."
+   ],
+   "publication": "rejected",
+   "proposal": {
+    "type": "agrees",
+    "note": "இட்டு உண் and கொடுத்துண்மின் both put giving before eating. The quatrain adds வைகலும், making it a daily act, and allows even a tiny measure of rice as the gift.",
+    "teaches": "The saying identifies the gift as alms, while the quatrain specifies how small a daily gift before a meal can be.",
+    "list_adds": "ஐயம் gives the first act in the meal sequence the specific character of almsgiving."
+   },
+   "within_group": true,
+   "list_adds_holds": false
+  },
+  {
+   "a": "avvaiyar:kondrai_vendhan:22",
+   "b": "kural:400",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": false,
+   "reason": "Both call learning the true wealth: மெய்ப்பொருள் கல்வி and கேடில் விழுச்செல்வம் கல்வி. The teaches sentence credits the saying alone with a tangible standard of comparison. But the Kural also sets learning against other possessions, மாடல்ல மற்றையவை, and more sharply, so this is the shared virtue restated. The கைப்பொருள் / மெய்ப்பொருள் wordplay is genuinely the saying's own.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 17,
+     "reason": "Both call learning the true wealth: மெய்ப்பொருள் கல்வி and கேடில் விழுச்செல்வம் கல்வி. The teaches sentence credits the saying alone with a tangible standard of comparison. But the Kural also sets learning against other possessions, மாடல்ல மற்றையவை, and more sharply, so this is the shared virtue restated. The கைப்பொருள் / மெய்ப்பொருள் wordplay is genuinely the saying's own.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 17,
+     "reason": "Both make the same commonplace claim that learning is true wealth above material possessions (கைப் பொருள் தன்னின் மெய்ப்பொருள் கல்வி vs கேடில் விழுச்செல்வம் கல்வி ... மாடல்ல மற்றையவை). While list_adds truthfully observes the wordplay on பொருள் across கைப் பொருள் and மெய்ப்பொருள், teaches overstates the contrast by implying Kural lacks a tangible foil, ignoring Kural's own மாடு (property/cattle) in மாடல்ல மற்றையவை.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Both call learning the true wealth: மெய்ப்பொருள் கல்வி and கேடில் விழுச்செல்வம் கல்வி. The teaches sentence credits the saying alone with a tangible standard of comparison. But the Kural also sets learning against other possessions, மாடல்ல மற்றையவை, and more sharply, so this is the shared virtue restated. The கைப்பொருள் / மெய்ப்பொருள் wordplay is genuinely the saying's own.",
+    "Both make the same commonplace claim that learning is true wealth above material possessions (கைப் பொருள் தன்னின் மெய்ப்பொருள் கல்வி vs கேடில் விழுச்செல்வம் கல்வி ... மாடல்ல மற்றையவை). While list_adds truthfully observes the wordplay on பொருள் across கைப் பொருள் and மெய்ப்பொருள், teaches overstates the contrast by implying Kural lacks a tangible foil, ignoring Kural's own மாடு (property/cattle) in மாடல்ல மற்றையவை."
+   ],
+   "publication": "rejected",
+   "proposal": {
+    "type": "agrees",
+    "note": "Both call learning wealth. The Kural calls that wealth imperishable, while the saying weighs it against கைப் பொருள், goods in hand.",
+    "teaches": "The Kural gives permanence as learning's distinction, and the saying gives the learner something tangible against which to judge its worth.",
+    "list_adds": "The repetition of பொருள் lets the same word name the property in one's hand and the true possession found in learning."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:kondrai_vendhan:24",
+   "b": "naladiyar:189",
+   "type": "same_image",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The flame stands for different things in the two verses. In காற்றுடன் நெருப்பு the fire is the tale fanned by the கோள் செவி. In விளக்கினுள் ஒண்சுடரே the flame is the hearer's steady mind, and the Naladiyar never mentions wind. The contrast is suggestive, but the shared image rests only on fire appearing near குறளை.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 4,
+     "reason": "The flame stands for different things in the two verses. In காற்றுடன் நெருப்பு the fire is the tale fanned by the கோள் செவி. In விளக்கினுள் ஒண்சுடரே the flame is the hearer's steady mind, and the Naladiyar never mentions wind. The contrast is suggestive, but the shared image rests only on fire appearing near குறளை.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 4,
+     "reason": "Both verses pair fire or flame (காற்றுடன் நெருப்பு in Kondrai Vendhan 24 and விளக்கினுள் ஒண்சுடர் in Naladiyar 189) directly with hearing malicious slander (குறளை / கடுங்குறளை). The teaches sentence draws a sharp, grounded contrast between wind-fanned fire for a receptive hearer and the shielded, unshaken lamp flame of தூய மனத்தார். List adds accurately identifies கோள் செவி as placing the receptive ear alongside the slander inside the figure.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "The flame stands for different things in the two verses. In காற்றுடன் நெருப்பு the fire is the tale fanned by the கோள் செவி. In விளக்கினுள் ஒண்சுடரே the flame is the hearer's steady mind, and the Naladiyar never mentions wind. The contrast is suggestive, but the shared image rests only on fire appearing near குறளை.",
+    "Both verses pair fire or flame (காற்றுடன் நெருப்பு in Kondrai Vendhan 24 and விளக்கினுள் ஒண்சுடர் in Naladiyar 189) directly with hearing malicious slander (குறளை / கடுங்குறளை). The teaches sentence draws a sharp, grounded contrast between wind-fanned fire for a receptive hearer and the shielded, unshaken lamp flame of தூய மனத்தார். List adds accurately identifies கோள் செவி as placing the receptive ear alongside the slander inside the figure."
+   ],
+   "publication": "contested",
+   "proposal": {
+    "type": "same_image",
+    "note": "Both put a flame beside the hearing of குறளை, a malicious tale. Here fire meets wind, while the Naladiyar likens the hearer's unshaken mind to the bright flame in a lamp.",
+    "teaches": "The fire with wind pictures what a receptive ear gives the tale, while the lamp flame pictures the steadiness of someone who hears it without being shaken.",
+    "list_adds": "The saying places the ear willing to take the tale in the image alongside the tale itself."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:kondrai_vendhan:27",
+   "b": "kural:69",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The saying condenses the couplet's own words: சான்றோர் / சான்றோன் and ஈன்றோர் / ஈன்ற பொழுதின். It shifts the mother's joy (பெரிதுவக்கும் ... தாய்) to honour for both parents (ஈன்றோர்க்கு அழகு). Both the change from joy to honour and the change from mother to parents are real.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 13,
+     "reason": "The saying condenses the couplet's own words: சான்றோர் / சான்றோன் and ஈன்றோர் / ஈன்ற பொழுதின். It shifts the mother's joy (பெரிதுவக்கும் ... தாய்) to honour for both parents (ஈன்றோர்க்கு அழகு). Both the change from joy to honour and the change from mother to parents are real.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 13,
+     "reason": "The two sayings share the exact verbal core of a child being called worthy (சான்றோர் என்கை vs சான்றோன் எனக்கேட்ட) and its effect on parents (ஈன்றோர்க்கு vs ஈன்ற பொழுதின் ... தாய்). The teaches sentence accurately distinguishes Kural's measure of maternal joy (பெரிதுவக்கும்) from Kondrai Vendhan's measure of honour (அழகு), and list_adds truthfully notes that ஈன்றோர்க்கு widens the beneficiary from the mother alone (தாய்) to both parents.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "The saying condenses the couplet's own words: சான்றோர் / சான்றோன் and ஈன்றோர் / ஈன்ற பொழுதின். It shifts the mother's joy (பெரிதுவக்கும் ... தாய்) to honour for both parents (ஈன்றோர்க்கு அழகு). Both the change from joy to honour and the change from mother to parents are real.",
+    "The two sayings share the exact verbal core of a child being called worthy (சான்றோர் என்கை vs சான்றோன் எனக்கேட்ட) and its effect on parents (ஈன்றோர்க்கு vs ஈன்ற பொழுதின் ... தாய்). The teaches sentence accurately distinguishes Kural's measure of maternal joy (பெரிதுவக்கும்) from Kondrai Vendhan's measure of honour (அழகு), and list_adds truthfully notes that ஈன்றோர்க்கு widens the beneficiary from the mother alone (தாய்) to both parents."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "agrees",
+    "note": "Both attach a consequence for the parent to a child being called worthy, சான்றோர் here and சான்றோன் in the Kural.",
+    "teaches": "The Kural measures a mother's joy on hearing the words against her joy in childbirth, while the saying measures what the words confer on the parents in honour.",
+    "list_adds": "ஈன்றோர்க்கு extends the honour of this recognition to the parents together."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:kondrai_vendhan:29",
+   "b": "kural:1031",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "சீரைத் தேடின் ஏரைத் தேடு and சுழன்றும்ஏர்ப் பின்னது உலகம் share the plough and its praise. The contrast between an individual seeker's choice and the world's dependence is true but thin. It is close to the shared virtue word ஏர்.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 23,
+     "reason": "சீரைத் தேடின் ஏரைத் தேடு and சுழன்றும்ஏர்ப் பின்னது உலகம் share the plough and its praise. The contrast between an individual seeker's choice and the world's dependence is true but thin. It is close to the shared virtue word ஏர்.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 23,
+     "reason": "Both elevate the plough (ஏரைத் தேடு and ஏர்ப்பின்னது உலகம் ... உழவே தலை). The teaches sentence genuinely moves beyond shared praise of farming by contrasting Kondrai Vendhan's individual path to prosperity (சீரைத் தேடின்) with Kural's claim that the whole world depends on ploughing despite its toil (உழந்தும்), and list_adds truthfully identifies the conditional directive (தேடின் ... தேடு).",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "சீரைத் தேடின் ஏரைத் தேடு and சுழன்றும்ஏர்ப் பின்னது உலகம் share the plough and its praise. The contrast between an individual seeker's choice and the world's dependence is true but thin. It is close to the shared virtue word ஏர்.",
+    "Both elevate the plough (ஏரைத் தேடு and ஏர்ப்பின்னது உலகம் ... உழவே தலை). The teaches sentence genuinely moves beyond shared praise of farming by contrasting Kondrai Vendhan's individual path to prosperity (சீரைத் தேடின்) with Kural's claim that the whole world depends on ploughing despite its toil (உழந்தும்), and list_adds truthfully identifies the conditional directive (தேடின் ... தேடு)."
+   ],
+   "publication": "contested",
+   "proposal": {
+    "type": "agrees",
+    "note": "The plough is what the seeker of prosperity should look for here and what the whole world follows in the Kural.",
+    "teaches": "The same implement marks a choice of work for one seeker and the dependence of the wider world on those who plough.",
+    "list_adds": "The repeated call to seek turns praise of farming into a direction for a person with a particular aim."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:kondrai_vendhan:30",
+   "b": "kural:524",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "சுற்றத்திற்கு அழகு சூழ இருத்தல் makes surrounding one the kin's own grace. சுற்றத்தால் சுற்றப் படஒழுகல் is the encircled person's fruit of wealth. The shift of standpoint, from the kin's duty to the wealthy man's reward, is real and stated accurately.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 24,
+     "reason": "சுற்றத்திற்கு அழகு சூழ இருத்தல் makes surrounding one the kin's own grace. சுற்றத்தால் சுற்றப் படஒழுகல் is the encircled person's fruit of wealth. The shift of standpoint, from the kin's duty to the wealthy man's reward, is real and stated accurately.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 24,
+     "reason": "Both praise kin gathering round (சுற்றத்திற்கு அழகு சூழ இருத்தல் and சுற்றத்தால் சுற்றப்பட ஒழுகல்). The teaches sentence sharply captures the shift in grammatical and ethical perspective from the wealthy person being encircled (சுற்றப்பட ஒழுகல், the fruit of செல்வம்) to what the kin themselves do (சூழ இருத்தல்), and list_adds rightly notes that சுற்றத்திற்கு அழகு makes kinship itself—rather than wealth—the standard.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "சுற்றத்திற்கு அழகு சூழ இருத்தல் makes surrounding one the kin's own grace. சுற்றத்தால் சுற்றப் படஒழுகல் is the encircled person's fruit of wealth. The shift of standpoint, from the kin's duty to the wealthy man's reward, is real and stated accurately.",
+    "Both praise kin gathering round (சுற்றத்திற்கு அழகு சூழ இருத்தல் and சுற்றத்தால் சுற்றப்பட ஒழுகல்). The teaches sentence sharply captures the shift in grammatical and ethical perspective from the wealthy person being encircled (சுற்றப்பட ஒழுகல், the fruit of செல்வம்) to what the kin themselves do (சூழ இருத்தல்), and list_adds rightly notes that சுற்றத்திற்கு அழகு makes kinship itself—rather than wealth—the standard."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "agrees",
+    "note": "The Kural counts being surrounded by kin as a fruit of wealth, and the saying calls gathering round the beauty of kinship.",
+    "teaches": "The Kural looks from the position of the person encircled, while the saying finds something to praise in what the relatives themselves do.",
+    "list_adds": "சுற்றத்திற்கு அழகு gives kinship itself as the measure of the gathering."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:kondrai_vendhan:31",
+   "b": "kural:936",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": false,
+   "reason": "Item 1, சூதும், is the right item, and சூது ... அல்லல் உழப்பர் agrees with சூதும் ... வேதனை செய்யும். That is the shared condemnation of gambling. The Kural's specific cost, அகடாரார், is noted, but the list_adds point (வாதும் adds a second activity) is only that the saying lists another thing.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 25,
+     "reason": "Item 1, சூதும், is the right item, and சூது ... அல்லல் உழப்பர் agrees with சூதும் ... வேதனை செய்யும். That is the shared condemnation of gambling. The Kural's specific cost, அகடாரார், is noted, but the list_adds point (வாதும் adds a second activity) is only that the saying lists another thing.",
+     "list_adds_holds": false
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 25,
+     "reason": "Item 1 (சூதும்) matches Kural 936's condemnation of gambling (சூதென்னும் முகடியான் மூடப்பட்டார் ... அல்லல் உழப்பர்), so the connection is real, but it amounts to little more than a shared warning that gambling causes distress (வேதனை செய்யும் / அல்லல் உழப்பர்). The teaches sentence mostly summarizes one detail of each verse (அகடாரார் vs வேதனை), and list_adds merely states that வாதும் is a second activity sharing the predicate without showing what the grouping achieves.",
+     "list_adds_holds": false
+    }
+   ],
+   "reasons": [
+    "Item 1, சூதும், is the right item, and சூது ... அல்லல் உழப்பர் agrees with சூதும் ... வேதனை செய்யும். That is the shared condemnation of gambling. The Kural's specific cost, அகடாரார், is noted, but the list_adds point (வாதும் adds a second activity) is only that the saying lists another thing.",
+    "Item 1 (சூதும்) matches Kural 936's condemnation of gambling (சூதென்னும் முகடியான் மூடப்பட்டார் ... அல்லல் உழப்பர்), so the connection is real, but it amounts to little more than a shared warning that gambling causes distress (வேதனை செய்யும் / அல்லல் உழப்பர்). The teaches sentence mostly summarizes one detail of each verse (அகடாரார் vs வேதனை), and list_adds merely states that வாதும் is a second activity sharing the predicate without showing what the grouping achieves."
+   ],
+   "publication": "rejected",
+   "proposal": {
+    "type": "agrees",
+    "note": "Both say that gambling brings suffering. The Kural depicts those in gambling's grip as going unfilled.",
+    "teaches": "The empty belly gives a particular cost to gambling, while the saying places gambling alongside quarrelling under the more inclusive word for suffering.",
+    "list_adds": "வாதும் adds quarrelling as a second activity to which the same predicate applies.",
+    "item": 1
+   },
+   "within_group": true,
+   "list_adds_holds": false
+  },
+  {
+   "a": "avvaiyar:kondrai_vendhan:34",
+   "b": "naladiyar:94",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": false,
+   "reason": "ஐயம் இட்டு உண் and கொடுத்துண்மின் share the order give-then-eat, which is little more than the shared virtue of giving. The link builds only on the clear clause. It leaves aside the uncertain condition சை ஒத்து இருந்தால், which might have met the Naladiyar's நும்மில் இயைவ.",
+   "text_issue": "சை ஒத்து is doubtful as printed.",
+   "chapter": 8,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 27,
+     "reason": "ஐயம் இட்டு உண் and கொடுத்துண்மின் share the order give-then-eat, which is little more than the shared virtue of giving. The link builds only on the clear clause. It leaves aside the uncertain condition சை ஒத்து இருந்தால், which might have met the Naladiyar's நும்மில் இயைவ.",
+     "text_issue": "சை ஒத்து is doubtful as printed.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 27,
+     "reason": "Both state the familiar rule of giving food before eating (ஐயம் இட்டு உண் and கொடுத்துண்மின்), making this a thin pairing on a shared commonplace while ignoring Kondrai Vendhan's conditional clause (சை ஒத்து இருந்தால்) and Naladiyar's karmic warning (அடாஅ அடுப்பினவர்). Neither teaches nor list_adds delivers real insight, since calling ஐயம் an addition over giving a grain of rice before eating (இம்மி அரிசித் துணையானும் ... கொடுத்துண்மின்) merely points to a synonym.",
+     "list_adds_holds": false
+    }
+   ],
+   "reasons": [
+    "ஐயம் இட்டு உண் and கொடுத்துண்மின் share the order give-then-eat, which is little more than the shared virtue of giving. The link builds only on the clear clause. It leaves aside the uncertain condition சை ஒத்து இருந்தால், which might have met the Naladiyar's நும்மில் இயைவ.",
+    "Both state the familiar rule of giving food before eating (ஐயம் இட்டு உண் and கொடுத்துண்மின்), making this a thin pairing on a shared commonplace while ignoring Kondrai Vendhan's conditional clause (சை ஒத்து இருந்தால்) and Naladiyar's karmic warning (அடாஅ அடுப்பினவர்). Neither teaches nor list_adds delivers real insight, since calling ஐயம் an addition over giving a grain of rice before eating (இம்மி அரிசித் துணையானும் ... கொடுத்துண்மின்) merely points to a synonym."
+   ],
+   "publication": "rejected",
+   "proposal": {
+    "type": "agrees",
+    "note": "ஐயம் இட்டு உண் and கொடுத்துண்மின் both put the gift ahead of the meal. The Naladiyar makes this a daily practice even with a tiny measure of rice.",
+    "teaches": "One wording identifies the gift at mealtime as alms, while the other shows how small a portion the eater can set aside each day.",
+    "list_adds": "The saying specifies almsgiving with ஐயம் where the quatrain speaks of giving what one can."
+   },
+   "within_group": true,
+   "list_adds_holds": false
+  },
+  {
+   "a": "avvaiyar:nalvazhi:14",
+   "b": "naladiyar:40",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Both put honour above a belly fed by asking. Nalvazhi says வயிறு வளர்க்கைக்கு மானம் அழியாது உயிர்விடுகை சால உறும். The Naladiyar's மான அருங்கலம் நீக்கி ... வாழ்வேன்மன் is made conditional on நீட்டித்து நிற்கும் எனின். The pairing does show two different grounds: the disgrace of இடித்துண்கை (சிச்சீ), and the fact that a body fed by begging will not last anyway.",
+   "text_issue": null,
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 1,
+     "reason": "Both put honour above a belly fed by asking. Nalvazhi says வயிறு வளர்க்கைக்கு மானம் அழியாது உயிர்விடுகை சால உறும். The Naladiyar's மான அருங்கலம் நீக்கி ... வாழ்வேன்மன் is made conditional on நீட்டித்து நிற்கும் எனின். The pairing does show two different grounds: the disgrace of இடித்துண்கை (சிச்சீ), and the fact that a body fed by begging will not last anyway.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 1,
+     "reason": "Both verses refuse to trade honour (மானம்) for a meal gained by begging or importuning, with Nalvazhi 14 preferring உயிர்விடுகை over மானம் அழியாது feeding the belly and Naladiyar 40 rejecting இரவென்னும் ஈன இளிவு. The teaches sentence accurately contrasts Nalvazhi's visceral disgust (சிச்சீ at இச்சைபல சொல்லி இடித்துண்கை) with Naladiyar's counterfactual mortality condition (இவ்வுடம்பு நீட்டித்து நிற்கும் எனின்). List adds truthfully notes how line 2 dramatizes the coaxing and disgust absent from the quatrain.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Both put honour above a belly fed by asking. Nalvazhi says வயிறு வளர்க்கைக்கு மானம் அழியாது உயிர்விடுகை சால உறும். The Naladiyar's மான அருங்கலம் நீக்கி ... வாழ்வேன்மன் is made conditional on நீட்டித்து நிற்கும் எனின். The pairing does show two different grounds: the disgrace of இடித்துண்கை (சிச்சீ), and the fact that a body fed by begging will not last anyway.",
+    "Both verses refuse to trade honour (மானம்) for a meal gained by begging or importuning, with Nalvazhi 14 preferring உயிர்விடுகை over மானம் அழியாது feeding the belly and Naladiyar 40 rejecting இரவென்னும் ஈன இளிவு. The teaches sentence accurately contrasts Nalvazhi's visceral disgust (சிச்சீ at இச்சைபல சொல்லி இடித்துண்கை) with Naladiyar's counterfactual mortality condition (இவ்வுடம்பு நீட்டித்து நிற்கும் எனின்). List adds truthfully notes how line 2 dramatizes the coaxing and disgust absent from the quatrain."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "agrees",
+    "note": "Nalvazhi 14.2–4 weighs the belly fed by importuning against the loss of honour. Naladiyar 40.1–4 imagines putting honour aside to beg on condition that the body so nourished could last.",
+    "teaches": "The cry சிச்சீ at the meal in 14.2 and the condition நீட்டித்து நிற்கும் எனின் in 40.4 bring out two costs of that meal, the humiliation of obtaining it and the limits of what it buys the body.",
+    "list_adds": "The coaxing words and the cry of disgust in line 2 let the reader hear how the meal is obtained."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:nalvazhi:15",
+   "b": "tirumanthiram:2718",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Both join meditation on the same mantra, சிவாய நம என்று சிந்தித்து / சிவாய நமவெனச் சித்தம் ஒருக்கி, to the removal of the same thing. That thing is அபாயம் ஒருநாளும் இல்லை in one and அவாயம் கெடநிற்க in the other. The Tirumanthiram's further repetition (சிவாய சிவசிவ) and its naming of ஆனந்தம் are correctly given as its development.",
+   "text_issue": null,
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "tirumanthiram",
+   "group_a": "ethics",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 26,
+     "reason": "Both join meditation on the same mantra, சிவாய நம என்று சிந்தித்து / சிவாய நமவெனச் சித்தம் ஒருக்கி, to the removal of the same thing. That thing is அபாயம் ஒருநாளும் இல்லை in one and அவாயம் கெடநிற்க in the other. The Tirumanthiram's further repetition (சிவாய சிவசிவ) and its naming of ஆனந்தம் are correctly given as its development."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 26,
+     "reason": "Both verses link contemplating the five-syllable mantra சிவாய நம with the removal of danger or harm (அபாயம் ஒருநாளும் இல்லை in 15.1–2 and அவாயம் அறவே / அவாயம் கெடநிற்க in 2718.1–4). The teaches sentence accurately brings out the difference in scope and goal: Nalvazhi promises safety and true judgement (உபாயம் இதுவே மதியாகும்), whereas Tirumanthiram moves through deeper repetition (சிவாய சிவசிவ) to bliss (ஆனந்தம் ஆமே)."
+    }
+   ],
+   "reasons": [
+    "Both join meditation on the same mantra, சிவாய நம என்று சிந்தித்து / சிவாய நமவெனச் சித்தம் ஒருக்கி, to the removal of the same thing. That thing is அபாயம் ஒருநாளும் இல்லை in one and அவாயம் கெடநிற்க in the other. The Tirumanthiram's further repetition (சிவாய சிவசிவ) and its naming of ஆனந்தம் are correctly given as its development.",
+    "Both verses link contemplating the five-syllable mantra சிவாய நம with the removal of danger or harm (அபாயம் ஒருநாளும் இல்லை in 15.1–2 and அவாயம் அறவே / அவாயம் கெடநிற்க in 2718.1–4). The teaches sentence accurately brings out the difference in scope and goal: Nalvazhi promises safety and true judgement (உபாயம் இதுவே மதியாகும்), whereas Tirumanthiram moves through deeper repetition (சிவாய சிவசிவ) to bliss (ஆனந்தம் ஆமே)."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "agrees",
+    "note": "Nalvazhi 15.1–2 says danger never comes to those who dwell on சிவாய நம. Tirumanthiram 2718.1–2 joins the same words to gathering the mind and becoming a servant so that harm may cease.",
+    "teaches": "Keeping the words in mind receives a promise of safety in 15.2, while 2718.3–4 follows the practitioner into a further repetition and names the resulting state bliss."
+   },
+   "within_group": false
+  },
+  {
+   "a": "avvaiyar:nalvazhi:16",
+   "b": "kural:452",
+   "type": "same_image",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Item 1, தண்ணீர் நிலநலத்தால், does share water-from-ground with நிலத்தியல்பால் நீர்திரிந்து. In Nalvazhi, however, it is a literal first entry in a series of marks of quality: கொடையால், கருணையால், கற்பழியா ஆற்றல். It does not figure influence. The shared image is a common saying used to different ends, so the link is thin.",
+   "text_issue": null,
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 33,
+     "reason": "Item 1, தண்ணீர் நிலநலத்தால், does share water-from-ground with நிலத்தியல்பால் நீர்திரிந்து. In Nalvazhi, however, it is a literal first entry in a series of marks of quality: கொடையால், கருணையால், கற்பழியா ஆற்றல். It does not figure influence. The shared image is a common saying used to different ends, so the link is thin.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 33,
+     "reason": "Item 1 (தண்ணீர் நிலநலத்தால்) shares the distinctive figure of water taking its quality from the ground with Kural 452 (நிலத்தியல்பால் நீர்திரிந்தற்று). The teaches sentence accurately contrasts Nalvazhi's use of water and soil to open a fourfold list of how qualities show (followed by தக்கோர் குணம், கண்ணீர்மை, பெண்ணீர்மை) with Kural's specific analogy for company shaping understanding (இனத்தியல்பதாகும் அறிவு). List adds truthfully notes how placing தக்கோர் குணம் கொடையால் beside தண்ணீர் நிலநலத்தால் moves the pattern into moral character.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Item 1, தண்ணீர் நிலநலத்தால், does share water-from-ground with நிலத்தியல்பால் நீர்திரிந்து. In Nalvazhi, however, it is a literal first entry in a series of marks of quality: கொடையால், கருணையால், கற்பழியா ஆற்றல். It does not figure influence. The shared image is a common saying used to different ends, so the link is thin.",
+    "Item 1 (தண்ணீர் நிலநலத்தால்) shares the distinctive figure of water taking its quality from the ground with Kural 452 (நிலத்தியல்பால் நீர்திரிந்தற்று). The teaches sentence accurately contrasts Nalvazhi's use of water and soil to open a fourfold list of how qualities show (followed by தக்கோர் குணம், கண்ணீர்மை, பெண்ணீர்மை) with Kural's specific analogy for company shaping understanding (இனத்தியல்பதாகும் அறிவு). List adds truthfully notes how placing தக்கோர் குணம் கொடையால் beside தண்ணீர் நிலநலத்தால் moves the pattern into moral character."
+   ],
+   "publication": "contested",
+   "proposal": {
+    "type": "same_image",
+    "note": "Nalvazhi 16.1 locates the quality of water in its ground. Kural 452.1–2 uses water altered by the nature of its ground to picture understanding taking the character of one’s company.",
+    "teaches": "Water and soil start a series of ways to recognise a quality in 16.1–3, while in 452.1–2 the change in the water makes a specific claim about the influence of companions.",
+    "list_adds": "Beside water and its ground, the venba places the worthy person and the giving by which their character shows.",
+    "item": 1
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:nalvazhi:17",
+   "b": "naladiyar:94",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Both read an idle kitchen as the fruit of an earlier failure to give. Nalvazhi has அன்றிடார்க்கு இன்று வெறும்பானை பொங்குமோ, and the Naladiyar has கொடாஅதவரென்பர் ... அடாஅ அடுப்பினவர் with உம்மை. The image is distinctive and used to the same end. Nalvazhi's frame of blaming the god (தெய்வத்தை நொந்தக்கால்) is correctly given as its addition.",
+   "text_issue": "அறும்-பாவம் in Nalvazhi 17.3 does not parse securely.",
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 12,
+     "reason": "Both read an idle kitchen as the fruit of an earlier failure to give. Nalvazhi has அன்றிடார்க்கு இன்று வெறும்பானை பொங்குமோ, and the Naladiyar has கொடாஅதவரென்பர் ... அடாஅ அடுப்பினவர் with உம்மை. The image is distinctive and used to the same end. Nalvazhi's frame of blaming the god (தெய்வத்தை நொந்தக்கால்) is correctly given as its addition.",
+     "text_issue": "அறும்-பாவம் in Nalvazhi 17.3 does not parse securely.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 12,
+     "reason": "Both verses link an empty or unlit kitchen vessel/hearth (வெறும்பானை பொங்குமோ மேல் in 17.4 and அடாஅ அடுப்பினவர் in 94.4) to an earlier refusal to give (அன்று இடார்க்கு / உம்மைக் கொடாஅதவர்). The teaches sentence accurately distinguishes how the image functions in each verse: silencing complaints against deity (தெய்வத்தை நொந்தக்கால்) in Nalvazhi 17 versus urging daily small charity (இம்மி அரிசித் துணையானும் ... கொடுத்துண்மின்) in Naladiyar 94. List adds rightly notes the two-question structure (எய்த வருமோ இருநிதியம்? and வெறும்பானை பொங்குமோ மேல்?).",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Both read an idle kitchen as the fruit of an earlier failure to give. Nalvazhi has அன்றிடார்க்கு இன்று வெறும்பானை பொங்குமோ, and the Naladiyar has கொடாஅதவரென்பர் ... அடாஅ அடுப்பினவர் with உம்மை. The image is distinctive and used to the same end. Nalvazhi's frame of blaming the god (தெய்வத்தை நொந்தக்கால்) is correctly given as its addition.",
+    "Both verses link an empty or unlit kitchen vessel/hearth (வெறும்பானை பொங்குமோ மேல் in 17.4 and அடாஅ அடுப்பினவர் in 94.4) to an earlier refusal to give (அன்று இடார்க்கு / உம்மைக் கொடாஅதவர்). The teaches sentence accurately distinguishes how the image functions in each verse: silencing complaints against deity (தெய்வத்தை நொந்தக்கால்) in Nalvazhi 17 versus urging daily small charity (இம்மி அரிசித் துணையானும் ... கொடுத்துண்மின்) in Naladiyar 94. List adds rightly notes the two-question structure (எய்த வருமோ இருநிதியம்? and வெறும்பானை பொங்குமோ மேல்?)."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "same_image",
+    "note": "Nalvazhi 17.3–4 asks if an empty pot will boil over today for one who formerly gave nothing. Naladiyar 94.2–4 reports that those whose hearth does no cooking are called people who did not give before.",
+    "teaches": "An idle kitchen recalls an earlier refusal in both passages, but the rice one could share today in 94.1–2 and the charge against the god in 17.1 put different actions before the reader.",
+    "list_adds": "The empty pot closes a pair of questions, the first of which asks what treasure one expects from blaming a god."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:nalvazhi:19",
+   "b": "purananuru:189",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Both reduce every station, ruling included, to one measure. Nalvazhi has பாராண்டும் ... நாழி அரிசிக்கே நாம், and the Purananuru has வெண்குடை நிழற்றிய ஒருமையோர்க்கும் ... உண்பது நாழி. Even the sea appears in both (தெண்ணீர்க் கடல் / தெண்கடல் வளாகம்). The two conclusions differ, the futility of exertion against செல்வத்துப் பயனே ஈதல், and the teaches sentence states this correctly.",
+   "text_issue": null,
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "purananuru",
+   "group_a": "ethics",
+   "group_b": "ettuthogai_puram",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 31,
+     "reason": "Both reduce every station, ruling included, to one measure. Nalvazhi has பாராண்டும் ... நாழி அரிசிக்கே நாம், and the Purananuru has வெண்குடை நிழற்றிய ஒருமையோர்க்கும் ... உண்பது நாழி. Even the sea appears in both (தெண்ணீர்க் கடல் / தெண்கடல் வளாகம்). The two conclusions differ, the futility of exertion against செல்வத்துப் பயனே ஈதல், and the teaches sentence states this correctly."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 31,
+     "reason": "Both use a single நாழி measure of food (நாழி அரிசிக்கே in 19.4 and உண்பது நாழி in 189.5) alongside ruling the sea-girt earth (தெண்ணீர்க் கடல்கடந்தும் ... பாராண்டும் vs தெண்கடல் வளாகம் ... வெண்குடை நிழற்றிய). The teaches sentence cleanly contrasts how the single measure works in each poem: reducing all human strivings to வயிற்றின் கொடுமையால் in Nalvazhi 19, while setting a bodily ceiling on consumption to argue செல்வத்துப் பயனே ஈதல் in Purananuru 189."
+    }
+   ],
+   "reasons": [
+    "Both reduce every station, ruling included, to one measure. Nalvazhi has பாராண்டும் ... நாழி அரிசிக்கே நாம், and the Purananuru has வெண்குடை நிழற்றிய ஒருமையோர்க்கும் ... உண்பது நாழி. Even the sea appears in both (தெண்ணீர்க் கடல் / தெண்கடல் வளாகம்). The two conclusions differ, the futility of exertion against செல்வத்துப் பயனே ஈதல், and the teaches sentence states this correctly.",
+    "Both use a single நாழி measure of food (நாழி அரிசிக்கே in 19.4 and உண்பது நாழி in 189.5) alongside ruling the sea-girt earth (தெண்ணீர்க் கடல்கடந்தும் ... பாராண்டும் vs தெண்கடல் வளாகம் ... வெண்குடை நிழற்றிய). The teaches sentence cleanly contrasts how the single measure works in each poem: reducing all human strivings to வயிற்றின் கொடுமையால் in Nalvazhi 19, while setting a bodily ceiling on consumption to argue செல்வத்துப் பயனே ஈதல் in Purananuru 189."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "same_image",
+    "note": "Nalvazhi 19.1–4 makes begging, crossing the sea and ruling the earth among the acts undertaken for a நாழி of rice. Purananuru 189.1–5 gives the ruler under the white umbrella and the hunter keeping watch the same நாழி to eat.",
+    "teaches": "The single measure brings a list of human exertions down to the belly’s demand in 19.3–4 and sets a limit on personal consumption before the praise of giving in 189.5–8."
+   },
+   "within_group": false
+  },
+  {
+   "a": "avvaiyar:nalvazhi:20",
+   "b": "kural:911",
+   "type": "develops",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Both warn against women who trade intimacy for wealth: பொருள்விழையும் ஆய்தொடியார் இன்சொல் and கொம்மை முலைபகர்வார் கொண்டாட்டம். The teaches sentence just splits the two verses: the attraction in one, the cost (மாநிதியம் போக்கி வெறுமைக்கு வித்தாய்) in the other. It misses what the pairing could show, that அம்மி துணையாக, a false support that sinks the swimmer, answers the Kural's deceptive இன்சொல்.",
+   "text_issue": null,
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 15,
+     "reason": "Both warn against women who trade intimacy for wealth: பொருள்விழையும் ஆய்தொடியார் இன்சொல் and கொம்மை முலைபகர்வார் கொண்டாட்டம். The teaches sentence just splits the two verses: the attraction in one, the cost (மாநிதியம் போக்கி வெறுமைக்கு வித்தாய்) in the other. It misses what the pairing could show, that அம்மி துணையாக, a false support that sinks the swimmer, answers the Kural's deceptive இன்சொல்.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 15,
+     "reason": "Kural 911 warns that the sweet words (இன்சொல்) of women who seek wealth rather than love (பொருள்விழையும் ஆய்தொடியார்) bring harm (இழுக்குத் தரும்), while Nalvazhi 20 develops that harm into the drowning simile of a grinding stone (அம்மி துணையாக ஆறிழிந்தவாறு), harm in both worlds (இம்மை மறுமைக்கும் நன்றன்று), and loss of fortune (மாநிதியம் போக்கி வெறுமைக்கு வித்தாய் விடும்). Both teaches and list_adds accurately track how Nalvazhi specifies the financial ruin and vivid danger behind Kural's general இழுக்கு.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Both warn against women who trade intimacy for wealth: பொருள்விழையும் ஆய்தொடியார் இன்சொல் and கொம்மை முலைபகர்வார் கொண்டாட்டம். The teaches sentence just splits the two verses: the attraction in one, the cost (மாநிதியம் போக்கி வெறுமைக்கு வித்தாய்) in the other. It misses what the pairing could show, that அம்மி துணையாக, a false support that sinks the swimmer, answers the Kural's deceptive இன்சொல்.",
+    "Kural 911 warns that the sweet words (இன்சொல்) of women who seek wealth rather than love (பொருள்விழையும் ஆய்தொடியார்) bring harm (இழுக்குத் தரும்), while Nalvazhi 20 develops that harm into the drowning simile of a grinding stone (அம்மி துணையாக ஆறிழிந்தவாறு), harm in both worlds (இம்மை மறுமைக்கும் நன்றன்று), and loss of fortune (மாநிதியம் போக்கி வெறுமைக்கு வித்தாய் விடும்). Both teaches and list_adds accurately track how Nalvazhi specifies the financial ruin and vivid danger behind Kural's general இழுக்கு."
+   ],
+   "publication": "contested",
+   "proposal": {
+    "type": "develops",
+    "note": "Kural 911.1–2 says that the sweet speech of women who seek wealth brings harm. Nalvazhi 20.1–4 likens taking pleasure with women who sell intimacy to entering a river supported by a grinding stone, then specifies the loss of a fortune.",
+    "teaches": "The attraction can be heard in the sweet words of 911.2, and the financial cost can be traced from great wealth to the seed of destitution in 20.3–4.",
+    "list_adds": "The grinding stone in line 1 makes the danger tangible before lines 3–4 describe the depletion of wealth."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:nalvazhi:22",
+   "b": "naladiyar:273",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Both condemn hoarding until death: புதைத்துவைத்து ... யாரே அனுபவிப்பார், against வைத்துக் கழியும் மடவோனை ... பொருளும் அவனை நகுமே. The teaches sentence only contrasts the rhetoric (an open question against laughing wealth). It misses the substantive difference that the Naladiyar adds failure to give, துறவோர்க்கொன்று ஈகலான், which Nalvazhi lacks.",
+   "text_issue": "Line 2 of avvaiyar:nalvazhi:22 prints கூடுவிட்டுங்(கு), likely a minor garble for கூடுவிட்டிங்(கு) or கூடுவிட்டு இங்கு.",
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 6,
+     "reason": "Both condemn hoarding until death: புதைத்துவைத்து ... யாரே அனுபவிப்பார், against வைத்துக் கழியும் மடவோனை ... பொருளும் அவனை நகுமே. The teaches sentence only contrasts the rhetoric (an open question against laughing wealth). It misses the substantive difference that the Naladiyar adds failure to give, துறவோர்க்கொன்று ஈகலான், which Nalvazhi lacks.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 6,
+     "reason": "Both condemn hoarding wealth until death (பணத்தைப் புதைத்துவைத்து ... ஆவிதான் போயினபின் and வைத்துக் கழியும் மடவோனை). The teaches sentence accurately contrasts Nalvazhi's unanswered question about the future enjoyer (யாரே அனுபவிப்பார்) with Naladiyar's personified wealth and compassion mocking the hoarder (வைத்த பொருளும் அவனை நகுமே). List adds genuinely notes how line 1 (பாடுபட்டுத் தேடிப் பணத்தைப் புதைத்துவைத்து) adds the irony of hard labour spent only to bury the money.",
+     "text_issue": "Line 2 of avvaiyar:nalvazhi:22 prints கூடுவிட்டுங்(கு), likely a minor garble for கூடுவிட்டிங்(கு) or கூடுவிட்டு இங்கு.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Both condemn hoarding until death: புதைத்துவைத்து ... யாரே அனுபவிப்பார், against வைத்துக் கழியும் மடவோனை ... பொருளும் அவனை நகுமே. The teaches sentence only contrasts the rhetoric (an open question against laughing wealth). It misses the substantive difference that the Naladiyar adds failure to give, துறவோர்க்கொன்று ஈகலான், which Nalvazhi lacks.",
+    "Both condemn hoarding wealth until death (பணத்தைப் புதைத்துவைத்து ... ஆவிதான் போயினபின் and வைத்துக் கழியும் மடவோனை). The teaches sentence accurately contrasts Nalvazhi's unanswered question about the future enjoyer (யாரே அனுபவிப்பார்) with Naladiyar's personified wealth and compassion mocking the hoarder (வைத்த பொருளும் அவனை நகுமே). List adds genuinely notes how line 1 (பாடுபட்டுத் தேடிப் பணத்தைப் புதைத்துவைத்து) adds the irony of hard labour spent only to bury the money."
+   ],
+   "publication": "contested",
+   "proposal": {
+    "type": "agrees",
+    "note": "Nalvazhi 22.1–4 follows hard-earned money into the ground and asks who will enjoy it after the owner dies. Naladiyar 273.1–4 says that the wealth itself laughs at the one who dies having stored it without enjoying or giving it.",
+    "teaches": "The unanswered யாரே in 22.3 leaves the future enjoyer unnamed, while the laughter in 273.3 gives the surviving wealth a voice of its own.",
+    "list_adds": "Line 1 follows the owner through two distinct efforts, first earning the money and then burying it."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:nalvazhi:23",
+   "b": "kural:116",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "மன்றோரம் சொன்னார் (speaking partially in the assembly) is a specific case of the Kural's நடுவொரீஇ அல்ல செயின். The desolate house (வேதாளம் சேருமே ... மூதேவி சென்றிருந்து வாழ்வளே ... சேடன் குடிபுகுமே) makes the self-warning கெடுவல்யான் concrete. Holding the offence back until line 4 is a true observation of the verse.",
+   "text_issue": null,
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 9,
+     "reason": "மன்றோரம் சொன்னார் (speaking partially in the assembly) is a specific case of the Kural's நடுவொரீஇ அல்ல செயின். The desolate house (வேதாளம் சேருமே ... மூதேவி சென்றிருந்து வாழ்வளே ... சேடன் குடிபுகுமே) makes the self-warning கெடுவல்யான் concrete. Holding the offence back until line 4 is a true observation of the verse.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 9,
+     "reason": "Kural 116 warns that one whose heart leaves impartiality (நடுவொரீஇ அல்ல செயின்) should know கெடுவல்யான், while Nalvazhi 23 specifies partial speech in the assembly (மன்றோரம் சொன்னார்) and visualizes the ruin of their house (மனை). Both teaches and list_adds accurately describe how the five-item list of ominous occupants (வேதாளம், வெள்ளெருக்கு, பாதாள மூலி, மூதேவி, சேடன்) builds for three lines before the closing line discloses the offence.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "மன்றோரம் சொன்னார் (speaking partially in the assembly) is a specific case of the Kural's நடுவொரீஇ அல்ல செயின். The desolate house (வேதாளம் சேருமே ... மூதேவி சென்றிருந்து வாழ்வளே ... சேடன் குடிபுகுமே) makes the self-warning கெடுவல்யான் concrete. Holding the offence back until line 4 is a true observation of the verse.",
+    "Kural 116 warns that one whose heart leaves impartiality (நடுவொரீஇ அல்ல செயின்) should know கெடுவல்யான், while Nalvazhi 23 specifies partial speech in the assembly (மன்றோரம் சொன்னார்) and visualizes the ruin of their house (மனை). Both teaches and list_adds accurately describe how the five-item list of ominous occupants (வேதாளம், வெள்ளெருக்கு, பாதாள மூலி, மூதேவி, சேடன்) builds for three lines before the closing line discloses the offence."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "develops",
+    "note": "Kural 116.1–2 tells the person whose heart leaves the middle and does wrong to recognise impending ruin. Nalvazhi 23.4 locates the departure from fairness in taking sides in speech in the assembly and locates its consequences in the speaker’s house.",
+    "teaches": "What the individual foresees in கெடுவல்யான் in 116.1 becomes visible in 23.1–3 as plants and ominous inhabitants take possession of the house.",
+    "list_adds": "The venba fills the house with new occupants for three lines before disclosing the speaker’s offence."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:nalvazhi:25",
+   "b": "kural:478",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Nalvazhi takes up the case the Kural's condition (போகாறு அகலாக் கடை) excludes: ஆன முதலில் அதிகம் செலவானால். Where the Kural says only கேடில்லை, the venba names the ruin as social: மானம் அழிந்து, and போனதிசை எல்லார்க்கும் கள்ளனாய். The development is real and the teaches sentence is accurate.",
+   "text_issue": null,
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 2,
+     "reason": "Nalvazhi takes up the case the Kural's condition (போகாறு அகலாக் கடை) excludes: ஆன முதலில் அதிகம் செலவானால். Where the Kural says only கேடில்லை, the venba names the ruin as social: மானம் அழிந்து, and போனதிசை எல்லார்க்கும் கள்ளனாய். The development is real and the teaches sentence is accurate.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 2,
+     "reason": "Kural 478 sets the income-outflow condition (ஆகாறு அளவிட்டது ஆயினும் ... போகாறு அகலாக் கடை கேடில்லை), and Nalvazhi 25 takes the breach of that balance (ஆன முதலில் அதிகம் செலவானால்) and unfolds its social and moral ruin. The teaches sentence accurately highlights how Kural's bare absence of ruin develops into public suspicion as எல்லார்க்கும் கள்ளனாய் in every direction. List adds accurately reflects the cascading sequence of losses from மானம் அழிந்து and மதிகெட்டு to நல்லார்க்கும் பொல்லனாம்.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Nalvazhi takes up the case the Kural's condition (போகாறு அகலாக் கடை) excludes: ஆன முதலில் அதிகம் செலவானால். Where the Kural says only கேடில்லை, the venba names the ruin as social: மானம் அழிந்து, and போனதிசை எல்லார்க்கும் கள்ளனாய். The development is real and the teaches sentence is accurate.",
+    "Kural 478 sets the income-outflow condition (ஆகாறு அளவிட்டது ஆயினும் ... போகாறு அகலாக் கடை கேடில்லை), and Nalvazhi 25 takes the breach of that balance (ஆன முதலில் அதிகம் செலவானால்) and unfolds its social and moral ruin. The teaches sentence accurately highlights how Kural's bare absence of ruin develops into public suspicion as எல்லார்க்கும் கள்ளனாய் in every direction. List adds accurately reflects the cascading sequence of losses from மானம் அழிந்து and மதிகெட்டு to நல்லார்க்கும் பொல்லனாம்."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "develops",
+    "note": "Kural 478.1–2 allows a narrow channel of income provided the outflow does not widen beyond it. Nalvazhi 25.1 starts where outlay exceeds the available means, and 25.2–4 follows the spender out among other people.",
+    "teaches": "The proportion between incoming and outgoing resources in 478.1–2 acquires a public consequence in 25.2–3, where the spender is taken for a thief in every direction.",
+    "list_adds": "The venba follows excess spending into the loss of honour and of credit with people wherever one goes."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:nalvazhi:26",
+   "b": "manimekalai:11:76-98",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The two catalogues of what hunger destroys overlap item by item: மானம் குலம் கல்வி against குடிப் பிறப்பு அழிக்கும், பிடித்த கல்விப் பெரும் புணை விடூஉம், நாண் அணி களையும். Manimekalai turns the catalogue into praise of the hunger-reliever, அது தீர்த்தோர் இசைச் சொல் அளவைக்கு என் நா நிமிராது. Nalvazhi's பசிவந்திடப் பறந்து போம் stops at the loss. That difference is real and accurately put.",
+   "text_issue": "பத்தும் expects ten items. தவர்உயர்ச்சி as printed yields nine, and is probably தவம் + உயர்ச்சி. | Line 2 of avvaiyar:nalvazhi:26 prints தவர்உயர்ச்சி (likely for தவம் உயர்ச்சி, which yields the verse's own count பத்தும் = ten).",
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "manimekalai",
+   "group_a": "ethics",
+   "group_b": "epics_great",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 30,
+     "reason": "The two catalogues of what hunger destroys overlap item by item: மானம் குலம் கல்வி against குடிப் பிறப்பு அழிக்கும், பிடித்த கல்விப் பெரும் புணை விடூஉம், நாண் அணி களையும். Manimekalai turns the catalogue into praise of the hunger-reliever, அது தீர்த்தோர் இசைச் சொல் அளவைக்கு என் நா நிமிராது. Nalvazhi's பசிவந்திடப் பறந்து போம் stops at the loss. That difference is real and accurately put.",
+     "text_issue": "பத்தும் expects ten items. தவர்உயர்ச்சி as printed yields nine, and is probably தவம் + உயர்ச்சி."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 30,
+     "reason": "Both catalogue the virtues and dignities destroyed by hunger, sharing lineage (குலம் / குடிப்பிறப்பு), honour (மானம் / விழுப்பம் and நாண்), and learning (கல்வி / பிடித்த கல்விப் பெரும்புணை) under பசிவந்திடப் பறந்து போம் and பசிப் பிணி என்னும் பாவி. The teaches sentence accurately contrasts Nalvazhi's ending on erotic desire vanishing (தேனின் கசிவந்த சொல்லியர்மேல் காமுறுதல்) with Manimekalai's pivot from hunger's devastation to praising those who relieve it (அது தீர்த்தோர் இசைச் சொல் அளவைக்கு என் நா நிமிராது).",
+     "text_issue": "Line 2 of avvaiyar:nalvazhi:26 prints தவர்உயர்ச்சி (likely for தவம் உயர்ச்சி, which yields the verse's own count பத்தும் = ten)."
+    }
+   ],
+   "reasons": [
+    "The two catalogues of what hunger destroys overlap item by item: மானம் குலம் கல்வி against குடிப் பிறப்பு அழிக்கும், பிடித்த கல்விப் பெரும் புணை விடூஉம், நாண் அணி களையும். Manimekalai turns the catalogue into praise of the hunger-reliever, அது தீர்த்தோர் இசைச் சொல் அளவைக்கு என் நா நிமிராது. Nalvazhi's பசிவந்திடப் பறந்து போம் stops at the loss. That difference is real and accurately put.",
+    "Both catalogue the virtues and dignities destroyed by hunger, sharing lineage (குலம் / குடிப்பிறப்பு), honour (மானம் / விழுப்பம் and நாண்), and learning (கல்வி / பிடித்த கல்விப் பெரும்புணை) under பசிவந்திடப் பறந்து போம் and பசிப் பிணி என்னும் பாவி. The teaches sentence accurately contrasts Nalvazhi's ending on erotic desire vanishing (தேனின் கசிவந்த சொல்லியர்மேல் காமுறுதல்) with Manimekalai's pivot from hunger's devastation to praising those who relieve it (அது தீர்த்தோர் இசைச் சொல் அளவைக்கு என் நா நிமிராது)."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "agrees",
+    "note": "Nalvazhi 26.1 names lineage and learning among the things hunger sends flying in line 4. Manimekalai 11.76–80 likewise says hunger destroys the standing of birth and makes one let go the great raft of learning.",
+    "teaches": "The list in 26.2–4 reaches even the loss of desire, while the losses in 11.76–81 lead the speaker to say that praise for those who relieve hunger exceeds what her tongue can utter."
+   },
+   "within_group": false
+  },
+  {
+   "a": "avvaiyar:nalvazhi:27",
+   "b": "kural:380",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Item 3, நினையாத முன்வந்து நிற்பினும், carries the link only on a temporal reading of முந்துறும். Item 1, அதுஒழிந்திட்டு ஒன்றாகும், matches the Kural's மற்றொன்று சூழினும் more directly. The pair also differs in agency, எனையாளும் ஈசன் செயல் against ஊழ், and neither the note nor the teaches sentence addresses this.",
+   "text_issue": null,
+   "chapter": 13,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 22,
+     "reason": "Item 3, நினையாத முன்வந்து நிற்பினும், carries the link only on a temporal reading of முந்துறும். Item 1, அதுஒழிந்திட்டு ஒன்றாகும், matches the Kural's மற்றொன்று சூழினும் more directly. The pair also differs in agency, எனையாளும் ஈசன் செயல் against ஊழ், and neither the note nor the teaches sentence addresses this.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 22,
+     "reason": "Item 3 of Nalvazhi 27 (ஒன்றை நினையாத முன்வந்து நிற்பினும் நிற்கும்) directly matches Kural 380's claim that fate arrives ahead of human contrivance (மற்றொன்று சூழினும் தான் முந்துறும்), while attributing all outcomes to ஈசன் செயல் rather than impersonal ஊழ். Both teaches and list_adds hold: teaches distinguishes arrival before thought from preemption of a devised alternative, and list_adds accurately notes that line 2 (அன்றி அதுவரினும் வந்தெய்தும்) brings even fulfilled plans under the Lord's doing.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Item 3, நினையாத முன்வந்து நிற்பினும், carries the link only on a temporal reading of முந்துறும். Item 1, அதுஒழிந்திட்டு ஒன்றாகும், matches the Kural's மற்றொன்று சூழினும் more directly. The pair also differs in agency, எனையாளும் ஈசன் செயல் against ஊழ், and neither the note nor the teaches sentence addresses this.",
+    "Item 3 of Nalvazhi 27 (ஒன்றை நினையாத முன்வந்து நிற்பினும் நிற்கும்) directly matches Kural 380's claim that fate arrives ahead of human contrivance (மற்றொன்று சூழினும் தான் முந்துறும்), while attributing all outcomes to ஈசன் செயல் rather than impersonal ஊழ். Both teaches and list_adds hold: teaches distinguishes arrival before thought from preemption of a devised alternative, and list_adds accurately notes that line 2 (அன்றி அதுவரினும் வந்தெய்தும்) brings even fulfilled plans under the Lord's doing."
+   ],
+   "publication": "contested",
+   "proposal": {
+    "type": "agrees",
+    "note": "In Nalvazhi 27.2–4 something can arrive before one even thinks of it, a possibility the speaker ascribes to the Lord. Kural 380.1–2 says that even when one devises another course, fate gets there first.",
+    "teaches": "Priority takes two forms in the lines, an event preceding the thought of it in 27.2–3 and fate preceding a person who has already considered an alternative in 380.2.",
+    "list_adds": "Line 2 allows the intended thing itself to arrive, and line 4 includes that outcome too in the Lord’s doing.",
+    "item": 3
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:moodurai:16",
+   "b": "kural:490",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The waiting heron is the same figure in கொக்கொக்க கூம்பும் பருவத்து and in உறுமீன் வருமளவும் வாடி இருக்குமாம் கொக்கு. The pairing does teach something. The Kural advises the one who waits, while the venba warns the onlooker who takes அடக்கம் உடையார் for அறிவிலர். The passing ஓடுமீன் is the venba's own addition.",
+   "text_issue": null,
+   "chapter": 16,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 32,
+     "reason": "The waiting heron is the same figure in கொக்கொக்க கூம்பும் பருவத்து and in உறுமீன் வருமளவும் வாடி இருக்குமாம் கொக்கு. The pairing does teach something. The Kural advises the one who waits, while the venba warns the onlooker who takes அடக்கம் உடையார் for அறிவிலர். The passing ஓடுமீன் is the venba's own addition.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 32,
+     "reason": "Both use the motionless heron waiting for its moment (வாடி இருக்குமாம் கொக்கு in 16.4 and கொக்கொக்க கூம்பும் பருவத்து in 490.1). The teaches sentence sharply distinguishes the addressees: Kural commends the heron's stillness and strike (குத்தொக்க) to the actor, while Moodurai warns an onlooker not to mistake that stillness for ignorance (அடக்கம் உடையார் அறிவிலர் என்றெண்ணிக் கடக்கக் கருதவும் வேண்டா). List adds accurately cites the sluice scene with small fish passing (மடைத் தலையில் ஓடுமீன் ஓட உறுமீன் வருமளவும்).",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "The waiting heron is the same figure in கொக்கொக்க கூம்பும் பருவத்து and in உறுமீன் வருமளவும் வாடி இருக்குமாம் கொக்கு. The pairing does teach something. The Kural advises the one who waits, while the venba warns the onlooker who takes அடக்கம் உடையார் for அறிவிலர். The passing ஓடுமீன் is the venba's own addition.",
+    "Both use the motionless heron waiting for its moment (வாடி இருக்குமாம் கொக்கு in 16.4 and கொக்கொக்க கூம்பும் பருவத்து in 490.1). The teaches sentence sharply distinguishes the addressees: Kural commends the heron's stillness and strike (குத்தொக்க) to the actor, while Moodurai warns an onlooker not to mistake that stillness for ignorance (அடக்கம் உடையார் அறிவிலர் என்றெண்ணிக் கடக்கக் கருதவும் வேண்டா). List adds accurately cites the sluice scene with small fish passing (மடைத் தலையில் ஓடுமீன் ஓட உறுமீன் வருமளவும்)."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "same_image",
+    "note": "Both birds hold still until an opportunity comes. The Kural also singles out the heron's peck at the right moment, and the venba singles out the fish it lets pass.",
+    "teaches": "The posture the Kural commends to someone waiting is precisely the posture an onlooker in the venba might mistake for ignorance.",
+    "list_adds": "The venba places the observer at the sluice while fish are already passing and the heron still waits."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:moodurai:17",
+   "b": "naladiyar:208",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Both verses contrast fair-weather companions who abandon one in crisis (உற்றுழித் தீர்வர் / குறடுபோல் கைவிடுவர்) with true ones who stay (ஒட்டி உறுவார் / சுட்டுக்கோல் போல எரியும் புகுவரே), and teaches accurately contrasts enduring active fire with remaining at a dried pond. However, list_adds fails because locating both departing and loyal figures in the same setting (அற்ற குளத்தில் ... அக்குளத்தில்) is not unique to the venba—Naladiyar equally locates hammer, tongs, and poker at the same fire—and it overlooks the actual three-plant list (கொட்டியும் ஆம்பலும் நெய்தலும்).",
+   "text_issue": null,
+   "chapter": 16,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 10,
+     "reason": "Both test true attachment by what is done in trouble. Birds leave: அறுநீர்ப் பறவைபோல் உற்றுழித் தீர்வர். Plants stay: கொட்டியும் ஆம்பலும் நெய்தலும் போலவே ஒட்டி உறுவார். In the Naladiyar, tongs let go (குறடுபோல் கைவிடுவர்) and the poker enters (சுட்டுக்கோல் போல எரியும் புகுவரே). The contrast between clinging in place and entering the fire is specific, and அக்குளத்தில் does fix both groups at one pond.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 10,
+     "reason": "Both verses contrast fair-weather companions who abandon one in crisis (உற்றுழித் தீர்வர் / குறடுபோல் கைவிடுவர்) with true ones who stay (ஒட்டி உறுவார் / சுட்டுக்கோல் போல எரியும் புகுவரே), and teaches accurately contrasts enduring active fire with remaining at a dried pond. However, list_adds fails because locating both departing and loyal figures in the same setting (அற்ற குளத்தில் ... அக்குளத்தில்) is not unique to the venba—Naladiyar equally locates hammer, tongs, and poker at the same fire—and it overlooks the actual three-plant list (கொட்டியும் ஆம்பலும் நெய்தலும்).",
+     "list_adds_holds": false
+    }
+   ],
+   "reasons": [
+    "Both test true attachment by what is done in trouble. Birds leave: அறுநீர்ப் பறவைபோல் உற்றுழித் தீர்வர். Plants stay: கொட்டியும் ஆம்பலும் நெய்தலும் போலவே ஒட்டி உறுவார். In the Naladiyar, tongs let go (குறடுபோல் கைவிடுவர்) and the poker enters (சுட்டுக்கோல் போல எரியும் புகுவரே). The contrast between clinging in place and entering the fire is specific, and அக்குளத்தில் does fix both groups at one pond.",
+    "Both verses contrast fair-weather companions who abandon one in crisis (உற்றுழித் தீர்வர் / குறடுபோல் கைவிடுவர்) with true ones who stay (ஒட்டி உறுவார் / சுட்டுக்கோல் போல எரியும் புகுவரே), and teaches accurately contrasts enduring active fire with remaining at a dried pond. However, list_adds fails because locating both departing and loyal figures in the same setting (அற்ற குளத்தில் ... அக்குளத்தில்) is not unique to the venba—Naladiyar equally locates hammer, tongs, and poker at the same fire—and it overlooks the actual three-plant list (கொட்டியும் ஆம்பலும் நெய்தலும்)."
+   ],
+   "publication": "contested",
+   "proposal": {
+    "type": "agrees",
+    "note": "The Naladiyar distinguishes the tongs that let go at the fire from the implement that goes into it, and the venba distinguishes the bird that leaves the dry pond from the plants that cling there.",
+    "teaches": "The two pictures give different forms to standing by someone in trouble, entering the fire with them or staying where the water has gone.",
+    "list_adds": "The venba locates the departing birds and the clinging plants at the very same pond so that what each does at its drying marks the difference."
+   },
+   "within_group": true,
+   "list_adds_holds": false
+  },
+  {
+   "a": "avvaiyar:moodurai:18",
+   "b": "naladiyar:153",
+   "type": "agrees",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "சீரியர் கெட்டாலும் சீரியரே and நரம்பெழுந்து நல்கூர்ந்தாராயினும் சான்றோர் ... செய்வர் செயற்பாலவை agree that worth survives ruin. The pair moves from intrinsic worth (பொன்னின் குடம்உடைந்தால் பொன்னாகும்) to conduct scaled to means (உளவரையால்). The earthen pot gives a contrast class that the Naladiyar lacks.",
+   "text_issue": null,
+   "chapter": 16,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 11,
+     "reason": "சீரியர் கெட்டாலும் சீரியரே and நரம்பெழுந்து நல்கூர்ந்தாராயினும் சான்றோர் ... செய்வர் செயற்பாலவை agree that worth survives ruin. The pair moves from intrinsic worth (பொன்னின் குடம்உடைந்தால் பொன்னாகும்) to conduct scaled to means (உளவரையால்). The earthen pot gives a contrast class that the Naladiyar lacks.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 11,
+     "reason": "Both affirm that the worthy retain their worth in ruin or poverty (சீரியர் கெட்டாலும் சீரியரே vs நரம்பெழுந்து நல்கூர்ந்தாராயினும் சான்றோர் ... செய்வர் செயற்பாலவை). The teaches sentence cleanly contrasts Moodurai's intrinsic-substance image (பொன்னின் குடம் உடைந்தால் பொன்னாகும்) with Naladiyar's emphasis on continued right action within remaining means (உளவரையால்). List adds accurately identifies the negative foil of the broken earthen pot (மண்ணின் குடம் உடைந்தக்கால்) and unworthy people (சீரியர் மற்று அல்லாதார்), which Naladiyar 153 does not include.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "சீரியர் கெட்டாலும் சீரியரே and நரம்பெழுந்து நல்கூர்ந்தாராயினும் சான்றோர் ... செய்வர் செயற்பாலவை agree that worth survives ruin. The pair moves from intrinsic worth (பொன்னின் குடம்உடைந்தால் பொன்னாகும்) to conduct scaled to means (உளவரையால்). The earthen pot gives a contrast class that the Naladiyar lacks.",
+    "Both affirm that the worthy retain their worth in ruin or poverty (சீரியர் கெட்டாலும் சீரியரே vs நரம்பெழுந்து நல்கூர்ந்தாராயினும் சான்றோர் ... செய்வர் செயற்பாலவை). The teaches sentence cleanly contrasts Moodurai's intrinsic-substance image (பொன்னின் குடம் உடைந்தால் பொன்னாகும்) with Naladiyar's emphasis on continued right action within remaining means (உளவரையால்). List adds accurately identifies the negative foil of the broken earthen pot (மண்ணின் குடம் உடைந்தக்கால்) and unworthy people (சீரியர் மற்று அல்லாதார்), which Naladiyar 153 does not include."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "agrees",
+    "note": "The broken gold vessel illustrates worth that survives ruin, and the Naladiyar shows people impoverished until their sinews stand out still doing their duty within their means.",
+    "teaches": "What survives as the gold of a ruined pot in the venba can be seen in the Naladiyar as a deed a person still has the means to do.",
+    "list_adds": "The venba puts an earthen vessel through the same breakage and asks what it has left."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:moodurai:19",
+   "b": "kural:377",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural says the millions amassed are enjoyed only as allotted: கோடி தொகுத்தார்க்கு துய்த்தல் அரிது, unless வகுத்தான் வகுத்த வகை. The venba gives that share a visible size: ஆழ அமுக்கி முகக்கினும் ... நாழி முகவாது நால்நாழி. It then extends the point from wealth to marriage: நிதியும் கணவனும் நேர்படினும் ... விதியின் பயனே பயன்.",
+   "text_issue": null,
+   "chapter": 16,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 21,
+     "reason": "The Kural says the millions amassed are enjoyed only as allotted: கோடி தொகுத்தார்க்கு துய்த்தல் அரிது, unless வகுத்தான் வகுத்த வகை. The venba gives that share a visible size: ஆழ அமுக்கி முகக்கினும் ... நாழி முகவாது நால்நாழி. It then extends the point from wealth to marriage: நிதியும் கணவனும் நேர்படினும் ... விதியின் பயனே பயன்.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 21,
+     "reason": "Kural 377 limits enjoyment of amassed millions to what is apportioned (வகுத்தான் வகுத்த வகையல்லால் கோடி தொகுத்தார்க்கு துய்த்தல் அரிது), and Moodurai 19 develops this with the vessel-in-the-sea simile (ஆழ்கடல்நீர் நாழி முகவாது நால்நாழி) and extends it to a woman's share in wealth and marriage (நிதியும் கணவனும் நேர்படினும் தத்தம் விதியின் பயனே பயன்). Both teaches and list_adds are accurate and specific, showing the fixed measure image and the addition of கணவனும் alongside நிதியும்.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural says the millions amassed are enjoyed only as allotted: கோடி தொகுத்தார்க்கு துய்த்தல் அரிது, unless வகுத்தான் வகுத்த வகை. The venba gives that share a visible size: ஆழ அமுக்கி முகக்கினும் ... நாழி முகவாது நால்நாழி. It then extends the point from wealth to marriage: நிதியும் கணவனும் நேர்படினும் ... விதியின் பயனே பயன்.",
+    "Kural 377 limits enjoyment of amassed millions to what is apportioned (வகுத்தான் வகுத்த வகையல்லால் கோடி தொகுத்தார்க்கு துய்த்தல் அரிது), and Moodurai 19 develops this with the vessel-in-the-sea simile (ஆழ்கடல்நீர் நாழி முகவாது நால்நாழி) and extends it to a woman's share in wealth and marriage (நிதியும் கணவனும் நேர்படினும் தத்தம் விதியின் பயனே பயன்). Both teaches and list_adds are accurate and specific, showing the fixed measure image and the addition of கணவனும் alongside நிதியும்."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "develops",
+    "note": "The Kural sets a fortune amassed against what its owner is allotted to enjoy, and the venba puts a vessel of fixed capacity into the deep sea before it names what a woman may receive from wealth and marriage.",
+    "teaches": "The amassed millions and the depth of the sea both make the supply vast, while the little measure gives a visible size to the individual share.",
+    "list_adds": "The closing address includes a husband alongside riches among the good things whose benefit the friend can draw only in her own measure."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:moodurai:21",
+   "b": "kural:53",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Line 1, இல்லாள் அகத்திருக்க இல்லாதது ஒன்றில்லை, restates the Kural's இல்லதென் இல்லவள் மாண்பானால். The venba then gives the Kural's bare உள்ளதென் இல்லவள் மாணாக் கடை a specific act, வலிகிடந்த மாற்றம் உரைக்குமேல். It also gives that case a specific image, புலிகிடந்த தூறாய் விடும். The note describes the gendered judgment without endorsing it.",
+   "text_issue": null,
+   "chapter": 16,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 14,
+     "reason": "Line 1, இல்லாள் அகத்திருக்க இல்லாதது ஒன்றில்லை, restates the Kural's இல்லதென் இல்லவள் மாண்பானால். The venba then gives the Kural's bare உள்ளதென் இல்லவள் மாணாக் கடை a specific act, வலிகிடந்த மாற்றம் உரைக்குமேல். It also gives that case a specific image, புலிகிடந்த தூறாய் விடும். The note describes the gendered judgment without endorsing it.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 14,
+     "reason": "Moodurai 21.1–2 echoes Kural 53's claim that nothing is lacking with a worthy wife (இல்லாள் அகத்திருக்க இல்லாதது ஒன்றில்லை vs இல்லதென் இல்லவள் மாண்பானால்), then develops Kural's general negative half (இல்லவள் மாணாக் கடை) into harsh speech (வலிகிடந்த மாற்றம் உரைக்குமேல்) that turns the home into a tiger-thicket (புலிகிடந்த தூறாய் விடும்). Both teaches and list_adds accurately identify how the venba concretizes Kural's emptiness (உள்ளதென்) as domestic danger triggered by a specific act of speech.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Line 1, இல்லாள் அகத்திருக்க இல்லாதது ஒன்றில்லை, restates the Kural's இல்லதென் இல்லவள் மாண்பானால். The venba then gives the Kural's bare உள்ளதென் இல்லவள் மாணாக் கடை a specific act, வலிகிடந்த மாற்றம் உரைக்குமேல். It also gives that case a specific image, புலிகிடந்த தூறாய் விடும். The note describes the gendered judgment without endorsing it.",
+    "Moodurai 21.1–2 echoes Kural 53's claim that nothing is lacking with a worthy wife (இல்லாள் அகத்திருக்க இல்லாதது ஒன்றில்லை vs இல்லதென் இல்லவள் மாண்பானால்), then develops Kural's general negative half (இல்லவள் மாணாக் கடை) into harsh speech (வலிகிடந்த மாற்றம் உரைக்குமேல்) that turns the home into a tiger-thicket (புலிகிடந்த தூறாய் விடும்). Both teaches and list_adds accurately identify how the venba concretizes Kural's emptiness (உள்ளதென்) as domestic danger triggered by a specific act of speech."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "develops",
+    "note": "The Kural asks what a home could lack with a worthy wife or possess without one. The venba gives the adverse case a particular sound in the wife's harsh words.",
+    "teaches": "Where the Kural measures the whole home by the wife's worth, the tiger lying in the thicket makes the adverse judgment felt as danger inside the home.",
+    "list_adds": "The venba attaches the tiger image to a particular act of speech by the wife."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:moodurai:23",
+   "b": "naladiyar:68",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Both verses close almost identically (சீர்ஒழுகு சான்றோர் சினம் / சீர்கொண்ட சான்றோர் சினம்), and both figure the worthy's anger by water. Item 3, நீர்கிழிய எய்த வடுப்போல, is the right item. Read against நீர்கொண்ட வெப்பம்போல் தானே தணியுமே, it shows an instant passing against a gradual cooling. The venba's three tiers (கற்பிளவு, பொற்பிளவு, the mark in water) set against the Naladiyar's two kinds is a true list_adds.",
+   "text_issue": null,
+   "chapter": 16,
+   "book": "avvaiyar",
+   "target_book": "naladiyar",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 7,
+     "reason": "Both verses close almost identically (சீர்ஒழுகு சான்றோர் சினம் / சீர்கொண்ட சான்றோர் சினம்), and both figure the worthy's anger by water. Item 3, நீர்கிழிய எய்த வடுப்போல, is the right item. Read against நீர்கொண்ட வெப்பம்போல் தானே தணியுமே, it shows an instant passing against a gradual cooling. The venba's three tiers (கற்பிளவு, பொற்பிளவு, the mark in water) set against the Naladiyar's two kinds is a true list_adds.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 7,
+     "reason": "The two verses share nearly identical closing diction (சீர்ஒழுகு சான்றோர் சினம் vs சீர்கொண்ட சான்றோர் சினம்) and both use water to picture how the worthy person's anger disappears (நீர்கிழிய எய்த வடுப்போல vs நீர்கொண்ட வெப்பம்போல் தானே தணியுமே). Item 3 is the exact item carrying the water simile, teaches accurately contrasts instant closure of an arrow-cut with gradual cooling, and list_adds rightly identifies the three-tier scale (கற்பிளவு, பொற்பிளவு, water) against Naladiyar's binary contrast.",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "Both verses close almost identically (சீர்ஒழுகு சான்றோர் சினம் / சீர்கொண்ட சான்றோர் சினம்), and both figure the worthy's anger by water. Item 3, நீர்கிழிய எய்த வடுப்போல, is the right item. Read against நீர்கொண்ட வெப்பம்போல் தானே தணியுமே, it shows an instant passing against a gradual cooling. The venba's three tiers (கற்பிளவு, பொற்பிளவு, the mark in water) set against the Naladiyar's two kinds is a true list_adds.",
+    "The two verses share nearly identical closing diction (சீர்ஒழுகு சான்றோர் சினம் vs சீர்கொண்ட சான்றோர் சினம்) and both use water to picture how the worthy person's anger disappears (நீர்கிழிய எய்த வடுப்போல vs நீர்கொண்ட வெப்பம்போல் தானே தணியுமே). Item 3 is the exact item carrying the water simile, teaches accurately contrasts instant closure of an arrow-cut with gradual cooling, and list_adds rightly identifies the three-tier scale (கற்பிளவு, பொற்பிளவு, water) against Naladiyar's binary contrast."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "same_image",
+    "note": "Both endings use water to show how the anger of the worthy subsides, as a cut in water disappears in the venba and heated water cools of itself in the Naladiyar.",
+    "teaches": "Water can show the near-instant disappearance of an arrow's mark as well as the gradual loss of acquired heat, two ways anger can pass.",
+    "list_adds": "The venba sets the arrow-mark beside splits in two solids, stone and gold, giving the comparison a third term.",
+    "item": 3
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:moodurai:26",
+   "b": "kural:397",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural says யாதானும் நாடாமால் ஊராமால, every land and town becomes one's own. The venba makes this a ranking against the king: மன்னர்க்குத் தன்தேசம் அல்லால் சிறப்பில்லை, but கற்றோற்குச் சென்றஇடம் எல்லாம் சிறப்பு. The king as a rival claimant, limited by his own territory, is a genuine addition.",
+   "text_issue": null,
+   "chapter": 16,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 3,
+     "reason": "The Kural says யாதானும் நாடாமால் ஊராமால, every land and town becomes one's own. The venba makes this a ranking against the king: மன்னர்க்குத் தன்தேசம் அல்லால் சிறப்பில்லை, but கற்றோற்குச் சென்றஇடம் எல்லாம் சிறப்பு. The king as a rival claimant, limited by his own territory, is a genuine addition.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 3,
+     "reason": "Kural 397 claims universal belonging across lands for learning (யாதானும் நாடாமால் ஊராமால்), and Moodurai 26 turns that portable honour (கற்றோற்குச் சென்றஇடம் எல்லாம் சிறப்பு) into a ranking criterion against a king. Both teaches and list_adds accurately capture how introducing மன்னன் and his territorial limit (தன்தேசம் அல்லால் சிறப்பில்லை) extends Kural's general praise of learning into a comparative ranking (சீர்தூக்கின்).",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural says யாதானும் நாடாமால் ஊராமால, every land and town becomes one's own. The venba makes this a ranking against the king: மன்னர்க்குத் தன்தேசம் அல்லால் சிறப்பில்லை, but கற்றோற்குச் சென்றஇடம் எல்லாம் சிறப்பு. The king as a rival claimant, limited by his own territory, is a genuine addition.",
+    "Kural 397 claims universal belonging across lands for learning (யாதானும் நாடாமால் ஊராமால்), and Moodurai 26 turns that portable honour (கற்றோற்குச் சென்றஇடம் எல்லாம் சிறப்பு) into a ranking criterion against a king. Both teaches and list_adds accurately capture how introducing மன்னன் and his territorial limit (தன்தேசம் அல்லால் சிறப்பில்லை) extends Kural's general praise of learning into a comparative ranking (சீர்தூக்கின்)."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "develops",
+    "note": "The Kural asks why anyone would go through life without learning when any land and town can be one's own. The venba specifies the honour a learned traveller finds in each place.",
+    "teaches": "The Kural's reach across lands becomes a way of comparing distinctions when the venba sets the traveller beside a king honoured in his own country.",
+    "list_adds": "The venba introduces the king as a rival claimant to distinction and makes the territorial limit of his standing decide the comparison."
+   },
+   "within_group": true,
+   "list_adds_holds": true
+  },
+  {
+   "a": "avvaiyar:moodurai:30",
+   "b": "kural:151",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The tree that shades those cutting it (குறைக்கும் தனையும் குளிர்நிழலைத் தந்து) extends the earth that bears its diggers (அகழ்வாரைத் தாங்கும் நிலம்போல). The venba raises both terms: active protection (ஆந்தனையும் காப்பர்) for passive bearing (பொறுத்தல்), and harm unto death (சாந்தனையும் தீயனவே) for scorn (இகழ்வார்). The repeated தனையும் does mark the duration explicitly.",
+   "text_issue": null,
+   "chapter": 16,
+   "book": "avvaiyar",
+   "target_book": "kural",
+   "group_a": "ethics",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave34-pilot",
+   "grades": [
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 19,
+     "reason": "The tree that shades those cutting it (குறைக்கும் தனையும் குளிர்நிழலைத் தந்து) extends the earth that bears its diggers (அகழ்வாரைத் தாங்கும் நிலம்போல). The venba raises both terms: active protection (ஆந்தனையும் காப்பர்) for passive bearing (பொறுத்தல்), and harm unto death (சாந்தனையும் தீயனவே) for scorn (இகழ்வார்). The repeated தனையும் does mark the duration explicitly.",
+     "list_adds_holds": true
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 19,
+     "reason": "Kural 151 commends bearing insults like the earth supporting its diggers (அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை இகழ்வார்ப் பொறுத்தல்), and Moodurai 30 develops this into active protection even under mortal harm (சாந்தனையும் தீயனவே செய்திடினும் ... ஆந்தனையும் காப்பர்), like a tree shading those who fell it (குறைக்கும் தனையும் குளிர்நிழலைத் தந்து மறைக்கும்). The teaches sentence cleanly captures the escalation from endurance to active shelter, and list_adds truthfully points to the durational framing of குறைக்கும் தனையும் (though Kural's earth also bears simultaneously).",
+     "list_adds_holds": true
+    }
+   ],
+   "reasons": [
+    "The tree that shades those cutting it (குறைக்கும் தனையும் குளிர்நிழலைத் தந்து) extends the earth that bears its diggers (அகழ்வாரைத் தாங்கும் நிலம்போல). The venba raises both terms: active protection (ஆந்தனையும் காப்பர்) for passive bearing (பொறுத்தல்), and harm unto death (சாந்தனையும் தீயனவே) for scorn (இகழ்வார்). The repeated தனையும் does mark the duration explicitly.",
+    "Kural 151 commends bearing insults like the earth supporting its diggers (அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை இகழ்வார்ப் பொறுத்தல்), and Moodurai 30 develops this into active protection even under mortal harm (சாந்தனையும் தீயனவே செய்திடினும் ... ஆந்தனையும் காப்பர்), like a tree shading those who fell it (குறைக்கும் தனையும் குளிர்நிழலைத் தந்து மறைக்கும்). The teaches sentence cleanly captures the escalation from endurance to active shelter, and list_adds truthfully points to the durational framing of குறைக்கும் தனையும் (though Kural's earth also bears simultaneously)."
+   ],
+   "publication": "published",
+   "proposal": {
+    "type": "develops",
+    "note": "The Kural pictures the earth bearing the one who digs into it and commends bearing with an insult. The venba pictures a tree shading those who cut it and says the wise protect the wrongdoer.",
+    "teaches": "The earth's support gives forbearance a physical shape, while the cool shade makes a further act visible, shelter still reaching the hand that injures.",
+    "list_adds": "The venba makes the injury and the shelter simultaneous for as long as the cutting lasts."
+   },
+   "within_group": true,
+   "list_adds_holds": true
   },
   {
    "a": "elathi:11",
@@ -331614,12 +333549,12 @@
    "b": "purananuru:278",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": "agrees",
    "teaches_holds": true,
    "reason": "Both measure a mother by her son's valour. Bharathi has 'வீரரைப் பெறாத மேன்மைநீர் மங்கையை ஊரவர் மலடியென் றுரைத்திடு நாடு', and the Puram mother vows 'உண்டஎன் முலைஅறுத் திடுவென்'. But this is one domain, martial motherhood, not two. What differs is who passes the verdict, so a shared proposition fits better than a parallel across domains. The Teaches point is accurately grounded at both ends: in Bharathi the town names the woman, while the Puram mother judges herself and rejoices at 'படுமகன் கிடக்கை'.",
-   "text_issue": null,
+   "text_issue": "Bharathi 32 has numerous print/OCR errors (e.g., தொகுதங்யைத் and கங்ன்றார் l.51, கோத்தங்ர l.52, பெரங்தென l.88, நெஞ்சங்லாத் l.100, மிழேச்சரைத் l.116), though lines 22–23 are clean.",
    "chapter": 17,
    "book": "bharathi",
    "target_book": "purananuru",
@@ -331699,6 +333634,31 @@
      "packet": 1,
      "order": 8,
      "reason": "PARALLEL_DOMAIN does not fit because both passages inhabit the same domain of martial honour and warrior motherhood rather than two distinct domains. Nevertheless, both affirm the same heroic norm that motherhood is judged by a son's valour, and the Teaches observation holds: Bharathi 32.22-23 expresses the norm through the townspeople's label for a woman who has borne no warriors (வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு), whereas Purananuru 278.3-9 dramatizes the mother herself vowing to sever her breasts if her son fled (உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing upon finding him slain (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). Labeling the shared ethos as agrees would describe the link accurately."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 18,
+     "reason": "Both measure a mother by her son's courage in war: வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு, and the vow உண்டஎன் முலைஅறுத் திடுவென். Both are in the martial domain, so parallel_domain does not fit, although the contrast between the town's verdict and the mother's own vow is real and well stated. Line 23 is a reported norm, and the note treats it so."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 18,
+     "reason": "The connection between calling a mother of non-warriors barren (வீரரைப் பெறாத ... ஊரவர் மலடியென்று உரைத்திடு, 32.22–23) and the old mother's vow to cut off her breasts if her son fled (முலைஅறுத்திடுவென், 278.4–5) is real, and teaches accurately contrasts external public judgment with the mother's own vow and battlefield joy (ஈன்ற ஞான்றினும் பெரிதுஉவந்தனளே). However, PARALLEL_DOMAIN does not fit because both passages inhabit the same martial-motherhood domain rather than parallel spheres; agrees fits better as the same heroic ethos across periods (note also that Shivaji is not named in the printed Tamil lines).",
+     "text_issue": "Bharathi 32 has numerous print/OCR errors (e.g., தொகுதங்யைத் and கங்ன்றார் l.51, கோத்தங்ர l.52, பெரங்தென l.88, நெஞ்சங்லாத் l.100, மிழேச்சரைத் l.116), though lines 22–23 are clean."
     }
    ],
    "reasons": [
@@ -331707,7 +333667,9 @@
     "Both passages make a mother's standing answerable to her son's valour. Bharathi has வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு. The puram poem has the conditional vow உண்டஎன் முலைஅறுத் திடுவென். The point about who speaks is accurate: the town gives the verdict in one, the mother herself in the other. Both sit in the same martial domain, however, so the relation is shared rather than transposed, and agrees describes it better.",
     "Both passages belong to the exact same domain of martial ethos and warrior-motherhood rather than two parallel domains: Bharathi 32.22–23 reports that the townspeople call a woman barren if she has not borne warriors (வீரரைப் பெறாத மேன்மைநீர் மங்கையை ஊரவர் மலடியென் றுரைத்திடு நாடு), and Purananuru 278 shows an old mother vowing to cut off her nursing breasts if her son fled (மண்டுஅமர்க்கு உடைந்தனன் ஆயின், உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing more than at his birth upon finding him hacked to pieces on the battlefield (சிதைந்துவே றாகிய படுமகன் கிடக்கை காணூஉ, ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). The note and Teaches faithfully contrast the town's external verdict with the mother's own vow and joy, so agrees fits better than PARALLEL_DOMAIN.",
     "Both passages make motherhood answerable to a son's valour. Bharathi's line is \"வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு நாடு\". The Puram mother vows \"மண்டுஅமர்க்கு உடைந்தனன் ஆயின், உண்டஎன் முலைஅறுத் திடுவென்\". Both belong to the same martial domain, so parallel_domain does not fit, and agreement on one proposition describes the link better. Teaches makes a true observation: the verdict moves from the townspeople's name for a woman to the mother's own vow and search.",
-    "PARALLEL_DOMAIN does not fit because both passages inhabit the same domain of martial honour and warrior motherhood rather than two distinct domains. Nevertheless, both affirm the same heroic norm that motherhood is judged by a son's valour, and the Teaches observation holds: Bharathi 32.22-23 expresses the norm through the townspeople's label for a woman who has borne no warriors (வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு), whereas Purananuru 278.3-9 dramatizes the mother herself vowing to sever her breasts if her son fled (உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing upon finding him slain (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). Labeling the shared ethos as agrees would describe the link accurately."
+    "PARALLEL_DOMAIN does not fit because both passages inhabit the same domain of martial honour and warrior motherhood rather than two distinct domains. Nevertheless, both affirm the same heroic norm that motherhood is judged by a son's valour, and the Teaches observation holds: Bharathi 32.22-23 expresses the norm through the townspeople's label for a woman who has borne no warriors (வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு), whereas Purananuru 278.3-9 dramatizes the mother herself vowing to sever her breasts if her son fled (உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing upon finding him slain (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). Labeling the shared ethos as agrees would describe the link accurately.",
+    "Both measure a mother by her son's courage in war: வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு, and the vow உண்டஎன் முலைஅறுத் திடுவென். Both are in the martial domain, so parallel_domain does not fit, although the contrast between the town's verdict and the mother's own vow is real and well stated. Line 23 is a reported norm, and the note treats it so.",
+    "The connection between calling a mother of non-warriors barren (வீரரைப் பெறாத ... ஊரவர் மலடியென்று உரைத்திடு, 32.22–23) and the old mother's vow to cut off her breasts if her son fled (முலைஅறுத்திடுவென், 278.4–5) is real, and teaches accurately contrasts external public judgment with the mother's own vow and battlefield joy (ஈன்ற ஞான்றினும் பெரிதுஉவந்தனளே). However, PARALLEL_DOMAIN does not fit because both passages inhabit the same martial-motherhood domain rather than parallel spheres; agrees fits better as the same heroic ethos across periods (note also that Shivaji is not named in the printed Tamil lines)."
    ],
    "publication": "rejected",
    "proposal": {
@@ -333000,12 +334962,12 @@
    "b": "purananuru:71",
    "type": "parallel_domain",
    "grade": "sound",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Both are conditional self-curses: தவறு யிழைப்பனேல் ... ஈசனார் நாசமே புரிக / மக்கள் வெறுத்தெனை இகழ்க, and அவர்ப்புறம் காணேன் ஆயின் ... திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக. The oath form transfers from a king's battle vow to a member's pledge to an association. The contrast in Teaches is accurate. The oath-taker submits to the people's contempt; the king curses himself with the fault of a bad judge in office.",
-   "text_issue": null,
+   "text_issue": "Minor orthographic/print quirks in Bharathi 50: என்னஞ் (l.19, for என்நெஞ்சு), அழுங்கணீர் (l.44, for அழுங்கண்ணீர்), and தவறு யிழைப்பனேல் (l.107).",
    "chapter": 21,
    "book": "bharathi",
    "target_book": "purananuru",
@@ -333085,6 +335047,31 @@
      "packet": 3,
      "order": 8,
      "reason": "Both texts use the conditional self-curse form across distinct political domains—a modern republican association oath (வாலிபர் சபை ... தவறு யிழைப்பனேல்) and a Sangam king's battle-vow (அவர்ப்புறம் காணேன் ஆயின்). The contrast drawn in teaches is accurate and revealing: Bharathi's oath submits the oath-breaker to public and divine judgment (ஈசனார் நாசமே புரிக ... மக்கள் வெறுத்தெனை இகழ்க), whereas Boothappandiyan imagines himself falling into bad royal judgment (திறன்இல் ஒருவனை நாட்டி, முறை திரிந்து மெலிகோல் செய்தேன் ஆகுக)."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 34,
+     "reason": "Both are conditional self-curse oaths. The revolutionary's has தவறு யிழைப்பனேல் ... ஈசனார் நாசமே புரிக, மக்கள் வெறுத்தெனை இகழ்க. The king's has அவர்ப்புறம் காணேன் ஆயின் ... திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக. The form carries over from a king's battle vow to an association member's pledge. The inversion the teaches sentence names (the people's judgment against the king's own misrule) is accurate."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 34,
+     "reason": "Both employ conditional self-imprecation—தவறு யிழைப்பனேல் (50.107) and அவர்ப்புறம் காணேன் ஆயின் (71.5)—across two genuinely distinct political domains: a republican association member's oath (வாலிபர் சபை, குடியரசு) and a Sangam king's battlefield vow. The teaches sentence accurately contrasts the stakes each speaker invokes: public hatred and divine ruin (ஈசனார் நாசமே புரிக, மக்கள் வெறுத்தெனை இகழ்க) versus royal misrule and appointing an incompetent counsellor (திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக).",
+     "text_issue": "Minor orthographic/print quirks in Bharathi 50: என்னஞ் (l.19, for என்நெஞ்சு), அழுங்கணீர் (l.44, for அழுங்கண்ணீர்), and தவறு யிழைப்பனேல் (l.107)."
     }
    ],
    "reasons": [
@@ -333093,7 +335080,9 @@
     "Both are conditional self-curses. The revolutionary's தவறு யிழைப்பனேல் என்னை ஈசனார் நாசமே புரிக … மக்கள் வெறுத்தெனை இகழ்க parallels the king's அவர்ப்புறம் காணேன் ஆயின் … திறன்இல் ஒருவனை நாட்டி … மெலிகோல் செய்தேன் ஆகுக. The contrast in the Teaches holds. In one oath the punishment is inflicted from outside by God and the people. In the other the king pictures himself misgoverning.",
     "Both texts construct conditional self-curses across two different political domains, a modern republican youth association and a Sangam royal battle-vow. In Bharathi 50.107-109 the oath-taker puts himself under divine ruin and popular contempt if he breaks faith (தவறு யிழைப்பனேல் ... ஈசனார் நாசமே புரிக ... மக்கள் வெறுத்தெனை இகழ்க), while in Purananuru 71.5-9 the king vows that if he fails to rout the enemy kings (அவர்ப்புறம் காணேன் ஆயின்) he may become an unjust ruler who appoints an incapable man in his assembly (திறன்இல் ஒருவனை நாட்டி, முறை திரிந்து மெலிகோல் செய்தேன் ஆகுக).",
     "Both are oaths with conditional self-curses: என்றுமே தவறு யிழைப்பனேல் என்னை ஈசனார் நாசமே புரிக … மக்கள் வெறுத்தெனை இகழ்க (107–109), and அவர்ப்புறம் காணேன் ஆயின் … திறன்இல் ஒருவனை நாட்டி … மெலிகோல் செய்தேன் ஆகுக (71.5–9). The teaches names a real difference. The citizen's punishment comes from God and the people, while the king's curse is that he himself should become the unjust ruler. Bharathi's oath is also sworn against exactly such rule, செம்மைதீர் அரசியல் (18).",
-    "Both texts use the conditional self-curse form across distinct political domains—a modern republican association oath (வாலிபர் சபை ... தவறு யிழைப்பனேல்) and a Sangam king's battle-vow (அவர்ப்புறம் காணேன் ஆயின்). The contrast drawn in teaches is accurate and revealing: Bharathi's oath submits the oath-breaker to public and divine judgment (ஈசனார் நாசமே புரிக ... மக்கள் வெறுத்தெனை இகழ்க), whereas Boothappandiyan imagines himself falling into bad royal judgment (திறன்இல் ஒருவனை நாட்டி, முறை திரிந்து மெலிகோல் செய்தேன் ஆகுக)."
+    "Both texts use the conditional self-curse form across distinct political domains—a modern republican association oath (வாலிபர் சபை ... தவறு யிழைப்பனேல்) and a Sangam king's battle-vow (அவர்ப்புறம் காணேன் ஆயின்). The contrast drawn in teaches is accurate and revealing: Bharathi's oath submits the oath-breaker to public and divine judgment (ஈசனார் நாசமே புரிக ... மக்கள் வெறுத்தெனை இகழ்க), whereas Boothappandiyan imagines himself falling into bad royal judgment (திறன்இல் ஒருவனை நாட்டி, முறை திரிந்து மெலிகோல் செய்தேன் ஆகுக).",
+    "Both are conditional self-curse oaths. The revolutionary's has தவறு யிழைப்பனேல் ... ஈசனார் நாசமே புரிக, மக்கள் வெறுத்தெனை இகழ்க. The king's has அவர்ப்புறம் காணேன் ஆயின் ... திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக. The form carries over from a king's battle vow to an association member's pledge. The inversion the teaches sentence names (the people's judgment against the king's own misrule) is accurate.",
+    "Both employ conditional self-imprecation—தவறு யிழைப்பனேல் (50.107) and அவர்ப்புறம் காணேன் ஆயின் (71.5)—across two genuinely distinct political domains: a republican association member's oath (வாலிபர் சபை, குடியரசு) and a Sangam king's battlefield vow. The teaches sentence accurately contrasts the stakes each speaker invokes: public hatred and divine ruin (ஈசனார் நாசமே புரிக, மக்கள் வெறுத்தெனை இகழ்க) versus royal misrule and appointing an incompetent counsellor (திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக)."
    ],
    "publication": "published",
    "proposal": {
@@ -333108,12 +335097,12 @@
    "b": "purananuru:330",
    "type": "same_image",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Both picture an army as the sea. Bharathi has 'சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்' and, at line 10, 'வாரிபோற் பகைவன் சேனை'. The Puram hero is 'பெருங் கடற்கு ஆழி அனையன்' because 'தன்இறந்து வாராமை விலக்கலின்'. The change in the image's work is real: the Puram barrier holds, while Bharathi's flood enters ('வலிமையாற் புகுந்த வேளை'). Belgium's 'நில் லெனத் தடுத்தல் செய்தாய்' and its fall become the object of praise.",
-   "text_issue": "Bharathi 51 line 32 ('எநில்எலென') is damaged, but the link rests on lines 40–48.",
+   "text_issue": "Bharathi 51 line 32 ('எநில்எலென') is damaged, but the link rests on lines 40–48. | Bharathi 51 has several corrupted forms: தாக்க்ம் (5), மதங்ப்பிலா (18), எநில்எலென (32), ஓங்குகெஎன் (48). | Bharathi 51 has several print/OCR errors: தாக்க்ம் (l.5), மதங்ப்பிலாப் (l.18), எநில்எலென (l.32), எண்ணாய (l.41), ஓங்குகெஎன் (l.48), and டுலகிற் (l.59).",
    "chapter": 21,
    "book": "bharathi",
    "target_book": "purananuru",
@@ -333170,13 +335159,41 @@
      "packet": 3,
      "order": 8,
      "reason": "Both texts figure an advancing enemy army as the sea: Purananuru 330.1–4 likens a lone swordsman to the sea's bounding shore (பெருங் கடற்கு ஆழி அனையன்) precisely because he stops the king's army from passing him (தன்இறந்து வாராமை விலக்கலின்), whereas Bharathi 51.40–48 portrays countless invading troops as a flood of curling waves (சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்) that enter by force (வலிமையாற் புகுந்த வேளை) despite the defender's command நில் (51.40). Although Belgium is not named in the printed Tamil lines, the contrast in the image's work—successful containment in Puram 330 versus honourable resistance even in defeat (அறத்தினால் வீழ்ந்து விட்டாய், 51.1; உருளுக தலைகள் மானம் ஓங்குக, 51.47–48) in Bharathi 51—is directly established by the Tamil."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 8,
+     "reason": "The army as sea is shared: சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள் (and வாரிபோற் பகைவன் சேனை, line 10), against பெருங் கடற்கு ஆழி அனையன். The defender who stops the flood (தன்இறந்து வாராமை விலக்கலின்) is set against one who stands though the flood breaks in (வலிமையாற் புகுந்த வேளை ... எதிர்த்து நின்றாய்). The two poems meet on the same act, and their outcomes differ instructively.",
+     "text_issue": "Bharathi 51 has several corrupted forms: தாக்க்ம் (5), மதங்ப்பிலா (18), எநில்எலென (32), ஓங்குகெஎன் (48)."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 8,
+     "reason": "Both passages image an invading king's army as the surging sea (வாரிபோற் பகைவன் சேனை in 51.10 and சுருளலை வெள்ளம் போல in 51.43 vs பெருங் கடற்கு in 330.3) and praise the defender standing against its advance (நில் லெனத் தடுத்தல் செய்தாய் / எதிர்த்து நின்றாய் vs தன்இறந்து வாராமை விலக்கலின் ... ஆழி அனையன்). The teaches sentence accurately contrasts Purananuru's successful check with Bharathi's praise for resisting an army that actually enters (வலிமையாற் புகுந்த வேளை, அறத்தினால் வீழ்ந்து விட்டாய்). Note that the printed Tamil of Bharathi 51 never names Belgium, though the link's argument does not depend on that title-supplied identification.",
+     "text_issue": "Bharathi 51 has several print/OCR errors: தாக்க்ம் (l.5), மதங்ப்பிலாப் (l.18), எநில்எலென (l.32), எண்ணாய (l.41), ஓங்குகெஎன் (l.48), and டுலகிற் (l.59)."
     }
    ],
    "reasons": [
     "Both picture an army as the sea. Bharathi has 'சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்' and, at line 10, 'வாரிபோற் பகைவன் சேனை'. The Puram hero is 'பெருங் கடற்கு ஆழி அனையன்' because 'தன்இறந்து வாராமை விலக்கலின்'. The change in the image's work is real: the Puram barrier holds, while Bharathi's flood enters ('வலிமையாற் புகுந்த வேளை'). Belgium's 'நில் லெனத் தடுத்தல் செய்தாய்' and its fall become the object of praise.",
     "Purananuru 330.1–4 figures a pressing royal army as the great sea and praises a lone swordsman as its bounding rim because he stops the host from passing him (தன்இறந்து வாராமை விலக்கலின், பெருங் கடற்கு ஆழி அனையன்). Bharathi 51 figures the invading army as a flood of curling waves (சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள், lines 43–44) that actually enters by force (வலிமையாற் புகுந்த வேளை, line 46), yet praises Belgium for telling it to stop (நில் லெனத் தடுத்தல் செய்தாய், line 40) and standing in its way even in defeat (அறத்தினால் வீழ்ந்து விட்டாய், line 1; எதிர்த்து நின்றாய், line 48). The sea-and-barrier figure genuinely links both passages, and Teaches accurately captures the shift from successful containment to honourable resistance in defeat.",
     "Both passages figure an invading army as the sea. Puram has பெருங் கடற்கு ஆழி அனையன், the lone swordsman as the shore that stops it. Bharathi has சுருளலை வெள்ளம் போலத் ... புகுந்த வேளை, and earlier வாரிபோற் பகைவன் சேனை. The change is real. In the puram poem the barrier holds (தன்இறந்து வாராமை விலக்கலின்), but in Bharathi the flood enters (புகுந்த) and the praise goes to resistance in defeat (வீழ்ந்து விட்டாய், உருளுக தலைகள்).",
-    "Both texts figure an advancing enemy army as the sea: Purananuru 330.1–4 likens a lone swordsman to the sea's bounding shore (பெருங் கடற்கு ஆழி அனையன்) precisely because he stops the king's army from passing him (தன்இறந்து வாராமை விலக்கலின்), whereas Bharathi 51.40–48 portrays countless invading troops as a flood of curling waves (சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்) that enter by force (வலிமையாற் புகுந்த வேளை) despite the defender's command நில் (51.40). Although Belgium is not named in the printed Tamil lines, the contrast in the image's work—successful containment in Puram 330 versus honourable resistance even in defeat (அறத்தினால் வீழ்ந்து விட்டாய், 51.1; உருளுக தலைகள் மானம் ஓங்குக, 51.47–48) in Bharathi 51—is directly established by the Tamil."
+    "Both texts figure an advancing enemy army as the sea: Purananuru 330.1–4 likens a lone swordsman to the sea's bounding shore (பெருங் கடற்கு ஆழி அனையன்) precisely because he stops the king's army from passing him (தன்இறந்து வாராமை விலக்கலின்), whereas Bharathi 51.40–48 portrays countless invading troops as a flood of curling waves (சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்) that enter by force (வலிமையாற் புகுந்த வேளை) despite the defender's command நில் (51.40). Although Belgium is not named in the printed Tamil lines, the contrast in the image's work—successful containment in Puram 330 versus honourable resistance even in defeat (அறத்தினால் வீழ்ந்து விட்டாய், 51.1; உருளுக தலைகள் மானம் ஓங்குக, 51.47–48) in Bharathi 51—is directly established by the Tamil.",
+    "The army as sea is shared: சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள் (and வாரிபோற் பகைவன் சேனை, line 10), against பெருங் கடற்கு ஆழி அனையன். The defender who stops the flood (தன்இறந்து வாராமை விலக்கலின்) is set against one who stands though the flood breaks in (வலிமையாற் புகுந்த வேளை ... எதிர்த்து நின்றாய்). The two poems meet on the same act, and their outcomes differ instructively.",
+    "Both passages image an invading king's army as the surging sea (வாரிபோற் பகைவன் சேனை in 51.10 and சுருளலை வெள்ளம் போல in 51.43 vs பெருங் கடற்கு in 330.3) and praise the defender standing against its advance (நில் லெனத் தடுத்தல் செய்தாய் / எதிர்த்து நின்றாய் vs தன்இறந்து வாராமை விலக்கலின் ... ஆழி அனையன்). The teaches sentence accurately contrasts Purananuru's successful check with Bharathi's praise for resisting an army that actually enters (வலிமையாற் புகுந்த வேளை, அறத்தினால் வீழ்ந்து விட்டாய்). Note that the printed Tamil of Bharathi 51 never names Belgium, though the link's argument does not depend on that title-supplied identification."
    ],
    "publication": "published",
    "proposal": {
@@ -515551,6 +517568,475 @@
    "id": "arutpa:thani:7:9",
    "fieldset": "song",
    "run": "wave29",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:0",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:1",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:10",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:11",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:12",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:13",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "avvaiyar:aathichudi:14",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:15",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:16",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:17",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:18",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:2",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:3",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:4",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:5",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:6",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:7",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:8",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:aathichudi:9",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:19",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:20",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:21",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:22",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:23",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:24",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:25",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:26",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:27",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:28",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:29",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:30",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:31",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:32",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:33",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:34",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:35",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:36",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:kondrai_vendhan:37",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:16",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:17",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "avvaiyar:moodurai:18",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:19",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "avvaiyar:moodurai:20",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:21",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:22",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:23",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:24",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:25",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:26",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:27",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:28",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "avvaiyar:moodurai:29",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:moodurai:30",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:nalvazhi:14",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "avvaiyar:nalvazhi:15",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:nalvazhi:16",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:nalvazhi:17",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:nalvazhi:18",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:nalvazhi:19",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:nalvazhi:20",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "avvaiyar:nalvazhi:21",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:nalvazhi:22",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "avvaiyar:nalvazhi:23",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:nalvazhi:24",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "avvaiyar:nalvazhi:25",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "avvaiyar:nalvazhi:26",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "avvaiyar:nalvazhi:27",
+   "fieldset": "ethics",
+   "run": "wave34-pilot",
    "graders": 2,
    "agree": 2
   },

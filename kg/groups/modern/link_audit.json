@@ -97,8 +97,8 @@
     },
     "grader_models": {
      "gpt-6.2-astra": 31,
-     "gemini-4-neon-high": 294,
-     "claude-opus-5-5": 263
+     "gemini-4-neon-high": 297,
+     "claude-opus-5-5": 266
     }
    }
   },
@@ -63577,12 +63577,12 @@
    "b": "purananuru:278",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": "agrees",
    "teaches_holds": true,
    "reason": "Both measure a mother by her son's valour. Bharathi has 'வீரரைப் பெறாத மேன்மைநீர் மங்கையை ஊரவர் மலடியென் றுரைத்திடு நாடு', and the Puram mother vows 'உண்டஎன் முலைஅறுத் திடுவென்'. But this is one domain, martial motherhood, not two. What differs is who passes the verdict, so a shared proposition fits better than a parallel across domains. The Teaches point is accurately grounded at both ends: in Bharathi the town names the woman, while the Puram mother judges herself and rejoices at 'படுமகன் கிடக்கை'.",
-   "text_issue": null,
+   "text_issue": "Bharathi 32 has numerous print/OCR errors (e.g., தொகுதங்யைத் and கங்ன்றார் l.51, கோத்தங்ர l.52, பெரங்தென l.88, நெஞ்சங்லாத் l.100, மிழேச்சரைத் l.116), though lines 22–23 are clean.",
    "chapter": 17,
    "book": "bharathi",
    "target_book": "purananuru",
@@ -63662,6 +63662,31 @@
      "packet": 1,
      "order": 8,
      "reason": "PARALLEL_DOMAIN does not fit because both passages inhabit the same domain of martial honour and warrior motherhood rather than two distinct domains. Nevertheless, both affirm the same heroic norm that motherhood is judged by a son's valour, and the Teaches observation holds: Bharathi 32.22-23 expresses the norm through the townspeople's label for a woman who has borne no warriors (வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு), whereas Purananuru 278.3-9 dramatizes the mother herself vowing to sever her breasts if her son fled (உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing upon finding him slain (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). Labeling the shared ethos as agrees would describe the link accurately."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 18,
+     "reason": "Both measure a mother by her son's courage in war: வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு, and the vow உண்டஎன் முலைஅறுத் திடுவென். Both are in the martial domain, so parallel_domain does not fit, although the contrast between the town's verdict and the mother's own vow is real and well stated. Line 23 is a reported norm, and the note treats it so."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 18,
+     "reason": "The connection between calling a mother of non-warriors barren (வீரரைப் பெறாத ... ஊரவர் மலடியென்று உரைத்திடு, 32.22–23) and the old mother's vow to cut off her breasts if her son fled (முலைஅறுத்திடுவென், 278.4–5) is real, and teaches accurately contrasts external public judgment with the mother's own vow and battlefield joy (ஈன்ற ஞான்றினும் பெரிதுஉவந்தனளே). However, PARALLEL_DOMAIN does not fit because both passages inhabit the same martial-motherhood domain rather than parallel spheres; agrees fits better as the same heroic ethos across periods (note also that Shivaji is not named in the printed Tamil lines).",
+     "text_issue": "Bharathi 32 has numerous print/OCR errors (e.g., தொகுதங்யைத் and கங்ன்றார் l.51, கோத்தங்ர l.52, பெரங்தென l.88, நெஞ்சங்லாத் l.100, மிழேச்சரைத் l.116), though lines 22–23 are clean."
     }
    ],
    "reasons": [
@@ -63670,7 +63695,9 @@
     "Both passages make a mother's standing answerable to her son's valour. Bharathi has வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு. The puram poem has the conditional vow உண்டஎன் முலைஅறுத் திடுவென். The point about who speaks is accurate: the town gives the verdict in one, the mother herself in the other. Both sit in the same martial domain, however, so the relation is shared rather than transposed, and agrees describes it better.",
     "Both passages belong to the exact same domain of martial ethos and warrior-motherhood rather than two parallel domains: Bharathi 32.22–23 reports that the townspeople call a woman barren if she has not borne warriors (வீரரைப் பெறாத மேன்மைநீர் மங்கையை ஊரவர் மலடியென் றுரைத்திடு நாடு), and Purananuru 278 shows an old mother vowing to cut off her nursing breasts if her son fled (மண்டுஅமர்க்கு உடைந்தனன் ஆயின், உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing more than at his birth upon finding him hacked to pieces on the battlefield (சிதைந்துவே றாகிய படுமகன் கிடக்கை காணூஉ, ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). The note and Teaches faithfully contrast the town's external verdict with the mother's own vow and joy, so agrees fits better than PARALLEL_DOMAIN.",
     "Both passages make motherhood answerable to a son's valour. Bharathi's line is \"வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு நாடு\". The Puram mother vows \"மண்டுஅமர்க்கு உடைந்தனன் ஆயின், உண்டஎன் முலைஅறுத் திடுவென்\". Both belong to the same martial domain, so parallel_domain does not fit, and agreement on one proposition describes the link better. Teaches makes a true observation: the verdict moves from the townspeople's name for a woman to the mother's own vow and search.",
-    "PARALLEL_DOMAIN does not fit because both passages inhabit the same domain of martial honour and warrior motherhood rather than two distinct domains. Nevertheless, both affirm the same heroic norm that motherhood is judged by a son's valour, and the Teaches observation holds: Bharathi 32.22-23 expresses the norm through the townspeople's label for a woman who has borne no warriors (வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு), whereas Purananuru 278.3-9 dramatizes the mother herself vowing to sever her breasts if her son fled (உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing upon finding him slain (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). Labeling the shared ethos as agrees would describe the link accurately."
+    "PARALLEL_DOMAIN does not fit because both passages inhabit the same domain of martial honour and warrior motherhood rather than two distinct domains. Nevertheless, both affirm the same heroic norm that motherhood is judged by a son's valour, and the Teaches observation holds: Bharathi 32.22-23 expresses the norm through the townspeople's label for a woman who has borne no warriors (வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு), whereas Purananuru 278.3-9 dramatizes the mother herself vowing to sever her breasts if her son fled (உண்டஎன் முலைஅறுத் திடுவென்) and rejoicing upon finding him slain (ஈன்ற ஞான்றினும் பெரிதுஉவந் தனளே). Labeling the shared ethos as agrees would describe the link accurately.",
+    "Both measure a mother by her son's courage in war: வீரரைப் பெறாத ... மங்கையை ஊரவர் மலடியென் றுரைத்திடு, and the vow உண்டஎன் முலைஅறுத் திடுவென். Both are in the martial domain, so parallel_domain does not fit, although the contrast between the town's verdict and the mother's own vow is real and well stated. Line 23 is a reported norm, and the note treats it so.",
+    "The connection between calling a mother of non-warriors barren (வீரரைப் பெறாத ... ஊரவர் மலடியென்று உரைத்திடு, 32.22–23) and the old mother's vow to cut off her breasts if her son fled (முலைஅறுத்திடுவென், 278.4–5) is real, and teaches accurately contrasts external public judgment with the mother's own vow and battlefield joy (ஈன்ற ஞான்றினும் பெரிதுஉவந்தனளே). However, PARALLEL_DOMAIN does not fit because both passages inhabit the same martial-motherhood domain rather than parallel spheres; agrees fits better as the same heroic ethos across periods (note also that Shivaji is not named in the printed Tamil lines)."
    ],
    "publication": "rejected",
    "proposal": {
@@ -64963,12 +64990,12 @@
    "b": "purananuru:71",
    "type": "parallel_domain",
    "grade": "sound",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Both are conditional self-curses: தவறு யிழைப்பனேல் ... ஈசனார் நாசமே புரிக / மக்கள் வெறுத்தெனை இகழ்க, and அவர்ப்புறம் காணேன் ஆயின் ... திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக. The oath form transfers from a king's battle vow to a member's pledge to an association. The contrast in Teaches is accurate. The oath-taker submits to the people's contempt; the king curses himself with the fault of a bad judge in office.",
-   "text_issue": null,
+   "text_issue": "Minor orthographic/print quirks in Bharathi 50: என்னஞ் (l.19, for என்நெஞ்சு), அழுங்கணீர் (l.44, for அழுங்கண்ணீர்), and தவறு யிழைப்பனேல் (l.107).",
    "chapter": 21,
    "book": "bharathi",
    "target_book": "purananuru",
@@ -65048,6 +65075,31 @@
      "packet": 3,
      "order": 8,
      "reason": "Both texts use the conditional self-curse form across distinct political domains—a modern republican association oath (வாலிபர் சபை ... தவறு யிழைப்பனேல்) and a Sangam king's battle-vow (அவர்ப்புறம் காணேன் ஆயின்). The contrast drawn in teaches is accurate and revealing: Bharathi's oath submits the oath-breaker to public and divine judgment (ஈசனார் நாசமே புரிக ... மக்கள் வெறுத்தெனை இகழ்க), whereas Boothappandiyan imagines himself falling into bad royal judgment (திறன்இல் ஒருவனை நாட்டி, முறை திரிந்து மெலிகோல் செய்தேன் ஆகுக)."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 34,
+     "reason": "Both are conditional self-curse oaths. The revolutionary's has தவறு யிழைப்பனேல் ... ஈசனார் நாசமே புரிக, மக்கள் வெறுத்தெனை இகழ்க. The king's has அவர்ப்புறம் காணேன் ஆயின் ... திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக. The form carries over from a king's battle vow to an association member's pledge. The inversion the teaches sentence names (the people's judgment against the king's own misrule) is accurate."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 34,
+     "reason": "Both employ conditional self-imprecation—தவறு யிழைப்பனேல் (50.107) and அவர்ப்புறம் காணேன் ஆயின் (71.5)—across two genuinely distinct political domains: a republican association member's oath (வாலிபர் சபை, குடியரசு) and a Sangam king's battlefield vow. The teaches sentence accurately contrasts the stakes each speaker invokes: public hatred and divine ruin (ஈசனார் நாசமே புரிக, மக்கள் வெறுத்தெனை இகழ்க) versus royal misrule and appointing an incompetent counsellor (திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக).",
+     "text_issue": "Minor orthographic/print quirks in Bharathi 50: என்னஞ் (l.19, for என்நெஞ்சு), அழுங்கணீர் (l.44, for அழுங்கண்ணீர்), and தவறு யிழைப்பனேல் (l.107)."
     }
    ],
    "reasons": [
@@ -65056,7 +65108,9 @@
     "Both are conditional self-curses. The revolutionary's தவறு யிழைப்பனேல் என்னை ஈசனார் நாசமே புரிக … மக்கள் வெறுத்தெனை இகழ்க parallels the king's அவர்ப்புறம் காணேன் ஆயின் … திறன்இல் ஒருவனை நாட்டி … மெலிகோல் செய்தேன் ஆகுக. The contrast in the Teaches holds. In one oath the punishment is inflicted from outside by God and the people. In the other the king pictures himself misgoverning.",
     "Both texts construct conditional self-curses across two different political domains, a modern republican youth association and a Sangam royal battle-vow. In Bharathi 50.107-109 the oath-taker puts himself under divine ruin and popular contempt if he breaks faith (தவறு யிழைப்பனேல் ... ஈசனார் நாசமே புரிக ... மக்கள் வெறுத்தெனை இகழ்க), while in Purananuru 71.5-9 the king vows that if he fails to rout the enemy kings (அவர்ப்புறம் காணேன் ஆயின்) he may become an unjust ruler who appoints an incapable man in his assembly (திறன்இல் ஒருவனை நாட்டி, முறை திரிந்து மெலிகோல் செய்தேன் ஆகுக).",
     "Both are oaths with conditional self-curses: என்றுமே தவறு யிழைப்பனேல் என்னை ஈசனார் நாசமே புரிக … மக்கள் வெறுத்தெனை இகழ்க (107–109), and அவர்ப்புறம் காணேன் ஆயின் … திறன்இல் ஒருவனை நாட்டி … மெலிகோல் செய்தேன் ஆகுக (71.5–9). The teaches names a real difference. The citizen's punishment comes from God and the people, while the king's curse is that he himself should become the unjust ruler. Bharathi's oath is also sworn against exactly such rule, செம்மைதீர் அரசியல் (18).",
-    "Both texts use the conditional self-curse form across distinct political domains—a modern republican association oath (வாலிபர் சபை ... தவறு யிழைப்பனேல்) and a Sangam king's battle-vow (அவர்ப்புறம் காணேன் ஆயின்). The contrast drawn in teaches is accurate and revealing: Bharathi's oath submits the oath-breaker to public and divine judgment (ஈசனார் நாசமே புரிக ... மக்கள் வெறுத்தெனை இகழ்க), whereas Boothappandiyan imagines himself falling into bad royal judgment (திறன்இல் ஒருவனை நாட்டி, முறை திரிந்து மெலிகோல் செய்தேன் ஆகுக)."
+    "Both texts use the conditional self-curse form across distinct political domains—a modern republican association oath (வாலிபர் சபை ... தவறு யிழைப்பனேல்) and a Sangam king's battle-vow (அவர்ப்புறம் காணேன் ஆயின்). The contrast drawn in teaches is accurate and revealing: Bharathi's oath submits the oath-breaker to public and divine judgment (ஈசனார் நாசமே புரிக ... மக்கள் வெறுத்தெனை இகழ்க), whereas Boothappandiyan imagines himself falling into bad royal judgment (திறன்இல் ஒருவனை நாட்டி, முறை திரிந்து மெலிகோல் செய்தேன் ஆகுக).",
+    "Both are conditional self-curse oaths. The revolutionary's has தவறு யிழைப்பனேல் ... ஈசனார் நாசமே புரிக, மக்கள் வெறுத்தெனை இகழ்க. The king's has அவர்ப்புறம் காணேன் ஆயின் ... திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக. The form carries over from a king's battle vow to an association member's pledge. The inversion the teaches sentence names (the people's judgment against the king's own misrule) is accurate.",
+    "Both employ conditional self-imprecation—தவறு யிழைப்பனேல் (50.107) and அவர்ப்புறம் காணேன் ஆயின் (71.5)—across two genuinely distinct political domains: a republican association member's oath (வாலிபர் சபை, குடியரசு) and a Sangam king's battlefield vow. The teaches sentence accurately contrasts the stakes each speaker invokes: public hatred and divine ruin (ஈசனார் நாசமே புரிக, மக்கள் வெறுத்தெனை இகழ்க) versus royal misrule and appointing an incompetent counsellor (திறன்இல் ஒருவனை நாட்டி ... மெலிகோல் செய்தேன் ஆகுக)."
    ],
    "publication": "published",
    "proposal": {
@@ -65071,12 +65125,12 @@
    "b": "purananuru:330",
    "type": "same_image",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Both picture an army as the sea. Bharathi has 'சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்' and, at line 10, 'வாரிபோற் பகைவன் சேனை'. The Puram hero is 'பெருங் கடற்கு ஆழி அனையன்' because 'தன்இறந்து வாராமை விலக்கலின்'. The change in the image's work is real: the Puram barrier holds, while Bharathi's flood enters ('வலிமையாற் புகுந்த வேளை'). Belgium's 'நில் லெனத் தடுத்தல் செய்தாய்' and its fall become the object of praise.",
-   "text_issue": "Bharathi 51 line 32 ('எநில்எலென') is damaged, but the link rests on lines 40–48.",
+   "text_issue": "Bharathi 51 line 32 ('எநில்எலென') is damaged, but the link rests on lines 40–48. | Bharathi 51 has several corrupted forms: தாக்க்ம் (5), மதங்ப்பிலா (18), எநில்எலென (32), ஓங்குகெஎன் (48). | Bharathi 51 has several print/OCR errors: தாக்க்ம் (l.5), மதங்ப்பிலாப் (l.18), எநில்எலென (l.32), எண்ணாய (l.41), ஓங்குகெஎன் (l.48), and டுலகிற் (l.59).",
    "chapter": 21,
    "book": "bharathi",
    "target_book": "purananuru",
@@ -65133,13 +65187,41 @@
      "packet": 3,
      "order": 8,
      "reason": "Both texts figure an advancing enemy army as the sea: Purananuru 330.1–4 likens a lone swordsman to the sea's bounding shore (பெருங் கடற்கு ஆழி அனையன்) precisely because he stops the king's army from passing him (தன்இறந்து வாராமை விலக்கலின்), whereas Bharathi 51.40–48 portrays countless invading troops as a flood of curling waves (சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்) that enter by force (வலிமையாற் புகுந்த வேளை) despite the defender's command நில் (51.40). Although Belgium is not named in the printed Tamil lines, the contrast in the image's work—successful containment in Puram 330 versus honourable resistance even in defeat (அறத்தினால் வீழ்ந்து விட்டாய், 51.1; உருளுக தலைகள் மானம் ஓங்குக, 51.47–48) in Bharathi 51—is directly established by the Tamil."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 8,
+     "reason": "The army as sea is shared: சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள் (and வாரிபோற் பகைவன் சேனை, line 10), against பெருங் கடற்கு ஆழி அனையன். The defender who stops the flood (தன்இறந்து வாராமை விலக்கலின்) is set against one who stands though the flood breaks in (வலிமையாற் புகுந்த வேளை ... எதிர்த்து நின்றாய்). The two poems meet on the same act, and their outcomes differ instructively.",
+     "text_issue": "Bharathi 51 has several corrupted forms: தாக்க்ம் (5), மதங்ப்பிலா (18), எநில்எலென (32), ஓங்குகெஎன் (48)."
+    },
+    {
+     "run": "wave34-pilot",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 8,
+     "reason": "Both passages image an invading king's army as the surging sea (வாரிபோற் பகைவன் சேனை in 51.10 and சுருளலை வெள்ளம் போல in 51.43 vs பெருங் கடற்கு in 330.3) and praise the defender standing against its advance (நில் லெனத் தடுத்தல் செய்தாய் / எதிர்த்து நின்றாய் vs தன்இறந்து வாராமை விலக்கலின் ... ஆழி அனையன்). The teaches sentence accurately contrasts Purananuru's successful check with Bharathi's praise for resisting an army that actually enters (வலிமையாற் புகுந்த வேளை, அறத்தினால் வீழ்ந்து விட்டாய்). Note that the printed Tamil of Bharathi 51 never names Belgium, though the link's argument does not depend on that title-supplied identification.",
+     "text_issue": "Bharathi 51 has several print/OCR errors: தாக்க்ம் (l.5), மதங்ப்பிலாப் (l.18), எநில்எலென (l.32), எண்ணாய (l.41), ஓங்குகெஎன் (l.48), and டுலகிற் (l.59)."
     }
    ],
    "reasons": [
     "Both picture an army as the sea. Bharathi has 'சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்' and, at line 10, 'வாரிபோற் பகைவன் சேனை'. The Puram hero is 'பெருங் கடற்கு ஆழி அனையன்' because 'தன்இறந்து வாராமை விலக்கலின்'. The change in the image's work is real: the Puram barrier holds, while Bharathi's flood enters ('வலிமையாற் புகுந்த வேளை'). Belgium's 'நில் லெனத் தடுத்தல் செய்தாய்' and its fall become the object of praise.",
     "Purananuru 330.1–4 figures a pressing royal army as the great sea and praises a lone swordsman as its bounding rim because he stops the host from passing him (தன்இறந்து வாராமை விலக்கலின், பெருங் கடற்கு ஆழி அனையன்). Bharathi 51 figures the invading army as a flood of curling waves (சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள், lines 43–44) that actually enters by force (வலிமையாற் புகுந்த வேளை, line 46), yet praises Belgium for telling it to stop (நில் லெனத் தடுத்தல் செய்தாய், line 40) and standing in its way even in defeat (அறத்தினால் வீழ்ந்து விட்டாய், line 1; எதிர்த்து நின்றாய், line 48). The sea-and-barrier figure genuinely links both passages, and Teaches accurately captures the shift from successful containment to honourable resistance in defeat.",
     "Both passages figure an invading army as the sea. Puram has பெருங் கடற்கு ஆழி அனையன், the lone swordsman as the shore that stops it. Bharathi has சுருளலை வெள்ளம் போலத் ... புகுந்த வேளை, and earlier வாரிபோற் பகைவன் சேனை. The change is real. In the puram poem the barrier holds (தன்இறந்து வாராமை விலக்கலின்), but in Bharathi the flood enters (புகுந்த) and the praise goes to resistance in defeat (வீழ்ந்து விட்டாய், உருளுக தலைகள்).",
-    "Both texts figure an advancing enemy army as the sea: Purananuru 330.1–4 likens a lone swordsman to the sea's bounding shore (பெருங் கடற்கு ஆழி அனையன்) precisely because he stops the king's army from passing him (தன்இறந்து வாராமை விலக்கலின்), whereas Bharathi 51.40–48 portrays countless invading troops as a flood of curling waves (சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்) that enter by force (வலிமையாற் புகுந்த வேளை) despite the defender's command நில் (51.40). Although Belgium is not named in the printed Tamil lines, the contrast in the image's work—successful containment in Puram 330 versus honourable resistance even in defeat (அறத்தினால் வீழ்ந்து விட்டாய், 51.1; உருளுக தலைகள் மானம் ஓங்குக, 51.47–48) in Bharathi 51—is directly established by the Tamil."
+    "Both texts figure an advancing enemy army as the sea: Purananuru 330.1–4 likens a lone swordsman to the sea's bounding shore (பெருங் கடற்கு ஆழி அனையன்) precisely because he stops the king's army from passing him (தன்இறந்து வாராமை விலக்கலின்), whereas Bharathi 51.40–48 portrays countless invading troops as a flood of curling waves (சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள்) that enter by force (வலிமையாற் புகுந்த வேளை) despite the defender's command நில் (51.40). Although Belgium is not named in the printed Tamil lines, the contrast in the image's work—successful containment in Puram 330 versus honourable resistance even in defeat (அறத்தினால் வீழ்ந்து விட்டாய், 51.1; உருளுக தலைகள் மானம் ஓங்குக, 51.47–48) in Bharathi 51—is directly established by the Tamil.",
+    "The army as sea is shared: சுருளலை வெள்ளம் போலத் தொகையிலாப் படைகள் (and வாரிபோற் பகைவன் சேனை, line 10), against பெருங் கடற்கு ஆழி அனையன். The defender who stops the flood (தன்இறந்து வாராமை விலக்கலின்) is set against one who stands though the flood breaks in (வலிமையாற் புகுந்த வேளை ... எதிர்த்து நின்றாய்). The two poems meet on the same act, and their outcomes differ instructively.",
+    "Both passages image an invading king's army as the surging sea (வாரிபோற் பகைவன் சேனை in 51.10 and சுருளலை வெள்ளம் போல in 51.43 vs பெருங் கடற்கு in 330.3) and praise the defender standing against its advance (நில் லெனத் தடுத்தல் செய்தாய் / எதிர்த்து நின்றாய் vs தன்இறந்து வாராமை விலக்கலின் ... ஆழி அனையன்). The teaches sentence accurately contrasts Purananuru's successful check with Bharathi's praise for resisting an army that actually enters (வலிமையாற் புகுந்த வேளை, அறத்தினால் வீழ்ந்து விட்டாய்). Note that the printed Tamil of Bharathi 51 never names Belgium, though the link's argument does not depend on that title-supplied identification."
    ],
    "publication": "published",
    "proposal": {

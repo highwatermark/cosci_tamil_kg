@@ -238,6 +238,19 @@ def verify(run, base):
             for field, wire in (("voice", "vo"), ("deity", "dy"), ("place", "pl")):
                 if "voice" in mark:
                     require(public.get(wire) == mark.get(field), f"published {field} differs at {vid}")
+            if wave_nodes[vid]["field_set"] == "ethics":
+                require(public["dm"] == mark["domain"] and public["cw"] == (mark.get("count_word") or ""),
+                        f"published ethics domain or count word differs at {vid}")
+                items = [[item["thing"], viz.public_note(item["claim"], book), item["line"]]
+                         for item in mark.get("items") or []]
+                require(public["it"] == items, f"published list items or their order differ at {vid}")
+                norm = mark.get("norm")
+                public_norm = [norm["kinds"], viz.public_note(norm.get("note") or "", book)] if norm else None
+                require(wave_nodes[vid].get("norm") == norm and public.get("nr") == public_norm,
+                        f"published historical norm differs at {vid}")
+                count["ethics_units"] += 1
+                count["enumerated_items"] += len(items)
+                count["historical_norms"] += bool(norm)
             if wave_nodes[vid]["field_set"] == "narrative":
                 speaker = mark["speaker"]
                 named = [person(speaker["who"]), person(speaker.get("addressee"))] if speaker["who"] != "narrator" else None
