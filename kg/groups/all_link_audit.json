@@ -4,6 +4,7 @@
   "method": "Every proposed link in kg/themes/<book>/ch*.json that a packet under kg/themes/sangam_grading held was graded blind per docs/sangam-, ethics-, epic- or song-grader-brief.md, with links of known grade hidden in each packet. Where more than one grader graded a proposal the strictest proposal grade is kept and all are recorded with grader and model; teaches_holds, list_adds_holds and gains_holds are false if any grader failed them.",
   "models": {
    "graders": [
+    "gemini-4-neon-high",
     "gpt-6.2-astra",
     "opus",
     "sonnet"
@@ -14,30 +15,30 @@
     "sonnet"
    ]
   },
-  "links": 9913,
+  "links": 9944,
   "by_grade": {
-   "sound": 5203,
-   "weak": 4079,
-   "forced": 593,
+   "sound": 5223,
+   "weak": 4089,
+   "forced": 594,
    "wrong": 38
   },
   "sound_pct": 52.5,
   "sound_or_weak_pct": 93.6,
-  "teaches_failed": 3154,
+  "teaches_failed": 3160,
   "agreement": {
-   "links_graded_more_than_once": 4135,
-   "grade_pairs": 8481,
-   "exact": 6878,
-   "exact_pct": 81.1,
-   "kappa_sound": 0.771,
-   "disagreements": 559
+   "links_graded_more_than_once": 4166,
+   "grade_pairs": 8538,
+   "exact": 6914,
+   "exact_pct": 81.0,
+   "kappa_sound": 0.768,
+   "disagreements": 569
   },
   "calibration": {
-   "links": 1500,
-   "exact": 1003,
+   "links": 1508,
+   "exact": 1007,
    "stricter": 270,
-   "more_lenient": 227,
-   "exact_pct": 66.9
+   "more_lenient": 231,
+   "exact_pct": 66.8
   },
   "by_marker_model_wave6": {
    "opus": {
@@ -64,15 +65,26 @@
    }
   },
   "by_grader_model": {
+   "gemini-4-neon-high": {
+    "grades": 35,
+    "sound_pct": 71.4,
+    "calibration": {
+     "links": 4,
+     "exact": 2,
+     "stricter": 0,
+     "more_lenient": 2,
+     "exact_pct": 50.0
+    }
+   },
    "gpt-6.2-astra": {
-    "grades": 6622,
+    "grades": 6657,
     "sound_pct": 88.5,
     "calibration": {
-     "links": 668,
-     "exact": 457,
+     "links": 672,
+     "exact": 459,
      "stricter": 88,
-     "more_lenient": 123,
-     "exact_pct": 68.4
+     "more_lenient": 125,
+     "exact_pct": 68.3
     }
    },
    "opus": {
@@ -108,7 +120,7 @@
    "iraicchi_grader_only": 99,
    "ethics_items": 1070,
    "narrative_units": 2561,
-   "song_units": 6738
+   "song_units": 6786
   },
   "runs": [
    {
@@ -1844,6 +1856,50 @@
       "kappa_grade": 0.6134995098725669,
       "kappa_sound": 0.6320280359591651,
       "kappa_teaches": 0.6354652246876747
+     }
+    },
+    "problems": []
+   },
+   {
+    "run": "wave30",
+    "brief": "song",
+    "graders": {
+     "g1": "gpt-6.2-astra",
+     "g2": "gemini-4-neon-high"
+    },
+    "packets": {
+     "g1": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "g2": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "calibration": {
+     "g1": {
+      "n": 4,
+      "exact": 2,
+      "sound_agree": 3
+     },
+     "g2": {
+      "n": 4,
+      "exact": 2,
+      "sound_agree": 2
+     }
+    },
+    "agreement": {
+     "g1|g2": {
+      "n": 31,
+      "exact": 22,
+      "kappa_grade": 0.19364161849710998,
+      "kappa_sound": 0.18658892128279894,
+      "kappa_teaches": 0.21319796954314735
      }
     },
     "problems": []
@@ -7910,6 +7966,40 @@
     "gpt-6.2-astra": 2696
    }
   },
+  "bharathi": {
+   "links": 31,
+   "by_grade": {
+    "sound": 20,
+    "weak": 10,
+    "forced": 1
+   },
+   "sound_pct": 64.5,
+   "sound_or_weak_pct": 96.8,
+   "teaches_failed": 6,
+   "agreement": {
+    "links_graded_more_than_once": 31,
+    "grade_pairs": 31,
+    "exact": 22,
+    "exact_pct": 71.0,
+    "kappa_sound": 0.187,
+    "disagreements": 9
+   },
+   "calibration": {
+    "links": 8,
+    "exact": 4,
+    "stricter": 0,
+    "more_lenient": 4,
+    "exact_pct": 50.0
+   },
+   "group": "modern",
+   "marker_models": {
+    "gpt-6.2-astra": 31
+   },
+   "grader_models": {
+    "gpt-6.2-astra": 31,
+    "gemini-4-neon-high": 31
+   }
+  },
   "civaka_cintamani": {
    "links": 1128,
    "by_grade": {
@@ -8453,11 +8543,11 @@
    "teaches_failed": 132,
    "agreement": {
     "links_graded_more_than_once": 82,
-    "grade_pairs": 298,
-    "exact": 216,
-    "exact_pct": 72.5,
-    "kappa_sound": 0.684,
-    "disagreements": 26
+    "grade_pairs": 314,
+    "exact": 220,
+    "exact_pct": 70.1,
+    "kappa_sound": 0.622,
+    "disagreements": 27
    },
    "calibration": {
     "links": 132,
@@ -8473,7 +8563,8 @@
    "grader_models": {
     "opus": 466,
     "sonnet": 17,
-    "gpt-6.2-astra": 38
+    "gpt-6.2-astra": 40,
+    "gemini-4-neon-high": 2
    }
   },
   "paripadal": {
@@ -8908,8 +8999,8 @@
    "teaches_failed": 15,
    "agreement": {
     "links_graded_more_than_once": 481,
-    "grade_pairs": 780,
-    "exact": 762,
+    "grade_pairs": 790,
+    "exact": 772,
     "exact_pct": 97.7,
     "kappa_sound": 0.855,
     "disagreements": 15
@@ -8926,7 +9017,8 @@
     "gpt-6.2-astra": 481
    },
    "grader_models": {
-    "gpt-6.2-astra": 1064
+    "gpt-6.2-astra": 1066,
+    "gemini-4-neon-high": 2
    }
   },
   "thiruvisaippa": {
@@ -9141,11 +9233,11 @@
    "teaches_failed": 962,
    "agreement": {
     "links_graded_more_than_once": 165,
-    "grade_pairs": 663,
-    "exact": 420,
-    "exact_pct": 63.3,
-    "kappa_sound": 0.66,
-    "disagreements": 69
+    "grade_pairs": 679,
+    "exact": 424,
+    "exact_pct": 62.4,
+    "kappa_sound": 0.619,
+    "disagreements": 70
    },
    "calibration": {
     "links": 376,
@@ -9290,29 +9382,30 @@
    }
   },
   "modern": {
-   "links": 1327,
+   "links": 1358,
    "by_grade": {
-    "sound": 1229,
-    "weak": 96,
+    "sound": 1249,
+    "weak": 106,
+    "forced": 1,
     "wrong": 2
    },
-   "sound_pct": 92.6,
+   "sound_pct": 92.0,
    "sound_or_weak_pct": 99.8,
-   "teaches_failed": 38,
+   "teaches_failed": 44,
    "agreement": {
-    "links_graded_more_than_once": 1327,
-    "grade_pairs": 1432,
-    "exact": 1405,
-    "exact_pct": 98.1,
-    "kappa_sound": 0.853,
-    "disagreements": 27
+    "links_graded_more_than_once": 1358,
+    "grade_pairs": 1463,
+    "exact": 1427,
+    "exact_pct": 97.5,
+    "kappa_sound": 0.815,
+    "disagreements": 36
    },
    "calibration": {
-    "links": 300,
-    "exact": 216,
+    "links": 308,
+    "exact": 220,
     "stricter": 23,
-    "more_lenient": 61,
-    "exact_pct": 72.0
+    "more_lenient": 65,
+    "exact_pct": 71.4
    }
   },
   "pattupattu": {
@@ -9378,8 +9471,8 @@
    "teaches_failed": 30,
    "agreement": {
     "links_graded_more_than_once": 869,
-    "grade_pairs": 1327,
-    "exact": 1292,
+    "grade_pairs": 1337,
+    "exact": 1302,
     "exact_pct": 97.4,
     "kappa_sound": 0.858,
     "disagreements": 24
@@ -9695,11 +9788,11 @@
    "teaches_failed": 365,
    "agreement": {
     "links_graded_more_than_once": 56,
-    "grade_pairs": 89,
-    "exact": 57,
-    "exact_pct": 64.0,
-    "kappa_sound": 0.533,
-    "disagreements": 26
+    "grade_pairs": 94,
+    "exact": 58,
+    "exact_pct": 61.7,
+    "kappa_sound": 0.479,
+    "disagreements": 27
    },
    "calibration": {
     "links": 376,
@@ -9722,10 +9815,10 @@
    "teaches_failed": 384,
    "agreement": {
     "links_graded_more_than_once": 57,
-    "grade_pairs": 313,
-    "exact": 194,
-    "exact_pct": 62.0,
-    "kappa_sound": 0.647,
+    "grade_pairs": 324,
+    "exact": 197,
+    "exact_pct": 60.8,
+    "kappa_sound": 0.562,
     "disagreements": 23
    },
    "calibration": {
@@ -10577,28 +10670,28 @@
    }
   },
   "modern|devotional": {
-   "links": 372,
+   "links": 377,
    "by_grade": {
-    "sound": 335,
-    "weak": 37
+    "sound": 339,
+    "weak": 38
    },
-   "sound_pct": 90.1,
+   "sound_pct": 89.9,
    "sound_or_weak_pct": 100.0,
-   "teaches_failed": 11,
+   "teaches_failed": 12,
    "agreement": {
-    "links_graded_more_than_once": 372,
-    "grade_pairs": 417,
-    "exact": 407,
-    "exact_pct": 97.6,
-    "kappa_sound": 0.868,
-    "disagreements": 10
+    "links_graded_more_than_once": 377,
+    "grade_pairs": 422,
+    "exact": 411,
+    "exact_pct": 97.4,
+    "kappa_sound": 0.856,
+    "disagreements": 11
    },
    "calibration": {
-    "links": 282,
-    "exact": 203,
+    "links": 290,
+    "exact": 207,
     "stricter": 23,
-    "more_lenient": 56,
-    "exact_pct": 72.0
+    "more_lenient": 60,
+    "exact_pct": 71.4
    }
   },
   "modern|epics_great": {
@@ -10652,54 +10745,55 @@
    }
   },
   "modern|ethics": {
-   "links": 177,
+   "links": 192,
    "by_grade": {
-    "sound": 162,
-    "weak": 14,
+    "sound": 171,
+    "weak": 19,
+    "forced": 1,
     "wrong": 1
    },
-   "sound_pct": 91.5,
-   "sound_or_weak_pct": 99.4,
-   "teaches_failed": 6,
+   "sound_pct": 89.1,
+   "sound_or_weak_pct": 99.0,
+   "teaches_failed": 11,
    "agreement": {
-    "links_graded_more_than_once": 177,
-    "grade_pairs": 182,
-    "exact": 182,
-    "exact_pct": 100.0,
-    "kappa_sound": 1.0,
-    "disagreements": 0
+    "links_graded_more_than_once": 192,
+    "grade_pairs": 197,
+    "exact": 192,
+    "exact_pct": 97.5,
+    "kappa_sound": 0.851,
+    "disagreements": 5
    },
    "calibration": {
-    "links": 274,
-    "exact": 194,
+    "links": 282,
+    "exact": 198,
     "stricter": 21,
-    "more_lenient": 59,
-    "exact_pct": 70.8
+    "more_lenient": 63,
+    "exact_pct": 70.2
    }
   },
   "modern|ettuthogai_akam": {
-   "links": 17,
+   "links": 21,
    "by_grade": {
-    "sound": 16,
-    "weak": 1
+    "sound": 19,
+    "weak": 2
    },
-   "sound_pct": 94.1,
+   "sound_pct": 90.5,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 1,
    "agreement": {
-    "links_graded_more_than_once": 17,
-    "grade_pairs": 17,
-    "exact": 17,
-    "exact_pct": 100.0,
-    "kappa_sound": 1.0,
-    "disagreements": 0
+    "links_graded_more_than_once": 21,
+    "grade_pairs": 21,
+    "exact": 20,
+    "exact_pct": 95.2,
+    "kappa_sound": 0.644,
+    "disagreements": 1
    },
    "calibration": {
-    "links": 72,
-    "exact": 53,
+    "links": 80,
+    "exact": 57,
     "stricter": 3,
-    "more_lenient": 16,
-    "exact_pct": 73.6
+    "more_lenient": 20,
+    "exact_pct": 71.2
    }
   },
   "modern|ettuthogai_devotional": {
@@ -10728,27 +10822,27 @@
    }
   },
   "modern|ettuthogai_puram": {
-   "links": 10,
+   "links": 12,
    "by_grade": {
-    "sound": 10
+    "sound": 12
    },
    "sound_pct": 100.0,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 0,
    "agreement": {
-    "links_graded_more_than_once": 10,
-    "grade_pairs": 10,
-    "exact": 10,
+    "links_graded_more_than_once": 12,
+    "grade_pairs": 12,
+    "exact": 12,
     "exact_pct": 100.0,
     "kappa_sound": 1.0,
     "disagreements": 0
    },
    "calibration": {
-    "links": 68,
-    "exact": 50,
+    "links": 74,
+    "exact": 54,
     "stricter": 7,
-    "more_lenient": 11,
-    "exact_pct": 73.5
+    "more_lenient": 13,
+    "exact_pct": 73.0
    }
   },
   "modern|kilkanakku_akam": {
@@ -10776,29 +10870,29 @@
    }
   },
   "modern|modern": {
-   "links": 384,
+   "links": 386,
    "by_grade": {
-    "sound": 367,
-    "weak": 16,
+    "sound": 368,
+    "weak": 17,
     "wrong": 1
    },
-   "sound_pct": 95.6,
+   "sound_pct": 95.3,
    "sound_or_weak_pct": 99.7,
    "teaches_failed": 8,
    "agreement": {
-    "links_graded_more_than_once": 384,
-    "grade_pairs": 409,
-    "exact": 404,
+    "links_graded_more_than_once": 386,
+    "grade_pairs": 411,
+    "exact": 406,
     "exact_pct": 98.8,
-    "kappa_sound": 0.862,
+    "kappa_sound": 0.87,
     "disagreements": 5
    },
    "calibration": {
-    "links": 264,
-    "exact": 192,
+    "links": 270,
+    "exact": 196,
     "stricter": 19,
-    "more_lenient": 53,
-    "exact_pct": 72.7
+    "more_lenient": 55,
+    "exact_pct": 72.6
    }
   },
   "modern|pattupattu": {
@@ -10826,53 +10920,53 @@
    }
   },
   "modern|prabandham": {
-   "links": 76,
+   "links": 78,
    "by_grade": {
     "sound": 65,
-    "weak": 11
+    "weak": 13
    },
-   "sound_pct": 85.5,
+   "sound_pct": 83.3,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 5,
    "agreement": {
-    "links_graded_more_than_once": 76,
-    "grade_pairs": 76,
+    "links_graded_more_than_once": 78,
+    "grade_pairs": 78,
     "exact": 72,
-    "exact_pct": 94.7,
-    "kappa_sound": 0.748,
-    "disagreements": 4
+    "exact_pct": 92.3,
+    "kappa_sound": 0.656,
+    "disagreements": 6
    },
    "calibration": {
-    "links": 228,
-    "exact": 161,
+    "links": 236,
+    "exact": 165,
     "stricter": 19,
-    "more_lenient": 48,
-    "exact_pct": 70.6
+    "more_lenient": 52,
+    "exact_pct": 69.9
    }
   },
   "modern|thirumurai": {
-   "links": 253,
+   "links": 254,
    "by_grade": {
-    "sound": 240,
+    "sound": 241,
     "weak": 13
    },
    "sound_pct": 94.9,
    "sound_or_weak_pct": 100.0,
    "teaches_failed": 5,
    "agreement": {
-    "links_graded_more_than_once": 253,
-    "grade_pairs": 273,
-    "exact": 267,
+    "links_graded_more_than_once": 254,
+    "grade_pairs": 274,
+    "exact": 268,
     "exact_pct": 97.8,
     "kappa_sound": 0.689,
     "disagreements": 6
    },
    "calibration": {
-    "links": 294,
-    "exact": 214,
+    "links": 300,
+    "exact": 218,
     "stricter": 19,
-    "more_lenient": 61,
-    "exact_pct": 72.8
+    "more_lenient": 63,
+    "exact_pct": 72.7
    }
   },
   "pattupattu|devotional": {
@@ -11364,8 +11458,8 @@
    "teaches_failed": 0,
    "agreement": {
     "links_graded_more_than_once": 33,
-    "grade_pairs": 38,
-    "exact": 38,
+    "grade_pairs": 48,
+    "exact": 48,
     "exact_pct": 100.0,
     "kappa_sound": 1.0,
     "disagreements": 0
@@ -83606,12 +83700,12 @@
    "b": "kural:46",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Neelakesi 18 simply sets householders who keep 'தானமொடு சீலம்' beside those who 'செய்வினைகள் நைய முயல்வாரும்', with no claim that one gains what the other cannot. It does not answer Kural 46's 'புறத்தாற்றில் போஒய்ப் பெறுவது எவன்'. The reply is supplied by the link, not by the verse.",
-   "text_issue": "Neelakesi 18.3 has an uncertain division around ‘கல்லடரு ளில்லிடரு’. The distinction between the two groups is clearer than the exact description of departure. | Neelakesi 18.3 admits different divisions around ‘கல்லடரு ளில்லிடரு’. The two groups and the striving in line 4 are clearer. | Neelakesi 18 line 3 (கானமொடு கல்லடரு ளில்லிடரு நீங்கி) has uncertain word division. | 18 flagged uncertain; line 3's division is doubtful. | 18 flagged uncertain",
+   "text_issue": "Neelakesi 18.3 has an uncertain division around ‘கல்லடரு ளில்லிடரு’. The distinction between the two groups is clearer than the exact description of departure. | Neelakesi 18.3 admits different divisions around ‘கல்லடரு ளில்லிடரு’. The two groups and the striving in line 4 are clearer. | Neelakesi 18.3, «கல்லடரு ளில்லிடரு நீங்கி», admits some uncertainty about the departure and setting. Even the proposed division establishes no exclusive access to the wearing away of deeds. | Neelakesi 18 line 3 (கானமொடு கல்லடரு ளில்லிடரு நீங்கி) has uncertain word division. | 18 flagged uncertain; line 3's division is doubtful. | 18 flagged uncertain",
    "chapter": 2,
    "book": "neelakesi",
    "target_book": "kural",
@@ -83637,6 +83731,24 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     },
     {
      "run": "wave5/epic",
@@ -83669,6 +83781,8 @@
    "reasons": [
     "‘புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்’ asks what someone already living virtuously at home would gain by leaving. The other poet praises household ‘தானமொடு சீலம்’ and describes others striving for ‘செய்வினைக ணைய’, but never says that wearing down deeds is beyond the householder’s reach.",
     "The couplet asks ‘புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்’ specifically of someone already living by virtue at home. The narrator sets the householders' ‘தானமொடு சீலமவை’ alongside the others' effort ‘செய்வினைக ணையமுயல் வாரும்’, but naming an ascetic aim does not establish that it is beyond a householder's reach.",
+    "The Kural asks «புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்» specifically of someone already living virtuously at home. Neelakesi praises household «தானமொடு சீலம்» alongside people who «செய்வினைக ணையமுயல்», which identifies an aim of their striving. The assertion that a householder cannot attain that aim goes beyond the juxtaposition.",
+    "kural:46 rhetorically challenges the need for renunciation when household life is lived virtuously (அறத்தாற்றின் இல்வாழ்க்கை ஆற்றின் புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்?). neelakesi:18 praises virtuous householders who uphold charity and right conduct (தானமொடு சீலமவை தாங்கிநல மோங்கி), yet places beside them those who leave the troubles of home to strive with knowledge to wear away past deeds (இல்லிடரு நீங்கி ஞானமொடு செய்வினைக ணையமுயல் வாரும்). Naming the wearing away of past deeds as the work of those who leave household impediments genuinely qualifies the Kural's sweeping rhetorical question.",
     "Neelakesi 18 simply sets householders who keep 'தானமொடு சீலம்' beside those who 'செய்வினைகள் நைய முயல்வாரும்', with no claim that one gains what the other cannot. It does not answer Kural 46's 'புறத்தாற்றில் போஒய்ப் பெறுவது எவன்'. The reply is supplied by the link, not by the verse.",
     "Neelakesi 18 sets householders who keep giving and conduct (தானமொடு சீலம்) beside those who leave home to wear down their deeds (செய்வினைகள் நைய முயல்வாரும்), without ranking them or replying to anyone. Reading it as an answer to Kural 46's புறத்தாற்றில் போஒய்ப் பெறுவது எவன், naming a gain the household cannot give, puts a claim in the verse it does not make.",
     "46 asks what is gained by going the outside way; Neelakesi 18 names those who leave the forest and stony troubles and strive to wear away deeds (செய்வினைகள் நைய முயல்வாரும்) beside the householders of gift and virtue (தானமொடு சீலம்). The poet gives a gain the household does not."
@@ -92430,12 +92544,12 @@
    "b": "neelakesi:256",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Both verses do attack சருவம் துக்கம், one as a monk's grumble and one (இறுதி இஃது துன்பமே இன்பம் இல் ஆயினால் ... தீப்புகாய்) as removing any reason for conduct. But 556 draws its consequence from the doctrine, not from 256, so 'develops' only records that the poet makes the same attack twice.",
-   "text_issue": null,
+   "text_issue": "Neelakesi 256, line 2. The particulars of the complaint are unclear, but the refrain and the concluding generalization are legible.",
    "chapter": 25,
    "book": "neelakesi",
    "target_book": "neelakesi",
@@ -92444,6 +92558,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -92464,6 +92596,8 @@
     }
    ],
    "reasons": [
+    "In 256 Neelakesi piles up complaints, including the «பேனறாக் கூறை», until repeated «துக்கம் துக்கம்» yields the caricatured conclusion «சருவ்வந் துக்கம்». In 556 she grants «துன்பமே யின்பமில் லாயினாற்» for the sake of challenging her opponent about guarding conduct and about his preference for shade over fire. The second attack tests what reason for choosing an action would survive the first attack's conclusion.",
+    "Both verses belong to Neelakesi's anti-Buddhist polemic against the teaching that all is suffering: in 256 (Arkkachandra debate) she parodies சருவ்வந் துக்கம் as a monk's petty grumbling over a stinking louse-ridden robe and an unobtainable prawn (பேனறாக் கூறை... கூனிறாக் கண்டாலுங் கொள்ளமுடியாதேற் றுக்கந் துக்கம்), and in 556 (debate with the Buddha) she escalates the attack into a practical reductio—if the end is only suffering with no joy (இறுதியிஃறுன்பமே இன்பமில்லாயினால்), he should stop teaching and guarding conduct and step into fire instead of seeking shade (உறுதிகூறல்லொழி ஒழுக்கங்காத்தல்லொழி... சிறிதுநீ தீப்புகாய் சேர்வதென்னைந்நிழல்). The note properly attributes both attacks to Neelakesi without treating the parody as Buddhist belief, and the obscurity in line 2 of 256 does not affect the link.",
     "Both verses do attack சருவம் துக்கம், one as a monk's grumble and one (இறுதி இஃது துன்பமே இன்பம் இல் ஆயினால் ... தீப்புகாய்) as removing any reason for conduct. But 556 draws its consequence from the doctrine, not from 256, so 'develops' only records that the poet makes the same attack twice.",
     "Both verses attack the same thesis, 256 by parody (சருவம் துக்கம்) and 556 by consequence: if there is no joy, stop counselling and keeping conduct and walk into fire (உறுதிகூறல் ஒழி ஒழுக்கம் காத்தல் ஒழி ... தீப்புகாய்). The pairing records a repeated attack in two tones, which is thin as a link. It answers or reverses nothing."
    ],
@@ -326710,6 +326844,1370 @@
    "within_group": false
   },
   {
+   "a": "bharathi:gnana:10",
+   "b": "tirumanthiram:2363",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Tirumular moves from «பொறிவாய் ஒழிந்து» through knowing within things to «சிவனும் ஆமே». Bharathi brings «சுத்த அறிவே சிவமென்று» to people seeking many gods and asks how they can take one «நாமத்தை» for the truth when many names belong to one reality. That gives the identification a consequence for how the hearer understands worship.",
+   "text_issue": "Tirumanthiram 2363, lines 2–4. The subject may be the liberated knower identified with Siva or Siva himself. Either reading supports the identification on which the link depends.",
+   "chapter": 2,
+   "book": "bharathi",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Tirumular moves from «பொறிவாய் ஒழிந்து» through knowing within things to «சிவனும் ஆமே». Bharathi brings «சுத்த அறிவே சிவமென்று» to people seeking many gods and asks how they can take one «நாமத்தை» for the truth when many names belong to one reality. That gives the identification a consequence for how the hearer understands worship.",
+    "Tirumanthiram 2363 identifies Siva with dense awareness standing within things when sense activity ceases (பொறிவாய் ஒழிந்து... அறிவாய் அவற்றினுள் தானாய் அறிவின் செறிவாகி நின்றவன் சிவனும் ஆமே)—a point that holds whether the grammatical subject is Siva or the liberated soul becoming Siva. Bharathi develops this identification (சுத்த அறிவே சிவமென்று கூறுஞ் சுருதிகள்) into a polemical test of worship against hearers who multiply deities and mistake a single form or name for the sole truth (நாமம்பல் கோடியொர் உண்மைக் குளவென்று... ஆங்கோர் நாமத்தை நீருண்மை யென்று கொள்வீரென்றந் நான்மறை கண்டிலதே)."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:gnana:6",
+   "b": "kural:664",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural calls «சொல்லிய வண்ணம் செயல்» difficult for someone who can readily say what to do. Addressing Parasakti, Bharathi's speaker credits the teaching to «முன்னை முனிவர்» and asks how even «முற்றுமுணர்ந்த பின்னும்» one can lack «தன்னை வென்றாளும் திறமை». The difficulty persists for someone who has understood the instruction and must carry it out on themself.",
+   "text_issue": null,
+   "chapter": 2,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural calls «சொல்லிய வண்ணம் செயல்» difficult for someone who can readily say what to do. Addressing Parasakti, Bharathi's speaker credits the teaching to «முன்னை முனிவர்» and asks how even «முற்றுமுணர்ந்த பின்னும்» one can lack «தன்னை வென்றாளும் திறமை». The difficulty persists for someone who has understood the instruction and must carry it out on themself.",
+    "Kural 664 contrasts the ease of speaking with the difficulty of acting as spoken (சொல்லுதல் யார்க்கும் எளிய அரியவாம் சொல்லிய வண்ணம் செயல்). Bharathi carries this practical gap a step further by starting not from mere speech but from full comprehension of the sages' teaching (முன்னை முனிவர் உரைத்த மறைப் பொருள் முற்றுமுணர்ந்த பின்னும்) and applying it reflexively to self-mastery (தன்னை வென்றாளும் திறமை பெறாதிங்கு தாழ்வுற்று நிற்போமோ)."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:gnana:7",
+   "b": "thiruppugazh:82",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Thiruppugazh follows the elephant's «மூல மென்ற» cry with Mukunda's discus throw and turns the account into an address to Murugan through «முகுந்தன் மருகோனே». Bharathi addresses «காலா», recalls the elephant's cry, and calls its attacker «நின்றன் முதலை» before asking whether Death has forgotten its fate. The first speaker praises his listener's kinship and the second taunts his listener with a defeat.",
+   "text_issue": null,
+   "chapter": 2,
+   "book": "bharathi",
+   "target_book": "thiruppugazh",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Thiruppugazh follows the elephant's «மூல மென்ற» cry with Mukunda's discus throw and turns the account into an address to Murugan through «முகுந்தன் மருகோனே». Bharathi addresses «காலா», recalls the elephant's cry, and calls its attacker «நின்றன் முதலை» before asking whether Death has forgotten its fate. The first speaker praises his listener's kinship and the second taunts his listener with a defeat.",
+    "Both verses invoke the rescue of the elephant crying 'Mula/Adimula' from the crocodile, but put the episode to sharply different uses depending on whom the speaker addresses. In thiruppugazh:82 the praise of Mukunda hurling his discus at the crocodile (வாரண மூல மென்ற போதினி லாழி கொண்டு வாவியின் மாடி டங்கர் பாழ்பட வேயெ றிந்த) serves to exalt Murugan as Vishnu's nephew (முகுந்தன் மருகோனே), whereas bharathi:gnana:7 addresses Death directly and assigns the crocodile to him (நின்றன் முதலைக்கு நேர்ந்ததை மறந்தாயோ கெட்ட மூடனே? அட காலா) in order to mock and defy him. Both readings and the specific point in Teaches hold."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:gnana:11",
+   "b": "kural:280",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Bharathi tells «தம்பி» that «சடைவேண்டா» and specifies the sufficient act in «சிவமொன்றே யுள்ளதெனச் சிந்தைசெய்தாற் போதுமடா». The Kural dispenses with shaving and growing hair on the condition «உலகம் பழித்தது ஒழித்து விடின்». The same outward mark becomes dispensable through contemplation for one hearer and through a change in conduct for the other.",
+   "text_issue": null,
+   "chapter": 3,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Bharathi tells «தம்பி» that «சடைவேண்டா» and specifies the sufficient act in «சிவமொன்றே யுள்ளதெனச் சிந்தைசெய்தாற் போதுமடா». The Kural dispenses with shaving and growing hair on the condition «உலகம் பழித்தது ஒழித்து விடின்». The same outward mark becomes dispensable through contemplation for one hearer and through a change in conduct for the other.",
+    "The same relation—an external ascetic marker of hair declared unnecessary when a substantive criterion is met—operates across two distinct domains. Bharathi dismisses matted locks in the contemplative domain of realizing Siva (காற்றைச் சடைவேண்டா பாவித்தல் போதும் பரமநிலை யெய்துதற்கே; சிவமொன்றே யுள்ளதெனச் சிந்தைசெய்தாற் போதுமடா), while Kural 280 dismisses shaving or growing hair in the ethical domain of abstaining from conduct the world condemns (மழித்தலும் நீட்டலும் வேண்டா உலகம் பழித்தது ஒழித்து விடின்)."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:gnana:16",
+   "b": "kural:298",
+   "type": "same_image",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": "agrees",
+   "teaches_holds": false,
+   "reason": "The two passages do not actually share the same physical image: bharathi:gnana:16 pairs hand-wiping a leaf with wiping the mind-house by truth (ஏட்டைத் துடைப்பது கையாலே-மன வீட்டைத் துடைப்பது மெய்யாலே), whereas kural:298 pairs outer purity by water with inner purity seen through truthfulness (புறள்தூய்மை நீரான் அமையும் அகந்தூய்மை வாய்மையால் காணப் படும்). The note also stretches காணப் படும் ('is seen/known') into truthful speech 'cleansing' the interior, and Teaches adds little beyond paraphrasing that a house can be pictured as a wiped surface. A shared ethical claim about truth and inward purity survives, making agrees a better fit.",
+   "text_issue": null,
+   "chapter": 4,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    }
+   ],
+   "reasons": [
+    "The Kural pairs «நீரான் அமையும்» with «வாய்மையால் காணப் படும்», so bodily washing supplies an outward counterpart for inward purity discernible through truthful speech. Bharathi repeats «துடைப்பது» for the hand wiping a leaf and truth wiping the mind's house. The song makes truth's cleaning action explicit where the couplet also allows truthfulness to be the sign by which purity is known.",
+    "The two passages do not actually share the same physical image: bharathi:gnana:16 pairs hand-wiping a leaf with wiping the mind-house by truth (ஏட்டைத் துடைப்பது கையாலே-மன வீட்டைத் துடைப்பது மெய்யாலே), whereas kural:298 pairs outer purity by water with inner purity seen through truthfulness (புறள்தூய்மை நீரான் அமையும் அகந்தூய்மை வாய்மையால் காணப் படும்). The note also stretches காணப் படும் ('is seen/known') into truthful speech 'cleansing' the interior, and Teaches adds little beyond paraphrasing that a house can be pictured as a wiped surface. A shared ethical claim about truth and inward purity survives, making agrees a better fit."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:gnana:19",
+   "b": "kural:1031",
+   "type": "tension",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Bharathi explicitly imagines «மானுடர் உழாவிடினும்» under the condition «வானுலகு நீர்தருமேல்», then tells people «உணவியற்கை கொடுக்கும்». The Kural makes «ஏர்ப் பின்னது உலகம்» the reason farming is foremost even at the cost of toil. On the question of whether people need cultivators for their food when rain is available, the two speakers give conflicting answers.",
+   "text_issue": null,
+   "chapter": 4,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Bharathi explicitly imagines «மானுடர் உழாவிடினும்» under the condition «வானுலகு நீர்தருமேல்», then tells people «உணவியற்கை கொடுக்கும்». The Kural makes «ஏர்ப் பின்னது உலகம்» the reason farming is foremost even at the cost of toil. On the question of whether people need cultivators for their food when rain is available, the two speakers give conflicting answers.",
+    "The two passages give directly incompatible answers to whether human sustenance requires the toil of ploughing. Bharathi imagines grain abounding under rainfall even if humans stop ploughing, sowing, and irrigating (மானுடர் உழாவிடினும்... வானுலகு நீர்தருமேல்... நெற்கள்புற்கள் மலிந்திருக்கும்) and tells humanity to cease toiling because nature gives food (பாடுபடல்வேண்டா... உணவியற்கை கொடுக்கும்), whereas Kural 1031 asserts that the whole world depends on the plough and that farming, though toilsome, is foremost (சுழன்றும்ஏர்ப் பின்னது உலகம் அதனால் உழந்தும் உழவே தலை)."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:gnana:21",
+   "b": "arutpa:4787",
+   "type": "parallel_domain",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": "same_image",
+   "teaches_holds": true,
+   "reason": "Both poems personify the wandering mind within the same problem of spiritual self-government. Bharathi addresses it as «பேயா யுழலுஞ் சிறுமனமே» and declares «நினது தலைவன் யானேகாண்», while the Arutpa singer tells the giver of compassion how he went along with the «மனக்குரங்கை» until «இளைத்துக் களைத்தேன்». The change in who directs whom is precise, though the two speakers inhabit the same domain.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "bharathi",
+   "target_book": "arutpa",
+   "group_a": "modern",
+   "group_b": "modern",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Both poems personify the wandering mind within the same problem of spiritual self-government. Bharathi addresses it as «பேயா யுழலுஞ் சிறுமனமே» and declares «நினது தலைவன் யானேகாண்», while the Arutpa singer tells the giver of compassion how he went along with the «மனக்குரங்கை» until «இளைத்துக் களைத்தேன்». The change in who directs whom is precise, though the two speakers inhabit the same domain.",
+    "Both poems inhabit the same domain of devotional self-discipline over a wandering mind, not two parallel domains. In bharathi:gnana:21 the speaker asserts authority over his ghost-like little mind and orders it to submit (நினது தலைவன் யானேகாண் ... அடங்கி உய்யுதியால்), while in arutpa:4787 the speaker confesses that not knowing how to subdue his mind-monkey left him following it to exhaustion in darkness (மனக்குரங்கை அடக்கத் தெரியா ததனொடுசேர்ந் திருணா டனைத்தும் சுழன்றுசுழன் றிளைத்துக் களைத்தேன்). They share the underlying premise that the wandering mind must be mastered rather than followed (agrees), and the contrast drawn in Teaches is faithful and illuminating."
+   ],
+   "within_group": true
+  },
+  {
+   "a": "bharathi:gnana:22",
+   "b": "tirumanthiram:2596",
+   "type": "qualifies",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": "agrees",
+   "teaches_holds": false,
+   "reason": "Both verses share a clear point of agreement: knowing worldly particulars without knowing the Self or all-knowing awareness falls short (தன்னை யறியாய்... சகத்தின் விதிகளைத் தனித்தனி அறிவாய், பொதுநிலை அறியாய், பொருளையுங் காணாய் in Bharathi lines 26-30; எல்லாம் அறியும் அறிவு தனைவிட்டு எல்லாம் அறிந்தும் இலாபமங் கில்லை in Tirumanthiram 2596). QUALIFIES does not hold because Bharathi presents piecemeal knowledge of worldly laws as part of the mind's deficiency rather than as a valued exception to Tirumular's denial of gain; what Bharathi values in lines 17-21 is the mind's love and sensory mediation (கண்ணினோர் கண்ணாய், காதின் காதாய்), not its piecemeal grasp of rules.",
+   "text_issue": "Tirumanthiram 2596, lines 3–4. The force of the conditional «நானென்னில்» is open. The comparison rests on the judgment of gain in lines 1–2.",
+   "chapter": 5,
+   "book": "bharathi",
+   "target_book": "tirumanthiram",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    }
+   ],
+   "reasons": [
+    "Tirumular's «எல்லாம் அறிந்தும் இலாபமங் கில்லை» questions the gain of knowing everything while overlooking the awareness that knows. Bharathi addresses a mind of which both «தன்னை யறியாய்» and «சகத்தின் விதிகளைத் தனித்தனி அறிவாய்» are true. Calling it «கண்ணினோர் கண்ணாய்,காதின் காதாய்» identifies a practical value the speaker can acknowledge even while judging its self-knowledge deficient.",
+    "Both verses share a clear point of agreement: knowing worldly particulars without knowing the Self or all-knowing awareness falls short (தன்னை யறியாய்... சகத்தின் விதிகளைத் தனித்தனி அறிவாய், பொதுநிலை அறியாய், பொருளையுங் காணாய் in Bharathi lines 26-30; எல்லாம் அறியும் அறிவு தனைவிட்டு எல்லாம் அறிந்தும் இலாபமங் கில்லை in Tirumanthiram 2596). QUALIFIES does not hold because Bharathi presents piecemeal knowledge of worldly laws as part of the mind's deficiency rather than as a valued exception to Tirumular's denial of gain; what Bharathi values in lines 17-21 is the mind's love and sensory mediation (கண்ணினோர் கண்ணாய், காதின் காதாய்), not its piecemeal grasp of rules."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:gnana:23",
+   "b": "kural:204",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural's «பிறன்கேடு சூழற்க» warns the plotter that அறம் will turn the same plotting against its author. Bharathi recalls «தாழ்வு பிறர்க்கெண்ணத் தானழிவான்» to the heart and then asks it to honour even «தின்ன வரும்புலி». The assertion that the Mother has taken «அவ்வுரு» gives the heart a reason for active reverence beyond fear of bringing ruin on itself.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural's «பிறன்கேடு சூழற்க» warns the plotter that அறம் will turn the same plotting against its author. Bharathi recalls «தாழ்வு பிறர்க்கெண்ணத் தானழிவான்» to the heart and then asks it to honour even «தின்ன வரும்புலி». The assertion that the Mother has taken «அவ்வுரு» gives the heart a reason for active reverence beyond fear of bringing ruin on itself.",
+    "Kural 204 forbids plotting another's ruin because aram turns the plot back upon the plotter (மறந்தும் பிறன்கேடு சூழற்க சூழின் அறஞ்சூழம் சூழ்ந்தவன் கேடு). Bharathi explicitly incorporates this warning as one step in counselling the heart to show mercy to an enemy (தாழ்வு பிறர்க்கெண்ணத் தானழிவா னென்ற சாத்திரங் கேளாயோ in lines 19-20), then carries the ethic further into positive love and worship by bidding the heart honour Mother Parasakti in the very tiger advancing to devour it (தின்ன வரும்புலி தன்னையும் அன்பொடு சிந்தையிற் போற்றிடுவாய்... அன்னை பராசக்தி யவ்வுரு வாயினள் அவளைக் கும்பிடுவாய்)."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:gnana:24",
+   "b": "siddhar:3",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Siddhar's «கருணை வெள்ளம் தேக்குவதும் எக்காலம்» puts the storing of compassion inside a question about when he will attain it. Bharathi first pictures immersion in «தண்ணருள்», then points his mind to the honey sluice already open «இங்கு» and joins it in «தேக்கித் திரிவ மடா». The shared verb makes the change from longing to invitation audible.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "bharathi",
+   "target_book": "siddhar",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Siddhar's «கருணை வெள்ளம் தேக்குவதும் எக்காலம்» puts the storing of compassion inside a question about when he will attain it. Bharathi first pictures immersion in «தண்ணருள்», then points his mind to the honey sluice already open «இங்கு» and joins it in «தேக்கித் திரிவ மடா». The shared verb makes the change from longing to invitation audible.",
+    "Both passages use the hydraulic verb தேக்கு for impounding or gathering a spiritual flow: siddhar:3 asks when, in Siva-yogic stillness, the speaker will dam up the flood of compassion (தேங்காக் கருணை வெள்ளம் தேக்குவதும் எக்காலம்?), while bharathi:gnana:24 moves from immersion in cool grace (வெள்ள மெனப்பொழி தண்ணரு ளாழ்ந்தபின்) to inviting the mind to gather from an opened honey sluice right now (தேன்மடை யிங்கு திறந்தது கண்டு தேக்கித் திரிவ மடா). Although Bharathi addresses his mind (மனமே) rather than offering a prayer and the shift in timing lies in எக்காலம் versus இங்கு திறந்தது கண்டு rather than the verb alone, the shared figure and the contrast between deferred solitary longing and present shared gathering hold."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:gnana:25",
+   "b": "purananuru:243",
+   "type": "qualifies",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The old speaker remembers both decorating a «பாவை» and diving for sand, then asks «யாண்டுண்டு கொல்லோ» from his present dependence on a staff. Bharathi addresses those who have lost childhood and promises «இழந்தநல் லின்பங்கள் மீட்குறலாம்» on a visit to «கற்பனை நகரினுக்கே», where dolls become princesses. The qualification concerns which joys an adult can recover through play while physical youth remains past.",
+   "text_issue": null,
+   "chapter": 5,
+   "book": "bharathi",
+   "target_book": "purananuru",
+   "group_a": "modern",
+   "group_b": "ettuthogai_puram",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The old speaker remembers both decorating a «பாவை» and diving for sand, then asks «யாண்டுண்டு கொல்லோ» from his present dependence on a staff. Bharathi addresses those who have lost childhood and promises «இழந்தநல் லின்பங்கள் மீட்குறலாம்» on a visit to «கற்பனை நகரினுக்கே», where dolls become princesses. The qualification concerns which joys an adult can recover through play while physical youth remains past.",
+    "In purananuru:243 the trembling old man recalls both adorning a sand doll (திணிமணல் செய்வுறு பாவைக்கு கொய்பூத் தைஇ) and diving deep to bring up sand (குளித்துமணற் கொண்ட கல்லா இளமை), asking despairingly where that youth has gone (யாண்டுண்டு கொல்லோ). bharathi:gnana:25 qualifies that sense of total loss by inviting those who have lost childhood (பிள்ளைப் பிராயத்தை இழந்தீரே! நீர் பின்னுமந் நிலைபெற வேண்டீரோ?) to recover the imaginative joys of play—where dolls are queens and toys come alive—in Imagination City (இழந்தநல் லின்பங்கள் மீட்குறலாம் நீர் ஏகுதிர் கற்பனை நகரினுக்கே). The narrower imaginative recovery accurately qualifies the bodily loss lamented in Purananuru."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:1",
+   "b": "kural:784",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural makes forceful intervention «மிகுதிக்கண்» one purpose of friendship. Arjuna places Kannan's blow at the moment of «உள்ளத்தி லேகரு வங்கொண்ட» pride, and his earlier «நான்சொல்லும் முன்னுணர் வான்» independently shows how soon this friend can perceive an intention. Bharathi thus shows what intimate knowledge lets a correcting friend reach.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural makes forceful intervention «மிகுதிக்கண்» one purpose of friendship. Arjuna places Kannan's blow at the moment of «உள்ளத்தி லேகரு வங்கொண்ட» pride, and his earlier «நான்சொல்லும் முன்னுணர் வான்» independently shows how soon this friend can perceive an intention. Bharathi thus shows what intimate knowledge lets a correcting friend reach.",
+    "kural:784 defines friendship's purpose as stepping forward to rebuke sharply when a friend oversteps (மிகுதிக்கண் மேற்செனறு இடித்தற் பொருட்டு). bharathi:kannan:1 carries this corrective office inward through Kannan's mind-reading intimacy with Arjuna: just as he perceives an unspoken wish (நான்சொல்லும் முன்னுணர் வான்), he strikes hard whenever pride arises inside the heart (உள்ளத்தி லேகரு வங்கொண்ட போதினில் ஓங்கி யடித் திடுவான்). Both texts support the claimed progression and the insight in Teaches."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:3",
+   "b": "kural:972",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural sets «பிறப்பொக்கும்» alongside the distinction arising from «செய்தொழில் வேற்றுமை». The child attributes excellence to «சீலம் அறிவு கருமம்» and reports the father's judgment that burning the «போலிச் சுவடி» which rank people by appearance and birth would benefit everyone. That judgment applies the criterion to the documents that perpetuate the ranking.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural sets «பிறப்பொக்கும்» alongside the distinction arising from «செய்தொழில் வேற்றுமை». The child attributes excellence to «சீலம் அறிவு கருமம்» and reports the father's judgment that burning the «போலிச் சுவடி» which rank people by appearance and birth would benefit everyone. That judgment applies the criterion to the documents that perpetuate the ranking.",
+    "Kural 972 establishes that birth is equal for all living beings while distinction rests on difference in work (பிறப்பொக்கும் எல்லா உயிர்க்கும் சிறப்பொவ்வா செய்தொழில் வேற்றுமை யான்). Bharathi develops this principle in the child's report of his father's rule by expanding the criterion to conduct, knowledge, and action (சீலம் அறிவு கருமம் இவை சிறந்தவர்) and turning it into an explicit reformist call to burn texts that assign high and low rank by birth and dress (வேடத்திற் பிறப்பினில் விதிப்பனவாம் போலிச் சுவடியை யெல்லாம் இன்று பொசுக்கிவிட்டால் எவர்க்கும் நன்மையுண்டென்பான்)."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:5",
+   "b": "kural:490",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural gives its hearer two timings through the heron, «கூம்பும் பருவத்து» for stillness and «குத்தொக்க சீர்த்த இடத்து» for the strike. Kannan's followers experience the wait as «இழந்த நாட்கள்», and the singer quotes others calling him «அஞ்சினோன்» before the single instant of «சக்கரத்தை யெடுப்பது». The song supplies the onlookers' cost and their opportunity to misread the delay.",
+   "text_issue": null,
+   "chapter": 6,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural gives its hearer two timings through the heron, «கூம்பும் பருவத்து» for stillness and «குத்தொக்க சீர்த்த இடத்து» for the strike. Kannan's followers experience the wait as «இழந்த நாட்கள்», and the singer quotes others calling him «அஞ்சினோன்» before the single instant of «சக்கரத்தை யெடுப்பது». The song supplies the onlookers' cost and their opportunity to misread the delay.",
+    "The same two-stage sequence—prolonged, motionless restraint followed by an instant strike at the ripe moment—operates in kural:490's heron-hunting maxim (கொக்கொக்க கூம்பும் பருவத்து மற்றதன் குத்தொக்க சீர்த்த இடத்து) and in bharathi:kannan:5's devotional portrait of Kannan as king, who waits through years of scorn (வீரமி லாதவன், அஞ்சினோன்; பதுங்கி வளருவான்) before lifting his discus in a single instant (காலம் வந்துகை கூடுமப் போதில் ... சக்கரத்தை யெடுப்ப தொருகணம்). Although kural:490 does not explicitly name a ruler in the couplet itself, the comparative insight about how strategic waiting looks like cowardice to subjects enduring the delay is well earned."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:10",
+   "b": "kural:1218",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The Kural follows one already recognized lover from «தோள்மேலர்» in sleep to «நெஞ்சத்தர்» at waking. Bharathi's woman tells her confidante that «எவனோ» touched her, remembers the coolness where his hand rested, and only after «எண்ணி யெண்ணிப் பார்த்தேன்» sees «கண்ணன் திருவுருவம்». The inward trace of dream contact becomes a clue to identity.",
+   "text_issue": null,
+   "chapter": 7,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural follows one already recognized lover from «தோள்மேலர்» in sleep to «நெஞ்சத்தர்» at waking. Bharathi's woman tells her confidante that «எவனோ» touched her, remembers the coolness where his hand rested, and only after «எண்ணி யெண்ணிப் பார்த்தேன்» sees «கண்ணன் திருவுருவம்». The inward trace of dream contact becomes a clue to identity.",
+    "Both poems use the distinctive figure of a beloved present physically in sleep/dream who vanishes into the heart or mind upon waking. In kural:1218 the woman already knows who shifts from her shoulder in sleep to her heart on waking (துஞ்சுங்கால் தோள்மேலர் ஆகி விழிக்குங்கால் நெஞ்சத்தர் ஆவர் விரைந்து), whereas in bharathi:kannan:10 an unknown visitor touches her in a dream and disappears when she wakes (எவனோ என்னகந் தொட்டு விட்டான்; மேனி மறைந்து விட்டான்; மனதில் மட்டிலுமே புதிதோர் மகிழ்ச்சி), leaving a lingering coolness and peace through which she recognizes Kannan (கண்ணன் திருவுருவம் அங்ஙனே கண்ணின் முன் நின்றதடீ). The image and the shift from known lover to recognition through feeling hold clearly."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:8",
+   "b": "kural:66",
+   "type": "develops",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": false,
+   "reason": "The Kural's «மழலைச்சொல் கேளா தவர்» makes hearing one's child the missing experience in a judgment of musical sweetness. Bharathi takes that experience further in «சொல்லு மழலையிலே ... துன்பங்கள் தீர்த்திடு வாய்», where babble relieves suffering. The specific effect on the parent's temper belongs to the child's smile in «முல்லைச் சிரிப்பாலே ... மூர்க்கந் தவிர்த்திடு வாய்».",
+   "text_issue": null,
+   "chapter": 7,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    }
+   ],
+   "reasons": [
+    "The Kural's «மழலைச்சொல் கேளா தவர்» makes hearing one's child the missing experience in a judgment of musical sweetness. Bharathi takes that experience further in «சொல்லு மழலையிலே ... துன்பங்கள் தீர்த்திடு வாய்», where babble relieves suffering. The specific effect on the parent's temper belongs to the child's smile in «முல்லைச் சிரிப்பாலே ... மூர்க்கந் தவிர்த்திடு வாய்».",
+    "Both texts use மழலை for a child's prattle: kural:66 implies its sweetness surpasses flute and lute (மழலைச்சொல் கேளா தவர்), and bharathi:kannan:8 says the child's prattle dispels troubles (சொல்லு மழலையிலே துன்பங்கள் தீர்த்திடு வாய்). However, Teaches misattributes the calming of the parent's temper to the child's speech, whereas lines 31-32 explicitly credit calming the parent's anger/fierceness to her jasmine smile (முல்லைச் சிரிப்பாலே எனது மூர்க்கந் தவிர்த்திடு வாய்). The remaining link across two lines of a forty-line song is slight."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:11",
+   "b": "akananuru:122",
+   "type": "parallel_domain",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Both poems accurately depict a woman seeking quiet past her mother and household for a secret night meeting (Bharathi's அன்னை ஒருத்தியுண் டென்பதையும் and வீடு செல்வீர் vs. Akananuru's வல்லுரைக் கடுஞ்சொல் அன்னை துஞ்சாள் and எல்லாம் மடிந்த காலை... அவர்வா ரலரே). However, PARALLEL_DOMAIN does not fit because both occupy the same secret-tryst love domain rather than two distinct domains, and they contrast opposite outcomes (கண்ணன் காத்திருக்கின்றான் vs. அவர்வா ரலரே) rather than running the same sequence across domains. The comparative observation in Teaches still holds from the two texts.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "bharathi",
+   "target_book": "akananuru",
+   "group_a": "modern",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The woman tells her noisy companions «வீடு செல்வீர்», and once they leave she reveals why their departure matters to her in «கண்ணன் காத்திருக்கின்றான்». The girl addressing «தோழி» follows each obstacle from «அன்னை துஞ்சாள்» to the one occasion when «எல்லாம் மடிந்த» and «அவர்வா ரலரே». Both meetings require privacy, but only the first woman can count on her lover being there when she secures it.",
+    "Both poems accurately depict a woman seeking quiet past her mother and household for a secret night meeting (Bharathi's அன்னை ஒருத்தியுண் டென்பதையும் and வீடு செல்வீர் vs. Akananuru's வல்லுரைக் கடுஞ்சொல் அன்னை துஞ்சாள் and எல்லாம் மடிந்த காலை... அவர்வா ரலரே). However, PARALLEL_DOMAIN does not fit because both occupy the same secret-tryst love domain rather than two distinct domains, and they contrast opposite outcomes (கண்ணன் காத்திருக்கின்றான் vs. அவர்வா ரலரே) rather than running the same sequence across domains. The comparative observation in Teaches still holds from the two texts."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:12",
+   "b": "prabandham:1618-1627",
+   "type": "agrees",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": "parallel_domain",
+   "teaches_holds": true,
+   "reason": "Rather than stating an explicit proposition in both passages, member 3 of prabandham:1618-1627 narrates a mythic deed—Vishnu relieving the elephant's distress when it cries சோதீ while seized by the crocodile (நெஞ்சிடர்தீர்த் தருளியவென் நிமலன் காண்மின்)—while bharathi:kannan:12 dramatizes a woman crying out to Kannan when accosted by a forest hunter and blessing his saving grace after waking (அட கண்ணா! வென்றலறி வீழ்ந்தேன் ... என தபயக் குரலில் எனை வாழ்விக்க வந்தஅருள் வாழி). This is a parallel peril-cry-rescue sequence across two domains (first-person dramatic peril vs. third-person mythic shrine praise) rather than an agreed proposition. Even so, the comparative contrast in Teaches between pointing worshippers to a past rescue (காண்மின்) and testifying from inside a crisis without knowing the assailant's fate (வேடனெங்கு போனான்?) is true and perceptive.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "bharathi",
+   "target_book": "prabandham",
+   "group_a": "modern",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "parallel_domain",
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Member 3 places the elephant's «சோதீ» before «நெஞ்சிடர்தீர்த் தருளியவென் நிமலன் காண்மின்», inviting others to see the lord who answered its distress. The woman cries «கண்ணா», sees him as consciousness returns and blesses «எனை வாழ்விக்க வந்தஅருள்». She can attest to that answer while still asking «வேடனெங்கு போனான்?»",
+    "Rather than stating an explicit proposition in both passages, member 3 of prabandham:1618-1627 narrates a mythic deed—Vishnu relieving the elephant's distress when it cries சோதீ while seized by the crocodile (நெஞ்சிடர்தீர்த் தருளியவென் நிமலன் காண்மின்)—while bharathi:kannan:12 dramatizes a woman crying out to Kannan when accosted by a forest hunter and blessing his saving grace after waking (அட கண்ணா! வென்றலறி வீழ்ந்தேன் ... என தபயக் குரலில் எனை வாழ்விக்க வந்தஅருள் வாழி). This is a parallel peril-cry-rescue sequence across two domains (first-person dramatic peril vs. third-person mythic shrine praise) rather than an agreed proposition. Even so, the comparative contrast in Teaches between pointing worshippers to a past rescue (காண்மின்) and testifying from inside a crisis without knowing the assailant's fate (வேடனெங்கு போனான்?) is true and perceptive."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:13",
+   "b": "prabandham:3420-3430",
+   "type": "parallel_domain",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The readings are faithful: in Prabandham 3420-3430 member 10 the woman asks paired swans to inform Kannan privately (மந்திரத் தொன்றுணர்த்தி) and bring back his replies daily (உரையீர்வைகல் மறுமாற்றங்களே), while Bharathi's woman sends her friend for one decisive answer today (தீர ஒருசொலின்று கேட்டு வந்திட்டால்) so they can decide what to do next (எண்ண முரைத்துவிடில்... பின்னர் ஏதெனிலுஞ் செய்வமடி), threatening public drum proclamation (தூற்றி நகர்முரசு சாற்றுவ னென்றே). Yet PARALLEL_DOMAIN fails because both poems belong to the exact same domain of bridal devotion using the nayaki-messenger convention to Kannan. Even without a cross-domain parallel, the contrast in Teaches is well supported.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "bharathi",
+   "target_book": "prabandham",
+   "group_a": "modern",
+   "group_b": "prabandham",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The woman tells தங்கம் to relay her threat of a «நகர்முரசு» and asks for «தீர ஒருசொலின்று», an answer on which she can act. The other woman asks the paired «அன்னங்காள்» to describe her distress privately and report «வைகல் மறுமாற்றங்களே». The return journey serves a decision in the first errand and recurring contact in the second.",
+    "The readings are faithful: in Prabandham 3420-3430 member 10 the woman asks paired swans to inform Kannan privately (மந்திரத் தொன்றுணர்த்தி) and bring back his replies daily (உரையீர்வைகல் மறுமாற்றங்களே), while Bharathi's woman sends her friend for one decisive answer today (தீர ஒருசொலின்று கேட்டு வந்திட்டால்) so they can decide what to do next (எண்ண முரைத்துவிடில்... பின்னர் ஏதெனிலுஞ் செய்வமடி), threatening public drum proclamation (தூற்றி நகர்முரசு சாற்றுவ னென்றே). Yet PARALLEL_DOMAIN fails because both poems belong to the exact same domain of bridal devotion using the nayaki-messenger convention to Kannan. Even without a cross-domain parallel, the contrast in Teaches is well supported."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:14",
+   "b": "arutpa:pathigam:2.23",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Arutpa member 7 lets even eyes forget to blink, «இமைப் பதுமறந் தாலும்», while the singer's vow «நான்மற வேனே» holds. The woman tells her friend that a bee forgetting honey exists nowhere, «வைய முழுதுமில்லை தோழி», yet her own memory has lost Kannan's face while «நேச மறக்கவில்லை நெஞ்சம்». The imagined lapses measure the steadfastness of one memory and the strangeness of the other's failure.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "bharathi",
+   "target_book": "arutpa",
+   "group_a": "modern",
+   "group_b": "modern",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Arutpa member 7 lets even eyes forget to blink, «இமைப் பதுமறந் தாலும்», while the singer's vow «நான்மற வேனே» holds. The woman tells her friend that a bee forgetting honey exists nowhere, «வைய முழுதுமில்லை தோழி», yet her own memory has lost Kannan's face while «நேச மறக்கவில்லை நெஞ்சம்». The imagined lapses measure the steadfastness of one memory and the strangeness of the other's failure.",
+    "Both texts deploy lists of impossible natural forgettings across different domains: in bharathi:kannan:14 a lovelorn woman cites a bee forgetting honey, a flower forgetting light, and a crop forgetting the sky (தேனை மறந்திருக்கும் வண்டும் ... வைய முழுதுமில்லை தோழி) to show how uncanny her own loss of Kannan's face is, while in arutpa:pathigam:2.23 member 7 the devotee imagines eyes forgetting to blink (கண்கள் நின்றிமைப் பதுமறந் தாலும்) to measure his unbreakable vow never to forget Namachivaya (நமச்சி வாயத்தை நான்மற வேனே). The parallel structure and the opposite rhetorical work it performs in each domain are accurately identified."
+   ],
+   "within_group": true
+  },
+  {
+   "a": "bharathi:kannan:14",
+   "b": "kural:1171",
+   "type": "parallel_domain",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": "same_image",
+   "teaches_holds": true,
+   "reason": "Both passages operate within the same domain—a woman's love-lament over an absent beloved—rather than two distinct domains, as Teaches itself acknowledges by placing both at opposite ends of a love affair's visual history. What unites them is the distinctive figure of blaming the eyes as culpable agents: in kural:1171 for showing him and causing unending affliction (கண்தாம் கலுழ்வ தெவன்கொலோ தண்டாநோய் தாம்காட்ட யாம்கண் டது), and in bharathi:kannan:14 for losing Kannan's likeness (கண்கள் புரிந்துவிட்ட பாவம் உயிர்க் கண்ண னுருமறக்க லாச்சு). Same_image describes the link accurately, while the comparative observation in Teaches holds.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The Kural's lover challenges the tears of the eyes that first showed her the beloved, «தாம்காட்ட», and thereby brought her to «தண்டாநோய்». In devotional remembrance the woman still praises the god aloud, yet tells her friend «கண்கள் புரிந்துவிட்ட பாவம்» because she can no longer recall his likeness. Each holds her eyes accountable for what their seeing has done to her love, at opposite points in its history.",
+    "Both passages operate within the same domain—a woman's love-lament over an absent beloved—rather than two distinct domains, as Teaches itself acknowledges by placing both at opposite ends of a love affair's visual history. What unites them is the distinctive figure of blaming the eyes as culpable agents: in kural:1171 for showing him and causing unending affliction (கண்தாம் கலுழ்வ தெவன்கொலோ தண்டாநோய் தாம்காட்ட யாம்கண் டது), and in bharathi:kannan:14 for losing Kannan's likeness (கண்கள் புரிந்துவிட்ட பாவம் உயிர்க் கண்ண னுருமறக்க லாச்சு). Same_image describes the link accurately, while the comparative observation in Teaches holds."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:15",
+   "b": "akananuru:389",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Bharathi's woman includes «சார்த்துசெம் பஞ்சுதரும்» in her account of what Kannan habitually brings for her adornment. The Akananuru woman tells her friend «சீறடிப் பஞ்சி ஊட்டியும்», recalling his own act of colouring her feet before revealing «மலைஇறந் தோரே». The dye figures first as a recurring gift and then as the remembered touch of someone now far away.",
+   "text_issue": null,
+   "chapter": 8,
+   "book": "bharathi",
+   "target_book": "akananuru",
+   "group_a": "modern",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Bharathi's woman includes «சார்த்துசெம் பஞ்சுதரும்» in her account of what Kannan habitually brings for her adornment. The Akananuru woman tells her friend «சீறடிப் பஞ்சி ஊட்டியும்», recalling his own act of colouring her feet before revealing «மலைஇறந் தோரே». The dye figures first as a recurring gift and then as the remembered touch of someone now far away.",
+    "Both poems use red cotton-dye for the beloved's feet within a catalogue of intimate adornments: bharathi:kannan:15 lists Kannan's repeated gifts down to foot-dye (தண்டைப் பதங்களுக்கே செம்மை சார்த்துசெம் பஞ்சுதரும்), while akananuru:389 recalls the husband colouring her little feet himself (அஞ்செஞ் சீறடிப் பஞ்சி ஊட்டியும்) before departing across the mountains (மலைஇறந் தோரே). The note accurately registers the shift from ongoing gifts to remembered physical touches, and Teaches captures how the same detail witnesses present assurance in one poem and sharper separation in the other."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:16",
+   "b": "kural:1116",
+   "type": "same_image",
+   "grade": "forced",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": false,
+   "reason": "The two passages share only the generic motif of stars in praising a beloved, not the same distinctive figure: Bharathi compares diamonds on dark-blue silk to midnight stars (பட்டுக் கருநீலப் புடவை பதித்த நல் வயிரம்... நக்ஷத் திரங்களடீ), whereas Kural 1116 personifies stars straying from their places in confusion between the moon and the maiden's face (மதியும் மடந்தை முகனும் அறியா பதியின் கலங்கிய மீன்). Teaches rests on a forced premise ('Changing who looks changes what happens in the sky') because nothing happens in the sky in Bharathi's metaphor for gems on cloth.",
+   "text_issue": null,
+   "chapter": 9,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    }
+   ],
+   "reasons": [
+    "Speaking to Kannamma, the lover identifies the «பதித்த நல் வயிரம்» on her dark silk as midnight «நக்ஷத் திரங்கள்». The Kural's admirer gives the stars the task of looking, and «மதியும் மடந்தை முகனும் அறியா» leaves them bewildered in their places. His ability to identify the stars on her dress makes their loss of bearings in the couplet especially pointed.",
+    "The two passages share only the generic motif of stars in praising a beloved, not the same distinctive figure: Bharathi compares diamonds on dark-blue silk to midnight stars (பட்டுக் கருநீலப் புடவை பதித்த நல் வயிரம்... நக்ஷத் திரங்களடீ), whereas Kural 1116 personifies stars straying from their places in confusion between the moon and the maiden's face (மதியும் மடந்தை முகனும் அறியா பதியின் கலங்கிய மீன்). Teaches rests on a forced premise ('Changing who looks changes what happens in the sky') because nothing happens in the sky in Bharathi's metaphor for gems on cloth."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:17",
+   "b": "akananuru:9",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The returning man asks his heart, «சென்றவென் நெஞ்சே», whether it got there «எம்மினும், விரைந்து» and approached the waiting woman «கண் புதையாக் குறுகி». In Bharathi the man recounts someone actually coming up behind him «கண்ம றைக்கவே». His repeated «அறிந்தேன்» and his naming Kannamma before she uncovers his eyes turn the imagined greeting into a demonstration of recognition by touch and scent.",
+   "text_issue": null,
+   "chapter": 9,
+   "book": "bharathi",
+   "target_book": "akananuru",
+   "group_a": "modern",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The returning man asks his heart, «சென்றவென் நெஞ்சே», whether it got there «எம்மினும், விரைந்து» and approached the waiting woman «கண் புதையாக் குறுகி». In Bharathi the man recounts someone actually coming up behind him «கண்ம றைக்கவே». His repeated «அறிந்தேன்» and his naming Kannamma before she uncovers his eyes turn the imagined greeting into a demonstration of recognition by touch and scent.",
+    "Both evening scenes turn on the specific playful gesture of creeping up to cover the beloved's eyes (கண் புதையாக் குறுகி in Akananuru 9 line 21; என் பின்பு றத்திலே ஆள்வந்து நின்றெனது கண்ம றைக்கவே in Bharathi lines 9-10). Akananuru assigns the gesture to the returning man's heart outrunning his chariot (துஞ்சா செலவின் எம்மினும் விரைந்து... சென்றவென் நெஞ்சே), while Bharathi gives the real gesture to Kannamma so the lover can recognize her blind by touch, scent, joy, and heartbeats (நான்கு அடிகளில் அறிந்தேன்)."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:18",
+   "b": "kural:1087",
+   "type": "same_image",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": false,
+   "reason": "Both texts mention cloth over a woman's breasts (படாஅ முலைமேல் துகில் in Kural 1087; மார்பு ரண்டையும் துணி மறைத்ததனால் அழகு மறைந்த தில்லை in Bharathi lines 5-6), but Bharathi does not share the Kural's distinctive figure comparing that cloth to a rutting elephant's eye-covering (கடாஅக் களிற்றின்மேற் கட்படாம்). Teaches flattens the Kural's danger-signaling elephant simile into merely catching the observer's eye, and stretches Bharathi's concession about waist-and-breast covering into the premise for demanding her unveiled face, whereas his actual attack on the face-veil contrasts it as hiding முகச் சோதி and calls it a foreign custom.",
+   "text_issue": null,
+   "chapter": 9,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    }
+   ],
+   "reasons": [
+    "The Kural's observer sees in «முலைமேல் துகில்» the «கட்படாம்» on an elephant, making the covering itself striking. Bharathi's lover tells the woman «அழகு மறைந்த தில்லை» of cloth over her body, then asks what love is possible with «முகச் சோதி» hidden. His question about forcibly removing the face veil shows what he wants his argument to authorize.",
+    "Both texts mention cloth over a woman's breasts (படாஅ முலைமேல் துகில் in Kural 1087; மார்பு ரண்டையும் துணி மறைத்ததனால் அழகு மறைந்த தில்லை in Bharathi lines 5-6), but Bharathi does not share the Kural's distinctive figure comparing that cloth to a rutting elephant's eye-covering (கடாஅக் களிற்றின்மேற் கட்படாம்). Teaches flattens the Kural's danger-signaling elephant simile into merely catching the observer's eye, and stretches Bharathi's concession about waist-and-breast covering into the premise for demanding her unveiled face, whereas his actual attack on the face-veil contrasts it as hiding முகச் சோதி and calls it a foreign custom."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:19",
+   "b": "kuruntokai:49",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Addressing the shore lord, the woman wishes that even in «மறுமை» he might be «என் கணவனை» and she the one dear to his heart. Bharathi's lover tells Kannamma what the specialists said about their past, including her appearance as Kannan when «பார்த்தன் அங்கு நான்». His examples extend continuity across births to pairs whose relationship itself changes.",
+   "text_issue": null,
+   "chapter": 9,
+   "book": "bharathi",
+   "target_book": "kuruntokai",
+   "group_a": "modern",
+   "group_b": "ettuthogai_akam",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Addressing the shore lord, the woman wishes that even in «மறுமை» he might be «என் கணவனை» and she the one dear to his heart. Bharathi's lover tells Kannamma what the specialists said about their past, including her appearance as Kannan when «பார்த்தன் அங்கு நான்». His examples extend continuity across births to pairs whose relationship itself changes.",
+    "Kuruntokai 49 prays that a specific marital bond carry into the next birth (இம்மை மாறி மறுமை யாயினும் நீயா கியரென் கணவனை). Bharathi develops the across-births bond further by tracing it backward through shifting genders and relationships—Rama/Sita, Kannan/Arjuna (பார்த்தன் அங்கு நான்), Narasimha/Hiranya's child, and Buddha/Yasodhara (நெடும்பண்டைக் காலமுதற் சேர்ந்து வந்ததாம், continuing இன்னுங் கடைசிவரை ஒட்டிருக்குமாம்). Both the step and the comparative insight in Teaches are directly grounded in the Tamil."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:20",
+   "b": "kural:1168",
+   "type": "same_image",
+   "grade": "weak",
+   "graders": 2,
+   "disagree": true,
+   "better_type": null,
+   "teaches_holds": false,
+   "reason": "«என்னல்லது இல்லை துணை» counts the woman as the sleeping world's one companion for the night, while «நானொருவன் மட்டிலும்» leaves the man alone watching the moon embrace the sky. The comparison explains his pain, but Kannamma's reported promise is «வருவேன் ... பாங்கியோடு». The embrace in «நாடித் தழுவி» is his wish, and the teaching attributes that wish to her as a promise.",
+   "text_issue": null,
+   "chapter": 10,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "«என்னல்லது இல்லை துணை» counts the woman as the sleeping world's one companion for the night, while «நானொருவன் மட்டிலும்» leaves the man alone watching the moon embrace the sky. The comparison explains his pain, but Kannamma's reported promise is «வருவேன் ... பாங்கியோடு». The embrace in «நாடித் தழுவி» is his wish, and the teaching attributes that wish to her as a promise.",
+    "Both texts deploy the same nocturnal image of all beings asleep with only the single wakeful lover left (மன்னுயிர் எல்லாம் துயிற்றி... என்னல்லது இல்லை துணை in Kural 1168; இந்த வையகம் மூழ்கித் துயிலினிலே, நானொருவன் மட்டிலும் in Bharathi lines 13-15). The comparison cleanly shows how the image shifts its work: Kural 1168 uses solitary wakefulness to cast the speaker as the pitiable night's sole companion (அளித்திரா), whereas Bharathi sharpens the lover's isolation by setting it against the moon embracing the sky (இந்த வெண்ணிலா வந்து தழுவுது பார்)."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:21",
+   "b": "kural:1122",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The repeated «இடை» in «உடம்பொடு உயிரிடை» and «மடந்தையொடு எம்மிடை» compares two relationships without explicitly assigning either lover a bodily role. Bharathi addresses Kannamma as «நல்லவுயிர்» and assigns himself «நாடி», then the veena and playing finger show another way each completes the pair. The repeated «நீ யெனக்கு» and «நானுனக்கு» give both partners a part in every comparison.",
+   "text_issue": null,
+   "chapter": 10,
+   "book": "bharathi",
+   "target_book": "kural",
+   "group_a": "modern",
+   "group_b": "ethics",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The repeated «இடை» in «உடம்பொடு உயிரிடை» and «மடந்தையொடு எம்மிடை» compares two relationships without explicitly assigning either lover a bodily role. Bharathi addresses Kannamma as «நல்லவுயிர்» and assigns himself «நாடி», then the veena and playing finger show another way each completes the pair. The repeated «நீ யெனக்கு» and «நானுனக்கு» give both partners a part in every comparison.",
+    "kural:1122 compares the bond between the lovers to the bond between body and life without assigning either role to either person (உடம்பொடு உயிரிடை என்னமற் றன்ன மடந்தையொடு எம்மிடை நட்பு). bharathi:kannan:21 takes that paired intimacy further by explicitly distributing the roles across sixteen asymmetrical pairs—including life and pulse (நல்லவுயிர் நீ யெனக்கு, நாடியடி நானுனக்கு), light and eye (பாயு மொளி நீ யெனக்குப் பார்க்கும் விழி நானுனக்கு), and veena and finger (வீணையடி நீ யெனக்கு, மேவும் விரல் நானுனக்கு)—so that each pair specifies what each lover does for the other. Both the development and Teaches are well supported."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:22",
+   "b": "purananuru:163",
+   "type": "parallel_domain",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "The bard tells his wife to distribute what Kumanan has already given, «குமணன் நல்கிய வளனே», and includes those who relieved the family's hunger in «எல்லோர்க்கும் கொடுமதி». Kannan's labourer is still asking for his family's gruel when he calls cloth for giving away, «தானத்துக்குச் சில வேட்டிகள்», his master's obligation. Both households pass help onward, one by distributing an award and the other by making generosity part of its request.",
+   "text_issue": null,
+   "chapter": 10,
+   "book": "bharathi",
+   "target_book": "purananuru",
+   "group_a": "modern",
+   "group_b": "ettuthogai_puram",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "The bard tells his wife to distribute what Kumanan has already given, «குமணன் நல்கிய வளனே», and includes those who relieved the family's hunger in «எல்லோர்க்கும் கொடுமதி». Kannan's labourer is still asking for his family's gruel when he calls cloth for giving away, «தானத்துக்குச் சில வேட்டிகள்», his master's obligation. Both households pass help onward, one by distributing an award and the other by making generosity part of its request.",
+    "The same relation—provision from a patron or master enabling a needy household to become a giver—operates across puram patronage and Kannan's agrarian service. In purananuru:163 the poet directs his wife to distribute Kumanan's wealth already in hand (எல்லோர்க்கும் கொடுமதி), including to those who aided them in hunger, whereas in bharathi:kannan:22 the labourer writes help for neighbours and dhotis for charity into what his master owes him upfront alongside gruel (பெண்டு குழந்தைகள் கஞ்சி குடித்துப் பிழைத்திட, தானத்துக்குச் சில வேட்டிகள் வாங்கித் தரவுங் கடனாண்டே). Both readings are faithful and the contrast in timing and framing holds."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:22",
+   "b": "thiruppugazh:815",
+   "type": "same_image",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "In Thiruppugazh the skin encloses the contents of the «வாசலை யுடையகு ரம்பையை», and the comparison with a «குமிழி» leads the distressed singer to ask whether he will reach Murugan's ankleted feet. In the labourer's «ஒன்பது வாயிற் குடிலினைச் சுற்றி», the spirits gather around the dwelling. His petition to his master, «தொலைத்திட வேண்டுமையே», seeks the removal of what harasses its occupant.",
+   "text_issue": null,
+   "chapter": 10,
+   "book": "bharathi",
+   "target_book": "thiruppugazh",
+   "group_a": "modern",
+   "group_b": "devotional",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "In Thiruppugazh the skin encloses the contents of the «வாசலை யுடையகு ரம்பையை», and the comparison with a «குமிழி» leads the distressed singer to ask whether he will reach Murugan's ankleted feet. In the labourer's «ஒன்பது வாயிற் குடிலினைச் சுற்றி», the spirits gather around the dwelling. His petition to his master, «தொலைத்திட வேண்டுமையே», seeks the removal of what harasses its occupant.",
+    "Both songs figure the human body as a nine-opening hut: thiruppugazh:815 presents ஒன்பது வாசலை யுடையகு ரம்பையை as filled internally with sloshing filth and perishing faster than a water-bubble, turning the poet away from preserving it toward Murugan's feet (அழகிய தண்டைவி டாமல ரடைவேனோ). By contrast, bharathi:kannan:22 places the tormenting spirits outside the hut (ஒன்பது வாயிற் குடிலினைச் சுற்றி யொருசில பேய்கள் வந்தே துன்பப் படுத்துது), prompting a plea for a mantra to drive them off so the labourer can keep living safely within it. The shared figure and the resulting divergence in petition are accurately drawn."
+   ],
+   "within_group": false
+  },
+  {
+   "a": "bharathi:kannan:23",
+   "b": "tiruvasagam:502",
+   "type": "develops",
+   "grade": "sound",
+   "graders": 2,
+   "disagree": false,
+   "better_type": null,
+   "teaches_holds": true,
+   "reason": "Having yielded body and life to the three-eyed lord, the singer asks «நன்றே செய்வாய் பிழை செய்வாய் நானோ இதற்கு நாயகமே». Bharathi's «நல்லது தீயது நாமறியோம்» likewise relinquishes judgment, then gives surrender a further purpose through two imperatives to the mother, «நல்லது நாட்டுக! தீமையை ஓட்டுக!»",
+   "text_issue": null,
+   "chapter": 10,
+   "book": "bharathi",
+   "target_book": "tiruvasagam",
+   "group_a": "modern",
+   "group_b": "thirumurai",
+   "marker_model": "gpt-6.2-astra",
+   "proposed_in": "wave30",
+   "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    }
+   ],
+   "reasons": [
+    "Having yielded body and life to the three-eyed lord, the singer asks «நன்றே செய்வாய் பிழை செய்வாய் நானோ இதற்கு நாயகமே». Bharathi's «நல்லது தீயது நாமறியோம்» likewise relinquishes judgment, then gives surrender a further purpose through two imperatives to the mother, «நல்லது நாட்டுக! தீமையை ஓட்டுக!»",
+    "In tiruvasagam:502 the poet yields all authority over what befalls him once Siva has claimed his life and body, even if the lord acts amiss (நன்றே செய்வாய் பிழை செய்வாய் நானோ இதற்கு நாயகமே). In bharathi:kannan:23 the speaker likewise surrenders anxiety over personal action (தன்செய லெண்ணித் தவிப்பது தீர்ந்திங்கு நின்செயல் செய்து), then carries that surrender into an explicit ethical petition grounded in human ignorance (நல்லது தீயது நாமறியோம்! அன்னை! நல்லது நாட்டுக! தீமையை ஓட்டுக!). The step and direction from unconditional surrender to an ethical request within surrender are well supported."
+   ],
+   "within_group": false
+  },
+  {
    "a": "pattupattu:1:126-147",
    "b": "siddhar:845",
    "type": "develops",
@@ -368996,12 +370494,12 @@
    "b": "civaka_cintamani:2051",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The observer who asks «தையலைத் தாங்குவர்யார்» sees a water veil on the eyes and a gold covering on the breasts. The evening song distributes the same colours and moisture over the same features, but «பொன்பசலை பூப்பப்» names the pallor and «கண் முத்தரும்ப» lets us see the tears forming.",
-   "text_issue": "184.1–2, the wording around «தாரணங் காக» obscures part of the cause of distress. The song and the two coverings remain legible. | 184.1–2, the phrase around “தாரணங் காக” is difficult to divide. The singing, the girl's distress and the paired coverings remain discernible.",
+   "text_issue": "184.1–2, the wording around «தாரணங் காக» obscures part of the cause of distress. The song and the two coverings remain legible. | 184.1–2, the phrase around “தாரணங் காக” is difficult to divide. The singing, the girl's distress and the paired coverings remain discernible. | Thirumurai11 184.1–2, especially «தாரணங் காக», leaves the precise cause of the girl's drooping uncertain. The coverings in lines 3–4 are clear.",
    "chapter": 12,
    "book": "thirumurai11",
    "target_book": "civaka_cintamani",
@@ -369027,11 +370525,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The observer who asks «தையலைத் தாங்குவர்யார்» sees a water veil on the eyes and a gold covering on the breasts. The evening song distributes the same colours and moisture over the same features, but «பொன்பசலை பூப்பப்» names the pallor and «கண் முத்தரும்ப» lets us see the tears forming.",
-    "The witness who asks “தையலைத் தாங்குவர்யார்” sees water and gold spread as coverings over the girl's eyes and breasts, “புனற்படம்” and “பொற்படம்”. The evening verse pairs the same sites and colours, but “பொன்பசலை பூப்பப்” names the pallor and “முத்தரும்ப” makes the tears just begin to form."
+    "The witness who asks “தையலைத் தாங்குவர்யார்” sees water and gold spread as coverings over the girl's eyes and breasts, “புனற்படம்” and “பொற்படம்”. The evening verse pairs the same sites and colours, but “பொன்பசலை பூப்பப்” names the pallor and “முத்தரும்ப” makes the tears just begin to form.",
+    "The onlooker asks «தையலைத் தாங்குவர்யார்» and sees two coverings, «புனற்படம்» at the eyes and «பொற்படம்» on the breasts. The epic puts the same moisture and gold in the same places but makes them appear over time through «பொன்பசலை பூப்பப்» and «கண் முத்தரும்ப». Its explicit word for pallor supports a reading of the gold covering as a visible sign of distress.",
+    "Both stanzas pair the same two lovesickness signs on eyes and breasts—tears and golden hue—through contrasting visual figures. In thirumurai11:184 an anxious onlooker (தளர்கின்ற தையலைத் தாங்குவர்யார்) sees static coverings of water and gold cloth on the girl responding to the song (வேற்கண் புனற்படம் போர்த்தன, கொங்கையும் பொற்படம் மூடி இருந்தனவே), while civaka_cintamani:2051 explicitly names golden pallor blooming and tear-pearls budding as evening unfolds (இளமுலைமேற் பொன்பசலை பூப்பப், பொருகயற்கண் முத்தரும்ப). The comparison faithfully captures how the epic names the pallor left implicit in பொற்படம் and shifts from static drapery to unfolding distress."
    ],
    "within_group": false
   },
@@ -384312,7 +385830,7 @@
    "b": "manimekalai:18:55-76",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -384343,11 +385861,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The admirer’s ‘நடையும் நகையும் ... எழுதிடில்’ makes a moving gait and a smile tests of a painter’s skill. After the address to the king closes with ‘என’, ‘அவட்கு உரைப்போன்’ introduces his reply to the woman. His initial ‘ஓவியச் செய்தி’ gives way before signs of life, including ‘மூரல் அரும்பியதூஉம்’.",
-    "The admirer wonders at the painter who could render «நடையும் நகையும்» and even the girl’s speech. After the address to the king closes with «என», «அவட்கு உரைப்போன்» introduces his answer to the woman. He recalls his thought «ஓவியச் செய்தி» and the smile he saw opening, «மூரல் அரும்பியதூஉம்»."
+    "The admirer wonders at the painter who could render «நடையும் நகையும்» and even the girl’s speech. After the address to the king closes with «என», «அவட்கு உரைப்போன்» introduces his answer to the woman. He recalls his thought «ஓவியச் செய்தி» and the smile he saw opening, «மூரல் அரும்பியதூஉம்».",
+    "The admirer sets «நடையும் நகையும்» among the features whose rendering would be «சால அதிசயமே», testing a painting against what the girl does. After the woman's speech ends, «மற்று அவட்கு உரைப்போன்» introduces the prince's reply to her. His recollection moves from «ஓவியச் செய்தி» to the smile «மூரல் அரும்பியதூஉம்», a movement that discloses life where he had taken the figure for art.",
+    "Both passages use a woman's smile as the dividing line between a painted likeness and living presence. In thirumurai11:1250 an admirer marvels at the thought of a painter ever capturing the woman's gait, smile, and honeyed speech (நடையும் நகையும் ... மொழியும் எழுதிடில் சால அதிசயமே), whereas in manimekalai:18:55-76 Udayakumaran tells Chithirapathi how he was ready to dismiss the figure in the crystal pavilion as painted work (ஓவியச் செய்தி என்று ஒழிவேன் முன்னர்) until her gestures and a budding smile (விருந்தின் மூரல் அரும்பியதூஉம்) showed her alive. The shared conceit and the converse direction of judgment in Teaches are directly supported by the Tamil."
    ],
    "within_group": false
   },
@@ -499836,6 +501374,342 @@
    "id": "arutpa:thani:7:9",
    "fieldset": "song",
    "run": "wave29",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:1",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "bharathi:gnana:10",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:11",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:12",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:13",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:14",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:15",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:16",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:17",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:18",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:19",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:2",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:20",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:21",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:22",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:23",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:24",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:25",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:gnana:3",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:gnana:4",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 0
+  },
+  {
+   "id": "bharathi:gnana:5",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:6",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:7",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:gnana:8",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:gnana:9",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:1",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:10",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:11",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:12",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:13",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:14",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:15",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:16",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:17",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:18",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:19",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:2",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:20",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:21",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:22",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:23",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:3",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:4",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:5",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 1
+  },
+  {
+   "id": "bharathi:kannan:6",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:7",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:8",
+   "fieldset": "song",
+   "run": "wave30",
+   "graders": 2,
+   "agree": 2
+  },
+  {
+   "id": "bharathi:kannan:9",
+   "fieldset": "song",
+   "run": "wave30",
    "graders": 2,
    "agree": 2
   },

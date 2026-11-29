@@ -294,6 +294,37 @@ def corpus_row(group, row):
     links = audit['by_group'].get(group, {}).get('links', 0)
     return f'<tr><td>{e(row["name"])}</td><td>{titles}</td><td class="n">{count:,}</td><td class="n">{links:,}</td></tr>'
 
+def wave_agreement_rows():
+    root = Path(R, 'kg/themes/sangam_grading')
+    labels = {'gpt-6.2-astra': 'Astra 6.2', 'claude-opus-5-5': 'Opus 5.5',
+              'gemini-4-neon-high': 'Gemini 4 Neon'}
+    waves = []
+    for path in root.glob('wave*/gate.json'):
+        run = path.parent
+        number = run.name[4:].partition('-')[0]
+        if not number.isdigit() or int(number) < 30:
+            continue
+        gate = J(path)
+        transition = run.name == 'wave30'
+        if not transition and gate['status'] != 'pass':
+            continue
+        grades = gate['pooled']
+        assignments = J(run / 'models.json')
+        models = assignments['graders']
+        graders = ' / '.join(e(labels.get(models[role], models[role])) for role in ('g1', 'g2'))
+        controls = [gate['calibration'][role] for role in ('g1', 'g2')]
+        binary = ' · '.join(f'{c["sound_agree"]}/{c["n"]}' for c in controls)
+        exact = ' · '.join(f'{c["exact"]}/{c["n"]}' for c in controls)
+        label = run.name.removeprefix('wave').replace('-pilot', ' pilot')
+        books = ', '.join(e(atlas['books'][b]['name']) if b in atlas['books'] else e(b)
+                          for b in assignments['marker'])
+        row = (f'<tr><td>{e(label)}</td><td>{books}</td><td>{graders}</td>'
+               f'<td class="n">{grades["stricter"]["sound"]}/{grades["n"]} ({grades["joint_sound_pct"]:.1f}%)</td>'
+               f'<td class="n">{metric(grades["kappa_sound"], 3)}</td><td class="n">{binary}</td>'
+               f'<td class="n">{exact}</td></tr>')
+        waves.append((int(number), 'pilot' not in run.name, run.name, row))
+    return ''.join(row for *_, row in sorted(waves))
+
 corpus_rows = ''.join(corpus_row(group, row) for group, row in active.items())
 group_rows = ''.join(
     f'<tr><td>{GN[k]}</td><td class="n">{v["links"]:,}</td><td class="n">{v["sound_pct"]:.1f}</td>'
@@ -334,6 +365,7 @@ vals = dict(
 
 tpl = open(os.path.join(os.path.dirname(__file__), '..', 'docs', 'report', 'template.html')).read()
 out = tpl.replace('{{CORPUS_ROWS}}', corpus_rows)
+out = out.replace('{{WAVE_AGREEMENT_ROWS}}', wave_agreement_rows())
 for k, v in vals.items():
     if isinstance(v, float):
         v = f'{v:.2f}' if v < 1 else f'{v:.1f}'

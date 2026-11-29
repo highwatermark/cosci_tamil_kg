@@ -502,10 +502,12 @@
  "modern": {
   "name": "Vallalar and Bharathiyar",
   "books": [
-   "arutpa"
+   "arutpa",
+   "bharathi"
   ],
   "built_here": [
-   "arutpa"
+   "arutpa",
+   "bharathi"
   ],
   "kept_graphs": {},
   "field_sets": [
@@ -515,28 +517,30 @@
   "edges": "kg/groups/modern/edges.jsonl",
   "audit": "kg/groups/modern/link_audit.json",
   "node_counts": {
-   "Chapter": 248,
-   "Verse": 3016,
-   "Entity": 2060,
+   "Chapter": 258,
+   "Verse": 3064,
+   "Entity": 2089,
    "School": 7
   },
   "edge_counts": {
-   "IN_CHAPTER": 3016,
-   "EXPRESSES": 10676,
-   "NAMES": 3670,
-   "CLAIMS": 3331,
-   "POLEMIC": 190,
+   "IN_CHAPTER": 3064,
+   "EXPRESSES": 10836,
+   "NAMES": 3707,
+   "CLAIMS": 3454,
+   "POLEMIC": 199,
    "ECHOES": 39,
-   "LINK": 1327
+   "LINK": 1358
   },
   "verses_by_book": {
-   "arutpa": 3016
+   "arutpa": 3016,
+   "bharathi": 48
   },
-  "links": 1327,
+  "links": 1358,
   "links_by_grade": {
-   "sound": 1229,
-   "weak": 96,
-   "wrong": 2
+   "sound": 1249,
+   "weak": 106,
+   "wrong": 2,
+   "forced": 1
   }
  },
  "grammar": {

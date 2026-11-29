@@ -226,6 +226,9 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
                         "concepts": mark.get("concepts", []), "uncertain": bool(mark.get("uncertain")),
                         "text_needs_review": bool(review), "text_flags": review,
                         "marker_model": merge.marker_model(book, number), "status": "proposed"}
+                for k in ("poet_role", "source_poet"):
+                    if k in rec:
+                        node[k] = rec[k]
                 if rec.get("number_end"):
                     node["number_end"] = rec["number_end"]
                 if book == "pattupattu":

@@ -1177,13 +1177,17 @@ function sangamFrame(v) {
     ${karu ? `<div class="block"><div class="k">Karu: native things (${v.k.length})</div><div class="karu">${karu}</div></div>` : ""}
     ${ents ? `<div class="block"><div class="k">Named people and places</div><div class="karu">${ents}</div></div>` : ""}`;
 }
+function poetRows(v) {
+  const label = { translator: "Tamil translator", adapter: "Tamil adapter", traditional: "Traditional attribution" }[v.poet_role] || "Poet";
+  return row(label, v.poet ? pv("poet", v.poet) : "") + row("Source poet", esc(v.source_poet || ""));
+}
 // The ethics field set: domain, the counted things, the proverb (Pazhamozhi) and any historical norm.
 function ethicsFrame(v) {
   const items = (v.it || []).map(([thing, claim, line], i) => `<span title="line ${line}"><b>${i + 1}. ${esc(thing)}</b><small>${esc(claim)}</small></span>`).join("");
   const pz = v.pz ? `<div class="block"><div class="k">The proverb</div><p class="ta">${esc(v.pz[0])}</p><p style="color:var(--muted)">${esc(v.pz[1])}</p>
     <dl class="frame">${row("Applied to", esc(v.pz[2]))}${row("Story", `${esc(v.pz[3])}${v.pz[4] ? ` · <span class="ta">${esc(v.pz[4])}</span>` : ""}${v.pz[5] ? `: ${esc(v.pz[5])}` : ""}`)}</dl></div>` : "";
   return `<div class="block"><div class="k">Ethics frame (interpretation)</div><dl class="frame">
-      ${row("Poet", v.poet ? pv("poet", v.poet) : "")}
+      ${poetRows(v)}
       ${row("Domain", esc(v.dm))}
       ${row("Count word", v.cw ? `<span class="ta">${esc(v.cw)}</span>` : "")}
       ${row("Historical norm", v.nr ? `${esc(v.nr[0].join(", "))}: <span style="color:var(--muted)">${esc(v.nr[1])}</span>` : "")}
@@ -1200,7 +1204,7 @@ function claimsAndEchoes(v) {
 function songFrame(v) {
   const akam = v.af ? `${v.af.thinai ? pv("thinai", v.af.thinai) + " · " : ""}${esc(v.af.situation)} (line ${esc(v.af.line)})` : "";
   return `<div class="block"><div class="k">Song frame</div><dl class="frame">
-    ${row("Poet", v.poet ? pv("poet", v.poet) : "")}
+    ${poetRows(v)}
     ${row("Voice", pv("voice", v.vo) + (v.vn ? " · " + esc(v.vn) : ""))}
     ${row("Akam situation", akam)}
     ${row("Deity", v.dy ? pv("deity", v.dy) : "")}
@@ -1210,6 +1214,7 @@ function songFrame(v) {
 }
 function narrativeFrame(v) {
   return `<div class="block"><div class="k">Narrative frame (interpretation)</div><dl class="frame">
+      ${v.book === "bharathi" || v.book === "periya_puranam" ? poetRows(v) : ""}
       ${row("Speaker", v.spk ? `${pv("person", v.spk[0])}${v.spk[1] ? ` to ${pv("person", v.spk[1])}` : ""}` : "the narrator")}
       ${row("Who acts", (v.ag || []).length ? (v.ag || []).map(a => pv("person", a)).join(", ") : "")}
       ${row("Event", esc(v.ev))}

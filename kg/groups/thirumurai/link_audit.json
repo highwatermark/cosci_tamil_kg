@@ -16,8 +16,8 @@
   "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1327,
-   "exact": 1292,
+   "grade_pairs": 1337,
+   "exact": 1302,
    "exact_pct": 97.4,
    "kappa_sound": 0.858,
    "disagreements": 24
@@ -41,8 +41,8 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 780,
-     "exact": 762,
+     "grade_pairs": 790,
+     "exact": 772,
      "exact_pct": 97.7,
      "kappa_sound": 0.855,
      "disagreements": 15
@@ -59,7 +59,8 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1064
+     "gpt-6.2-astra": 1066,
+     "gemini-4-neon-high": 2
     }
    },
    "thiruvisaippa": {
@@ -164,8 +165,8 @@
     "teaches_failed": 0,
     "agreement": {
      "links_graded_more_than_once": 33,
-     "grade_pairs": 38,
-     "exact": 38,
+     "grade_pairs": 48,
+     "exact": 48,
      "exact_pct": 100.0,
      "kappa_sound": 1.0,
      "disagreements": 0
@@ -3026,12 +3027,12 @@
    "b": "civaka_cintamani:2051",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The observer who asks «தையலைத் தாங்குவர்யார்» sees a water veil on the eyes and a gold covering on the breasts. The evening song distributes the same colours and moisture over the same features, but «பொன்பசலை பூப்பப்» names the pallor and «கண் முத்தரும்ப» lets us see the tears forming.",
-   "text_issue": "184.1–2, the wording around «தாரணங் காக» obscures part of the cause of distress. The song and the two coverings remain legible. | 184.1–2, the phrase around “தாரணங் காக” is difficult to divide. The singing, the girl's distress and the paired coverings remain discernible.",
+   "text_issue": "184.1–2, the wording around «தாரணங் காக» obscures part of the cause of distress. The song and the two coverings remain legible. | 184.1–2, the phrase around “தாரணங் காக” is difficult to divide. The singing, the girl's distress and the paired coverings remain discernible. | Thirumurai11 184.1–2, especially «தாரணங் காக», leaves the precise cause of the girl's drooping uncertain. The coverings in lines 3–4 are clear.",
    "chapter": 12,
    "book": "thirumurai11",
    "target_book": "civaka_cintamani",
@@ -3057,11 +3058,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The observer who asks «தையலைத் தாங்குவர்யார்» sees a water veil on the eyes and a gold covering on the breasts. The evening song distributes the same colours and moisture over the same features, but «பொன்பசலை பூப்பப்» names the pallor and «கண் முத்தரும்ப» lets us see the tears forming.",
-    "The witness who asks “தையலைத் தாங்குவர்யார்” sees water and gold spread as coverings over the girl's eyes and breasts, “புனற்படம்” and “பொற்படம்”. The evening verse pairs the same sites and colours, but “பொன்பசலை பூப்பப்” names the pallor and “முத்தரும்ப” makes the tears just begin to form."
+    "The witness who asks “தையலைத் தாங்குவர்யார்” sees water and gold spread as coverings over the girl's eyes and breasts, “புனற்படம்” and “பொற்படம்”. The evening verse pairs the same sites and colours, but “பொன்பசலை பூப்பப்” names the pallor and “முத்தரும்ப” makes the tears just begin to form.",
+    "The onlooker asks «தையலைத் தாங்குவர்யார்» and sees two coverings, «புனற்படம்» at the eyes and «பொற்படம்» on the breasts. The epic puts the same moisture and gold in the same places but makes them appear over time through «பொன்பசலை பூப்பப்» and «கண் முத்தரும்ப». Its explicit word for pallor supports a reading of the gold covering as a visible sign of distress.",
+    "Both stanzas pair the same two lovesickness signs on eyes and breasts—tears and golden hue—through contrasting visual figures. In thirumurai11:184 an anxious onlooker (தளர்கின்ற தையலைத் தாங்குவர்யார்) sees static coverings of water and gold cloth on the girl responding to the song (வேற்கண் புனற்படம் போர்த்தன, கொங்கையும் பொற்படம் மூடி இருந்தனவே), while civaka_cintamani:2051 explicitly names golden pallor blooming and tear-pearls budding as evening unfolds (இளமுலைமேற் பொன்பசலை பூப்பப், பொருகயற்கண் முத்தரும்ப). The comparison faithfully captures how the epic names the pallor left implicit in பொற்படம் and shifts from static drapery to unfolding distress."
    ],
    "within_group": false
   },
@@ -18342,7 +18363,7 @@
    "b": "manimekalai:18:55-76",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -18373,11 +18394,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The admirer’s ‘நடையும் நகையும் ... எழுதிடில்’ makes a moving gait and a smile tests of a painter’s skill. After the address to the king closes with ‘என’, ‘அவட்கு உரைப்போன்’ introduces his reply to the woman. His initial ‘ஓவியச் செய்தி’ gives way before signs of life, including ‘மூரல் அரும்பியதூஉம்’.",
-    "The admirer wonders at the painter who could render «நடையும் நகையும்» and even the girl’s speech. After the address to the king closes with «என», «அவட்கு உரைப்போன்» introduces his answer to the woman. He recalls his thought «ஓவியச் செய்தி» and the smile he saw opening, «மூரல் அரும்பியதூஉம்»."
+    "The admirer wonders at the painter who could render «நடையும் நகையும்» and even the girl’s speech. After the address to the king closes with «என», «அவட்கு உரைப்போன்» introduces his answer to the woman. He recalls his thought «ஓவியச் செய்தி» and the smile he saw opening, «மூரல் அரும்பியதூஉம்».",
+    "The admirer sets «நடையும் நகையும்» among the features whose rendering would be «சால அதிசயமே», testing a painting against what the girl does. After the woman's speech ends, «மற்று அவட்கு உரைப்போன்» introduces the prince's reply to her. His recollection moves from «ஓவியச் செய்தி» to the smile «மூரல் அரும்பியதூஉம்», a movement that discloses life where he had taken the figure for art.",
+    "Both passages use a woman's smile as the dividing line between a painted likeness and living presence. In thirumurai11:1250 an admirer marvels at the thought of a painter ever capturing the woman's gait, smile, and honeyed speech (நடையும் நகையும் ... மொழியும் எழுதிடில் சால அதிசயமே), whereas in manimekalai:18:55-76 Udayakumaran tells Chithirapathi how he was ready to dismiss the figure in the crystal pavilion as painted work (ஓவியச் செய்தி என்று ஒழிவேன் முன்னர்) until her gestures and a budding smile (விருந்தின் மூரல் அரும்பியதூஉம்) showed her alive. The shared conceit and the converse direction of judgment in Teaches are directly supported by the Tamil."
    ],
    "within_group": false
   },

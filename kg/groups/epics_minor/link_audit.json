@@ -20,11 +20,11 @@
   "teaches_failed": 962,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 663,
-   "exact": 420,
-   "exact_pct": 63.3,
-   "kappa_sound": 0.66,
-   "disagreements": 69
+   "grade_pairs": 679,
+   "exact": 424,
+   "exact_pct": 62.4,
+   "kappa_sound": 0.619,
+   "disagreements": 70
   },
   "calibration": {
    "links": 376,
@@ -82,11 +82,11 @@
     "teaches_failed": 132,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 298,
-     "exact": 216,
-     "exact_pct": 72.5,
-     "kappa_sound": 0.684,
-     "disagreements": 26
+     "grade_pairs": 314,
+     "exact": 220,
+     "exact_pct": 70.1,
+     "kappa_sound": 0.622,
+     "disagreements": 27
     },
     "calibration": {
      "links": 132,
@@ -102,7 +102,8 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 38
+     "gpt-6.2-astra": 40,
+     "gemini-4-neon-high": 2
     }
    },
    "soolamani": {
@@ -280,11 +281,11 @@
     "teaches_failed": 365,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 89,
-     "exact": 57,
-     "exact_pct": 64.0,
-     "kappa_sound": 0.533,
-     "disagreements": 26
+     "grade_pairs": 94,
+     "exact": 58,
+     "exact_pct": 61.7,
+     "kappa_sound": 0.479,
+     "disagreements": 27
     },
     "calibration": {
      "links": 376,
@@ -307,10 +308,10 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 313,
-     "exact": 194,
-     "exact_pct": 62.0,
-     "kappa_sound": 0.647,
+     "grade_pairs": 324,
+     "exact": 197,
+     "exact_pct": 60.8,
+     "kappa_sound": 0.562,
      "disagreements": 23
     },
     "calibration": {
@@ -3322,12 +3323,12 @@
    "b": "kural:46",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Neelakesi 18 simply sets householders who keep 'தானமொடு சீலம்' beside those who 'செய்வினைகள் நைய முயல்வாரும்', with no claim that one gains what the other cannot. It does not answer Kural 46's 'புறத்தாற்றில் போஒய்ப் பெறுவது எவன்'. The reply is supplied by the link, not by the verse.",
-   "text_issue": "Neelakesi 18.3 has an uncertain division around ‘கல்லடரு ளில்லிடரு’. The distinction between the two groups is clearer than the exact description of departure. | Neelakesi 18.3 admits different divisions around ‘கல்லடரு ளில்லிடரு’. The two groups and the striving in line 4 are clearer. | Neelakesi 18 line 3 (கானமொடு கல்லடரு ளில்லிடரு நீங்கி) has uncertain word division. | 18 flagged uncertain; line 3's division is doubtful. | 18 flagged uncertain",
+   "text_issue": "Neelakesi 18.3 has an uncertain division around ‘கல்லடரு ளில்லிடரு’. The distinction between the two groups is clearer than the exact description of departure. | Neelakesi 18.3 admits different divisions around ‘கல்லடரு ளில்லிடரு’. The two groups and the striving in line 4 are clearer. | Neelakesi 18.3, «கல்லடரு ளில்லிடரு நீங்கி», admits some uncertainty about the departure and setting. Even the proposed division establishes no exclusive access to the wearing away of deeds. | Neelakesi 18 line 3 (கானமொடு கல்லடரு ளில்லிடரு நீங்கி) has uncertain word division. | 18 flagged uncertain; line 3's division is doubtful. | 18 flagged uncertain",
    "chapter": 2,
    "book": "neelakesi",
    "target_book": "kural",
@@ -3353,6 +3354,24 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     },
     {
      "run": "wave5/epic",
@@ -3385,6 +3404,8 @@
    "reasons": [
     "‘புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்’ asks what someone already living virtuously at home would gain by leaving. The other poet praises household ‘தானமொடு சீலம்’ and describes others striving for ‘செய்வினைக ணைய’, but never says that wearing down deeds is beyond the householder’s reach.",
     "The couplet asks ‘புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்’ specifically of someone already living by virtue at home. The narrator sets the householders' ‘தானமொடு சீலமவை’ alongside the others' effort ‘செய்வினைக ணையமுயல் வாரும்’, but naming an ascetic aim does not establish that it is beyond a householder's reach.",
+    "The Kural asks «புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்» specifically of someone already living virtuously at home. Neelakesi praises household «தானமொடு சீலம்» alongside people who «செய்வினைக ணையமுயல்», which identifies an aim of their striving. The assertion that a householder cannot attain that aim goes beyond the juxtaposition.",
+    "kural:46 rhetorically challenges the need for renunciation when household life is lived virtuously (அறத்தாற்றின் இல்வாழ்க்கை ஆற்றின் புறத்தாற்றில் போஒய்ப் பெறுவ தெவன்?). neelakesi:18 praises virtuous householders who uphold charity and right conduct (தானமொடு சீலமவை தாங்கிநல மோங்கி), yet places beside them those who leave the troubles of home to strive with knowledge to wear away past deeds (இல்லிடரு நீங்கி ஞானமொடு செய்வினைக ணையமுயல் வாரும்). Naming the wearing away of past deeds as the work of those who leave household impediments genuinely qualifies the Kural's sweeping rhetorical question.",
     "Neelakesi 18 simply sets householders who keep 'தானமொடு சீலம்' beside those who 'செய்வினைகள் நைய முயல்வாரும்', with no claim that one gains what the other cannot. It does not answer Kural 46's 'புறத்தாற்றில் போஒய்ப் பெறுவது எவன்'. The reply is supplied by the link, not by the verse.",
     "Neelakesi 18 sets householders who keep giving and conduct (தானமொடு சீலம்) beside those who leave home to wear down their deeds (செய்வினைகள் நைய முயல்வாரும்), without ranking them or replying to anyone. Reading it as an answer to Kural 46's புறத்தாற்றில் போஒய்ப் பெறுவது எவன், naming a gain the household cannot give, puts a claim in the verse it does not make.",
     "46 asks what is gained by going the outside way; Neelakesi 18 names those who leave the forest and stony troubles and strive to wear away deeds (செய்வினைகள் நைய முயல்வாரும்) beside the householders of gift and virtue (தானமொடு சீலம்). The poet gives a gain the household does not."
@@ -12146,12 +12167,12 @@
    "b": "neelakesi:256",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Both verses do attack சருவம் துக்கம், one as a monk's grumble and one (இறுதி இஃது துன்பமே இன்பம் இல் ஆயினால் ... தீப்புகாய்) as removing any reason for conduct. But 556 draws its consequence from the doctrine, not from 256, so 'develops' only records that the poet makes the same attack twice.",
-   "text_issue": null,
+   "text_issue": "Neelakesi 256, line 2. The particulars of the complaint are unclear, but the refrain and the concluding generalization are legible.",
    "chapter": 25,
    "book": "neelakesi",
    "target_book": "neelakesi",
@@ -12160,6 +12181,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave30",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave30",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -12180,6 +12219,8 @@
     }
    ],
    "reasons": [
+    "In 256 Neelakesi piles up complaints, including the «பேனறாக் கூறை», until repeated «துக்கம் துக்கம்» yields the caricatured conclusion «சருவ்வந் துக்கம்». In 556 she grants «துன்பமே யின்பமில் லாயினாற்» for the sake of challenging her opponent about guarding conduct and about his preference for shade over fire. The second attack tests what reason for choosing an action would survive the first attack's conclusion.",
+    "Both verses belong to Neelakesi's anti-Buddhist polemic against the teaching that all is suffering: in 256 (Arkkachandra debate) she parodies சருவ்வந் துக்கம் as a monk's petty grumbling over a stinking louse-ridden robe and an unobtainable prawn (பேனறாக் கூறை... கூனிறாக் கண்டாலுங் கொள்ளமுடியாதேற் றுக்கந் துக்கம்), and in 556 (debate with the Buddha) she escalates the attack into a practical reductio—if the end is only suffering with no joy (இறுதியிஃறுன்பமே இன்பமில்லாயினால்), he should stop teaching and guarding conduct and step into fire instead of seeking shade (உறுதிகூறல்லொழி ஒழுக்கங்காத்தல்லொழி... சிறிதுநீ தீப்புகாய் சேர்வதென்னைந்நிழல்). The note properly attributes both attacks to Neelakesi without treating the parody as Buddhist belief, and the obscurity in line 2 of 256 does not affect the link.",
     "Both verses do attack சருவம் துக்கம், one as a monk's grumble and one (இறுதி இஃது துன்பமே இன்பம் இல் ஆயினால் ... தீப்புகாய்) as removing any reason for conduct. But 556 draws its consequence from the doctrine, not from 256, so 'develops' only records that the poet makes the same attack twice.",
     "Both verses attack the same thesis, 256 by parody (சருவம் துக்கம்) and 556 by consequence: if there is no joy, stop counselling and keeping conduct and walk into fire (உறுதிகூறல் ஒழி ஒழுக்கம் காத்தல் ஒழி ... தீப்புகாய்). The pairing records a repeated attack in two tones, which is thin as a link. It answers or reverses nothing."
    ],

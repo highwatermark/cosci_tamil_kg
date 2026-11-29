@@ -1,0 +1,351 @@
+{
+  "marker": {
+    "bharathi": {
+      "1": "gpt-6.2-astra",
+      "2": "gpt-6.2-astra",
+      "3": "gpt-6.2-astra",
+      "4": "gpt-6.2-astra",
+      "5": "gpt-6.2-astra",
+      "6": "gpt-6.2-astra",
+      "7": "gpt-6.2-astra",
+      "8": "gpt-6.2-astra",
+      "9": "gpt-6.2-astra",
+      "10": "gpt-6.2-astra"
+    }
+  },
+  "graders": {
+    "g1": "gpt-6.2-astra",
+    "g2": "gemini-4-neon-high"
+  },
+  "marker_effort": "high",
+  "grader_effort": {
+    "g1": "high",
+    "g2": "high"
+  },
+  "transition": "All four Astra G1 returns predate the revised grader assignment. Gemini G2 supplies the open role. Opus packet 1 is a separate smoke test.",
+  "retained_g1_sessions": [
+    {
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "packet": 1,
+      "grader": "g1",
+      "thread_id": "01a22575-71cd-70c2-b9a5-75d426a7a2c6",
+      "usage": {
+        "input_tokens": 47942,
+        "cached_input_tokens": 15616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5562,
+        "reasoning_output_tokens": 1291
+      },
+      "return_sha256": "e0e35ca21087fcdf9a662229170e262a3cbd154707e9b70edf27ce220a6cfc38",
+      "elapsed_seconds": 132.53,
+      "elapsed_basis": "Approximate duration from local CLI log creation to final modification."
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "packet": 2,
+      "grader": "g1",
+      "thread_id": "01a22575-71cd-70b0-949f-a462c0a2248c",
+      "usage": {
+        "input_tokens": 49659,
+        "cached_input_tokens": 15616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5268,
+        "reasoning_output_tokens": 1275
+      },
+      "return_sha256": "92643ca3c66426193891da3cf21b5329f60d06b97d5e588343b0b1c5e5973b7f",
+      "elapsed_seconds": 128.574,
+      "elapsed_basis": "Approximate duration from local CLI log creation to final modification."
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "packet": 3,
+      "grader": "g1",
+      "thread_id": "01a22575-71cd-7f42-b58c-ccfa8170131a",
+      "usage": {
+        "input_tokens": 27920,
+        "cached_input_tokens": 15616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2710,
+        "reasoning_output_tokens": 1096
+      },
+      "return_sha256": "d2e61b47055c747e8e8ff4a1bd951f483c64043f71c0c3e140713185e3345278",
+      "elapsed_seconds": 68.76,
+      "elapsed_basis": "Approximate duration from local CLI log creation to final modification."
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "packet": 4,
+      "grader": "g1",
+      "thread_id": "01a22575-71cd-70c2-b03d-6116c78c8ba5",
+      "usage": {
+        "input_tokens": 28815,
+        "cached_input_tokens": 15616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2854,
+        "reasoning_output_tokens": 1184
+      },
+      "return_sha256": "64381099e4601fbfd7f82fda49a72f735c5c2e750c2ae857ffc02b0107da9bdd",
+      "elapsed_seconds": 76.03,
+      "elapsed_basis": "Approximate duration from local CLI log creation to final modification."
+    }
+  ],
+  "grader_sessions": [
+    {
+      "role": "g1",
+      "session_id": "572863d9-2a3a-48e9-bb90-c27ae40d5d13",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T07:41:42.138561+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_1.md": "9c8108a5a2548fbf20ea20e8cc7330bc2e29abf7a357211c6b3fd7b5128fd71d"
+      },
+      "output_sha256": "5b18af1706bdadcf17c6ad45272b2262595c9dac3060a213567172e5509d768d",
+      "provider_output_sha256": "88512e4810775a901b8d517766314b36c79f9fb8e21521dd4c46ffc620af49cc",
+      "items": {
+        "links": 20,
+        "songs": 7
+      },
+      "packet": 1,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 22570,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 53386,
+          "thinkingTokens": 14956,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 53386,
+          "webSearchRequests": 0,
+          "costUSD": 0.878496
+        }
+      },
+      "client_result_id": "f624f5a9-78d3-4a5f-afb4-3d95d02c8621",
+      "client_duration_ms": 208238,
+      "elapsed_seconds": 209.187,
+      "model_evidence": "Claude result.modelUsage",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 53386,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 22570,
+        "output_tokens_details": {
+          "thinking_tokens": 14956
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 53386,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "response_sha256": "f0e66a487141ddebaa7d6e4871559eb3615834be6529d4249300cff1090ad98c",
+      "num_turns": 1,
+      "uses": [
+        "smoke"
+      ],
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 22570,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 53386,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 53386
+          }
+        }
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "70df4320-0898-43c6-9bf7-cfb71ef0817b",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T07:41:52.750987+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_1.md": "9c8108a5a2548fbf20ea20e8cc7330bc2e29abf7a357211c6b3fd7b5128fd71d"
+      },
+      "output_sha256": "bf755aaa7ba2f0fb7be0b19d9597988f3c7220e9491e5644886de12d608b5f99",
+      "provider_output_sha256": "b13a09d87867f4031a64bd588dfd3a053e0b2b76f4372b343ef602e1dca33a3c",
+      "items": {
+        "links": 20,
+        "songs": 7
+      },
+      "packet": 1,
+      "gemini_response": {
+        "status": "verified",
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "response_match": "trimmed_text",
+        "response_sha256": "e7fc24573244421229f33ce841aec7c2ec49c2c6731a250ee0554d5ca1db7a0e"
+      },
+      "client_duration_seconds": 423.32794,
+      "elapsed_seconds": 426.144,
+      "model_evidence": "Antigravity init.model",
+      "usage": {
+        "input_tokens": 41196,
+        "output_tokens": 53257,
+        "thinking_tokens": 47196,
+        "total_tokens": 94453,
+        "cache_read_tokens": 0
+      },
+      "response_sha256": "e7fc24573244421229f33ce841aec7c2ec49c2c6731a250ee0554d5ca1db7a0e",
+      "num_turns": 1,
+      "uses": [
+        "production",
+        "smoke"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "4db5fb83-64ae-4042-a99f-59bafe14966d",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T07:49:37.986935+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_4.md": "5ff60780a9524f482c6e15e3bcd2847be0593718310ddab6e612a38485020630"
+      },
+      "output_sha256": "a9ff55dbafc2ed5c6de98ab0b6b2d35df8fb6f6825a9f440acfc929ac02668dc",
+      "provider_output_sha256": "1e410566053d3730013882a7b23962d289560e7228fe65d585ffaccad669d93c",
+      "items": {
+        "links": 0,
+        "songs": 14
+      },
+      "packet": 4,
+      "gemini_response": {
+        "status": "verified",
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "response_match": "trimmed_text",
+        "response_sha256": "ea239d2ee95da573659abffa0295c9e92887e5759ff6958385989c854365c27b"
+      },
+      "client_duration_seconds": 298.155143,
+      "elapsed_seconds": 300.902,
+      "model_evidence": "Antigravity init.model",
+      "usage": {
+        "input_tokens": 14250,
+        "output_tokens": 38225,
+        "thinking_tokens": 36140,
+        "total_tokens": 52475,
+        "cache_read_tokens": 7982
+      },
+      "response_sha256": "ea239d2ee95da573659abffa0295c9e92887e5759ff6958385989c854365c27b",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "1aaf8e28-f2b1-425c-8936-15d8e24431a9",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T07:49:37.986934+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_3.md": "70ad957a078b0260ac0be339db9aadc83b0425573b939c57dda85b66c5dd2fac"
+      },
+      "output_sha256": "5394e3b88c3a125661e115e68d4423d425d01ca82cb20799a716ae620ca30782",
+      "provider_output_sha256": "820440cf5384c86cac2ddabbe0cd76a4c3008f2efd9a5882374407d77d069179",
+      "items": {
+        "links": 0,
+        "songs": 15
+      },
+      "packet": 3,
+      "gemini_response": {
+        "status": "verified",
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "response_match": "trimmed_text",
+        "response_sha256": "31419cc33a4dfe612a2ddda187e630e7b69fed8f1307d411edb7a73283e6a343"
+      },
+      "client_duration_seconds": 318.006643,
+      "elapsed_seconds": 320.845,
+      "model_evidence": "Antigravity init.model",
+      "usage": {
+        "input_tokens": 21366,
+        "output_tokens": 36324,
+        "thinking_tokens": 33990,
+        "total_tokens": 57690,
+        "cache_read_tokens": 0
+      },
+      "response_sha256": "31419cc33a4dfe612a2ddda187e630e7b69fed8f1307d411edb7a73283e6a343",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "77cf7ee7-a233-4a69-b4c9-86d9cde98253",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T07:49:37.987641+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_2.md": "e4d83d70f5348a0114b7542b61e03de4bf7382939a033633cb097e6868cfffd8"
+      },
+      "output_sha256": "695a9e20c2d62884cb15109225e56ad7d25f4857646b4d836ee8c24a7556569a",
+      "provider_output_sha256": "925b1ccd3ca016e7f4967dbb886c4349b55ee780306fffafccedf0edefa236d0",
+      "items": {
+        "links": 15,
+        "songs": 12
+      },
+      "packet": 2,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "6c5f3ab35b31d8c6cda7b70df85a08c8e90aca56590833e1c7a2f59ae613f9f8"
+      },
+      "client_duration_seconds": 431.460661,
+      "elapsed_seconds": 434.549,
+      "usage": {
+        "input_tokens": 34790,
+        "output_tokens": 52837,
+        "thinking_tokens": 47427,
+        "cache_read_tokens": 7982,
+        "total_tokens": 87627
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "6c5f3ab35b31d8c6cda7b70df85a08c8e90aca56590833e1c7a2f59ae613f9f8",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "wave": "wave30",
+  "measure": "Raw per-provider input tokens plus output tokens. Cached input is included once. This measure cannot be converted into subscription quota points.",
+  "markers": {
+    "marker-001-002": null,
+    "marker-003-004": null,
+    "marker-005": {
+      "input_tokens": 601204,
+      "cached_input_tokens": 558080,
+      "output_tokens": 7549,
+      "reasoning_output_tokens": 894,
+      "input_and_output_tokens": 608753
+    },
+    "marker-006-007": null,
+    "marker-008": {
+      "input_tokens": 486636,
+      "cached_input_tokens": 447744,
+      "output_tokens": 6268,
+      "reasoning_output_tokens": 472,
+      "input_and_output_tokens": 492904
+    },
+    "marker-009-010": {
+      "input_tokens": 858841,
+      "cached_input_tokens": 816128,
+      "output_tokens": 11431,
+      "reasoning_output_tokens": 1958,
+      "input_and_output_tokens": 870272
+    }
+  },
+  "graders": {
+    "g1": {
+      "packet_1": {
+        "input_tokens": 47942,
+        "cached_input_tokens": 15616,
+        "output_tokens": 5562,
+        "reasoning_output_tokens": 1291,
+        "input_and_output_tokens": 53504
+      },
+      "packet_2": {
+        "input_tokens": 49659,
+        "cached_input_tokens": 15616,
+        "output_tokens": 5268,
+        "reasoning_output_tokens": 1275,
+        "input_and_output_tokens": 54927
+      },
+      "packet_3": {
+        "input_tokens": 27920,
+        "cached_input_tokens": 15616,
+        "output_tokens": 2710,
+        "reasoning_output_tokens": 1096,
+        "input_and_output_tokens": 30630
+      },
+      "packet_4": {
+        "input_tokens": 28815,
+        "cached_input_tokens": 15616,
+        "output_tokens": 2854,
+        "reasoning_output_tokens": 1184,
+        "input_and_output_tokens": 31669
+      }
+    },
+    "g2": {
+      "packet_1": {
+        "input_tokens": 41196,
+        "output_tokens": 53257,
+        "thinking_tokens": 47196,
+        "total_tokens": 94453,
+        "cache_read_tokens": 0,
+        "input_and_output_tokens": 94453
+      },
+      "packet_4": {
+        "input_tokens": 14250,
+        "output_tokens": 38225,
+        "thinking_tokens": 36140,
+        "total_tokens": 52475,
+        "cache_read_tokens": 7982,
+        "input_and_output_tokens": 52475
+      },
+      "packet_3": {
+        "input_tokens": 21366,
+        "output_tokens": 36324,
+        "thinking_tokens": 33990,
+        "total_tokens": 57690,
+        "cache_read_tokens": 0,
+        "input_and_output_tokens": 57690
+      },
+      "packet_2": {
+        "input_tokens": 34790,
+        "output_tokens": 52837,
+        "thinking_tokens": 47427,
+        "cache_read_tokens": 7982,
+        "total_tokens": 87627,
+        "input_and_output_tokens": 87627
+      }
+    }
+  },
+  "meter_coverage": "A null marker total identifies a native worker without a CLI token receipt. The coordinating session and provider quota balances are excluded.",
+  "wave29_reference": {
+    "astra_grading_tokens": {
+      "g1": 379538,
+      "g2": 379933
+    },
+    "seven_receipted_marker_tokens": 5251314,
+    "upper_bound_share_of_total_codex_tokens_for_second_grader": 0.06320854929930117,
+    "one_off_sol_comparison_tokens": 836345
+  },
+  "smoke_test": {
+    "g1": {
+      "session_id": "572863d9-2a3a-48e9-bb90-c27ae40d5d13",
+      "also_production": false,
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 22570,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 53386,
+        "output_tokens_details": {
+          "thinking_tokens": 14956
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 53386,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "input_and_output_tokens": 75958
+      }
+    },
+    "g2": {
+      "session_id": "70df4320-0898-43c6-9bf7-cfb71ef0817b",
+      "also_production": true,
+      "usage": {
+        "input_tokens": 41196,
+        "output_tokens": 53257,
+        "thinking_tokens": 47196,
+        "total_tokens": 94453,
+        "cache_read_tokens": 0,
+        "input_and_output_tokens": 94453
+      }
+    }
+  }
+}

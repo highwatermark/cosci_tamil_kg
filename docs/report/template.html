@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>Tamil Corpus Methods</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
@@ -285,6 +286,14 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   <li><strong>Controls in the science comparison.</strong> 100 random verse-finding pairs go through the same packets unlabelled, and the threshold for a strong link is set from how they score (section 7).</li>
 </ul>
 {{SRC_EVAL}}
+<h3 id="wave-agreement">Joint sound rate by wave</h3>
+<p>A link counts as jointly sound when both independent graders accept it. The denominator includes every proposal and excludes hidden controls. Wave 30 retained its completed Astra G1 returns. From Wave 31, Opus and Gemini grade links under a marking rule that limits each claim to what words in both passages establish.</p>
+<div class="tw"><table>
+<thead><tr><th>Wave</th><th>Book</th><th>G1 / G2</th><th class="n">Jointly sound</th><th class="n">Sound κ</th><th class="n">Controls<br>sound decision</th><th class="n">Controls<br>exact grade</th></tr></thead>
+<tbody>{{WAVE_AGREEMENT_ROWS}}</tbody>
+</table></div>
+<p>Each control column gives G1’s count first and G2’s second. A wave passes when pooled sound κ reaches 0.5, joint sound reaches 20%, and each grader matches the known sound decision on all but at most one control.</p>
+<p class="src">Figures come from each wave’s <code>gate.json</code> and <code>models.json</code>. The <a href="wave29-model-comparison.html#opus-neon">Wave 29 comparison</a> records how the new pair graded the same links before the marking rule changed.</p>
 </section>
 
 <section id="results">

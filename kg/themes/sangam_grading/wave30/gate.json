@@ -1,0 +1,60 @@
+{
+  "expected": {
+    "packets": 4,
+    "proposal": 31,
+    "calibration": 4,
+    "retag": 48
+  },
+  "status": "fail",
+  "criteria": {
+    "pooled_sound_kappa_at_least_0.5": false,
+    "joint_sound_at_least_20_percent": true,
+    "controls_each_all_but_one": false
+  },
+  "pooled": {
+    "n": 31,
+    "kappa_grade": 0.19364161849710998,
+    "kappa_sound": 0.18658892128279883,
+    "exact": 22,
+    "sound_agree": 22,
+    "stricter": {
+      "sound": 20,
+      "weak": 10,
+      "forced": 1,
+      "wrong": 0
+    },
+    "joint_sound_pct": 64.51612903225806
+  },
+  "calibration": {
+    "g1": {
+      "n": 4,
+      "exact": 2,
+      "sound_agree": 3,
+      "pass": true
+    },
+    "g2": {
+      "n": 4,
+      "exact": 2,
+      "sound_agree": 2,
+      "pass": false
+    }
+  },
+  "packets_below_0_5": {
+    "packet_1": {
+      "proposals": 17,
+      "kappa_sound": 0.48484848484848486
+    },
+    "packet_2": {
+      "proposals": 14,
+      "kappa_sound": -0.13513513513513514
+    }
+  },
+  "packets_unidentifiable": {
+    "packet_3": {
+      "proposals": 0
+    },
+    "packet_4": {
+      "proposals": 0
+    }
+  }
+}

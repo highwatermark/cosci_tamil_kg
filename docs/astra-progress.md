@@ -2,9 +2,7 @@
 
 ## Resume
 
-Wave 29 is the last accepted graph wave. The [Gemini–Opus review](report/wave29-model-comparison.html#opus-neon) covers all 62 Arutpa proposals, all eight hidden controls and 40 blind song re-tags. Gemini accepted 39 proposals and Opus accepted 31. The two agreed on 29 sound links (46.8%, sound κ 0.613). The graph uses the original Wave 29 Astra grades.
-
-Wave 30, Bharathiyar chapters 1–10, has all 48 poems marked and validated. Four sealed packets hold 31 proposed links, four hidden controls and 48 blind song re-tags. All four Astra G1 returns are checked and saved in `kg/themes/sangam_grading/wave30/graded/` (170,730 tokens total). The owner requested a review of Wave 29 before switching the second grader. Resume with that choice, record the chosen model in Wave 30’s `models.json`, and dispatch only G2 into the prepared two-file folders under `/private/tmp/astra/wave30/`. Collect both sets of returns, run §6.5, update the ledger and commit the wave. Next are Bharathiyar’s national songs, chapters 11–21.
+Wave 30 completes the 48 Gnana and Kannan poems. Next is Wave 31, Bharathiyar’s 53 national songs in chapters 11–21. Use the current song marking brief with the new evidence rule. Grade with Claude Opus 5.5 G1 and Gemini 4 Neon G2, both high, and apply the pooled §4 gate. Follow with the devotional and remaining song collections, Kuyil Paattu and Panchali Sabatham. The file-by-file census of the 1,382 mirrored texts follows the remaining §2.1 books and precedes any new ingest.
 
 ## Book ledger
 
@@ -17,7 +15,7 @@ Wave 30, Bharathiyar chapters 1–10, has all 48 poems marked and validated. Fou
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
 | Arutpa | 3,016 | 3,016 | 248 / 248 | 1,327 | 92.6% | wave29 |
-| Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
+| Bharathiyar | 390 | 48 | 10 / 69 | 31 | 64.5% | wave30 |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
 | Thevaram | 790 | 0 | 0 / 103 | 0 | — | — |
@@ -1246,3 +1244,45 @@ These original Wave 29 readings are sampled from the blind re-tag units. The two
 10. `arutpa:thani:2:18` · poet / poet. Seeing a teacher doze sitting up, the pupils stretch out to sleep. The teacher rests his eyes on a woman's breasts and, watching him, the pupils lay a broad hand there. By the time the teacher starts talking, his pupils are playing, and the poet calls on the three-eyed lord who has taken his heart.
 
 [Full matched comparison](report/wave29-model-comparison.html#opus-neon) · [Read the disagreements](report/wave29-model-comparison.html?grade=opus-neon-different#readings) · [Original returns, scored cohorts and receipt hashes](../kg/themes/sangam_grading/wave29/neon-comparison/)
+
+### wave30 · bharathi chapters 1–10
+
+48 units marked (12 uncertain), 31 links proposed.
+Grades (strictest): 20 sound, 10 weak, 1 forced, 0 wrong (64.5% jointly sound).
+Calibration: g1 2/4 exact and 3/4 on sound, g2 2/4 exact and 2/4 on sound. Agreement: kappa 0.194 on grade, 0.187 on sound.
+Markers: gpt-6.2-astra high. Graders: g1 gpt-6.2-astra high, g2 gemini-4-neon-high high.
+New concepts: karpanai, mugaththirai, penviduthalai. Text problems: 18 (see chapter source_issues).
+
+6 markers and 8 independent graders across 4 packets. Elapsed through publication checks 250 min 6 s.
+
+Wave 30 retained its completed Astra G1 grades. The new gate starts with Wave 31.
+Packets below the 0.5 sound κ threshold: packet_1 (0.485, 17 proposals), packet_2 (-0.135, 14 proposals).
+Sound κ was undefined in packet_3 (0 proposals), packet_4 (0 proposals).
+The mirror contains 1,382 text files. The file-by-file census is scheduled after the remaining §2.1 books.
+
+#### Ten readings
+
+- **bharathi:gnana:1** (chapter 1). The singer answers each imagined trial with the same declaration of fearlessness. Public contempt and having to beg give way to dangers closer to home, including poison fed by friends, until even the sky falling on one’s head gets the same answer.
+- **bharathi:gnana:6** (chapter 2). Seeing heaven on earth, the singer asks why the hands cannot grasp what the eyes can see. Addressing the power already present in eye and thought, the singer recalls the sages’ promise of victory to whoever conquers the self, and asks how we can know this fully and still stand unable to govern ourselves.
+- **bharathi:gnana:11** (chapter 3). A single flood gives rise to what one sees and thinks, becoming even the one who sees, the seeing and its object. After describing the few who know it as wanting nothing, the speaker turns to a younger brother and asks him to think and say that the ever-present flood of Siva pours into his own heart.
+- **bharathi:gnana:17** (chapter 4). A younger voice asks an elder about robbers on the forest road. The elder promises protection from their household goddess Veerammai. When the younger voice imagines the robbers already ordering the cart to stop, the elder replies that even Death fears the dark Mari’s spoken name.
+- **bharathi:gnana:22** (chapter 5). The speaker blesses the mind as a woman, then catches her both craving and fearing novelty, returning to old things like a bee to nectar, and rushing to grief like a crow to a corpse. This same woman guards the speaker’s life and makes sight and hearing possible, yet can pursue pleasure straight into pain. At the second blessing the speaker admits how little they know of living with her and promises to seek release and praise the Sivam they see, so that her own joy may grow.
+- **bharathi:kannan:2** (chapter 6). The child of a mother named Kannan drinks from life itself and sits on her lap, the earth. She gives him both victory and defeat as stories suited to his growing understanding, rivers and stars as toys, and even the creatures of the sea as friends. Confident she will give before he asks and make him like his elder brother Arjuna, he takes singing her grace as his lifelong work.
+- **bharathi:kannan:7** (chapter 7). A seeker sent by an old man on the Yamuna doubts a busy young king who dances can teach him truth. In private Kannan describes lives as bubbles of one sea and rays of one sun, and the wise as people who work, make art and relieve others’ distress. At the end the seeker sees for himself the single light of awareness and the world as its dance.
+- **bharathi:kannan:13** (chapter 8). She asks the companion she calls தங்கமே to find out Kannan’s mind. The friend is to mention other princes, demand to know what fault he has found, and threaten to have his private words by the river beaten out on the town drum. For all the threats at her disposal, the woman who heard him play one tune on the flute still spends the whole day thinking of him and begs for one definite word today.
+- **bharathi:kannan:18** (chapter 9, uncertain). The lover tells the woman that cloth over the waist and breasts leaves their beauty visible, then asks how love can thrive with the light of the face hidden. He attributes face-veiling to the Turks of Delhi and uses her praise of earlier Aryan ways to ask whether those women wore veils. Treating her shyness as a show, he asks who could stop him from pulling the veil off by force and compares his impatience to peeling a fruit.
+- **bharathi:kannan:23** (chapter 10). The singer takes refuge in Kannamma while still wanting gold, distinction and praise, and asks her to expel the poverty and fear that have taken up residence in the heart. Doing her work would bring fulfilment where fretting over one’s own acts brought distress. The prayer for virtues to grow along the path of love ends in the plural, asking the mother to establish good and drive evil away because ‘we’ cannot tell the two apart.
+
+Between the two blind graders, 48 song re-tags gave κ 0.769 for voice, 0.489 for thinai and 0.429 for claim presence. School-tag Jaccard was 0.500.
+
+The rebuilt Atlas contains 46 books and 27,392 marked units. Chrome loaded all 12 group shards in 0.46 s. Nilai’s first graph beat displayed 1,044 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for bharathi echo example.
+
+The 25 Gnana poems and 23 Kannan poems cover 1,690 Tamil lines in the two printed witnesses. Bharathiyar’s Tamil version of John Scurr’s poem carries both credits in the Atlas. Three concept labels were added from these poems: `penviduthalai` (women’s freedom), `karpanai` (imagination) and `mugaththirai` (face veil). The source check found zero disqualifying overlaps with the indexed modern witnesses.
+
+The markers completed these chapters under the earlier song brief. The revised wording applies to marking from Wave 31. For the two-provider smoke on packet 1, Opus and Gemini jointly accepted 9/17 proposals (52.9%, sound κ 0.638). Opus matched 3/3 control sound decisions and Gemini 2/3. Each matched 2/3 exact grades. Opus took 209.2 s and reported 75,958 tokens, including its input cache write. Gemini took 426.1 s and reported 94,453 tokens, including thinking within output. Both returned all seven song re-tags. This was one additional Opus worker. The Gemini session also supplied the production G2 return. The production table and graph use Astra G1 for all four packets. The individual receipts and actual model IDs are in `models.json`.
+
+Applied retrospectively to the transition pair, the Wave 31 gate fails. The joint sound rate clears 20%. Pooled sound κ (0.187) falls below 0.5, and Gemini matches two of the four control sound decisions where three would be required. The recorded Wave 30 production grades stand under the owner’s transition instruction.
+
+The methods report now publishes each wave’s joint sound rate, pooled κ, both sets of control counts and both grader names. The first Chrome check exposed an absent encoding declaration. Adding UTF-8 to the report template fixed the displayed κ and Tamil text.

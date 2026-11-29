@@ -824,6 +824,29 @@ PRABANDHAM_FIRST = ("Thiruvaimozhi", "Mudhal Thiruvandhadi", "Irandam Thiruvandh
                     "Thiruppavai", "Nachiyar Thirumozhi", "Periyalvar Thirumozhi", "Periya Thirumozhi")
 BHARATHI_FIRST = ("gnana", "kannan", "desiya", "deiva", "vinayagar", "palvagai", "suya_sarithai", "kuyil", "panchali")
 
+# Translator and adapter name the poet responsible for the Tamil in the corpus.
+# The editions credit the sources at pmuni0012_01:998–1001,1040–1041,1927–1929
+# and pmuni0021:782–783,1490–1492. A borrowed tune alone carries no such credit.
+BHARATHI_SOURCES = {
+    "bharathi:desiya:18": ("translator", "பங்கிம் சந்திர சட்டோ பாத்தியாயர்"),
+    "bharathi:desiya:19": ("translator", "பங்கிம் சந்திர சட்டோ பாத்தியாயர்"),
+    "bharathi:gnana:25": ("translator", "ஜான் ஸ்கர்"),
+    "bharathi:palvagai:10": ("translator", "ரவீந்திரநாதர்"),
+    "bharathi:desiya:33": ("adapter", "இராமலிங்க சுவாமிகள்"),
+}
+POET_FIELDS = ("poet", "poet_role", "source_poet")
+
+
+def poet_credit(rec):
+    if not rec.get("poet"):
+        return ""
+    label = {"translator": "Tamil translator", "adapter": "Tamil adapter",
+             "traditional": "traditional attribution"}.get(rec.get("poet_role"), "poet")
+    credit = f" | {label}: {rec['poet']}"
+    if rec.get("source_poet"):
+        credit += f" | source poet: {rec['source_poet']}"
+    return credit
+
 
 def stanza_group(book, key, records, kind):
     """A marking unit whose line N is the Tamil of member_ids[N - 1]."""
@@ -853,6 +876,13 @@ def canon_records(book):
         elif book == "arutpa" and r.get("thirumurai"):
             # The title pages of all six numbered books give this attribution.
             v["poet"] = "இராமலிங்க அடிகள் (வள்ளலார்)"
+        elif book == "bharathi":
+            v["poet"] = "சி. சுப்ரமணிய பாரதியார்"
+            if v["id"] in BHARATHI_SOURCES:
+                v["poet_role"], v["source_poet"] = BHARATHI_SOURCES[v["id"]]
+        elif book == "avvaiyar":
+            # The titles credit the four works to Avvaiyar without dating a single author.
+            v["poet"], v["poet_role"] = "ஔவையார்", "traditional"
         if r.get("invocation"):
             v["kind"] = "invocation"
         v["title"] = (r.get("poem_title") or r.get("pathigam_title") or r.get("hymn_title") or r.get("purana_title")
@@ -912,7 +942,12 @@ def core_records(book):
 
 def unit_records(book):
     if (book, "units") not in _NEW_CACHE:
-        _NEW_CACHE[(book, "units")] = [u for u in read_jsonl(CORE / f"{book}_units.jsonl") if u.get("tamil")]
+        units = [u for u in read_jsonl(CORE / f"{book}_units.jsonl") if u.get("tamil")]
+        if book == "bharathi":
+            credits = {r["id"]: {k: r[k] for k in POET_FIELDS if k in r} for r in core_records(book)}
+            for unit in units:
+                unit.update(credits[unit["record_id"]])
+        _NEW_CACHE[(book, "units")] = units
     return _NEW_CACHE[(book, "units")]
 
 
@@ -969,6 +1004,19 @@ def canon_chapters(book, records, add):
             for block in balanced(run, size):
                 first, last = (key_of(book, r) for r in (block[0], block[-1]))
                 add(block, f"{title} {first}–{last}" if first != last else f"{title} {first}", block[0])
+
+
+def endpoint_fieldset(vid):
+    """The field set of a full link endpoint, including spans of mixed-genre books."""
+    book = vid.partition(":")[0]
+    if book == "bharathi":
+        if ("fields", book) not in _NEW_CACHE:
+            _NEW_CACHE[("fields", book)] = {r["id"]: r["field_set"] for r in core_records(book)}
+        parent = re.sub(r":\d+-\d+$", "", vid)
+        return _NEW_CACHE[("fields", book)].get(parent)
+    if book in SANGAM:
+        return "sangam"
+    return NEW[book][0] if book in NEW else None
 
 
 def chapter_fieldset(book, chapter):
@@ -1118,7 +1166,8 @@ def show_new(book, numbers):
                 print(f"KAATHAI: {rec.get('title')} | kandam: {rec.get('kandam') or '-'} | lines {rec['line_count']}"
                       f" (printed last line {rec.get('printed_last_line')})")
             else:
-                print(f"POEM: {rec['title']} | lines {rec['line_count']} | field set: {fields}")
+                print(f"POEM: {rec['title']} | lines {rec['line_count']} | field set: {fields}"
+                      + (poet_credit(rec) if book == "bharathi" else ""))
             if rec.get("blocks"):
                 print("BLOCKS: " + "; ".join(f"{x.get('label') or '-'} {x['start']}-{x['end']}" for x in rec["blocks"]))
         else:
@@ -1140,7 +1189,7 @@ def show_new(book, numbers):
                 elif v.get("section") or v.get("chapter"):
                     print(f"SECTION: {v.get('chapter') or v.get('section')}")
                 elif book in CANON_FIELDS:
-                    print(f"TITLE: {v['title']}" + (f" | poet: {v['poet']}" if v.get("poet") else ""))
+                    print(f"TITLE: {v['title']}" + poet_credit(v))
                 if v.get("member_ids"):
                     print("SOURCE VERSES (one per numbered line): " + ", ".join(v["member_ids"]))
                 if book == "paripadal" and v["line_count"] >= 2 * UNIT_LINES[0]:
@@ -1326,10 +1375,10 @@ def check_links(book, c, links, texts, marked, errors):
                     errors.append(f"{where}: item must be the 1-based position of one of {a}'s items")
             if other in ("kural", "naladiyar") and len(squeeze(link.get("list_adds")).split()) < 4:
                 errors.append(f"{where}: a link to the {other.capitalize()} needs list_adds: what the list does that the {other} verse does not")
-        elif fields == "narrative" and other != book and other not in {k for k, v in NEW.items() if v[0] == "narrative"}:
+        elif fields == "narrative" and endpoint_fieldset(ref) != "narrative":
             g = link.get("gains")
             if not isinstance(g, dict) or not squeeze(g.get("a")) or not squeeze(g.get("b")):
-                errors.append(f"{where}: a link outside the epics needs gains {{a, b}}: what each side gains")
+                errors.append(f"{where}: a narrative link to a different field set needs gains {{a, b}}: what each side gains")
     errors.extend(f"ch{c} verse {a}: at most three links per verse" for a, n in per_verse.items() if n > 3)
 
 

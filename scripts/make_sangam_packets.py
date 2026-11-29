@@ -245,13 +245,15 @@ class Corpus:
             key = bm.key_of(book, rec)
             printed = f"{key}–{rec['number_end']}" if rec.get("number_end") else key
             return f"{name} {printed}, {rec['work_ta']}"
-        if scheme == "units":
+        if scheme == "units" or (book == "bharathi" and rec["field_set"] == "narrative"):
             return f"{name}, {rec.get('title')}" + ("" if whole else f", lines {a}-{z}")
         if scheme == "songs":
             return f"{name} {bm.key_of(book, rec)}, {rec.get('title') or 'திரட்டு'}" + ("" if whole else f", lines {a}-{z}")
         num = rec.get("number")
         head = f"{name} {num}" if num is not None else f"{name} {bm.key_of(book, rec)}"
         sec = rec["work"] if book == "thiruvisaippa" else rec.get("chapter") or rec.get("section")
+        if book == "periya_puranam":
+            sec = rec.get("purana_title")
         if sec and book != "pazhamozhi_nanooru":
             head += f", {sec}"
         if rec.get("kind") in bm.INTRO_KINDS:
@@ -291,7 +293,10 @@ class Corpus:
             if rec.get("decade"):
                 col["decade"] = f"{rec['decade']} {rec.get('decade_title') or ''}".strip()
         flags = [f for f in self.flags.get(rec["id"], []) if whole or (f.get("line") and a <= f["line"] <= z)]
-        return self.new_title(vid, rec, a, z, whole), lines, col, flag_lines_of(flags)
+        title = self.new_title(vid, rec, a, z, whole)
+        if b in ("bharathi", "avvaiyar"):
+            title += bm.poet_credit(rec)
+        return title, lines, col, flag_lines_of(flags)
 
     def overlapping_marks(self, vid):
         """Marked units of the same record that overlap a span, for an end that is not itself marked."""
@@ -313,9 +318,7 @@ class Corpus:
     # ---- marker's fields, per field set ----
     def mark_lines(self, vid, m):
         b = book_of(vid)
-        fs = fieldset(b) if b in MARKED_BOOKS else None
-        if b == "bharathi":
-            fs = self.new_resolve(vid)[0]["field_set"]
+        fs = bm.endpoint_fieldset(vid)
         out = [f"Marked reading: {rights.public_reading(vid, m.get('reading'))}"]
         nuance = rights.public_nuance(vid, m.get("nuance"))
         if nuance:
@@ -572,6 +575,7 @@ def part_b_lines(corpus, q, j):
     else:
         rec, a, z, _ = corpus.new_resolve(q["id"])
         sec = rec.get("title") if NEW[q["book"]][1][0] == "units" else rec.get("section")
+        sec = sec or rec.get("poem_title") or rec.get("purana_title")
         lines.append(f"BOOK: {BOOK_NAME[q['book']]} | SECTION: {sec or '-'}"
                      + (f" | kandam: {rec['kandam']}" if rec.get("kandam") else ""))
         before, after = corpus.context(q["id"])
@@ -619,7 +623,7 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
                 if f in l:
                     item[f] = l[f]
             if fieldset(book, c) == "narrative":
-                item["bridge"] = book_of(b) not in NEW or NEW[book_of(b)][0] != "narrative"
+                item["bridge"] = bm.endpoint_fieldset(b) != "narrative"
             for field in ("note", "teaches", "list_adds", "gains"):
                 if not public_link_field(item.get(field), a, b):
                     raise ValueError(f"{a} -> {b} needs an independent {field} before grading")

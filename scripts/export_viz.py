@@ -279,8 +279,9 @@ def group_book_verses(group, part, bm, marker, field_sets):
             if model != "opus":
                 v["mm"] = 1 if model == "sonnet" else model
                 marker[b] += model == "sonnet"
-            if n.get("poet"):
-                v["poet"] = n["poet"]
+            for k in bm.POET_FIELDS:
+                if n.get(k):
+                    v[k] = n[k]
             fs = n["field_set"]
             field_sets[b][fs] += 1
             if b == "bharathi":
