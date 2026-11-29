@@ -237,6 +237,7 @@ the period, stated by the text**. Never present them as advice.
   `parallel_domain`. At most three links per verse.
 - `teaches` is required: one sentence that says what a reader learns from the pairing that neither
   verse shows alone. Check rejects a `teaches` under six words or one that repeats the note.
+- **Claim no more than the lines show.** The note and `teaches` state only a relation that words in the two passages establish. Do not write that one passage explains, answers, replies to, causes, justifies or is the reason for something in the other, or that a poet borrows, corrects or changes another, unless a line says so or shared words prove it; then quote those words. When the shared phrase is one epithet in a list, say so and do not make it the poem's argument. Do not stretch a word's sense ("already felt" for உறு) or supply an image the verse lacks (a horn where the verse names only the bull and the calf). A real link with a modest `teaches` is graded sound; the same link with an overreaching `teaches` is graded weak. In Wave 29 a blind Opus 5.5 grader downgraded 24 of the 55 links the Astra graders accepted, almost all for this.
 
 ### The main target: the Kural and the Naladiyar
 

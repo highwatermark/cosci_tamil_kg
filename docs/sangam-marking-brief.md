@@ -418,6 +418,7 @@ the test, not as settled interpretations.
   states as a rule what the Purananuru poet presents as one king's habit, so the rule had a heroic
   model before it was a maxim" passes. If you cannot write that sentence, do not make the link.
   Check rejects a `teaches` of fewer than six words or one that repeats the note.
+- **Claim no more than the lines show.** The note and `teaches` state only a relation that words in the two passages establish. Do not write that one passage explains, answers, replies to, causes, justifies or is the reason for something in the other, or that a poet borrows, corrects or changes another, unless a line says so or shared words prove it; then quote those words. When the shared phrase is one epithet in a list, say so and do not make it the poem's argument. Do not stretch a word's sense ("already felt" for உறு) or supply an image the verse lacks (a horn where the verse names only the bull and the calf). A real link with a modest `teaches` is graded sound; the same link with an overreaching `teaches` is graded weak. In Wave 29 a blind Opus 5.5 grader downgraded 24 of the 55 links the Astra graders accepted, almost all for this.
 - A `tension` must be an incompatible claim on at least one defensible reading, and the note says
   which. Good places to look: the Purananuru's kaanchi and pothuviyal poems against the Naladiyar's
   chapters on impermanence; its counsel to kings (செவியறிவுறூஉ) against the Kural's chapters on the

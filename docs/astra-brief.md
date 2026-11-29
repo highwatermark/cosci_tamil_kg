@@ -155,9 +155,54 @@ files, follow the headings, not the file boundaries, and record what you found i
 9. **Thevaram** (per pathigam; the largest batch).
 10. **Periya Puranam** (narrative field set).
 11. **Tholkappiyam** frame tags (`docs/tholkappiyam-tagging-brief.md`; pilot in `kg/themes/tholkappiyam_pilot/`).
+12. **The minor genres** (small books; quick waves).
+13. **Kumaraguruparar, Thayumanavar and the Siddhanta sastras.**
+14. **Kamba Ramayanam** (the largest; Ayodhya and Yuddha kandams first).
+15. **Kanda Puranam, Thiruvilaiyadal Puranam, Villi Bharatam, Nalavenba.**
+16. **Seerapuranam and Thembavani.**
+17. **Bharathidasan** (only after the copyright check above).
+18. **Nannul and Yapparungalakkarikai** frame tags.
 
 Waves of up to ~40 chapters, each graded and built before the next is marked. Update the atlas after
 every wave (section 6), so the work is visible as it grows.
+
+### 2.4 The rest of the corpus (after step 11)
+
+Added 28 November 2026. These complete the Tamil literary corpus through the 19th century, plus
+Bharathidasan. Each needs an ingest first (section 8.4 prompt, one ingest worker per book), its own
+`docs/ingest/<book>.md`, and registration as in 6.1. Every one is public domain in the original; never
+ingest a modern commentary, translation, introduction or study, even when it sits in the same file.
+
+The Project Madurai ids below are the files in `data/text/` whose header names the work. They are
+**candidates**: some are modern studies or anthologies about the work and must be dropped. Read each
+header, keep only the original text, and record kept and dropped files in the ingest note. Three works
+are **not in the mirror** (marked "find source"): locate a public-domain edition, record its URL and
+edition, and mirror it to `data/text/` before parsing.
+
+| Book key | Work | Approx. units | Candidates in `data/text/` | Field set | Group |
+|---|---|---|---|---|---|
+| `kamba_ramayanam` | Kamban, Iramavataram (6 kandams) | ~10,500 verses | pmuni0052, 0154, 0202, 0205, 0321, 0414_01-02, 0422_01-02, 0430, 0455, 0478, 0539, 0541_01-02, 0545_01-02, 0558_01-02, 0561_01-02, 0748 and later hits for "kampa" | `narrative`, units of 10-20 verses at sense breaks (padalam boundaries kept) | `epics_later` |
+| `villi_bharatam` | Villiputhurar, Bharatam | ~4,350 | find source | `narrative` | `epics_later` |
+| `kanda_puranam` | Kachiyappa Sivachariyar, Kanda Puranam | ~10,300 | pmuni0239, 0241, 0249, 0251, 0268, 0273, 0286_01-02, 0289_01-03, 0293_01-03, 0304, 0307_01-02, 0318_01-02 | `narrative` | `epics_later` |
+| `thiruvilaiyadal` | Paranjothi, Thiruvilaiyadal Puranam | ~3,360 | pmuni0853_01 (and its other parts) | `narrative` | `epics_later` |
+| `nalavenba` | Pugazhendhi, Nalavenba | ~430 | pmuni0015 | `narrative` | `epics_later` |
+| `seerapuranam` | Umaru Pulavar, Seerapuranam | ~5,000 | pmuni0167, 0168, 0174, 0175, 0178, 0184, 0190, 0203 | `narrative` | `epics_later` |
+| `thembavani` | Veeramamunivar (Beschi), Thembavani | ~3,600 | find source | `narrative` | `epics_later` |
+| `minor_genres` | Kalingattupparani; Nandikkalambakam; Muvar Ula; Kumaraguruparar's kalambakam and pillaitamil; other ula, parani, kovai, kalambakam and pillaitamil poems | one book key per poem | Kalingattupparani pmuni0123, 0730, 0970; Nandikkalambakam pmuni0142; Muvar Ula find source; Kumaraguruparar below | `song`; kovai poems `akam`; parani battle sections `narrative` | `prabandha_minor` |
+| `kumaraguruparar` | Kumaraguruparar's works (Kandar Kalivenba, Meenakshi Ammai Pillaitamil, Madurai Kalambakam, Neethineri Vilakkam and the rest) | ~1,500 | pmuni0034_01, 0043, 0045, 0163, 0164, 0170, 0171, 0176, 0197_01-03, 0702 | `song`; Neethineri Vilakkam `ethics` | `devotional_later` |
+| `thayumanavar` | Thayumanavar's songs | ~1,450 | pmuni0303, 0305, 0308_01-02, 0560 | `song` | `devotional_later` |
+| `siddhanta` | The 14 Saiva Siddhanta sastras (Sivagnana Bodham, Sivagnana Siddhiyar, Thiruvarutpayan, Unmai Vilakkam and the rest), one book key each | ~2,000 in all | pmuni0068, 0080, 0081, 0255; find the others by header | `song` with `claims` marked closely (these are doctrine) | `siddhanta` |
+| `bharathidasan` | Bharathidasan's poetry | ~1,500 | pmuni0084, 0086, 0089, 0090, 0093, 0104, 0108, 0159, 0165, 0166_01-02, 0177, 0669, 0874-0878, 0884, 0885_01-02, 0886, 0887 | `song`; long narrative poems `narrative` | `modern` |
+| `nannul`, `yapparungalam` | Nannul; Yapparungalakkarikai | ~460; ~50 | Nannul pmuni0147, 0152; Yapparungalakkarikai pmuni0055 | frame tags only, as the Tholkappiyam | `grammar` |
+
+Bharathidasan (1891-1964): his works were nationalised by the Tamil Nadu government. Confirm the
+order and its date from a primary source and record it in `docs/ingest/bharathidasan.md` **before**
+ingesting; if it cannot be confirmed, skip him and say so in the progress log.
+
+Overlaps to keep separate: Kamban and Villi tell stories the Silappathikaram and Manimekalai allude to;
+the Kanda Puranam and Thiruppugazh share Murugan's legend; Kumaraguruparar's Neethineri Vilakkam
+belongs beside the ethics group; Seerapuranam and Thembavani are Islamic and Christian epics in the
+Tamil epic form. Link across, never merge.
 
 ---
 
@@ -175,6 +220,8 @@ A marker reads one chapter from the Tamil and writes `kg/themes/<book>/chNNN.jso
   in the graph; `type` is one of `tension`, `agrees`, `develops`, `qualifies`, `same_image`,
   `parallel_domain`; `note` says what each verse does; `teaches` says what the pairing shows that
   neither verse shows alone. At most three links per unit; most units need none;
+  **Claim no more than the lines show.** The note and `teaches` state only a relation that words in the two passages establish. Do not write that one passage explains, answers, replies to, causes, justifies or is the reason for something in the other, or that a poet borrows, corrects or changes another, unless a line says so or shared words prove it; then quote those words. When the shared phrase is one epithet in a list, say so and do not make it the poem's argument. Do not stretch a word's sense ("already felt" for உறு) or supply an image the verse lacks (a horn where the verse names only the bull and the calf). A real link with a modest `teaches` is graded sound; the same link with an overreaching `teaches` is graded weak. In Wave 29 (`kg/themes/sangam_grading/wave29/opus-comparison/`) a blind Opus 5.5 grader downgraded 24 of the 55 links the Astra graders accepted, almost all for this.
+  This rule is in every marking brief; copy the current brief into each new wave;
 - `new_concepts`: `{id, tamil, gloss, label_source}`, only when nothing in `concepts.json` fits, and
   each must be placed in a category of `concept_categories.json`.
 
@@ -544,17 +591,17 @@ problems, and what the briefs got wrong. Update `docs/corpus-summary.md` with th
 
 ## 9. Will this complete the Tamil corpus?
 
-No. It completes the **classical and devotional canon to about the 12th century**, plus Vallalar and
+Sections 2.1-2.3 complete the **classical and devotional canon to about the 12th century**, plus Vallalar and
 Bharathiyar: all of the Sangam (Ettuthogai 8 of 8, Pattupattu 10 of 10), the Pathinenkilkanakku (18 of
 18), the five great and five minor epics, the whole Thirumurai (1-12), the whole Nalayira Divya
 Prabandham, the Tirumanthiram, the Thiruppugazh, the Siddhars, Avvaiyar, the Tholkappiyam, Vallalar's
 Thiruvarutpa and Bharathiyar's poetry.
 
-Left for later (each needs ingest first): Kamba Ramayanam (about 10,500 verses), Villiputhurar's
-Bharatam, Kanda Puranam, Thiruvilaiyadal Puranam, the minor genres (Kalingattupparani, Nandikkalambakam,
-Muvar Ula, the kovai, ula, parani, kalambakam and pillaitamil poems), Thayumanavar, Kumaraguruparar, the
-Saiva Siddhanta sastras, Seerapuranam and Thembavani, the later grammars (Nannul, Yapparungalam), and
-Bharathidasan (check his copyright status first).
+With section 2.4 it covers the rest of the literary corpus through the 19th century: Kamban, Villi,
+the Kanda and Thiruvilaiyadal Puranams, Nalavenba, Seerapuranam and Thembavani, the minor genres,
+Kumaraguruparar, Thayumanavar, the Siddhanta sastras, the later grammars and Bharathidasan. Still
+outside it: prose, folk song, the later chronicles and sthala puranams, and 20th-century writers whose
+work is still in copyright.
 
 Overlaps to keep separate: Pattinathar appears in the Siddhar songs and in Thirumurai 11 (Pattinathu
 Pillaiyar) with different attributions; Bharathi's Puthiya Aathichudi answers Avvaiyar's Aathichudi;

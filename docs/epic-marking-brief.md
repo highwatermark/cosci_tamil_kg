@@ -242,6 +242,8 @@ bridges. Types as in SCHEMA.md: `tension`, `agrees`, `develops`, `qualifies`, `s
 says what a reader learns from the pairing that neither verse shows alone; check rejects one under
 six words or one that repeats the note.
 
+**Claim no more than the lines show.** The note and `teaches` state only a relation that words in the two passages establish. Do not write that one passage explains, answers, replies to, causes, justifies or is the reason for something in the other, or that a poet borrows, corrects or changes another, unless a line says so or shared words prove it; then quote those words. When the shared phrase is one epithet in a list, say so and do not make it the poem's argument. Do not stretch a word's sense ("already felt" for உறு) or supply an image the verse lacks (a horn where the verse names only the bull and the calf). A real link with a modest `teaches` is graded sound; the same link with an overreaching `teaches` is graded weak. In Wave 29 a blind Opus 5.5 grader downgraded 24 of the 55 links the Astra graders accepted, almost all for this.
+
 `b` may be a unit or verse of your epic (an integer, or a unit id), another epic
 (`neelakesi:212`, `manimekalai:27:1-17`), or a marked book: `kural:N`, `naladiyar:N`,
 `tirumanthiram:N`, `thiruppugazh:N`, `siddhar:N`, `purananuru:N`, `akananuru:N`,
