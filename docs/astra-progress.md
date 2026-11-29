@@ -2,7 +2,7 @@
 
 ## Resume
 
-Continue with Wave 24, Arutpa chapters 46–85 (483 stanzas, 3780–4262). Freeze the accepted Wave 23 index before marking, and continue through the sixth Thirumurai before turning to books I–V.
+Continue with Wave 25, Arutpa chapters 86–125 (483 marking units). Start with stanza 4263 and end at 4746. The Agaval at 4615 was accepted in Wave 22. Freeze the accepted Wave 24 index before dispatching new chapter workers.
 
 ## Book ledger
 
@@ -14,7 +14,7 @@ Continue with Wave 24, Arutpa chapters 46–85 (483 stanzas, 3780–4262). Freez
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
-| Arutpa | 3,016 | 580 | 45 / 248 | 266 | 91.0% | wave23 |
+| Arutpa | 3,016 | 1,063 | 85 / 248 | 456 | 92.1% | wave24 |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
@@ -841,3 +841,56 @@ The rebuilt public shards passed a further check on 540,571 strings of annotatio
 Chrome opened both 3320 and the correctly positioned 3330, both stanzas containing damaged letters, and 3763 from the spaced printed number. The bridal frame at 3755 was present. The earlier Thirumurai 11 comparison supplied two formal echoes to click. The 76 applicable checks passed. The rebuilt Atlas contains 16,863 links and 3,076 sound cross-group bridges, and its 13 data files occupy 48.73 MB.
 
 The same 12 field digests and 13 distinct wording fingerprints were checked against 22 source and published site files, including Nilai, the methods report and the landing page. None appeared there. The run archive records their locations and file hashes.
+
+### wave24 · arutpa chapters 46–85
+
+483 units marked (111 uncertain), 190 links proposed.
+Grades (strictest): 178 sound, 12 weak, 0 forced, 0 wrong (93.7% sound).
+Calibration: g1 15/20, g2 15/20. Agreement: kappa 0.789 on grade, 0.789 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: kaaranakaariyam, kaatchikkalippu, kalvan, kanneru, paangi, pillaivilaiyaattu, seththaaraiyezhupputhal, thirukkaatchi, valarthal, varunam. Text problems: 22 (see chapter source_issues).
+
+22 markers and 50 independent graders across 25 packets. Elapsed through publication checks 27 min 3 s.
+
+#### Ten readings
+
+- **arutpa:3780** (chapter 46). The dancer has helped the poet up every step, brought him to the city and shown him the flag-hung temple at its centre. At the tower gate he had the sacred door opened for the poet to see, then had it shut again. The poet asks him to open it once more, saying that even half a moment is too long.
+- **arutpa:3834** (chapter 51). The singer seeks the joy of drinking what he calls the deathless nectar of grace. He calls to Nataraja surrounded by serpent lords, then to the One and the supreme beyond the supreme, before the intimate ‘our Siva, open the door’.
+- **arutpa:3887** (chapter 55). Three addresses on truth give way to three on the eternal, the last calling the dancer the path that grants eternal life. The singer then finds in the same one the blissful form, source and inmost attainment of siddhi, before recognizing what he has personally received in the clarity of his mind and the gift of fresh nectar.
+- **arutpa:3941** (chapter 60, uncertain). The poet celebrates the imperishable light of grace as three lights, two and one, before and after. Concealed in a benighted heart, the lord comes into view and gives the poet birth so that the pure Siva Sanmarga may shine. The poet can say of this lord both that he is all and that he exceeds all.
+- **arutpa:3994** (chapter 65). In a station hard even for the gold-adorned one and Ayan to speak of, the lord shines as bliss with grace. Five carry out the five acts in his court while he alone reigns. Now that he has stepped into the hut called love, who could turn him away?
+- **arutpa:4048** (chapter 70). The shrine worshipped by the whole world gives the speaker truth and insight and bids him create all things and guard precious life with grace. He sees it mingling with the pure Sanmarga fellowship where quarrelling has ceased and standing as the earth’s brow-mark.
+- **arutpa:4101** (chapter 74). Even the lord does not know his own greatness, the singer says, though he can taste this lord within his life. Mal, the four-faced god, the Agamas and the Vedas cannot fathom him either, yet they adorn him with a few words. Their practice gives the singer a way to address the king who took him without weighing his maturity.
+- **arutpa:4155** (chapter 77). Siva drew all the poet's desire to his own form of grace and seated him by his side. Then he placed all his own desire in the poet's heart and stayed there with him. The poet calls him mother, father and life, and offers him a wreath whose flowers are words.
+- **arutpa:4208** (chapter 80). The girl asks for a place to be made ready for the one already mingled with her life, in case he comes. The companion watches her forget her own body, unable to stay seated or lying down, rising again and again to wander alone and deaf to a call to eat. The other women marvel, but the answer the friend seeks must come from him.
+- **arutpa:4262** (chapter 85, uncertain). The shining lord of the hall of knowledge surpasses what the opening calls ‘four’ and is himself the golden hall. The poet grants that there is nothing he can accomplish for this father. That admission gives him his last reason for asking to be taught, since it is by the father that he lives.
+
+Between the two blind graders, 483 song re-tags gave κ 0.990 for voice, 1.000 for thinai and 0.917 for claim presence. School-tag Jaccard was 0.884.
+
+The rebuilt Atlas contains 45 books and 25,391 marked units. Chrome loaded all 12 group shards in 0.65 s. Nilai’s first graph beat displayed 1,010 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for arutpa echo example.
+
+**Brief changes.** These chapters used the song briefs piloted on Tiruvasagam.
+
+The printed Tamil for all 483 stanzas was checked in the local Project Madurai HTML. The first 92 stanzas (3780–3871) comprise 616 verse lines in PM0130. The following 391 stanzas (3872–4262) comprise 2,788 lines in PM0135_02. Stanza 4067 opens with two lines of printed dots. The archive records their positions in the HTML and the number of dots in each. Only the last two lines supply words to read. The check includes those two gaps among the 3,404 source lines.
+
+A search of 2,681 distinct complete Tamil lines at least 26 letters long found no whole-line recurrence in the 24,908 earlier marked units. It disregarded spaces and punctuation.
+
+Four markers independently proposed terms for raising people who have died. Nine stanzas now share one concept, named from 3821. The readings distinguish what the poet says is drawing near (3821), what the god does (3909, 3911), what the shrine does (4050, 4053), and what the poet asks to be allowed to do here (4082). The earlier concept for the boon of deathlessness remains available for the different claim that a living person can escape death.
+
+Two recurring endings provide grounds to keep sight and the delight that follows it distinct. At 3939, 3948 and 3951 the singer closes by saying he continues to rejoice in what he saw, echoing the title காட்சிக் களிப்பு. The next hymn, இறை திருக்காட்சி, closes its stanzas with his attestation that he has seen. At 4010 he sees a thief who hid in the very thoughts of those searching for him. The distinct word order of the later hymn at 4243–4252 pairs two names around “grows”, reverses them, then joins them to form a further address to Siva.
+
+The later love poems distinguish speakers even when the daughter’s words take up much of a stanza. At 4190 the mother reports what her daughter says. At 4200 the companion reports the woman’s words and turns to the dancer for his answer. At 4210 the woman herself calls her own mind a companion who has turned against her. In 4224–4225 she fears what the gaze of onlookers might bring upon the husband she hopes will come.
+
+The markers recorded 474 claims in 336 stanzas, including 47 reported claims and one refutation. They identified 429 poet voices, 31 bridal voices, ten mothers, ten friends, two devotees and one divine voice. Eighteen stanzas contain a polemic. The Tamil of the closing leaves of the wave names four varnas in 4174 and plays on rank and colour. At 4173–4174 calling a system a child’s game is part of the poet’s criticism.
+
+Both graders accepted 55 of 59 links to earlier Arutpa (93.2%) and 123 of 131 across groups (93.9%). The Siddhar comparison was 11/13 (84.6%). At 4056 and Siddhar 124, the iron and magnet do different work. The Siddhar asks when he will be drawn to the divine feet. Vallalar says the great magnet has already drawn his iron heart and removed what bound him. Both graders also accepted 4174 → Siddhar 1003. Sivavakkiyar asks where caste difference can be seen in flesh, skin or bone. In Vallalar the guru makes the poet look at the claim to rank, and the closing address turns the term for rank toward the condition to which the dancer raises people.
+
+The ten sound links to Prabandham stand alongside one weak comparison, 4216 → 3409–3419. In the Prabandham a mother quotes her daughter finding Kannan even in food and water. Vallalar’s bride answers an invitation to eat by saying what she already drinks at the beloved’s feet. The proposed explanation makes this answer the cause of the friend’s withdrawal. Both graders pointed to the bride’s repeated question about which of her utterances, if any, caused it.
+
+The two graders matched on 186 of 190 proposals and each matched 15/20 exact historical grades and 20/20 sound/other judgments. Each called four forced controls weak and a fifth wrong. Their agreement with the markers on voice was κ 0.940 and 0.930. At 4207 both graders read perunthinai in the friend’s speech. The marker left the landscape open. School-tag Jaccard against the markers was 0.307 and 0.309, compared with 0.884 between the graders. In 107 stanzas the marker used only the general category and both graders identified a Saiva claim.
+
+The graph now contains 25,391 marked units, 17,053 links and 3,199 sound cross-group bridges. Its 13 Atlas data files occupy 49.72 MB.
+
+Of the 78 Chrome checks, 77 applied to the published examples and passed. The mother, friend and bride each opened their own voice pivot. The search for 4067 displayed both printed gaps in place. Thirumurai 11 again provided the formal echoes for the browser check.

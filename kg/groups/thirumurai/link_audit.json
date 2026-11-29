@@ -16,9 +16,9 @@
   "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1214,
-   "exact": 1190,
-   "exact_pct": 98.0,
+   "grade_pairs": 1234,
+   "exact": 1210,
+   "exact_pct": 98.1,
    "kappa_sound": 0.876,
    "disagreements": 21
   },
@@ -41,8 +41,8 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 712,
-     "exact": 698,
+     "grade_pairs": 717,
+     "exact": 703,
      "exact_pct": 98.0,
      "kappa_sound": 0.875,
      "disagreements": 14
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1040
+     "gpt-6.2-astra": 1042
     }
    },
    "thiruvisaippa": {
@@ -73,10 +73,10 @@
     "teaches_failed": 7,
     "agreement": {
      "links_graded_more_than_once": 133,
-     "grade_pairs": 138,
-     "exact": 135,
-     "exact_pct": 97.8,
-     "kappa_sound": 0.884,
+     "grade_pairs": 153,
+     "exact": 150,
+     "exact_pct": 98.0,
+     "kappa_sound": 0.886,
      "disagreements": 3
     },
     "calibration": {
@@ -91,7 +91,7 @@
      "gpt-6.2-astra": 133
     },
     "grader_models": {
-     "gpt-6.2-astra": 268
+     "gpt-6.2-astra": 274
     }
    },
    "tiruvasagam": {
@@ -139,8 +139,8 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 278,
-     "grade_pairs": 391,
-     "exact": 386,
+     "grade_pairs": 396,
+     "exact": 391,
      "exact_pct": 98.7,
      "kappa_sound": 0.928,
      "disagreements": 5
@@ -364,8 +364,8 @@
     "teaches_failed": 10,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 409,
-     "exact": 402,
+     "grade_pairs": 424,
+     "exact": 417,
      "exact_pct": 98.3,
      "kappa_sound": 0.912,
      "disagreements": 7
@@ -8758,7 +8758,7 @@
    "b": "tiruvasagam:216",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -8789,11 +8789,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "போதுமே asks whether what comes to the வெண்டலைவாய் will feed everyone the poet names. The singer who sends the bee describes that same kind of beggar, உடைதலையில் உண்பலிதேர், but asks what he himself would amount to if the beggar had never claimed him, ஆண்டிலனேல்.",
-    "The question ‘நுமக்கும் ... போதுமே’ asks how far the alms received in the ‘வெண்டலைவாய்’ will go when several must eat. The singer addressing the bee calls the skull-beggar ‘உண்பலிதேர் அம்பலவன்’, yet asks ‘நானார்’ if that very lord had never taken him into service."
+    "The question ‘நுமக்கும் ... போதுமே’ asks how far the alms received in the ‘வெண்டலைவாய்’ will go when several must eat. The singer addressing the bee calls the skull-beggar ‘உண்பலிதேர் அம்பலவன்’, yet asks ‘நானார்’ if that very lord had never taken him into service.",
+    "The question «போதுமே» sets several mouths to feed against the alms coming to the «மயிரிழந்த வெண்டலைவாய்». In 216 the bee is sent to the very lord who seeks «உண்பலி» in a skull, yet «என்னை ஆண்டிலனேல்» makes the singer’s own standing depend on that beggar.",
+    "The question “போதுமே” counts the mouths that must live on alms coming into “மயிரிழந்த வெண்டலைவாய்”. The bee song’s “ஊனா ருடைதலையில் உண்பலிதேர்” identifies the begging lord as the very one on whose having claimed him the singer makes his standing depend, “என்னை யாரறிவார் ... ஆண்டிலனேல்”."
    ],
    "within_group": true
   },
@@ -24266,7 +24286,7 @@
    "b": "thirumurai11:319",
    "type": "agrees",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -24297,11 +24317,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The lover addresses «தோழி» and sets the bewilderment of boar and bird beside the avowal «மாலொழி யோமே». At Kalatti even the heavenly ones «காணா தலக்கின்றார்», yet the singer asks others to look at him waiting «நாணாதே கண்டிடுவான்». Each speaker owns a continuing desire for sight despite the precedent of much greater seekers.",
-    "Speaking to «தோழி», the lover sets the boar and bird's bewildered search beside her own continuing «மாலொழியோமே» and desire to see. The Kalatti singer likewise juxtaposes «காணா தலக்கின்றார் வானோர்கள்» with «கண்டிடுவான் யானிருந்தேன்», inviting witnesses through «காணீர்» to observe that audacity."
+    "Speaking to «தோழி», the lover sets the boar and bird's bewildered search beside her own continuing «மாலொழியோமே» and desire to see. The Kalatti singer likewise juxtaposes «காணா தலக்கின்றார் வானோர்கள்» with «கண்டிடுவான் யானிருந்தேன்», inviting witnesses through «காணீர்» to observe that audacity.",
+    "The lover addresses ‘தோழி’ and sets ‘மாலொழி யோமே’ against the bewilderment attending the search by boar and bird. At Kalatti, ‘காணா தலக்கின்றார் வானோர்கள்’ sets up the poet’s ‘கண்டிடுவான் யானிருந்தேன்’, and ‘காணீர்’ invites others to witness his audacity.",
+    "The lover addresses «தோழி» and follows the bewilderment of the boar and bird with «மாலொழி யோமே», continuing to desire the sight they sought. The Kalatti poet sets «காணா தலக்கின்றார் வானோர்கள்» beside his own «கண்டிடுவான் யானிருந்தேன்». His «காணீர்» makes others witnesses to the very persistence the lover confides to her friend."
    ],
    "within_group": true
   },
@@ -27014,12 +27054,12 @@
    "b": "tirumanthiram:67",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "மன்று தொழுத identifies Patanjali within Tirumular's enumeration of recipients of Nandi's grace. The Tillai singer supplies words for the assembled worshippers, காண அருளென்று, and follows பதஞ்சலிகள் பரவ with வெளிப்பட்டு and தேவன் ஆடுமே, giving the hall worship a petition and a visible answer.",
-   "text_issue": "236.3 uses the plural பதஞ்சலிகள் beside பல்லா யிரம்பேர். The plea belongs to a praising assembly, and an individual speech turn cannot be isolated. | In 236.3 the relation of பல்லாயிரம்பேர் to பதஞ்சலிகள் is open. The request belongs to the praising assembly, without a separately marked solo speech for Patanjali.",
+   "text_issue": "236.3 uses the plural பதஞ்சலிகள் beside பல்லா யிரம்பேர். The plea belongs to a praising assembly, and an individual speech turn cannot be isolated. | In 236.3 the relation of பல்லாயிரம்பேர் to பதஞ்சலிகள் is open. The request belongs to the praising assembly, without a separately marked solo speech for Patanjali. | Thiruvisaippa 236, line 3. ‘பல்லா யிரம்பேர் பதஞ்சலிகள்’ leaves Patanjali's precise relation to the multitude open. The request and praise belong to the worshipping scene collectively. | Thiruvisaippa 236.3. ‘பதஞ்சலிகள்’ leaves Patanjali's precise relation to the thousands open. The request need not be his alone.",
    "chapter": 24,
    "book": "thiruvisaippa",
    "target_book": "tirumanthiram",
@@ -27045,11 +27085,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "மன்று தொழுத identifies Patanjali within Tirumular's enumeration of recipients of Nandi's grace. The Tillai singer supplies words for the assembled worshippers, காண அருளென்று, and follows பதஞ்சலிகள் பரவ with வெளிப்பட்டு and தேவன் ஆடுமே, giving the hall worship a petition and a visible answer.",
-    "The roster identifies Patanjali by மன்று தொழுத and counts him among those who received Nandi’s grace. The Tillai singer unfolds hall worship into a collective plea, காண அருளென்று, and an answer in action, பதஞ்சலிகள் பரவ வெளிப்பட்டு … தேவன் ஆடுமே."
+    "The roster identifies Patanjali by மன்று தொழுத and counts him among those who received Nandi’s grace. The Tillai singer unfolds hall worship into a collective plea, காண அருளென்று, and an answer in action, பதஞ்சலிகள் பரவ வெளிப்பட்டு … தேவன் ஆடுமே.",
+    "Tirumular identifies Patanjali among those graced by Nandi through the phrase ‘மன்று தொழுத’. The Tillai singer places ‘பதஞ்சலிகள் பரவ’ between the plea ‘காண அருளென்று’ and the god appearing and dancing, giving the hall worship a specific object and response.",
+    "‘மன்று தொழுத பதஞ்சலி வியாக்ரமர்’ identifies two recipients of Nandi's grace by their worship at the hall. The Tillai singer gives that worship a scene: ‘காண அருளென்று’ voices the assembly's wish, and ‘பதஞ்சலிகள் பரவ வெளிப்பட்டுச்’ leads into the god's visible dance."
    ],
    "within_group": false
   },
@@ -28026,12 +28086,12 @@
    "b": "thirumurai11:382",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "«பாலுக்கு பாலகன் வேண்டி அழுதிடப் பாற்கடல் ஈந்த» enlarges a crying child’s request into an ocean, then places Mal’s receipt of the discus beside it. The Kayilai singer puts «பாற்கடலே சென்றவனைக் கூடுக» inside the lord’s reported command, so that the extravagant gift must itself travel to the petitioner.",
-   "text_issue": "Thirumurai11 382.3 has a compressed word division at «புலிக்காலன் பாலன்பால்». Exact parentage is unnecessary to the comparison of request and command. | The division of ‘புலிக்காலன் பாலன்பால்’ in 382.3 affects the child's precise identification. The request for milk and the command to the ocean remain clear.",
+   "text_issue": "Thirumurai11 382.3 has a compressed word division at «புலிக்காலன் பாலன்பால்». Exact parentage is unnecessary to the comparison of request and command. | The division of ‘புலிக்காலன் பாலன்பால்’ in 382.3 affects the child's precise identification. The request for milk and the command to the ocean remain clear. | 382.3–4 compresses the kinship and request into repeated forms of பால். The order to the milk ocean in lines 1–2 is clear. | 382.3 has a compressed kinship phrase, «புலிக்காலன் பாலன்பால்». The request for milk and the command to the ocean are clear.",
    "chapter": 29,
    "book": "thiruvisaippa",
    "target_book": "thirumurai11",
@@ -28057,11 +28117,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "«பாலுக்கு பாலகன் வேண்டி அழுதிடப் பாற்கடல் ஈந்த» enlarges a crying child’s request into an ocean, then places Mal’s receipt of the discus beside it. The Kayilai singer puts «பாற்கடலே சென்றவனைக் கூடுக» inside the lord’s reported command, so that the extravagant gift must itself travel to the petitioner.",
-    "‘பாலுக்கு பாலகன் வேண்டி அழுதிடப் பாற்கடல் ஈந்த’ measures the ocean against a child's need, and ‘மாலுக்குச் சக்கரம்’ gives the singers a second recipient to name. The Kayilai singer reports the lord's command ‘பாற்கடலே சென்றவனைக் கூடுக’. The gift can now hear an order and go to the petitioner."
+    "‘பாலுக்கு பாலகன் வேண்டி அழுதிடப் பாற்கடல் ஈந்த’ measures the ocean against a child's need, and ‘மாலுக்குச் சக்கரம்’ gives the singers a second recipient to name. The Kayilai singer reports the lord's command ‘பாற்கடலே சென்றவனைக் கூடுக’. The gift can now hear an order and go to the petitioner.",
+    "The singers of 297 place the child’s cry ‘பாலுக்கு’ and the gift ‘பாற்கடல்’ beside the discus bestowed on Mal, then invite a blessing on the giver. In 382 the poet reports the lord’s own order ‘பாற்கடலே சென்றவனைக் கூடுக’, making the ocean travel to its recipient.",
+    "The worshippers' «பாலுக்கு பாலகன் வேண்டி அழுதிடப் பாற்கடல் ஈந்தபிரான்» sets the child's cry beside the gift of a discus «மாலுக்குச்». The Kayilai singer reports the giver's actual order, «பாற்கடலே சென்றவனைக் கூடுக». The ocean that served as the measure of generosity becomes the addressee charged with delivering it."
    ],
    "within_group": true
   },

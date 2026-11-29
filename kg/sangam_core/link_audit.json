@@ -17,10 +17,10 @@
   "teaches_failed": 301,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1458,
-   "exact": 1082,
-   "exact_pct": 74.2,
-   "kappa_sound": 0.656,
+   "grade_pairs": 1467,
+   "exact": 1087,
+   "exact_pct": 74.1,
+   "kappa_sound": 0.657,
    "disagreements": 100
   },
   "calibration": {
@@ -26402,12 +26402,12 @@
    "b": "thiruppugazh:1326",
    "type": "develops",
    "grade": "forced",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The idyll says only that the gods come with Brahma 'pointed to' (நான்முக ஒருவற் சுட்டி) and with a need (உறுகுறை மருங்கின் தம் பெறுமுறை கொண்மார்); it names no imprisonment. The link rests on importing the later story (நான்முகன் குடிமி ... ஒருசிறை விடுத்தனை) back into an obscure line, and the teaches sentence is itself conditional ('If the Thiruppugazh's story is the one behind').",
-   "text_issue": "Lines 165 and 173 leave the relation between the four-faced one and the petition unspecified, even with the printed repair in line 173. | Lines 165 and 173 leave the relation between Brahma and the petition unspecified, including with the supplied repair in line 173. | line 173 was repaired (மருங்கிற்றம்)",
+   "text_issue": "Lines 165 and 173 leave the relation between the four-faced one and the petition unspecified, even with the printed repair in line 173. | Lines 165 and 173 leave the relation between Brahma and the petition unspecified, including with the supplied repair in line 173. | Pattupattu 165 and 173 leave the connection between Brahma and the visitors’ need unspecified. | Pattupattu 165 and 173 leave the four-faced one's relation to the visitors' need unspecified. | line 173 was repaired (மருங்கிற்றம்)",
    "chapter": 1,
    "book": "pattupattu",
    "target_book": "thiruppugazh",
@@ -26427,6 +26427,24 @@
     },
     {
      "run": "wave11",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -26456,6 +26474,8 @@
    "reasons": [
     "“நான்முக ஒருவற் சுட்டி” gives a reason to compare the divine assembly with the hymn's “மூவரும் போந்து இருதாள் வேண்ட.” Only the hymn says “ஒருசிறை விடுத்தனை.” The idyll's “உறுகுறை” leaves the need open, so the later scene offers a possible reading without establishing what story the idyll already assumed.",
     "The three leaders, the reference to the four-faced one in «நான்முக ஒருவற் சுட்டி», and the assembled gods' «உறுகுறை» give the proposed identification some purchase. Only the address to Murugan in 1326 joins the three gods' petition to release from confinement, «மூவரும் போந்து இருதாள் வேண்ட / ஒருசிறை விடுத்தனை»; the idyll leaves the nature of the need open.",
+    "The guide’s ‘நான்முக ஒருவற் சுட்டி’ associates the visit with the four-faced one, and ‘உறுகுறை’ gives the visitors a need. The hymn’s speaker praises Murugan for ‘மூவரும் போந்து இருதாள் வேண்ட / ஒருசிறை விடுத்தனை’, but only this speaker identifies a release from prison. The resemblance suggests a reading of the visit without establishing what story the idyll assumes.",
+    "«மூவரும்», «நான்முக ஒருவற் சுட்டி» and «உறுகுறை» make the later account a plausible reading of the assembly. Only the singer addressing Murugan says «மூவரும் போந்து இருதாள் வேண்ட / ஒருசிறை விடுத்தனை». The idyll gives too little to establish that it presupposes this imprisonment.",
     "The idyll says only that the gods come with Brahma 'pointed to' (நான்முக ஒருவற் சுட்டி) and with a need (உறுகுறை மருங்கின் தம் பெறுமுறை கொண்மார்); it names no imprisonment. The link rests on importing the later story (நான்முகன் குடிமி ... ஒருசிறை விடுத்தனை) back into an obscure line, and the teaches sentence is itself conditional ('If the Thiruppugazh's story is the one behind').",
     "The idyll says only நான்முக ஒருவற் சுட்டி and that the gods come with an உறுகுறை. It says nothing of a prison or a release. The Thiruppugazh's நான்முகன் குடிமி ... பெயர்த்து / மூவரும் போந்து இருதாள் வேண்ட / ஒருசிறை விடுத்தனை supplies the story. The link depends on reading that later story back into an obscure line, and the conditional teaches line ('If ... then the idyll already assumes') is circular."
    ],

@@ -17,13 +17,13 @@
   },
   "sound_pct": 45.2,
   "sound_or_weak_pct": 95.7,
-  "teaches_failed": 426,
+  "teaches_failed": 427,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 959,
-   "exact": 696,
-   "exact_pct": 72.6,
-   "kappa_sound": 0.567,
+   "grade_pairs": 969,
+   "exact": 706,
+   "exact_pct": 72.9,
+   "kappa_sound": 0.571,
    "disagreements": 106
   },
   "calibration": {
@@ -44,13 +44,13 @@
     },
     "sound_pct": 37.5,
     "sound_or_weak_pct": 93.8,
-    "teaches_failed": 140,
+    "teaches_failed": 141,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 140,
-     "exact": 103,
-     "exact_pct": 73.6,
-     "kappa_sound": 0.509,
+     "grade_pairs": 145,
+     "exact": 108,
+     "exact_pct": 74.5,
+     "kappa_sound": 0.515,
      "disagreements": 20
     },
     "calibration": {
@@ -67,7 +67,7 @@
     "grader_models": {
      "opus": 418,
      "sonnet": 13,
-     "gpt-6.2-astra": 14
+     "gpt-6.2-astra": 16
     }
    },
    "akananuru": {
@@ -118,10 +118,10 @@
     "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 38,
-     "grade_pairs": 117,
-     "exact": 81,
-     "exact_pct": 69.2,
-     "kappa_sound": 0.338,
+     "grade_pairs": 122,
+     "exact": 86,
+     "exact_pct": 70.5,
+     "kappa_sound": 0.35,
      "disagreements": 19
     },
     "calibration": {
@@ -138,7 +138,7 @@
     "grader_models": {
      "opus": 184,
      "sonnet": 11,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 6
     }
    },
    "kuruntokai": {
@@ -253,10 +253,10 @@
     "teaches_failed": 160,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 338,
-     "exact": 246,
-     "exact_pct": 72.8,
-     "kappa_sound": 0.503,
+     "grade_pairs": 343,
+     "exact": 251,
+     "exact_pct": 73.2,
+     "kappa_sound": 0.514,
      "disagreements": 40
     },
     "calibration": {
@@ -277,13 +277,13 @@
     },
     "sound_pct": 43.4,
     "sound_or_weak_pct": 96.0,
-    "teaches_failed": 208,
+    "teaches_failed": 209,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 432,
-     "exact": 304,
-     "exact_pct": 70.4,
-     "kappa_sound": 0.489,
+     "grade_pairs": 437,
+     "exact": 309,
+     "exact_pct": 70.7,
+     "kappa_sound": 0.495,
      "disagreements": 54
     },
     "calibration": {
@@ -6813,12 +6813,12 @@
    "b": "akananuru:178",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Aink 258's friend counts her as given if he weds yet says the grief goes on (கொடுத்தனெம் ஆயினோம் நன்றே இன்னும் ஆனாது நன்னுதல் துயரே), a real stage distinction. But the friend's joy in Akananuru 178 rests on its thurai (வரைவு மலிந்து); the poem itself speaks of lasting union, not consent.",
-   "text_issue": null,
+   "text_issue": "‘வரைவு மலிந்து’ belongs to the Akananuru colophon. The verse itself gives a blessing and describes the man’s attachment. | «வரைவு மலிந்து» belongs to the thurai of Akananuru 178. Lines 13–22 give the blessing and the lover's constancy.",
    "chapter": 26,
    "book": "ainkurunuru",
    "target_book": "akananuru",
@@ -6827,6 +6827,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -6847,6 +6865,8 @@
     }
    ],
    "reasons": [
+    "‘வரையும் ஆயின்’, ‘கொடுத்தனெம்’ and ‘இன்னும் ஆனாது ... துயரே’ distinguish the household’s willingness from relief of the girl’s grief. The Akananuru speaker blesses her companion with ‘துணைப்புணர்ந்து, என்றும்’ and invokes the lover’s increasing care, ‘பின்பெரிது அளிக்கும்’. She makes no claim that household consent has ended distress which the other poem could qualify.",
+    "«வரையும் ஆயின்», «கொடுத்தனெம்» and «இன்னும் ஆனாது ... துயரே» distinguish the household's willingness from the man's act of marrying and the girl's relief. In 178 the friend wishes the already united lovers lasting companionship and grounds her confidence in his conduct, «பின்பெரிது அளிக்கும்». The difference between their situations is instructive, but 178 makes no claim that consent alone brings happiness for 258 to qualify.",
     "Aink 258's friend counts her as given if he weds yet says the grief goes on (கொடுத்தனெம் ஆயினோம் நன்றே இன்னும் ஆனாது நன்னுதல் துயரே), a real stage distinction. But the friend's joy in Akananuru 178 rests on its thurai (வரைவு மலிந்து); the poem itself speaks of lasting union, not consent.",
     "Ainkurunuru 258's கொடுத்தனெம் ஆயினோம் ... இன்னும் ஆனாது நன்னுதல் துயரே does separate the kin's consent from the man's coming, and Akananuru 178 is the friend's joy (வரைவு மலிந்து). But Akananuru 178's joy is in the man's constancy (கனவிலும் பிரிவு அறியலனே), not household consent, so the pair shows two stages rather than one limiting the other."
    ],
@@ -28801,7 +28821,7 @@
    "b": "kural:1133",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -28815,6 +28835,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -28835,6 +28873,8 @@
     }
    ],
    "reasons": [
+    "The couplet sets ‘நாணொடு நல்லாண்மை பண்டுடையேன்’ against what its lover possesses today, the madal. Addressing ‘சான்றீர்’, the rider gives that exchange public consequences: the warhorse gives way to the madal in the assembly, ‘புரவு’ to ‘இரவு’, and the accomplished speaker displays ‘பிறர் முன்னர்க் கல்லாமை’. These are reversals of how he can appear and act before others.",
+    "«பண்டுடையேன் இன்றுடையேன்» exchanges the Kural speaker's former shame and manliness for the madal. Before the «சான்றீர்», the kali rider contrasts «அடல் மா» with «மடல் மா», protecting with begging, and «சொல் வல்லேன்» with displaying ignorance «பிறர் முன்னர்». These reversals give the loss a public dimension.",
     "Kali 141's refrains set rank against rank (அடல் மா மேல் ஆற்றுவேன் ... மடல் மா மேல்; புரவு ஊக்கும் ... இரவு ஊக்கும்; சொல் வல்லேன் ... கல்லாமை காட்டியவள்), spelling out the couplet's then-and-now (பண்டுடையேன் இன்றுடையேன்). The public-standing point is grounded in the Tamil.",
     "The three refrains (போருள் அடல் மா மேல் ... மடல் மா மேல்; வையம் புரவு ஊக்கும் ... இரவு ஊக்கும்; வல்லார் முன் சொல் வல்லேன் ... கல்லாமை காட்டியவள்) spell out as lost public ranks what Kural 1133 sums as நாணொடு நல்லாண்மை பண்டுடையேன், now மடல். The development is specific and the note is accurate."
    ],

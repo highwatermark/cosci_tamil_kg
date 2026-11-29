@@ -21,13 +21,13 @@
   },
   "sound_pct": 52.3,
   "sound_or_weak_pct": 95.9,
-  "teaches_failed": 308,
+  "teaches_failed": 310,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 779,
-   "exact": 504,
-   "exact_pct": 64.7,
-   "kappa_sound": 0.489,
+   "grade_pairs": 822,
+   "exact": 537,
+   "exact_pct": 65.3,
+   "kappa_sound": 0.507,
    "disagreements": 106
   },
   "calibration": {
@@ -256,13 +256,13 @@
     },
     "sound_pct": 59.9,
     "sound_or_weak_pct": 96.9,
-    "teaches_failed": 72,
+    "teaches_failed": 73,
     "agreement": {
      "links_graded_more_than_once": 81,
-     "grade_pairs": 179,
-     "exact": 123,
-     "exact_pct": 68.7,
-     "kappa_sound": 0.468,
+     "grade_pairs": 184,
+     "exact": 128,
+     "exact_pct": 69.6,
+     "kappa_sound": 0.493,
      "disagreements": 33
     },
     "calibration": {
@@ -278,7 +278,7 @@
     },
     "grader_models": {
      "opus": 577,
-     "gpt-6.2-astra": 12,
+     "gpt-6.2-astra": 14,
      "sonnet": 21
     }
    },
@@ -294,10 +294,10 @@
     "teaches_failed": 36,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 171,
-     "exact": 105,
-     "exact_pct": 61.4,
-     "kappa_sound": 0.666,
+     "grade_pairs": 200,
+     "exact": 124,
+     "exact_pct": 62.0,
+     "kappa_sound": 0.681,
      "disagreements": 9
     },
     "calibration": {
@@ -313,7 +313,7 @@
     },
     "grader_models": {
      "opus": 147,
-     "gpt-6.2-astra": 14,
+     "gpt-6.2-astra": 16,
      "sonnet": 5
     }
    },
@@ -326,13 +326,13 @@
     },
     "sound_pct": 58.5,
     "sound_or_weak_pct": 98.6,
-    "teaches_failed": 34,
+    "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 106,
-     "exact": 69,
-     "exact_pct": 65.1,
-     "kappa_sound": 0.317,
+     "grade_pairs": 115,
+     "exact": 78,
+     "exact_pct": 67.8,
+     "kappa_sound": 0.345,
      "disagreements": 15
     },
     "calibration": {
@@ -349,7 +349,7 @@
     "grader_models": {
      "opus": 206,
      "sonnet": 6,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 4
     }
    }
   },
@@ -414,13 +414,13 @@
     },
     "sound_pct": 52.6,
     "sound_or_weak_pct": 96.1,
-    "teaches_failed": 294,
+    "teaches_failed": 296,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 754,
-     "exact": 488,
-     "exact_pct": 64.7,
-     "kappa_sound": 0.493,
+     "grade_pairs": 797,
+     "exact": 521,
+     "exact_pct": 65.4,
+     "kappa_sound": 0.511,
      "disagreements": 100
     },
     "calibration": {
@@ -22674,12 +22674,12 @@
    "b": "pazhamozhi_nanooru:26",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Both verses of the chapter set understanding above ornament: 26's 'அணியெல்லாம் ஆடையின் பின்' and 33's jewels and wealth that return only for those with fortune (திருவுடைய ராயின் திரிந்தும் வருமால்). But 33's 'பிரிவின்று' has no stated subject and its proverb 'திருவினும் திட்பம் பெறும்' is hard, so the 'jewels unstable, understanding stays' half rests on a supplied reading; the pair is a same-chapter shared virtue with a modest addition.",
-   "text_issue": "Verse 33: the subject of பிரிவின்று is unstated and the proverb's sense uncertain.",
+   "text_issue": "Pazhamozhi Nanooru 33, lines 3–4. ‘பிரிவின் றதனால்’ has no expressed subject naming understanding, and ‘திட்பம்’ can designate firmness in its own right. | 33.3–4. ‘பிரிவின் றதனால்’ has no expressed subject. The heading and ‘திட்பம்’ support the reading of enduring understanding without fixing it conclusively. | Verse 33: the subject of பிரிவின்று is unstated and the proverb's sense uncertain.",
    "chapter": 4,
    "book": "pazhamozhi_nanooru",
    "target_book": "pazhamozhi_nanooru",
@@ -22688,6 +22688,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/ethics",
    "grades": [
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/ethics",
      "grader": "g1",
@@ -22708,6 +22726,8 @@
     }
    ],
    "reasons": [
+    "Verse 26 explicitly makes ‘அறிவினால் மாட்சி’ fundamental through ‘அணியெல்லாம் ஆடையின் பின்’. Verse 33 makes the return of valuables depend on ‘திருவுடைய ராயின்’, but the lasting quality named in its maxim is ‘திட்பம்’. Identifying precisely what never leaves as understanding is plausible from the heading and remains necessary to the proposed double argument.",
+    "In 26 ‘அறிவினால் மாட்சி’ supplies the basis for ‘அணியெல்லாம் ஆடையின் பின்’. In 33 ‘திருவுடைய ராயின் திரிந்தும் வருமால்’ makes fortune a condition for strayed jewels to return. Calling it a condition for keeping them loses that concession, and the identification of the possession that never parts is less explicit than in 26.",
     "Both verses of the chapter set understanding above ornament: 26's 'அணியெல்லாம் ஆடையின் பின்' and 33's jewels and wealth that return only for those with fortune (திருவுடைய ராயின் திரிந்தும் வருமால்). But 33's 'பிரிவின்று' has no stated subject and its proverb 'திருவினும் திட்பம் பெறும்' is hard, so the 'jewels unstable, understanding stays' half rests on a supplied reading; the pair is a same-chapter shared virtue with a modest addition.",
     "P26 orders ornaments after the cloth (அணியெல்லாம் ஆடையின் பின்), and P33 says jewels return திருவுடைய ராயின். But P33's subject for பிரிவின்று is supplied, not stated, and its proverb திருவினும் திட்பம் பெறும் is ambiguous, so the 'doubly inferior' synthesis needs a generous reading."
    ],
@@ -41794,12 +41814,12 @@
    "b": "kural:215",
    "type": "develops",
    "grade": "forced",
-   "graders": 14,
+   "graders": 16,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
-   "text_issue": "பார்அறம் in 62.2 is obscure. Its exact sense does not establish a graded sequence. | The sense of பார்அறம் in 62.2 is uncertain. Its wording does not establish the proposed ranking. | 62.2 ‘பார்அறம்’ leaves the exact description of the household gift uncertain. It supplies no explicit ranking of the first two gifts. | Sirupanchamoolam 62.1–2, ‘தன்இல்லுள் பார்அறம்’, leaves the precise home charity uncertain. The repeated ‘நன்று’ is clear. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
+   "text_issue": "பார்அறம் in 62.2 is obscure. Its exact sense does not establish a graded sequence. | The sense of பார்அறம் in 62.2 is uncertain. Its wording does not establish the proposed ranking. | 62.2 ‘பார்அறம்’ leaves the exact description of the household gift uncertain. It supplies no explicit ranking of the first two gifts. | Sirupanchamoolam 62.1–2, ‘தன்இல்லுள் பார்அறம்’, leaves the precise home charity uncertain. The repeated ‘நன்று’ is clear. | Sirupanchamoolam 62.2–3 leaves some latitude in attaching “பேரறம்” across the break. The first item has no comparative marker. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
    "chapter": 4,
    "book": "sirupanchamoolam",
    "target_book": "kural",
@@ -41855,6 +41875,24 @@
     },
     {
      "run": "wave22",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -41942,6 +41980,8 @@
     "The Kural compares the wise person's wealth to a full public drinking tank, “ஊருணி நீர்நிறைந் தற்றே.” The list makes water-giving a concrete good, “நீர்அறம் நன்று,” alongside shade and sharing food. “பேரறம்” singles out a great act, but the repeated “நன்று” gives no basis for making water the lowest of several ranked steps.",
     "“ஊருணி நீர்நிறைந் தற்றே” makes a full communal water source the comparison for a wise person's wealth, and “நீர்அறம் நன்று” gives the provision of water a literal ethical application. The latter verse opens by calling water and shade equally “நன்று”. Its later “பேரறம்” singles out a great charity without establishing water as the lowest rank or specifying a tank.",
     "The simile ‘ஊருணி நீர்நிறைந் தற்றே’ makes publicly available water a figure for the wise person's wealth, while ‘நீர்அறம் நன்று’ commends providing water directly. ‘பேரறம்’ can mark out founding a temple or hall as especially great, but water and shade alike receive ‘நன்று’, with no basis for ranking water lowest or specifying a tank as the charity.",
+    "«ஊருணி நீர்நிறைந் தற்றே» supplies a public drinking-water image for the wise person’s wealth, and «நீர்அறம் நன்று» does commend providing actual water. Its first place in the verse does not make water the lowest charity. The repeated «நன்று» commends several gifts together before the mention of «பேரறம்».",
+    "The public supply in “ஊருணி நீர்நிறைந் தற்றே” illustrates the wise person’s wealth, and “நீர்அறம் நன்று” does give water provision as an actual good. But the repeated “நன்று” commends several gifts together. Even allowing “பேரறம்” special weight, nothing assigns water the lowest rank or makes founding a tank the first step.",
     "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a figure for the wise man's wealth that all can draw on. நீர்அறம் is the charity of giving water. The only shared thing is water, and teaches dresses that up as 'making the figure literal'. The list_adds claims (the climb to பேரறம், the condition பாத்து உண்பானேல்) are true of the verse.",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a simile for a wise man's wealth; Sirupanchamoolam 62's நீர்அறம் is the literal charity of giving water. The link turns only on the word water, and the verse does not take up the Kural's image at all.",
@@ -44462,12 +44502,12 @@
    "b": "kural:882",
    "type": "develops",
    "grade": "weak",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The link needs முற்றன்னை divided as முன்+தன்னை (one who earlier raged at oneself); on the other division (முற்று+அன்னை) the item is not about a former foe at all. On the chosen reading, காய்வானைக் கைவாங்கிக் கோடல் as the act of one சாவ வுறுவான் does apply கேள்போல் பகைவர் தொடர்பு, but the dependence on a contested split makes it weak.",
-   "text_issue": "முற்றன்னைக் (line 2) admits two divisions with different senses. | line 3 முற்றன்னை: word division uncertain | முற்றன்னை (line 2) has two possible divisions.",
+   "text_issue": "முற்றன்னைக் (line 2) admits two divisions with different senses. | line 3 முற்றன்னை: word division uncertain | 4.2–3, «முற்றன்னைக் காய்வானை». The identification of a former enemy of the person taking his hand depends on the division of «முற்றன்னை». | Thirikadugam 4.2–3, “முற்றன்னைக் காய்வானை”, leaves the object and timing of the anger uncertain. The former-enemy reading depends on the split. | முற்றன்னை (line 2) has two possible divisions.",
    "chapter": 1,
    "book": "thirikadugam",
    "target_book": "kural",
@@ -44495,6 +44535,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave4",
      "grader": "g1",
      "model": "opus",
@@ -44516,6 +44574,8 @@
    "reasons": [
     "The link needs முற்றன்னை divided as முன்+தன்னை (one who earlier raged at oneself); on the other division (முற்று+அன்னை) the item is not about a former foe at all. On the chosen reading, காய்வானைக் கைவாங்கிக் கோடல் as the act of one சாவ வுறுவான் does apply கேள்போல் பகைவர் தொடர்பு, but the dependence on a contested split makes it weak.",
     "The pairing works only if முற்றன்னை is split முன் + தன்னை (one who raged against oneself earlier); the marker flags the verse uncertain and முற்று + அன்னை gives a different item. Even on that reading Thirikadugam's man is a known former enemy (காய்வானை), while கேள்போல் பகைவர் in 882 is the foe disguised as kin, so the develops claim needs a generous reading.",
+    "The Kural locates the danger in «கேள்போல் பகைவர் தொடர்பு», a relationship with someone who appears like kin. «காய்வானைக் கைவாங்கிக் கோடலும்» can likewise warn against drawing a hostile person close, but supplies no kin-like appearance, and «சாவ வுறுவான் தொழில்» characterizes the conduct rather than predicting a particular death.",
+    "The Kural singles out “கேள்போல் பகைவர் தொடர்பு”, a bond whose appearance of kinship conceals enmity. “காய்வானைக் கைவாங்கிக் கோடலும்” can likewise suggest dangerous intimacy, but even a person known to have been angry need never have posed as kin. “சாவ வுறுவான் தொழில்” characterizes the risk-taker rather than predicting the outcome of a particular reconciliation.",
     "Kural 882 fears the foe who seems kin (கேள்போல் பகைவர் தொடர்பு); Thirikadugam 4's item காய்வானைக் கைவாங்கிக் கோடல் fits only if முற்றன்னை is split முன் + தன்னை, which the marker flags as uncertain. Real but resting on one division of an ambiguous word.",
     "The link rests on dividing முற்றன்னைக் காய்வானை as 'one who earlier raged against oneself'; read as முற்று + அன்னை it is a different item and the tie to கேள்போல் பகைவர் தொடர்பு goes. On the marker's reading the concrete act of taking a former foe by the hand does apply the couplet, but the dependence on a contested split keeps it weak."
    ],

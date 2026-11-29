@@ -15,9 +15,9 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 781,
-   "grade_pairs": 873,
-   "exact": 848,
-   "exact_pct": 97.1,
+   "grade_pairs": 893,
+   "exact": 868,
+   "exact_pct": 97.2,
    "kappa_sound": 0.751,
    "disagreements": 25
   },
@@ -41,9 +41,9 @@
     "teaches_failed": 29,
     "agreement": {
      "links_graded_more_than_once": 781,
-     "grade_pairs": 873,
-     "exact": 848,
-     "exact_pct": 97.1,
+     "grade_pairs": 893,
+     "exact": 868,
+     "exact_pct": 97.2,
      "kappa_sound": 0.751,
      "disagreements": 25
     },
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 781
     },
     "grader_models": {
-     "gpt-6.2-astra": 1594
+     "gpt-6.2-astra": 1602
     }
    }
   },
@@ -100,10 +100,10 @@
     "teaches_failed": 3,
     "agreement": {
      "links_graded_more_than_once": 64,
-     "grade_pairs": 64,
-     "exact": 62,
-     "exact_pct": 96.9,
-     "kappa_sound": 0.734,
+     "grade_pairs": 69,
+     "exact": 67,
+     "exact_pct": 97.1,
+     "kappa_sound": 0.736,
      "disagreements": 2
     },
     "calibration": {
@@ -175,10 +175,10 @@
     "teaches_failed": 1,
     "agreement": {
      "links_graded_more_than_once": 66,
-     "grade_pairs": 76,
-     "exact": 74,
-     "exact_pct": 97.4,
-     "kappa_sound": 0.486,
+     "grade_pairs": 81,
+     "exact": 79,
+     "exact_pct": 97.5,
+     "kappa_sound": 0.487,
      "disagreements": 2
     },
     "calibration": {
@@ -299,10 +299,10 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 328,
-     "grade_pairs": 366,
-     "exact": 357,
-     "exact_pct": 97.5,
-     "kappa_sound": 0.81,
+     "grade_pairs": 376,
+     "exact": 367,
+     "exact_pct": 97.6,
+     "kappa_sound": 0.811,
      "disagreements": 9
     },
     "calibration": {
@@ -20690,12 +20690,12 @@
    "b": "prabandham:2117",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Poykai joins ‘புண்நிரந்த வள்ளுகிரால் பொன்னாழிக் கையால்’ to ‘மண்ணிரந்து கொண்ட’, making the begging hand recognizable by its terrible power. In 776 the hand and nails give way to the earth hidden ‘வயிற்றுளே’ and a question addressed to Kannan about his intention, ‘உன்கருத்தையாவர் காணவல்லர்’.",
-   "text_issue": "2117.2 ‘தரணி தனதாகத்’ leaves prior ownership less certain than the note suggests. The armed hand and the request for land are explicit. | 2117:2, தரணி தனதாகத், leaves the possessor open to interpretation. The force of the armed and wounded-making hand in the act of begging survives either reading.",
+   "text_issue": "2117.2 ‘தரணி தனதாகத்’ leaves prior ownership less certain than the note suggests. The armed hand and the request for land are explicit. | 2117:2, தரணி தனதாகத், leaves the possessor open to interpretation. The force of the armed and wounded-making hand in the act of begging survives either reading. | In 2117 line 2, ‘தரணி தனதாக’ leaves the possessor open to interpretation. The identification of the powerful begging hand in lines 3–4 survives either reading. | In 2117.2 «தரணி தனதாகத்» leaves the prior claimant to the earth somewhat uncertain. The juxtaposition of the armed hand and the begging holds either way.",
    "chapter": 49,
    "book": "prabandham",
    "target_book": "prabandham",
@@ -20721,11 +20721,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Poykai joins ‘புண்நிரந்த வள்ளுகிரால் பொன்னாழிக் கையால்’ to ‘மண்ணிரந்து கொண்ட’, making the begging hand recognizable by its terrible power. In 776 the hand and nails give way to the earth hidden ‘வயிற்றுளே’ and a question addressed to Kannan about his intention, ‘உன்கருத்தையாவர் காணவல்லர்’.",
-    "In 2117 ‘வள்ளுகிரால் பொன்னாழிக் கையால்’ places the nails that wounded Iraniyan on the hand associated with ‘மண்ணிரந்து கொண்ட’. In 776 ‘உரத்தினில் கரத்தைவைத்து’ likewise precedes the begging, but ‘இரந்தமண் வயிற்றுளே கரத்தி’ gives the singer a further reason to question Kannan's intention."
+    "In 2117 ‘வள்ளுகிரால் பொன்னாழிக் கையால்’ places the nails that wounded Iraniyan on the hand associated with ‘மண்ணிரந்து கொண்ட’. In 776 ‘உரத்தினில் கரத்தைவைத்து’ likewise precedes the begging, but ‘இரந்தமண் வயிற்றுளே கரத்தி’ gives the singer a further reason to question Kannan's intention.",
+    "In 2117 ‘புண்நிரந்த வள்ளுகிரால் பொன்னாழிக் கையால்’ gives the hand that begged for earth the claws that wounded Iraṇiyan. In 776 the poet places Kannan’s hand on the enemy’s chest, then follows the begged-for earth ‘வயிற்றுளே’ and asks ‘உன்கருத்தையாவர் காணவல்லர்’: concealing the land makes the intention behind the request especially puzzling.",
+    "In 2117 «புண்நிரந்த வள்ளுகிரால் பொன்னாழிக் கையால்» carries the memory of wounding Iraniyan into the question about the hand that begged. In 776 the singer moves from Kannan's hand on the enemy's chest to «இரந்தமண் வயிற்றுளே கரத்தி», and asks who could discern his intention in making the request."
    ],
    "within_group": true
   },
@@ -20910,7 +20930,7 @@
    "b": "silappathikaram:6:46-67",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -20941,11 +20961,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The epic speaker bids his companion look, ‘விளங்கக் காணாய்’, and identifies the pot dance by Bana's streets and its dancer, ‘நீள்நிலம் அளந்தோன்’. The hymn addresses the dancer himself, adding ‘குடங்கலந்த கூத்தனாய’ to ‘பாம்பின்மேல் நடம்பயின்ற நாதனே’, so that two performances identify one lord.",
-    "The epic speaker locates ‘நீள்நிலம் அளந்தோன் ஆடிய குடமும்’ in Vāṇan's streets as he tells his beloved what to watch, ‘காணாய்’. The hymn's speaker addresses the one who danced ‘பாம்பின்மேல்’ as ‘குடங்கலந்த கூத்தனாய’, using the pot performance as a name for the dancer in a second feat."
+    "The epic speaker locates ‘நீள்நிலம் அளந்தோன் ஆடிய குடமும்’ in Vāṇan's streets as he tells his beloved what to watch, ‘காணாய்’. The hymn's speaker addresses the one who danced ‘பாம்பின்மேல்’ as ‘குடங்கலந்த கூத்தனாய’, using the pot performance as a name for the dancer in a second feat.",
+    "The epic speaker locates the performance in ‘வாணன் பேரூர்’ and names it as ‘நீள்நிலம் அளந்தோன் ஆடிய குடமும்’ before bidding the listener watch. The hymn addresses the lord who danced ‘பாம்பின்மேல்’ as ‘குடங்கலந்த கூத்தனாய’, using the second dance to identify the performer of the first.",
+    "The speaker who bids a companion «காணாய்» identifies the pot performance by its streets, «வாணன் பேரூர் மறுகிடை», and its dancer, «நீள்நிலம் அளந்தோன்». The hymn addresses the lord who danced «பாம்பின்மேல்» as «குடங்கலந்த கூத்தனாய». The pot dance can thus identify a performance for a spectator and a performer for a worshipper."
    ],
    "within_group": false
   },
@@ -25878,7 +25918,7 @@
    "b": "prabandham:2092",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -25909,11 +25949,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "வாழ்த்துகவாய் காண்ககண் assigns actions to mouth and eye before வணங்குமின்கள் calls the hearers to bow. The second singer makes that dedication exclusive through அவனை யல்லது வாழ்த்தாது and உருவொடு பேரல்லால், extending it to what the eyes and ears will admit.",
-    "வாழ்த்துகவாய் காண்ககண் assigns acts to mouth and eye before வணங்குமின்கள் calls the hearers to bow to Mal. Poigai’s வாயவனை யல்லது வாழ்த்தாது and உருவொடு பேரல்லால் extend that assignment into exclusivity, specifying what the worshipper’s organs will admit."
+    "வாழ்த்துகவாய் காண்ககண் assigns acts to mouth and eye before வணங்குமின்கள் calls the hearers to bow to Mal. Poigai’s வாயவனை யல்லது வாழ்த்தாது and உருவொடு பேரல்லால் extend that assignment into exclusivity, specifying what the worshipper’s organs will admit.",
+    "‘வாழ்த்துகவாய் காண்ககண் கேட்க செவி’ assigns acts to individual organs before ‘வணங்குமின்கள்’ summons the worshippers to bow. In 2092 ‘அவனை யல்லது வாழ்த்தாது’ and ‘உருவொடு பேரல்லால், காணாகண் கேளா செவி’ express the further commitment that each faculty reserves its act for this Lord.",
+    "‘வாழ்த்துகவாய் காண்ககண்’ assigns acts of worship to mouth and eye before ‘வணங்குமின்கள்’ calls the worshippers to bow. In 2092 ‘உருவொடு பேரல்லால், காணாகண் கேளா செவி’ carries those assignments into an avowal of exclusivity about what the eye sees and the ear hears."
    ],
    "within_group": true
   },
@@ -28650,7 +28710,7 @@
    "b": "natrinai:153",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -28681,11 +28741,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘நெஞ்சம் அவர்வயின் சென்றென’ leaves the body ‘ஈண்டு’ like the solitary keeper of a deserted town. In 2523 ‘ஓர்கருமம் கருதி’ gives the departure a purpose chosen by the sender, but ‘திடநெஞ்ச மாய்,எம்மை நீத்து’ gives the heart a will of its own. The messenger's independence explains how an attempted remedy could leave the lover just as desolate.",
-    "In Natrinai ‘நெஞ்சம் அவர்வயின் சென்றென’ leaves ‘என் உடம்பே’ here, keeping itself alive like the solitary guard. In 2523 ‘ஓர்கரு மம்கருதி’ gives the heart a commission, but the supposedly docile messenger becomes ‘திடநெஞ்ச மாய்’ and leaves its sender. The second lover's attempt to act produces the divided existence pictured by the first."
+    "In Natrinai ‘நெஞ்சம் அவர்வயின் சென்றென’ leaves ‘என் உடம்பே’ here, keeping itself alive like the solitary guard. In 2523 ‘ஓர்கரு மம்கருதி’ gives the heart a commission, but the supposedly docile messenger becomes ‘திடநெஞ்ச மாய்’ and leaves its sender. The second lover's attempt to act produces the divided existence pictured by the first.",
+    "In Natrinai, ‘நெஞ்சம் அவர்வயின் சென்றென’ leaves the still-living body here like the ‘பாழ் காத்திருந்த தனி மகன்’. In the Prabandham, ‘ஓர்கரு மம்கருதி’ makes the departure an intended errand, but the supposedly docile heart becomes ‘திடநெஞ்ச மாய்’ and deserts its sender.",
+    "In Natrinai «நெஞ்சம் அவர்வயின் சென்றென» leaves the body here like the «பாழ் காத்திருந்த தனி மகன்», still living amid the desertion. In the Prabandham the lover starts with a purpose, «ஓர்கரு மம்கருதி», but the heart sent to the lord's feet becomes «திடநெஞ்ச மாய்» and forsakes her. The messenger's independence explains the danger in treating one's heart as something one owns and can dispatch."
    ],
    "within_group": false
   },

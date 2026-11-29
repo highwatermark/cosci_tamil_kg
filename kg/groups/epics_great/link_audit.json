@@ -17,13 +17,13 @@
   },
   "sound_pct": 29.4,
   "sound_or_weak_pct": 89.8,
-  "teaches_failed": 924,
+  "teaches_failed": 925,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 538,
-   "exact": 359,
-   "exact_pct": 66.7,
-   "kappa_sound": 0.597,
+   "grade_pairs": 563,
+   "exact": 376,
+   "exact_pct": 66.8,
+   "kappa_sound": 0.606,
    "disagreements": 83
   },
   "calibration": {
@@ -47,10 +47,10 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 159,
-     "exact": 106,
-     "exact_pct": 66.7,
-     "kappa_sound": 0.299,
+     "grade_pairs": 164,
+     "exact": 111,
+     "exact_pct": 67.7,
+     "kappa_sound": 0.301,
      "disagreements": 31
     },
     "calibration": {
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 26
+     "gpt-6.2-astra": 28
     }
    },
    "kundalakesi": {
@@ -79,13 +79,13 @@
     },
     "sound_pct": 41.2,
     "sound_or_weak_pct": 100.0,
-    "teaches_failed": 4,
+    "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 8,
-     "grade_pairs": 21,
-     "exact": 14,
-     "exact_pct": 66.7,
-     "kappa_sound": 0.588,
+     "grade_pairs": 26,
+     "exact": 19,
+     "exact_pct": 73.1,
+     "kappa_sound": 0.62,
      "disagreements": 3
     },
     "calibration": {
@@ -101,7 +101,8 @@
     },
     "grader_models": {
      "opus": 29,
-     "sonnet": 2
+     "sonnet": 2,
+     "gpt-6.2-astra": 2
     }
    },
    "manimekalai": {
@@ -117,10 +118,10 @@
     "teaches_failed": 82,
     "agreement": {
      "links_graded_more_than_once": 49,
-     "grade_pairs": 122,
-     "exact": 92,
-     "exact_pct": 75.4,
-     "kappa_sound": 0.803,
+     "grade_pairs": 137,
+     "exact": 99,
+     "exact_pct": 72.3,
+     "kappa_sound": 0.823,
      "disagreements": 11
     },
     "calibration": {
@@ -137,7 +138,7 @@
     "grader_models": {
      "opus": 388,
      "sonnet": 8,
-     "gpt-6.2-astra": 8
+     "gpt-6.2-astra": 10
     }
    },
    "silappathikaram": {
@@ -302,13 +303,13 @@
     },
     "sound_pct": 23.1,
     "sound_or_weak_pct": 89.1,
-    "teaches_failed": 341,
+    "teaches_failed": 342,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 229,
-     "exact": 135,
-     "exact_pct": 59.0,
-     "kappa_sound": 0.52,
+     "grade_pairs": 254,
+     "exact": 152,
+     "exact_pct": 59.8,
+     "kappa_sound": 0.533,
      "disagreements": 30
     },
     "calibration": {
@@ -34716,12 +34717,12 @@
    "b": "kural:259",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "agrees",
    "teaches_holds": true,
    "reason": "2780 mocks the lamb sacrifice (மறியறுத்துக் கையா லுதிரந்தூய் ... தேவீர் உவந்து) and threatens repayment in நமனுலகு (நான்மடங்கு); 259 says not killing is better than a thousand oblations (அவிசொரிந்து ஆயிரம் வேட்டலின் ... உயிர்செகுத்து உண்ணாமை நன்று). Neither limits the other, so QUALIFIES does not fit, but the pair does show two grounds, punishment after death and comparative worth, for refusing the rite.",
-   "text_issue": "2780 நான்மடங்கு uncertain in sense | 2780 நான்மடங்கு is uncertain (fourfold or a fourth).",
+   "text_issue": "Civaka 2780.4, நான்மடங்கே. The comparison needs the adverse reckoning, not a precise calculation of its size. | 2780.4 compresses the reckoning in Yama's world. Its exact measure is unnecessary to the comparison with the Kural's ranking. | 2780 நான்மடங்கு uncertain in sense | 2780 நான்மடங்கு is uncertain (fourfold or a fourth).",
    "chapter": 119,
    "book": "civaka_cintamani",
    "target_book": "kural",
@@ -34730,6 +34731,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -34750,6 +34769,8 @@
     }
    ],
    "reasons": [
+    "The teacher recounts the sacrificers’ invitation ‘உண்ணீரே தேவீர்’ and answers it with recompense in ‘நமனுலகி’. The Kural ranks ‘உயிர்செகுத் துண்ணாமை’ above a thousand oblations, giving a second ground for forgoing sacrificial killing without placing an exception on the teacher’s judgment.",
+    "The teacher quotes the sacrificers addressing the gods, «உண்ணீரே தேவீர்», then turns the killing back on its agents in «நமனுலகி னான்மடங்கே». The couplet ranks «ஒன்றன் உயிர்செகுத் துண்ணாமை» above a thousand oblations. Both support sparing life over ritual advantage, by different arguments, and neither makes an exception to the other's judgment.",
     "2780 mocks the lamb sacrifice (மறியறுத்துக் கையா லுதிரந்தூய் ... தேவீர் உவந்து) and threatens repayment in நமனுலகு (நான்மடங்கு); 259 says not killing is better than a thousand oblations (அவிசொரிந்து ஆயிரம் வேட்டலின் ... உயிர்செகுத்து உண்ணாமை நன்று). Neither limits the other, so QUALIFIES does not fit, but the pair does show two grounds, punishment after death and comparative worth, for refusing the rite.",
     "2780 scorns those who cut a lamb (கண்ணார் மறியறுத்து) saying the gods enjoy it, with recompense in நமனுலகு; Kural 259 sets not killing one creature above ஆயிரம் வேட்டல். Both refuse blood sacrifice, so the relation is agreement in two modes, not a limit or condition one puts on the other."
    ],
@@ -40854,12 +40875,12 @@
    "b": "kural:360",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The link rests only on the number three: குற்றம் மூன்றும் அறுத்தான் names no faults, and nothing in the verse ties them to the Kural's காமம் வெகுளி மயக்கம் rather than to any other triad. The clauses are true as possibilities, but supplying the naming from outside makes this a thin connection.",
-   "text_issue": "Kural 360 is printed with a corruption: இநவ்முன்றன் for இவ்மூன்றன்.",
+   "text_issue": "Kural 360 has the irregular ‘இநவ்முன்றன்’. The three preceding items are individually legible. | Kural 360 has the irregular printed «இநவ்முன்றன்». The three preceding names are legible. | Kural 360 is printed with a corruption: இநவ்முன்றன் for இவ்மூன்றன்.",
    "chapter": 1,
    "book": "kundalakesi",
    "target_book": "kural",
@@ -40868,6 +40889,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/epic",
    "grades": [
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave3/epic",
      "grader": "g1",
@@ -40888,6 +40927,8 @@
     }
    ],
    "reasons": [
+    "The Kural identifies ‘காமம் வெகுளி மயக்கம்’ and connects their extinction with the end of suffering. The epic singer’s ‘குற்றமூன்று மறுத்தான்’ offers a possible comparison, but gives no names and uses the achievement to excuse ‘வாய்க்குற்றசொல்லின் வழு’. The number alone cannot establish that this poet recognizes his lord by that particular list.",
+    "The couplet names «காமம் வெகுளி மயக்கம்» and makes the end of pain depend on their disappearance. The praise-poet's «குற்றமூன்று மறுத்தான்» supplies a number, but its argumentative consequence is «வாய்க்குற்றசொல்லின் வழுவும்வழு வல்ல», a defence of imperfect praise. The couplet offers a possible identification of the three without establishing that its list is the one the poet used.",
     "The link rests only on the number three: குற்றம் மூன்றும் அறுத்தான் names no faults, and nothing in the verse ties them to the Kural's காமம் வெகுளி மயக்கம் rather than to any other triad. The clauses are true as possibilities, but supplying the naming from outside makes this a thin connection.",
     "The fragment's போய்க் குற்றமூன்று மறுத்தான் leaves the three unnamed, and Kural 360 names காமம் வெகுளி மயக்கம். The identification is plausible but is supplied, not stated, and the couplet's triad 'used as a title' assumes the two threes are one list."
    ],
@@ -52447,7 +52488,7 @@
    "b": "kural:353",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 7,
+   "graders": 9,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -52472,6 +52513,24 @@
     },
     {
      "run": "wave21",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave24",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -52528,6 +52587,8 @@
    "reasons": [
     "The teacher quotes opposed inferences about sound and diagnoses the result as ‘இரண்டினும் சங்கயம்’, having called the reason ‘திருந்தா ஏது’. The Kural describes the nearness of heaven to those already ‘ஐயத்தின் நீங்கித் தெளிந்தார்’. The example explains why these arguments leave doubt, but neither establishes the validity of both proofs nor rules out settling the question by further reasoning.",
     "The teacher introduces the rival arguments with “திருந்தா ஏது” and concludes “இரண்டினும் சங்கயம் ஆய் ஏகாந்தம் அல்ல.” The two reasons leave the question undecided. Nothing establishes that both proofs are valid or that further reasoning must fail, and the Kural's “ஐயத்தின் நீங்கித் தெளிந்தார்க்கு” describes people who have already attained clarity.",
+    "The teacher calls the reason ‘திருந்தா ஏது’ and concludes ‘இரண்டினும் சங்கயம் ஆய் ஏகாந்தம் அல்ல’. That diagnoses the failure of these competing reasons to decide the question, whereas the proposed lesson treats both as holding and all further argument as powerless. The Kural’s ‘ஐயத்தின் நீங்கித் தெளிந்தார்க்கு’ describes those already clear and specifies no method that the example would limit.",
+    "The teacher begins with «திருந்தா ஏது» and concludes «இரண்டினும் சங்கயம் ஆய் ஏகாந்தம் அல்ல». This diagnoses why the two proffered reasons fail to settle the question of sound. The assertion that each proof holds and further argument cannot help misstates that diagnosis, and the Kural's «ஐயத்தின் நீங்கித் தெளிந்தார்க்கு» says nothing about how a debate can be resolved.",
     "The Kural's ஐயம் is the spiritual doubt that keeps the sky far. Manimekalai's சங்கயம் (274) names a technical fallacy, a reason that admits a contrary reason in a debate about whether sound is eternal. The pair joins two senses of 'doubt', and neither text says that clarity cannot come from matching proofs.",
     "Kural 353's ஐயம் is the seeker's doubt that bars release. Manimekalai's சங்கயம் (274) is the technical inconclusiveness of a reason that meets a contrary reason in debate. The link stretches a shared word, and the claim that clarity 'cannot come from matching proofs' is in neither text.",
     "Manimekalai 29 lines 267-280 define a logical fallacy (இரண்டினும் சங்கயம் ஆய்), a technical doubt between proofs; Kural 353 (ஐயத்தின் நீங்கித் தெளிந்தார்க்கு) is about a mind freed from doubt. The link rests on the word 'doubt'.",
