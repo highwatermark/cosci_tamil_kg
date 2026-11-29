@@ -361,46 +361,40 @@ Part B for `song` (blind re-tag by graders, to measure agreement on the new fiel
   substitute an Astra or other GPT grader** without the owner's approval, and never publish a wave
   graded by one model only.
 - Record the model and effort of every marker and grader (Stage 0, step 6) in `<run>/models.json`.
+- **What gets published: only links both graders grade sound.** The stricter grade still decides
+  each link, so a link enters the graph only when `g1` and `g2` both grade it sound. Nothing else from
+  a wave is published, and no third grader breaks ties.
 - **The gate, per wave and per field-set pilot** (3-5 chapters before marking the rest of a new field
-  set). Because the stricter grade decides what is published, κ checks that the graders read alike;
-  it does not decide which links get in. On about 50 proposals one wave's κ swings by ±0.3 (Wave 31
-  scored 0.718, then 0.409, with the same graders), so it is tested both per wave and pooled:
-  - **Rolling κ:** pooled sound κ between `g1` and `g2` at least 0.5 over the most recent proposals
-    graded by this pair, at least 100 of them, counted from Wave 31 (accepted waves plus the wave under
-    test). Until 100 have accumulated, only the per-wave tests below apply.
-  - **Per-wave floor:** the wave's own sound κ at least 0.5, and no proposal that one grader grades
-    sound and the other forced or wrong. A sound/weak split is a judgment about how much a link adds,
-    not a misreading; a sound/forced or sound/wrong split is.
-  - Each grader on the right side of the sound line for all but at most one of the wave's controls (an
-    exact four-way match is reported but not required, since weak and forced both reject a link).
-  - A joint sound rate of at least 20%.
+  set). A wave passes and is committed when:
+  - each grader is on the right side of the sound line for all but at most one of the wave's controls
+    (an exact four-way match is reported but not required, since weak and forced both reject a link);
+  - the joint sound rate is at least 20%;
+  - no proposal is graded sound by one grader and forced or wrong by the other. A sound/weak split is a
+    judgment about how much a link adds; a sound/forced or sound/wrong split is a misreading.
 
-  If a wave fails, do not commit it: read the disagreeing links against the Tamil and revise the
-  marking brief (usually the `teaches` sentences) before re-marking. Packets with κ under 0.5 inside a
-  passing wave are listed in the progress log, not blocked. `wave31-retry` (κ 0.409) still fails the
-  floor. Do not re-mark it a third time under the same brief: grade it again with fresh `g1` and `g2`
-  sessions on the same sealed packets, and commit it if that run passes. If it fails again, stop and
-  report to the owner.
+  Sound κ between the graders no longer blocks a wave, since a link they disagree on is not published
+  either way. Report the wave's sound κ and the rolling pooled κ over every proposal this pair has
+  graded from Wave 31, in the progress log and the methods report. If the rolling κ over 100 or more
+  proposals falls below 0.5, keep going but flag it at the top of the progress log for the owner.
+
+  If a wave fails, do not commit it: read the failing links against the Tamil and revise the marking
+  brief (usually the `teaches` sentences) before re-marking. Packets with κ under 0.5 inside a passing
+  wave are listed in the progress log, not blocked.
+- **Wave 31.** Publish the links that both graders graded sound in **both** `wave31-retry` and
+  `wave31-regrade` (24 of 47). Retire the control `arutpa:4367 -> tiruvasagam:270`: it was keyed sound
+  by the old Astra graders, and both new graders graded it weak in two of three runs. With it removed,
+  both runs pass the control test. Commit the retry's marks with these 24 links as Wave 31; keep
+  `wave31/`, `wave31-retry/` and `wave31-regrade/` as the record of the attempts.
 - **Controls from Wave 32 on** come from links Opus and Gemini graded alike (both sound or both weak):
   first the Wave 29 comparison links (`wave29/opus-comparison/`, `neon-comparison/`), then agreed links
   from accepted waves. Do not key new controls from Astra-graded waves 8-30; those keys are lenient and
   count Opus's stricter reading as a miss.
-- **The contested tier: blind Claude Fable 5.2 settles the splits.** A proposal one grader grades sound
-  and the other weak stays out of the graph, but is not discarded. Copy it, with its packet block and
-  both passages, into `kg/themes/sangam_grading/contested/queue.json` with its wave and brief.
-  - **When:** once the queue holds at least 40 links, or every five waves, whichever is first. Run a
-    batch only while no Opus wave grading is running, since Fable shares the Claude account's limits.
-  - **How:** a run folder `contested/batchN/` built like any wave: sealed packets in the links' own
-    briefs, about 4 hidden controls per packet from the agreed links above, grader brief unchanged.
-    Fable never sees the two earlier grades or which grader gave which. Run it as `g3`: `claude -p`
-    with the Claude Fable 5.2 model (`claude-fable-5-2`) at high effort, under the same isolation as
-    `g1` (4a), at most 3 at once. Record it in `models.json`.
-  - **Result:** Fable's grade decides each contested link. Sound enters the graph, anything else stays
-    out. The batch's controls must pass the all-but-one test, or none of its grades is used. Commit
-    each batch separately ("Contested batch N"); it only adds links and never changes a committed wave.
-  - **Family check:** Fable is the same family as Opus. After each batch, report how often Fable sided
-    with Opus and how often with Gemini. If it sides with Opus on more than 80% of the splits, do not
-    use the batch; stop the contested tier and report to the owner.
+- **Contested links are logged, not graded.** A proposal graded sound by one grader and weak by the
+  other stays out of the graph. Append it to `kg/themes/sangam_grading/contested/queue.json` with its
+  wave, run, brief, packet block, both grades and both reasons. Do not grade the queue or send it to
+  another model; the owner will decide later how to review and publish it. For Wave 31, the queue holds
+  every proposal that any grader graded sound in either run and that is not among the 24. Report the
+  queue's size in each wave's progress entry.
 
 ---
 
