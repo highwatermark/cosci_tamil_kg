@@ -2,9 +2,9 @@
 
 ## Resume
 
-wave34-pilot passed §4 with 16 jointly sound links from 31 proposals. 8 sound/weak splits entered the owner’s queue, which now contains 52 entries. [Gate](../kg/themes/sangam_grading/wave34-pilot/gate.json) · [Browser checks](../kg/themes/sangam_grading/wave34-pilot/browser/checks.json)
+wave35-retry passed §4 with 50 jointly sound links from 83 proposals. 22 sound/weak splits entered the owner’s queue, which now contains 86 entries. [Gate](../kg/themes/sangam_grading/wave35-retry/gate.json) · [Browser checks](../kg/themes/sangam_grading/wave35-retry/browser/checks.json)
 
-Next is Wave 35, the 207 remaining Avvaiyar units in chapters 2–7, 9–12 and 14–15. Pilot chapters 1, 8, 13 and 16 are complete. The Thirukkovaiyar pilot follows the full Avvaiyar release.
+Avvaiyar is complete. Section 2.3, revised on November 29, places the Tholkappiyam frame-tag pilot next. Its 76 working chapters cover the opening payiram and 1,602 numbered nurpas. After the frame tags, write the Stage 4 report and run the final Atlas checks.
 
 ## Book ledger
 
@@ -18,7 +18,7 @@ Next is Wave 35, the 207 remaining Avvaiyar units in chapters 2–7, 9–12 and 
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
 | Arutpa | 3,016 | 3,016 | 248 / 248 | 1,327 | 92.6% | wave29 |
 | Bharathiyar | 390 | 390 | 69 / 69 | 227 | 52.0% | wave33 |
-| Avvaiyar | 274 | 67 | 4 / 16 | 31 | 51.6% | wave34-pilot |
+| Avvaiyar | 274 | 274 | 16 / 16 | 114 | 57.9% | wave35-retry |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
 | Thevaram | 790 | 0 | 0 / 103 | 0 | — | — |
 | Periya Puranam | 4,286 | 0 | 0 / 217 | 0 | — | — |
@@ -1547,3 +1547,73 @@ The published material provided no example for avvaiyar song frame.
 The four chapters cover 19 Aathichudi units, 19 Kondrai Vendhan units, 14 Nalvazhi venbas and 15 Moodurai venbas. Both local copies of the Tamil base edition reproduce all 155 lines exactly. The edition prints 11 beside Nalvazhi 10, outside this pilot. [Primary witness](../kg/themes/sangam_grading/wave34-pilot/avvaiyar-source.json)
 
 The pilot used the existing Avvaiyar addendum and ethics grader brief. Atlas release checks compare the audience for each saying, list items in their printed order, count words, and historical norms with the chapter marks.
+
+### wave35 · Avvaiyar · gate failed
+
+Six chapter markers marked 207 units, covering 337 lines. They recorded 35 uncertain readings and 5 source issues. The stricter grades were 46 sound, 32 weak, 0 forced, 0 wrong. Both graders accepted 46 of 78 proposals (59.0%). The failed gate admitted zero links. 12 sound/weak splits were logged for the owner, bringing the queue to 64.
+
+On the sound line Opus matched 8/8 controls and Gemini 6/8. Four-way matches were 7/8 and 4/8. The wave’s sound κ was 0.6541 and grade κ 0.6541. Rolling sound κ was 0.5765 across 395 proposal pairs. There were 0 severe proposal splits and 0 control retirements.
+
+16 independent high-effort provider sessions graded 8 packets in 21 minutes from the start of marking. For 207 independent ethics re-tags, domain κ was 0.6680, historical-norm κ 0.6800, and list-item Jaccard 0.3906. [Gate](../kg/themes/sangam_grading/wave35/gate.json) · [Votes and retags](../kg/themes/sangam_grading/wave35/scores.json) · [Contested pairs](../kg/themes/sangam_grading/wave35/contested.json)
+
+- **bharathi:desiya:31 → kural:1033** (parallel_domain, keyed weak). Opus graded it forced. The teaches makes உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம் a redirection of the couplet's தொழுதுண்டு. But the couplet's bow is the dependent's bow to a provider in return for food, and Bharathi's வந்தனை is homage to work. The figures do not correspond either. The couplet's foil is the subordinate who bows, while Bharathi's foil is the idle eater (வீணில் உண்டுகளித் திருப்போர்) whom others serve. Only the shared honour of farming connects the two verses. Gemini graded it sound. Kural 1033 contrasts உழுதுண்டு with dependent bowing (தொழுதுண்டு பின்செல் பவர்) in classical agrarian ethics, while Bharathi 31 moves the honour of farming and labour into a collective song of emancipation. Redirecting homage to labour itself (உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம்) and refusing to toil for idlers (வீணருக்கு உழைத்துடலம் ஓய மாட்டோ ம்) makes the parallel-domain shift specific and illuminating.
+- **bharathi:desiya:20 → silappathikaram:nool_katturai:1-18** (parallel_domain, keyed weak). Opus graded it weak. The real link is the boundary. The epic has குமரி வேங்கடம் … தண்டமிழ் வரைப்பில், and the song has குமரிஎல்லை … மாலவன் குன்றம். The song also names the epic itself (சிலப்பதி காரமென்றோர் மணியாரம்). The teaches passes over the boundary and sets the mirror simile (ஆடிநல் நிழலின் நீடிருங் குன்றம்) against the necklace. That contrast is true but loose, because the mirrored hill is not the Tamil land. The relation is better described as the song developing the epic's self-placement. Gemini graded it sound. Both frame the Tamil land by the same traditional bounds (குமரி வேங்கடங் ... றண்டமிழ் வரைப்பிற் vs குமரிஎல்லை -வட மாலவன் குன்றம்) and invoke the Silappathikaram. Pairing the epic's literary colophon (holding up its matter like a mirror showing a hill, ஆடிநல் நிழலின் நீடிருங் குன்றம்) with Bharathi's nationalist praise-song (treating சிலப்பதிகாரம் itself as a மணி யாரம் crafted by Tamil Nadu) shows a clear reversal across domains.
+
+#### Ten readings
+
+- **avvaiyar:aathichudi:20** (chapter 2). The saying calls on a child to care for father and mother alike.
+- **avvaiyar:aathichudi:64** (chapter 4). The saying asks the listener to keep what comes from long ago in mind.
+- **avvaiyar:aathichudi:92** (chapter 6). The saying warns its hearer against taking a stand at the battlefront.
+- **avvaiyar:kondrai_vendhan:48** (chapter 9, uncertain). The printed wording makes good company a cause of distress.
+- **avvaiyar:kondrai_vendhan:63** (chapter 10, uncertain). The saying groups eating flesh, killing and theft as three things to shun.
+- **avvaiyar:kondrai_vendhan:73** (chapter 10). A wooden ship cannot sail without its navigator, the saying declares.
+- **avvaiyar:nalvazhi:0** (chapter 12). The speaker promises the elephant-faced jewel a mixture of milk, clear honey, syrup and pulses, and asks in return for the threefold Tamil of the Sangam.
+- **avvaiyar:nalvazhi:10** (chapter 12). Year after year of weeping and rolling on the ground cannot bring the dead back, and the speaker includes everyone in the same journey and urges giving and eating while life lasts.
+- **avvaiyar:nalvazhi:38** (chapter 14, uncertain). The verse calls the abiding state beyond saying good or bad, I or self, no or yes the reality itself, and closes with an image of seeking where something has gone from the body.
+- **avvaiyar:moodurai:7** (chapter 15). As the water lily reaches the measure of its water, the verse measures fine understanding by the books one has studied, present wealth by earlier austerity, and character by lineage.
+
+For the retry, the Avvaiyar addendum asks markers to name the wording in a single saying that contributes to a pairing and to account for the close of each venba. The ethics grader brief now explains how to assess that wording in an unenumerated saying and how to check the proposed relation across domains. Both editions of the briefs and all original grades are preserved. The same eight control blocks and keys carry forward. The owner’s contested pairs are excluded from the retry.
+
+### wave35-retry · avvaiyar chapters 2–7, 9–12, 14–15
+
+207 units marked (42 uncertain), 83 links proposed.
+Grades (strictest): 50 sound, 32 weak, 0 forced, 1 wrong (60.2% jointly sound).
+Calibration: g1 7/7 exact and 7/7 on sound, g2 5/7 exact and 6/7 on sound. Agreement: kappa 0.314 on grade, 0.337 on sound.
+Markers: gpt-6.2-astra high. Graders: g1 claude-opus-5-5 high, g2 gemini-4-neon-high high.
+New concepts: aravaattal, manpariththal, meekaaman, munaimugam, thonmai. Text problems: 11 (see chapter source_issues).
+
+6 markers and 14 independent graders across 7 packets. Elapsed through publication checks 19 min 28 s.
+
+The wave passed the pooled Section 4 gate.
+Packets below the 0.5 sound κ threshold: packet_1 (0.083, 28 proposals), packet_3 (0.351, 27 proposals).
+Sound κ was undefined in packet_4 (0 proposals), packet_5 (0 proposals), packet_6 (0 proposals), packet_7 (0 proposals).
+The November 29 scope decision defers the file census and makes Tholkappiyam the final book.
+
+#### Ten readings
+
+- **avvaiyar:aathichudi:20** (chapter 2). The saying calls on a child to care for father and mother alike.
+- **avvaiyar:aathichudi:64** (chapter 4). The saying asks the listener to keep what comes from long ago in mind.
+- **avvaiyar:aathichudi:92** (chapter 6). The saying warns its hearer against taking a stand at the battlefront.
+- **avvaiyar:kondrai_vendhan:48** (chapter 9, uncertain). As printed, the saying says that good association brings distress.
+- **avvaiyar:kondrai_vendhan:63** (chapter 10, uncertain). On a dietary reading of the first word, the saying groups flesh, killing and theft as things to shun.
+- **avvaiyar:kondrai_vendhan:73** (chapter 10). A wooden ship cannot sail without its navigator, the saying declares.
+- **avvaiyar:nalvazhi:0** (chapter 12). The speaker promises the elephant-faced jewel a mixture of milk, clear honey, syrup and pulses, and asks in return for the threefold Tamil of the Sangam.
+- **avvaiyar:nalvazhi:10** (chapter 12). Asking mourners whether years of tears and rolling on the ground will bring the dead back, the speaker says that we too must go that way and urges giving and eating while we live.
+- **avvaiyar:nalvazhi:38** (chapter 14, uncertain). The verse calls what abides when the distinctions of good and bad, I and self, no and yes fall away reality itself, then speaks of a body and a search whose object is hard to identify.
+- **avvaiyar:moodurai:7** (chapter 15). As the water lily reaches the measure of its water, the verse measures fine understanding by the books one has studied, present wealth by earlier austerity, and character by lineage.
+
+Opus and Gemini agreed on sound for 61 of 83 proposals. Rolling sound κ is 0.5405 across 478 paired proposals. The Atlas gained 50 sound links, including 5 across group boundaries. The contested queue holds 86 entries, including 22 from this release. [Grading results](../kg/themes/sangam_grading/wave35-retry/scores.json) · [Publication](../kg/themes/sangam_grading/wave35-retry/publication.json) · [Release checks](../kg/themes/sangam_grading/wave35-retry/verified-release.json)
+
+The blind ethics re-tags gave κ 0.838 for domain. The Jaccard index for marked list items was 0.475.
+
+The rebuilt Atlas contains 47 books and 28,008 marked units. Chrome loaded all 12 group shards in 0.63 s. Nilai’s first graph beat displayed 1,078 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for avvaiyar song frame.
+
+The remaining 207 units contain 91 Aathichudi sayings, 73 Kondrai Vendhan units, 27 Nalvazhi units and 16 Moodurai units. The base edition and the extracted text agree on all 337 lines. The edition prints 11 beside two consecutive Nalvazhi venbas. The first retains number 10 in the graph. In Kondrai Vendhan 48, the pairing of நல்லிணக்கம் with அல்லல் படுத்தும் leaves the reading uncertain. [Primary witness](../kg/themes/sangam_grading/wave35-retry/avvaiyar-source.json)
+
+The re-marked chapters record 72 enumerated items and 28 historical norms. Aathichudi 64 places தொன்மை under learning because the saying asks its hearer to remember what came before. முனைமுகம், the battlefront in Aathichudi 92, is under war. மீகாமன், the ship’s navigator in Kondrai Vendhan 73, is under work. Aathichudi 23 and 25 add two phrases for acts the speaker prohibits, taking land and making a snake dance. [Concept evidence](../kg/themes/sangam_grading/wave35-retry/terms-review.json)
+
+The revised ethics briefs ask what a particular word adds in a one-line saying. The first round remains on record. The retry used all eight original control passages. Of the 64 pairs in the owner’s queue, seven were proposed again. Their removal before packet preparation kept them out of the new grading. [Screening record](../kg/themes/sangam_grading/wave35-retry/contested-screen.json)
+
+Both graders marked Bharathi’s song for the Pallar dancers and Kural 1033 sound. The Kural describes people who bow for food. The singers direct their homage to farming and labour. Both readers found the change of subject and recipient in the Tamil. The pair had been a weak control and was retired. The first round’s votes and both sets of reasons remain available. [Reversal and scores](../kg/themes/sangam_grading/wave35-retry/gate.json)

@@ -1,0 +1,291 @@
+{
+  "expected": {
+    "packets": 8,
+    "proposal": 78,
+    "calibration": 8,
+    "retag": 207
+  },
+  "status": "fail",
+  "criteria": {
+    "joint_sound_at_least_20_percent": true,
+    "controls_each_all_but_one": false,
+    "no_severe_sound_splits": true
+  },
+  "pooled": {
+    "n": 78,
+    "kappa_grade": 0.6541019955654103,
+    "kappa_sound": 0.6541019955654102,
+    "exact": 66,
+    "sound_agree": 66,
+    "stricter": {
+      "sound": 46,
+      "weak": 32,
+      "forced": 0,
+      "wrong": 0
+    },
+    "joint_sound_pct": 58.97435897435897
+  },
+  "calibration": {
+    "g1": {
+      "n": 8,
+      "exact": 7,
+      "sound_agree": 8,
+      "pass": true
+    },
+    "g2": {
+      "n": 8,
+      "exact": 4,
+      "sound_agree": 6,
+      "pass": false
+    }
+  },
+  "packets_below_0_5": {},
+  "packets_unidentifiable": {
+    "packet_4": {
+      "proposals": 0
+    },
+    "packet_5": {
+      "proposals": 0
+    },
+    "packet_6": {
+      "proposals": 0
+    },
+    "packet_7": {
+      "proposals": 0
+    },
+    "packet_8": {
+      "proposals": 0
+    }
+  },
+  "controls": {
+    "total": 8,
+    "active": 8,
+    "retired": 0,
+    "retired_links": [],
+    "original_calibration": {
+      "g1": {
+        "n": 8,
+        "exact": 7,
+        "sound_agree": 8,
+        "pass": true
+      },
+      "g2": {
+        "n": 8,
+        "exact": 4,
+        "sound_agree": 6,
+        "pass": false
+      }
+    }
+  },
+  "contested": {
+    "n": 12,
+    "links": [
+      {
+        "packet": "packet_1",
+        "order": 2,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:11",
+        "b": "kural:134",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "4a8b7e334564b28d3218e8fec4552edb5d1abdca4645cc798e16c2241b4ca728"
+      },
+      {
+        "packet": "packet_1",
+        "order": 7,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:83",
+        "b": "kural:81",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "198631f0abcb59ec40340ced4d66a662b11f7576e976fcde63a90391a0249b24"
+      },
+      {
+        "packet": "packet_1",
+        "order": 29,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:61",
+        "b": "kural:144",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "38a97e82337f5dea76750845a0a5100da8750050318de425718fd2e22e1f87e4"
+      },
+      {
+        "packet": "packet_1",
+        "order": 30,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:49",
+        "b": "kural:940",
+        "type": "develops",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "22ee1763e1ee86f12857665646d309f82b358c1c21c3e0357840ab01bd1c2d52"
+      },
+      {
+        "packet": "packet_1",
+        "order": 41,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:69",
+        "b": "kural:1065",
+        "type": "develops",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "32680381577235a81c7770441b30f1e8c21e1c02c1ab6f6d4ddf798a5e35ab06"
+      },
+      {
+        "packet": "packet_2",
+        "order": 17,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:39",
+        "b": "civaka_cintamani:2556",
+        "type": "qualifies",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "4913da09d15aac89bc1d5c90e44abf8f722b704990e98076c1064aede71a8296"
+      },
+      {
+        "packet": "packet_2",
+        "order": 18,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:4",
+        "b": "kural:228",
+        "type": "develops",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "08089f0d66bbe539b19d067f30b7e827eef88131f9dc7f2c9cee23646b81ce48"
+      },
+      {
+        "packet": "packet_2",
+        "order": 19,
+        "brief": "ethics",
+        "a": "avvaiyar:nalvazhi:6",
+        "b": "naladiyar:103",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "c6d26b2e3f40009bc0f200249f392402bbba8919a19a65bc7fe78d36d77c33cf"
+      },
+      {
+        "packet": "packet_3",
+        "order": 2,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:12",
+        "b": "kural:168",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "6060ad50a6f4b2b2081f39e49b63d5e2014462c7237ed2a2179aa4a25e97dcd6"
+      },
+      {
+        "packet": "packet_3",
+        "order": 3,
+        "brief": "ethics",
+        "a": "avvaiyar:moodurai:7",
+        "b": "kural:595",
+        "type": "same_image",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "e82287ab24d6399d0511acef6ac16d3035b36956b807acc16b0525b5ce6b2f16"
+      },
+      {
+        "packet": "packet_3",
+        "order": 14,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:18",
+        "b": "naladiyar:230",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "5cfa312c4d5c5ea445479d5aed9371119518fa3425a2f0f4678aa34e0695d117"
+      },
+      {
+        "packet": "packet_3",
+        "order": 22,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:37",
+        "b": "kural:791",
+        "type": "develops",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "8af115325ba78d53d4d68f735c87160e1f0bfd37a29790f5d63b6eee7502a15f"
+      }
+    ]
+  },
+  "severe_splits": {
+    "n": 0,
+    "links": []
+  },
+  "rolling": {
+    "status": "reported",
+    "n": 395,
+    "minimum_for_warning": 100,
+    "kappa_sound": 0.5765389606725724,
+    "warning": false,
+    "unique_endpoint_pairs": 307,
+    "repeated_endpoint_ratings": 88,
+    "unique_proposals": 347,
+    "repeated_proposal_ratings": 48,
+    "waves": [
+      {
+        "wave": 31,
+        "run": "wave31",
+        "proposals": 43,
+        "completed_utc": "2026-11-29T08:25:50.923951+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-retry",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T08:49:02.617213+00:00",
+        "repeated_proposal_ratings": 1,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-regrade",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T16:06:39.695012+00:00",
+        "repeated_proposal_ratings": 47,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 32,
+        "run": "wave32",
+        "proposals": 83,
+        "completed_utc": "2026-11-29T18:24:40.022904+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 33,
+        "run": "wave33",
+        "proposals": 66,
+        "completed_utc": "2026-11-29T20:38:40.199537+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 34,
+        "run": "wave34-pilot",
+        "proposals": 31,
+        "completed_utc": "2026-11-29T20:54:36.911897+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 35,
+        "run": "wave35",
+        "proposals": 78,
+        "completed_utc": "2026-11-29T21:18:10.507598+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      }
+    ],
+    "duplicate_copies": []
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "expected": {
+    "packets": 7,
+    "proposal": 83,
+    "calibration": 8,
+    "retag": 207
+  },
+  "status": "pass",
+  "criteria": {
+    "joint_sound_at_least_20_percent": true,
+    "controls_each_all_but_one": true,
+    "no_severe_sound_splits": true
+  },
+  "pooled": {
+    "n": 83,
+    "kappa_grade": 0.3142959770114942,
+    "kappa_sound": 0.3374455732946299,
+    "exact": 60,
+    "sound_agree": 61,
+    "stricter": {
+      "sound": 50,
+      "weak": 32,
+      "forced": 0,
+      "wrong": 1
+    },
+    "joint_sound_pct": 60.24096385542169
+  },
+  "calibration": {
+    "g1": {
+      "n": 7,
+      "exact": 7,
+      "sound_agree": 7,
+      "pass": true
+    },
+    "g2": {
+      "n": 7,
+      "exact": 5,
+      "sound_agree": 6,
+      "pass": true
+    }
+  },
+  "packets_below_0_5": {
+    "packet_1": {
+      "proposals": 28,
+      "kappa_sound": 0.08333333333333333
+    },
+    "packet_3": {
+      "proposals": 27,
+      "kappa_sound": 0.35051546391752575
+    }
+  },
+  "packets_unidentifiable": {
+    "packet_4": {
+      "proposals": 0
+    },
+    "packet_5": {
+      "proposals": 0
+    },
+    "packet_6": {
+      "proposals": 0
+    },
+    "packet_7": {
+      "proposals": 0
+    }
+  },
+  "controls": {
+    "total": 8,
+    "active": 7,
+    "retired": 1,
+    "retired_links": [
+      {
+        "a": "bharathi:desiya:31",
+        "b": "kural:1033",
+        "known": "weak",
+        "g1": "sound",
+        "g2": "sound",
+        "packet": "packet_1",
+        "order": 27,
+        "type": "parallel_domain",
+        "assessment": "Kural 1033 makes the step from ploughing for food to bowing to eat explicit in its paired verbs. In Bharathi 31.15 farming and labour receive the homage. Lines 16–18 say whom the singers censure and whom they refuse to work for. Both readers identify the shift in who bows and who receives honour. The first round showed why this matters: calling the dependent eater in the Kural an idler would join the passages too closely. The submitted teaching sentence preserves the distinction. Its account of the roles follows the current parallel_domain rule. The two fresh sound votes make the pair unsuitable as a stable weak control. Its earlier proposal remains as graded.",
+        "reasons": {
+          "g1": "In the Kural, those who do not plough bow to eat (தொழுதுண்டு பின்செல் பவர்). Bharathi's labourers direct homage to work itself, உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம் (15). They condemn those who உண்டுகளித் திருப்போர் and refuse to wear out their bodies for idlers (16–18). The teaches correctly shows the roles shifting from the bowing dependant to the worker who decides whom his labour feeds.",
+          "g2": "Both oppose productive cultivation to parasitic eating (உழுதுண்டு வாழ்வார் vs தொழுதுண்டு பின்செல்பவர் in Kural 1033; உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம் vs வீணில் உண்டுகளித்திருப்போர் in Bharathi 31.15–16). Teaches accurately traces the role shift in bowing: where non-farmers bow to eat in dependence in Kural 1033.2, the dancing workers redirect homage (வந்தனை) to farming and labour themselves while refusing to toil for idlers (வீணருக்கு உழைத்துடலம் ஓய மாட்டோம்)."
+        }
+      }
+    ],
+    "original_calibration": {
+      "g1": {
+        "n": 8,
+        "exact": 7,
+        "sound_agree": 7,
+        "pass": true
+      },
+      "g2": {
+        "n": 8,
+        "exact": 5,
+        "sound_agree": 6,
+        "pass": false
+      }
+    }
+  },
+  "contested": {
+    "n": 22,
+    "links": [
+      {
+        "packet": "packet_1",
+        "order": 2,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:89",
+        "b": "kural:465",
+        "type": "develops",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "1b4c5684b3facd6fb66407b684866497ad19c64abd0945a5cb5876c9d2a8ad9a"
+      },
+      {
+        "packet": "packet_1",
+        "order": 8,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:82",
+        "b": "kural:1033",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "91b9ff74e2b933843a3e78e711d3b07b07cc256f0f134de43cde23cd699440bc"
+      },
+      {
+        "packet": "packet_1",
+        "order": 11,
+        "brief": "ethics",
+        "a": "avvaiyar:nalvazhi:1",
+        "b": "naladiyar:101",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "cc14ae0178b74ec4ca442b79af803d0a496676b6eeaf34bfa328ba4e4dce2c52"
+      },
+      {
+        "packet": "packet_1",
+        "order": 16,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:41",
+        "b": "thirikadugam:50",
+        "type": "develops",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "bd63d668cba7131170a33558e26786e895accf575f67566c972fe50a47d5d8ce"
+      },
+      {
+        "packet": "packet_1",
+        "order": 19,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:60",
+        "b": "kural:471",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "d6e468e3617fafa77098db3ec0ee870ad7979b6ff84a462f5be43d8c217ed7f6"
+      },
+      {
+        "packet": "packet_1",
+        "order": 20,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:57",
+        "b": "prabandham:906",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "ffe31d02225c44a61a43808b7701d1c156fb56bed129abdb2c144bff856f756d"
+      },
+      {
+        "packet": "packet_1",
+        "order": 24,
+        "brief": "ethics",
+        "a": "avvaiyar:nalvazhi:34",
+        "b": "kural:1047",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "feece160a594a539a1780c50db7b3d60000b8744055c79bbab5c6e0d47242937"
+      },
+      {
+        "packet": "packet_1",
+        "order": 25,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:83",
+        "b": "kural:443",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "ee7c4ada4026023ccf8a11e16b4148cff13a65cdf53dfb23a2a65db7cfc13f87"
+      },
+      {
+        "packet": "packet_1",
+        "order": 28,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:22",
+        "b": "kural:482",
+        "type": "develops",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "6b5b58886c18a0f138b64943644646ba1b17bf806e9ba355b0abd99f0ae6e160"
+      },
+      {
+        "packet": "packet_1",
+        "order": 29,
+        "brief": "ethics",
+        "a": "avvaiyar:nalvazhi:2",
+        "b": "kural:953",
+        "type": "qualifies",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "a9121aa55f37c6734b1c4501754cee8c2532a8d1cc42440dddc730156ab618e5"
+      },
+      {
+        "packet": "packet_1",
+        "order": 31,
+        "brief": "ethics",
+        "a": "avvaiyar:moodurai:7",
+        "b": "kural:396",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "e0d7d0fe4345f74eaa83376a3caec0814e767c427bcbab0e27af0fe2f9cd6b94"
+      },
+      {
+        "packet": "packet_2",
+        "order": 2,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:78",
+        "b": "acharakkovai:84",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "77aab0aa2591be62167a7df6240ab3327b5f39a4a71c77a6648aa10de6ad3469"
+      },
+      {
+        "packet": "packet_2",
+        "order": 10,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:44",
+        "b": "kural:478",
+        "type": "develops",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "bd05ddd126617b2b0ba30f776f2c037b5a23fa46b8285bff11f268091fb1a371"
+      },
+      {
+        "packet": "packet_2",
+        "order": 15,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:91",
+        "b": "kural:946",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "dc026116825155ad89fe8df348fec17d41713bf9474ba0cff89e0ee4c2ba97d0"
+      },
+      {
+        "packet": "packet_2",
+        "order": 18,
+        "brief": "ethics",
+        "a": "avvaiyar:nalvazhi:7",
+        "b": "siddhar:2049",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "122ab33bb7dd27c1d942867b4e9a5391a6e48aba0958c278a1ad5ead611f31fe"
+      },
+      {
+        "packet": "packet_3",
+        "order": 1,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:3",
+        "b": "kural:46",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "ab0e52b20eb57b34564f02acef82b33f9bf9141c6d367095e74c7feb1b79aa2f"
+      },
+      {
+        "packet": "packet_3",
+        "order": 3,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:69",
+        "b": "acharakkovai:14",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "f4759765c308322f9fa6b491e6029533850f8b4c51f4ad167b84d3b1fcf1cec3"
+      },
+      {
+        "packet": "packet_3",
+        "order": 13,
+        "brief": "ethics",
+        "a": "avvaiyar:moodurai:3",
+        "b": "nanmanikkadigai:81",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "c34495f21e5a0de6738bc7faab09b7ea7d6a0c9b87dee25f2294b34de317844f"
+      },
+      {
+        "packet": "packet_3",
+        "order": 14,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:55",
+        "b": "thirikadugam:82",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "8e5d2eff0c7527a96fc37c77ed470832b58a944db42c68437aecf4d56bbcdc18"
+      },
+      {
+        "packet": "packet_3",
+        "order": 16,
+        "brief": "ethics",
+        "a": "avvaiyar:aathichudi:62",
+        "b": "kural:140",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "ec42d09a820fc2fcfa73f55d8c1c79d58a8227fc2e1ebf91137eec5a939f74e5"
+      },
+      {
+        "packet": "packet_3",
+        "order": 22,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:53",
+        "b": "kural:391",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "caa92c7cc93b05d94c12ac32c9e1d75bde951118c4b2cad99265a53d6a896885"
+      },
+      {
+        "packet": "packet_3",
+        "order": 26,
+        "brief": "ethics",
+        "a": "avvaiyar:kondrai_vendhan:42",
+        "b": "avvaiyar:moodurai:27",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "e5e292700e1dc35f209a50c756d23d3a75ce80db2fc6f8db2d0a38b55015fb2b"
+      }
+    ]
+  },
+  "severe_splits": {
+    "n": 0,
+    "links": []
+  },
+  "rolling": {
+    "status": "reported",
+    "n": 478,
+    "minimum_for_warning": 100,
+    "kappa_sound": 0.5405378896365027,
+    "warning": false,
+    "unique_endpoint_pairs": 328,
+    "repeated_endpoint_ratings": 150,
+    "unique_proposals": 423,
+    "repeated_proposal_ratings": 55,
+    "waves": [
+      {
+        "wave": 31,
+        "run": "wave31",
+        "proposals": 43,
+        "completed_utc": "2026-11-29T08:25:50.923951+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-retry",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T08:49:02.617213+00:00",
+        "repeated_proposal_ratings": 1,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-regrade",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T16:06:39.695012+00:00",
+        "repeated_proposal_ratings": 47,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 32,
+        "run": "wave32",
+        "proposals": 83,
+        "completed_utc": "2026-11-29T18:24:40.022904+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 33,
+        "run": "wave33",
+        "proposals": 66,
+        "completed_utc": "2026-11-29T20:38:40.199537+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 34,
+        "run": "wave34-pilot",
+        "proposals": 31,
+        "completed_utc": "2026-11-29T20:54:36.911897+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 35,
+        "run": "wave35",
+        "proposals": 78,
+        "completed_utc": "2026-11-29T21:18:10.507598+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 35,
+        "run": "wave35-retry",
+        "proposals": 83,
+        "completed_utc": "2026-11-29T21:37:47.329745+00:00",
+        "repeated_proposal_ratings": 7,
+        "duplicate_packets_skipped": 0
+      }
+    ],
+    "duplicate_copies": []
+  }
+}

@@ -5,7 +5,8 @@ packet comes from the nine short ethics works of the Pathinenkilkanakku: Nanmani
 (`nanmanikkadigai:N`), Innaa Narpathu (`innaa_narpathu:N`), Iniyavai Narpathu (`iniyavai_narpathu:N`),
 Thirikadugam (`thirikadugam:N`), Acharakkovai (`acharakkovai:N`), Pazhamozhi Nanooru
 (`pazhamozhi_nanooru:N`), Sirupanchamoolam (`sirupanchamoolam:N`), Muthumozhikkanchi
-(`muthumozhikkanchi:N`) and Elathi (`elathi:N`). Another agent marked each verse by
+(`muthumozhikkanchi:N`) and Elathi (`elathi:N`). The ethics field set also covers Avvaiyar’s
+Aathichudi, Kondrai Vendhan, Nalvazhi and Moodurai. Another agent marked each verse by
 `docs/ethics-marking-brief.md` and proposed the links. Your job is an independent, careful judgment.
 Grade on the merits: don't aim for any particular share of passes or failures. Read only your
 packet. Do not edit any file in the repository.
@@ -15,7 +16,7 @@ the fields new to this group (`domain`, the counted `items`, `norm`, and Pazhamo
 measuring agreement; there you see the verse but not the marker's tags.
 
 **Nothing in the corpus explains these verses.** There is no commentary in the packet. The marked
-readings were written by Claude agents, by the same agent that proposed the link, so they are a
+readings come from the markers who proposed the links, so they are a
 claim to check, not evidence. Read the Tamil first. Pope's renderings of the Kural and Naladiyar,
 which the packet prints, are a nineteenth-century translation that sometimes adds ideas; they do not
 decide what a verse says. Do not use or quote any modern translation or commentary, including any you
@@ -48,6 +49,9 @@ What to watch for in this group:
   things, makes unlike things one kind, sets a virtue among its causes or fruits, carries it into
   another domain, turns on the last item). "It lists several virtues" is not an answer. If `list_adds`
   is empty talk and the claim is the same as the couplet's, the link is weak at best.
+  For an Avvaiyar saying with no enumeration, assess the named word or clause under
+  `list_adds`. It may identify a hearer, set a condition or carry a turn in the counsel.
+  Give your reason from that wording. Use the ordinary list test when the verse counts things.
 - **`item`.** If the link names an item, the item must carry the connection. A link that names
   item 2 but rests on item 4 is wrong on that point; grade it as you would a note with a false claim.
 - **Ritual and birth rules.** A link from an Acharakkovai rule (or any purity, caste or gender rule)
@@ -75,6 +79,10 @@ What to watch for in this group:
 - same_image: they share a distinctive image, word or figure, and the shared use is meaningful.
 - parallel_domain: the same pattern or logic appears in a different domain (the king's and the
   householder's, for instance).
+  Identify the actors, actions and objects on both sides of the particular relation proposed
+  in `teaches`. A change of roles can be the point where both passages establish it.
+  If a different observation is what the passages establish, explain it in the reason and
+  grade the submitted claim on its own terms.
 
 ### Grades
 

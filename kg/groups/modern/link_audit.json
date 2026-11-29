@@ -21,7 +21,7 @@
    "exact": 1633,
    "exact_pct": 94.2,
    "kappa_sound": 0.733,
-   "disagreements": 96
+   "disagreements": 98
   },
   "calibration": {
    "links": 356,
@@ -82,7 +82,7 @@
      "exact": 208,
      "exact_pct": 75.9,
      "kappa_sound": 0.515,
-     "disagreements": 61
+     "disagreements": 63
     },
     "calibration": {
      "links": 56,
@@ -97,8 +97,8 @@
     },
     "grader_models": {
      "gpt-6.2-astra": 31,
-     "gemini-4-neon-high": 297,
-     "claude-opus-5-5": 266
+     "gemini-4-neon-high": 305,
+     "claude-opus-5-5": 274
     }
    }
   },
@@ -144,7 +144,7 @@
      "exact": 47,
      "exact_pct": 92.2,
      "kappa_sound": 0.67,
-     "disagreements": 5
+     "disagreements": 6
     },
     "calibration": {
      "links": 142,
@@ -196,7 +196,7 @@
      "exact": 268,
      "exact_pct": 90.2,
      "kappa_sound": 0.696,
-     "disagreements": 28
+     "disagreements": 29
     },
     "calibration": {
      "links": 330,
@@ -61028,12 +61028,12 @@
    "b": "kural:972",
    "type": "develops",
    "grade": "sound",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The Kural grounds unequal distinction in deeds, not birth: 'பிறப்பொக்கும் எல்லா உயிர்க்கும் சிறப்பொவ்வா செய்தொழில் வேற்றுமை யான்'. The song names the deciding conduct: 'நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர் மேலவர், கீழவர் மற்றோர்'. It sets this against birth-caste with 'சாதி இரண்டொழிய வேறில்லை'. The further step and its direction are clear. The uncertainty over whether செய்தொழில் means occupation or conduct affects scope but does not undo the development.",
-   "text_issue": null,
+   "text_issue": "Minor print slip in bharathi:desiya:5 line 37 (ஒயுதல்செய் யோம் for ஓயுதல்), unrelated to lines 51–54.",
    "chapter": 11,
    "book": "bharathi",
    "target_book": "kural",
@@ -61113,6 +61113,31 @@
      "packet": 1,
      "order": 9,
      "reason": "Kural 972 declares birth equal for all living beings (பிறப்பொக்கும் எல்லா உயிர்க்கும்) and attributes differences in distinction to differences in deeds (சிறப்பொவ்வா செய்தொழில் வேற்றுமை யான்), without specifying which actions confer higher standing. Bharathi 5.51-54 carries this principle into an explicit moral criterion for human rank, endorsing the saying that there are only two castes (சாதி இரண்டொழிய வேறில்லை) and defining the higher as those who keep to justice and help others (நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர் மேலவர், கீழவர் மற்றோர்). The developmental step and its direction from the Kural's open criterion to the song's specific ethical test are well supported."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 2,
+     "order": 6,
+     "reason": "Kural 972 sets equal birth (பிறப்பொக்கும்) against distinction by செய்தொழில் வேற்றுமை and leaves the deed undefined. The song turns rank into a test of conduct: நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர் மேலவர், கீழவர் மற்றோர் (53–54). This is a specific extension, and the note correctly leaves the Tamil woman of line 52 unnamed."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 2,
+     "order": 6,
+     "reason": "Kural 972 affirms equal birth for all beings (பிறப்பொக்கும் எல்லா உயிர்க்கும்) and attributes rank to difference in deeds (செய்தொழில் வேற்றுமை யான்) without naming the deeds. Bharathi's lines 51–54 build on that principle by giving a specific moral test for who is higher (மேலவர்): standing in justice and helping others (நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர்).",
+     "text_issue": "Minor print slip in bharathi:desiya:5 line 37 (ஒயுதல்செய் யோம் for ஓயுதல்), unrelated to lines 51–54."
     }
    ],
    "reasons": [
@@ -61121,7 +61146,9 @@
     "The couplet makes birth common (பிறப்பொக்கும் எல்லா உயிர்க்கும்) and grounds distinction in செய்தொழில் வேற்றுமை without naming the deeds. Bharathi's close supplies a test of rank by conduct: நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர் மேலவர், கீழவர் மற்றோர். He frames it with சாதி இரண்டொழிய வேறில்லை. This is a clear further step that narrows the basis of distinction, and the direction runs from couplet to song.",
     "Kural 972 declares equal birth for all living beings (பிறப்பொக்கும் எல்லா உயிர்க்கும்) and grounds unequal distinction in unspecified differences of deeds (செய்தொழில் வேற்றுமை யான்). Bharathi 5.51–54 cites a Tamil woman's two-caste saying (சாதி இரண்டொழிய வேறில்லை யென்றே தமிழ்மகள் சொல்லியசொல்) and specifies the criterion of higher rank as standing in justice and helping others (நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர் மேலவர், கீழவர் மற்றோர்). The song clearly carries the couplet's open principle into a concrete ethical test of rank.",
     "The Kural refuses rank by birth, \"பிறப்பொக்கும் எல்லா உயிர்க்கும்\", and grounds distinction in \"செய்தொழில் வேற்றுமை\" without saying which deeds count. Bharathi sets aside birth castes with \"சாதி இரண்டொழிய வேறில்லை\" and names the deciding conduct, \"நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர் மேலவர்\". That specification is a real further step. The song has just urged \"உலகத் தொழிலனைத்து முவந்து செய்வோம்\", so its measure of rank is conduct rather than occupation, which makes Teaches' point concrete.",
-    "Kural 972 declares birth equal for all living beings (பிறப்பொக்கும் எல்லா உயிர்க்கும்) and attributes differences in distinction to differences in deeds (சிறப்பொவ்வா செய்தொழில் வேற்றுமை யான்), without specifying which actions confer higher standing. Bharathi 5.51-54 carries this principle into an explicit moral criterion for human rank, endorsing the saying that there are only two castes (சாதி இரண்டொழிய வேறில்லை) and defining the higher as those who keep to justice and help others (நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர் மேலவர், கீழவர் மற்றோர்). The developmental step and its direction from the Kural's open criterion to the song's specific ethical test are well supported."
+    "Kural 972 declares birth equal for all living beings (பிறப்பொக்கும் எல்லா உயிர்க்கும்) and attributes differences in distinction to differences in deeds (சிறப்பொவ்வா செய்தொழில் வேற்றுமை யான்), without specifying which actions confer higher standing. Bharathi 5.51-54 carries this principle into an explicit moral criterion for human rank, endorsing the saying that there are only two castes (சாதி இரண்டொழிய வேறில்லை) and defining the higher as those who keep to justice and help others (நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர் மேலவர், கீழவர் மற்றோர்). The developmental step and its direction from the Kural's open criterion to the song's specific ethical test are well supported.",
+    "Kural 972 sets equal birth (பிறப்பொக்கும்) against distinction by செய்தொழில் வேற்றுமை and leaves the deed undefined. The song turns rank into a test of conduct: நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர் மேலவர், கீழவர் மற்றோர் (53–54). This is a specific extension, and the note correctly leaves the Tamil woman of line 52 unnamed.",
+    "Kural 972 affirms equal birth for all beings (பிறப்பொக்கும் எல்லா உயிர்க்கும்) and attributes rank to difference in deeds (செய்தொழில் வேற்றுமை யான்) without naming the deeds. Bharathi's lines 51–54 build on that principle by giving a specific moral test for who is higher (மேலவர்): standing in justice and helping others (நீதிநெறி யினின்று பிறர்க்கு தவும் நேர்மையர்)."
    ],
    "publication": "published",
    "proposal": {
@@ -61686,7 +61713,7 @@
    "b": "purananuru:55",
    "type": "agrees",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -61749,13 +61776,39 @@
      "packet": 1,
      "order": 14,
      "reason": "Both passages place righteousness above armed force as the true root of political victory: Purananuru 55.7–12 lists the four military arms yet concludes அறநெறி முதற்றே, அரசின் கொற்றம், and Bharathi 12.44–50 has the people follow Gandhi to uphold the Vedic teaching தருமமே அரசிய லதனிலும்... வெற்றி தருமென, humbling military pride (படைஞர் தம் செருக்கொழிந்து). Teaches accurately distinguishes the royal counsel on impartial justice addressed to Maran (55.12–14) from the people’s collective choice of a leader to keep that principle in Bharathi (12.44–49)."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 12,
+     "reason": "The two poems meet on one specific claim. Bharathi's தருமமே அரசிய லதனிலும் ... வெற்றி தரும் (45–47) matches அறநெறி முதற்றே அரசின் கொற்றம் (55.12). Each subordinates arms: the four-limbed army in Puram, and படைஞர் தம் செருக்கொழிந்து in Bharathi (49–50). The teaches correctly marks the change of hearer, from a single king counselled to a people choosing a leader."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 12,
+     "reason": "Both subordinate armed strength (the fourfold army in Purananuru 55.7–11 and படைஞர் தம் செருக்கு in Bharathi 12.49–50) to righteousness as the ground of political victory (அறநெறி முதற்றே அரசின் கொற்றம் vs தருமமே அரசியலதனிலும் ... வெற்றி தரும்). Teaches accurately identifies the shift in political agency from a poet counselling a king on royal impartiality (மாற, நமரெனக் கோல்கோடாது, பிறர் எனக் குணங் கொல்லாது) to the people choosing Gandhi and undertaking to uphold dharma (பாரத மக்கள், காந்தியை ... தலைவனாக் கொண்டு)."
     }
    ],
    "reasons": [
     "Both texts state that righteousness, not armed force, is the root of political victory. Puram 55 ranks the four arms below 'அறநெறி முதற்றே, அரசின் கொற்றம்' (55.12). Bharathi has the Veda say 'தருமமே அரசிய லதனிலும் ... வெற்றி தருமென' (12.45–47) and expects 'படைஞர் தம் செருக்கொழிந்து' (12.49–50). The Teaches makes a specific point about who acts on the proposition. Maran receives it as counsel on judging 'நமர்' and 'பிறர்' (55.13–14). In Bharathi, the people themselves choose a leader and take the saying on as their commitment ('முற்றும் பேண முற்பட்டு நின்றார்').",
     "Both texts affirm that righteousness, not mere military strength, is the true foundation of political victory. Purananuru 55.7–12 lists the four military arms and subordinates them to அறநெறி முதற்றே, அரசின் கொற்றம் before instructing Maran in impartial justice (நமரெனக் கோல்கோ டாது, 'பிறர்' எனக் குணங் கொல்லாது, 55.13–14), while Bharathi 12.44–49 has பாரத மக்கள் choose Gandhi as leader to uphold the Vedic saying that தருமமே அரசிய லதனிலும்... வெற்றி தரும். The comparison and Teaches accurately highlight the shift from counsel to a sovereign king to a people's collective political choice.",
     "Both state that dharma is the source of victory in rule. Purananuru 55 has 'அறநெறி முதற்றே, அரசின் கொற்றம்' (55.12), placed after the four arms of the army. Bharathi 12 has 'தருமமே அரசிய லதனிலும் ... வெற்றி தருமென' (12.45–47). The Teaches correctly marks the shift in agent. The counsel is addressed to the king Maran, while in Bharathi 12 the people themselves take it up, 'பேண முற்பட்டு நின்றார் பாரத மக்கள்' (48–49). Bharathi's 'படைஞர் தம் செருக்கொழிந்து' (49–50) also matches the poem's ranking of the four arms below dharma.",
-    "Both passages place righteousness above armed force as the true root of political victory: Purananuru 55.7–12 lists the four military arms yet concludes அறநெறி முதற்றே, அரசின் கொற்றம், and Bharathi 12.44–50 has the people follow Gandhi to uphold the Vedic teaching தருமமே அரசிய லதனிலும்... வெற்றி தருமென, humbling military pride (படைஞர் தம் செருக்கொழிந்து). Teaches accurately distinguishes the royal counsel on impartial justice addressed to Maran (55.12–14) from the people’s collective choice of a leader to keep that principle in Bharathi (12.44–49)."
+    "Both passages place righteousness above armed force as the true root of political victory: Purananuru 55.7–12 lists the four military arms yet concludes அறநெறி முதற்றே, அரசின் கொற்றம், and Bharathi 12.44–50 has the people follow Gandhi to uphold the Vedic teaching தருமமே அரசிய லதனிலும்... வெற்றி தருமென, humbling military pride (படைஞர் தம் செருக்கொழிந்து). Teaches accurately distinguishes the royal counsel on impartial justice addressed to Maran (55.12–14) from the people’s collective choice of a leader to keep that principle in Bharathi (12.44–49).",
+    "The two poems meet on one specific claim. Bharathi's தருமமே அரசிய லதனிலும் ... வெற்றி தரும் (45–47) matches அறநெறி முதற்றே அரசின் கொற்றம் (55.12). Each subordinates arms: the four-limbed army in Puram, and படைஞர் தம் செருக்கொழிந்து in Bharathi (49–50). The teaches correctly marks the change of hearer, from a single king counselled to a people choosing a leader.",
+    "Both subordinate armed strength (the fourfold army in Purananuru 55.7–11 and படைஞர் தம் செருக்கு in Bharathi 12.49–50) to righteousness as the ground of political victory (அறநெறி முதற்றே அரசின் கொற்றம் vs தருமமே அரசியலதனிலும் ... வெற்றி தரும்). Teaches accurately identifies the shift in political agency from a poet counselling a king on royal impartiality (மாற, நமரெனக் கோல்கோடாது, பிறர் எனக் குணங் கொல்லாது) to the people choosing Gandhi and undertaking to uphold dharma (பாரத மக்கள், காந்தியை ... தலைவனாக் கொண்டு)."
    ],
    "publication": "published",
    "proposal": {
@@ -62509,8 +62562,8 @@
    "b": "silappathikaram:nool_katturai:1-18",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 6,
-   "disagree": false,
+   "graders": 8,
+   "disagree": true,
    "better_type": "agrees",
    "teaches_holds": false,
    "reason": "A real correspondence survives: both texts bound the Tamil land between குமரி and a northern hill. The epic has குமரி வேங்கடம், and Bharathi has குமரிஎல்லை ... மாலவன் குன்றம். Bharathi then names the epic among the land's creations, சிலப்பதி காரமென்றோர் மணி யாரம் படைத்த. The note never states a relation that operates in two domains. The Teaches only sets two unrelated figures side by side, the mirror showing a hill (ஆடிநல் நிழலின் நீடிருங் குன்றம்) and the necklace, without showing any corresponding parts.",
@@ -62595,6 +62648,30 @@
      "packet": 3,
      "order": 1,
      "reason": "The geographic boundary echo (குமரிஎல்லை - வட மாலவன் குன்றம் vs குமரி வேங்கடம் ... றண்டமிழ் வரைப்பிற்) and Bharathi's explicit naming of சிலப்பதிகாரம் as a மணியாரம் are real, and the contrast with ஆடிநல் நிழலின் நீடிருங் குன்றம் is accurate. However, PARALLEL_DOMAIN does not fit direct literary praise of the same epic within the Tamil country, and Bharathi gives the epic only two lines inside a broad patriotic catalogue without engaging the colophon's poetics (பாடலும் எழாலும் ... ஒருங்குடன் தழீஇ)."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true,
+     "packet": 3,
+     "order": 21,
+     "reason": "The strongest connection is the shared boundary of the Tamil land, குமரி வேங்கடம் in the epic and குமரிஎல்லை ... வட மாலவன் குன்றம் in the song, together with the song's reception of the epic, சிலப்பதி காரமென்றோர் மணி யாரம் படைத்த தமிழ்நாடு. The teaches instead sets the mirror simile ஆடிநல் நிழலின் நீடிருங் குன்றம் காட்டுவார்போல் beside the necklace. That role reversal is true, since the epic displays and is then displayed, but it is not a parallel of the same logic in another domain. The pairing is better described as Bharathi developing the epic's own placing of itself in the Tamil land."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 3,
+     "order": 21,
+     "reason": "Both passages frame Tamil territory by the same traditional bounds (குமரி வேங்கடம் ... றண்டமிழ் வரைப்பிற் in 1–2; குமரிஎல்லை ... வட மாலவன் குன்றம் இவற்றிடையே in 20.18–20) across two domains—epic literary colophon versus nationalist praise of the homeland—while inverting the roles of land and poem. In the colophon the epic (சிலப்பதிகாரம்) acts as the mirror showing a vast matter from the Tamil arts (ஆடிநல் நிழலின் நீடிருங் குன்றம் காட்டுவார் போற் கருத்துவெளிப் படுத்து, ஒருங்குடன் தழீஇ), whereas in Bharathi's song Tamil Nadu is the creator and சிலப்பதிகாரம் itself becomes the displayed ornament (நெஞ்சை அள்ளும் சிலப்பதிகாரமென்றோர் மணியாரம் படைத்த தமிழ்நாடு), matching the note and teaches."
     }
    ],
    "reasons": [
@@ -62603,7 +62680,9 @@
     "The firm connection is the shared boundary. The epic has குமரி வேங்கடம், and Bharathi has குமரிஎல்லை -வட / மாலவன் குன்றம். Bharathi then makes that bounded land the maker of the epic, as in சிலப்பதி காரமென்றோர் - மணி / யாரம் படைத்த. This is a step beyond the epic's self-location, not the same relation in two domains. The contrast between the epic as a mirror (ஆடிநல் நிழலின் நீடிருங் குன்றம் காட்டு வார்போற்) and the epic as a necklace is accurate but slight.",
     "Both passages invoke the same Tamil geographic boundaries (குமரி வேங்கடங் ... றண்டமிழ் வரைப்பிற் in Silappathikaram 1–2; குமரிஎல்லை -வட மாலவன் குன்றம் in Bharathi 20.18–19) and refer to the same epic, so they occupy a single literary-geographic domain rather than two parallel domains, and they invert rather than repeat the relation. Even though PARALLEL_DOMAIN does not fit, the comparative observation in Teaches holds from the Tamil: the colophon compares the epic to a mirror displaying a vast mountain (ஆடிநல் நிழலின் நீடிருங் குன்றம் காட்டு வார்போற், 15–16), whereas Bharathi makes சிலப்பதிகாரம் itself a gem necklace (மணி யாரம் படைத்த தமிழ்நாடு, 20.27–28) produced by the land.",
     "The real tie is the boundary formula: the epic's குமரி வேங்கடங் குணகுட கடலா (1) and Bharathi's குமரிஎல்லை வட மாலவன் குன்றம் (18–19), followed by the song naming சிலப்பதி காரமென்றோர் மணி யாரம் (27–28). That is a shared figure and a reception, not the same logic in another domain. The teaches contrast is true but thin: the epic presents itself as a mirror, ஆடிநல் நிழலின் நீடிருங் குன்றம் காட்டுவார்போல் (15–16), and the song makes it a jewel.",
-    "The geographic boundary echo (குமரிஎல்லை - வட மாலவன் குன்றம் vs குமரி வேங்கடம் ... றண்டமிழ் வரைப்பிற்) and Bharathi's explicit naming of சிலப்பதிகாரம் as a மணியாரம் are real, and the contrast with ஆடிநல் நிழலின் நீடிருங் குன்றம் is accurate. However, PARALLEL_DOMAIN does not fit direct literary praise of the same epic within the Tamil country, and Bharathi gives the epic only two lines inside a broad patriotic catalogue without engaging the colophon's poetics (பாடலும் எழாலும் ... ஒருங்குடன் தழீஇ)."
+    "The geographic boundary echo (குமரிஎல்லை - வட மாலவன் குன்றம் vs குமரி வேங்கடம் ... றண்டமிழ் வரைப்பிற்) and Bharathi's explicit naming of சிலப்பதிகாரம் as a மணியாரம் are real, and the contrast with ஆடிநல் நிழலின் நீடிருங் குன்றம் is accurate. However, PARALLEL_DOMAIN does not fit direct literary praise of the same epic within the Tamil country, and Bharathi gives the epic only two lines inside a broad patriotic catalogue without engaging the colophon's poetics (பாடலும் எழாலும் ... ஒருங்குடன் தழீஇ).",
+    "The strongest connection is the shared boundary of the Tamil land, குமரி வேங்கடம் in the epic and குமரிஎல்லை ... வட மாலவன் குன்றம் in the song, together with the song's reception of the epic, சிலப்பதி காரமென்றோர் மணி யாரம் படைத்த தமிழ்நாடு. The teaches instead sets the mirror simile ஆடிநல் நிழலின் நீடிருங் குன்றம் காட்டுவார்போல் beside the necklace. That role reversal is true, since the epic displays and is then displayed, but it is not a parallel of the same logic in another domain. The pairing is better described as Bharathi developing the epic's own placing of itself in the Tamil land.",
+    "Both passages frame Tamil territory by the same traditional bounds (குமரி வேங்கடம் ... றண்டமிழ் வரைப்பிற் in 1–2; குமரிஎல்லை ... வட மாலவன் குன்றம் இவற்றிடையே in 20.18–20) across two domains—epic literary colophon versus nationalist praise of the homeland—while inverting the roles of land and poem. In the colophon the epic (சிலப்பதிகாரம்) acts as the mirror showing a vast matter from the Tamil arts (ஆடிநல் நிழலின் நீடிருங் குன்றம் காட்டுவார் போற் கருத்துவெளிப் படுத்து, ஒருங்குடன் தழீஇ), whereas in Bharathi's song Tamil Nadu is the creator and சிலப்பதிகாரம் itself becomes the displayed ornament (நெஞ்சை அள்ளும் சிலப்பதிகாரமென்றோர் மணியாரம் படைத்த தமிழ்நாடு), matching the note and teaches."
    ],
    "publication": "rejected",
    "proposal": {
@@ -62618,12 +62697,12 @@
    "b": "thiruppugazh:954",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The note reads both texts correctly. Thiruppugazh has Murugan as the one who அகத்தியற்கு அறிவோதும் the இலக்கணத் திலக்கியத் தமிழ்த்ரயம், and Bharathi's Agastya மேவும் இலக்கணஞ் செய்து கொடுத்தான். Both concern the transmission of Tamil learning, so parallel_domain does not fit. Agastya receiving and Agastya giving are compatible links in one chain, not a contrast. The Teaches conclusion that the language voices its own needs comes from the song alone (சென்றிடுவீர் எட்டுத் திக்கும்); nothing in the hymn's epithet supplies it.",
-   "text_issue": null,
+   "text_issue": "Minor slips in bharathi:desiya:21 (முன்று line 5, கூறும, line 34, உரத்தான் line 41) and likely misprint தனிச்சயத் தினிற்பிளைப் in thiruppugazh:954 line 16.",
    "chapter": 15,
    "book": "bharathi",
    "target_book": "thiruppugazh",
@@ -62679,13 +62758,40 @@
      "packet": 2,
      "order": 10,
      "reason": "Both texts mention Agastya and Tamil grammar—Thiruppugazh 954.13-14 praises Murugan as teaching grammar and the three Tamils to Siva and Agastya (இலக்கணத் திலக்கியத் தமிழ்த்ரயத் தகத்தியற்கு அறிவோதும்), and Bharathi 21.2-4 has Mother Tamil recall Agastya composing her grammar (அகத்தியன் ... இலக்கணஞ் செய்து கொடுத்தான்)—but they do not establish a parallel relation across two domains. In Thiruppugazh 954 this is a passing praise-epithet in a prayer to end sensual rebirth with no counterpart to Bharathi's call to gather new arts (எட்டுத் திக்கும் கலைச்செல்வங்கள் யாவுங் கொணர்ந்திங்கு சேர்ப்பீர், 43-44), and Teaches merely summarizes each passage before stating a point derived from Bharathi 21 alone."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false,
+     "packet": 2,
+     "order": 24,
+     "reason": "The shared figure is real: Agastya as giver of Tamil grammar (இலக்கணஞ் செய்து கொடுத்தான்) and as receiver of instruction (அகத்தியற் கறிவோதும்). No pattern carries across domains here. The teaches sentence ends on a claim from Bharathi alone, that the language voices what it needs (சென்றிடுவீர் எட்டுத் திக்கும்), which the pairing does not establish. It also misses what the two verses share: சிவன் as Tamil's parent (ஆதி சிவன் பெற்று) and as a pupil (சிவற்கு)."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 2,
+     "order": 24,
+     "reason": "In Thiruppugazh 954 lines 13–14, Murugan teaches grammar and literature of the three Tamils to Siva and Agastya (சடைச்சிவற் கிலக்கணத் திலக்கியத் தமிழ்த்ரயத் தகத்தியற் கறிவோதும்) as a passing praise epithet in a hymn seeking release from sensual rebirth, whereas in Bharathi 21 Agastya gives grammar to Mother Tamil (அகத்தியன் ... இலக்கணஞ் செய்து கொடுத்தான், lines 2–4) and Tamil then directs her children to gather new arts (கலைச் செல்வங்கள், lines 43–44). While teaches accurately describes this shift in Agastya's role and Tamil's voice, the link is thin as parallel_domain because the two passages do not share a parallel pattern or logic across domains—only the traditional Agastya-and-grammar motif before Bharathi moves to an appeal with no counterpart in the hymn.",
+     "text_issue": "Minor slips in bharathi:desiya:21 (முன்று line 5, கூறும, line 34, உரத்தான் line 41) and likely misprint தனிச்சயத் தினிற்பிளைப் in thiruppugazh:954 line 16."
     }
    ],
    "reasons": [
     "The note reads both texts correctly. Thiruppugazh has Murugan as the one who அகத்தியற்கு அறிவோதும் the இலக்கணத் திலக்கியத் தமிழ்த்ரயம், and Bharathi's Agastya மேவும் இலக்கணஞ் செய்து கொடுத்தான். Both concern the transmission of Tamil learning, so parallel_domain does not fit. Agastya receiving and Agastya giving are compatible links in one chain, not a contrast. The Teaches conclusion that the language voices its own needs comes from the song alone (சென்றிடுவீர் எட்டுத் திக்கும்); nothing in the hymn's epithet supplies it.",
     "Both passages refer to the same traditional motif of Agastya and Tamil grammar (அகத்தியன் ... இலக்கணஞ் செய்து கொடுத்தான் in 21.2-4; இலக்கணத் திலக்கியத் தமிழ்த்ரயத் தகத்தியற் கறிவோதுஞ் in 954.13-14) rather than establishing parallel relations across two domains. In Thiruppugazh 954 this is only a passing epithet of Murugan inside a plea to end sensual rebirth (பிறப்பினித் தவிராதோ), so Teaches' concluding point—that Mother Tamil's voice asks her children for what she still needs (சென்றிடுவீர் எட்டுத் திக்கும், 21.43-44)—comes from Bharathi 21 alone rather than from the comparison.",
     "Agastya does stand at different points in a single chain of Tamil learning. He is the receiver in தகத்தியற் கறிவோதும் and the giver in இலக்கணஞ் செய்து கொடுத்தான். This is not a relation operating across two domains. The note also leaves out that the hymn makes Siva, whom Tamil calls her father (ஆதி சிவன் பெற்று), a pupil as well. The Teaches' conclusion about lines 43–44 (சென்றிடுவீர் எட்டுத் திக்கும்) does not come from the comparison with the hymn.",
-    "Both texts mention Agastya and Tamil grammar—Thiruppugazh 954.13-14 praises Murugan as teaching grammar and the three Tamils to Siva and Agastya (இலக்கணத் திலக்கியத் தமிழ்த்ரயத் தகத்தியற்கு அறிவோதும்), and Bharathi 21.2-4 has Mother Tamil recall Agastya composing her grammar (அகத்தியன் ... இலக்கணஞ் செய்து கொடுத்தான்)—but they do not establish a parallel relation across two domains. In Thiruppugazh 954 this is a passing praise-epithet in a prayer to end sensual rebirth with no counterpart to Bharathi's call to gather new arts (எட்டுத் திக்கும் கலைச்செல்வங்கள் யாவுங் கொணர்ந்திங்கு சேர்ப்பீர், 43-44), and Teaches merely summarizes each passage before stating a point derived from Bharathi 21 alone."
+    "Both texts mention Agastya and Tamil grammar—Thiruppugazh 954.13-14 praises Murugan as teaching grammar and the three Tamils to Siva and Agastya (இலக்கணத் திலக்கியத் தமிழ்த்ரயத் தகத்தியற்கு அறிவோதும்), and Bharathi 21.2-4 has Mother Tamil recall Agastya composing her grammar (அகத்தியன் ... இலக்கணஞ் செய்து கொடுத்தான்)—but they do not establish a parallel relation across two domains. In Thiruppugazh 954 this is a passing praise-epithet in a prayer to end sensual rebirth with no counterpart to Bharathi's call to gather new arts (எட்டுத் திக்கும் கலைச்செல்வங்கள் யாவுங் கொணர்ந்திங்கு சேர்ப்பீர், 43-44), and Teaches merely summarizes each passage before stating a point derived from Bharathi 21 alone.",
+    "The shared figure is real: Agastya as giver of Tamil grammar (இலக்கணஞ் செய்து கொடுத்தான்) and as receiver of instruction (அகத்தியற் கறிவோதும்). No pattern carries across domains here. The teaches sentence ends on a claim from Bharathi alone, that the language voices what it needs (சென்றிடுவீர் எட்டுத் திக்கும்), which the pairing does not establish. It also misses what the two verses share: சிவன் as Tamil's parent (ஆதி சிவன் பெற்று) and as a pupil (சிவற்கு).",
+    "In Thiruppugazh 954 lines 13–14, Murugan teaches grammar and literature of the three Tamils to Siva and Agastya (சடைச்சிவற் கிலக்கணத் திலக்கியத் தமிழ்த்ரயத் தகத்தியற் கறிவோதும்) as a passing praise epithet in a hymn seeking release from sensual rebirth, whereas in Bharathi 21 Agastya gives grammar to Mother Tamil (அகத்தியன் ... இலக்கணஞ் செய்து கொடுத்தான், lines 2–4) and Tamil then directs her children to gather new arts (கலைச் செல்வங்கள், lines 43–44). While teaches accurately describes this shift in Agastya's role and Tamil's voice, the link is thin as parallel_domain because the two passages do not share a parallel pattern or logic across domains—only the traditional Agastya-and-grammar motif before Bharathi moves to an appeal with no counterpart in the hymn."
    ],
    "publication": "rejected",
    "proposal": {
@@ -63495,8 +63601,8 @@
    "b": "kural:1033",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": "develops",
    "teaches_holds": false,
    "reason": "Both texts are about farming labour against those who eat without it: உழுதுண்டு வாழ்வாரே against தொழுதுண்டு பின்செல் பவர, and உழவுக்கும் தொழிலுக்கும் வந்தனை against வீணில் உண்டுகளித் திருப்போரை நிந்தனை. That is one domain, so parallel_domain fits poorly. The Teaches says the dancers give the bow 'another recipient'. In the Kural the dependents' bow already goes towards the ploughers. What actually changes is who bows and the bow's meaning: workers honouring their own labour, not dependents bowing for food. The refusal in 17–18 (வீணருக்கு உழைத்துடலம் ஓய மாட்டோம்) does extend the Kural's point.",
@@ -63556,13 +63662,41 @@
      "packet": 2,
      "order": 3,
      "reason": "Both passages belong to the same domain of agricultural and productive labour versus idle dependence rather than two distinct domains, so parallel_domain does not fit. Still, the comparative point in Teaches holds: Kural 1033 contrasts independent ploughing (உழுதுண்டு வாழ்வாரே) with dependent bowing (தொழுதுண்டு பின்செல்பவர்), and Bharathi 31.15-18 develops this by directing homage to farming and labour themselves (உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம்) while refusing to exhaust workers' bodies for idlers (வெறும் வீணருக்கு உழைத்துடலம் ஓய மாட்டோம்)."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 27,
+     "reason": "In the Kural, those who do not plough bow to eat (தொழுதுண்டு பின்செல் பவர்). Bharathi's labourers direct homage to work itself, உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம் (15). They condemn those who உண்டுகளித் திருப்போர் and refuse to wear out their bodies for idlers (16–18). The teaches correctly shows the roles shifting from the bowing dependant to the worker who decides whom his labour feeds.",
+     "retired_control": true
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 27,
+     "reason": "Both oppose productive cultivation to parasitic eating (உழுதுண்டு வாழ்வார் vs தொழுதுண்டு பின்செல்பவர் in Kural 1033; உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம் vs வீணில் உண்டுகளித்திருப்போர் in Bharathi 31.15–16). Teaches accurately traces the role shift in bowing: where non-farmers bow to eat in dependence in Kural 1033.2, the dancing workers redirect homage (வந்தனை) to farming and labour themselves while refusing to toil for idlers (வீணருக்கு உழைத்துடலம் ஓய மாட்டோம்).",
+     "retired_control": true
     }
    ],
    "reasons": [
     "Both texts are about farming labour against those who eat without it: உழுதுண்டு வாழ்வாரே against தொழுதுண்டு பின்செல் பவர, and உழவுக்கும் தொழிலுக்கும் வந்தனை against வீணில் உண்டுகளித் திருப்போரை நிந்தனை. That is one domain, so parallel_domain fits poorly. The Teaches says the dancers give the bow 'another recipient'. In the Kural the dependents' bow already goes towards the ploughers. What actually changes is who bows and the bow's meaning: workers honouring their own labour, not dependents bowing for food. The refusal in 17–18 (வீணருக்கு உழைத்துடலம் ஓய மாட்டோம்) does extend the Kural's point.",
     "Both passages operate in the same domain of farming, labour, and livelihood rather than two different domains, so parallel_domain does not fit. Still, Teaches accurately shows how the dancers develop Kural 1033's contrast between independent ploughmen (உழுதுண்டு வாழ்வாரே) and dependent followers (தொழுதுண்டு பின்செல் பவர்) by redirecting homage to farming and labour (உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம், line 15) and refusing to exhaust themselves for idle consumers (வீணருக்கு உழைத்துடலம் ஓய மாட்டோ ம், line 18).",
     "Both texts belong to the same domain, the economics of food and labour. The Kural's உழுதுண்டு வாழ்வாரே வாழ்வார் and தொழுதுண்டு பின்செல்பவர் are taken further by the dancers' உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம் and their refusal, வீணருக்கு உழைத்துடலம் ஓய மாட்டோம். Because no second domain is in play, parallel_domain misdescribes the link. The observation that the bow (தொழுது / வந்தனை) moves from the dependent eater to labour itself is real.",
-    "Both passages belong to the same domain of agricultural and productive labour versus idle dependence rather than two distinct domains, so parallel_domain does not fit. Still, the comparative point in Teaches holds: Kural 1033 contrasts independent ploughing (உழுதுண்டு வாழ்வாரே) with dependent bowing (தொழுதுண்டு பின்செல்பவர்), and Bharathi 31.15-18 develops this by directing homage to farming and labour themselves (உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம்) while refusing to exhaust workers' bodies for idlers (வெறும் வீணருக்கு உழைத்துடலம் ஓய மாட்டோம்)."
+    "Both passages belong to the same domain of agricultural and productive labour versus idle dependence rather than two distinct domains, so parallel_domain does not fit. Still, the comparative point in Teaches holds: Kural 1033 contrasts independent ploughing (உழுதுண்டு வாழ்வாரே) with dependent bowing (தொழுதுண்டு பின்செல்பவர்), and Bharathi 31.15-18 develops this by directing homage to farming and labour themselves (உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம்) while refusing to exhaust workers' bodies for idlers (வெறும் வீணருக்கு உழைத்துடலம் ஓய மாட்டோம்).",
+    "In the Kural, those who do not plough bow to eat (தொழுதுண்டு பின்செல் பவர்). Bharathi's labourers direct homage to work itself, உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம் (15). They condemn those who உண்டுகளித் திருப்போர் and refuse to wear out their bodies for idlers (16–18). The teaches correctly shows the roles shifting from the bowing dependant to the worker who decides whom his labour feeds.",
+    "Both oppose productive cultivation to parasitic eating (உழுதுண்டு வாழ்வார் vs தொழுதுண்டு பின்செல்பவர் in Kural 1033; உழவுக்கும் தொழிலுக்கும் வந்தனை செய்வோம் vs வீணில் உண்டுகளித்திருப்போர் in Bharathi 31.15–16). Teaches accurately traces the role shift in bowing: where non-farmers bow to eat in dependence in Kural 1033.2, the dancing workers redirect homage (வந்தனை) to farming and labour themselves while refusing to toil for idlers (வீணருக்கு உழைத்துடலம் ஓய மாட்டோம்)."
    ],
    "publication": "rejected",
    "proposal": {
@@ -63822,12 +63956,12 @@
    "b": "arutpa:5021",
    "type": "same_image",
    "grade": "sound",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Both texts use a dog given a seat of honour. In Bharathi a contemptuous speaker uses it as an absurdity to deny his listener, குப்பை விரும்பும் நாய்க்கே அடிமை கொற்றத் தவிசு முண்டோ?. In the Arutpa grace actually performs it, நாய்க்குத் தவிசிட் டொருபொன் முடியும் ... நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டி. The reversal from 'impossible' to 'done' is what the Teaches identifies.",
-   "text_issue": "Bharathi 34: the speaker's identity as an English official does not appear in the printed lines. The words establish only a speaker who keeps calling his listener அடிமை, and the link does not depend on more. | That the speaker is an English official comes from the marker's edition. The verse supports a hostile speaker of the ruling side (அடிமை; வெள்ளை நிறத்தைக் கண்டால்), and the comparison does not depend on the exact identity.",
+   "text_issue": "Bharathi 34: the speaker's identity as an English official does not appear in the printed lines. The words establish only a speaker who keeps calling his listener அடிமை, and the link does not depend on more. | That the speaker is an English official comes from the marker's edition. The verse supports a hostile speaker of the ruling side (அடிமை; வெள்ளை நிறத்தைக் கண்டால்), and the comparison does not depend on the exact identity. | bharathi:desiya:34 has minor spelling corruptions in unused lines (உடல்பில் in line 18 for உடலில்/உடம்பில்; சிறது in line 30 for சிறிது); arutpa:5021 line 4 ends with a stray trailing incipit/refrain (எனக்கும் உனக்கும்) after the period.",
    "chapter": 17,
    "book": "bharathi",
    "target_book": "arutpa",
@@ -63909,6 +64043,31 @@
      "packet": 1,
      "order": 2,
      "reason": "Both texts hinge on the striking image of a dog placed on a seat of honour (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ in 34.15-16; நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி யே நட்ட நடுவே வைத்தாய் in 5021.3-4). In Bharathi 34 the contemptuous speaker invokes the image as a rhetorical absurdity to deny political sovereignty to his listener, whereas in Arutpa 5021 the poet marvels that the dancer actually performs this enthronement while feeding the dog கருணை அமுதம். The comparison accurately captures both passages and the reversal in the image's work."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 3,
+     "order": 2,
+     "reason": "Both poems seat a dog on a seat of honour, with the same word: குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ asks whether such a dog gets a royal seat, and நாய்க்குத் தவிசிட் டொருபொன் முடியும் ... நட்ட நடுவே வைத்தாய் has the dancer do exactly that. The official's taunt treats the enthronement as absurd, while the hymn makes it the act of grace, with கருணை அமுதம் ஊட்டி. The teaches states this inversion accurately."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 3,
+     "order": 2,
+     "reason": "The two poems share the striking, specific image of setting a dog on a seat of honour (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ in 34.15–16 and நாய்க்குத் தவிசிட்டு ... நட்ட நடுவே வைத்தாய் in 5021.3–4). The pairing genuinely teaches a sharp inversion: what the speaker in Bharathi 34 treats as a scornful impossibility is celebrated in Arutpa 5021 as an accomplished act of grace alongside பொன் முடியும் நன்று சூட்டி and கருணை அமுதம் ஊட்டி.",
+     "text_issue": "bharathi:desiya:34 has minor spelling corruptions in unused lines (உடல்பில் in line 18 for உடலில்/உடம்பில்; சிறது in line 30 for சிறிது); arutpa:5021 line 4 ends with a stray trailing incipit/refrain (எனக்கும் உனக்கும்) after the period."
     }
    ],
    "reasons": [
@@ -63917,7 +64076,9 @@
     "The dog given a seat of honour is distinctive and shared. Bharathi's contemptuous speaker asks குப்பை விரும்பும் நாய்க்கே - அடிமை / கொற்றத் தவிசு முண்டோ? as an absurdity. Arutpa has நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி ... நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டி as an act of grace. The note correctly gives the sneer to the speaker of the polemic, not to Bharathi. The Teaches captures the reversal from impossibility to grace accomplished.",
     "Both passages turn on the striking figure of placing a dog on a seat of honour: the scornful speaker in Bharathi 34.15–16 asks rhetorically குப்பை விரும்பும் நாய்க்கே - அடிமை / கொற்றத் தவிசு முண்டோ?, whereas Arutpa 5021.3–4 addresses the golden-hall dancer who actually seated, crowned, and placed the dog right in the middle while feeding it compassion's nectar (நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி யே / நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டி யே). The note and Teaches faithfully capture how the identical figure serves as an absurd impossibility in one text and an enacted miracle of grace in the other.",
     "The official's sneer \"குப்பை விரும்பும் நாய்க்கே - அடிமை கொற்றத் தவிசு முண்டோ?\" presents a dog on a royal seat as self-evidently absurd. Arutpa describes exactly that act as grace: \"நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி யே நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டி யே\". The figure is distinctive and its work is reversed between the two texts. Teaches accurately states that contrast without claiming more than either verse says.",
-    "Both texts hinge on the striking image of a dog placed on a seat of honour (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ in 34.15-16; நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி யே நட்ட நடுவே வைத்தாய் in 5021.3-4). In Bharathi 34 the contemptuous speaker invokes the image as a rhetorical absurdity to deny political sovereignty to his listener, whereas in Arutpa 5021 the poet marvels that the dancer actually performs this enthronement while feeding the dog கருணை அமுதம். The comparison accurately captures both passages and the reversal in the image's work."
+    "Both texts hinge on the striking image of a dog placed on a seat of honour (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ in 34.15-16; நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி யே நட்ட நடுவே வைத்தாய் in 5021.3-4). In Bharathi 34 the contemptuous speaker invokes the image as a rhetorical absurdity to deny political sovereignty to his listener, whereas in Arutpa 5021 the poet marvels that the dancer actually performs this enthronement while feeding the dog கருணை அமுதம். The comparison accurately captures both passages and the reversal in the image's work.",
+    "Both poems seat a dog on a seat of honour, with the same word: குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ asks whether such a dog gets a royal seat, and நாய்க்குத் தவிசிட் டொருபொன் முடியும் ... நட்ட நடுவே வைத்தாய் has the dancer do exactly that. The official's taunt treats the enthronement as absurd, while the hymn makes it the act of grace, with கருணை அமுதம் ஊட்டி. The teaches states this inversion accurately.",
+    "The two poems share the striking, specific image of setting a dog on a seat of honour (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ in 34.15–16 and நாய்க்குத் தவிசிட்டு ... நட்ட நடுவே வைத்தாய் in 5021.3–4). The pairing genuinely teaches a sharp inversion: what the speaker in Bharathi 34 treats as a scornful impossibility is celebrated in Arutpa 5021 as an accomplished act of grace alongside பொன் முடியும் நன்று சூட்டி and கருணை அமுதம் ஊட்டி."
    ],
    "publication": "published",
    "proposal": {
@@ -64347,12 +64508,12 @@
    "b": "tirumanthiram:2104",
    "type": "agrees",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "In the guru's speech, 'ஒன்றாம் கடவுள்' is followed by 'மானிடரெல்லாஞ் சோதரர்' (178–179). Tirumanthiram pairs the same two affirmations in 'ஒன்றே குலமும் ஒருவனே தேவனும்'. The guru then turns this to collective practice with 'இக்கணந் தொட்டுநீர் யாவிரும் ஒன்றே / பிரிவுகள் துடைப்பீர்!' (182–183). Tirumanthiram turns inward with 'நன்றே நினைமின்' and 'நும் சித்தத்து நின்றே நிலைபெற'. The pairing therefore shows two different consequences drawn from one proposition.",
-   "text_issue": "Tirumanthiram 2104.1: the agreement depends on taking 'ஒன்றே குலம்' as the one kinship of human beings. The alternative reading, that all souls are of one kind, weakens the match with 'சோதரர்' but does not remove it. | ஒன்றே குலம் (Tirumanthiram 1) can also mean that all souls are of one kind. On that reading the agreement about human kinship is looser, but it survives.",
+   "text_issue": "Tirumanthiram 2104.1: the agreement depends on taking 'ஒன்றே குலம்' as the one kinship of human beings. The alternative reading, that all souls are of one kind, weakens the match with 'சோதரர்' but does not remove it. | ஒன்றே குலம் (Tirumanthiram 1) can also mean that all souls are of one kind. On that reading the agreement about human kinship is looser, but it survives. | Multiple transcription corruptions appear elsewhere in bharathi:desiya:42 (e.g., கண்டஜர் line 59, கோயிலிஜ் line 60, ஏகாளியும் line 104, ஆரங்யன் line 122, இமழித்திடலறியா line 190), though lines 178–185 are clean.",
    "chapter": 19,
    "book": "bharathi",
    "target_book": "tirumanthiram",
@@ -64410,13 +64571,40 @@
      "packet": 1,
      "order": 2,
      "reason": "The guru’s address pairs ஒன்றாம் கடவுள் with மானிடரெல்லாஞ் சோதரர் (42.178–179), matching Tirumanthiram 2104’s opening ஒன்றே குலமும் ஒருவனே தேவனும் in reverse order. The comparison genuinely shows the distinct consequences each draws: Bharathi’s guru turns that premise into erasing caste divisions among the disciples (பிரிவுகள் துடைப்பீர், 42.181–185), while Tirumanthiram turns inward to right thought and steadiness in one’s own mind (நன்றே நினைமின்... நும் சித்தத்து நின்றே நிலைபெற, 2104.2–4), even allowing for the broader doctrinal sense of குலம்."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 2,
+     "order": 11,
+     "reason": "Both verses make the same two affirmations, in reverse order. Bharathi has ஒன்றாம் கடவுள் ... மானிடரெல்லாஞ் சோதரர் (178–179); Tirumanthiram has ஒன்றே குலமும் ஒருவனே தேவனும். The teaches sentence names a real divergence. Bharathi's guru turns to social action in பிரிவுகள் துடைப்பீர் (183). Tirumanthiram turns inward with நன்றே நினைமின் and நும் சித்தத்து நின்றே."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 2,
+     "order": 11,
+     "reason": "Both verses join the same twin affirmation of one God and one human kinship (ஒன்றாம் கடவுள் ... மானிடரெல்லாஞ் சோதரர் in lines 178–179; ஒன்றே குலமும் ஒருவனே தேவனும் in line 1). Teaches accurately brings out the sharp divergence in what follows: Bharathi's guru directs the disciples to erase social divisions (பிரிவுகள் துடைப்பீர், lines 181–185), whereas Tirumanthiram turns inward to steadfast thought in the mind (நன்றே நினைமின் ... நும் சித்தத்து நின்றே நிலைபெற, lines 2–4).",
+     "text_issue": "Multiple transcription corruptions appear elsewhere in bharathi:desiya:42 (e.g., கண்டஜர் line 59, கோயிலிஜ் line 60, ஏகாளியும் line 104, ஆரங்யன் line 122, இமழித்திடலறியா line 190), though lines 178–185 are clean."
     }
    ],
    "reasons": [
     "In the guru's speech, 'ஒன்றாம் கடவுள்' is followed by 'மானிடரெல்லாஞ் சோதரர்' (178–179). Tirumanthiram pairs the same two affirmations in 'ஒன்றே குலமும் ஒருவனே தேவனும்'. The guru then turns this to collective practice with 'இக்கணந் தொட்டுநீர் யாவிரும் ஒன்றே / பிரிவுகள் துடைப்பீர்!' (182–183). Tirumanthiram turns inward with 'நன்றே நினைமின்' and 'நும் சித்தத்து நின்றே நிலைபெற'. The pairing therefore shows two different consequences drawn from one proposition.",
     "Both passages pair the unity of God with human kinship: the guru's address states ஒன்றாம் கடவுள் and மானிடரெல்லாஞ் சோதரர் (42.178–179), matching Tirumanthiram 2104.1, ஒன்றே குலமும் ஒருவனே தேவனும், in reverse order. The pairing genuinely illuminates two distinct consequences drawn from the shared premise: erasing social and caste divisions in 42.181–185 (பிரிவுகள் துடைப்பீர்; ஆயிரஞ் சாதி வகுப்பவர் வகுத்து மாய்க) versus inward mental steadiness in 2104.2–4 (நன்றே நினைமின்; நும் சித்தத்து நின்றே நிலைபெற). Even if குலம் in 2104 can mean all souls of one kind, the comparison and Teaches hold.",
     "Both texts state that God is one and that people are one kin. The guru says 'ஒன்றாம் கடவுள் ... மானிடரெல்லாஞ் சோதரர்' (178–179), and Tirumanthiram says 'ஒன்றே குலமும் ஒருவனே தேவனும்' (1). The comparison shows a real difference of consequence. The guru draws a social command from the proposition, 'பிரிவுகள் துடைப்பீர்' (183). Tirumanthiram turns to inward disposition with 'நன்றே நினைமின்' and 'நும் சித்தத்து நின்றே நிலைபெற' (2–4).",
-    "The guru’s address pairs ஒன்றாம் கடவுள் with மானிடரெல்லாஞ் சோதரர் (42.178–179), matching Tirumanthiram 2104’s opening ஒன்றே குலமும் ஒருவனே தேவனும் in reverse order. The comparison genuinely shows the distinct consequences each draws: Bharathi’s guru turns that premise into erasing caste divisions among the disciples (பிரிவுகள் துடைப்பீர், 42.181–185), while Tirumanthiram turns inward to right thought and steadiness in one’s own mind (நன்றே நினைமின்... நும் சித்தத்து நின்றே நிலைபெற, 2104.2–4), even allowing for the broader doctrinal sense of குலம்."
+    "The guru’s address pairs ஒன்றாம் கடவுள் with மானிடரெல்லாஞ் சோதரர் (42.178–179), matching Tirumanthiram 2104’s opening ஒன்றே குலமும் ஒருவனே தேவனும் in reverse order. The comparison genuinely shows the distinct consequences each draws: Bharathi’s guru turns that premise into erasing caste divisions among the disciples (பிரிவுகள் துடைப்பீர், 42.181–185), while Tirumanthiram turns inward to right thought and steadiness in one’s own mind (நன்றே நினைமின்... நும் சித்தத்து நின்றே நிலைபெற, 2104.2–4), even allowing for the broader doctrinal sense of குலம்.",
+    "Both verses make the same two affirmations, in reverse order. Bharathi has ஒன்றாம் கடவுள் ... மானிடரெல்லாஞ் சோதரர் (178–179); Tirumanthiram has ஒன்றே குலமும் ஒருவனே தேவனும். The teaches sentence names a real divergence. Bharathi's guru turns to social action in பிரிவுகள் துடைப்பீர் (183). Tirumanthiram turns inward with நன்றே நினைமின் and நும் சித்தத்து நின்றே.",
+    "Both verses join the same twin affirmation of one God and one human kinship (ஒன்றாம் கடவுள் ... மானிடரெல்லாஞ் சோதரர் in lines 178–179; ஒன்றே குலமும் ஒருவனே தேவனும் in line 1). Teaches accurately brings out the sharp divergence in what follows: Bharathi's guru directs the disciples to erase social divisions (பிரிவுகள் துடைப்பீர், lines 181–185), whereas Tirumanthiram turns inward to steadfast thought in the mind (நன்றே நினைமின் ... நும் சித்தத்து நின்றே நிலைபெற, lines 2–4)."
    ],
    "publication": "published",
    "proposal": {
@@ -64848,12 +65036,12 @@
    "b": "kural:613",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 8,
+   "graders": 10,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The Kural's rhyming pair does recur: 'தாளாண்மை' in line 5 and 'வேளாண்மை நின் துணைவர் பெறுகெனவே' in line 7. That suggests a deliberate echo of 'தாளாண்மை என்னும் தகைமைக்கண் தங்கிற்றே வேளாண்மை'. The note never states the relation that is supposed to run in two domains, namely helpfulness resting on exertion. Line 5 is too damaged to show the exertion grounding anything. The Teaches glosses வேளாண்மை and comments on the shift from யாம் to நீ, but that shift owes nothing to the Kural, and the punning link to 'வேளாளன்' (line 1) is left aside.",
-   "text_issue": "Bharathi 49 line 5 'சிறினுகொலோ' is corrupt. What the speakers undertake with தாளாண்மை is unclear, and the proposed correspondence depends on it. | bharathi:desiya:49 line 5: சிறினுகொலோ is corrupt/unclear, leaving the syntax of தாளாண்மை ... யாம்புரிவேம் uncertain and preventing verification of a dependence relation matching Kural 613. | Line 5 சிறினுகொலோ is damaged. The speaker's undertaking with தாளாண்மை is unclear, and the link depends on it. | bharathi:desiya:49 line 5 (சிறினுகொலோ): damaged wording obscures what the speaker asserts about performing தாளாண்மை and prevents establishing a clear structural relation to வேளாண்மை in line 7. | Bharathi 49 line 5 சிறினுகொலோ is unclear, so how யாம்புரிவேம் relates to தாளாண்மை, and any claim of a dependence like the Kural's, is insecure. | bharathi:desiya:49 line 5 (சிறினுகொலோ): damaged/uncertain wording makes the speaker's statement about தாளாண்மை unclear and prevents confirming any structural relation to வேளாண்மை in line 7. | Line 5 'சிறினுகொலோ' is corrupt, so the speaker's own undertaking cannot be read securely. | Bharathi line 5 is corrupt ('தாளாண்மை சிறினுகொலோ யாம்புரிவேம்'), leaving the syntax and meaning of the 'தாளாண்மை' clause unclear.",
+   "text_issue": "Bharathi 49 line 5 'சிறினுகொலோ' is corrupt. What the speakers undertake with தாளாண்மை is unclear, and the proposed correspondence depends on it. | bharathi:desiya:49 line 5: சிறினுகொலோ is corrupt/unclear, leaving the syntax of தாளாண்மை ... யாம்புரிவேம் uncertain and preventing verification of a dependence relation matching Kural 613. | Line 5 சிறினுகொலோ is damaged. The speaker's undertaking with தாளாண்மை is unclear, and the link depends on it. | bharathi:desiya:49 line 5 (சிறினுகொலோ): damaged wording obscures what the speaker asserts about performing தாளாண்மை and prevents establishing a clear structural relation to வேளாண்மை in line 7. | Bharathi 49 line 5 சிறினுகொலோ is unclear, so how யாம்புரிவேம் relates to தாளாண்மை, and any claim of a dependence like the Kural's, is insecure. | bharathi:desiya:49 line 5 (சிறினுகொலோ): damaged/uncertain wording makes the speaker's statement about தாளாண்மை unclear and prevents confirming any structural relation to வேளாண்மை in line 7. | Line 5 'சிறினுகொலோ' is corrupt, so the speaker's own undertaking cannot be read securely. | Bharathi line 5 is corrupt ('தாளாண்மை சிறினுகொலோ யாம்புரிவேம்'), leaving the syntax and meaning of the 'தாளாண்மை' clause unclear. | Line 5 சிறினுகொலோ does not construe; the poet's own undertaking is uncertain. | Bharathi 49.5 prints the corrupted form சிறினுகொலோ, leaving the sense of the தாளாண்மை clause uncertain.",
    "chapter": 20,
    "book": "bharathi",
    "target_book": "kural",
@@ -64965,6 +65153,32 @@
      "order": 12,
      "reason": "While Bharathi 49 echoes Kural 613's famous rhyming pair 'தாளாண்மை' (line 5) and 'வேளாண்மை' (line 7), line 5 is corrupt ('தாளாண்மை சிறினுகொலோ யாம்புரிவேம்'), obscuring how exertion relates to 'வேளாண்மை' and preventing verification of Kural 613's foundational logic ('தாளாண்மை ... தங்கிற்றே வேளாண்மை'). Dressing up this shared vocabulary across a damaged line as PARALLEL_DOMAIN is forced, and the teaches sentence only glosses 'வேளாண்மை' and notes a pronoun shift ('யாம்' to 'நீ') unrelated to Kural 613.",
      "text_issue": "Bharathi line 5 is corrupt ('தாளாண்மை சிறினுகொலோ யாம்புரிவேம்'), leaving the syntax and meaning of the 'தாளாண்மை' clause unclear."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true,
+     "packet": 1,
+     "order": 21,
+     "reason": "Bharathi plainly echoes the Kural's rhyming pair: தாளாண்மை (49.5) and வேளாண்மை (49.7), with வேளாளன் in line 1. The Kural's relation, though, is that helpfulness rests on effort within one person (தாளாண்மை ... தங்கிற்றே வேளாண்மை). Bharathi splits the pair across actors: யாம் for the effort, and நின் துணைவர் for those who gain. The teaches does not set out that redistribution, which a parallel_domain claim would need. The reading also leans on damaged line 5.",
+     "text_issue": "Line 5 சிறினுகொலோ does not construe; the poet's own undertaking is uncertain."
+    },
+    {
+     "run": "wave35-retry",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 1,
+     "order": 21,
+     "reason": "Kural 613 establishes a causal dependence within one actor: helpfulness (வேளாண்மை) rests upon exertion (தாளாண்மை ... தங்கிற்றே). Bharathi 49 echoes both words—putting தாளாண்மை with யாம் in a damaged line (சிறினுகொலோ) and having the imprisoned friend (நீ) do austerities (தவங்கள் ஆற்றி) to bless his companions (நின் துணைவர்) with வேளாண்மை—which does not reproduce Kural 613's logic, and teaches mainly uses the Kural to gloss வேளாண்மை while leaning on the corrupted line 5.",
+     "text_issue": "Bharathi 49.5 prints the corrupted form சிறினுகொலோ, leaving the sense of the தாளாண்மை clause uncertain."
     }
    ],
    "reasons": [
@@ -64975,7 +65189,9 @@
     "Both terms of the Kural, \"தாளாண்மை என்னும் தகைமைக்கண் தங்கிற்றே வேளாண்மை\", recur in Bharathi: \"தாளாண்மை சிறினுகொலோ யாம்புரிவேம்\" and \"வேளாண்மை நின் துணைவர் பெறுகெனவே\". The verbal link is therefore real. However, the note sets out no relation working in two domains, and it does not show the Kural's dependence of helpfulness on exertion operating in the song. Teaches supplies a gloss on வேளாண்மை and then turns to the shift from யாம் to நீ inside Bharathi, which recasts the shared vocabulary without a comparative gain.",
     "Although both terms from Kural 613 (தாளாண்மை and வேளாண்மை) recur in Bharathi 49.5-7, the link fails to establish either two distinct domains or the Kural's causal relation (வேளாண்மை resting upon தாளாண்மை, 613.1-2). Line 5 of Bharathi 49 is damaged at சிறினுகொலோ (தாளாண்மை சிறினுகொலோ யாம்புரிவேம்), obscuring what is asserted about exertion, and lines 6-8 connect the companions' gaining வேளாண்மை (வேளாண்மை நின் துணைவர் பெறுகெனவே வாழ்த்துதிநீ) to the friend's austerities (தவங்கள் ஆற்றி) and blessing rather than to தாளாண்மை. In addition, the note's 'first' and 'second' reverse the order of its own opening sentence, and Teaches offers only a lexical gloss of வேளாண்மை plus an observation about யாம் and நீ that does not derive from the comparison.",
     "Bharathi plainly takes up the Kural's pair: 'தாளாண்மை ... யாம்புரிவேம்' and 'வேளாண்மை நின் துணைவர் பெறுகெனவே'. The note rightly does not call this a quotation. But it is a verbal allusion in the same ethical domain, not a parallel in another domain. The more telling point is barely named: the Kural's dependence of வேளாண்மை on தாளாண்மை is split between two agents, exertion by 'யாம்' and the prayed-for fruit through 'நீ'.",
-    "While Bharathi 49 echoes Kural 613's famous rhyming pair 'தாளாண்மை' (line 5) and 'வேளாண்மை' (line 7), line 5 is corrupt ('தாளாண்மை சிறினுகொலோ யாம்புரிவேம்'), obscuring how exertion relates to 'வேளாண்மை' and preventing verification of Kural 613's foundational logic ('தாளாண்மை ... தங்கிற்றே வேளாண்மை'). Dressing up this shared vocabulary across a damaged line as PARALLEL_DOMAIN is forced, and the teaches sentence only glosses 'வேளாண்மை' and notes a pronoun shift ('யாம்' to 'நீ') unrelated to Kural 613."
+    "While Bharathi 49 echoes Kural 613's famous rhyming pair 'தாளாண்மை' (line 5) and 'வேளாண்மை' (line 7), line 5 is corrupt ('தாளாண்மை சிறினுகொலோ யாம்புரிவேம்'), obscuring how exertion relates to 'வேளாண்மை' and preventing verification of Kural 613's foundational logic ('தாளாண்மை ... தங்கிற்றே வேளாண்மை'). Dressing up this shared vocabulary across a damaged line as PARALLEL_DOMAIN is forced, and the teaches sentence only glosses 'வேளாண்மை' and notes a pronoun shift ('யாம்' to 'நீ') unrelated to Kural 613.",
+    "Bharathi plainly echoes the Kural's rhyming pair: தாளாண்மை (49.5) and வேளாண்மை (49.7), with வேளாளன் in line 1. The Kural's relation, though, is that helpfulness rests on effort within one person (தாளாண்மை ... தங்கிற்றே வேளாண்மை). Bharathi splits the pair across actors: யாம் for the effort, and நின் துணைவர் for those who gain. The teaches does not set out that redistribution, which a parallel_domain claim would need. The reading also leans on damaged line 5.",
+    "Kural 613 establishes a causal dependence within one actor: helpfulness (வேளாண்மை) rests upon exertion (தாளாண்மை ... தங்கிற்றே). Bharathi 49 echoes both words—putting தாளாண்மை with யாம் in a damaged line (சிறினுகொலோ) and having the imprisoned friend (நீ) do austerities (தவங்கள் ஆற்றி) to bless his companions (நின் துணைவர்) with வேளாண்மை—which does not reproduce Kural 613's logic, and teaches mainly uses the Kural to gloss வேளாண்மை while leaning on the corrupted line 5."
    ],
    "publication": "rejected",
    "proposal": {

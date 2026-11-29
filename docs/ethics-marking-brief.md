@@ -335,6 +335,10 @@ Give every unit a `domain`. Follow the invocation and historical `norm` rules ab
 orders the sayings. Give `items` only when an individual verse actually enumerates things. In a
 link to the Kural or Naladiyar, use `list_adds` to say what the wording of this saying or venba
 contributes, such as who must act, what prompts the action or what the closing image explains.
+For a one-line saying, identify the word or clause that makes that contribution. When the
+other verse supplies a consequence, ask what the saying contributes in return. Brevity alone
+gives the reader no additional claim. Read the final line of each venba before describing
+its counsel. It can change the audience or redirect an earlier comparison.
 Write from the Tamil in `show`. The modern Shanmuganar and Ramabharathi witnesses are private
 references for a difficult sense. Keep their wording out of readings, packets and exports.
 Use the ethics reply format above.
