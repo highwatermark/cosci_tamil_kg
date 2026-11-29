@@ -190,3 +190,27 @@ misses. Do not restate the reading.
 `kg/themes/tholkappiyam_pilot/tags_A.json` (or `tags_B.json`): a JSON array of 100 objects in
 packet order, each with `id`, `book` and the fields above. Score with
 `python3 -I scripts/tholkappiyam_agreement.py`.
+
+## Marking the grammar itself
+
+The chapter files in `kg/themes/tholkappiyam/` cover the payiram and the numbered
+nurpas in this Project Madurai edition. Use the fields above on each passage.
+Write the rule in your own words in `layers.stated`. Preserve what the words
+specify about a speaker, sound, grammatical form, or poetic convention.
+When the Tamil leaves the subject open, retain that uncertainty in the reading.
+
+**Claim no more than the lines show.** A rule can name a landscape, lover's
+action or feeling as the subject of its definition. Use the frame fields for
+what these lines themselves do. For example, a definition can place an
+explicit comparison alongside a technical statement. The payiram also calls
+for its own reading. In the letters book, உயிர் and மெய் can name vowels and
+consonants. Read the relation the line actually gives them.
+
+Use `note` for a textual detail that determines or limits an interpretation.
+Use `uncertain: true` for a difficult division, scope, example or reference.
+Keep every unit's printed Tamil and ID in the core. The chapter file holds
+`chapter_no`, `chapter_theme`, optional `structure_note`, `verses` keyed as in
+`book_marks.py tholkappiyam show`, and `source_issues` for actual edition
+problems. Write empty arrays for `links` and `new_concepts`. Each unit receives
+the full frame object defined above. This edition uses 27 iyals in three books,
+with numbering beginning again in each iyal.

@@ -555,9 +555,32 @@
   "books": [
    "tholkappiyam"
   ],
-  "built_here": [],
+  "built_here": [
+   "tholkappiyam"
+  ],
   "kept_graphs": {},
-  "field_sets": [],
-  "note": "The Tholkappiyam is the frame for marking: its nurpas are cited, not linked."
+  "field_sets": [
+   "frame"
+  ],
+  "note": "The Tholkappiyam is the frame for marking: its nurpas are cited, not linked.",
+  "nodes": "kg/groups/grammar/nodes.jsonl",
+  "edges": "kg/groups/grammar/edges.jsonl",
+  "node_counts": {
+   "Chapter": 4,
+   "Payiram": 1,
+   "Nurpa": 58
+  },
+  "edge_counts": {
+   "IN_CHAPTER": 59
+  },
+  "frame_units_by_book": {
+   "tholkappiyam": 59
+  },
+  "frame_fields": {
+   "published": 1395,
+   "withheld": 139
+  },
+  "links": 0,
+  "links_by_grade": {}
  }
 }

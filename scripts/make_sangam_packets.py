@@ -13,6 +13,7 @@ Each book has a field set (book_marks.py), and the field set picks the grader br
   ethics                                                docs/ethics-grader-brief.md   (group "ethics")
   narrative                                             docs/epic-grader-brief.md     (group "epic")
   song                                                  docs/song-grader-brief.md
+  frame                                                 docs/tholkappiyam-grader-brief.md
 Packets are built per brief: when the chapters span more than one brief, each brief gets its own
 subdirectory OUTDIR/<group>/ with its own packets and key.json; with one brief, OUTDIR itself.
 A packet never mixes briefs, so its Part B is always of one field set.
@@ -37,7 +38,11 @@ Part B, by field set (the marker's tags are never printed; they go to key.json):
              side: blind re-tag of claims (school, stance) and echoes
   puram and devotional books have no Part B.
   song       voice, akam thinai, whether the unit asserts a claim and the schools it names.
+  frame      every complete Tholkappiyam unit, including the payiram, with numbered primary Tamil
+             and its edition's iyal title. The answer array is frames.
 --pilot distributes exactly three hidden controls across the link packets for each brief.
+Frame packets use twice-agreed literary controls from Wave 33 onward. A regular frame wave
+distributes four controls across its packets even though its chapters have no literary proposals.
 On a retry, --controls-from PRIOR_RUN uses every hidden control from that run's key(s),
 with its original grade and evidence, in its original brief. It replaces the usual and pilot
 control counts. When the prior packet Markdown is available, each full control block must
@@ -78,7 +83,7 @@ MARKED_BOOKS = SANGAM + tuple(NEW)
 NODE_BOOKS = ("kural", "naladiyar", "tirumanthiram", "thiruppugazh", "siddhar")
 ALL_BOOKS = set(MARKED_BOOKS) | set(NODE_BOOKS)
 PER_PACKET = 40
-PER_PACKET_B = {"akam": 40, "ethics": 30, "narrative": 20, "song": 20}
+PER_PACKET_B = {"akam": 40, "ethics": 30, "narrative": 20, "song": 20, "frame": 20}
 CAL_PER_40 = 4
 CAL_MIX = ["sound", "sound", "weak", "forced"]
 PATTU_ID = re.compile(r"pattupattu:(\d+):(\d+)-(\d+)")
@@ -108,9 +113,17 @@ for _b in NEW:
     BOOK_NAME.setdefault(_b, _b.replace("_", " ").title())
 
 BRIEF = {"sangam": "docs/sangam-grader-brief.md", "ethics": "docs/ethics-grader-brief.md",
-         "epic": "docs/epic-grader-brief.md", "song": "docs/song-grader-brief.md"}
-PART_B_HEAD = {"akam": "POEM", "ethics": "VERSE", "narrative": "UNIT", "song": "SONG"}
-PART_B_KEY = {"akam": "poems", "ethics": "verses", "narrative": "units", "song": "songs"}
+         "epic": "docs/epic-grader-brief.md", "song": "docs/song-grader-brief.md",
+         "tholkappiyam": "docs/tholkappiyam-grader-brief.md"}
+PART_B_HEAD = {"akam": "POEM", "ethics": "VERSE", "narrative": "UNIT", "song": "SONG", "frame": "FRAME"}
+PART_B_KEY = {"akam": "poems", "ethics": "verses", "narrative": "units", "song": "songs", "frame": "frames"}
+
+
+def packet_retag_kind(links, retags):
+    """Select the return array even when a bounded packet contains only Part A."""
+    if retags:
+        return retags[0].get("fieldset", "akam")
+    return "frame" if links and links[0].get("brief") == "tholkappiyam" else "akam"
 
 
 def fieldset(book, chapter=None):
@@ -121,9 +134,8 @@ def fieldset(book, chapter=None):
 
 def brief_of(book, chapter):
     fs = fieldset(book, chapter)
-    if fs not in ("akam", "puram", "sangam", "devotional", "ethics", "narrative", "song"):
-        usage(f"{book}: use its frame-tagging brief")
-    return {"ethics": "ethics", "narrative": "epic", "song": "song"}.get(fs, "sangam")
+    return {"akam": "sangam", "puram": "sangam", "sangam": "sangam", "devotional": "sangam",
+            "ethics": "ethics", "narrative": "epic", "song": "song", "frame": "tholkappiyam"}[fs]
 
 
 def part_b_kind(book, chapter):
@@ -131,7 +143,7 @@ def part_b_kind(book, chapter):
     fs = fieldset(book, chapter)
     if fs in ("sangam", "akam"):
         return "akam"
-    if fs in ("ethics", "narrative", "song"):
+    if fs in ("ethics", "narrative", "song", "frame"):
         return fs
     return None
 
@@ -256,6 +268,8 @@ class Corpus:
         book = book_of(vid)
         name = BOOK_NAME[book]
         scheme = NEW[book][1][0]
+        if book == "tholkappiyam":
+            return f"{name}, {rec['iyal']}"
         if scheme == "decades":
             key = bm.key_of(book, rec)
             printed = f"{key}–{rec['number_end']}" if rec.get("number_end") else key
@@ -630,10 +644,20 @@ def part_b_items(book, c, d):
     out = []
     if kind is None:
         return out
+    if kind == "frame" and d.get("links") != []:
+        raise ValueError(f"{book}/{c}: frame chapters require an empty links array")
     for k, v in d.get("verses", {}).items():
+        base = {"id": ref(book, k), "kind": "retag", "fieldset": kind, "book": book, "chapter": c}
+        if kind == "frame":
+            errors = []
+            bm.check_frame_mark(base["id"], v, None, errors)
+            if (errors or book_of(base["id"]) != book or v.get("id", base["id"]) != base["id"]
+                    or v.get("book", book) != book):
+                raise ValueError(f"{book}/{c}: invalid frame mark or identity")
+            out.append(base | {"tags": {field: v[field] for field in bm.FRAME_FIELDS}})
+            continue
         if not isinstance(v, dict):
             continue
-        base = {"id": ref(book, k), "kind": "retag", "fieldset": kind, "book": book, "chapter": c}
         if kind == "akam":
             if v.get("akam_puram") in ("akam", "mixed"):
                 out.append(base | {"akam_puram": v.get("akam_puram")} | akam_tags(v))
@@ -661,7 +685,7 @@ def part_b_lines(corpus, q, j):
         lines.append(f"WORK: {BOOK_NAME[q['book']]} ({rec.get('title')})")
         if q["book"] == "pazhamozhi_nanooru" and rec.get("chapter"):
             lines.append(f"HEADING: {rec['chapter']}")
-    else:
+    elif kind == "narrative":
         rec, a, z, _ = corpus.new_resolve(q["id"])
         sec = rec.get("title") if NEW[q["book"]][1][0] == "units" else rec.get("section")
         sec = sec or rec.get("poem_title") or rec.get("purana_title")
@@ -695,6 +719,14 @@ def divide_song_packet(links, retags, sizes):
 def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packet_chars=None, fixed_controls=None,
              *, max_packet_chars=None):
     """Render one brief without changing the destination."""
+    frame = brief == "tholkappiyam"
+    if frame and pool.get("wave_number", 0) < 33:
+        raise ValueError("frame packets require a Wave 33+ destination for twice-agreed literary controls")
+    frame_controls = 3 if pilot else CAL_PER_40
+    if frame and fixed_controls is not None:
+        if (len(fixed_controls) not in (3, CAL_PER_40) or {c["known"] for c in fixed_controls} != {"sound", "weak"}
+                or any(book_of(c[k]) == "tholkappiyam" for c in fixed_controls for k in ("a", "b"))):
+            raise ValueError("frame retry requires the original pilot or regular-wave literary controls")
     props, retags, books = [], [], []
     for book, c in chs:
         p = THEMES / book / f"ch{c:03d}.json"
@@ -729,6 +761,8 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
         else:
             pool["pool"] = calibration_pool(rng, out)
     n = max(1, math.ceil(len(props) / PER_PACKET))
+    if frame:
+        n = max(n, math.ceil(len(retags) / PER_PACKET_B["frame"]))
     if fixed_controls:
         n = max(n, math.ceil((len(props) + len(fixed_controls)) / (PER_PACKET + CAL_PER_40)))
     link_packets = [props[i::n] for i in range(n)]
@@ -768,6 +802,8 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
     for pi, (pk, pp) in enumerate(zip(link_packets, b_packets), 1):
         if fixed_controls is not None:
             ncal = 0  # Already placed before the re-tags, including when a retry changes packet count.
+        elif frame:
+            ncal = pi * frame_controls // n - (pi - 1) * frame_controls // n
         elif pilot:
             ncal = (3 // n + (pi <= 3 % n)) if pi <= n else 0
         else:
@@ -780,6 +816,8 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
             candidates = pool["pool"][g]
             pick = next((j for j in reversed(range(len(candidates)))
                          if (candidates[j]["s"], candidates[j]["o"]) not in used_pairs
+                         and (not frame or ("_packet_block" in candidates[j] and
+                              all(book_of(candidates[j][k]) != "tholkappiyam" for k in ("s", "o"))))
                          and not (hidden & {candidates[j]["s"], candidates[j]["o"]})), None)
             if pick is None:
                 raise ValueError(f"no unused {g} control that preserves blind re-tagging")
@@ -801,8 +839,8 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
         starts = []
         kinds = {q["fieldset"] for q in pp}
         assert len(kinds) <= 1, "a packet's Part B mixes field sets"
-        kind = kinds.pop() if kinds else None
-        bkey = PART_B_KEY.get(kind, "poems")
+        kind = packet_retag_kind(pk, pp)
+        bkey = PART_B_KEY[kind]
         lines = [f"# Packet {pi}", "",
                  f"Follow {BRIEF[brief]}. Read that brief before you start.", "",
                  f"Part A: {len(pk)} links. Part B: {len(pp)} {bkey}.",
@@ -836,7 +874,8 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
             head = {"akam": "blind re-tag of ullurai and iraicchi",
                     "ethics": "blind re-tag of domain, items, norm and the Pazhamozhi story",
                     "narrative": "blind re-tag of claims and echoes",
-                    "song": "blind re-tag of voice, akam thinai and claims"}[kind]
+                    "song": "blind re-tag of voice, akam thinai and claims",
+                    "frame": "blind re-tag of Tholkappiyam frame fields"}[kind]
             lines += [f"# Part B: {head} ({len(pp)} {bkey})", ""]
             for j, q in enumerate(pp, 1):
                 starts.append(len(lines))
@@ -858,7 +897,7 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
         npr = sum(1 for l in pk if l["kind"] == "proposal")
         ncal = len(pk) - npr
         summary.append(f"[{brief}] packet_{pi}.md: {len(pk)} links ({npr} proposed, {ncal} calibration), "
-                       f"{len(pp)} {bkey}" + (f" ({kind})" if kind else ""))
+                       f"{len(pp)} {bkey}" + (f" ({kind})" if pp else ""))
     summary.append(f"[{brief}] {len(props)} proposed links and {len(retags)} Part B items in {len(files)} packets -> {out}")
     return files, key, summary
 
@@ -897,6 +936,8 @@ def main():
         chapters[p] = json.loads(p.read_text(encoding="utf-8"))
         by_brief.setdefault(brief_of(book, c), []).append((book, c))
 
+    if "tholkappiyam" in by_brief and number < 33:
+        usage("frame packets require twice-agreed controls; use a Wave 33+ output path or --wave-number N")
     witness = audit.start_run()
     expected_a, expected_b = audit.chapter_inputs(chapter_paths, witness, chapters)
     if audit.issues:

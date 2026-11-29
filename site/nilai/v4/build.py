@@ -118,7 +118,7 @@ index = json.load(open(KG / 'groups' / 'index.json', encoding='utf-8'))
 BOOKS = []   # (group, book, verses)
 for g, v in index.items():
     if g == 'grammar':
-        continue  # frame references have no marked verses
+        continue  # the literary verse and walk counts have their own denominator
     for b in v['books']:
         n = (v.get('verses_by_book') or {}).get(b)
         if n is None and b in v.get('kept_graphs', {}):
@@ -128,6 +128,7 @@ for g, v in index.items():
             BOOKS.append((g, b, n))
 N_BOOKS = len(BOOKS)
 N_VERSES = sum(b[2] for b in BOOKS)
+frame_books = [('grammar', book, n) for book, n in index.get('grammar', {}).get('frame_units_by_book', {}).items() if n]
 SOUND = [x for x in bridges if x['grade'] == 'sound']
 N_SOUND = len(SOUND)
 FMT = {'books': N_BOOKS, 'sound': '{:,}'.format(N_SOUND), 'verses': '{:,}'.format(N_VERSES)}
@@ -143,8 +144,9 @@ N_CH_CROSS = sum(1 for ch in CH for L in ch['links'] if _VG[L['from']] != _VG[L[
 # ---------------------------------------------------------------------------------------------------------
 GROUP_ORDER = ['epics_great', 'epics_minor', 'pattupattu', 'ettuthogai_puram', 'devotional',
                'ettuthogai_devotional', 'ettuthogai_akam', 'kilkanakku_akam', 'ethics',
-               'thirumurai', 'prabandham', 'modern']
-active_groups = {g for g, _, _ in BOOKS}
+               'thirumurai', 'prabandham', 'modern', 'grammar']
+constellation_books = BOOKS + frame_books
+active_groups = {g for g, _, _ in constellation_books}
 GROUP_ORDER = [g for g in GROUP_ORDER if g in active_groups]
 TA = json.loads((HERE / 'story_ta.json').read_text(encoding='utf-8'))
 UI = TA['ui']
@@ -152,11 +154,12 @@ GROUP_LABEL = {'devotional': 'devotional', 'ethics': 'ethics', 'kilkanakku_akam'
                'ettuthogai_akam': 'Ettuthogai akam', 'ettuthogai_puram': 'Ettuthogai puram',
                'ettuthogai_devotional': 'Paripadal', 'pattupattu': 'Pattuppattu', 'epics_minor': 'minor epics',
                'epics_great': 'great epics', 'thirumurai': 'Thirumurai', 'prabandham': 'Divya Prabandham',
-               'modern': 'Vallalar and Bharathiyar'}
+               'modern': 'Vallalar and Bharathiyar', 'grammar': 'Grammar'}
+group_labels_ta = TA['groups'] | {'grammar': 'இலக்கணம்'}
 GROUP_INK = {'thirumurai': '#613d63', 'prabandham': '#2c5369', 'modern': '#705025'}
 book_list = []
 for g in GROUP_ORDER:
-    for (gg, b, n) in BOOKS:
+    for (gg, b, n) in constellation_books:
         if gg == g:
             nd = max(4, min(72, round(math.sqrt(n) * 1.15)))
             book_list.append({'g': g, 'b': b, 'n': n, 'nd': nd, 'rb': 5.2 * math.sqrt(nd) + 3})
@@ -199,7 +202,7 @@ labels = []
 for g in GROUP_ORDER:
     a = (gmid[g][0] + gmid[g][1]) / 2
     rr = scale * (R + rbmax + 26)
-    labels.append({'t': GROUP_LABEL[g], 'tt': TA['groups'][g], 'x': round(500 + rr * math.cos(a), 1), 'y': round(500 + rr * math.sin(a), 1),
+    labels.append({'t': GROUP_LABEL[g], 'tt': group_labels_ta[g], 'x': round(500 + rr * math.cos(a), 1), 'y': round(500 + rr * math.sin(a), 1),
                    'a': round(a, 4), 'r': round(rr, 1),
                    'anchor': 'start' if math.cos(a) > 0.25 else ('end' if math.cos(a) < -0.25 else 'middle')})
     if g in GROUP_INK:
@@ -683,6 +686,12 @@ def link_card(bid, ch, L, n, sentence, sentence_ta):
 
 OP = STORY['opening']
 PR = STORY['prologue']
+g0_en = '%d books. %s verses.' % (N_BOOKS, '{:,}'.format(N_VERSES))
+g0_ta = UI['g0_big'] % (N_BOOKS, '{:,}'.format(N_VERSES))
+if frame_books:
+    units = sum(n for _, _, n in frame_books)
+    g0_en = f'{N_BOOKS} literary books. {N_VERSES:,} verses. {units:,} grammar units.'
+    g0_ta = f'{N_BOOKS} இலக்கிய நூல்கள். {N_VERSES:,} பாடல்கள். {units:,} இலக்கணப் பதிவுகள்.'
 cards = ['<article class="card pro" data-beat="%s" aria-hidden="true"></article>' % k for k in ('O0', 'O1', 'O2', 'O3', 'O6')]
 cards += [
     ('<article class="card" data-beat="P0"><p class="kick">%s</p><p class="big">%s</p><p class="rd">%s</p></article>'
@@ -692,7 +701,7 @@ cards += [
      % (X(E(OP['P1']['kick']), E(TO['P1']['kick'])), X(E(OP['P1']['big']), E(TO['P1']['big'])), X(E(OP['P1']['body']), E(TO['P1']['body'])),
         X('Purananuru 6 and Maduraikkanchi, the first walk’s first link', E(UI['p1_cite'])))),
     ('<article class="card" data-beat="G0"><p class="kick">%s</p><p class="big">%s</p><p class="rd">%s</p></article>'
-     % (X(E(OP['G0']['kick']), E(TO['G0']['kick'])), X('%d books. %s verses.' % (N_BOOKS, '{:,}'.format(N_VERSES)), E(UI['g0_big'] % (N_BOOKS, '{:,}'.format(N_VERSES)))),
+     % (X(E(OP['G0']['kick']), E(TO['G0']['kick'])), X(E(g0_en), E(g0_ta)),
         X(E(OP['G0']['body']), E(TO['G0']['body'])))),
     ('<article class="card" data-beat="G1"><p class="kick">%s</p><p class="big">%s</p><p class="rd">%s</p></article>'
      % (X(E(OP['G1']['kick']), E(TO['G1']['kick'])), X('%s links that held.' % '{:,}'.format(N_SOUND), E(UI['g1_big'] % '{:,}'.format(N_SOUND))),

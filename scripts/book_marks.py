@@ -1598,31 +1598,68 @@ def check_song_mark(where, mark, text, known, errors):
         err(f"fields not in the song field set: {sorted(extra)}")
 
 
+FRAME_FIELDS = {
+    "akam_puram": str, "frame_fit": str, "thinai": (str, type(None)), "thurai": (str, type(None)),
+    "mutal": (dict, type(None)), "karu": list, "uri": (str, type(None)), "meyppadu": list,
+    "meyppadu_cause": list, "other_states": list, "layers": dict, "comparisons": list,
+    "uyir_mey": str, "note": str,
+}
+FRAME_PURAM_THINAI = {"vetchi", "vanji", "uzhinai", "thumbai", "vaakai", "kaanchi", "paadaan"}
+FRAME_CAUSES = set.union(*MEYPPADU.values(), {"தம் இறை"})
+FRAME_OTHER_STATES = set(("உடைமை இன்புறல் நடுவுநிலை அருளல் தன்மை அடக்கம் வரைதல் அன்பு கைம்மிகல் நலிதல் சூழ்ச்சி "
+                          "வாழ்த்தல் நாணுதல் துஞ்சல் அரற்று கனவு முனிதல் நினைதல் வெரூஉதல் மடிமை கருதல் ஆராய்ச்சி "
+                          "விரைவு உயிர்ப்பு கையாறு இடுக்கண் பொச்சாப்பு பொறாமை வியர்த்தல் ஐயம் மிகை நடுக்கு").split())
+
+
 def check_frame_mark(where, mark, text, errors):
     """Frame-only Tholkappiyam tags, in the pilot format; no graph proposals."""
     err = lambda msg: errors.append(f"{where}: {msg}")
     if not isinstance(mark, dict):
         return err("tag must be an object")
-    required = {"akam_puram", "frame_fit", "thinai", "thurai", "mutal", "karu", "uri", "meyppadu",
-                "meyppadu_cause", "other_states", "layers", "comparisons", "uyir_mey", "note"}
-    if not required <= mark.keys() or set(mark) - required - {"id", "book", "uncertain"}:
-        err("expected the frame fields of docs/tholkappiyam-tagging-brief.md")
+    if not FRAME_FIELDS.keys() <= mark.keys() or mark.keys() - FRAME_FIELDS.keys() - {"id", "book", "uncertain"}:
+        return err("expected the frame fields of docs/tholkappiyam-tagging-brief.md")
+    for field, types in FRAME_FIELDS.items():
+        if not isinstance(mark[field], types):
+            return err(f"invalid type for {field}")
+    if "uncertain" in mark and type(mark["uncertain"]) is not bool:
+        err("uncertain must be a boolean")
     if mark.get("akam_puram") not in ("akam", "puram", "mixed", "neither"):
         err("unknown akam_puram")
     if mark.get("frame_fit") not in ("native", "extended", "none"):
         err("unknown frame_fit")
-    if mark.get("thinai") is not None and mark["thinai"] not in sorted(AKAM_THINAI | PURAM_THINAI):
+    if mark["thinai"] is not None and mark["thinai"] not in AKAM_THINAI | FRAME_PURAM_THINAI:
         err("unknown thinai")
     if mark.get("uri") is not None and mark["uri"] not in sorted(URI):
         err("unknown uri")
     if mark.get("uyir_mey") not in ("dualist", "union", "identity", "transcended", "absent"):
         err("unknown uyir_mey")
-    for key in ("karu", "meyppadu", "meyppadu_cause", "other_states", "comparisons"):
-        if not isinstance(mark.get(key), list):
-            err(f"{key} must be a list")
-    layers = mark.get("layers")
-    if not isinstance(layers, dict) or not {"stated", "iraicchi", "kurippu", "ullurai"} <= layers.keys() or not text_str(layers.get("stated")):
+    def words(value):
+        return isinstance(value, list) and all(text_str(word) for word in value)
+
+    for field, allowed in (("karu", None), ("meyppadu_cause", FRAME_CAUSES), ("other_states", FRAME_OTHER_STATES)):
+        if not words(mark[field]) or (allowed is not None and any(word not in allowed for word in mark[field])):
+            err(f"{field} requires words from the frame vocabulary or source, as applicable")
+    feelings = mark["meyppadu"]
+    if (not words(feelings) or len(feelings) > 2 or any(word not in MEYPPADU for word in feelings)
+            or len(set(feelings)) != len(feelings)):
+        err("meyppadu requires up to two distinct feelings")
+    mutal = mark["mutal"]
+    if mutal is not None and (set(mutal) != {"nilam", "pozhudu", "negated"} or not words(mutal["nilam"])
+                              or not words(mutal["pozhudu"]) or type(mutal["negated"]) is not bool):
+        err("mutal requires nilam and pozhudu word lists and a boolean negated")
+    layers = mark["layers"]
+    if set(layers) != {"stated", "iraicchi", "kurippu", "ullurai"} or not text_str(layers.get("stated")):
         err("layers requires a stated reading and the three optional senses")
+    for field, sense in (("iraicchi", "sense"), ("kurippu", "sense"), ("ullurai", "tenor")):
+        layer = layers.get(field)
+        if layer is not None and (not isinstance(layer, dict) or set(layer) != {"words", sense}
+                                  or not words(layer["words"]) or not layer["words"] or not text_str(layer[sense])):
+            err(f"layers.{field} requires source words and {sense}")
+    for comp in mark["comparisons"]:
+        if (not isinstance(comp, dict) or set(comp) != {"vehicle", "tenor", "marker", "basis", "type"}
+                or not all(text_str(comp[field]) for field in comp)
+                or comp["basis"] not in COMPARISON_BASIS or comp["type"] not in COMPARISON_TYPES):
+            err("invalid comparison fields, basis or type")
 
 
 def check_ethics_mark(book, where, mark, text, known, errors, warnings):

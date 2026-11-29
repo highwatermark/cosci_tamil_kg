@@ -89,7 +89,7 @@ BOOKS = {
     "avvaiyar": ("av", "Avvaiyar", "ஔவையார்", 88, "sayings"),
     "arutpa": ("ar", "Thiruvarutpa", "திருவருட்பா", 39, "units"),
     "bharathi": ("bh", "Bharathiyar", "பாரதியார் பாடல்கள்", 355, "units"),
-    "tholkappiyam": ("tol", "Tholkappiyam", "தொல்காப்பியம்", 112, "nurpas"),
+    "tholkappiyam": ("tol", "Tholkappiyam", "தொல்காப்பியம்", 112, "grammar units"),
 }
 PREFIX = {b: v[0] for b, v in BOOKS.items()}
 assert len(set(PREFIX.values())) == len(PREFIX), "prefixes must be unique"
@@ -196,6 +196,9 @@ def kept_book(book, folder, part):
 def chapter_sections(book, bm):
     """Map each grid chapter to its constituent work, kandam, or other named section."""
     chs = bm.load_sangam(book)[1] if book in bm.SANGAM else bm.load_new(book)[1]
+    if book == "tholkappiyam":
+        headings = {"payiram": "சிறப்புப்பாயிரம்", "eluttu": "எழுத்ததிகாரம்", "col": "சொல்லதிகாரம்", "porul": "பொருளதிகாரம்"}
+        return {c: headings[ch["record"]["adhikaram"]] for c, ch in chs.items()}
     work_field = {"thiruvisaippa": "work", "prabandham": "work_ta"}.get(book)
     if work_field:
         return {c: ch["record"][work_field] for c, ch in chs.items()}
@@ -247,9 +250,22 @@ def pathigam_member_ranges(book, member_ids):
     return runs
 
 
-def group_book_verses(group, part, bm, marker, field_sets):
+def group_book_verses(group, part, bm, marker, field_sets, frame_chapters=None):
     nodes = read_jsonl(GROUPS / group / "nodes.jsonl")
     edges = read_jsonl(GROUPS / group / "edges.jsonl")
+    if group == "grammar":
+        from build_group_graphs import frame_admissions
+
+        edition, sections = bm.load_new("tholkappiyam")
+        admitted = frame_admissions()
+        # A pilot can publish distant iyals first. Earlier additions must not renumber those units.
+        edition_order = {rec["id"]: i for i, rec in enumerate(edition.values(), 1)}
+        ids = {f"tholkappiyam:{key}" for c in frame_chapters for key in sections[c]["verses"]}
+        if ({n["number"] for n in nodes if n["type"] == "Chapter"} != frame_chapters
+                or {n["id"] for n in nodes if n["type"] in ("Nurpa", "Payiram")} != ids
+                or any(n["type"] not in {"Chapter", "Nurpa", "Payiram"} for n in nodes)
+                or any(e["p"] != "IN_CHAPTER" for e in edges) or admitted.keys() != ids):
+            raise ValueError("rebuild the grammar graph from the accepted source inventory")
     persons = {n["id"]: n for n in nodes if n["type"] == "Person"}
     secs = {}
     order = Counter()
@@ -260,7 +276,23 @@ def group_book_verses(group, part, bm, marker, field_sets):
                 secs[b] = chapter_sections(b, bm)
             part["chapters"][short(n["id"])] = {
                 "book": b, "num": n["number"], "title": public_note(n["title"], b),
-                "section": secs[b].get(n["number"], BOOKS[b][2]), "theme": public_note(n["theme"], b)}
+                "section": secs[b].get(n["number"], BOOKS[b][2])}
+            if group != "grammar":
+                part["chapters"][short(n["id"])]["theme"] = public_note(n["theme"], b)
+        elif n["type"] in ("Nurpa", "Payiram"):
+            b = n["book"]
+            if any(n.get(k) != val for k, val in admitted[n["id"]].items()):
+                raise ValueError(f'{n["id"]}: rebuild the grammar graph from the admitted field values')
+            field_sets[b]["frame"] += 1
+            marker[b] += n["marker_model"] == "sonnet"
+            citation = "Payiram" if n["type"] == "Payiram" else f"{n['adhikaram']} {n['iyal_no']}.{n['number']}"
+            part["verses"][short(n["id"])] = {
+                "book": b, "num": edition_order[n["id"]], "t": n["tamil"],
+                "c": [], "pos": [], "nm": f"{BOOKS[b][1]} {citation}",
+                "lb": f"{PREFIX[b].upper()} {citation}", "kind": n["type"], "source": n["source"],
+                "iyal": n["iyal"], "mm": n["marker_model"], **admitted[n["id"]]}
+            if "layers.stated" in n["frame"]:
+                part["verses"][short(n["id"])]["r"] = n["frame"]["layers.stated"]
         elif n["type"] == "Verse":
             b = n["book"]
             order[b] += 1
@@ -478,6 +510,11 @@ def check_public_sources(core, parts):
         raise ValueError("could not verify the Atlas witness sources")
 
     def check(value, ids, location):
+        # Frame fields include the marker's own prose inside layers, comparisons and notes.
+        # Check the whole nested value, including its field names, before writing any shard.
+        if ids and all(vid.startswith("tholkappiyam:") for vid in ids):
+            source_audit.scan_tree(value, ids, location, witness)
+            return
         for passage in rights.strings(value):
             if rights.reviewed_private_passage(passage) or witness.unconfirmed_hits(passage, ids):
                 raise ValueError(f"unapproved witness text in {location}")
@@ -537,6 +574,9 @@ def check_public_sources(core, parts):
                     check(link, ends, f"{group}.links[{i}]")
             else:
                 check(value, (), f"{group}.{field}")
+    if source_audit.issues:
+        source_audit.report_issues()
+        raise ValueError("could not verify the Atlas frame annotations")
 
 
 def main():
@@ -547,14 +587,20 @@ def main():
     concepts, threads, parts, raw_links = {}, [], {}, []
     marker, field_sets = Counter(), defaultdict(Counter)
     for group, entry in index.items():
+        frame_chapters = None
         if group == "grammar":
-            continue
+            from merge_sangam_grades import published_chapters
+            frame_chapters = {int(p.stem[2:]) for p in published_chapters("tholkappiyam", bm.THEMES / "tholkappiyam")}
+            if not frame_chapters:
+                continue
+            if not entry.get("built_here"):
+                raise ValueError("rebuild the grammar group before exporting its accepted chapters")
         part = {"group": group, "chapters": {}, "verses": {}, "links": [], "concepts": {}}
         for book in entry["books"]:
             if book in KEPT:
                 threads += kept_book(book, ROOT / "kg" / book, part)
         if entry.get("built_here"):
-            raw_links += [(group, e) for e in group_book_verses(group, part, bm, marker, field_sets)]
+            raw_links += [(group, e) for e in group_book_verses(group, part, bm, marker, field_sets, frame_chapters)]
         concepts.update(part.pop("concepts"))
         parts[group] = part
     every = {vid for p in parts.values() for vid in p["verses"]}
@@ -604,10 +650,17 @@ def main():
         # shards byte-identical while exposing total on every decoded registry entry.
         if total != counts[b] or b in bm.CANON_FIELDS:
             books[b]["total"] = total
+        if b == "tholkappiyam":
+            units = parts["grammar"]["verses"].values()
+            books[b]["frame_fields"] = {k: sum(v["retag"][k] for v in units) for k in ("published", "withheld")}
+            if books[b]["frame_fields"] != index["grammar"]["frame_fields"]:
+                raise ValueError("grammar registry coverage differs from its graph")
     gsum = audit["by_group"]
     groups = {g: {"name": e["name"], "books": [b for b in e["books"] if b in books],
                   "sound_pct": (gsum.get(g) or {}).get("sound_pct"), "links": (gsum.get(g) or {}).get("links"),
                   "note": e.get("note")} for g, e in index.items()}
+    if "grammar" in parts:
+        groups["grammar"].update(links=0, sound_pct=None)
     core = {"concepts": concepts, "threads": threads, "books": books, "groups": groups,
             "sci": science_links(),
             "summary": {k: audit["summary"][k] for k in ("by_grade", "sound_pct", "by_marker_model_wave6", "by_grader_model")},

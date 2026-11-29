@@ -5,7 +5,7 @@ Usage (from the repository root):
 
 Reads OUTDIR/key.json and every OUTDIR/graded/packet_N.<grader>.json. If OUTDIR has no key.json but
 its subdirectories do (one per grader brief: sangam, ethics, epic), each is scored in turn. A graded
-file is the object {"links": [...], "poems"|"verses"|"units": [...]} the packet asks for; a bare
+file is the object {"links": [...], "poems"|"verses"|"units"|"songs"|"frames": [...]} the packet asks for; a bare
 array, or an object of several arrays, is also accepted (an item with "grade" is a link, an item
 with "id" is a Part B item).
 
@@ -20,6 +20,8 @@ Part B, per field set, between the proposer and each grader and between graders:
   narrative  kappa on "states a claim"; Jaccard on the claim sets (matched by line, within CLAIM_SLACK
              lines) and the echo sets (by couplet); kappa on school and stance of the matched claims
   song       kappa on voice, akam thinai and presence of a claim; Jaccard on schools
+  frame      the historical Tholkappiyam pilot's categorical, presence and set metrics,
+             and its separate comparison marker/basis counts
 --json FILE also writes the numbers as JSON.
 """
 import json
@@ -27,6 +29,10 @@ import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from book_marks import check_frame_mark
+import tholkappiyam_agreement as frame_agreement
 
 GRADES = ("sound", "weak", "forced", "wrong")
 CLAIM_SLACK = 2
@@ -269,7 +275,7 @@ def part_b(key, matched, report, out):
             kinds[k.get("fieldset", "akam")].append(i)
     for kind, items in kinds.items():
         {"akam": part_b_akam, "ethics": part_b_ethics, "narrative": part_b_narrative,
-         "song": part_b_song}[kind](key, items, matched, report, out)
+         "song": part_b_song, "frame": part_b_frame}[kind](key, items, matched, report, out)
 
 
 def part_b_akam(key, poems, matched, report, out):
@@ -363,6 +369,48 @@ def pairs_of(names):
     out = [("proposer", g) for g in graders]
     out += [(graders[x], graders[y]) for x in range(len(graders)) for y in range(x + 1, len(graders))]
     return out
+
+
+def frame_metrics(src):
+    """Score each independent pair with the historical pilot's vocabulary and averaging."""
+    for reader, tags in src.items():
+        for unit, tag in tags.items():
+            errors = []
+            check_frame_mark(f"{reader} frame {unit}", tag, None, errors)
+            if errors:
+                raise ValueError(" / ".join(errors))
+    result = {"n": len(src["proposer"]), "pairs": {}, "comparison_markers": {}}
+    for x, y in pairs_of(src):
+        both = sorted(src[x].keys() & src[y].keys())
+        row = {"n": len(both), "categorical": {}, "sets": {}}
+        result["pairs"][f"{x}|{y}"] = row
+        if not both:
+            continue
+        for name, kind, first, second in frame_agreement.score(both, src[x], src[y]):
+            if kind == "cat":
+                row["categorical"][name] = {"agreement": first, "kappa": second}
+            else:
+                row["sets"][name] = {"mean_jaccard": first, "overlap": second}
+    for name, tags in src.items():
+        counts = frame_agreement.marker_counts(tags)
+        result["comparison_markers"][name] = {k: counts[k] for k in ("match", "mismatch", "none", "unlisted")}
+    return result
+
+
+def part_b_frame(key, items, matched, report, out):
+    result = frame_metrics(sources(key, items, matched))
+    report.append(f"\nPART B (frame): {result['n']} units. Pilot scoring counts two empty sets as agreement "
+                  "and assigns kappa 1 to perfect agreement on a single category.")
+    for pair, row in result["pairs"].items():
+        report.append(f"  {pair}: {row['n']} units")
+        for field, values in row["categorical"].items():
+            report.append(f"    {field}: agreement {values['agreement']:.2f}, kappa {fmt_k(values['kappa'])}")
+        for field, values in row["sets"].items():
+            report.append(f"    {field}: mean Jaccard {values['mean_jaccard']:.2f}, overlap {values['overlap']:.2f}")
+    for name, counts in result["comparison_markers"].items():
+        report.append(f"  {name} comparison markers: {counts['match']} matched their basis, "
+                      f"{counts['mismatch']} differed, {counts['none']} absent, {counts['unlisted']} unlisted")
+    out["part_b_frame"] = result
 
 
 def part_b_song(key, items, matched, report, out):

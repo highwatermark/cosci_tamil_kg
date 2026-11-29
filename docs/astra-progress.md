@@ -2,9 +2,9 @@
 
 ## Resume
 
-wave35-retry passed §4 with 50 jointly sound links from 83 proposals. 22 sound/weak splits entered the owner’s queue, which now contains 86 entries. [Gate](../kg/themes/sangam_grading/wave35-retry/gate.json) · [Browser checks](../kg/themes/sangam_grading/wave35-retry/browser/checks.json)
+wave36-pilot passed the grammar calibration gate and release checks. Tholkappiyam now has 59/1,603 frame units in 4/76 chapters, with 1,395 published and 139 withheld fields across accepted waves. The Atlas has 28,008 literary units and 18,119 literary links. The literary queue holds 86 pairs. The frame queue holds 139 unit/field entries, including 139 from this wave. [Release verification](../kg/themes/sangam_grading/wave36-pilot/verified-release.json) · [Browser checks](../kg/themes/sangam_grading/wave36-pilot/browser/checks.json)
 
-Avvaiyar is complete. Section 2.3, revised on November 29, places the Tholkappiyam frame-tag pilot next. Its 76 working chapters cover the opening payiram and 1,602 numbered nurpas. After the frame tags, write the Stage 4 report and run the final Atlas checks.
+Continue with the 72 remaining grammar chapters (3–23, 25–45, 47–76) under the owner’s field rule. [Owner’s grammar rule](astra-brief.md#4-models-and-the-quality-bar)
 
 ## Book ledger
 
@@ -22,7 +22,7 @@ Avvaiyar is complete. Section 2.3, revised on November 29, places the Tholkappiy
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
 | Thevaram | 790 | 0 | 0 / 103 | 0 | — | — |
 | Periya Puranam | 4,286 | 0 | 0 / 217 | 0 | — | — |
-| Tholkappiyam | 1,603 | 0 | 0 / 76 | 0 | — | — |
+| Tholkappiyam | 1,603 | 59 | 4 / 76 | 0 | — | wave36-pilot |
 
 ## Engineering baseline
 
@@ -1617,3 +1617,75 @@ The re-marked chapters record 72 enumerated items and 28 historical norms. Aathi
 The revised ethics briefs ask what a particular word adds in a one-line saying. The first round remains on record. The retry used all eight original control passages. Of the 64 pairs in the owner’s queue, seven were proposed again. Their removal before packet preparation kept them out of the new grading. [Screening record](../kg/themes/sangam_grading/wave35-retry/contested-screen.json)
 
 Both graders marked Bharathi’s song for the Pallar dancers and Kural 1033 sound. The Kural describes people who bow for food. The singers direct their homage to farming and labour. Both readers found the change of subject and recipient in the Tamil. The pair had been a weak control and was retired. The first round’s votes and both sets of reasons remain available. [Reversal and scores](../kg/themes/sangam_grading/wave35-retry/gate.json)
+
+### Wave 36 pilot · Tholkappiyam chapters 1, 2, 24 and 46 · original review
+
+Four high-effort Astra markers covered the prefatory payiram in chapter 1, Eluttu 1.1–17 in chapter 2, Col 1.1–21 in chapter 24 and Porul 1.1–20 in chapter 46. These are **59 units and 136 primary Tamil lines**. The chapter checks passed. Markers flagged eight uncertain readings, three in Eluttu, two in Col and three in Porul. They recorded zero source issues and introduced zero concepts. The earlier 100-verse pilot applied the same frame to poems from five literary books. This pilot reads the grammar’s own text. [Primary locations](../kg/themes/sangam_grading/wave36-pilot/tholkappiyam-source.json) · [Source checks](../kg/themes/sangam_grading/wave36-pilot/source-check.txt)
+
+Claude Opus 5.5 and Gemini 4 Neon each received three sealed packets in fresh high-effort sessions. Part B contained the numbered Tamil and the iyal title. Each grader supplied an independent English reading and a full set of tags for every unit, giving **59 paired units and 118 external unit judgments**. The six returned files match their original provider responses and the output digests in the corresponding receipts. The work began on 29 November 2026 at 21:40:26 UTC. Grading ran from 21:43:28 to 21:47:26 UTC, just under four minutes of wall time. Scoring finished at 21:47:52 UTC, 7 minutes 25 seconds after the recorded start. [Packet seals](../kg/themes/sangam_grading/wave36-pilot/blind-inputs.json) · [Six receipts and timings](../kg/themes/sangam_grading/wave36-pilot/verified-frame-review.json)
+
+| Packet | Frame units per reader | Literary controls | Opus exact | Gemini exact |
+|---|---:|---:|---:|---:|
+| 1 | 20 | 1 | 1/1 | 1/1 |
+| 2 | 20 | 1 | 1/1 | 1/1 |
+| 3 | 19 | 1 | 1/1 | 1/1 |
+
+Both readers matched **3/3** historical grades exactly and **3/3** sound-boundary decisions. Each control reproduced a complete passage pair agreed on in both Wave 31 rounds. Literary proposals and paired literary proposals both numbered zero, so the joint literary sound percentage and both literary kappas are undefined. The pilot contributes zero additional proposal ratings to the rolling pool. The last accepted calculation remains 478 paired ratings and sound κ 0.5405. [Pilot scores](../kg/themes/sangam_grading/wave36-pilot/scores.json) · [Last accepted rolling calculation](../kg/themes/sangam_grading/wave35-retry/gate.json)
+
+#### Frame agreement
+
+All three readers classified the payiram as puram praise in paadaan and all 58 technical rules as neither. The marker called the preface a native fit. Both graders selected an extended fit and tagged pride grounded in கல்வி and புகழ்மை, learning and renown. The marker and Gemini read the bounds from Venkatam to Kumari as a setting. Opus left the setting empty. Gemini also tagged ஆராய்ச்சி, investigation, in the preface. [Paired scores and field counts](../kg/themes/sangam_grading/wave36-pilot/verified-frame-review.json)
+
+| Field | Marker / Opus κ | Marker / Gemini κ | Opus / Gemini κ | Exact Opus / Gemini |
+|---|---:|---:|---:|---:|
+| Akam or puram | 1.000 | 1.000 | 1.000 | 59/59 |
+| Native, extended or absent frame fit | 0.496 | 0.496 | 1.000 | 59/59 |
+| Thinai | 1.000 | 1.000 | 1.000 | 59/59 |
+| First visible feeling | 0.000 | 0.000 | 1.000 | 59/59 |
+| Presence of setting, mutal | 0.000 | 1.000 | 0.000 | 58/59 |
+| Presence of a comparison | 0.792 | 0.487 | 0.659 | 58/59 |
+
+Seven categorical fields had a single shared value across all 59 units. Uri was null, uyir_mey was absent, and every reader marked negated mutal, karu, iraicchi, kurippu and ullurai absent. The historical frame scorer assigns κ 1 to perfect single-category agreement. These seven fields had no positive cases for distinguishing readers’ classifications. [Scoring conventions and counts](../kg/themes/sangam_grading/wave36-pilot/verified-frame-review.json)
+
+Opus and Gemini agreed on the set of visible feelings and their causes in all 59 units, with the payiram providing the sole positive case. Both found an explicit comparison in Eluttu 1.2. For Eluttu 1.7 Opus read the blink and finger snap as a comparison of durations. Gemini read them as a definition of the unit of time. At Porul 1.18 both read அன்ன as a reference back to the preceding rule, where the marker recorded a comparison. For both comparison basis and comparison type, the graders’ mean Jaccard was 58/59 (0.983). Fifty-seven units had empty sets on both ballots. Across the two units where either grader supplied a comparison, the mean was 0.500. [Set metrics and denominators](../kg/themes/sangam_grading/wave36-pilot/verified-frame-review.json)
+
+#### Ten readings checked against the primary Tamil
+
+These ten editorial summaries were recorded while the pilot was held. They are archival reading samples. The accepted release below records which English reading fields qualified for publication. The packet coordinates give the packet number and the item’s position in Part B. Edition lines refer to the body of Project Madurai pmuni0100. [Edition and unit coordinates](../kg/themes/sangam_grading/wave36-pilot/tholkappiyam-source.json)
+
+| Unit | Chapter | Packet / item | Edition lines | Reading |
+|---|---:|---:|---:|---|
+| `tholkappiyam:payiram` | 1 | 2 / 20 | 43–57 | The preface places Tamil speech between Venkatam and Kumari. வழக்கும் செய்யுளும் names usage and verse as the author’s starting points. He examines letters, words and subject matter, consults earlier books, and presents his work before the teacher of Atankotu at the Pandyan assembly. |
+| `tholkappiyam:eluttu:1:2` | 2 | 1 / 18 | 69–72 | The shortened i, shortened u and aytam are grouped as three dependent forms. எழுத்து ஓரன்ன likens them to letters. The marker flagged uncertainty about which property they share. |
+| `tholkappiyam:eluttu:1:7` | 2 | 3 / 19 | 88–89 | கண் இமை and நொடி give a reader two ways to gauge a māttirai of sound, by a blink of the eye or a snap of the fingers. |
+| `tholkappiyam:eluttu:1:10` | 2 | 1 / 10 | 97 | A vowel retains its nature when it joins a consonant. உயிர் and மெய் name the two classes of letters in this rule. |
+| `tholkappiyam:eluttu:1:15` | 2 | 1 / 1 | 108 | புள்ளியொடு நிலையல் identifies the dot as a feature of a consonant standing in its own written form. |
+| `tholkappiyam:col:1:14` | 24 | 2 / 6 | 1617 | A question can itself answer a question. எதிர் makes the second question’s place in the exchange decisive. |
+| `tholkappiyam:col:1:18` | 24 | 2 / 9 | 1628–1629 | The rule assigns to verse the use of a qualifying word that singles out no contrasting kind. இனச் சுட்டு identifies the distinction the qualifier would ordinarily make. |
+| `tholkappiyam:porul:1:4` | 46 | 1 / 15 | 2737–2738 | The rule defines mutal through two things, நிலம் and பொழுது, land and time. It describes the category itself. |
+| `tholkappiyam:porul:1:14` | 46 | 2 / 5 | 2757–2759 | The learned allow features of different thinais to mingle. The second clause places a limit on that permission by saying the lands themselves do not merge. |
+| `tholkappiyam:porul:1:16` | 46 | 2 / 7 | 2761–2763 | Union, separation, waiting, lament and lovers’ quarrelling count as uri. அவற்றின் நிமித்தம் includes the occasions that give rise to those five situations. |
+
+The initial gate returned `incomplete` at the zero-proposal check. The literary queue held 86 contested links. The owner subsequently specified the three-reader field rule in `f48dbf6`. These measurements document the original hold and the six ballots used to resolve it. [Original gate](../kg/themes/sangam_grading/wave36-pilot/initial-gate.json) · [Original scores](../kg/themes/sangam_grading/wave36-pilot/initial-scores.json) · [Verified review](../kg/themes/sangam_grading/wave36-pilot/verified-frame-review.json)
+
+<!-- frame-release wave36-pilot -->
+### wave36-pilot · Tholkappiyam chapters 1–2, 24, 46 · accepted
+
+59 units in 4 chapters (1–2, 24, 46), 136 primary Tamil lines (payiram 1, eluttu 17, col 21, porul 20). Markers flagged 8 uncertain units and recorded 0 source-issue entries. [Primary Tamil and edition locations](../kg/themes/sangam_grading/wave36-pilot/tholkappiyam-source.json) · [Source checks](../kg/themes/sangam_grading/wave36-pilot/source-check.txt)
+
+4 marker sessions used gpt-6.2-astra (high effort). claude-opus-5-5 (g1, high effort) and gemini-4-neon-high (g2, high effort) returned 6 sealed ballots over 3 packets. Each reader tagged every unit. Independent grading ran from 2026-11-29 21:43:28 UTC to 2026-11-29 21:47:26 UTC (3 min 58 s). From the recorded marking start at 2026-11-29 21:40:26 UTC to the last returned ballot took 6 min 59 s. Scoring completed 7 min 25 s after marking began. [Provider models and receipts](../kg/themes/sangam_grading/wave36-pilot/models.json)
+
+g1 matched 3/3 controls exactly and 3/3 at the sound boundary. g2 matched 3/3 controls exactly and 3/3 at the sound boundary. The wave proposed zero literary links. Joint literary sound, grade κ and sound κ are undefined. [Sealed packet scores and controls](../kg/themes/sangam_grading/wave36-pilot/scores.json) · [Exact and Cohen κ for every field](../kg/themes/sangam_grading/wave36-pilot/gate.json) · [Published field masks](../kg/themes/sangam_grading/wave36-pilot/publication.json)
+
+The three readers agreed on 1,395/1,534 individual field values. The release withholds 139 values. Each of the 59 units has 26 decisions. 0 units have all fields public, 59 have some, and 0 have none. Of the admitted values, 179 are nonempty and 1,216 are explicit nulls, empty sets or empty strings. The graph publishes 0/59 English reading fields and omits the remaining 59. Tholkappiyam now has 59/1,603 frame units in 4/76 chapters, with 1,395 published and 139 withheld fields across accepted waves. The Atlas has 28,008 literary units and 18,119 literary links. [Field-level release](../kg/themes/sangam_grading/wave36-pilot/publication.json)
+
+The literary queue holds 86 pairs. The frame queue holds 139 unit/field entries, including 139 from this wave. [Literary contested queue](../kg/themes/sangam_grading/contested/queue.json) · [Withheld frame fields](../kg/themes/sangam_grading/contested/frame-queue.json)
+
+Release verification passed. Browser checks passed 77/77 applicable checks in 7.88 seconds. 2 inapplicable checks were recorded (tholkappiyam song frame, avvaiyar song frame). [Release verification](../kg/themes/sangam_grading/wave36-pilot/verified-release.json) · [Browser checks](../kg/themes/sangam_grading/wave36-pilot/browser/checks.json)
+
+The original marker and grader briefs accompanied the sealed pilot. The owner subsequently specified field-by-field unanimity and a separate grammar calibration gate in section 4. The original ballots were reused. [Marker brief](../kg/themes/sangam_grading/wave36-pilot/briefs/tholkappiyam-tagging-brief.md) · [Grader brief](../kg/themes/sangam_grading/wave36-pilot/briefs/tholkappiyam-grader-brief.md) · [Owner’s rule](astra-brief.md#4-models-and-the-quality-bar)
+
+The ten primary-text readings and the original hold are preserved above. Their editorial summaries are archival samples. The release admitted 0/59 English reading fields. [Original pilot review](../kg/themes/sangam_grading/wave36-pilot/verified-frame-review.json)
+
+Continue with the 72 remaining grammar chapters (3–23, 25–45, 47–76) under the owner’s field rule.
+<!-- end frame-release wave36-pilot -->

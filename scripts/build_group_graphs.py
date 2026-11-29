@@ -21,6 +21,9 @@ Nodes
     ethics                   domain, domain_note, count_word, pazhamozhi, norm (items are edges)
     narrative                speaker, event, unit_note (agents, claims and echoes are edges)
 - Chapter: <book>-chapter:N (book_marks.py's numbers), with theme, notes and, for narrative, the cast.
+- Grammar: each accepted numbered rule is a Nurpa and the introductory poem is a Payiram. Their
+  primary text and citation come from the edition. Only unanimously agreed field values enter frame.
+  They have IN_CHAPTER edges only and are counted separately from literary Verse nodes.
 - Concept nodes are kg/themes/concepts.json (not repeated here); Karu (karu:<stem>), Entity
   (entity:<type>:<name>), Item (item:<Tamil thing>), Norm (norm:<kind>), School (school:<name>) and
   Person (person:<book>:<cast id>) nodes are made from the marks.
@@ -178,6 +181,78 @@ def marked_units(books, texts):
                     ids.add(vid)
                     units[(book, res[3])].append((res[1], res[2], vid))
     return ids, units
+
+
+def frame_admissions():
+    """Read each accepted grammar field once, retaining explicit nulls and empty sets."""
+    from tholkappiyam_frame_release import FIELDS
+
+    units = {}
+    for run, release in {r["run"]: r for r in merge.releases().values()}.items():
+        decision = release.get("frame_release")
+        if decision is None:
+            continue
+        published = 0
+        for vid, frame in decision["units"].items():
+            if vid in units or not vid.startswith("tholkappiyam:") or not isinstance(frame, dict) or frame.keys() - set(FIELDS):
+                raise ValueError(f"{run}: invalid or repeated grammar field decision for {vid}")
+            published += len(frame)
+            units[vid] = {"frame": frame, "retag": {"run": run, "graders": 2, "published": len(frame),
+                                                   "withheld": len(FIELDS) - len(frame)}}
+        totals = decision["agreement"]
+        if (totals["units"], totals["published"], totals["withheld"]) != (
+                len(decision["units"]), published, len(FIELDS) * len(decision["units"]) - published):
+            raise ValueError(f"{run}: grammar field totals differ from the admitted values")
+    return units
+
+
+def build_grammar(paths, retags):
+    """Build the accepted Tholkappiyam frame from source records in edition order."""
+    book = "tholkappiyam"
+    records, chapters = bm.load_new(book)
+    from tholkappiyam_frame_release import field_values
+
+    admitted = frame_admissions()
+    nodes, edges = [], []
+    for path in paths:
+        number = int(path.stem[2:])
+        marks = json.loads(path.read_text(encoding="utf-8"))
+        section = chapters[number]
+        if marks["chapter_no"] != number or set(marks["verses"]) != set(section["verses"]):
+            raise ValueError(f"{path}: grammar chapter differs from its source inventory")
+        if marks.get("links") or marks.get("new_concepts"):
+            raise ValueError(f"{path}: grammar chapters carry frame tags only")
+        model = merge.marker_model(book, number)
+        chapter_id = f"{book}-chapter:{number}"
+        nodes.append({"id": chapter_id, "type": "Chapter", "book": book, "group": "grammar",
+                      "number": number, "title": section["title"], "marker_model": model})
+        for key in section["verses"]:
+            rec, mark = records[key], marks["verses"][key]
+            vid = rec["id"]
+            decision = admitted.get(vid)
+            evidence = retags.get(vid, {})
+            if (decision is None or evidence.get("run") != decision["retag"]["run"]
+                    or evidence.get("fieldset") != "frame" or evidence.get("graders") != 2):
+                raise ValueError(f"{vid}: missing accepted three-reader field decision or its grading evidence")
+            marker_fields = field_values(mark)
+            if any(marker_fields[k] != v for k, v in decision["frame"].items()):
+                raise ValueError(f"{vid}: admitted value differs from the marker's field")
+            kind = "Payiram" if rec["adhikaram"] == "payiram" else "Nurpa"
+            node = {"id": rec["id"], "type": kind, "book": book, "group": "grammar", "field_set": "frame",
+                    "chapter": number, "source": rec["source"], "adhikaram": rec["adhikaram"],
+                    "iyal": rec["iyal"], "iyal_no": rec["iyal_no"], "number": rec["number"],
+                    "tamil": rec["tamil"], "marker_model": model, **decision}
+            nodes.append(node)
+            edges.append({"s": rec["id"], "p": "IN_CHAPTER", "o": chapter_id})
+    if {e["s"] for e in edges} != admitted.keys():
+        raise ValueError("grammar field decisions differ from the accepted chapter inventory")
+    totals = {k: sum(unit["retag"][k] for unit in admitted.values()) for k in ("published", "withheld")}
+    write_jsonl(OUT / "grammar" / "nodes.jsonl", nodes)
+    write_jsonl(OUT / "grammar" / "edges.jsonl", edges)
+    return {"built_here": [book], "field_sets": ["frame"], "nodes": "kg/groups/grammar/nodes.jsonl",
+            "edges": "kg/groups/grammar/edges.jsonl", "node_counts": dict(Counter(n["type"] for n in nodes)),
+            "edge_counts": {"IN_CHAPTER": len(edges)}, "frame_units_by_book": {book: len(edges)},
+            "frame_fields": totals, "links": 0, "links_by_grade": {}}
 
 
 def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, units):
@@ -393,6 +468,8 @@ def build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, un
         if not merge.graph_link(g, link):
             continue
         ga, gb = GROUP.get(book_of(s)), GROUP.get(book_of(o))
+        if "grammar" in (ga, gb):
+            raise ValueError(f"{s} -> {o}: a grammar citation cannot be a literary link")
         edge = {"s": s, "p": str(link.get("type", "")).upper(), "o": o, "note": link.get("note"),
                 "teaches": link.get("teaches"), "basis": "interpretation", "status": "proposed", "pass": "marking",
                 "audit": g.get("grade", "not_audited"), "audit_graders": g.get("graders", 0),
@@ -488,7 +565,13 @@ def main():
                  "field_sets": sorted({field_set(b) for b in books})}
         if group == "grammar":
             entry["note"] = "The Tholkappiyam is the frame for marking: its nurpas are cited, not linked."
-        if books:
+            paths = merge.published_chapters("tholkappiyam", THEMES / "tholkappiyam")
+            if paths:
+                entry.update(build_grammar(paths, part_b))
+            else:
+                for filename in ("nodes.jsonl", "edges.jsonl"):
+                    (OUT / group / filename).unlink(missing_ok=True)
+        elif books:
             nodes, edges, links = build_group(group, books, texts, audit, retags, part_b, flags, verse_ids, units)
             entry["field_sets"] = sorted({n["field_set"] for n in nodes if n["type"] == "Verse"})
             all_links += links

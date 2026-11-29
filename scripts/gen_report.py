@@ -12,7 +12,9 @@ e = html.escape
 # The released Atlas registry includes verse counts for the five independently built books.
 atlas_js = Path(R, 'viz/data_core.js').read_text(encoding='utf-8')
 atlas, _ = json.JSONDecoder().raw_decode(atlas_js.removeprefix('window.KG = '))
-active = {group: row for group, row in atlas['groups'].items() if row['books']}
+active = {group: row for group, row in atlas['groups'].items() if row['books'] and group != 'grammar'}
+literary_books = [book for book in atlas['books'].values() if book['group'] != 'grammar']
+grammar = atlas['books'].get('tholkappiyam')
 
 
 def pct(n, d): return 100.0 * n / d if d else 0.0
@@ -26,7 +28,8 @@ GN = {'ettuthogai_akam': 'Ettuthogai akam', 'ettuthogai_puram': 'Ettuthogai pura
       'pattupattu': 'Pattupattu', 'ethics': 'Ethics', 'kilkanakku_akam': 'Kilkanakku akam',
       'epics_great': 'Great epics', 'epics_minor': 'Minor epics', 'devotional': 'Devotional (kept)',
       'thirumurai': 'Thirumurai', 'prabandham': 'Divya Prabandham', 'modern': 'Vallalar and Bharathiyar'}
-bg = sorted(audit['by_group'].items(), key=lambda kv: -kv[1]['sound_pct'])
+bg = sorted(((group, row) for group, row in audit['by_group'].items() if group != 'grammar'),
+            key=lambda kv: -kv[1]['sound_pct'])
 def bar_groups():
     w, lab, top, rowh = 640, 150, 30, 30
     plotw = w - lab - 90
@@ -294,6 +297,81 @@ def corpus_row(group, row):
     links = audit['by_group'].get(group, {}).get('links', 0)
     return f'<tr><td>{e(row["name"])}</td><td>{titles}</td><td class="n">{count:,}</td><td class="n">{links:,}</td></tr>'
 
+def frame_tables(stats):
+    pairs = [('proposer|g1', 'Marker / G1'), ('proposer|g2', 'Marker / G2'), ('g1|g2', 'G1 / G2')]
+    headings = ''.join(f'<th class="n">{label}<br>(n={stats["pairs"][key]["n"]:,})</th>'
+                       for key, label in pairs)
+    tables = []
+    for group, heading in [('categorical', 'Categorical fields · exact agreement and Cohen’s κ'),
+                           ('sets', 'Set-valued fields · mean Jaccard similarity and overlap')]:
+        rows = []
+        fields = dict.fromkeys(field for key, _ in pairs for field in stats['pairs'][key][group])
+        for field in fields:
+            cells = []
+            for key, _ in pairs:
+                scores = stats['pairs'][key][group].get(field)
+                value = '—'
+                if scores and group == 'categorical':
+                    value = f'{scores["agreement"]:.1%} · {metric(scores["kappa"], 3)}'
+                elif scores:
+                    value = f'{scores["mean_jaccard"]:.3f} · {scores["overlap"]:.1%}'
+                cells.append(f'<td class="n">{value}</td>')
+            rows.append(f'<tr><th scope="row"><code>{e(field)}</code></th>{"".join(cells)}</tr>')
+        tables.append(f'<h4>{heading}</h4><div class="tw"><table><thead><tr><th>Field</th>{headings}</tr>'
+                      f'</thead><tbody>{"".join(rows)}</tbody></table></div>')
+    rows = []
+    for role, label in [('proposer', 'Marker'), ('g1', 'G1'), ('g2', 'G2')]:
+        counts = stats['comparison_markers'][role]
+        cells = ''.join(f'<td class="n">{counts[key]:,}</td>' for key in ('match', 'mismatch', 'none', 'unlisted'))
+        rows.append(f'<tr><th scope="row">{label}</th>{cells}</tr>')
+    tables.append('<h4>Comparison markers and their stated bases</h4><div class="tw"><table><thead>'
+                  '<tr><th>Reader</th><th>Match</th><th>Mismatch</th><th>Absent</th><th>Unlisted</th></tr>'
+                  f'</thead><tbody>{"".join(rows)}</tbody></table></div>')
+    return ''.join(tables)
+
+def frame_results():
+    if not grammar:
+        return ''
+    stats = sm['retags']['frame_agreement']
+    runs = [row for row in sm['runs'] if 'frame_agreement' in row]
+    releases = [p for path in Path(R, 'kg/themes/sangam_grading').glob('wave*/publication.json')
+                if (p := J(path))['status'] == 'accepted' and 'frame_release' in p]
+    coverage = grammar['frame_fields']
+    sections = ['<h3 id="frame-agreement">Tholkappiyam grammar · agreement on frame tags</h3>',
+                f'<p>Three readers tagged each of the {grammar["verses"]:,} published grammar units independently. '
+                f'Across those units they agreed on {coverage["published"]:,} field values and differed on '
+                f'{coverage["withheld"]:,}. The Atlas publishes each unanimous value, including an agreed empty value. '
+                'Word sets must match in full. A stated reading requires identical wording. The original Tamil remains '
+                'visible for every unit. A rule can describe a poetic situation, and the fields record what the rule itself does.</p>',
+                '<p>The table gives all-three exact agreement and, for each pair, exact agreement and Cohen’s κ. '
+                'A dash means κ is undefined because its denominator is zero. Each whole set counts as one category. '
+                'A grammar round with zero literary proposals retains its calibration controls and has an undefined joint literary sound rate.</p>']
+    for release in sorted(releases, key=lambda p: (p['wave'], p['run'])):
+        result = release['frame_release']['agreement']
+        rows = []
+        for field, scores in result['fields'].items():
+            cells = ''.join(f'<td class="n">{pair["exact_rate"]:.1%} · {metric(pair["kappa"], 3)}</td>'
+                            for role in ('marker_g1', 'marker_g2', 'g1_g2') for pair in [scores['pairs'][role]])
+            rows.append(f'<tr><th scope="row"><code>{e(field)}</code></th><td class="n">{scores["all_three_exact"]:,}'
+                        f'/{scores["n"]:,} ({scores["exact_rate"]:.1%})</td>{cells}</tr>')
+        sections.append(f'<details data-frame-run="{e(release["run"])}"{" open" if len(releases) == 1 else ""}>'
+                        f'<summary>{e(release["run"])} · {result["units"]:,} units · {result["published"]:,} fields published · '
+                        f'{result["withheld"]:,} withheld</summary><div class="tw"><table><thead><tr><th>Field</th>'
+                        '<th>All three</th><th>Marker / G1</th><th>Marker / G2</th><th>G1 / G2</th></tr>'
+                        f'</thead><tbody>{"".join(rows)}</tbody></table></div></details>')
+    sections.append('<details><summary>Earlier pilot measures applied to these same ballots</summary>'
+                    f'<p>These comparisons cover {stats["n"]:,} unit presentations, counting a repeated unit once per round. '
+                    'The pilot measures overlap and presence on selected traits. Its convention assigns κ of 1 to perfect '
+                    'agreement on a single category and counts two empty sets as agreement.</p>' + frame_tables(stats))
+    if len(runs) > 1:
+        for row in runs:
+            sections.append(f'<details><summary>{e(row["run"])} · {row["frame_agreement"]["n"]:,} unit presentations'
+                            f'</summary>{frame_tables(row["frame_agreement"])}</details>')
+    sections.append('</details>' + src('kg/themes/sangam_grading/wave*/publication.json (frame_release.agreement)',
+                        'kg/groups/all_link_audit.json (summary.retags.frame_agreement and summary.runs)',
+                        'viz/data_core.js (published grammar inventory)'))
+    return ''.join(sections)
+
 def wave_agreement_rows():
     root = Path(R, 'kg/themes/sangam_grading')
     names = {'gpt-6.2-astra': 'Astra 6.2', 'claude-opus-5-5': 'Opus 5.5',
@@ -320,6 +398,8 @@ def wave_agreement_rows():
         publication = publications.get(run.name, {})
         manifests = [run / 'models.json'] if (run / 'models.json').is_file() else sorted(run.glob('*/models.json'))
         books = sorted({book for m in manifests for book in J(m)['marker']})
+        if books == ['tholkappiyam'] and not grammar:
+            continue
         pair = J(manifests[0])['graders']
         graders = ' / '.join(names.get(pair[role], pair[role]) for role in ('g1', 'g2'))
         label = num + ((' · ' + suffix.replace('-', ' ')) if suffix else '')
@@ -328,6 +408,8 @@ def wave_agreement_rows():
         controls = [gate['calibration'][role] for role in ('g1', 'g2')]
         counts = lambda key: ' · '.join(f'{c[key]}/{c["n"]}' for c in controls)
         grades = gate['pooled']
+        joint = (f'{grades["stricter"]["sound"]}/{grades["n"]} ({grades["joint_sound_pct"]:.1f}%)'
+                 if grades['n'] else 'Undefined (0 proposals)')
         roll = gate.get('rolling', {})
         cumulative = f'{metric(roll.get("kappa_sound"), 4)} ({roll["n"]})' if roll else '—'
         published = len(publication['published']) if publication else grades['n'] if run.name == 'wave30' else '—'
@@ -335,7 +417,7 @@ def wave_agreement_rows():
         if failed:
             published, queued = 0, len(J(failed_path))
         values = [label, ', '.join(atlas['books'].get(b, {}).get('name', b) for b in books), graders,
-                  f'{grades["stricter"]["sound"]}/{grades["n"]} ({grades["joint_sound_pct"]:.1f}%)',
+                  joint,
                   metric(grades['kappa_sound'], 3), cumulative, counts('sound_agree'), counts('exact'),
                   published, queued]
         cells = ''.join('<td' + (' class="n"' if i >= 3 else '') + '>' + e(str(v)) + '</td>'
@@ -387,10 +469,18 @@ rep_rows = ''.join(f'<tr><td>{b.capitalize()}</td><td class="n">{v.get("changed"
 rep_total = sum(v.get('changed', 0) for v in repairs.values())
 flags = sum(1 for _ in open(os.path.join(R, 'kg/core/sangam_text_flags.jsonl')))
 
-published_marking = sum(g.get('links', 0) for g in J('kg/groups/index.json').values())
+published_marking = sum(row.get('links', 0) for group, row in J('kg/groups/index.json').items() if group != 'grammar')
 
 vals = dict(
-    books=len(atlas['books']), groups=len(active), verses=sum(b['verses'] for b in atlas['books'].values()),
+    books=len(literary_books), groups=len(active), verses=sum(b['verses'] for b in literary_books),
+    literary='literary ' if grammar else '',
+    frame_header=(f' The Tholkappiyam adds {grammar["verses"]:,} of {grammar["total"]:,} grammar units. '
+                  f'The three readers agreed on {grammar["frame_fields"]["published"]:,} field values and withheld '
+                  f'{grammar["frame_fields"]["withheld"]:,}.' if grammar else ''),
+    grammar_edition=(f'{grammar["total"] - 1:,} numbered rules and one preface' if grammar else '1,603 nurpas'),
+    grammar_marked=(f'<a href="#frame-agreement">{grammar["verses"]:,} of {grammar["total"]:,} grammar units</a><br>'
+                    f'{grammar["frame_fields"]["published"]:,} fields published · {grammar["frame_fields"]["withheld"]:,} withheld'
+                    if grammar else 'frame'),
     concepts=len(atlas['concepts']), all_links=bridges['bridges']['links'] + bridges['within_all']['links'],
     published_marking=published_marking, kept=bridges['bridges']['links'] + bridges['within_all']['links'] - published_marking,
     links=sm['links'], sound=sm['by_grade']['sound'], weak=sm['by_grade']['weak'], forced=sm['by_grade']['forced'],
@@ -407,6 +497,7 @@ vals = dict(
 tpl = open(os.path.join(os.path.dirname(__file__), '..', 'docs', 'report', 'template.html')).read()
 out = tpl.replace('{{CORPUS_ROWS}}', corpus_rows)
 out = out.replace('{{WAVE_AGREEMENT_ROWS}}', wave_agreement_rows())
+out = out.replace('{{FRAME_AGREEMENT}}', frame_results())
 out = out.replace('{{WAVE32_CONTROL_HISTORY}}', wave32_control_history())
 for k, v in vals.items():
     if isinstance(v, float):

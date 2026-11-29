@@ -27,7 +27,8 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import book_marks as bm
-from make_sangam_packets import PART_B_HEAD, PART_B_KEY
+import tholkappiyam_frame_release as frame_release
+from make_sangam_packets import PART_B_HEAD, PART_B_KEY, packet_retag_kind
 from score_sangam_grades import GRADES, grade_of, identifiable_kappa
 
 ROLES = ("g1", "g2")
@@ -40,6 +41,7 @@ WAVE32_RETIRED = {("arutpa:thani:1:27", "tirumanthiram:331"),
 RELEASE_ROUNDS = {"wave31-retry", "wave31-regrade"}
 NULL = type(None)
 TAG_FIELDS = {
+    "frame": bm.FRAME_FIELDS,
     "song": {"voice": str, "thinai": (str, NULL), "claims": bool, "schools": list},
     "akam": {f: (dict, NULL) for f in ("ullurai", "iraicchi", "ullurai_candidate_rejected",
                                         "iraicchi_candidate_rejected")},
@@ -98,7 +100,13 @@ def check_retag(key, item):
     require(isinstance(item, dict) and item.get("id") == key["id"], f"expected re-tag {key['id']}")
     for field, types in TAG_FIELDS[fieldset].items():
         require(field in item and isinstance(item[field], types), f"{key['id']} needs a valid {field}")
-    if fieldset == "akam":
+    if fieldset == "frame":
+        require(key.get("book") == "tholkappiyam" and key["id"].startswith("tholkappiyam:")
+                and item.get("book") == "tholkappiyam", f"{key['id']} has an invalid book")
+        errors = []
+        bm.check_frame_mark(key["id"], item, None, errors)
+        require(not errors, " / ".join(errors))
+    elif fieldset == "akam":
         for tag, evidence in (("ullurai", {"vehicle", "pairs", "anchor"}), ("iraicchi", {"carrier", "act", "sense"})):
             accepted, rejected = item[tag], item[f"{tag}_candidate_rejected"]
             require(accepted is None or evidence <= accepted.keys(), f"{key['id']} has an incomplete {tag}")
@@ -171,11 +179,12 @@ def check_headers(path, links, tags, kind):
     require(actual == expected, "packet headers differ from key")
 
 
-def read_round(root):
-    """Read the original key, judgments and digests; the raw summary retains the historical criteria."""
+def read_round(root, *, frame_ballots=None):
+    """Read the key, original judgments and digests. Optionally return the three frame ballots by ID."""
     problems = []
     counts = Counter()
     proposals, controls, records, digests = {}, [], [], {}
+    packet_kinds, frames = set(), {}
     dirs = [root]
     if not ((root / "key.json").exists() or (root / "graded").is_dir() or any(root.glob("packet_*.md"))):
         dirs = sorted({p.parent for pattern in ("*/key.json", "*/graded", "*/packet_*.md")
@@ -205,22 +214,42 @@ def read_round(root):
             if len(kinds) > 1:
                 problems.append(f"{packet}: mixed Part B field sets")
                 continue
-            kind = next(iter(kinds), "akam")
+            kind = packet_retag_kind(links, tags)
+            packet_kinds.add(kind)
+            if kind == "frame" and any(row["kind"] != "calibration" or row.get("brief") != "tholkappiyam"
+                                       or any(row[k].startswith("tholkappiyam:") for k in ("a", "b"))
+                                       for row in links):
+                problems.append(f"{packet}: grammar Part A must contain literary controls only")
             if f"packet_{n}.md" in markdown:
                 try:
                     check_headers(directory / f"packet_{n}.md", links, tags, kind)
                 except (OSError, ValueError) as err:
                     problems.append(f"{packet}: {err}")
-            grades = []
+            grades, returned_frames = [], {}
             for role in ROLES:
                 path = grade_dir / f"packet_{n}.{role}.json"
                 try:
-                    grades.append(check_return(path, links, tags, PART_B_KEY[kind], digests))
+                    ballot = read_json(path, digests)
+                    grades.append(check_ballot(ballot, links, tags, PART_B_KEY[kind]))
+                    if kind == "frame":
+                        returned_frames[role] = ballot["frames"]
                 except FileNotFoundError:
                     problems.append(f"missing return {path.relative_to(root)}")
                 except (OSError, ValueError) as err:
                     problems.append(f"{path.relative_to(root)}: {err}")
             if len(grades) == 2:
+                if kind == "frame":
+                    for i, row in enumerate(tags):
+                        vid = row["id"]
+                        if vid in frames:
+                            problems.append(f"{packet}: repeated frame {vid}")
+                            continue
+                        errors = []
+                        bm.check_frame_mark(vid, row.get("tags"), None, errors)
+                        if errors:
+                            problems.extend(errors)
+                            continue
+                        frames[vid] = {"marker": row["tags"], **{r: returned_frames[r][i] for r in ROLES}}
                 proposals[packet] = []
                 for row, g1, g2 in zip(links, *grades):
                     if row["kind"] == "proposal":
@@ -233,12 +262,25 @@ def read_round(root):
                     else:
                         controls.append({"a": row["a"], "b": row["b"], "known": row["known"], "g1": g1, "g2": g2,
                                          "packet": packet, "order": row["order"]})
-    for kind in ("proposal", "calibration"):
+    grammar = "frame" in packet_kinds
+    if grammar and packet_kinds != {"frame"}:
+        problems.append("frame-only waves cannot mix grammar and literary field sets")
+    for kind in (("retag", "calibration") if grammar else ("proposal", "calibration")):
         if not counts[kind]:
             problems.append(f"no {kind} in the wave key")
     result = {"expected": {k: counts[k] for k in ("packets", "proposal", "calibration", "retag")}}
     if problems:
         return dict(result, status="incomplete", problems=problems), [], [], {}
+    if grammar:
+        if frame_ballots is not None:
+            frame_ballots.update(frames)
+        calibration = calibration_metrics(control_grades(controls))
+        passed = all(row["pass"] for row in calibration.values())
+        return dict(result, policy="tholkappiyam_frame", status="pass" if passed else "fail",
+                    criteria={"controls_each_all_but_one": passed}, calibration=calibration,
+                    pooled={"n": 0, "kappa_grade": None, "kappa_sound": None, "exact": 0, "sound_agree": 0,
+                            "stricter": dict.fromkeys(GRADES, 0), "joint_sound_pct": None},
+                    packets_below_0_5={}, packets_unidentifiable={}), records, controls, digests
     return dict(result, **score_pairs(proposals, control_grades(controls))), records, controls, digests
 
 
@@ -417,6 +459,56 @@ def verified_tasks(run, digests, receipts):
     return tasks
 
 
+def verify_frame_inputs(run, history, number, manifests):
+    """Verify the original literary controls, primary-only packets and complete marker chapters."""
+    from agreed_controls import retired_pairs, twice_agreed
+    from check_packet_sources import check_header, packet_parts
+
+    retired = retired_pairs(history, number)
+    eligible = {(link_id(row), grade, origin, block) for row, grade, origin, block in twice_agreed(history, number)
+                if (row["a"], row["b"]) not in retired}
+    records, chapters = bm.load_new("tholkappiyam")
+    marks, seen, controls = {}, set(), set()
+    keys = [run / "key.json"] if (run / "key.json").is_file() else sorted(run.glob("*/key.json"))
+    for key in keys:
+        for packet, sections in packet_keys(key).items():
+            path = key.parent / f"packet_{packet}.md"
+            require("tholkappiyam-grader-brief.md" in sealed_inputs(run, path), f"{path}: wrong frame grader brief")
+            prefix, markers, blocks = packet_parts(path.read_text(encoding="utf-8").splitlines())
+            rows = sections["A"] + sections["B"]
+            require(len(rows) == len(blocks), f"{path}: wrong number of frame packet blocks")
+            check_header(packet, rows, ["tholkappiyam"], prefix, markers)
+            for row, block in zip(rows, blocks):
+                if row["part"] == "A":
+                    lid = link_id(row)
+                    require(lid[:2] not in controls, f"{path}: repeated frame calibration control {lid}")
+                    require((lid, row["known"], row.get("calibration_source"), "\n".join(block)) in eligible,
+                            f"{path}: literary control does not match a twice-agreed source for {lid}")
+                    controls.add(lid[:2])
+                    continue
+                vid, chapter = row["id"], row["chapter"]
+                key_id = vid.removeprefix("tholkappiyam:")
+                rec = records.get(key_id, {})
+                require(type(chapter) is int and chapter == rec.get("chapter_seq") and rec.get("id") == vid,
+                        f"{vid}: grammar chapter or primary unit differs")
+                want = [f"## FRAME {vid} (Tholkappiyam, {rec['iyal']})",
+                        *(f"{i:4} {line}" for i, line in enumerate(rec["tamil"], 1))]
+                require(block == want, f"{path}: {vid} differs from the complete numbered primary Tamil")
+                if chapter not in marks:
+                    source = read_json(bm.THEMES / "tholkappiyam" / f"ch{chapter:03d}.json")
+                    require(source["chapter_no"] == chapter and set(source["verses"]) == set(chapters[chapter]["verses"])
+                            and source["links"] == [] and source["new_concepts"] == [], f"invalid frame chapter {chapter}")
+                    marks[chapter] = source["verses"]
+                require(row["tags"] == {k: marks[chapter][key_id][k] for k in bm.FRAME_FIELDS},
+                        f"{vid}: marker ballot differs from the original chapter")
+                seen.add(key_id)
+    assigned = {c for m in manifests.values() for s in m.get("marker_sessions", [])
+                if s.get("book") == "tholkappiyam" for c in s["chapters"]}
+    require(not assigned or assigned == marks.keys(), "frame packets differ from the assigned marker chapters")
+    require(seen == {vid for chapter in marks for vid in chapters[chapter]["verses"]},
+            "frame packets omit units in their assigned chapters")
+
+
 def rolling_gate(history, number, candidate, records, digests, manifests):
     require(history.is_dir(), f"missing grading history directory {history}")
     receipts = session_receipts(manifests)
@@ -443,6 +535,8 @@ def rolling_gate(history, number, candidate, records, digests, manifests):
             require(not archived, f"{run}: incomplete completed round: {history_result.get('problems', 'missing receipts')}")
             continue
         check_pair(models, prior)
+        if history_result.get("policy") == "tholkappiyam_frame":
+            continue  # The cumulative literary κ has no proposal pairs from a grammar wave.
         rounds.append((finished, 1, run.name, prior, rows, verified_tasks(run, hashes, sessions)))
 
     included, copies, pairs = [], [], []
@@ -614,7 +708,8 @@ def wave32_calibration(root, original_manifests):
 
 
 def wave_gate(root, history_root=None, number=None):
-    result, records, controls, digests = read_round(root)
+    frames = {}
+    result, records, controls, digests = read_round(root, frame_ballots=frames)
     if result["status"] == "incomplete":
         return result
     try:
@@ -622,6 +717,8 @@ def wave_gate(root, history_root=None, number=None):
         require(number is None or number > 0 and named in (None, number),
                 "wave number conflicts with the run name or is not positive")
         number = number or named
+        if frames:
+            require(number is None or number >= 33, "grammar controls require the twice-agreed archive")
         if number is not None and number < 31:
             return result
         manifests = run_models(root)
@@ -631,9 +728,12 @@ def wave_gate(root, history_root=None, number=None):
             if len(sources) == 1 and None not in sources:
                 number = sources.pop()
             else:
-                require(history_root is None and not sources and all(m.get("graders") != PAIR for m in manifests.values()),
+                require(not frames and history_root is None and not sources
+                        and all(m.get("graders") != PAIR for m in manifests.values()),
                         "unidentified wave; supply --wave-number for this audit copy")
                 return result
+        if frames:
+            require(number >= 33, "grammar controls require the twice-agreed archive")
         if number < 31:
             return result
         check_pair(manifests, number)
@@ -651,6 +751,15 @@ def wave_gate(root, history_root=None, number=None):
         result["controls"] = {"total": len(controls), "active": len(active), "retired": len(retired),
                               "retired_links": retired, "original_calibration": result["calibration"]}
         result["calibration"] = calibration_metrics(control_grades(active))
+        if frames:
+            verified_tasks(root, digests, session_receipts(manifests))
+            verify_frame_inputs(root, HISTORY_ROOT if history_root is None else history_root, number, manifests)
+            report, _ = frame_release.decide(frames)
+            result["frame_agreement"] = report["agreement"]
+            passed = all(c["pass"] for c in result["calibration"].values())
+            result["criteria"] = {"controls_each_all_but_one": passed}
+            result["status"] = "pass" if passed else "fail"
+            return result
         del result["criteria"]["pooled_sound_kappa_at_least_0.5"]
         result["criteria"]["controls_each_all_but_one"] = all(c["pass"] for c in result["calibration"].values())
         contested, severe = split_records(records)

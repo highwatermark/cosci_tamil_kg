@@ -232,6 +232,14 @@ def landing():
                     verse_counts[book] = sum(json.loads(line)["type"] == "Verse" for line in nodes if line.strip())
     books = sum(count > 0 for count in verse_counts.values())
     verses = sum(verse_counts.values())
+    grammar_units = index.get("grammar", {}).get("frame_units_by_book", {}).get("tholkappiyam", 0)
+    literary = "literary " if grammar_units else ""
+    grammar_sentence = (f" The Atlas also includes {grammar_units:,} marked Tholkappiyam grammar "
+                        f"unit{'s' if grammar_units != 1 else ''}." if grammar_units else "")
+    if grammar_units:
+        fields = index["grammar"]["frame_fields"]
+        grammar_sentence += (f" The three readers agreed on {fields['published']:,} field values. "
+                             f"The remaining {fields['withheld']:,} are withheld.")
     current = {
         "href": "site/nilai/v4/index.html", "ta": "நிலை", "name": "Nilai v4", "tag": "current",
         "title": "Walks through the graph",
@@ -258,7 +266,8 @@ def landing():
     ]
     tools = [
         {"href": "viz/index.html", "name": "Tamil Corpus Atlas", "ta": "தமிழ்த் தொகுப்பு அட்லஸ்",
-         "body": f"Read the marked verses from {books} books and follow their shared concepts and published literary links across the corpus."},
+         "body": f"Read the marked verses from {books} {literary}books and follow their shared concepts and published literary links across the corpus."
+                 + (" Read the Tholkappiyam’s grammar units alongside their frame tags." if grammar_units else "")},
         {"href": "research-atlas/dist/index.html", "name": "Tamil Research Atlas", "ta": "ஆய்வு அட்லஸ்",
          "body": "The workbench behind the science parallels: blinded Siddhar-and-science comparisons with their controls, sources and a corpus census."},
         {"href": "docs/report/index.html", "name": "How the graph was built", "ta": "முறையியல்",
@@ -279,7 +288,7 @@ def landing():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nilai · நிலை</title>
-<meta name="description" content="Nilai: what two thousand years of Tamil poetry asks of the future, read from a knowledge graph of %(books)d books. Every version, and the tools behind it.">
+<meta name="description" content="Nilai: what two thousand years of Tamil poetry asks of the future, read from a knowledge graph of %(books)d %(literary)sbooks.%(grammar)s Every version, and the tools behind it.">
 <style>
 :root{--wall:#e6e1d8;--col:#efebe4;--ink:#211e1a;--ink2:#4d463d;--accent:#6c4605;--line:#c3b8a6;
   --serif:"Source Serif 4",Georgia,"Times New Roman",serif;--tamil:"Noto Serif Tamil","Tamil Sangam MN","Tamil MN",serif;
@@ -317,7 +326,7 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);font:40
 <main>
 <p class="kick">நிலை · Nilai</p>
 <h1 lang="ta">நிலை</h1>
-<p class="lede">What two thousand years of Tamil poetry asks of the future, read from a knowledge graph of %(books)d books and %(verses)s verses. Here is the current version, every one before it, and the tools the graph was built and checked with.</p>
+<p class="lede">What two thousand years of Tamil poetry asks of the future, read from a knowledge graph of %(books)d %(literary)sbooks and %(verses)s %(units)s.%(grammar)s Here is the current version, every one before it, and the tools the graph was built and checked with.</p>
 <section class="cur">
 <div>
 <p class="kick">%(cdate)s · current</p>
@@ -337,7 +346,9 @@ Modern commentary in copyright is never quoted. Siddha formulas are history, nev
 </main>
 </body>
 </html>
-""" % {"books": books, "verses": f"{verses:,}", "cdate": E(current["date"]), "ctitle": E(current["title"]), "cta": E(current["ta_title"]),
+""" % {"books": books, "verses": f"{verses:,}", "units": "marked verses and reading units" if grammar_units else "verses",
+       "literary": literary, "grammar": grammar_sentence,
+       "cdate": E(current["date"]), "ctitle": E(current["title"]), "cta": E(current["ta_title"]),
        "cbody": E(current["body"]), "chref": E(current["href"]), "cimg": E(current["img"]),
        "earlier": "".join(card(v) for v in earlier), "tools": tool_cards}
     if not (OUT / current["img"]).exists():

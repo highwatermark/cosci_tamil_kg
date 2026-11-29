@@ -1,0 +1,1597 @@
+{
+  "run": "wave36-pilot",
+  "review_kind": "Verified measurements from six collected production ballots",
+  "gate_status": "incomplete",
+  "gate_problems": [
+    "no proposal in the wave key"
+  ],
+  "evidence_sha256": {
+    "models.json": "37a21df89004cb43486e68adf0321ebb78ca3dd1a5ac3d5e4017f852a4a903fb",
+    "blind-inputs.json": "ff853f1dd6314090209d1adfac981597713b88fd43e8faf2b779ddf486caee01",
+    "key.json": "a1a17cc84c778e61cd6ead7c2fbe32b284e585e27c7e33519ac47e98af99639c",
+    "scores.json": "6856b42db45922a7cb528446d5ba6738ebdc5960534cb0802b5179567a80177e",
+    "gate.json": "73eff53ab0694aa3347818d526520b41cd566028f25cd3eb054107b6266f6568",
+    "source-check.txt": "668b0c412a4d49172442468e6aaf49a185ae94106ed377c537e81954c2f8f4fd",
+    "tholkappiyam-source.json": "2d6b0fbd19fc539d3152d7b03c0efe8fe7b1ec0c67b730617fe085b22c64db3c"
+  },
+  "chapter_files_sha256": {
+    "kg/themes/tholkappiyam/ch001.json": "55224b2ff4f9191fdc232e15fde46043a1c4c68280381908dd6ffc68ca444321",
+    "kg/themes/tholkappiyam/ch002.json": "4b89ef22fa496ddbad7434ea7d1f5a6e9876e1a16521ff87040f0f9312b62115",
+    "kg/themes/tholkappiyam/ch024.json": "8ef44c2f27612bde96a9f07a8fdd890f5b5374930da6ceb17ef6d4d4e3ae06b2",
+    "kg/themes/tholkappiyam/ch046.json": "f406f5b840a8ff03d8689032f5263bf32bd2fb70708140c647761f2332acdc18"
+  },
+  "primary_unit_counts_by_chapter": {
+    "1": 1,
+    "2": 17,
+    "24": 21,
+    "46": 20
+  },
+  "primary_sections": {
+    "payiram": 1,
+    "eluttu": 17,
+    "col": 21,
+    "porul": 20
+  },
+  "primary_lines": 136,
+  "uncertain_ids_by_chapter": {
+    "1": [],
+    "2": [
+      "tholkappiyam:eluttu:1:13",
+      "tholkappiyam:eluttu:1:14",
+      "tholkappiyam:eluttu:1:2"
+    ],
+    "24": [
+      "tholkappiyam:col:1:16",
+      "tholkappiyam:col:1:17"
+    ],
+    "46": [
+      "tholkappiyam:porul:1:13",
+      "tholkappiyam:porul:1:17",
+      "tholkappiyam:porul:1:18"
+    ]
+  },
+  "denominator": {
+    "distinct_frame_units": 59,
+    "paired_frame_units": 59,
+    "individual_frame_ballots": {
+      "g1": 59,
+      "g2": 59
+    },
+    "external_unit_judgments": 118,
+    "distinct_literary_controls": 3,
+    "control_grades_by_reader": {
+      "g1": 3,
+      "g2": 3
+    },
+    "literary_proposals": 0,
+    "paired_literary_proposals": 0,
+    "joint_literary_sound_pct": null,
+    "literary_four_grade_kappa": null,
+    "literary_sound_kappa": null
+  },
+  "model_receipts": [
+    {
+      "packet": 1,
+      "role": "g1",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "session_id": "ab9f6efb-7d12-472b-9feb-bda3dba6ad2a",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_1.md": "6da239ba641816615b49acbf1fff58c05bf6c4785ea7e73f42025f2c43b38950"
+      },
+      "graded_file": "graded/packet_1.g1.json",
+      "file_sha256": "96186d7af4b1defc2b14f01f19ba6ae56d83b93b8ce5e6f3603e295918cdf894",
+      "receipt_output_sha256": "96186d7af4b1defc2b14f01f19ba6ae56d83b93b8ce5e6f3603e295918cdf894",
+      "runner_receipt_sha256": "7595fe9502923f1d63a67c86ea5fecdfdf8e2db679df284bb77358d3a5914202",
+      "provider_output_sha256": "06fe7935d6f467dcf676f72c20c3efd2710cc851d7325181818b7f547cf6a5a6",
+      "provider_response_sha256": "ac4f5613903a53fc095639b9ec73efadd8b0c89e5ddd035e390eb2114de17924",
+      "original_provider_answer_verified": true,
+      "uses": [
+        "production"
+      ],
+      "counts": {
+        "links": 1,
+        "frames": 20
+      },
+      "started_utc": "2026-11-29T21:43:28.287749+00:00",
+      "finished_utc": "2026-11-29T21:44:44.647749+00:00",
+      "elapsed_seconds": 76.36
+    },
+    {
+      "packet": 1,
+      "role": "g2",
+      "model": "gemini-4-neon-high",
+      "effort": "high",
+      "session_id": "7f561b46-8892-4910-8bb5-c1e1eb42bdbf",
+      "input_sha256": {
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1",
+        "packet_1.md": "6da239ba641816615b49acbf1fff58c05bf6c4785ea7e73f42025f2c43b38950"
+      },
+      "graded_file": "graded/packet_1.g2.json",
+      "file_sha256": "fa0e387c540d900f3cf75e6685e26b48a26d79e493a15d9d568b2992d757c107",
+      "receipt_output_sha256": "fa0e387c540d900f3cf75e6685e26b48a26d79e493a15d9d568b2992d757c107",
+      "runner_receipt_sha256": "15689dbbc78d780d04134cea967a28fa4934961a5ded57f9842cd58eb6bf7b70",
+      "provider_output_sha256": "c76fd5f4a7df49ed5e38c9decd7075434c8d897f114325f879d95c503c919aa2",
+      "provider_response_sha256": "95696b9242f672c4898dbca6f050b9c265fd81a854c23ef90b3ac091732fb3f6",
+      "original_provider_answer_verified": true,
+      "uses": [
+        "production"
+      ],
+      "counts": {
+        "links": 1,
+        "frames": 20
+      },
+      "started_utc": "2026-11-29T21:43:30.060564+00:00",
+      "finished_utc": "2026-11-29T21:46:15.128564+00:00",
+      "elapsed_seconds": 165.068
+    },
+    {
+      "packet": 2,
+      "role": "g1",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "session_id": "bebf890c-8cb7-4e6e-a71e-d315c4d6312b",
+      "input_sha256": {
+        "packet_2.md": "c0dd07c0dd8fedcdf2519255cf5c05b6f32fc203b2db14306cc6bf7a103772af",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "graded_file": "graded/packet_2.g1.json",
+      "file_sha256": "f118275d73a23293d5be35fa9bfdfc8411b15e611eae88daa3cb001440ca3ab7",
+      "receipt_output_sha256": "f118275d73a23293d5be35fa9bfdfc8411b15e611eae88daa3cb001440ca3ab7",
+      "runner_receipt_sha256": "5136d92bfc73ef147457db1d0d6c3bc0d8327e705884ee91aab84c35eeeaa543",
+      "provider_output_sha256": "e7e37ee5cdce4a1b5388ac05bf33c67e9c22b39699ea79f136600b89e8b54f1a",
+      "provider_response_sha256": "5d5558ff20b322d716773725f532270832640deba4b29a4d0a48b54408c7dce9",
+      "original_provider_answer_verified": true,
+      "uses": [
+        "production"
+      ],
+      "counts": {
+        "links": 1,
+        "frames": 20
+      },
+      "started_utc": "2026-11-29T21:43:28.287726+00:00",
+      "finished_utc": "2026-11-29T21:44:56.514726+00:00",
+      "elapsed_seconds": 88.227
+    },
+    {
+      "packet": 2,
+      "role": "g2",
+      "model": "gemini-4-neon-high",
+      "effort": "high",
+      "session_id": "784a71c8-a14d-418b-b2a4-93a1ef948c6e",
+      "input_sha256": {
+        "packet_2.md": "c0dd07c0dd8fedcdf2519255cf5c05b6f32fc203b2db14306cc6bf7a103772af",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "graded_file": "graded/packet_2.g2.json",
+      "file_sha256": "9b3984e47ef9e77d7fb052e133601a65ebf7f99c99cbaef1503c2630e9ef44c7",
+      "receipt_output_sha256": "9b3984e47ef9e77d7fb052e133601a65ebf7f99c99cbaef1503c2630e9ef44c7",
+      "runner_receipt_sha256": "c8e05f1448bef12dbbb0cdda7c3d8887a903aad200f7ec1207524a9f0847ea5c",
+      "provider_output_sha256": "59ee9097263889ba67d4e11ec1ae59c62372bf1a3db4525f1669eada8e67cde2",
+      "provider_response_sha256": "b88a6aff7137a6cb378a72fe1bddcdaea7afc305d09491b1d2e01ad3b96c01fd",
+      "original_provider_answer_verified": true,
+      "uses": [
+        "production"
+      ],
+      "counts": {
+        "links": 1,
+        "frames": 20
+      },
+      "started_utc": "2026-11-29T21:43:30.060275+00:00",
+      "finished_utc": "2026-11-29T21:47:26.232275+00:00",
+      "elapsed_seconds": 236.172
+    },
+    {
+      "packet": 3,
+      "role": "g1",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "session_id": "02486a3d-4a4f-4a86-836b-3ef0b172893b",
+      "input_sha256": {
+        "packet_3.md": "5030c05469ad1932601cd3e977220857168a255f3ab8f93d9d234d3e12e093d0",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "graded_file": "graded/packet_3.g1.json",
+      "file_sha256": "d1d22d8e2c43d3b1df5309510631b746909e40c7e6371e024bc92fc64cc47a2a",
+      "receipt_output_sha256": "d1d22d8e2c43d3b1df5309510631b746909e40c7e6371e024bc92fc64cc47a2a",
+      "runner_receipt_sha256": "e7c736530ec537f12d06803c27bf2dad0f7497ad56bd338657d4ceb71404619a",
+      "provider_output_sha256": "d65296d429c98704e0a2a3bdc52c0002e99065e7b28bc9bccd1d726106aa3e80",
+      "provider_response_sha256": "7e7c1ca68d001ba3059c831cd996cded30b9b3e7fcdb4a37306306a1494073c2",
+      "original_provider_answer_verified": true,
+      "uses": [
+        "production"
+      ],
+      "counts": {
+        "links": 1,
+        "frames": 19
+      },
+      "started_utc": "2026-11-29T21:43:28.287752+00:00",
+      "finished_utc": "2026-11-29T21:44:50.755752+00:00",
+      "elapsed_seconds": 82.468
+    },
+    {
+      "packet": 3,
+      "role": "g2",
+      "model": "gemini-4-neon-high",
+      "effort": "high",
+      "session_id": "b2772b47-be18-4227-8ccf-84d43c6cc065",
+      "input_sha256": {
+        "packet_3.md": "5030c05469ad1932601cd3e977220857168a255f3ab8f93d9d234d3e12e093d0",
+        "tholkappiyam-grader-brief.md": "53fd65a82c6eb62224b2ab1f148f0354cd8e824349bbaec2e02fed0bed71ebf1"
+      },
+      "graded_file": "graded/packet_3.g2.json",
+      "file_sha256": "74771b628cc6d098f1e781d0903a4b401a5ed01496813caf624e1f0d97632791",
+      "receipt_output_sha256": "74771b628cc6d098f1e781d0903a4b401a5ed01496813caf624e1f0d97632791",
+      "runner_receipt_sha256": "b5270ca22fbe1fe089398ce82396ac49016b48026a997443d04bfdd1b2a05376",
+      "provider_output_sha256": "ecbe9034a3074b34ea4def827e617f6345353d86536f7b92603b1b4de6b5f976",
+      "provider_response_sha256": "d119f1cc0bd629758d6cd06b6c16f0421f95d6ce47afdccfd6348229b3164119",
+      "original_provider_answer_verified": true,
+      "uses": [
+        "production"
+      ],
+      "counts": {
+        "links": 1,
+        "frames": 19
+      },
+      "started_utc": "2026-11-29T21:43:30.060313+00:00",
+      "finished_utc": "2026-11-29T21:46:12.118313+00:00",
+      "elapsed_seconds": 162.058
+    }
+  ],
+  "timing": {
+    "marking_started_utc": "2026-11-29T21:40:26.750731+00:00",
+    "first_grader_started_utc": "2026-11-29T21:43:28.287726+00:00",
+    "last_grader_finished_utc": "2026-11-29T21:47:26.232275+00:00",
+    "scores_utc": "2026-11-29T21:47:52.068012+00:00",
+    "gate_utc": "2026-11-29T21:47:52.125253+00:00",
+    "gate_exit_code": 2,
+    "grader_wall_seconds": 237.945,
+    "seconds_from_marking_start_to_last_ballot": 419.482,
+    "seconds_from_marking_start_to_scores": 445.317
+  },
+  "literary_controls": [
+    {
+      "packet": 1,
+      "part_a_order": 1,
+      "block_sha256": "aeef71c6625cf2503b079cbf484a21663a54e0221749a83e0cca280bbb545ef8",
+      "agreed_source": "wave31-retry + wave31-regrade",
+      "exact_match": {
+        "g1": true,
+        "g2": true
+      }
+    },
+    {
+      "packet": 2,
+      "part_a_order": 1,
+      "block_sha256": "57bca80304b34539369decda58c9b96330703bb3d67478fffd51cdbee56d969c",
+      "agreed_source": "wave31-retry + wave31-regrade",
+      "exact_match": {
+        "g1": true,
+        "g2": true
+      }
+    },
+    {
+      "packet": 3,
+      "part_a_order": 1,
+      "block_sha256": "1185e7db61be28df83d543f4624aa7c11a2cfd512f6a3f69e3ac52ed1ffe5d14",
+      "agreed_source": "wave31-retry + wave31-regrade",
+      "exact_match": {
+        "g1": true,
+        "g2": true
+      }
+    }
+  ],
+  "calibration": {
+    "g1": {
+      "n": 3,
+      "exact": 3,
+      "sound_agree": 3
+    },
+    "g2": {
+      "n": 3,
+      "exact": 3,
+      "sound_agree": 3
+    }
+  },
+  "categorical_counts_by_reader": {
+    "akam_puram": {
+      "marker": {
+        "neither": 58,
+        "puram": 1
+      },
+      "g1": {
+        "neither": 58,
+        "puram": 1
+      },
+      "g2": {
+        "neither": 58,
+        "puram": 1
+      }
+    },
+    "frame_fit": {
+      "marker": {
+        "none": 58,
+        "native": 1
+      },
+      "g1": {
+        "none": 58,
+        "extended": 1
+      },
+      "g2": {
+        "none": 58,
+        "extended": 1
+      }
+    },
+    "thinai": {
+      "marker": {
+        "null": 58,
+        "paadaan": 1
+      },
+      "g1": {
+        "null": 58,
+        "paadaan": 1
+      },
+      "g2": {
+        "null": 58,
+        "paadaan": 1
+      }
+    },
+    "uri": {
+      "marker": {
+        "null": 59
+      },
+      "g1": {
+        "null": 59
+      },
+      "g2": {
+        "null": 59
+      }
+    },
+    "uyir_mey": {
+      "marker": {
+        "absent": 59
+      },
+      "g1": {
+        "absent": 59
+      },
+      "g2": {
+        "absent": 59
+      }
+    },
+    "meyppadu_first": {
+      "marker": {
+        "none": 59
+      },
+      "g1": {
+        "none": 58,
+        "perumitham": 1
+      },
+      "g2": {
+        "none": 58,
+        "perumitham": 1
+      }
+    },
+    "mutal_present": {
+      "marker": {
+        "no": 58,
+        "yes": 1
+      },
+      "g1": {
+        "no": 59
+      },
+      "g2": {
+        "no": 58,
+        "yes": 1
+      }
+    },
+    "mutal_negated": {
+      "marker": {
+        "no": 59
+      },
+      "g1": {
+        "no": 59
+      },
+      "g2": {
+        "no": 59
+      }
+    },
+    "karu_present": {
+      "marker": {
+        "no": 59
+      },
+      "g1": {
+        "no": 59
+      },
+      "g2": {
+        "no": 59
+      }
+    },
+    "iraicchi_present": {
+      "marker": {
+        "no": 59
+      },
+      "g1": {
+        "no": 59
+      },
+      "g2": {
+        "no": 59
+      }
+    },
+    "kurippu_present": {
+      "marker": {
+        "no": 59
+      },
+      "g1": {
+        "no": 59
+      },
+      "g2": {
+        "no": 59
+      }
+    },
+    "ullurai_present": {
+      "marker": {
+        "no": 59
+      },
+      "g1": {
+        "no": 59
+      },
+      "g2": {
+        "no": 59
+      }
+    },
+    "has_comparison": {
+      "marker": {
+        "no": 56,
+        "yes": 3
+      },
+      "g1": {
+        "no": 57,
+        "yes": 2
+      },
+      "g2": {
+        "no": 58,
+        "yes": 1
+      }
+    }
+  },
+  "frame_agreement": {
+    "marker|g1": {
+      "n": 59,
+      "categorical": {
+        "akam_puram": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": false,
+          "kappa": 1.0
+        },
+        "frame_fit": {
+          "agree": 58,
+          "n": 59,
+          "disagreements": [
+            "tholkappiyam:payiram"
+          ],
+          "constant": false,
+          "kappa": 0.49572649572649735
+        },
+        "thinai": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": false,
+          "kappa": 1.0
+        },
+        "uri": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "uyir_mey": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "meyppadu_first": {
+          "agree": 58,
+          "n": 59,
+          "disagreements": [
+            "tholkappiyam:payiram"
+          ],
+          "constant": false,
+          "kappa": 0.0
+        },
+        "mutal_present": {
+          "agree": 58,
+          "n": 59,
+          "disagreements": [
+            "tholkappiyam:payiram"
+          ],
+          "constant": false,
+          "kappa": 0.0
+        },
+        "mutal_negated": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "karu_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "iraicchi_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "kurippu_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "ullurai_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "has_comparison": {
+          "agree": 58,
+          "n": 59,
+          "disagreements": [
+            "tholkappiyam:porul:1:18"
+          ],
+          "constant": false,
+          "kappa": 0.7915194346289757
+        }
+      },
+      "sets": {
+        "meyppadu": {
+          "n": 59,
+          "both_empty": 58,
+          "at_least_one_nonempty": 1,
+          "overlap_on_nonempty": 0,
+          "mean_jaccard": 0.9830508474576272,
+          "overlap": 0.9830508474576272,
+          "mean_jaccard_on_nonempty": 0.0
+        },
+        "meyppadu_cause": {
+          "n": 59,
+          "both_empty": 58,
+          "at_least_one_nonempty": 1,
+          "overlap_on_nonempty": 0,
+          "mean_jaccard": 0.9830508474576272,
+          "overlap": 0.9830508474576272,
+          "mean_jaccard_on_nonempty": 0.0
+        },
+        "other_states": {
+          "n": 59,
+          "both_empty": 59,
+          "at_least_one_nonempty": 0,
+          "overlap_on_nonempty": 0,
+          "mean_jaccard": 1.0,
+          "overlap": 1.0,
+          "mean_jaccard_on_nonempty": null
+        },
+        "comparison_bases": {
+          "n": 59,
+          "both_empty": 56,
+          "at_least_one_nonempty": 3,
+          "overlap_on_nonempty": 1,
+          "mean_jaccard": 0.9661016949152542,
+          "overlap": 0.9661016949152542,
+          "mean_jaccard_on_nonempty": 0.3333333333333333
+        },
+        "comparison_types": {
+          "n": 59,
+          "both_empty": 56,
+          "at_least_one_nonempty": 3,
+          "overlap_on_nonempty": 2,
+          "mean_jaccard": 0.9830508474576272,
+          "overlap": 0.9830508474576272,
+          "mean_jaccard_on_nonempty": 0.6666666666666666
+        }
+      }
+    },
+    "marker|g2": {
+      "n": 59,
+      "categorical": {
+        "akam_puram": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": false,
+          "kappa": 1.0
+        },
+        "frame_fit": {
+          "agree": 58,
+          "n": 59,
+          "disagreements": [
+            "tholkappiyam:payiram"
+          ],
+          "constant": false,
+          "kappa": 0.49572649572649735
+        },
+        "thinai": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": false,
+          "kappa": 1.0
+        },
+        "uri": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "uyir_mey": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "meyppadu_first": {
+          "agree": 58,
+          "n": 59,
+          "disagreements": [
+            "tholkappiyam:payiram"
+          ],
+          "constant": false,
+          "kappa": 0.0
+        },
+        "mutal_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": false,
+          "kappa": 1.0
+        },
+        "mutal_negated": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "karu_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "iraicchi_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "kurippu_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "ullurai_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "has_comparison": {
+          "agree": 57,
+          "n": 59,
+          "disagreements": [
+            "tholkappiyam:eluttu:1:7",
+            "tholkappiyam:porul:1:18"
+          ],
+          "constant": false,
+          "kappa": 0.4869565217391303
+        }
+      },
+      "sets": {
+        "meyppadu": {
+          "n": 59,
+          "both_empty": 58,
+          "at_least_one_nonempty": 1,
+          "overlap_on_nonempty": 0,
+          "mean_jaccard": 0.9830508474576272,
+          "overlap": 0.9830508474576272,
+          "mean_jaccard_on_nonempty": 0.0
+        },
+        "meyppadu_cause": {
+          "n": 59,
+          "both_empty": 58,
+          "at_least_one_nonempty": 1,
+          "overlap_on_nonempty": 0,
+          "mean_jaccard": 0.9830508474576272,
+          "overlap": 0.9830508474576272,
+          "mean_jaccard_on_nonempty": 0.0
+        },
+        "other_states": {
+          "n": 59,
+          "both_empty": 58,
+          "at_least_one_nonempty": 1,
+          "overlap_on_nonempty": 0,
+          "mean_jaccard": 0.9830508474576272,
+          "overlap": 0.9830508474576272,
+          "mean_jaccard_on_nonempty": 0.0
+        },
+        "comparison_bases": {
+          "n": 59,
+          "both_empty": 56,
+          "at_least_one_nonempty": 3,
+          "overlap_on_nonempty": 0,
+          "mean_jaccard": 0.9491525423728814,
+          "overlap": 0.9491525423728814,
+          "mean_jaccard_on_nonempty": 0.0
+        },
+        "comparison_types": {
+          "n": 59,
+          "both_empty": 56,
+          "at_least_one_nonempty": 3,
+          "overlap_on_nonempty": 1,
+          "mean_jaccard": 0.9661016949152542,
+          "overlap": 0.9661016949152542,
+          "mean_jaccard_on_nonempty": 0.3333333333333333
+        }
+      }
+    },
+    "g1|g2": {
+      "n": 59,
+      "categorical": {
+        "akam_puram": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": false,
+          "kappa": 1.0
+        },
+        "frame_fit": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": false,
+          "kappa": 1.0
+        },
+        "thinai": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": false,
+          "kappa": 1.0
+        },
+        "uri": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "uyir_mey": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "meyppadu_first": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": false,
+          "kappa": 1.0
+        },
+        "mutal_present": {
+          "agree": 58,
+          "n": 59,
+          "disagreements": [
+            "tholkappiyam:payiram"
+          ],
+          "constant": false,
+          "kappa": 0.0
+        },
+        "mutal_negated": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "karu_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "iraicchi_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "kurippu_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "ullurai_present": {
+          "agree": 59,
+          "n": 59,
+          "disagreements": [],
+          "constant": true,
+          "kappa": 1.0
+        },
+        "has_comparison": {
+          "agree": 58,
+          "n": 59,
+          "disagreements": [
+            "tholkappiyam:eluttu:1:7"
+          ],
+          "constant": false,
+          "kappa": 0.658959537572255
+        }
+      },
+      "sets": {
+        "meyppadu": {
+          "n": 59,
+          "both_empty": 58,
+          "at_least_one_nonempty": 1,
+          "overlap_on_nonempty": 1,
+          "mean_jaccard": 1.0,
+          "overlap": 1.0,
+          "mean_jaccard_on_nonempty": 1.0
+        },
+        "meyppadu_cause": {
+          "n": 59,
+          "both_empty": 58,
+          "at_least_one_nonempty": 1,
+          "overlap_on_nonempty": 1,
+          "mean_jaccard": 1.0,
+          "overlap": 1.0,
+          "mean_jaccard_on_nonempty": 1.0
+        },
+        "other_states": {
+          "n": 59,
+          "both_empty": 58,
+          "at_least_one_nonempty": 1,
+          "overlap_on_nonempty": 0,
+          "mean_jaccard": 0.9830508474576272,
+          "overlap": 0.9830508474576272,
+          "mean_jaccard_on_nonempty": 0.0
+        },
+        "comparison_bases": {
+          "n": 59,
+          "both_empty": 57,
+          "at_least_one_nonempty": 2,
+          "overlap_on_nonempty": 1,
+          "mean_jaccard": 0.9830508474576272,
+          "overlap": 0.9830508474576272,
+          "mean_jaccard_on_nonempty": 0.5
+        },
+        "comparison_types": {
+          "n": 59,
+          "both_empty": 57,
+          "at_least_one_nonempty": 2,
+          "overlap_on_nonempty": 1,
+          "mean_jaccard": 0.9830508474576272,
+          "overlap": 0.9830508474576272,
+          "mean_jaccard_on_nonempty": 0.5
+        }
+      }
+    }
+  },
+  "comparison_markers": {
+    "proposer": {
+      "match": 1,
+      "mismatch": 2,
+      "none": 0,
+      "unlisted": 1
+    },
+    "g1": {
+      "match": 1,
+      "mismatch": 1,
+      "none": 0,
+      "unlisted": 0
+    },
+    "g2": {
+      "match": 0,
+      "mismatch": 0,
+      "none": 0,
+      "unlisted": 1
+    }
+  },
+  "unit_coordinates": {
+    "tholkappiyam:eluttu:1:15": {
+      "chapter": 2,
+      "packet": 1,
+      "part_b_order": 1,
+      "edition_body_lines": [
+        108
+      ]
+    },
+    "tholkappiyam:porul:1:19": {
+      "chapter": 46,
+      "packet": 1,
+      "part_b_order": 2,
+      "edition_body_lines": [
+        2767
+      ]
+    },
+    "tholkappiyam:col:1:3": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 3,
+      "edition_body_lines": [
+        1581,
+        1582
+      ]
+    },
+    "tholkappiyam:col:1:5": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 4,
+      "edition_body_lines": [
+        1590
+      ]
+    },
+    "tholkappiyam:col:1:19": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 5,
+      "edition_body_lines": [
+        1631
+      ]
+    },
+    "tholkappiyam:eluttu:1:16": {
+      "chapter": 2,
+      "packet": 1,
+      "part_b_order": 6,
+      "edition_body_lines": [
+        110
+      ]
+    },
+    "tholkappiyam:col:1:4": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 7,
+      "edition_body_lines": [
+        1584,
+        1585,
+        1586,
+        1587,
+        1588
+      ]
+    },
+    "tholkappiyam:col:1:2": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 8,
+      "edition_body_lines": [
+        1577,
+        1578,
+        1579
+      ]
+    },
+    "tholkappiyam:col:1:10": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 9,
+      "edition_body_lines": [
+        1604,
+        1605,
+        1606
+      ]
+    },
+    "tholkappiyam:eluttu:1:10": {
+      "chapter": 2,
+      "packet": 1,
+      "part_b_order": 10,
+      "edition_body_lines": [
+        97
+      ]
+    },
+    "tholkappiyam:col:1:7": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 11,
+      "edition_body_lines": [
+        1594,
+        1595,
+        1596
+      ]
+    },
+    "tholkappiyam:eluttu:1:5": {
+      "chapter": 2,
+      "packet": 1,
+      "part_b_order": 12,
+      "edition_body_lines": [
+        83
+      ]
+    },
+    "tholkappiyam:col:1:16": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 13,
+      "edition_body_lines": [
+        1622,
+        1623
+      ]
+    },
+    "tholkappiyam:porul:1:9": {
+      "chapter": 46,
+      "packet": 1,
+      "part_b_order": 14,
+      "edition_body_lines": [
+        2749
+      ]
+    },
+    "tholkappiyam:porul:1:4": {
+      "chapter": 46,
+      "packet": 1,
+      "part_b_order": 15,
+      "edition_body_lines": [
+        2737,
+        2738
+      ]
+    },
+    "tholkappiyam:porul:1:12": {
+      "chapter": 46,
+      "packet": 1,
+      "part_b_order": 16,
+      "edition_body_lines": [
+        2754
+      ]
+    },
+    "tholkappiyam:col:1:17": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 17,
+      "edition_body_lines": [
+        1625,
+        1626
+      ]
+    },
+    "tholkappiyam:eluttu:1:2": {
+      "chapter": 2,
+      "packet": 1,
+      "part_b_order": 18,
+      "edition_body_lines": [
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    "tholkappiyam:col:1:8": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 19,
+      "edition_body_lines": [
+        1598,
+        1599
+      ]
+    },
+    "tholkappiyam:col:1:13": {
+      "chapter": 24,
+      "packet": 1,
+      "part_b_order": 20,
+      "edition_body_lines": [
+        1615
+      ]
+    },
+    "tholkappiyam:porul:1:2": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 1,
+      "edition_body_lines": [
+        2731,
+        2732,
+        2733
+      ]
+    },
+    "tholkappiyam:eluttu:1:4": {
+      "chapter": 2,
+      "packet": 2,
+      "part_b_order": 2,
+      "edition_body_lines": [
+        79,
+        80,
+        81
+      ]
+    },
+    "tholkappiyam:porul:1:20": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 3,
+      "edition_body_lines": [
+        2768,
+        2769,
+        2770
+      ]
+    },
+    "tholkappiyam:porul:1:3": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 4,
+      "edition_body_lines": [
+        2734,
+        2735,
+        2736
+      ]
+    },
+    "tholkappiyam:porul:1:14": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 5,
+      "edition_body_lines": [
+        2757,
+        2758,
+        2759
+      ]
+    },
+    "tholkappiyam:col:1:14": {
+      "chapter": 24,
+      "packet": 2,
+      "part_b_order": 6,
+      "edition_body_lines": [
+        1617
+      ]
+    },
+    "tholkappiyam:porul:1:16": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 7,
+      "edition_body_lines": [
+        2761,
+        2762,
+        2763
+      ]
+    },
+    "tholkappiyam:eluttu:1:11": {
+      "chapter": 2,
+      "packet": 2,
+      "part_b_order": 8,
+      "edition_body_lines": [
+        99
+      ]
+    },
+    "tholkappiyam:col:1:18": {
+      "chapter": 24,
+      "packet": 2,
+      "part_b_order": 9,
+      "edition_body_lines": [
+        1628,
+        1629
+      ]
+    },
+    "tholkappiyam:eluttu:1:12": {
+      "chapter": 2,
+      "packet": 2,
+      "part_b_order": 10,
+      "edition_body_lines": [
+        101
+      ]
+    },
+    "tholkappiyam:eluttu:1:1": {
+      "chapter": 2,
+      "packet": 2,
+      "part_b_order": 11,
+      "edition_body_lines": [
+        64,
+        65,
+        66,
+        67
+      ]
+    },
+    "tholkappiyam:eluttu:1:13": {
+      "chapter": 2,
+      "packet": 2,
+      "part_b_order": 12,
+      "edition_body_lines": [
+        103,
+        104
+      ]
+    },
+    "tholkappiyam:col:1:11": {
+      "chapter": 24,
+      "packet": 2,
+      "part_b_order": 13,
+      "edition_body_lines": [
+        1608,
+        1609,
+        1610
+      ]
+    },
+    "tholkappiyam:porul:1:8": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 14,
+      "edition_body_lines": [
+        2748
+      ]
+    },
+    "tholkappiyam:porul:1:13": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 15,
+      "edition_body_lines": [
+        2755,
+        2756
+      ]
+    },
+    "tholkappiyam:porul:1:7": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 16,
+      "edition_body_lines": [
+        2746,
+        2747
+      ]
+    },
+    "tholkappiyam:porul:1:18": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 17,
+      "edition_body_lines": [
+        2766
+      ]
+    },
+    "tholkappiyam:porul:1:5": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 18,
+      "edition_body_lines": [
+        2739,
+        2740,
+        2741,
+        2742,
+        2743,
+        2744
+      ]
+    },
+    "tholkappiyam:porul:1:10": {
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 19,
+      "edition_body_lines": [
+        2750,
+        2751
+      ]
+    },
+    "tholkappiyam:payiram": {
+      "chapter": 1,
+      "packet": 2,
+      "part_b_order": 20,
+      "edition_body_lines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    },
+    "tholkappiyam:porul:1:6": {
+      "chapter": 46,
+      "packet": 3,
+      "part_b_order": 1,
+      "edition_body_lines": [
+        2745
+      ]
+    },
+    "tholkappiyam:col:1:6": {
+      "chapter": 24,
+      "packet": 3,
+      "part_b_order": 2,
+      "edition_body_lines": [
+        1592
+      ]
+    },
+    "tholkappiyam:col:1:1": {
+      "chapter": 24,
+      "packet": 3,
+      "part_b_order": 3,
+      "edition_body_lines": [
+        1573,
+        1574,
+        1575
+      ]
+    },
+    "tholkappiyam:porul:1:1": {
+      "chapter": 46,
+      "packet": 3,
+      "part_b_order": 4,
+      "edition_body_lines": [
+        2729,
+        2730
+      ]
+    },
+    "tholkappiyam:eluttu:1:17": {
+      "chapter": 2,
+      "packet": 3,
+      "part_b_order": 5,
+      "edition_body_lines": [
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    "tholkappiyam:col:1:21": {
+      "chapter": 24,
+      "packet": 3,
+      "part_b_order": 6,
+      "edition_body_lines": [
+        1635
+      ]
+    },
+    "tholkappiyam:col:1:15": {
+      "chapter": 24,
+      "packet": 3,
+      "part_b_order": 7,
+      "edition_body_lines": [
+        1619,
+        1620
+      ]
+    },
+    "tholkappiyam:col:1:12": {
+      "chapter": 24,
+      "packet": 3,
+      "part_b_order": 8,
+      "edition_body_lines": [
+        1612,
+        1613
+      ]
+    },
+    "tholkappiyam:eluttu:1:6": {
+      "chapter": 2,
+      "packet": 3,
+      "part_b_order": 9,
+      "edition_body_lines": [
+        85,
+        86
+      ]
+    },
+    "tholkappiyam:col:1:20": {
+      "chapter": 24,
+      "packet": 3,
+      "part_b_order": 10,
+      "edition_body_lines": [
+        1633
+      ]
+    },
+    "tholkappiyam:porul:1:11": {
+      "chapter": 46,
+      "packet": 3,
+      "part_b_order": 11,
+      "edition_body_lines": [
+        2752,
+        2753
+      ]
+    },
+    "tholkappiyam:col:1:9": {
+      "chapter": 24,
+      "packet": 3,
+      "part_b_order": 12,
+      "edition_body_lines": [
+        1601,
+        1602
+      ]
+    },
+    "tholkappiyam:porul:1:17": {
+      "chapter": 46,
+      "packet": 3,
+      "part_b_order": 13,
+      "edition_body_lines": [
+        2764,
+        2765
+      ]
+    },
+    "tholkappiyam:eluttu:1:3": {
+      "chapter": 2,
+      "packet": 3,
+      "part_b_order": 14,
+      "edition_body_lines": [
+        74,
+        75,
+        76,
+        77
+      ]
+    },
+    "tholkappiyam:porul:1:15": {
+      "chapter": 46,
+      "packet": 3,
+      "part_b_order": 15,
+      "edition_body_lines": [
+        2760
+      ]
+    },
+    "tholkappiyam:eluttu:1:14": {
+      "chapter": 2,
+      "packet": 3,
+      "part_b_order": 16,
+      "edition_body_lines": [
+        106
+      ]
+    },
+    "tholkappiyam:eluttu:1:8": {
+      "chapter": 2,
+      "packet": 3,
+      "part_b_order": 17,
+      "edition_body_lines": [
+        91,
+        92
+      ]
+    },
+    "tholkappiyam:eluttu:1:9": {
+      "chapter": 2,
+      "packet": 3,
+      "part_b_order": 18,
+      "edition_body_lines": [
+        94,
+        95
+      ]
+    },
+    "tholkappiyam:eluttu:1:7": {
+      "chapter": 2,
+      "packet": 3,
+      "part_b_order": 19,
+      "edition_body_lines": [
+        88,
+        89
+      ]
+    }
+  },
+  "owner_samples": [
+    {
+      "id": "tholkappiyam:payiram",
+      "chapter": 1,
+      "packet": 2,
+      "part_b_order": 20,
+      "edition_body_lines": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "id": "tholkappiyam:eluttu:1:2",
+      "chapter": 2,
+      "packet": 1,
+      "part_b_order": 18,
+      "edition_body_lines": [
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "id": "tholkappiyam:eluttu:1:7",
+      "chapter": 2,
+      "packet": 3,
+      "part_b_order": 19,
+      "edition_body_lines": [
+        88,
+        89
+      ]
+    },
+    {
+      "id": "tholkappiyam:eluttu:1:10",
+      "chapter": 2,
+      "packet": 1,
+      "part_b_order": 10,
+      "edition_body_lines": [
+        97
+      ]
+    },
+    {
+      "id": "tholkappiyam:eluttu:1:15",
+      "chapter": 2,
+      "packet": 1,
+      "part_b_order": 1,
+      "edition_body_lines": [
+        108
+      ]
+    },
+    {
+      "id": "tholkappiyam:col:1:14",
+      "chapter": 24,
+      "packet": 2,
+      "part_b_order": 6,
+      "edition_body_lines": [
+        1617
+      ]
+    },
+    {
+      "id": "tholkappiyam:col:1:18",
+      "chapter": 24,
+      "packet": 2,
+      "part_b_order": 9,
+      "edition_body_lines": [
+        1628,
+        1629
+      ]
+    },
+    {
+      "id": "tholkappiyam:porul:1:4",
+      "chapter": 46,
+      "packet": 1,
+      "part_b_order": 15,
+      "edition_body_lines": [
+        2737,
+        2738
+      ]
+    },
+    {
+      "id": "tholkappiyam:porul:1:14",
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 5,
+      "edition_body_lines": [
+        2757,
+        2758,
+        2759
+      ]
+    },
+    {
+      "id": "tholkappiyam:porul:1:16",
+      "chapter": 46,
+      "packet": 2,
+      "part_b_order": 7,
+      "edition_body_lines": [
+        2761,
+        2762,
+        2763
+      ]
+    }
+  ],
+  "reading_review": "Each provider ballot contains its reader's independent reading of the primary Tamil. The ten sample summaries in docs/astra-progress.md are editorial observations.",
+  "pending": "Owner decision on a grammar release criterion for a wave with zero literary proposals. Apply it to the sealed pilot before any release or later grammar wave."
+}

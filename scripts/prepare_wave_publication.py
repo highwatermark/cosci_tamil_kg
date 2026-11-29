@@ -5,7 +5,7 @@
     python3 -I scripts/prepare_wave_publication.py GRADING_DIR/wave32 --failed-contested [--write]
 
 Default: verify the inputs and existing destinations and report counts. --write
-updates contested/queue.json and installs RUN/publication.json last. Repeating
+updates the appropriate contested queue and installs RUN/publication.json last. Repeating
 the command checks the same evidence. Historical gates and returns stay intact.
 """
 import argparse
@@ -20,7 +20,9 @@ from tempfile import NamedTemporaryFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_wave_gate as gate
+import tholkappiyam_frame_release as frame
 from check_wave_gate import link_id, read_json, require
+from make_sangam_packets import BRIEF
 
 
 def digest(data):
@@ -69,12 +71,13 @@ def packet_blocks(data, links):
     return blocks
 
 
-def read_round(run, session_ids, required_gate='pass', result=None):
+def read_round(run, session_ids, required_gate='pass', result=None, *, frame_ballots=None):
     if result is None:
         result = gate.wave_gate(run, history_root=run.parent)
     require(result['status'] == required_gate,
             f"{run.name}: current gate is {result['status']}: {result.get('problems', result.get('criteria'))}")
-    _, verified, _, hashes = gate.read_round(run)
+    checked, verified, _, hashes = gate.read_round(run, frame_ballots=frame_ballots)
+    require(checked['status'] != 'incomplete', f"{run}: original ballots differ from the gate")
     by_slot = {(row['packet'], row['order']): row for row in verified}
     sessions = production_sessions(run)
     used = set()
@@ -91,7 +94,7 @@ def read_round(run, session_ids, required_gate='pass', result=None):
             packet_file = directory / f'packet_{number}.md'
             packet = packet_file.relative_to(run).as_posix()
             seal = seals[packet_file.name]
-            brief_names = [s for s in seal if re.fullmatch(r'(song|epic|sangam|ethics)-grader-brief\.md', s)]
+            brief_names = [Path(path).name for path in BRIEF.values() if Path(path).name in seal]
             require(len(brief_names) == 1 and set(seal) == {packet_file.name, *brief_names},
                     f'{packet}: expected just the sealed packet and grader brief')
             brief_name, = brief_names
@@ -106,9 +109,13 @@ def read_round(run, session_ids, required_gate='pass', result=None):
             evidence[brief_file.relative_to(run).as_posix()] = seal[brief_name]
             kind = next((r.get('fieldset', 'akam') for r in parts['B']), 'akam')
             if parts['B']:
-                require({'akam':'sangam','narrative':'epic'}.get(kind,kind) == brief,
+                require({'akam':'sangam','narrative':'epic','frame':'tholkappiyam'}.get(kind,kind) == brief,
                         f'{packet}: grader brief differs from field set')
             links = parts['A']
+            if brief == 'tholkappiyam':
+                require(all(row['kind'] == 'calibration' and
+                            all(not row[end].startswith('tholkappiyam:') for end in ('a', 'b')) for row in links),
+                        f'{packet}: grammar Part A must contain literary controls only')
             blocks = packet_blocks(data, links)
             returns = {}
             for role in gate.ROLES:
@@ -146,6 +153,10 @@ def read_round(run, session_ids, required_gate='pass', result=None):
     require(not controls.intersection(rows), f'{run}: a hidden control is also a proposal')
     require(used == set(sessions), f'{run}: unused production sessions')
     require(result['expected']['proposal'] == len(rows), f'{run}: proposal count differs from gate')
+    if result.get('policy') == 'tholkappiyam_frame':
+        files = set(gate.run_models(run)) | {key.parent / 'blind-inputs.json' for key in keys}
+        for path in sorted(files):
+            evidence[path.relative_to(run).as_posix()] = digest(path.read_bytes())
     session_ids.update(used)
     return rows, evidence
 
@@ -188,10 +199,11 @@ def publication(run):
     if number == 31:
         require(run.name == 'wave31-regrade', 'Wave 31 must be published from wave31-regrade')
         runs.insert(0, run.parent / 'wave31-retry')
-    rounds, evidence, sessions = {}, {}, set()
+    rounds, evidence, sessions, frame_ballots = {}, {}, set(), {}
     for directory in runs:
         result = gate.wave_gate(directory, history_root=run.parent)
-        rounds[directory.name], evidence[directory.name] = read_round(directory, sessions, result=result)
+        rounds[directory.name], evidence[directory.name] = read_round(directory, sessions, result=result,
+                                                                     frame_ballots=frame_ballots)
     canonical = rounds[run.name]
     if number == 31:
         original = runs[0].name
@@ -226,7 +238,37 @@ def publication(run):
     if number >= 33 and result['controls']['retired_links']:
         manifest['retired_controls'] = result['controls']['retired_links']
         evidence[run.name]['control-retirements.json'] = hashlib.sha256((run/'control-retirements.json').read_bytes()).hexdigest()
+    if result.get('policy') == 'tholkappiyam_frame':
+        release, withheld = frame.decide(frame_ballots)
+        require(not canonical and release['agreement'] == result['frame_agreement'],
+                'frame decisions differ from the authenticated gate inputs')
+        manifest['frame_release'] = release
+        queue = [dict(wave=number, run=run.name, **row) for row in withheld]
     return manifest, queue
+
+
+def merge_frame_queue(existing, manifest, additions):
+    """Keep every prior frame decision and its notes; a repeated release must reproduce them."""
+    require(isinstance(existing, list), 'frame queue must be a JSON list')
+    units = manifest['frame_release']['units']
+    old_rows, seen = [], set()
+    for row in existing:
+        require(isinstance(row, dict) and set(row) == {'wave', 'run', 'id', 'field', 'values', 'notes'}
+                and type(row['wave']) is int and isinstance(row['run'], str) and isinstance(row['id'], str)
+                and row['field'] in frame.FIELDS and all(isinstance(row[k], dict) and set(row[k]) == set(frame.READERS)
+                                                         for k in ('values', 'notes'))
+                and all(isinstance(note, str) for note in row['notes'].values()), 'malformed frame queue row')
+        slot = (row['id'], row['field'])
+        require(slot not in seen, f'duplicate field in frame queue: {slot}')
+        seen.add(slot)
+        if row['run'] == manifest['run']:
+            old_rows.append(row)
+        else:
+            require(row['id'] not in units, f'frame unit already queued from a different run: {slot}')
+    if old_rows:
+        require(old_rows == additions, 'existing frame queue differs from the three original ballots')
+        return existing
+    return existing + additions
 
 
 def merge_queue(existing, manifest, additions):
@@ -296,7 +338,9 @@ def log_failed(run, write):
     number = gate.wave_number(run.name)
     require(number is not None and number >= 32 and not (run / 'publication.json').exists(),
             'expected an unpublished Wave 32 or later attempt')
-    props, _ = read_round(run, set(), required_gate='fail')
+    result = gate.wave_gate(run, history_root=run.parent)
+    require(result.get('policy') != 'tholkappiyam_frame', '--failed-contested is for literary proposals')
+    props, _ = read_round(run, set(), required_gate='fail', result=result)
     additions = [dict(wave=number, run=run.name, wave_gate='fail', **row, grades={run.name: votes})
                  for _, (row, votes) in sorted(props.items())
                  if {v['grade'] for v in votes.values()} == {'sound', 'weak'}]
@@ -324,12 +368,33 @@ def prepare(run, write=False, failed_contested=False):
         if failed_contested:
             return log_failed(run, write)
         manifest, additions = publication(run)
+        frames = manifest.get('frame_release')
         for other in run.parent.glob('*/publication.json'):
-            if other.parent != run and gate.wave_number(other.parent.name) == manifest['wave']:
+            if other.parent == run:
+                continue
+            if gate.wave_number(other.parent.name) == manifest['wave']:
                 require(read_json(other).get('status') != 'accepted', f'another canonical release exists at {other}')
+            elif frames:
+                previous = read_json(other)
+                if previous.get('status') == 'accepted':
+                    taken = previous.get('frame_release', {}).get('units', {})
+                    require(frames['units'].keys().isdisjoint(taken), f'frame unit already published at {other}')
         path = run / 'publication.json'
         require(not path.exists() or read_json(path) == manifest, f'conflicting existing publication at {path}')
         queue = run.parent / 'contested/queue.json'
+        if frames:
+            frame_queue = run.parent / 'contested/frame-queue.json'
+            existing = read_json(frame_queue) if frame_queue.exists() else []
+            rows = merge_frame_queue(existing, manifest, additions)
+            require(not path.exists() or rows == existing, 'accepted publication is missing its frame queue rows')
+            if write:
+                replace_json(frame_queue, rows)
+                replace_json(path, manifest)
+            agreement = frames['agreement']
+            return dict(wave=manifest['wave'], run=run.name, proposals=0, published=0, contested=0, rejected=0,
+                        queue_size=len(read_json(queue)) if queue.exists() else 0, frame_units=agreement['units'],
+                        frame_published=agreement['published'], frame_withheld=agreement['withheld'],
+                        frame_queue_size=len(rows), written=write)
         rows = merge_queue(read_json(queue) if queue.exists() else [], manifest, additions)
         if write:
             replace_json(queue, rows)

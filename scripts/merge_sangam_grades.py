@@ -244,12 +244,25 @@ def summarise(links, cal_rows):
     }
 
 
+def frame_audit(frame_sources, part_b):
+    """Pool matched presentations; per-unit rows retain agreement without publishing either reading."""
+    pooled = defaultdict(dict)
+    for vid, sources in frame_sources.items():
+        part_b[vid]["pairs"] = score.frame_metrics(sources)["pairs"]
+        if len(sources["proposer"]) > 1:
+            part_b[vid]["grading_runs"] = sorted(sources["proposer"])
+        for who, by_run in sources.items():
+            pooled[who].update({(run, vid): tags for run, tags in by_run.items()})
+    return score.frame_metrics(pooled)
+
+
 def main():
     grades = defaultdict(list)        # (a, b) -> [grade record]
     proposals = {}                    # (a, b) -> (run, key item)
     packet_of = defaultdict(set)      # (a, b) -> {(run, packet)}
     cal_by_packet = defaultdict(list)  # (run, packet) -> [calibration result]
     retags, part_b_other = {}, {}
+    frame_sources = defaultdict(lambda: defaultdict(dict))
     runs = []
     accepted = releases()
     outcomes = defaultdict(lambda: defaultdict(set))
@@ -328,6 +341,16 @@ def main():
                         "graders": {}})
                     r["graders"][f"{run}.{grader}"] = {"ullurai": device_tag(g, "ullurai"),
                                                        "iraicchi": device_tag(g, "iraicchi")}
+                elif k.get("fieldset") == "frame":
+                    vid = k["id"]
+                    unit = part_b_other.setdefault(vid, {"id": vid, "fieldset": "frame",
+                        "run": publication["run"] if publication else run, "graders": 0})
+                    sources = frame_sources[vid]
+                    if run in sources[grader]:
+                        raise ValueError(f"{run}: repeated frame return for {vid} by {grader}")
+                    sources["proposer"][run] = k["tags"]
+                    sources[grader][run] = g
+                    unit["graders"] += 1
                 else:
                     tags = k.get("tags") or {}
                     r = part_b_other.setdefault(k["id"], {"id": k["id"], "fieldset": k.get("fieldset"),
@@ -358,6 +381,7 @@ def main():
                      "graders": {g: provenance["graders"][g] for g in sorted(graded)},
                      "packets": {g: sorted(graded[g]) for g in sorted(graded)},
                      "calibration": out.get("calibration", {}), "agreement": out.get("between_graders", {}),
+                     **({"frame_agreement": out["part_b_frame"]} if "part_b_frame" in out else {}),
                      "problems": problems})
     for r in retags.values():
         for field in ("ullurai", "iraicchi"):
@@ -485,12 +509,17 @@ def main():
                    "the corpus. No Tamil scholar has reviewed this."),
     }
     retag_list = sorted(retags.values(), key=lambda r: r["id"])
-    if any(run.get("brief") == "song" for run in runs):
+    if any(run.get("brief") in ("song", "tholkappiyam") for run in runs):
         summary["run"] = "Blind grading of marked books, all accepted grading runs merged"
         summary["method"] = summary["method"].replace("ethics- or epic-", "ethics-, epic- or song-")
         summary["models"] = {"graders": sorted(by_grader_model), "markers": sorted(set(chapter_models().values()))}
         summary["limits"] = "Model judgments from the Tamil. No Tamil scholar has reviewed this audit."
         summary["retags"]["song_units"] = sum(r["fieldset"] == "song" for r in part_b_other.values())
+    if frame_sources:
+        summary["retags"]["frame_units"] = len(frame_sources)
+        summary["retags"]["frame_agreement"] = frame_audit(frame_sources, part_b_other)
+        summary["method"] += (" For Tholkappiyam the audit reports independent frame-tag agreement "
+                              "for each pair of readers and counts its literary controls under calibration.")
     if accepted:
         summary["publications"] = {
             run: {status: len(states[status]) for status in ("published", "contested", "rejected")}

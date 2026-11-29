@@ -318,6 +318,10 @@ def chapter_inputs(paths, witness, loaded=None):
             raise ValueError("invalid chapter input")
         chapter = int(p.stem[2:])
         obj = json.loads(p.read_text()) if loaded is None else loaded[p]
+        if packets.part_b_kind(book, chapter) == "frame":
+            unit = packets.bm.load_new(book)[1].get(chapter)
+            require(unit is not None and set(obj["verses"]) == set(unit["verses"]),
+                    "incomplete/extra canonical frame units", f"{book}/ch{chapter}")
         for k, v in obj["verses"].items():
             vid = safe_ref(book, k)
             scan_tree(v, (vid,), vid, witness, verse_fields=True)
@@ -387,11 +391,15 @@ def check_header(number, rows, other_books, prefix, markers):
     for section in (a, b):
         require([r["order"] for r in section] == list(range(1, len(section) + 1)), "key item order", where)
     brief = rows[0].get("brief") or packets.brief_of(rows[0]["book"], rows[0]["chapter"])
-    kind = b[0]["fieldset"] if b else None
+    kind = packets.packet_retag_kind(a, b)
     name = packets.PART_B_KEY.get(kind, "poems")
     heading = packets.PART_B_HEAD.get(kind, "POEM")
     topics = {"akam": "ullurai and iraicchi", "ethics": "domain, items, norm and the Pazhamozhi story",
-              "narrative": "claims and echoes", "song": "voice, akam thinai and claims"}
+              "narrative": "claims and echoes", "song": "voice, akam thinai and claims",
+              "frame": "Tholkappiyam frame fields"}
+    if brief == "tholkappiyam":
+        require(all(row["kind"] == "calibration" and all(packets.book_of(row[k]) != "tholkappiyam"
+                    for k in ("a", "b")) for row in a), "ineligible frame Part A item", where)
     expected_markers = []
     if a:
         expected_markers.append((f"# Part A: links ({len(a)})", 0))
@@ -457,6 +465,11 @@ def check_blind(row, block, corpus, kind, shown, witness):
             witness.check(metadata, (vid,), f"{vid}.PartB.metadata")
     title, primary, _, _ = corpus.unit_text(vid)
     require(block[0] == f"## {packets.PART_B_HEAD[kind]} {vid} ({title})", "Part B heading", vid)
+    if kind == "frame":
+        record, _, _, whole = corpus.new_resolve(vid)
+        want = [f"## FRAME {vid} (Tholkappiyam, {record['iyal']})",
+                *(f"{i:4} {line}" for i, line in enumerate(record["tamil"], 1))]
+        require(whole and record["id"] == vid and block == want, "frame differs from the whole primary unit", vid)
     neighbors = []
     if kind == "narrative":
         before, after = corpus.context(vid)

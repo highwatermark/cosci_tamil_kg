@@ -101,6 +101,7 @@ button:focus-visible, input:focus-visible, .row:focus-visible { outline: 2px sol
 .frame { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; font-size: 13.5px; margin: 0; }
 .frame dt { color: var(--muted); }
 .frame dd { margin: 0; }
+.grammar-frame .frame { grid-template-columns: minmax(0, 8em) minmax(0, 1fr); overflow-wrap: anywhere; }
 .ta { font-family: var(--f-tamil); }
 .karu { display: flex; flex-wrap: wrap; gap: 4px; }
 .karu > span, .karu > button { font: inherit; font-size: 12.5px; padding: 1px 7px; border: 1px solid var(--rule); border-radius: 5px; background: var(--paper); color: var(--ink); text-align: left; }
@@ -421,13 +422,14 @@ for (const p of window.KG_PARTS || []) {
 }
 const BOOKS = KG.books;
 for (const b of Object.values(BOOKS)) b.total ??= b.verses;
-const progressOf = b => b.verses < b.total ? `marked ${b.verses.toLocaleString("en")} of ${b.total.toLocaleString("en")}` : "";
+const progressOf = b => b.fs === "frame" || b.verses < b.total ? `marked ${b.verses.toLocaleString("en")} of ${b.total.toLocaleString("en")}` : "";
 const GROUP_ORDER = ["ettuthogai_akam", "kilkanakku_akam", "ettuthogai_puram", "pattupattu", "ettuthogai_devotional",
-  "ethics", "devotional", "thirumurai", "prabandham", "epics_great", "epics_minor", "modern"].filter(g => Object.values(BOOKS).some(m => m.group === g));
+  "ethics", "devotional", "thirumurai", "prabandham", "epics_great", "epics_minor", "modern", "grammar"].filter(g => Object.values(BOOKS).some(m => m.group === g));
+const LITERARY_GROUPS = GROUP_ORDER.filter(g => g !== "grammar");
 const GROUP_SHORT = { ettuthogai_akam: "Ettuthogai akam", kilkanakku_akam: "Kilkanakku akam", ettuthogai_puram: "Ettuthogai puram",
   pattupattu: "Pattupattu", ettuthogai_devotional: "Paripadal", ethics: "Ethics", devotional: "Devotional, mystic",
   epics_great: "Great epics", epics_minor: "Minor epics", thirumurai: "Thirumurai",
-  prabandham: "Prabandham", modern: "Vallalar and Bharathiyar" };
+  prabandham: "Prabandham", modern: "Vallalar and Bharathiyar", grammar: "Grammar" };
 const groupName = g => KG.groups[g]?.name || g;
 const nBooks = Object.keys(BOOKS).length, nGroups = Object.values(KG.groups).filter(g => g.books.length).length;
 document.getElementById("atlas-title").textContent = `Tamil literary knowledge graph, ${nBooks} books in ${nGroups} groups`;
@@ -516,9 +518,12 @@ const shownVerses = () => Object.keys(verses).filter(inBooks);
   const bGraded = bridges.filter(isGraded).length, bOpen = bridges.length - bGraded, open = L.length - graded.length;
   const perGroup = GROUP_ORDER.map(g => [g, Object.values(verses).filter(v => GROUP_OF(v.book) === g).length]);
   const flagged = Object.values(verses).filter(v => v.f).length;
+  const grammarUnits = BOOKS.tholkappiyam?.verses || 0;
+  const frameFields = BOOKS.tholkappiyam?.frame_fields;
   document.getElementById("stats").innerHTML = [
-    `<span class="stat"><b>${BOOK_ORDER.length}</b> books, <b>${fmt(Object.keys(verses).length)}</b> verses and units</span>`,
+    `<span class="stat"><b>${BOOK_ORDER.length}</b> books, <b>${fmt(Object.keys(verses).length - grammarUnits)}</b> ${grammarUnits ? "literary " : ""}verses and units${grammarUnits ? ` and <b>${fmt(grammarUnits)}</b> grammar units` : ""}</span>`,
     ...perGroup.map(([g, n]) => `<span class="stat" title="${esc(groupName(g))}"><b>${fmt(n)}</b> ${esc(GROUP_SHORT[g])}</span>`),
+    ...(frameFields ? [`<span class="stat" id="frame-field-counts">Grammar fields · <b>${fmt(frameFields.published)}</b> published, <b>${fmt(frameFields.withheld)}</b> withheld</span>`] : []),
     `<span class="stat"><b>${Object.keys(KG.concepts).length}</b> shared concepts</span>`,
     `<span class="stat" title="${open ? `${fmt(open)} links not yet graded; the share is of graded links` : "every link graded"}"><b>${fmt(L.length)}</b> links, <b>${fmt(sound)}</b> sound (${Math.round(100 * sound / Math.max(1, graded.length))}% of graded)</span>`,
     `<span class="stat" title="${fmt(bridges.length)} bridges in all${bOpen ? `, ${fmt(bOpen)} not yet graded` : ""}"><b>${fmt(bSound)}</b> of ${fmt(bGraded)} graded bridges between groups sound</span>`,
@@ -631,6 +636,11 @@ function containsMember(verse, number) {
 function findVerse(book, rest) {
   const p = PREFIX[book];
   if (verses[`${p}:${rest}`]) return `${p}:${rest}`;
+  if (book === "tholkappiyam") {
+    const cite = rest.match(/^(eluttu|col|porul):?(\d+)[.:](\d+)$/);
+    const id = cite && `${p}:${cite[1]}:${cite[2]}:${cite[3]}`;
+    return id && verses[id] ? id : null;
+  }
   if (book === "arutpa" && /^\d+$/.test(rest)) {
     arutpaPathigams ??= Object.entries(verses).filter(([, v]) => v.book === book && v.mr);
     const number = Number(rest);
@@ -722,8 +732,12 @@ const pv = (kind, key) => `<button class="pv${isTamil(key) ? " ta" : ""}" data-p
 // Full text: every word must occur; a Latin word must start a word ("war" finds "warrior", not "toward"),
 // a Tamil word may occur anywhere (sandhi joins words). "Quotes" keep a phrase together.
 let HAY = null;
+function frameWords(value) {
+  if (typeof value === "string") return [value];
+  return value && typeof value === "object" ? Object.values(value).flatMap(frameWords) : [];
+}
 const FIELDS = v => [v.r, v.n, v.p, v.t.join(" "), v.ev, (v.cl || []).map(c => c[0]).join(" "),
-  v.dy, v.pl, v.vo, v.af?.situation, v.pm?.[0]];
+  v.dy, v.pl, v.vo, v.af?.situation, v.pm?.[0], ...(v.frame ? [v.nm, v.iyal, ...frameWords(v.frame)] : [])];
 const hay = () => HAY ??= order().map(id => [id, norm(FIELDS(verses[id]).filter(Boolean).join("   "))]);
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 function textMatcher(q) {
@@ -776,6 +790,8 @@ function showResults(q, keep) {
   const namedBook = resolveBook(q);
   const hits = namedBook ? order().filter(id => bookOf(id) === namedBook) : hay().filter(([, h]) => tm.find(h)).map(([id]) => id);
   state.rhits = hits;
+  const noun = BOOKS[namedBook]?.fs === "frame" ? "grammar unit" : (!namedBook && BOOKS.tholkappiyam ? "passage" : "verse");
+  const plural = noun + "s";
   const nq = norm(q), lq = loose(q), piv = [];
   for (const [k, M] of Object.entries(pivots())) for (const [key, e] of M) {
     const nk = norm(key);
@@ -790,16 +806,16 @@ function showResults(q, keep) {
   const byKind = {}; for (const p of piv) (byKind[p[1]] = byKind[p[1]] || []).push(p);
   const top = detail.scrollTop;
   const shown = hits.slice(0, state.rshow);
-  detail.innerHTML = `<div><h2>“${esc(q)}”</h2><div class="sub">${fmt(hits.length)} verse${hits.length === 1 ? "" : "s"} ${namedBook ? `in ${esc(BOOK_NAMES[namedBook])}` : `whose reading, nuance, translation, claims or Tamil text hold ${tm.terms.length > 1 ? "every word" : "it"}`}${piv.length ? `; ${fmt(piv.length)} poet${piv.length === 1 ? "" : "s"}, people, places or things` : ""}${concepts.length ? `; ${concepts.length} concept${concepts.length === 1 ? "" : "s"}` : ""}</div></div>
+  detail.innerHTML = `<div><h2>“${esc(q)}”</h2><div class="sub">${fmt(hits.length)} ${hits.length === 1 ? noun : plural} ${namedBook ? `in ${esc(BOOK_NAMES[namedBook])}` : `whose reading, nuance, translation, claims${BOOKS.tholkappiyam ? ", frame tags" : ""} or Tamil text hold ${tm.terms.length > 1 ? "every word" : "it"}`}${piv.length ? `; ${fmt(piv.length)} poet${piv.length === 1 ? "" : "s"}, people, places or things` : ""}${concepts.length ? `; ${concepts.length} concept${concepts.length === 1 ? "" : "s"}` : ""}</div></div>
     ${nodes.length ? `<div class="block"><div class="k">Themes</div><div class="rgroup">${nodes.slice(0, 10).map(n => `<button class="chip" data-node="${esc(n.id)}"><span class="tm" style="margin:0 4px 0 0">${esc(n.tamil)}</span>${esc(n.name)}</button>`).join("")}</div></div>` : ""}
     ${concepts.length ? `<div class="block"><div class="k">Concepts (${concepts.length})</div><div class="rgroup">${concepts.slice(0, 18).map(conceptChip).join("")}</div></div>` : ""}
     ${Object.keys(PIV_KINDS).filter(k => byKind[k]).map(k => `<div class="block"><div class="k">${PIV_KINDS[k][1]} (${byKind[k].length})</div><div class="rgroup">${byKind[k].slice(0, 16).map(([, , key, n]) =>
       `<button class="chip" data-pivot="${k}|${esc(key)}"><span class="${isTamil(key) ? "ta" : ""}">${esc(key)}</span><span class="tm">${fmt(n)}</span></button>`).join("")}${byKind[k].length > 16 ? `<span class="legend-note">and ${byKind[k].length - 16} more: narrow the search</span>` : ""}</div></div>`).join("")}
-    <div class="block"><div class="vhead"><div class="k" style="margin:0">Verses (${fmt(hits.length)})</div>${hits.length ? `<button class="chip" data-hlset="1">Light them up in All verses</button>` : ""}</div></div>
-    <div class="list">${shown.map(id => verseRow(id, namedBook ? esc(verses[id].r) : snippet(id, tm))).join("") || '<p class="empty">No verse holds every word. Try fewer words, or a Tamil stem.</p>'}${hits.length > shown.length ? `<button class="more" data-rmore="1">Show ${Math.min(50, hits.length - shown.length)} more of ${fmt(hits.length - shown.length)}</button>` : ""}</div>`;
+    <div class="block"><div class="vhead"><div class="k" style="margin:0">${plural[0].toUpperCase() + plural.slice(1)} (${fmt(hits.length)})</div>${hits.length ? `<button class="chip" data-hlset="1">Light them up in All verses</button>` : ""}</div></div>
+    <div class="list">${shown.map(id => verseRow(id, namedBook ? esc(verses[id].r) : snippet(id, tm))).join("") || `<p class="empty">No ${noun} holds every word. Try fewer words, or a Tamil stem.</p>`}${hits.length > shown.length ? `<button class="more" data-rmore="1">Show ${Math.min(50, hits.length - shown.length)} more of ${fmt(hits.length - shown.length)}</button>` : ""}</div>`;
   detail.scrollTop = keep ? top : 0;
   if (!keep) { setHash("q-" + encodeURIComponent(q)); revealDetail(); }
-  searchNote.textContent = `${fmt(hits.length)} verses, ${fmt(piv.length + concepts.length + nodes.length)} other matches: listed ${matchMedia("(max-width: 720px)").matches ? "below" : "on the right"}.`;
+  searchNote.textContent = `${fmt(hits.length)} ${plural}, ${fmt(piv.length + concepts.length + nodes.length)} other matches: listed ${matchMedia("(max-width: 720px)").matches ? "below" : "on the right"}.`;
 }
 function pivotContext(kind, key, id) {
   const v = verses[id];
@@ -854,7 +870,7 @@ function linkPasses(l) {
 
 // Bands, top to bottom: one per group when more than one group is shown, else one per book.
 function bandsOf() {
-  const groups = GROUP_ORDER.filter(g => BOOK_ORDER.some(b => GROUP_OF(b) === g && state.books.has(b)));
+  const groups = LITERARY_GROUPS.filter(g => BOOK_ORDER.some(b => GROUP_OF(b) === g && state.books.has(b)));
   if (groups.length > 1) return { key: d => GROUP_OF(d.book === "both" ? "kural" : d.book), bands: groups, words: groups.map(g => GROUP_SHORT[g]) };
   const books = BOOK_ORDER.filter(b => state.books.has(b));
   return { key: d => d.book, bands: books, words: books.map(b => BOOK_NAMES[b]) };
@@ -934,7 +950,12 @@ function pairCounts() {
 }
 function renderBridges() {
   const grid = document.getElementById("grid"), M = pairCounts();
-  const groups = GROUP_ORDER.filter(g => BOOK_ORDER.some(b => GROUP_OF(b) === g && state.books.has(b)));
+  const groups = LITERARY_GROUPS.filter(g => BOOK_ORDER.some(b => GROUP_OF(b) === g && state.books.has(b)));
+  if (!groups.length) {
+    grid.innerHTML = '<p class="empty">The Tholkappiyam supplies the grammar frame. Select a literary group to see its graded links.</p>';
+    document.getElementById("hint").textContent = "";
+    return;
+  }
   const max = Math.max(1, ...Object.entries(M).filter(([k]) => k.split("|")[0] !== k.split("|")[1]).map(([, c]) => c.sound));
   const sel = state.pair ? [...state.pair].sort().join("|") : null;
   const cellOf = (a, b) => {
@@ -1221,8 +1242,43 @@ function narrativeFrame(v) {
     </dl></div>
     ${claimsAndEchoes(v)}`;
 }
+const FRAME_LABELS = {
+  akam_puram: "Akam / puram", frame_fit: "Frame fit", thinai: "Thinai", thurai: "Thurai",
+  "mutal.nilam": "Mutal · land", "mutal.pozhudu": "Mutal · time", "mutal.negated": "Setting negated",
+  karu: "Karu", uri: "Uri", meyppadu: "Meyppadu", meyppadu_cause: "Causes", other_states: "Other states",
+  "layers.iraicchi.words": "Iraicchi · words", "layers.iraicchi.sense": "Iraicchi · sense",
+  "layers.kurippu.words": "Kurippu · words", "layers.kurippu.sense": "Kurippu · sense",
+  "layers.ullurai.words": "Ullurai · words", "layers.ullurai.tenor": "Ullurai · tenor",
+  "comparisons.vehicle": "Comparison vehicles", "comparisons.tenor": "Comparison tenors",
+  "comparisons.marker": "Comparison markers", "comparisons.basis": "Comparison bases",
+  "comparisons.type": "Comparison types", uyir_mey: "Uyir / mey", note: "Note"
+};
+function grammarFrame(v) {
+  const fields = [], empty = [];
+  for (const [key, label] of Object.entries(FRAME_LABELS)) {
+    if (!Object.hasOwn(v.frame, key)) continue;
+    const value = v.frame[key];
+    const isEmpty = value === null || value === "" || (Array.isArray(value) && value.length === 0);
+    const display = value === null ? "None" : value === "" ? "Empty text" : typeof value === "boolean" ? (value ? "Yes" : "No")
+      : Array.isArray(value) ? (value.length ? value.map(esc).join(", ") : "Empty set") : esc(value);
+    (isEmpty ? empty : fields).push(`<dt data-frame-field="${key}">${label}</dt><dd>${display}</dd>`);
+  }
+  return `<div class="block grammar-frame"><div class="k">Grammar frame</div>
+    <p class="legend-note">A rule can define or illustrate a poetic situation. These fields describe what the passage itself does. Each published value was given by all three readers.</p>
+    <dl class="frame">
+      ${row("Source", `Project Madurai ${esc(v.source)} · ${esc(v.iyal)}`)}
+      ${row("Text", v.kind === "Payiram" ? "Preface (payiram)" : "Numbered rule (nurpa)")}
+      ${row("Marker", esc(markerName(v.mm)))}
+      ${row("Blind frame re-tags", `${esc(v.retag.graders)} · ${esc(v.retag.run)}`)}
+    </dl>
+    <p class="frame-coverage" data-frame-published="${v.retag.published}" data-frame-withheld="${v.retag.withheld}">${v.retag.published} fields published · ${v.retag.withheld} withheld</p>
+    ${fields.length ? `<dl class="frame">${fields.join("")}</dl>` : ""}
+    ${empty.length ? `<details><summary>${empty.length} fields agreed empty</summary><dl class="frame">${empty.join("")}</dl></details>` : ""}
+    </div>`;
+}
 function frameOf(v) {
   const fs = v.fs || BOOKS[v.book].fs;
+  if (fs === "frame") return grammarFrame(v);
   if (fs === "song") return songFrame(v);
   if (fs === "akam" || fs === "puram" || fs === "devotional") return sangamFrame(v);
   if (fs === "ethics") return ethicsFrame(v);
@@ -1243,7 +1299,7 @@ function selectVerse(id, focus) {
   const links = KG.links.filter(l => l.a === id || l.b === id)
     .sort((x, y) => (bookOf(y.a === id ? y.b : y.a) !== v.book) - (bookOf(x.a === id ? x.b : x.a) !== v.book));
   const sci = (KG.sci || {})[id] || [];
-  const flags = [v.x && pill("contested", "commentators differ"), v.u && pill("uncertain", "reading uncertain"), v.f && pill("textflag", "source text to check"), v.mm && pill("weak", "marked by " + markerName(v.mm)), sci.length && pill("sci", "science correspondence")].filter(Boolean).join("");
+  const flags = [v.x && pill("contested", "commentators differ"), v.u && pill("uncertain", "reading uncertain"), v.f && pill("textflag", "source text to check"), !v.frame && v.mm && pill("weak", "marked by " + markerName(v.mm)), sci.length && pill("sci", "science correspondence")].filter(Boolean).join("");
   const DIR = { supports: ["sound", "finding supports the verse's claim"], contradicts: ["forced", "finding contradicts the verse's claim"], neither: ["weak", "bears on it, neither way"] };
   const sciBlock = sci.length ? `<div class="block"><div class="k">Science correspondence (blind-graded; not a confirmation)</div><div class="list">${sci.map(([claim, dir, grade, strength, domain, src, cipher]) =>
     `<div class="sci"><span>${esc(claim)}</span><span>${pill(DIR[dir]?.[0] || "", DIR[dir]?.[1] || dir)} ${pill("", `finding ${strength}`)} ${pill("", domain)} <small style="color:var(--muted)">mean grade ${grade} of 3${cipher ? ", leans on a gloss the Tamil does not fix" : ""}</small></span>${/^https:\/\//.test(src) ? `<a href="${esc(src)}" target="_blank" rel="noopener">source</a>` : ""}</div>`).join("")}</div>
@@ -1253,17 +1309,19 @@ function selectVerse(id, focus) {
     <div><h2>${esc(fullName(id))}</h2><div class="sub"><span style="font-family:var(--f-tamil)">${esc(BOOK_TAMIL[v.book])}</span> · ${esc(groupName(GROUP_OF(v.book)))} · chapter ${ch.num}, <span style="font-family:var(--f-tamil)">${esc(ch.title)}</span> · <span${OWN_PART[v.book] ? ' style="font-family:var(--f-tamil)"' : ""}>${esc(partName(ch))}</span></div></div>
     <p class="tamil">${v.t.map(esc).join("<br>")}</p>
     ${flags ? `<div class="pills">${flags}</div>` : ""}
-    <div class="block"><div class="k">Reading</div><p>${esc(v.r)}</p></div>
+    ${v.frame ? (Object.hasOwn(v, "r") ? `<div class="block" data-frame-field="layers.stated"><div class="k">Stated sense · all three readers agree</div><p>${esc(v.r)}</p></div>`
+        : '<p class="legend-note" data-frame-reading="withheld">The English reading is withheld because the three readers gave different wordings.</p>')
+      : `<div class="block"><div class="k">Reading</div><p>${esc(v.r)}</p></div>`}
     ${v.n ? `<div class="block"><div class="k">Nuance (interpretation)</div><p>${esc(v.n)}</p></div>` : ""}
     ${v.who ? `<div class="block"><div class="k">Poet</div><p>${pv("poet", v.who)}</p></div>` : ""}
     ${frameOf(v)}
     ${sciBlock}
     ${v.p ? `<div class="block"><div class="k">Pope's translation</div><p style="color:var(--muted)">${esc(v.p)}</p></div>` : ""}
-    <div class="block"><div class="k">Concepts</div><div class="pills">${v.c.map(conceptChip).join("")}</div></div>
+    ${v.frame ? "" : `<div class="block"><div class="k">Concepts</div><div class="pills">${v.c.map(conceptChip).join("")}</div></div>`}
     ${v.pos.length ? `<div class="block"><div class="k">What the commentators say</div><div class="list">${v.pos.map(([by, p, q]) =>
       `<div class="pos"><b style="text-transform:capitalize">${esc(by)}</b><span>${esc(p)}</span>${q ? `<q>${esc(q)}</q>` : ""}</div>`).join("")}</div></div>` : ""}
-    <div class="block"><div class="k">Links (${links.length}), other book first</div><div class="list">${links.length ? links.map(l => linkCard(l, id)).join("") : '<p class="empty">No links from this verse.</p>'}</div></div>
-    <div class="block"><div class="k">Chapter theme</div><p style="color:var(--muted)">${esc(ch.theme)}</p></div>`;
+    ${v.frame ? "" : `<div class="block"><div class="k">Links (${links.length}), other book first</div><div class="list">${links.length ? links.map(l => linkCard(l, id)).join("") : '<p class="empty">No links from this verse.</p>'}</div></div>`}
+    ${!v.frame || ch.theme ? `<div class="block"><div class="k">Chapter theme</div><p style="color:var(--muted)">${esc(ch.theme)}</p></div>` : ""}`;
   detail.scrollTop = 0;
   setHash("verse-" + id);
   if (state.view === "concepts") revealDetail();
@@ -1314,9 +1372,10 @@ function showEmpty() {
   detail.innerHTML = `<div class="empty">
     <h2>How to read this</h2>
     <p>${BOOK_ORDER.length} Tamil books are here, read in ${GROUP_ORDER.length} groups (docs/corpus-groups.md): ${GROUP_ORDER.map(g => `<b>${esc(groupName(g))}</b> (${BOOK_ORDER.filter(b => GROUP_OF(b) === g).map(b => esc(BOOK_NAMES[b])).join(", ")})`).join("; ")}.</p>
-    <p>Every verse or reading unit has a reading and up to four shared concepts, and the fields of its group: the Tholkappiyam frame (thinai, speaker, karu, hidden comparisons) for akam, puram and devotional verses; domain, counted things, proverb and historical norms for the ethics works; speaker, agents, event and doctrinal claims (school and stance) for the epics. Each book has its own colour and shape; the Kural and Naladiyar are coloured by part.</p>
+    <p>Every ${BOOKS.tholkappiyam ? "literary " : ""}verse or reading unit has a reading and up to four shared concepts, and the fields of its group: the Tholkappiyam frame (thinai, speaker, karu, hidden comparisons) for akam, puram and devotional verses; domain, counted things, proverb and historical norms for the ethics works; speaker, agents, event and doctrinal claims (school and stance) for the epics. Each book has its own colour and shape; the Kural and Naladiyar are coloured by part.</p>
+    ${BOOKS.tholkappiyam ? "<p>The Grammar group contains the original Tamil of the Tholkappiyam, a stated reading, and the marker’s frame tags. Its numbered rules use edition citations such as <b>tol:porul:1:16</b>. The preface is <b>tol:payiram</b>.</p>" : ""}
     <p><b>All verses</b> shows every verse in rows of ten per chapter. <b>Links</b> draws the links, sound ones only unless you add weak ones. <b>Concepts</b> sorts the shared concepts into categories (the four aims and nine cross-cutting families), with an essence line for each; its <b>Map</b> tab keeps the concept network. Link to a concept with <b>#concept-vaasi</b>. <b>Bridges</b> is a group-by-group matrix of sound links between groups. Search a verse by its book's prefix: <b>nt 12</b>, <b>si 3:40</b>, <b>cc 198</b>, <b>a 12</b>, <b>pp 120</b>, by its book's name (<b>Kalittokai 12</b>), or a bare number for the Kural. Any other words search every verse's reading, nuance and Tamil text, and list the poets, patrons, people, schools, karu and places they name; click one to see all its verses. Link to a verse with <b>#verse-nt:12</b>.</p>
-    <p><b>Trust:</b> every link was graded blind by a separate agent; where graders differed the stricter grade is kept. ${sp(L)}% of graded links are sound; ${sp(bridges)}% of the ${fmt(bridges.filter(isGraded).length)} graded bridges between groups. By group: ${GROUP_ORDER.map(g => `${esc(GROUP_SHORT[g])} ${sp(gl(g))}%`).join(", ")}. The Jain epics marked in wave 6 are weakest: ${sp(jain)}% of their ${fmt(jain.filter(isGraded).length)} graded links are sound, and Sonnet-marked chapters ${wm.sonnet ? Math.round(wm.sonnet.strictest_sound_pct) : "?"}% against ${wm.opus ? Math.round(wm.opus.strictest_sound_pct) : "?"}% for Opus-marked ones. Only the Kural and Naladiyar have commentary here (${COMMENTATOR_NAMES.kural}; ${COMMENTATOR_NAMES.naladiyar}); every other reading is the marking agent's own. No Tamil scholar has reviewed any of this.</p>
+    <p><b>Trust:</b> every link was graded blind by a separate agent; where graders differed the stricter grade is kept. ${sp(L)}% of graded links are sound; ${sp(bridges)}% of the ${fmt(bridges.filter(isGraded).length)} graded bridges between groups. By group: ${LITERARY_GROUPS.map(g => `${esc(GROUP_SHORT[g])} ${sp(gl(g))}%`).join(", ")}. The Jain epics marked in wave 6 are weakest: ${sp(jain)}% of their ${fmt(jain.filter(isGraded).length)} graded links are sound, and Sonnet-marked chapters ${wm.sonnet ? Math.round(wm.sonnet.strictest_sound_pct) : "?"}% against ${wm.opus ? Math.round(wm.opus.strictest_sound_pct) : "?"}% for Opus-marked ones. Only the Kural and Naladiyar have commentary here (${COMMENTATOR_NAMES.kural}; ${COMMENTATOR_NAMES.naladiyar}); every other reading is the marking agent's own. No Tamil scholar has reviewed any of this.</p>
   </div>`;
 }
 
@@ -1424,7 +1483,7 @@ function renderCView() {
   if (!node) { el.innerHTML = '<p class="empty">The concept taxonomy is missing: run scripts/export_viz.py.</p>'; return; }
   const isCat = !PARENT[node.id], cat = PARENT[node.id] || node;
   const g = TAX.groups[node.id] || {}, gmax = Math.max(1, ...Object.values(g));
-  const bars = GROUP_ORDER.map(gr => `<span class="bl" title="${esc(groupName(gr))}">${esc(GROUP_SHORT[gr])}</span><span class="bt"><span style="width:${(100 * (g[gr] || 0) / gmax).toFixed(1)}%"></span></span><span class="bn">${fmt(g[gr] || 0)}</span>`).join("");
+  const bars = LITERARY_GROUPS.map(gr => `<span class="bl" title="${esc(groupName(gr))}">${esc(GROUP_SHORT[gr])}</span><span class="bt"><span style="width:${(100 * (g[gr] || 0) / gmax).toFixed(1)}%"></span></span><span class="bn">${fmt(g[gr] || 0)}</span>`).join("");
   const cmax = Math.max(1, ...conceptsOf(node).map(cn));
   const chip = (c, sec) => `<button class="chip cchip${sec ? " sec" : ""}${state.csel === c ? " on" : ""}" data-concept="${esc(c)}" style="font-size:${(12 + 9 * Math.sqrt(cn(c) / cmax)).toFixed(1)}px" title="${esc(KG.concepts[c].gloss)}${sec ? ` (placed under ${esc(NODE[TAX.placement[c].primary].name)})` : ""}">${esc(c)}<span class="tm">${esc(KG.concepts[c].tamil)}</span><span class="cn">${fmt(cn(c))}</span></button>`;
   const chipsOf = sub => `<div class="cchips">${[...sub.concepts].sort((a, b) => cn(b) - cn(a)).map(c => chip(c)).join("")}${(sub.also || []).map(c => chip(c, true)).join("")}</div>`;

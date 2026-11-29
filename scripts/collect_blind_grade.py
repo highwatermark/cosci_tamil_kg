@@ -23,6 +23,7 @@ from uuid import UUID
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_wave_gate import PART_B_KEY, check_return, packet_keys, read_json, require
+from make_sangam_packets import packet_retag_kind
 from run_blind_grader import MODELS, decode_answer, digest, parse_google
 
 
@@ -64,7 +65,7 @@ def input_and_return(run, folder, receipt):
     links, tags = keyed[packet_number]["A"], keyed[packet_number]["B"]
     kinds = {row.get("fieldset", "akam") for row in tags}
     require(len(kinds) <= 1, "mixed Part B field sets")
-    part_b = PART_B_KEY[next(iter(kinds), "akam")]
+    part_b = PART_B_KEY[packet_retag_kind(links, tags)]
     check_return(output, links, tags, part_b)
     require(receipt["items"] == {"links": len(links), part_b: len(tags)}, "receipt item counts differ")
     return packet_number, output.name, payload

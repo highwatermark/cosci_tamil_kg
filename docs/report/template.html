@@ -173,17 +173,17 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <main>
 <header>
   <div class="eyebrow">Methodology report · cosci_knowledge_graph</div>
-  <h1>Marking, grading and bridging {{books}} Tamil books</h1>
-  <p class="lede">This report describes how the project turned the public-domain Tamil text of {{books}} books into a graded knowledge graph. AI agents mark each chapter against a written brief. Other agents grade every proposed link blind. The lessons from each grading round go back into the briefs. Every number below comes from a file in the repository, named under each figure.</p>
+  <h1>Marking, grading and bridging {{books}} Tamil {{literary}}books</h1>
+  <p class="lede">This report describes how the project turned the public-domain Tamil text of {{books}} {{literary}}books into a graded knowledge graph.{{frame_header}} AI agents mark each chapter against a written brief. Other agents grade every proposed link blind. The lessons from each grading round go back into the briefs. Every number below comes from a file in the repository, named under each figure.</p>
   <p class="meta">Each grading run records its marker and grader models. No Tamil scholar has reviewed the results yet.</p>
 </header>
 
 <section id="summary">
 <h2><span class="no">1</span>Executive summary</h2>
-<p>The project built a knowledge graph over {{books}} Tamil books in {{groups}} groups. Every verse carries the Tamil original and an agent's own reading in English. The audit keeps each proposed link with its blind grades. From Wave 31, the explorer publishes a new link only when both readers grade it sound.</p>
+<p>The project built a knowledge graph over {{books}} Tamil {{literary}}books in {{groups}} groups. Every verse carries the Tamil original and an agent's own reading in English. The audit keeps each proposed link with its blind grades. From Wave 31, the explorer publishes a new link only when both readers grade it sound.</p>
 <div class="kpis">
-  <div class="kpi"><b>{{books}}</b><span>books in {{groups}} groups</span></div>
-  <div class="kpi"><b>{{verses}}</b><span>verses or reading units marked</span></div>
+  <div class="kpi"><b>{{books}}</b><span>{{literary}}books in {{groups}} groups</span></div>
+  <div class="kpi"><b>{{verses}}</b><span>{{literary}}verses or reading units marked</span></div>
   <div class="kpi"><b>{{links}}</b><span>marking-pass links graded blind</span></div>
   <div class="kpi"><b>{{spct}}%</b><span>graded sound (strictest grade kept)</span></div>
   <div class="kpi"><b>{{kap}}</b><span>inter-grader kappa, sound vs not, on {{pairs}} grade pairs</span></div>
@@ -200,12 +200,12 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 <section id="corpus">
 <h2><span class="no">2</span>Corpus</h2>
-<p>The corpus is read in {{groups}} groups. Each group has its own core concerns and its own marking frame. Links are graded within a group and between groups separately, so a bridge can be compared with the baseline of the groups it joins.</p>
+<p>The corpus is read in {{groups}} {{literary}}groups. Each group has its own core concerns and its own marking frame. Links are graded within a group and between groups separately, so a bridge can be compared with the baseline of the groups it joins.</p>
 <div class="tw"><table>
 <thead><tr><th>Group</th><th>Books</th><th class="n">Verses / units</th><th class="n">Links proposed</th></tr></thead>
 <tbody>
 {{CORPUS_ROWS}}
-<tr><td>Grammar</td><td>Tholkappiyam (1,603 nurpas)</td><td class="n">frame</td><td class="n">none</td></tr>
+<tr><td>Grammar</td><td>Tholkappiyam ({{grammar_edition}})</td><td class="n">{{grammar_marked}}</td><td class="n">none</td></tr>
 </tbody></table></div>
 <p>The explorer holds {{all_links}} links, including {{published_marking}} from chapter marking and {{kept}} from the five earlier graphs. The marking audit covers {{links}} proposals in all. There are {{concepts}} shared concepts, after 12 near-duplicates were merged as aliases.</p>
 {{SRC_CORPUS}}
@@ -296,7 +296,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <p>Pooled κ includes every completed Opus–Gemini proposal rating pair from Wave 31 through the named round. A fresh regrade of the same proposal contributes a second observation. A pooled value below 0.5 after 100 pairs flags the pattern for review. Wave 31 admitted only the 24 links both readers accepted in both gradings of the revised marks. The revised rounds exclude the retired banyan-teacher control from their five active controls.</p>
 <p>From Wave 32, a failed round reports its jointly sound proposals and its queued sound/weak splits. Its published count is zero.</p>
 {{WAVE32_CONTROL_HISTORY}}
-<p class="src">The figures come from each run’s <code>gate.json</code> or <code>section4-gate.json</code>, its grader receipts, and its publication decision or archived contested entries. The earlier pair comparison is available in the <a href="wave29-model-comparison.html#opus-neon">Wave 29 report</a>.</p>
+<p class="src">The figures come from each run’s <code>gate.json</code> or <code>section4-gate.json</code>, its grader receipts, and its publication decision or archived contested entries. The earlier pair comparison is available in the <a href="wave29-model-comparison.html#opus-neon">Wave 29 report</a>.</p>{{FRAME_AGREEMENT}}
 </section>
 
 <section id="results">

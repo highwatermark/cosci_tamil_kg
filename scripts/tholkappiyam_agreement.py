@@ -114,7 +114,7 @@ def print_rows(rows, n):
         print(f'  {name:<20} {kind:<4} {a:10.2f} {bs:>14}')
 
 
-def marker_report(label, T):
+def marker_counts(T):
     c = Counter()
     for t in T.values():
         for comp in t.get('comparisons') or []:
@@ -123,6 +123,11 @@ def marker_report(label, T):
                 c[mc] += 1
             else:
                 c['match' if mc == comp.get('basis') else 'mismatch'] += 1
+    return c
+
+
+def marker_report(label, T):
+    c = marker_counts(T)
     tot = c['match'] + c['mismatch']
     share = f'{c["match"] / tot:.2f}' if tot else 'n/a'
     print(f'  {label}: listed-marker comparisons {tot}, class matches basis {c["match"]} ({share}); '
