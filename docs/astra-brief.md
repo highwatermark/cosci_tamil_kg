@@ -404,6 +404,19 @@ Part B for `song` (blind re-tag by graders, to measure agreement on the new fiel
   another model; the owner will decide later how to review and publish it. For Wave 31, the queue holds
   every proposal that any grader graded sound in either run and that is not among the 24. Report the
   queue's size in each wave's progress entry.
+- **Tholkappiyam frame tags: all three must agree (owner's decision, 29 November 2026).** A grammar
+  wave proposes no links, so the joint-sound and κ-floor checks above do not apply to it. Use this rule
+  instead. Treat each frame field of each unit separately. Publish a field's value only when the
+  marker, g1 and g2 give the same value. For a set field, such as the feelings and their causes or the
+  comparison basis and type, all three sets must be equal. An empty value counts as a value. Leave any
+  other field out of the graph. Log it in `kg/themes/sangam_grading/contested/frame-queue.json` with
+  its wave, unit ID, field, the three values and the graders' notes. Do not grade that queue, do not
+  break ties, and do not let two readers outvote the third. A unit with some withheld fields still
+  publishes the fields all three agree on. The wave gate for grammar is the calibration rule alone:
+  each grader must match all controls but one. Report κ and exact agreement for every field, plus the
+  number of fields published and withheld, without blocking on them. Apply this rule to the sealed
+  originals of Wave 36-pilot, verify the pilot and commit it. Then mark the remaining 72 chapters in
+  waves under the same rule.
 
 ---
 
