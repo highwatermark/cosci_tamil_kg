@@ -2,7 +2,7 @@
 
 ## Resume
 
-Wave 29 is the last accepted graph wave. The full [Astra–Sol–Opus comparison](report/wave29-model-comparison.html#opus-full) is ready for the owner’s review. Opus graded all 62 real proposals and all eight controls. On the 31 links accepted by both Astra G1 and Opus, the mixed pair’s sound rate would be 50.0%. The current published graph uses the original Astra grades.
+Wave 29 is the last accepted graph wave. The [Gemini 4 Neon sample](report/wave29-model-comparison.html#gemini-neon) adds one independent Gemini grader on 15 proposals to the existing [Astra–Sol–Opus comparison](report/wave29-model-comparison.html#opus-full). Opus graded all 62 real proposals and all eight controls. On the 31 links accepted by both Astra G1 and Opus, the mixed pair’s sound rate would be 50.0%. The current published graph uses the original Astra grades.
 
 Wave 30, Bharathiyar chapters 1–10, has all 48 poems marked and validated. Four sealed packets hold 31 proposed links, four hidden controls and 48 blind song re-tags. All four Astra G1 returns are checked and saved in `kg/themes/sangam_grading/wave30/graded/` (170,730 tokens total). The owner requested a review of Wave 29 before switching the second grader. Resume with that choice, record the chosen model in Wave 30’s `models.json`, and dispatch only G2 into the prepared two-file folders under `/private/tmp/astra/wave30/`. Collect both sets of returns, run §6.5, update the ledger and commit the wave. Next are Bharathiyar’s national songs, chapters 11–21.
 
@@ -1191,3 +1191,24 @@ These ten readings come from ten distinct proposal sources in the three addition
 10. `arutpa:thani:1:20` — Here stands an establishment of blameless practice called the Nandi hermitage. The poet traces its standing to the grace of the dusk-coloured lord who accepted Vanti's food and ate it.
 
 [Read all five judgments and both Tamil sources](report/wave29-model-comparison.html#readings) · [Grading records and measured token use](../kg/themes/sangam_grading/wave29/opus-comparison/)
+
+### wave29 · Gemini 4 Neon sample
+
+One fresh Gemini 4 Neon High worker graded the same sealed Wave 29 packet 2 used for the initial Opus trial. The Google Antigravity project held the archived brief and packet. Its visible activity covered all 118 lines of the brief and all 964 packet lines. Worker time was 9 minutes (rounded by Antigravity). The five original Astra, Sol and Opus judgments were reused. The Antigravity receipt supplied no per-assignment token total. Astra G2 had used 47,844 Codex tokens on this packet.
+
+Among 15 real proposals, Astra G1 kept 14 sound, each Sol grader kept 12, Opus kept 8 and Gemini kept 10. The stricter Astra G1–Gemini grade was 10 sound, 5 weak, 0 forced, 0 wrong (66.7% sound). Exact calibration was Astra 3/3 and Gemini 3/3. Sound-boundary calibration was Astra 3/3 and Gemini 3/3. Their exact proposal agreement was 11/15, with four-grade κ 0.250 and sound κ 0.250. The Astra–Neon pair cleared the calibration and sound-rate checks and fell below the 0.5 agreement threshold. For ten song re-tags, voice κ was 0.783, thinai κ was undefined, claim-presence κ was 0.600, and school-tag Jaccard was 0.571. The archived briefs and the historical key retain their original wording. Published Wave 29 grades still come from the original Astra pair.
+
+These ten marked readings follow the packet’s ten blind song re-tags in order. The voice alongside each reading is Gemini’s independent assignment.
+
+1. `arutpa:thani:7:11` · poet. The blessing moves from the four Vedas and Hara's twenty-eight Agamas through the wearers of white ash and the four ends of life to rulers exercising justice in every quarter. The poet wishes the adherents of nondual Saiva Siddhanta and those who utter works of grace every good. The final blessing names the poet Muttusami himself.
+2. `arutpa:thani:1:47` · poet. Sanchalan asks what will become of him if he goes back to noisy Chennai for his parents' consent. He compares the errand to a story about someone who went to see a red-eyed fighting tiger in a deep cave, then appeals to the guru who would take him in.
+3. `arutpa:thani:1:116` · other. The ascetics look on Sanchalan with inward delight, and the guru turns his heart towards him. The narrator leaves him settled there, studying the faultless arts and carrying on in this way day after day.
+4. `arutpa:thani:1:77` · other. Sañcalan comes before the dancer and sees both the flower-foot held aloft and the golden flower-foot planted on maya. His eyes cool and the flower within his mind opens at the sight. He bows again and again and calls the dancer the great jewel whose dance brings joy.
+5. `arutpa:thani:2:9` · poet. Among the disciples the poet hears people saying they have had enough and asking to be told about household conduct instead. Others call for a halt, and yet another answer has only a tail getting in. He offers Siva these scraps of pupil talk as specimens of the age.
+6. `arutpa:thani:1:84` · other. With a tongue worn by repeated praise, Sanjalan approaches the lord who granted a sight of his wedding guise. Before Kalyana Sundarar with Sundari, he calls the bridegroom the friend of Sundaran, and his heart grows cool.
+7. `arutpa:thani:2:6` · poet. Some protest that they cannot manage it. A fragment naming the Veda stands beside their account of crying out, of heat that persists even when they drink ghee, and of something aching. The poet turns from their voices to praise the order of Kali with evident irony.
+8. `arutpa:thani:1:95` · other. Back inside for the midday worship, Sanjalan adorns the lord, circles him, bows, praises, dances and sings. He extends his praise to the whole divine retinue before taking leave and going outside, still longing to stay.
+9. `arutpa:thani:1:70` · other. Sañcalan calls Ganapati the first one who breaks obstructions. Compassion bursts a sluice like the musth of a mountain-sized elephant, and the breaking continues within the worshipper as the five-handed lord lifts sorrow, gives joy and breaks through the barrier of maya.
+10. `arutpa:thani:7:2` · other. This single line announces praise of the feet of the sage Chidambara for his care in correcting the Chidambara Puranam.
+
+[Read the 15 link comparisons](report/wave29-model-comparison.html?grade=neon#readings) · [Blind return, scores and provenance](../kg/themes/sangam_grading/wave29/neon-pilot/)

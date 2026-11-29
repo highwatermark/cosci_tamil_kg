@@ -1,0 +1,73 @@
+{
+  "selection": {
+    "wave": 29,
+    "packet": 2,
+    "selected_before_grading": "Same initial sealed packet as the Opus trial. Reuse the existing Astra G1.",
+    "expected_model": "gemini-4-neon",
+    "requested_effort": "high where selectable",
+    "input_sha256": {
+      "packet_2.md": "becefd6208d61aa344b441b0a3930c225f525d8e8a4387a7a033b001823845e8",
+      "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+    },
+    "proposals": 15,
+    "hidden_controls": 3,
+    "retags": 10
+  },
+  "client_observation": {
+    "client": "Google Antigravity desktop",
+    "client_version": "2.36.0",
+    "model_in_grading_conversation": "Gemini 4 Neon High",
+    "single_fresh_grading_assignment": true,
+    "project_root_content_at_dispatch": [
+      "packet_2.md",
+      "song-grader-brief.md"
+    ],
+    "verified_source_inputs": [
+      "song-grader-brief.md",
+      "packet_2.md"
+    ],
+    "visible_file_reads": {
+      "song-grader-brief.md": [
+        [
+          1,
+          118
+        ]
+      ],
+      "packet_2.md": [
+        [
+          1,
+          800
+        ],
+        [
+          1,
+          800
+        ],
+        [
+          1,
+          800
+        ],
+        [
+          801,
+          964
+        ]
+      ]
+    },
+    "output_file": "packet_2.g2.json",
+    "visible_validation_action": "validate packet_2.g2.json against schema",
+    "reported_elapsed": "9 minutes (rounded by Antigravity)",
+    "receipt_links_including_controls": 18,
+    "receipt_songs": 10,
+    "provider_total_tokens": null,
+    "usage_measurement": "No input, output or billable token total was exposed by the assignment receipt. The model selection and rounded completion time were visible in the grading conversation.",
+    "official_model_reference": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  "grade_sha256": "fb68b03d57e4eb93376d12019564a05cc4c2c909a29c86d3c9319d80426e5d00",
+  "frozen_return_sha256": {
+    "Astra G1": "83cd4114734618be0e2e74a1f132a5b8e4b0ef8b8661603e4e83129897de945e",
+    "Astra G2": "1817a17e694bceb3145f97a8cc5cf60994e6a433460564dca72a051f39d0a527",
+    "Sol G1": "4f00a818a4cbc1e0ddd8de66f8d1a0ecacab000c12d99330b043c4480cc56a81",
+    "Sol G2": "02f3cf475eca45e79db3d819dc2e3aa3e237cf1a115768f122b763d7713e8bd1",
+    "Opus 5.5": "ebfa9152007a17370a9d83b0bba9cb928edf510228edbda8e39ee25c46e94e04"
+  },
+  "original_wave_commit": "caa4aa9"
+}
