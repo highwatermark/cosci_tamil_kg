@@ -348,9 +348,18 @@ Part B for `song` (blind re-tag by graders, to measure agreement on the new fiel
   29/62 = 47% of Wave 29's proposals against Astra's 89%). That is the intended effect, not a fault. The
   "Claim no more than the lines show" rule (3.1) is meant to raise it again; report the sound rate per
   wave so its effect is visible.
-- **If a grader cannot run** (the CLI is signed out, a rate limit, a refusal), retry it once, then pause
-  that wave's grading and say so in the progress log. **Never substitute an Astra or other GPT grader**
-  without the owner's approval, and never publish a wave graded by one model only.
+- **Usage limits: wait and resume, do not stop.** When the Claude or Antigravity CLI reports a usage or
+  rate limit (for example Claude's 5-hour limit), that is not a failure. Leave the wave's packets
+  sealed and queued in `<run>/`, note the time and the reset time the client reports (or retry every
+  30 minutes if it gives none), and **keep marking the next wave on Codex meanwhile**. When the limit
+  resets, grade the queued packets oldest wave first, then commit each wave in order once its grading
+  and gate pass. Marking runs on Codex and grading on Claude and Google, so the budgets take turns
+  rather than blocking each other. Never let more than two marked waves wait ungraded: if a third is
+  ready, pause marking until grading catches up. Log each pause and resume in `docs/astra-progress.md`.
+- **If a grader cannot run for any other reason** (the CLI is signed out, a refusal, malformed output
+  twice), retry it once, then pause that wave's grading and say so in the progress log. **Never
+  substitute an Astra or other GPT grader** without the owner's approval, and never publish a wave
+  graded by one model only.
 - Record the model and effort of every marker and grader (Stage 0, step 6) in `<run>/models.json`.
 - **The gate, per wave and per field-set pilot** (3-5 chapters before marking the rest of a new field
   set): pooled sound κ between `g1` and `g2` at least 0.5 over the wave's proposals; each grader on the
@@ -390,8 +399,8 @@ rebuilds, the checks and every commit. Markers and graders are **workers** you s
   Check `claude --help` and `agy --help` for the exact flag names and model ids in the installed
   versions; do not guess them. Confirm each run's model from its own output, and record the run time
   and any token counts each client reports. Run a one-packet smoke test of both before the first
-  wave. All packets of a run can be graded at once (start with 6 concurrent per provider; lower at the
-  first rate-limit error). Copy each `packet_N.<g>.json` back into `<run>/graded/` yourself, and check
+  wave. Run **at most 3 Claude graders and 3 Gemini graders at once**, so a wave's usage spreads out rather
+  than spiking inside one 5-hour window; go lower at the first rate-limit error, never higher. Copy each `packet_N.<g>.json` back into `<run>/graded/` yourself, and check
   it parses and its endpoints match the packet before scoring.
 - **Links across parallel chapters.** A marker can only link to verses already marked. Chapters marked
   in the same wave do not see each other; that is acceptable (later waves link back to them). Do not
