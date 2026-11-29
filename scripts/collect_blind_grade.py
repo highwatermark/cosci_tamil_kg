@@ -9,6 +9,7 @@ RUN/cli-smoke/. With --also-smoke one production file serves both purposes.
 
 import argparse
 from datetime import datetime
+import fcntl
 import hashlib
 import json
 import math
@@ -22,7 +23,7 @@ from uuid import UUID
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_wave_gate import PART_B_KEY, check_return, packet_keys, read_json, require
-from run_blind_grader import MODELS, digest, parse_google
+from run_blind_grader import MODELS, decode_answer, digest, parse_google
 
 
 def sha256(data):
@@ -34,9 +35,7 @@ def normalized_json(value):
 
 
 def canonical_answer(text):
-    body = text.strip()
-    fence = re.fullmatch(r"```(?:json)?\s*\n(.*)\n```", body, re.S)
-    return normalized_json(json.loads(fence[1] if fence else body))
+    return normalized_json(decode_answer(text))
 
 
 def input_and_return(run, folder, receipt):
@@ -264,11 +263,42 @@ def archive(destination, payload, models_path, updated_models):
         raise
 
 
-def collect(run, job, smoke_only=False, also_smoke=False):
+def extract_saved_ballot(job, receipt):
+    """Recover the structured answer from a successful CLI call rejected by the old JSON reader."""
+    require(receipt.get("state") == "failed" and receipt.get("exit_code") == 0
+            and str(receipt.get("error", "")).startswith(("Expecting value:", "Extra data:")),
+            "saved result is not a completed session with a JSON formatting error")
+    raw = job / "logs/result.log"
+    require(digest(raw) == receipt["provider_output_sha256"], "original provider output digest differs")
+    text = (read_json(raw)["result"] if receipt["role"] == "g1" else parse_google(raw)[0]["response"])
+    answer = decode_answer(text)
+    payload = (json.dumps(answer, ensure_ascii=False, indent=2) + "\n").encode()
+    provider_session(receipt, raw, payload)
+    folder = job / "blind"
+    seals = receipt["input_sha256"]
+    packets = [n for n in seals if re.fullmatch(r"packet_[1-9]\d*\.md", n)]
+    require(len(packets) == 1 and len(seals) == 2, "expected the original packet and brief")
+    out = folder / f"{Path(packets[0]).stem}.{receipt['role']}.json"
+    require(not out.is_symlink() and all(p.is_file() and not p.is_symlink() for p in folder.iterdir())
+            and {p.name: digest(p) for p in folder.iterdir() if p != out} == seals,
+            "the original sealed workspace differs")
+    if out.exists():
+        require(out.read_bytes() == payload, "saved result disagrees with the existing output")
+    else:
+        with out.open("xb") as stream:
+            stream.write(payload)
+    return dict(receipt, state="returned", output_sha256=sha256(payload),
+                items={k: len(v) for k, v in answer.items() if isinstance(v, list)})
+
+
+def collect(run, job, smoke_only=False, also_smoke=False, extract_saved=False):
     logs = job / "logs"
     require(all(p.is_file() and not p.is_symlink() for p in (logs / "receipt.json", logs / "result.log")),
             "expected the original runner receipt and CLI output")
     receipt = read_json(logs / "receipt.json")
+    if extract_saved:
+        require(receipt.get("role") in MODELS, "unknown grader role")
+        receipt = extract_saved_ballot(job, receipt)
     require(isinstance(receipt, dict) and receipt.get("state") == "returned" and receipt.get("exit_code") == 0,
             "the grader has not returned successfully")
     require(receipt.get("role") in MODELS, "unknown grader role")
@@ -281,16 +311,24 @@ def collect(run, job, smoke_only=False, also_smoke=False):
                                      "client", "client_version", "started_utc", "input_sha256", "output_sha256",
                                      "provider_output_sha256", "items")}
     entry.update(packet=number, **details)
+    if extract_saved:
+        entry["saved_response_extraction"] = {"original_receipt_sha256": digest(logs / "receipt.json"),
+                                              "format": "one JSON ballot followed by a count summary"}
     uses = ["smoke"] if smoke_only else ["production"]
     if also_smoke:
         uses.append("smoke")
     models_path = run / "models.json"
-    models = read_json(models_path)
-    require(isinstance(models, dict), "models.json must be an object")
-    updated = None
-    if merge_session(models, entry, uses):
-        updated = (json.dumps(models, ensure_ascii=False, indent=2) + "\n").encode()
-    archive(run / ("cli-smoke" if smoke_only else "graded") / filename, payload, models_path, updated)
+    directory = os.open(run, os.O_RDONLY)
+    try:
+        fcntl.flock(directory, fcntl.LOCK_EX)
+        models = read_json(models_path)
+        require(isinstance(models, dict), "models.json must be an object")
+        updated = None
+        if merge_session(models, entry, uses):
+            updated = (json.dumps(models, ensure_ascii=False, indent=2) + "\n").encode()
+        archive(run / ("cli-smoke" if smoke_only else "graded") / filename, payload, models_path, updated)
+    finally:
+        os.close(directory)
     return filename, uses
 
 
@@ -301,9 +339,11 @@ if __name__ == "__main__":
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--smoke-only", action="store_true")
     mode.add_argument("--also-smoke", action="store_true")
+    parser.add_argument("--extract-saved", action="store_true",
+                        help="Read a successful client's original response after a local JSON formatting failure")
     args = parser.parse_args()
     try:
-        filename, uses = collect(args.run, args.job_folder, args.smoke_only, args.also_smoke)
+        filename, uses = collect(args.run, args.job_folder, args.smoke_only, args.also_smoke, args.extract_saved)
     except (OSError, KeyError, TypeError, ValueError) as exc:
         sys.exit(f"Collection failed: {exc}")
     print(f"Verified {filename} ({', '.join(uses)})")

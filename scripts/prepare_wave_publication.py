@@ -2,6 +2,7 @@
 
     python3 -I scripts/prepare_wave_publication.py GRADING_DIR/wave31-regrade [--write]
     python3 -I scripts/prepare_wave_publication.py GRADING_DIR/wave32 [--write]
+    python3 -I scripts/prepare_wave_publication.py GRADING_DIR/wave32 --failed-contested [--write]
 
 Default: verify the inputs and existing destinations and report counts. --write
 updates contested/queue.json and installs RUN/publication.json last. Repeating
@@ -68,9 +69,10 @@ def packet_blocks(data, links):
     return blocks
 
 
-def read_round(run, session_ids):
-    result = gate.wave_gate(run, history_root=run.parent)
-    require(result['status'] == 'pass',
+def read_round(run, session_ids, required_gate='pass', result=None):
+    if result is None:
+        result = gate.wave_gate(run, history_root=run.parent)
+    require(result['status'] == required_gate,
             f"{run.name}: current gate is {result['status']}: {result.get('problems', result.get('criteria'))}")
     _, verified, _, hashes = gate.read_round(run)
     by_slot = {(row['packet'], row['order']): row for row in verified}
@@ -148,6 +150,37 @@ def read_round(run, session_ids):
     return rows, evidence
 
 
+def bind_wave32_calibration(run, result, evidence):
+    """Bind the 83 preserved pairs and the separate qualifying packet to the release."""
+    frozen = read_json(run / 'original-votes.json')
+    original_returns = {path: sha for path, sha in evidence.items() if path.startswith('graded/')}
+    require(original_returns == frozen['original_return_sha256'] and len(original_returns) == 28,
+            'original Wave 32 returns differ from the pre-calibration evidence')
+    require(evidence['key.json'] == frozen['original_key_sha256'] and
+            digest((run / 'blind-inputs.json').read_bytes()) == frozen['original_blind_input_manifest_sha256'],
+            'original Wave 32 input manifest or key changed')
+    hashes = {name: digest((run / name).read_bytes()) for name in
+              ('blind-inputs.json', 'original-votes.json', 'initial-gate.json', 'verified-hold.json')}
+    require(hashes['initial-gate.json'] == frozen['original_gate_sha256'] ==
+            read_json(run / 'verified-hold.json')['gate_sha256'], 'the original Wave 32 gate differs')
+    votes = []
+    for number, parts in sorted(gate.packet_keys(run / 'key.json').items()):
+        for role in gate.ROLES:
+            ballot = read_json(run / 'graded' / f'packet_{number}.{role}.json')['links']
+            votes.extend([number, key['order'], role, vote] for key, vote in zip(parts['A'], ballot)
+                         if key['kind'] == 'proposal')
+    full_hash = digest(json.dumps(votes, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode())
+    require(len(votes) == frozen['individual_proposal_votes'] == 166 and frozen['proposals'] == 83
+            and full_hash == frozen['full_proposal_votes_sha256'], 'Wave 32 proposal votes changed')
+    supplement = result['supplementary_calibration']
+    require(supplement['directory'] == 'calibration-check', 'unexpected Wave 32 calibration directory')
+    evidence.update(hashes)
+    evidence.update(supplement['evidence_sha256'])
+    return {'run': f"{run.name}/{supplement['directory']}", 'minimum_sound_matches': 11,
+            'calibration': supplement['calibration'],
+            'active_original_calibration': result['controls']['active_calibration']}
+
+
 def publication(run):
     number = gate.wave_number(run.name)
     require(number is not None and number >= 31, 'expected the canonical Wave 31 or a later wave directory')
@@ -157,7 +190,8 @@ def publication(run):
         runs.insert(0, run.parent / 'wave31-retry')
     rounds, evidence, sessions = {}, {}, set()
     for directory in runs:
-        rounds[directory.name], evidence[directory.name] = read_round(directory, sessions)
+        result = gate.wave_gate(directory, history_root=run.parent)
+        rounds[directory.name], evidence[directory.name] = read_round(directory, sessions, result=result)
     canonical = rounds[run.name]
     if number == 31:
         original = runs[0].name
@@ -184,6 +218,11 @@ def publication(run):
     if number == 31:
         require(len(canonical) == 47 and len(manifest['published']) == 24,
                 'the specified Wave 31 intersection must publish 24 of 47 proposals')
+    if number == 32:
+        require(run.name == 'wave32' and len(canonical) == 83 and len(manifest['published']) == 49
+                and len(queue) == 18, 'the specified Wave 32 release requires 49 admissions and 18 splits of 83')
+        manifest['supplementary_calibration'] = bind_wave32_calibration(run, result, evidence[run.name])
+        manifest['retired_controls'] = result['controls']['retired_links']
     return manifest, queue
 
 
@@ -197,6 +236,20 @@ def merge_queue(existing, manifest, additions):
         require(isinstance(old, dict) and all(isinstance(old.get(k), str) and old[k] for k in ('a','b','type','run'))
                 and type(old.get('wave')) is int, 'malformed existing queue row')
         lid = link_id(old)
+        if old.get('wave_gate') == 'fail' and old['wave'] >= 32:
+            # Independent attempts keep their original ballots and reasons. On admission
+            # of the very same run only its queue status may change.
+            if old['run'] != manifest['run']:
+                merged.append(old)
+                continue
+            new = current.get(lid)
+            require(new and old == dict(new, wave_gate='fail'), f'changed failed-run evidence at {lid}')
+            require(lid not in seen, f'duplicate queued link {lid}')
+            seen.add(lid)
+            if not placed:
+                merged.extend(additions)
+                placed = True
+            continue
         require(lid not in seen, f'duplicate queued link {lid}')
         seen.add(lid)
         if old['wave'] != manifest['wave']:
@@ -236,12 +289,37 @@ def replace_json(path, value):
             staged.unlink(missing_ok=True)
 
 
-def prepare(run, write=False):
+def log_failed(run, write):
+    number = gate.wave_number(run.name)
+    require(number is not None and number >= 32 and not (run / 'publication.json').exists(),
+            'expected an unpublished Wave 32 or later attempt')
+    props, _ = read_round(run, set(), required_gate='fail')
+    additions = [dict(wave=number, run=run.name, wave_gate='fail', **row, grades={run.name: votes})
+                 for _, (row, votes) in sorted(props.items())
+                 if {v['grade'] for v in votes.values()} == {'sound', 'weak'}]
+    queue = run.parent / 'contested/queue.json'
+    rows = read_json(queue) if queue.exists() else []
+    archive = run / 'contested.json'
+    require(not archive.exists() or read_json(archive) == additions, 'changed archived contested evidence')
+    existing = [r for r in rows if r.get('run') == run.name]
+    require(not existing or existing == additions, 'changed queued evidence for this failed attempt')
+    if not existing:
+        rows.extend(additions)
+    if write:
+        replace_json(archive, additions)
+        replace_json(queue, rows)
+    return dict(wave=number, run=run.name, proposals=len(props), published=0, contested=len(additions),
+                queue_size=len(rows), written=write)
+
+
+def prepare(run, write=False, failed_contested=False):
     run = run.resolve()
     # Serialize cooperating publishers against the common grading root without a lock-file artifact.
     fd = os.open(run.parent, os.O_RDONLY)
     try:
         fcntl.flock(fd, fcntl.LOCK_EX if write else fcntl.LOCK_SH)
+        if failed_contested:
+            return log_failed(run, write)
         manifest, additions = publication(run)
         for other in run.parent.glob('*/publication.json'):
             if other.parent != run and gate.wave_number(other.parent.name) == manifest['wave']:
@@ -264,8 +342,10 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('run', type=Path)
     parser.add_argument('--write', action='store_true')
+    parser.add_argument('--failed-contested', action='store_true',
+                        help='Save the complete sound/weak splits of a failed gate without publishing a wave')
     args = parser.parse_args()
     try:
-        print(json.dumps(prepare(args.run, args.write), indent=2))
+        print(json.dumps(prepare(args.run, args.write, args.failed_contested), indent=2))
     except (OSError, TypeError, KeyError, ValueError) as exc:
         sys.exit(f'Publication failed: {exc}')

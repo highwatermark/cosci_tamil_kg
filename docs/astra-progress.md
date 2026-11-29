@@ -2,7 +2,11 @@
 
 ## Resume
 
-Wave 31 covers Bharathiyar chapters 11–21. Opus and Gemini accepted 24 of 47 links in both blind rounds. The owner’s contested queue holds 16 more for later review. Rolling sound κ is 0.5003 across 137 paired proposal ratings. The next wave starts at Bharathiyar chapter 22 and covers the remaining songs through chapter 49. Kuyil Paattu and Panchali Sabatham follow in chapters 50–69. The census of 1,382 mirrored texts is due after the remaining §2.1 books and before new ingest. [Wave 31 decision](../kg/themes/sangam_grading/wave31-regrade/publication.json) · [Current gate](../kg/themes/sangam_grading/wave31-regrade/section4-gate.json) · [Contested queue](../kg/themes/sangam_grading/contested/queue.json)
+> **Agreement flag.** Rolling sound κ is 0.4957 across 220 paired proposal ratings. Section 4 flags values below 0.5 for owner review.
+
+Wave 32 passed the owner’s 12-link blind check. Opus and Gemini both matched 12/12 on the sound decision. The Atlas includes 49 jointly sound links from 83 proposals and the contested queue holds 34, including 18 from this wave. The two retired Vallalar controls and both graders’ reasons are in the final gate. All 130 new Bharathiyar songs and their 4,196 Tamil lines passed release checks. [Calibration review](../kg/themes/sangam_grading/wave32/calibration-check/review.md) · [Final gate](../kg/themes/sangam_grading/wave32/gate.json) · [Release verification](../kg/themes/sangam_grading/wave32/verified-release.json)
+
+Next in §2.3 is Wave 33, Bharathiyar narrative chapters 50–69. From Wave 33 onward, hidden controls must have matching judgments from both models in two independent rounds. The Avvaiyar pilot follows Bharathiyar. There are 1,382 source text files. The full census remains due before ingesting the §2.4 works. [Wave 31 control source](../kg/themes/sangam_grading/wave32/calibration-check/selection.json) · [Order of work](astra-brief.md)
 
 ## Book ledger
 
@@ -15,7 +19,7 @@ Wave 31 covers Bharathiyar chapters 11–21. Opus and Gemini accepted 24 of 47 l
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
 | Arutpa | 3,016 | 3,016 | 248 / 248 | 1,327 | 92.6% | wave29 |
-| Bharathiyar | 390 | 101 | 21 / 69 | 78 | 56.4% | wave31 |
+| Bharathiyar | 390 | 231 | 49 / 69 | 161 | 57.8% | wave32 |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
 | Thevaram | 790 | 0 | 0 / 103 | 0 | — | — |
@@ -1412,3 +1416,52 @@ The Atlas contains 27,445 units and 17,979 links across 46 books, with zero drop
 8. **National song 33 and Arutpa 3380.** Vallalar follows a fruit from the heart toward the speaker’s hand, where a monkey might seize it. Bharathiyar keeps the anxious succession of questions, gives the monkey Curzon’s name and introduces a governing squirrel that might take a bite.
 9. **National song 40 and Kural 664.** The couplet separates saying what should be done from carrying it out. In the song people can name the very goods they call for while knowing little about how anyone would make them.
 10. **National song 51 and Purananuru 330.** The older poem measures a defender’s achievement by the sea of men he holds back. In Bharathiyar’s address to Belgium the wave enters. His praise goes to those who stood in its way even as they fell.
+
+### Wave 32 · Bharathiyar song chapters 22–49
+
+#### Original control check
+
+The 28 chapters contain 130 songs, including 77 Deiva songs, 40 Vinayagar songs, 11 miscellaneous songs and two autobiographical works. All 4,196 metrical lines matched the local printed Tamil. The markers flagged 48 uncertain readings and 62 source issues. The frozen packets contain 83 proposals, nine hidden controls and 130 independent re-tags per grader. The source check covered 184 endpoint occurrences with zero disqualifying findings. [Frozen packets](../kg/themes/sangam_grading/wave32/blind-inputs.json) · [Source findings](../kg/themes/sangam_grading/wave32/source-check.txt)
+
+| Measure | Result |
+|---|---|
+| Jointly sound | 49/83 (59.0%). Zero proposals admitted. |
+| Stricter grades | 49 sound, 33 weak, 1 forced, 0 wrong |
+| Agreement on proposals | 64/83 exact and 65/83 on the sound boundary. Four-grade κ 0.465, sound κ 0.488. |
+| Hidden controls | Opus 5/9 and Gemini 7/9 on the sound boundary. Minimum 8/9 each. Exact four-way matches were Opus 5/9 and Gemini 7/9. |
+| Split decisions | 18 sound/weak, including 12 given sound by Gemini and six by Opus. Zero sound/forced or sound/wrong. The review queue holds 34 proposals. |
+| Cumulative agreement from Wave 31 | Rolling sound κ is 0.4957 across 220 paired ratings. |
+| Packet sound κ below 0.5 | 1 (0.118, 5 proposals), 4 (0.143, 8 proposals), 6 (0.286, 15 proposals), 9 (-0.235, 7 proposals). |
+| Packet sound κ undefined | 11 (0 proposals), 12 (0 proposals), 13 (0 proposals), 14 (0 proposals). |
+| Independent song re-tags | 130 songs. Voice κ 0.634, thinai κ 0.496, claim-presence κ 0.808, school-tag Jaccard 0.802. |
+
+The two graders both accepted 49 proposals, both rejected 16 and split across the sound boundary on 18. Five controls came from links both readers had graded sound in Wave 29 and four from links both had graded weak. The packets reproduce the nine earlier link blocks and the same grader brief. Both readers now questioned the unprinted hermitage in one teaching sentence and the time of a pupil’s first lessons in another. Opus alone changed two more decisions, one in each direction. These four controls and both sets of reasons are recorded together. [Control review](../kg/themes/sangam_grading/wave32/gate-review.md) · [Original gate](../kg/themes/sangam_grading/wave32/initial-gate.json) · [Full scores](../kg/themes/sangam_grading/wave32/scores.json) · [Contested blocks and votes](../kg/themes/sangam_grading/wave32/contested.json)
+
+Fifteen GPT-6.2-Astra High markers worked in parallel, followed by 14 Opus 5.5 High and 14 Gemini 4 Neon High sessions. Concurrency peaked at 3 Opus sessions and 3 Gemini sessions. Grading took 25 min 54 s. Wave preparation through the last return took 37 min 8 s. Opus reported 676,715 tokens including cache writes and reads. Gemini reported 942,152 total tokens, with thinking already included in output. Twelve marker clients reported 10,181,527 input tokens (9,620,992 cached) and 121,433 output tokens. The three native marker sessions exposed no token count. The original Opus packet 12 response included its requested count summary after a valid fenced ballot. The collector verified that original response and its hashes and extracted the ballot without an additional paid session. [Model receipts](../kg/themes/sangam_grading/wave32/models.json)
+
+The song marking and grader briefs carried forward from Wave 31. The eight proposed concept placements are archived with the marks. The source review found four repeated lines between the autobiography and Gnana 20 and recorded the echo at autobiography 2.250 and Gnana 20.3. The complete-line screen found no Kural match. The source note for Vinayagar 19 gives both Tamil witnesses’ printed line numbers. [Archived chapters](../kg/themes/sangam_grading/wave32/marks) · [Concept placements](../kg/themes/sangam_grading/wave32/proposed-concepts.json) · [Reviewed recurrence](../kg/themes/sangam_grading/wave32/reviewed-recurrences.json)
+
+The rebuilt Atlas contains 46 books, 27,445 units and 17,979 links. All 13 data shards and the link audit matched the Wave 31 release byte for byte. Chrome passed all 43 checks, including all 130 held poems and 83 proposals absent from the Atlas, the Wave 32 Methods row, 375-pixel navigation, and the Tamil and English labels in Nilai. [Verification](../kg/themes/sangam_grading/wave32/verified-hold.json) · [Browser checks](../kg/themes/sangam_grading/wave32/initial-browser/checks.json) · [Methods screenshot](../kg/themes/sangam_grading/wave32/initial-browser/methods-wave-agreement.png) · [Nilai screenshot](../kg/themes/sangam_grading/wave32/initial-browser/nilai-G0.png)
+
+#### Supplementary calibration and release · 29 November 2026
+
+Both graders reversed the earlier sound judgment on Arutpa Thani 1.27 with Tirumanthiram 331 and on Arutpa Thani 1.56 with Acharakkovai 97. The original control count was nine. Retiring the two pairs under §4 left Opus 5/7 and Gemini 7/7. The frozen 28 original ballots contain 166 individual votes on 83 proposals. Their bytes, including both reasons on each link, match the hashes recorded before the supplementary sessions. [Original votes](../kg/themes/sangam_grading/wave32/original-votes.json) · [Retirements and both reasons](../kg/themes/sangam_grading/wave32/gate.json)
+
+Each reader received one fresh, unlabelled 12-link packet. Eight links had been graded sound by both readers in two earlier Wave 31 rounds and four had been graded weak by both twice. The sample and order came from the digest of the Wave 31 publication. Opus matched 12/12 on sound and 12/12 exactly. Gemini matched 12/12 on sound and 11/12 exactly. On national song 49 and Kural 613, Opus graded the link weak and Gemini graded it forced. The shared words were present, and both readers questioned whether the song established the couplet’s relation between exertion and helping others. Both passed the 11/12 sound threshold. The concurrent check took 3 min 59 s. Opus reported 55,251 tokens and Gemini 65,490. The complete wave used 15 Astra marker assignments and 15 independent sessions for each external grader. The marking and grader briefs carried forward. [Packet selection](../kg/themes/sangam_grading/wave32/calibration-check/selection.json) · [Grader receipts](../kg/themes/sangam_grading/wave32/calibration-check/models.json) · [Reasons on the exact-grade difference](../kg/themes/sangam_grading/wave32/calibration-check/review.md)
+
+The accepted wave contributes 49 sound links, 34 of them across group boundaries. Its 18 sound/weak splits retain their original packet blocks and both reasons. The queue holds 34 distinct entries. The other 16 proposals were rejected by both readers. The 83 proposals have four-grade κ 0.465, sound κ 0.488 and joint sound 59.0%. The 12 supplementary controls add zero proposal ratings to the rolling κ of 0.4957 across 220 ratings. The source check covered 208 Tamil endpoint occurrences across all 15 packets. [Publication decision](../kg/themes/sangam_grading/wave32/publication.json) · [Queue](../kg/themes/sangam_grading/contested/queue.json) · [Supplementary source check](../kg/themes/sangam_grading/wave32/calibration-check/source-check.txt)
+
+The rebuilt Atlas contains 46 books, 27,575 units and 18,028 links. The 9,991 prior audited proposal grades and 17,979 prior Atlas link grades were verified. All 13 data files matched their published copies. At 375 pixels, a long Tamil word in a link note on the autobiography initially pushed the page to 455 pixels. The link note now wraps, and Chrome measured a 360-pixel document inside the 375-pixel viewport. Chrome passed all 44 checks, including the 49 admitted links, absence of all 34 withheld proposals, the autobiographical echo opening Gnana 20, the Methods row and both languages in Nilai. [Release verification](../kg/themes/sangam_grading/wave32/verified-release.json) · [Browser results](../kg/themes/sangam_grading/wave32/browser/checks.json) · [Methods screenshot](../kg/themes/sangam_grading/wave32/browser/methods-wave-agreement.png) · [Nilai screenshot](../kg/themes/sangam_grading/wave32/browser/nilai-G0.png)
+
+#### Ten readings from the released chapters
+
+- **bharathi:deiva:3** (chapter 22). Velan raises his brows and a mountain crumbles. Valli speaks and he stands still as a tree. The onlooker follows these changes until Velan’s six shining faces and his raised hand give him joy.
+- **bharathi:deiva:16** (chapter 24, uncertain). The singer praises the youth and beauty of an earthly maiden, asks Bhagavati for favour, then addresses the ruler of the worlds as the queen of the god of love. By the close the singer asks to belong to her.
+- **bharathi:deiva:31** (chapter 27). The singer credits Kali with good and ill alike and asks her to guard him amid human falsehood. Once sunlight and moonlight have tested his powers of description, he asks for a heart joined to her and for the strength of a yali.
+- **bharathi:deiva:45** (chapter 30, uncertain). Kannan’s commands sound like thunder, and the Gita falls as rain that keeps the land alive. The singers ask for grace to carry into their own acts the word first spoken to Partha.
+- **bharathi:deiva:59** (chapter 33). Poverty has made the singer’s efforts seem like a lamp dropped into a well. In calling others to Tirumakal’s feet, the singer finds her in the cattle shed and in work that draws sweat, then asks the company to seat her in their tongues and minds.
+- **bharathi:deiva:74** (chapter 36). The invitation to tend a fire also asks the company to grow love. The fire burns fear away without leaving ash. When milk, ghee, rice and fruit are laid before him, that same flame is a guest who eats.
+- **bharathi:vinayagar:10** (chapter 39). The poet acknowledges the powers of renouncers. He gives still greater weight to devotees who feed people in need and pray that the woman and children of their household may live long.
+- **bharathi:vinayagar:24** (chapter 42). Even the breaking of the cosmos gives the speaker nothing to fear. He counts food, companionship, song and Ganapati’s name among the things already here, then asks his own poor heart to take courage.
+- **bharathi:palvagai:8** (chapter 47). The people addressed melt iron, press cane, dive for pearls, build houses and make clothes. By the time poets and dancers join their company, the singer can point to a deity visible in the people before him.
+- **bharathi:suya_sarithai:2** (chapter 49, uncertain). The poet who says Sakti writes from within him asks people who call all life divine to recognise the wife beside them. Later Kullachami’s question about carrying rubbish turns the poet’s attention to what he carries inside.

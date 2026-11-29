@@ -89,6 +89,11 @@ def releases():
             raise ValueError(f"{path}: invalid grading sources")
         if wave == 31 and (run != "wave31-regrade" or set(names) != {"wave31-retry", "wave31-regrade"}):
             raise ValueError(f"{path}: Wave 31 requires the sealed retry and its regrade")
+        if wave == 32:
+            supplement = release.get("supplementary_calibration", {}).get("run")
+            if names != ["wave32"] or run != "wave32" or supplement != "wave32/calibration-check":
+                raise ValueError(f"{path}: Wave 32 needs the original proposals and separate qualifying controls")
+            names = [*names, supplement]
         for name in names:
             if ".." in Path(name).parts or wave_number(name) != wave:
                 raise ValueError(f"{path}: invalid grading source {name}")
@@ -168,6 +173,8 @@ def chapter_models():
         if run.startswith("contested/") or (wave_number(run) >= 31 and run not in releases()):
             continue
         provenance = run_models(run)
+        if run == releases().get(run, {}).get("supplementary_calibration", {}).get("run"):
+            continue
         if run not in releases() and provenance.get("status") in FAILED_RUNS:
             continue
         for book, by_chapter in provenance["marker"].items():
@@ -209,7 +216,7 @@ def summarise(links, cal_rows):
     pairs_exact = pairs = 0
     xs, ys = [], []
     for l in multi:
-        gs = l["grades"]
+        gs = [g for g in l["grades"] if g["role"] != "calibration" or wave_number(g["run"]) < 32]
         for i, first in enumerate(gs):
             for second in gs[i + 1:]:
                 if "publication" in l and (first["run"] != second["run"] or
@@ -262,6 +269,13 @@ def main():
         key, graded, problems = score.load(rdir)
         if publication and set(graded) != {"g1", "g2"}:
             raise ValueError(f"{run}: accepted publication needs both grader returns")
+        supplement = (publication or {}).get("supplementary_calibration", {})
+        calibration_only = run == supplement.get("run")
+        if calibration_only and (len(key) != 12 or any(k.get("kind") != "calibration" for k in key)):
+            raise ValueError(f"{run}: the qualifying packet must contain only its 12 controls")
+        retired_pairs = {(c["a"], c["b"]) for c in (publication or {}).get("retired_controls", [])}
+        if publication and publication["wave"] == 31:
+            retired_pairs.add(RETIRED_CONTROL)
         if not graded:
             runs.append({"run": run, "graders": [], "note": "no graded files"})
             continue
@@ -292,7 +306,7 @@ def main():
                     role = k["kind"]
                     if publication and (gr not in ORDER or link_id(k) != link_id(g)):
                         raise ValueError(f"{run}: invalid vote for {link_id(k)}")
-                    retired = publication and (k["a"], k["b"]) == RETIRED_CONTROL and role == "calibration"
+                    retired = role == "calibration" and (k["a"], k["b"]) in retired_pairs
                     if role == "calibration" and not retired:
                         d = ORDER.get(gr, 9) - ORDER[k["known"]]
                         cal_by_packet[(run, k["packet"])].append({
@@ -333,8 +347,14 @@ def main():
                 out["calibration"][grader] = {
                     "n": len(rows), "exact": sum(r["known"] == r["grade"] for r in rows),
                     "sound_agree": sum((r["known"] == "sound") == (r["grade"] == "sound") for r in rows)}
+            if supplement:
+                recorded = supplement["calibration" if calibration_only else "active_original_calibration"]
+                if any(v != recorded[g][k] for g, totals in out["calibration"].items() for k, v in totals.items()):
+                    raise ValueError(f"{run}: calibration tallies differ from the release")
         runs.append({"run": run, "brief": out.get("brief"),
-                     **({"publication_run": publication["run"], "status": "grading-source"} if publication else {}),
+                     **({"publication_run": publication["run"],
+                         "status": "supplementary-calibration" if calibration_only else "grading-source"}
+                        if publication else {}),
                      "graders": {g: provenance["graders"][g] for g in sorted(graded)},
                      "packets": {g: sorted(graded[g]) for g in sorted(graded)},
                      "calibration": out.get("calibration", {}), "agreement": out.get("between_graders", {}),
@@ -359,7 +379,9 @@ def main():
         if not proposal_grades:
             continue
         kept = max(proposal_grades, key=lambda g: ORDER.get(g["grade"], 9))
-        evidence = proposal_grades if run in accepted else [g for g in gs if not g.get("retired_control")]
+        # New external controls measure today's readers. Keep the original link's
+        # published judgments on its teaching, gains and list, including legacy evidence.
+        evidence = proposal_grades if run in accepted else [g for g in gs if g["run"] not in accepted]
         issues = [g["text_issue"] for g in gs if g.get("text_issue")]
         rec = {
             "a": a, "b": b, "type": k["type"], "grade": kept["grade"],

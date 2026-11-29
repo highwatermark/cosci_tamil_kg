@@ -19,8 +19,9 @@ A packet never mixes briefs, so its Part B is always of one field set.
 
 Part A: every link of the chapters, shuffled, in packets of at most PER_PACKET, with hidden
 calibration links of known grade mixed in (CAL_PER_40 per 40 links, rounded up). Calibration links
-from Wave 32 on come from matching sound or weak Opus and Gemini votes, first in the Wave 29
-comparison, then in accepted waves. Earlier runs use Sangam links two blind graders graded alike, then graded Kural and Naladiyar links
+in Wave 32 come first from the Wave 29 Opus/Gemini comparison, then from accepted waves. From
+Wave 33 a control must reproduce a full block on which Opus and Gemini agreed in two independent
+rounds. Retired controls are excluded. Earlier runs use Sangam links two blind graders graded alike, then graded Kural and Naladiyar links
 whose note is split into a note and a `teaches` sentence. Each end prints its Tamil (numbered lines
 for poems, units and line spans) and its marked reading; a Sangam-field end also its colophon, text
 flags and the marker's thinai, akam/puram and uri; an ethics end its domain, items and Pazhamozhi
@@ -782,6 +783,8 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
                 raise ValueError(f"no unused {g} control that preserves blind re-tagging")
             e = candidates.pop(pick)
             used_pairs.add((e["s"], e["o"]))
+            if "_packet_block" in e:
+                pool.setdefault("sealed_blocks", {})[e["s"], e["o"]] = e["_packet_block"]
             ga, gb = GROUP.get(book_of(e["s"])), GROUP.get(book_of(e["o"]))
             pk.append({"a": e["s"], "b": e["o"], "type": e["p"].lower(), "note": e["_note"],
                        "teaches": e["_teaches"], "kind": "calibration", "known": e["audit"], "brief": brief,
@@ -823,6 +826,10 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packe
                 lines.append(f"Gains: epic side: {l['gains'].get('a')} | other side: {l['gains'].get('b')}")
             lines.append("")
             lines += corpus.block(l["a"]) + [""] + corpus.block(l["b"]) + [""]
+            if l["kind"] == "calibration" and (l["a"], l["b"]) in pool.get("sealed_blocks", {}):
+                block = "\n".join(lines[starts[-1]:]).rstrip("\n")
+                if block != pool["sealed_blocks"][l["a"], l["b"]]:
+                    raise ValueError(f"Printed evidence differs from the agreed control: {l['a']} -> {l['b']}")
         if pp:
             head = {"akam": "blind re-tag of ullurai and iraicchi",
                     "ethics": "blind re-tag of domain, items, norm and the Pazhamozhi story",
@@ -888,18 +895,20 @@ def main():
     if audit.issues:
         audit.report_issues()
         return 1
-    fixed, original_blocks = None, {}
+    fixed, original_blocks, sealed_blocks = None, {}, {}
     if options.controls_from is not None:
         fixed, original_blocks = prior_controls(options.controls_from, out, by_brief, expected_a)
         if number >= 32:
             eligible = agreed_controls.pools(THEMES / "sangam_grading", number, random.Random(seed), public_link_field)
+            sealed_blocks = {(c["s"], c["o"]): c["_packet_block"] for rows in eligible.values() for c in rows
+                             if "_packet_block" in c}
             allowed = {(c["s"], c["o"], c["p"], c["audit"], c["_note"], c["_teaches"]) for rows in eligible.values() for c in rows}
             for rows in fixed.values():
                 for c in rows:
                     if (c["a"], c["b"], c["type"], c["known"], c["note"], c["teaches"]) not in allowed:
                         raise ValueError(f"Fixed control lacks an agreed Opus/Gemini source: {c['a']} -> {c['b']}")
     corpus = Corpus()
-    pool = {"wave_number": number}  # one calibration pool across the wave's briefs
+    pool = {"wave_number": number, "sealed_blocks": sealed_blocks}  # shared across the wave's briefs
     pending = []
     seen_a, seen_b = Counter(), Counter()
     for brief in BRIEF:

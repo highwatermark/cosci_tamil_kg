@@ -1,0 +1,875 @@
+{
+  "seed_publication": "wave31-regrade/publication.json",
+  "seed_sha256": "d7a40bbebc3b3e8b840cf7dfad3c20127eb79c51ea5ba9f70e1286faddbc58c6",
+  "method": "Rank SHA-256 of the NUL-separated seed, sampling purpose and the three link identifiers. Take the eight and four lowest digests for sample:sound and sample:weak. Rank the combined set with purpose order.",
+  "eligible": [
+    {
+      "a": "bharathi:desiya:1",
+      "b": "purananuru:45",
+      "type": "parallel_domain",
+      "known": "sound",
+      "block_sha256": "e8d02550016b13cc454a78565860a8538e5aad702659035bb8f5b60eb9b64258",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_1.md",
+          "order": 3,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_1.md",
+          "order": 3,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:10",
+      "b": "thiruppugazh:1251",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "cb97bc606982cdfd05daa31d957376b995216b7260a25db1e269240a0ad09fb3",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_3.md",
+          "order": 9,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_3.md",
+          "order": 9,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:12",
+      "b": "purananuru:55",
+      "type": "agrees",
+      "known": "sound",
+      "block_sha256": "100b55ee9a18e8862935e2af67c04a50df3036cfba877edae3c26c7f3cda4467",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_1.md",
+          "order": 14,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_1.md",
+          "order": 14,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:13",
+      "b": "tiruvasagam:363",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "654702b0598d2bd419f9194a3725cb462b4b328d18fbe0f9cefae2584ed0c3b5",
+      "order": 3,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_1.md",
+          "order": 5,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_1.md",
+          "order": 5,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:13",
+      "b": "tiruvasagam:365",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "9740037af2640013a10e497edc0ab5263dfdd0754e13c45093a96ab9cb0d9139",
+      "order": 1,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_4.md",
+          "order": 8,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_4.md",
+          "order": 8,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:14",
+      "b": "kural:765",
+      "type": "same_image",
+      "known": "weak",
+      "block_sha256": "f41fe515954ef4b355e0ffac6916622b41984c9851bcbef49148dacc3ec2ae61",
+      "order": 6,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_2.md",
+          "order": 11,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_2.md",
+          "order": 11,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:16",
+      "b": "kural:391",
+      "type": "agrees",
+      "known": "sound",
+      "block_sha256": "9c0fc6c4a1d717a9fb639a5904c807e5b4c8ba398c59b6530420802d45038748",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_1.md",
+          "order": 10,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_1.md",
+          "order": 10,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:20",
+      "b": "silappathikaram:nool_katturai:1-18",
+      "type": "parallel_domain",
+      "known": "weak",
+      "block_sha256": "4fa14599b4cce9c0757fc3b20dea16d33bb3b6fa090904b55f2347c05107e1f5",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_4.md",
+          "order": 6,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_4.md",
+          "order": 6,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:21",
+      "b": "thiruppugazh:954",
+      "type": "parallel_domain",
+      "known": "weak",
+      "block_sha256": "57bca80304b34539369decda58c9b96330703bb3d67478fffd51cdbee56d969c",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_2.md",
+          "order": 10,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_2.md",
+          "order": 10,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:24",
+      "b": "kural:19",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "7ffcfd6d9a7d6b2fd91ca71a3ac2acd77bf0ad05451bfa76af0421ac5633e669",
+      "order": 4,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_2.md",
+          "order": 13,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_2.md",
+          "order": 13,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:26",
+      "b": "kural:968",
+      "type": "agrees",
+      "known": "sound",
+      "block_sha256": "aeef71c6625cf2503b079cbf484a21663a54e0221749a83e0cca280bbb545ef8",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_1.md",
+          "order": 12,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_1.md",
+          "order": 12,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:28",
+      "b": "prabandham:688-697",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "411158ab71cf0508e912a9efb0bc58d56fa20cdc48860c84380ce209b8d03ca5",
+      "order": 7,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_3.md",
+          "order": 12,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_3.md",
+          "order": 12,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:29",
+      "b": "thirumurai11:1078",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "5c9163f865b2af4df5eb286463b05e0cbaabcdf89f0b0b921b9b05e2617c7ea5",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_4.md",
+          "order": 5,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_4.md",
+          "order": 5,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:31",
+      "b": "kural:1033",
+      "type": "parallel_domain",
+      "known": "weak",
+      "block_sha256": "51c60c16a2d01a51b60c56b7fcf063403f6fdedb4a3fe4e0e4be769bb8b624d1",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_2.md",
+          "order": 3,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_2.md",
+          "order": 3,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:32",
+      "b": "purananuru:278",
+      "type": "parallel_domain",
+      "known": "weak",
+      "block_sha256": "db6c11baf49118b460e435d979556c776d3f7051ed994080674ee5973ba70b55",
+      "order": 8,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_3.md",
+          "order": 6,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_3.md",
+          "order": 6,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:33",
+      "b": "arutpa:3380",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "a9ae2c675e8d22adcd2bd467fd3452d6d7c2a5c722635094903331c908929926",
+      "order": 5,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_1.md",
+          "order": 1,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_1.md",
+          "order": 1,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:34",
+      "b": "arutpa:5021",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "b5e4fc3ae71d984029fe7b78b020b6b7d975b3612ca479c446846895581429af",
+      "order": 2,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_4.md",
+          "order": 12,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_4.md",
+          "order": 12,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:37",
+      "b": "thirumurai11:46",
+      "type": "parallel_domain",
+      "known": "sound",
+      "block_sha256": "dc49b4f6402b3ae01c254c37b2851d472047d725ff61655d94ed30d34b5f4e8d",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_2.md",
+          "order": 5,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_2.md",
+          "order": 5,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:39",
+      "b": "kural:765",
+      "type": "parallel_domain",
+      "known": "sound",
+      "block_sha256": "84a60c2f44c7b263fab3c5f91e1d5a62d94208be55b9bafef1b6df163e85e313",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_1.md",
+          "order": 9,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_1.md",
+          "order": 9,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:40",
+      "b": "kural:664",
+      "type": "develops",
+      "known": "sound",
+      "block_sha256": "46be1700ad341dbe895af778f5f1278c7bed888eecb851b0daff89e273d3e0b6",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_2.md",
+          "order": 2,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_2.md",
+          "order": 2,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:41",
+      "b": "arutpa:5297",
+      "type": "agrees",
+      "known": "sound",
+      "block_sha256": "06a6d2548940fdf5c7e70a207fc2570ad9d24a1a0d17e1c8a2d164e0fe95b1f9",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_4.md",
+          "order": 4,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_4.md",
+          "order": 4,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:42",
+      "b": "tirumanthiram:2104",
+      "type": "agrees",
+      "known": "sound",
+      "block_sha256": "4144ab9fb7a2c85babc457f884e9d3e80c7ebd7a432548d07c632a72af42d2ad",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_1.md",
+          "order": 2,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_1.md",
+          "order": 2,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:43",
+      "b": "kural:872",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "f9bfb365648edd475551463ea2c1d2d8b760f43a2ab47e499b348993f9981826",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_3.md",
+          "order": 11,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_3.md",
+          "order": 11,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:46",
+      "b": "thiruvisaippa:135",
+      "type": "parallel_domain",
+      "known": "sound",
+      "block_sha256": "2797b67e12c9e44ab76f9326102b96b3d313e74790ebc1b09be7b817f71b9477",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_2.md",
+          "order": 12,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_2.md",
+          "order": 12,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:49",
+      "b": "kural:613",
+      "type": "parallel_domain",
+      "known": "weak",
+      "block_sha256": "fe2262a245f53bb63d91798b1e86c1dd5057db8b782f4d307562e88a15697d9d",
+      "order": 11,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_3.md",
+          "order": 4,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_3.md",
+          "order": 4,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:5",
+      "b": "kural:972",
+      "type": "develops",
+      "known": "sound",
+      "block_sha256": "1185e7db61be28df83d543f4624aa7c11a2cfd512f6a3f69e3ac52ed1ffe5d14",
+      "order": 9,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_3.md",
+          "order": 3,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_3.md",
+          "order": 3,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:50",
+      "b": "purananuru:71",
+      "type": "parallel_domain",
+      "known": "sound",
+      "block_sha256": "a02d58f0d5c38d9cf15b9e31128bab62ab01e21052c564633e9920e44a5f14ce",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_2.md",
+          "order": 8,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_2.md",
+          "order": 8,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:51",
+      "b": "purananuru:330",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "e3a17b9856d548d3b35ba98644d7709754b27771d54525200118f2fdebb35fd7",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_3.md",
+          "order": 8,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_3.md",
+          "order": 8,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:52",
+      "b": "kural:1033",
+      "type": "parallel_domain",
+      "known": "weak",
+      "block_sha256": "68171a6b7237508520a031fbaa2638a8edde738aa2997e0d93fb7f1532df59aa",
+      "order": 10,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_3.md",
+          "order": 2,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_3.md",
+          "order": 2,
+          "grades": [
+            "weak",
+            "weak"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:8",
+      "b": "tirumanthiram:270",
+      "type": "agrees",
+      "known": "sound",
+      "block_sha256": "9dead5933dc6b30eb0e0f804d28d9176174d7aeefe2710ce5c8795c59e1cfc08",
+      "order": null,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_3.md",
+          "order": 13,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_3.md",
+          "order": 13,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "a": "bharathi:desiya:9",
+      "b": "arutpa:3845",
+      "type": "same_image",
+      "known": "sound",
+      "block_sha256": "dd170e0759aa5d1ebe0a75fdec147f8c1a2ee882fa2d556c55e2d66d2a2b9333",
+      "order": 12,
+      "presentations": [
+        {
+          "run": "wave31-retry",
+          "packet": "packet_2.md",
+          "order": 4,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        },
+        {
+          "run": "wave31-regrade",
+          "packet": "packet_2.md",
+          "order": 4,
+          "grades": [
+            "sound",
+            "sound"
+          ]
+        }
+      ]
+    }
+  ]
+}

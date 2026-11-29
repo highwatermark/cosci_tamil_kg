@@ -303,7 +303,7 @@ def wave_agreement_rows():
     rows = []
     for run in root.glob('wave*'):
         num, _, suffix = run.name[4:].partition('-')
-        if not num.isdigit() or not (run.name == 'wave30' or int(num) in released):
+        if not num.isdigit() or not (run.name == 'wave30' or int(num) >= 31):
             continue
         path = run / 'section4-gate.json'
         if not path.is_file():
@@ -313,12 +313,18 @@ def wave_agreement_rows():
         gate = J(path)
         if gate.get('status') not in ('pass', 'fail'):
             continue
+        failed_path = run / 'contested.json'
+        failed = int(num) >= 32 and gate['status'] == 'fail' and failed_path.is_file()
+        if run.name != 'wave30' and int(num) not in released and not failed:
+            continue
         publication = publications.get(run.name, {})
         manifests = [run / 'models.json'] if (run / 'models.json').is_file() else sorted(run.glob('*/models.json'))
         books = sorted({book for m in manifests for book in J(m)['marker']})
         pair = J(manifests[0])['graders']
         graders = ' / '.join(names.get(pair[role], pair[role]) for role in ('g1', 'g2'))
         label = num + ((' · ' + suffix.replace('-', ' ')) if suffix else '')
+        if failed:
+            label += ' · gate failed'
         controls = [gate['calibration'][role] for role in ('g1', 'g2')]
         counts = lambda key: ' · '.join(f'{c[key]}/{c["n"]}' for c in controls)
         grades = gate['pooled']
@@ -326,6 +332,8 @@ def wave_agreement_rows():
         cumulative = f'{metric(roll.get("kappa_sound"), 4)} ({roll["n"]})' if roll else '—'
         published = len(publication['published']) if publication else grades['n'] if run.name == 'wave30' else '—'
         queued = len(publication['contested']) if publication else '—'
+        if failed:
+            published, queued = 0, len(J(failed_path))
         values = [label, ', '.join(atlas['books'].get(b, {}).get('name', b) for b in books), graders,
                   f'{grades["stricter"]["sound"]}/{grades["n"]} ({grades["joint_sound_pct"]:.1f}%)',
                   metric(grades['kappa_sound'], 3), cumulative, counts('sound_agree'), counts('exact'),
@@ -335,6 +343,26 @@ def wave_agreement_rows():
         rows.append((int(num), roll.get('n', 0), run.name,
                      f'<tr data-run="{e(run.name)}">{cells}</tr>'))
     return ''.join(row for *_, row in sorted(rows))
+
+def wave32_control_history():
+    path = Path(R, 'kg/themes/sangam_grading/wave32/gate.json')
+    if not path.is_file():
+        return ''
+    gate = J(path)
+    check = gate.get('supplementary_calibration', {})
+    if 'calibration' not in check:
+        return ''
+    def matches(pair):
+        return ' and '.join(f"{name} {pair[role]['sound_agree']}/{pair[role]['n']}"
+                            for role, name in (('g1', 'Opus'), ('g2', 'Gemini')))
+    controls = gate['controls']
+    return (f'<p id="wave32-calibration">On Wave 32’s original controls the readers scored '
+            f'{matches(controls["original_calibration"])}. Both readers reversed two earlier sound '
+            f'decisions. One teaching sentence supplied a hermitage and another supplied the timing of a pupil’s '
+            f'first lessons. Retiring those controls left {matches(controls["active_calibration"])}. '
+            f'The Wave 32 row reports a separate blind packet drawn from links both readers had graded alike '
+            f'in two Wave 31 rounds. Each needed {check["minimum_sound_matches"]} of 12. The '
+            f'{gate["pooled"]["n"]} original proposal pairs supply the wave’s sound rate and κ.</p>')
 
 corpus_rows = ''.join(corpus_row(group, row) for group, row in active.items())
 group_rows = ''.join(
@@ -379,6 +407,7 @@ vals = dict(
 tpl = open(os.path.join(os.path.dirname(__file__), '..', 'docs', 'report', 'template.html')).read()
 out = tpl.replace('{{CORPUS_ROWS}}', corpus_rows)
 out = out.replace('{{WAVE_AGREEMENT_ROWS}}', wave_agreement_rows())
+out = out.replace('{{WAVE32_CONTROL_HISTORY}}', wave32_control_history())
 for k, v in vals.items():
     if isinstance(v, float):
         v = f'{v:.2f}' if v < 1 else f'{v:.1f}'

@@ -92,6 +92,50 @@ def check_audit(run, manifest, previous, current):
     return decisions, dict(strictest), len(old), sum(map(len, votes.values()))
 
 
+def check_wave32_controls(run, manifest, audit):
+    """Verify both studies' complete control vote histories, including the retired returns."""
+    check = manifest['supplementary_calibration']
+    sources = (run.name, check['run'])
+    retired = {(r['a'], r['b']) for r in manifest['retired_controls']}
+    require(len(retired) == 2, 'Wave 32 requires two retired controls')
+    fields = ('grade', 'better_type', 'teaches_holds', 'gains_holds', 'list_adds_holds', 'reason', 'text_issue')
+    expected, recorded = {}, {}
+    for name in sources:
+        directory = run.parent / name
+        for number, sections in prep.gate.packet_keys(directory / 'key.json').items():
+            for role in prep.gate.ROLES:
+                votes = read_json(directory / 'graded' / f'packet_{number}.{role}.json')['links']
+                require(len(votes) == len(sections['A']), f'{name}/{number}/{role}: wrong vote count')
+                for link, vote in zip(sections['A'], votes):
+                    if link['kind'] == 'calibration':
+                        require(link_id(link) == link_id(vote), f'{name}: control endpoint differs')
+                        slot = name, number, link['order'], role
+                        expected[slot] = (link_id(link), (link['a'], link['b']) in retired,
+                                          tuple(vote.get(f) for f in fields))
+    for row in audit['links']:
+        for vote in row['grades']:
+            if vote['run'] not in sources:
+                continue
+            if vote['role'] == 'calibration':
+                slot = vote['run'], vote['packet'], vote['order'], vote['grader']
+                require(slot not in recorded, f'duplicate control vote in audit {slot}')
+                recorded[slot] = (link_id(row), vote.get('retired_control', False), tuple(vote.get(f) for f in fields))
+            else:
+                require(vote['run'] != check['run'], 'qualifying packet contributed a proposal to the audit')
+    require(expected == recorded, 'audit control votes differ from their original sealed ballots')
+    totals = Counter(slot[0] for slot in recorded)
+    retired_n = sum(retired_flag for _, retired_flag, _ in recorded.values())
+    require((totals[run.name], totals[check['run']], retired_n) == (18, 24, 4),
+            'Wave 32 control history must contain 18 original and 24 qualifying votes, including four retired votes')
+    runs = {r['run']: r for r in audit['summary']['runs']}
+    for name, metrics in ((run.name, check['active_original_calibration']), (check['run'], check['calibration'])):
+        for role in prep.gate.ROLES:
+            require(runs[name]['calibration'][role] == {k:metrics[role][k] for k in ('n','exact','sound_agree')},
+                    f'{name}: audit calibration summary differs for {role}')
+    return dict(original_individual_votes=totals[run.name], retired_individual_votes=retired_n,
+                supplementary_individual_votes=totals[check['run']])
+
+
 def check_shards(base):
     paths = sorted((ROOT / "viz").glob("data_*.js"))
     names = {p.name for p in paths}
@@ -122,13 +166,14 @@ def verify(run, base):
     base = git("rev-parse", "--verify", f"{base}^{{commit}}").decode().strip()
     manifest, queue = prep.publication(run)
     require(manifest == read_json(run / "publication.json"), "manifest differs from sealed evidence")
-    queued = [r for r in read_json(run.parent / "contested/queue.json") if r["wave"] == manifest["wave"]]
+    queued = [r for r in read_json(run.parent / "contested/queue.json") if r["run"] == manifest["run"]]
     require(sorted(queued, key=link_id) == sorted(queue, key=link_id), "queued blocks or votes differ")
     groups = ROOT / "kg/groups"
     audit = groups / "all_link_audit.json"
     previous = git("show", f"{base}:kg/groups/all_link_audit.json")
     current = read_json(audit)
     decisions, grades, prior, raw = check_audit(run, manifest, json.loads(previous), current)
+    controls = check_wave32_controls(run, manifest, current) if 'supplementary_calibration' in manifest else None
     expected = {k for k, v in decisions.items() if v == "published"}
     verses, shipped, old_shipped, hashes = check_shards(base)
     graph, all_marking, bridges, short_links = Counter(), Counter(), Counter(), Counter()
@@ -189,7 +234,8 @@ def verify(run, base):
                 audited_proposals=len(decisions), strictest=grades, decisions=dict(Counter(decisions.values())),
                 published_group_edges=graph.total(), published_cross_group_bridges=bridges.total(),
                 withheld_from_group_and_atlas=len(decisions) - len(expected), atlas_units=len(verses),
-                atlas_links=shipped.total(), matching_repository_and_public_sha256=hashes)
+                atlas_links=shipped.total(), matching_repository_and_public_sha256=hashes,
+                **({'calibration_history': controls} if controls else {}))
 
 
 if __name__ == "__main__":

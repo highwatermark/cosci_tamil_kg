@@ -1,0 +1,141 @@
+{
+  "marker": {},
+  "marker_effort": {},
+  "graders": {
+    "g1": "claude-opus-5-5",
+    "g2": "gemini-4-neon-high"
+  },
+  "grader_effort": {
+    "g1": "high",
+    "g2": "high"
+  },
+  "marker_sessions": [],
+  "grader_sessions": [
+    {
+      "role": "g1",
+      "session_id": "f344ec6c-12e6-4d0c-bf3f-2e561f8b25ce",
+      "requested_model": "claude-opus-5-5",
+      "reported_model": "claude-opus-5-5",
+      "effort": "high",
+      "client": "claude",
+      "client_version": "2.1.332 (Claude Code)",
+      "started_utc": "2026-11-29T19:50:23.834155+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_1.md": "b5e15d51289cc04aa81e793d0002f2ad9b3242961c4e5bc75d8570a2b09737ef"
+      },
+      "output_sha256": "b5b4eadb125457f89779218e0647b1bf45270f6e62c07a4f9394e410e9176546",
+      "provider_output_sha256": "fa4b18089bdcda5641147d33900d4b2e34446d7a27012de3540748f3ba343a72",
+      "items": {
+        "links": 12,
+        "poems": 0
+      },
+      "packet": 1,
+      "by_model": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 13545,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 41704,
+          "thinkingTokens": 9303,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 41704,
+          "webSearchRequests": 0,
+          "costUSD": 0.60454
+        }
+      },
+      "client_result_id": "904d65e5-fa95-43a1-9786-b839f01a2091",
+      "client_duration_ms": 119298,
+      "elapsed_seconds": 120.201,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 41704,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 13545,
+        "output_tokens_details": {
+          "thinking_tokens": 9303
+        },
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 41704,
+          "ephemeral_5m_input_tokens": 0
+        }
+      },
+      "iteration_usage": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 13545,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 41704,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 41704
+          }
+        }
+      ],
+      "model_evidence": "Claude result.modelUsage",
+      "response_sha256": "079443117534b59298eb724ce65a27d51aa8d3b60d8d5ece7b5537048df87c9c",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    },
+    {
+      "role": "g2",
+      "session_id": "c07a4632-4d70-4948-96f6-e803444a4600",
+      "requested_model": "gemini-4-neon-high",
+      "reported_model": "gemini-4-neon-high",
+      "effort": "high",
+      "client": "agy",
+      "client_version": "1.5.20",
+      "started_utc": "2026-11-29T19:50:24.076286+00:00",
+      "input_sha256": {
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+        "packet_1.md": "b5e15d51289cc04aa81e793d0002f2ad9b3242961c4e5bc75d8570a2b09737ef"
+      },
+      "output_sha256": "f42d0fa1984755e2a4db10a84c0a967d22702eb9ef1da530a5a1ddef0e8b1647",
+      "provider_output_sha256": "e979780ca9fc7c6d51c414b7bda0c0fa7426777db9ba485262d97d8d6753165a",
+      "items": {
+        "links": 12,
+        "poems": 0
+      },
+      "packet": 1,
+      "gemini_response": {
+        "source": "MODEL",
+        "type": "PLANNER_RESPONSE",
+        "transcript": "transcript_full.jsonl",
+        "step_index": 1,
+        "model": "gemini-4-neon-high",
+        "status": "verified",
+        "response_match": "trimmed_text",
+        "response_sha256": "e82982f9fb69483ed5c75ac30e5241a59f67953a4851b2b7e2560406011e95db"
+      },
+      "client_duration_seconds": 236.150981,
+      "elapsed_seconds": 239.179,
+      "usage": {
+        "input_tokens": 34659,
+        "output_tokens": 30831,
+        "thinking_tokens": 27604,
+        "cache_read_tokens": 0,
+        "total_tokens": 65490
+      },
+      "model_evidence": "Antigravity init.model",
+      "response_sha256": "e82982f9fb69483ed5c75ac30e5241a59f67953a4851b2b7e2560406011e95db",
+      "num_turns": 1,
+      "uses": [
+        "production"
+      ]
+    }
+  ],
+  "status": "completed",
+  "run_summary": {
+    "sessions": 2,
+    "maximum_concurrent_per_provider": 1,
+    "first_start_utc": "2026-11-29T19:50:23.834155+00:00",
+    "last_finish_utc": "2026-11-29T19:54:23.255286+00:00",
+    "wall_seconds": 239.421,
+    "provider_total_tokens": {
+      "g1": 55251,
+      "g2": 65490
+    }
+  }
+}

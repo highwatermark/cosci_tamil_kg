@@ -1,5 +1,5 @@
 """Run with python3 -I scripts/test_check_packet_sources.py. All reference probes are synthetic."""
-from collections import defaultdict
+from collections import Counter, defaultdict
 from contextlib import redirect_stdout
 import hashlib
 from io import StringIO
@@ -16,8 +16,8 @@ import check_packet_sources as audit
 
 class PacketSourceTest(unittest.TestCase):
     def setUp(self):
-        audit.issues.clear()
-        audit.counts.clear()
+        self.enterContext(patch.object(audit, "issues", set()))
+        self.enterContext(patch.object(audit, "counts", Counter()))
         self.witness = audit.WitnessIndex.__new__(audit.WitnessIndex)
         self.witness.sources = defaultdict(set)
         self.witness.aligned = defaultdict(list)

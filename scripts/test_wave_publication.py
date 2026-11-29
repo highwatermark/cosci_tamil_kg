@@ -109,7 +109,7 @@ class PublicationTest(unittest.TestCase):
         self.assertEqual(pub.read_json(run / 'publication.json'), manifest)
 
     def test_split_fieldsets_failed_provenance_and_collision(self):
-        run = self.root / 'wave32'
+        run = self.root / 'wave35'
         # Agreement is high enough that this fixture also works with the historical gate.
         pairs = [('sound','sound')]*3 + [('sound','weak')] + [('weak','weak')]*3
         song = fieldset(run, 'song', pairs)
@@ -148,12 +148,36 @@ class PublicationTest(unittest.TestCase):
 
     def test_failing_gate_and_noncanonical_wave31(self):
         run = self.root / 'wave34'
-        fieldset(run,'song',[('sound','forced'),('sound','sound'),('weak','weak')])
+        fieldset(run,'song',[('sound','forced'),('sound','sound'),('weak','weak'),('sound','weak')])
         with self.assertRaisesRegex(ValueError,'current gate is fail'):
             pub.prepare(run, write=True)
         self.assertFalse(self.queue.exists())
+        pub.prepare(run, write=True, failed_contested=True)
+        first = self.queue.read_bytes()
+        pub.prepare(run, write=True, failed_contested=True)
+        self.assertEqual(self.queue.read_bytes(), first)
+        row, = pub.read_json(self.queue)
+        self.assertEqual(row['wave_gate'], 'fail')
+        self.assertEqual(row['a'], 'song:4')
+        self.assertEqual(pub.read_json(run / 'contested.json'), [row])
+        self.assertFalse((run / 'publication.json').exists())
         with self.assertRaisesRegex(ValueError,'must be published from wave31-regrade'):
             pub.publication(self.root/'wave31-retry')
+
+    def test_admitting_original_run_keeps_failed_queue_evidence_once(self):
+        run = self.root / 'wave35'
+        fieldset(run, 'song', [('sound','sound'),('sound','weak'),('weak','weak')])
+        manifest, additions = pub.publication(run)
+        old = dict(additions[0], wave_gate='fail')
+        earlier = dict(old, run='wave35-initial', grades={'wave35-initial': old['grades']['wave35']})
+        queue = pub.merge_queue([earlier, old], manifest, additions)
+        self.assertEqual(queue, [earlier, *additions])
+        self.assertEqual(pub.merge_queue(queue, manifest, additions), queue)
+        changed = {**old, 'grades': {}}
+        with self.assertRaisesRegex(ValueError, 'changed failed-run evidence'):
+            pub.merge_queue([changed], manifest, additions)
+        with self.assertRaisesRegex(ValueError, 'duplicate queued link'):
+            pub.merge_queue([old, old], manifest, additions)
 
 
 if __name__ == '__main__':

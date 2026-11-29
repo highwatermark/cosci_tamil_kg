@@ -1,0 +1,435 @@
+{
+  "expected": {
+    "packets": 14,
+    "proposal": 83,
+    "calibration": 9,
+    "retag": 130
+  },
+  "status": "pass",
+  "criteria": {
+    "joint_sound_at_least_20_percent": true,
+    "controls_each_all_but_one": true,
+    "no_severe_sound_splits": true
+  },
+  "pooled": {
+    "n": 83,
+    "kappa_grade": 0.46469789545145973,
+    "kappa_sound": 0.4880054832076765,
+    "exact": 64,
+    "sound_agree": 65,
+    "stricter": {
+      "sound": 49,
+      "weak": 33,
+      "forced": 1,
+      "wrong": 0
+    },
+    "joint_sound_pct": 59.036144578313255
+  },
+  "calibration": {
+    "g1": {
+      "n": 12,
+      "exact": 12,
+      "sound_agree": 12,
+      "pass": true
+    },
+    "g2": {
+      "n": 12,
+      "exact": 11,
+      "sound_agree": 12,
+      "pass": true
+    }
+  },
+  "packets_below_0_5": {
+    "packet_1": {
+      "proposals": 5,
+      "kappa_sound": 0.11764705882352941
+    },
+    "packet_4": {
+      "proposals": 8,
+      "kappa_sound": 0.14285714285714285
+    },
+    "packet_6": {
+      "proposals": 15,
+      "kappa_sound": 0.2857142857142857
+    },
+    "packet_9": {
+      "proposals": 7,
+      "kappa_sound": -0.23529411764705882
+    }
+  },
+  "packets_unidentifiable": {
+    "packet_11": {
+      "proposals": 0
+    },
+    "packet_12": {
+      "proposals": 0
+    },
+    "packet_13": {
+      "proposals": 0
+    },
+    "packet_14": {
+      "proposals": 0
+    }
+  },
+  "controls": {
+    "total": 9,
+    "active": 7,
+    "retired": 2,
+    "retired_links": [
+      {
+        "a": "arutpa:thani:1:56",
+        "b": "acharakkovai:97",
+        "known": "sound",
+        "g1": "weak",
+        "g2": "weak",
+        "packet": "packet_3",
+        "order": 5,
+        "reasons": {
+          "g1": "Arutpa 'முறையால் பேசும் படியின்வாய்ப் பொத்திஎதிர் நின்றான்' does enact the custom stated in 'தொழுதாலும் வாய்புதைத் தானும் அஃதன்றிப் பெரியார்முன் யாதும் உரையார்'. The narrative applies the rule, and the link to speech before an elder is real. The Teaches adds a further claim that the verse does not support. Nothing in the eight lines makes Sanchalan a boy or says that his lessons have not yet begun. The verse also leaves open whether lines 1–4 are spoken aloud or inward ('என் றகம்குளிர்ந்து நெஞ்சந் தேறி').",
+          "g2": "Both verses share the specific etiquette gesture of covering the mouth when speaking before a superior: Acharakkovai 97 prescribes folded hands or a covered mouth before elders (தொழுதாலும் வாய்புதைத் தானும் அஃதன்றிப் பெரியார்முன் யாதும் உரையார், lines 1–2), and Arutpa 56 depicts the disciple adopting that posture before the guru (முறையால் பேசும் படியின்வாய்ப் பொத்திஎதிர் நின்றான், lines 6–7). That enactment simply follows the convention rather than developing Acharakkovai's rule into a further step, and Teaches fails because Arutpa 56's own words முறையால் பேசும் படியின் already identify the gesture as proper speech rather than enforced silence, while neither Tamil text mentions a boy or lessons not yet begun."
+        }
+      },
+      {
+        "a": "arutpa:thani:1:27",
+        "b": "tirumanthiram:331",
+        "known": "sound",
+        "g1": "weak",
+        "g2": "weak",
+        "packet": "packet_7",
+        "order": 2,
+        "reasons": {
+          "g1": "A real shared figure exists, the state without night and day where one dwells. Arutpa has \"இரவொடு பகல்இலா திருக்கின்றோர்களும்\" (1), and Tirumantiram has \"இராப்பகல் அற்ற இடத்தே இருந்து\" with the verb இரு on both sides. The contrast between those who are there and those who fail (\"பருகார்\") is also fair. However, the Teaches sentence places the Arutpa people \"at the hermitage\", which nothing in these four lines supplies. Beyond that, it only restates that one text has attainers and the other non-attainers, without saying what the figure does differently in each.",
+          "g2": "A recognizable shared figure exists in the state beyond night and day: 'இரவொடு பகல்இலா திருக்கின் றோர்களும்' (Arutpa 27.1) versus 'இராப்பகல் அற்ற இடத்தே இருந்து பராக்கற ஆனந்தத் தேறல் பருகார்' and 'இராப்பகல் அற்ற இணையடி இன்பத்து' (Tirumantiram 331.1–3). However, Teaches imports a setting ('people glimpsed at the hermitage') that has no evidence in Arutpa 27, which is a four-line nominal list without a main verb or setting, overstating what the printed stanza establishes."
+        }
+      }
+    ],
+    "original_calibration": {
+      "g1": {
+        "n": 9,
+        "exact": 5,
+        "sound_agree": 5,
+        "pass": false
+      },
+      "g2": {
+        "n": 9,
+        "exact": 7,
+        "sound_agree": 7,
+        "pass": false
+      }
+    },
+    "active_calibration": {
+      "g1": {
+        "n": 7,
+        "exact": 5,
+        "sound_agree": 5,
+        "pass": false
+      },
+      "g2": {
+        "n": 7,
+        "exact": 7,
+        "sound_agree": 7,
+        "pass": true
+      }
+    }
+  },
+  "contested": {
+    "n": 18,
+    "links": [
+      {
+        "packet": "packet_1",
+        "order": 5,
+        "brief": "song",
+        "a": "bharathi:deiva:27",
+        "b": "bharathi:kannan:23",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "abb54c86ac14b805532a34b28a32269b53fc14c5c65070e8e2c523bfd1ad59db"
+      },
+      {
+        "packet": "packet_1",
+        "order": 6,
+        "brief": "song",
+        "a": "bharathi:deiva:38",
+        "b": "siddhar:732",
+        "type": "develops",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "f613c2fcc77d8fc3998051b28328d9af748f957934c4b4eea3cb1424c90f974c"
+      },
+      {
+        "packet": "packet_1",
+        "order": 7,
+        "brief": "song",
+        "a": "bharathi:palvagai:8",
+        "b": "kural:1032",
+        "type": "develops",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "1570ff89b05bdff77373ed03f4425599612e8070b7e597890f7eb63971f230b9"
+      },
+      {
+        "packet": "packet_2",
+        "order": 5,
+        "brief": "song",
+        "a": "bharathi:vinayagar:24",
+        "b": "bharathi:gnana:1",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "b1c169be84eb82635ceeac65a5880c78262772948d8f848f422e4feb9950ad5b"
+      },
+      {
+        "packet": "packet_2",
+        "order": 9,
+        "brief": "song",
+        "a": "bharathi:deiva:28",
+        "b": "sirupanchamoolam:51",
+        "type": "parallel_domain",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "a4aab633fcd4a3a3461439ba0606139c689f74c3cd699ea54a0f56143dbd269a"
+      },
+      {
+        "packet": "packet_4",
+        "order": 5,
+        "brief": "song",
+        "a": "bharathi:palvagai:9",
+        "b": "kural:281",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "738573cc35569650e28ffd236597d1ac0657b9fb677b941f35bfdb227e602cfd"
+      },
+      {
+        "packet": "packet_4",
+        "order": 7,
+        "brief": "song",
+        "a": "bharathi:deiva:55",
+        "b": "siddhar:303",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "2db2520142265feb96c6cfffcfa650664f78c7d08e967e652bd6c3f955cb0786"
+      },
+      {
+        "packet": "packet_4",
+        "order": 8,
+        "brief": "song",
+        "a": "bharathi:deiva:34",
+        "b": "arutpa:4640",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "faf1c3ced36645d2dbb9f3740bce65fb3798b2cfa86b3bf696a613643f992c1f"
+      },
+      {
+        "packet": "packet_6",
+        "order": 2,
+        "brief": "song",
+        "a": "bharathi:palvagai:6",
+        "b": "kural:57",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "f2a836be10c2f3915fee3820dfcf549d10dc18ba79b7040a0284a974025ba616"
+      },
+      {
+        "packet": "packet_6",
+        "order": 6,
+        "brief": "song",
+        "a": "bharathi:deiva:70",
+        "b": "siddhar:181",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "877df0cc5d5deba7fc259746c235e8077016bf83c9c5dd4c2bd0ced5e4eaf27d"
+      },
+      {
+        "packet": "packet_6",
+        "order": 8,
+        "brief": "song",
+        "a": "bharathi:deiva:48",
+        "b": "prabandham:3156-3166",
+        "type": "same_image",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "60ae7212d4c51bab00c6b394530bcbd8a409c8bd8d122891febc00b2b4cf8792"
+      },
+      {
+        "packet": "packet_6",
+        "order": 13,
+        "brief": "song",
+        "a": "bharathi:deiva:19",
+        "b": "prabandham:3849-3859",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "06956bdc38043c068c1612d824affb4f45f8fdd33fac8d3b9c033aa841c01386"
+      },
+      {
+        "packet": "packet_6",
+        "order": 15,
+        "brief": "song",
+        "a": "bharathi:vinayagar:11",
+        "b": "thiruppugazh:63",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "b708678a9ed19d062768b3182b78a1c914e9eae9c8935f691c8aae0fd3fb23cb"
+      },
+      {
+        "packet": "packet_8",
+        "order": 8,
+        "brief": "song",
+        "a": "bharathi:palvagai:2",
+        "b": "kural:409",
+        "type": "agrees",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "951c298b448505b694f7c12b2552b2a7ac0aba85d057aa771dff5209241f5b38"
+      },
+      {
+        "packet": "packet_9",
+        "order": 1,
+        "brief": "song",
+        "a": "bharathi:deiva:29",
+        "b": "bharathi:desiya:52",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "ea681c4be2034bc676530355749d708fb1cc4e61284379d598296aad34a83052"
+      },
+      {
+        "packet": "packet_9",
+        "order": 2,
+        "brief": "song",
+        "a": "bharathi:vinayagar:16",
+        "b": "kural:346",
+        "type": "parallel_domain",
+        "g1": "sound",
+        "g2": "weak",
+        "proposal_sha256": "d480bcfd98ca6b2b05f8036724fbc6f2f718624221ae9f7c4670adb4d3988f0c"
+      },
+      {
+        "packet": "packet_9",
+        "order": 7,
+        "brief": "song",
+        "a": "bharathi:deiva:58",
+        "b": "kural:666",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "b5ec79f73a84d6ebafadd3de235f20150598ce55e53dd4f2acfa904b7b940a5f"
+      },
+      {
+        "packet": "packet_10",
+        "order": 7,
+        "brief": "song",
+        "a": "bharathi:palvagai:3",
+        "b": "manimekalai:25:222-239",
+        "type": "agrees",
+        "g1": "weak",
+        "g2": "sound",
+        "proposal_sha256": "8cc795afba356404c911b0257efff4f2ca3a64f771f0dc19b6cf2f1e07ba41f2"
+      }
+    ]
+  },
+  "severe_splits": {
+    "n": 0,
+    "links": []
+  },
+  "rolling": {
+    "status": "warning",
+    "n": 220,
+    "minimum_for_warning": 100,
+    "kappa_sound": 0.49566430778431175,
+    "warning": true,
+    "unique_endpoint_pairs": 132,
+    "repeated_endpoint_ratings": 88,
+    "unique_proposals": 172,
+    "repeated_proposal_ratings": 48,
+    "waves": [
+      {
+        "wave": 31,
+        "run": "wave31",
+        "proposals": 43,
+        "completed_utc": "2026-11-29T08:25:50.923951+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-retry",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T08:49:02.617213+00:00",
+        "repeated_proposal_ratings": 1,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 31,
+        "run": "wave31-regrade",
+        "proposals": 47,
+        "completed_utc": "2026-11-29T16:06:39.695012+00:00",
+        "repeated_proposal_ratings": 47,
+        "duplicate_packets_skipped": 0
+      },
+      {
+        "wave": 32,
+        "run": "wave32",
+        "proposals": 83,
+        "completed_utc": "2026-11-29T18:24:40.022904+00:00",
+        "repeated_proposal_ratings": 0,
+        "duplicate_packets_skipped": 0
+      }
+    ],
+    "duplicate_copies": []
+  },
+  "supplementary_calibration": {
+    "directory": "calibration-check",
+    "status": "pass",
+    "minimum_sound_matches": 11,
+    "key_mix": {
+      "sound": 8,
+      "weak": 4
+    },
+    "calibration": {
+      "g1": {
+        "n": 12,
+        "exact": 12,
+        "sound_agree": 12,
+        "pass": true
+      },
+      "g2": {
+        "n": 12,
+        "exact": 11,
+        "sound_agree": 12,
+        "pass": true
+      }
+    },
+    "misses": [],
+    "evidence_sha256": {
+      "calibration-check/packet_1.md": "b5e15d51289cc04aa81e793d0002f2ad9b3242961c4e5bc75d8570a2b09737ef",
+      "calibration-check/briefs/song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32",
+      "calibration-check/key.json": "f91eae67454940aa07770de07c56504fe4da2e82c0b92fb2a1fcd5bac53afcf0",
+      "calibration-check/blind-inputs.json": "645447e7d78d4137c05662ec11a3ea09e9f959d4b0904b9d34811b09e5d27aa9",
+      "calibration-check/models.json": "0b4cabc0138f7088d4c1c34ff04072aa34c9bc1672312ed936609669f3e00ba7",
+      "calibration-check/graded/packet_1.g1.json": "b5b4eadb125457f89779218e0647b1bf45270f6e62c07a4f9394e410e9176546",
+      "calibration-check/graded/packet_1.g2.json": "f42d0fa1984755e2a4db10a84c0a967d22702eb9ef1da530a5a1ddef0e8b1647"
+    },
+    "sessions": {
+      "g1": {
+        "session_id": "f344ec6c-12e6-4d0c-bf3f-2e561f8b25ce",
+        "reported_model": "claude-opus-5-5",
+        "effort": "high",
+        "provider_output_sha256": "fa4b18089bdcda5641147d33900d4b2e34446d7a27012de3540748f3ba343a72"
+      },
+      "g2": {
+        "session_id": "c07a4632-4d70-4948-96f6-e803444a4600",
+        "reported_model": "gemini-4-neon-high",
+        "effort": "high",
+        "provider_output_sha256": "e979780ca9fc7c6d51c414b7bda0c0fa7426777db9ba485262d97d8d6753165a"
+      }
+    }
+  }
+}

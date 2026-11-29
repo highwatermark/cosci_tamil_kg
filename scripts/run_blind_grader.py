@@ -44,6 +44,23 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def decode_answer(text):
+    """Read one JSON ballot, including a fenced ballot followed by the brief's count summary."""
+    body = text.strip()
+    if body.startswith("```"):
+        opening, newline, rest = body.partition("\n")
+        body, closing, summary = rest.partition("\n```")
+        if not newline or opening.strip().lower() not in ("```", "```json") or not closing:
+            raise ValueError("Expected a complete JSON code block")
+        for line in summary.strip().splitlines():
+            if line.strip() and not re.fullmatch(r"- \*\*Part [AB](?: [\w -]+)?:\*\* [^{}`\[\]]*\d[^{}`\[\]]*", line.strip()):
+                raise ValueError("Unexpected content after the ballot's closing fence")
+    answer = json.loads(body)
+    if not isinstance(answer, dict) or not isinstance(answer.get("links"), list):
+        raise ValueError("Grader did not return a packet object with a links array")
+    return answer
+
+
 def cli(role, logs):
     if role == "g1":
         return ["claude", "--print", "--model", MODELS[role], "--effort", "high",
@@ -151,11 +168,7 @@ def main():
                 meta["reported_model"] = init["model"]
                 meta["model_evidence"] = "Antigravity init.model"
             content = result["response"]
-        body = content.strip()
-        fenced = re.fullmatch(r"```(?:json)?\s*\n(.*)\n```", body, re.S)
-        answer = json.loads(fenced[1] if fenced else body)
-        if not isinstance(answer, dict) or not isinstance(answer.get("links"), list):
-            raise ValueError("Grader did not return a packet object with a links array")
+        answer = decode_answer(content)
         if set(files) != set(folder.iterdir()) or any(digest(p) != original[p.name] for p in files):
             raise ValueError("Sealed inputs changed while the grader was running")
         if not meta.get("reported_model"):

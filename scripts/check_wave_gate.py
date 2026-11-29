@@ -12,7 +12,8 @@ are diagnostics. Count every verified grading round through the candidate,
 including failed attempts and independently graded repetitions. The cumulative
 warning applies from 100 paired ratings. The default history is kg/themes/sangam_grading
 in this repository. --wave-number identifies a renamed audit copy. Earlier
-waves retain their historical gate.
+waves retain their historical gate. Wave 32 preserves its proposal ballots
+and uses one new, twelve-link packet to decide calibration under §4.
 """
 import argparse
 from collections import Counter, defaultdict
@@ -34,6 +35,8 @@ PAIR = {"g1": "claude-opus-5-5", "g2": "gemini-4-neon-high"}
 HISTORY_ROOT = Path(__file__).resolve().parents[1] / "kg/themes/sangam_grading"
 ROLLING_MIN = 100
 RETIRED_CONTROL = ("arutpa:4367", "tiruvasagam:270")
+WAVE32_RETIRED = {("arutpa:thani:1:27", "tirumanthiram:331"),
+                  ("arutpa:thani:1:56", "acharakkovai:97")}
 RELEASE_ROUNDS = {"wave31-retry", "wave31-regrade"}
 NULL = type(None)
 TAG_FIELDS = {
@@ -120,7 +123,10 @@ def check_retag(key, item):
 
 
 def check_return(path, links, tags, tag_name, digests=None):
-    data = read_json(path, digests)
+    return check_ballot(read_json(path, digests), links, tags, tag_name)
+
+
+def check_ballot(data, links, tags, tag_name):
     require(isinstance(data, dict) and set(data) == {"links", tag_name},
             f"expected an object with links and {tag_name} arrays")
     for name, rows in (("links", links), (tag_name, tags)):
@@ -368,6 +374,17 @@ def sealed_inputs(run, packet):
     return seal
 
 
+def receipt_identities(session):
+    sid = session.get("session_id")
+    require(isinstance(sid, str) and sid.strip(), "missing provider session ID")
+    identities = [("session", sid)]
+    if "provider_output_sha256" in session:
+        raw = session["provider_output_sha256"]
+        require(isinstance(raw, str) and re.fullmatch(r"[0-9a-f]{64}", raw), "invalid provider output hash")
+        identities.append(("provider_output", raw))
+    return tuple(identities)
+
+
 def verified_tasks(run, digests, receipts):
     """Bind each original return to exactly one provider session and its sealed input."""
     tasks, unique = {}, {}
@@ -377,8 +394,6 @@ def verified_tasks(run, digests, receipts):
         require(role in ROLES and type(n) is int and n > 0, f"{run}: invalid receipt packet or role")
         require(s.get("reported_model") == PAIR[role] and s.get("effort") == "high",
                 f"{run}: receipt for packet {n} {role} does not confirm the required model and effort")
-        sid = s.get("session_id")
-        require(isinstance(sid, str) and sid.strip(), f"{run}: missing session ID for packet {n} {role}")
         filename = f"packet_{n}.{role}.json"
         locations = [p for p, digest in digests.items() if p.name == filename and digest == s.get("output_sha256")
                      and (folder == run or p.parent.parent == folder)
@@ -392,12 +407,8 @@ def verified_tasks(run, digests, receipts):
         require(s.get("input_sha256") == inputs, f"{run}: {filename} receipt differs from its sealed inputs")
         label = packet.relative_to(run).with_suffix("").as_posix()
         key = label, role
-        identities = [("session", sid)]
-        if "provider_output_sha256" in s:
-            raw = s["provider_output_sha256"]
-            require(isinstance(raw, str) and re.fullmatch(r"[0-9a-f]{64}", raw), f"{run}: invalid provider output hash")
-            identities.append(("provider_output", raw))
-        binding = (tuple(identities), digests[path], tuple(sorted(inputs.items())))
+        identities = receipt_identities(s)
+        binding = (identities, digests[path], tuple(sorted(inputs.items())))
         require((key not in tasks or tasks[key] == binding) and all(unique.get(i, key) == key for i in identities),
                 f"{run}: reused or conflicting session for {filename}")
         tasks[key] = binding
@@ -473,6 +484,103 @@ def rolling_gate(history, number, candidate, records, digests, manifests):
             "waves": included, "duplicate_copies": copies}
 
 
+def wave32_retirements(root, result, controls, digests):
+    """Bind the original nine controls and 83 proposal pairs to the pre-checkpoint ballots."""
+    snapshot = read_json(root / "original-votes.json")
+    initial_path = root / "initial-gate.json"
+    initial_digest = hashlib.sha256(initial_path.read_bytes()).hexdigest()
+    require(initial_digest == snapshot.get("original_gate_sha256") == read_json(root / "verified-hold.json").get("gate_sha256"),
+            "Wave 32 original gate differs from the archived hold")
+    initial = read_json(initial_path)
+    require(result["expected"]["proposal"] == snapshot.get("proposals") == 83 and
+            snapshot.get("individual_proposal_votes") == 166 and len(controls) == 9 and
+            all(result[k] == initial.get(k) for k in ("expected", "pooled", "calibration")),
+            "Wave 32 original proposal or calibration scores changed")
+    require({p.relative_to(root).as_posix(): digest for p, digest in digests.items()} == snapshot.get("original_return_sha256"),
+            "Wave 32 original grader returns changed")
+    for filename, field in (("key.json", "original_key_sha256"),
+                            ("blind-inputs.json", "original_blind_input_manifest_sha256")):
+        require(hashlib.sha256((root / filename).read_bytes()).hexdigest() == snapshot.get(field),
+                f"Wave 32 original {filename} changed")
+    retired = [row for row in controls if (row["a"], row["b"]) in WAVE32_RETIRED]
+    require(Counter((row["a"], row["b"]) for row in retired) == Counter(WAVE32_RETIRED),
+            "Wave 32 requires the two named original controls, each exactly once")
+    for row in retired:
+        require(row["known"] == "sound" and row["g1"] == row["g2"] == "weak",
+                f"Wave 32 control was not reversed by both readers: {row['a']} -> {row['b']}")
+        reasons = {}
+        for role in ROLES:
+            ballot = root / "graded" / f"{row['packet']}.{role}.json"
+            votes = read_json(ballot)["links"]
+            reasons[role] = votes[row["order"] - 1]["reason"]
+        row["reasons"] = reasons
+    return retired
+
+
+def wave32_calibration(root, original_manifests):
+    # Imported here because the stable pool uses this module to verify its two source rounds.
+    from stable_control_pool import wave32_packet
+
+    directory = root / "calibration-check"
+    packet = directory / "packet_1.md"
+    key_file = directory / "key.json"
+    brief = directory / "briefs/song-grader-brief.md"
+    expected_packet, expected_key = wave32_packet(root)
+    require(packet.read_bytes() == expected_packet.encode("utf-8") and read_json(key_file) == expected_key,
+            "supplementary packet or key differs from its preselected Wave 31 blocks")
+    require(brief.read_bytes() == (root / "briefs" / brief.name).read_bytes(), "supplementary grader brief changed")
+    require({p.name for p in directory.glob("packet_*.md")} == {packet.name} and
+            set(read_json(directory / "blind-inputs.json")) == {packet.name},
+            "expected one sealed supplementary packet")
+    parts = packet_keys(key_file)
+    require(set(parts) == {1} and not parts[1]["B"], "supplementary packet must contain only twelve links")
+    keys = parts[1]["A"]
+    mix = Counter(row.get("known") for row in keys)
+    require(mix == {"sound": 8, "weak": 4} and all(row["kind"] == "calibration" for row in keys)
+            and len({link_id(row) for row in keys}) == 12, "supplementary packet needs eight sound and four weak controls")
+    check_headers(packet, keys, [], "song")
+    models = run_models(directory)
+    check_pair(models, 32)
+    receipts = session_receipts(models)
+    require(len(receipts) == 2 and {s.get("role") for _, s, _ in receipts} == set(ROLES),
+            "supplementary packet needs one completed production return from each grader")
+    require(all(s.get("packet") == 1 and s.get("uses") == ["production"] and s.get("provider_output_sha256")
+                and s.get("requested_model") == PAIR[s["role"]] for _, s, _ in receipts),
+            "supplementary return must identify its requested model and original provider output")
+    paths = {role: directory / "graded" / f"packet_1.{role}.json" for role in ROLES}
+    require(set(paths.values()) == set((directory / "graded").glob("packet_*.json")),
+            "supplementary packet requires exactly two original ballots")
+    digests, ballots = {}, {}
+    for role, path in paths.items():
+        ballot = read_json(path, digests)
+        check_ballot(ballot, keys, [], "poems")
+        ballots[role] = ballot["links"]
+    tasks = verified_tasks(directory, digests, receipts)
+    previous = session_receipts(original_manifests)
+    for source in sorted(RELEASE_ROUNDS):
+        previous.extend(session_receipts(run_models(root.parent / source)))
+    prior_ids = {identity for _, s, _ in previous for identity in receipt_identities(s)}
+    fresh_ids = {identity for identities, _, _ in tasks.values() for identity in identities}
+    require(not fresh_ids.intersection(prior_ids), "supplementary grader session or provider output was reused")
+    require(min(utc_time(s["started_utc"]) for _, s, _ in receipts) >= max(finish for _, _, finish in previous),
+            "supplementary sessions must start after the original Wave 32 and source rounds finish")
+    controls, misses = [], []
+    for i, row in enumerate(keys):
+        grades = {role: grade_of(ballots[role][i]) for role in ROLES}
+        controls.append((row["known"], grades["g1"], grades["g2"]))
+        missed = [role for role in ROLES if (grades[role] == "sound") != (row["known"] == "sound")]
+        if missed:
+            misses.append({**{k: row[k] for k in ("order", "a", "b", "type", "known")},
+                           **grades, "missed_by": missed, "reasons": {role: ballots[role][i]["reason"] for role in ROLES}})
+    calibration = calibration_metrics(controls)
+    evidence = {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in (packet, brief, key_file, directory / "blind-inputs.json", directory / "models.json", *paths.values())}
+    return {"directory": directory.name, "status": "pass" if all(r["pass"] for r in calibration.values()) else "fail",
+            "minimum_sound_matches": 11, "key_mix": dict(mix), "calibration": calibration, "misses": misses,
+            "evidence_sha256": evidence, "sessions": {s["role"]: {k: s[k] for k in
+            ("session_id", "reported_model", "effort", "provider_output_sha256")} for _, s, _ in receipts}}
+
+
 def wave_gate(root, history_root=None, number=None):
     result, records, controls, digests = read_round(root)
     if result["status"] == "incomplete":
@@ -501,6 +609,8 @@ def wave_gate(root, history_root=None, number=None):
         if number == 31 and root.name in RELEASE_ROUNDS:
             retired = [r for r in controls if (r["a"], r["b"]) == RETIRED_CONTROL]
             require(len(retired) == 1, "Wave 31 release requires exactly one original Arutpa 4367 / Tiruvasagam 270 control")
+        elif number == 32:
+            retired = wave32_retirements(root, result, controls, digests)
         active = [r for r in controls if r not in retired]
         require(bool(active), "no active calibration controls")
         result["controls"] = {"total": len(controls), "active": len(active), "retired": len(retired),
@@ -514,8 +624,16 @@ def wave_gate(root, history_root=None, number=None):
         result["criteria"]["no_severe_sound_splits"] = not severe
         result["rolling"] = rolling_gate(HISTORY_ROOT if history_root is None else history_root,
                                          number, root, records, digests, manifests)
+        if number == 32:
+            result["controls"]["active_calibration"] = result["calibration"]
+            result["supplementary_calibration"] = {"directory": "calibration-check", "status": "incomplete",
+                                                   "minimum_sound_matches": 11}
+            supplement = wave32_calibration(root, manifests)
+            result["supplementary_calibration"] = supplement
+            result["calibration"] = supplement["calibration"]
+            result["criteria"]["controls_each_all_but_one"] = supplement["status"] == "pass"
         result["status"] = "pass" if all(result["criteria"].values()) else "fail"
-    except (OSError, ValueError, TypeError) as exc:
+    except (OSError, ValueError, TypeError, KeyError) as exc:
         result.update(status="incomplete", problems=[str(exc)])
     return result
 

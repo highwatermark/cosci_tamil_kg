@@ -1,9 +1,10 @@
-"""Select hidden controls from the Opus–Gemini comparison and accepted waves.
+"""Select blind controls according to the policy in force for the destination wave.
 
 Wave 29's original comparison receipts refer to both models as G2. Later
-production packets use Opus G1 and Gemini G2. A control carries its original
-proposal and must have the same sound or weak verdict from both readers in
-every grading round used for its release. Calibration votes are never keys.
+production packets use Opus G1 and Gemini G2. Wave 32 retains its original
+one-round sampling protocol. From Wave 33 a released proposal needs two
+independent, matching pairs of verdicts on the same complete block. Recorded
+retirements exclude a control from all subsequent packets.
 """
 
 from collections import defaultdict
@@ -94,24 +95,80 @@ def released_proposals(grading, number):
             yield row, [grade for _, votes in items for grade in votes], publication["run"]
 
 
+def retired_pairs(grading, number):
+    """Apply only retirements recorded before the destination wave."""
+    retired = set()
+    for path in grading.glob("wave*/*gate.json"):
+        previous = wave_number(path.parent)
+        if path.name not in ("gate.json", "section4-gate.json") or previous is None or previous >= number:
+            continue
+        for row in load(path).get("controls", {}).get("retired_links", []):
+            retired.add((row["a"], row["b"]))
+    return retired
+
+
+def twice_agreed(grading, number):
+    from stable_control_pool import common_grade, verified_round, wave31_examples
+
+    _, first = wave31_examples(grading)
+    for grade, (original, repeat) in first.values():
+        yield original["row"], grade, f"{original['run']} + {repeat['run']}", original["block"]
+    for publication_path in sorted(grading.glob("wave*/publication.json")):
+        release = load(publication_path)
+        if release["status"] != "accepted" or not 32 <= release["wave"] < number:
+            continue
+        # A later regrade can be archived beside an accepted run. A copy with
+        # the same provider IDs or raw response hashes cannot supply a second vote.
+        sources = release["grading_runs"]
+        additional = sorted(path.name for path in grading.glob(f"wave{release['wave']}*")
+                            if wave_number(path) == release["wave"] and path.name not in sources
+                            and (path / "gate.json").is_file()
+                            and load(path / "gate.json").get("status") in ("pass", "fail"))
+        names = [*sources, *additional]
+        if len(set(names)) < 2:
+            continue
+        rounds = {name: verified_round(grading / name, set(), release["evidence_sha256"].get(name))
+                  for name in names}
+        for key, anchor in rounds[sources[0]].items():
+            rows = [group[key] for group in rounds.values() if key in group and
+                    (group[key]["block"], group[key]["brief_sha256"]) == (anchor["block"], anchor["brief_sha256"])]
+            grade = common_grade(rows)
+            if grade:
+                origin = " + ".join(row["run"] for row in rows if row["grades"] == (grade, grade))
+                yield anchor["row"], grade, origin, anchor["block"]
+
+
 def pools(grading, number, rng, public_field):
-    """Candidates are popped from the end, so verified Wave 29 rows go last."""
-    seen = set()
-    groups = []
-    for source in (comparison_proposals(grading), released_proposals(grading, number)):
+    """Candidates are popped from the end. Only Wave 32 gives Wave 29 comparisons priority."""
+    if number >= 33:
+        seen = retired_pairs(grading, number)
+        sources = (twice_agreed(grading, number),)
+    else:
+        seen = set()
+        def previously_agreed(source):
+            for row, votes, origin in source:
+                if len(set(votes)) == 1:
+                    yield row, votes[0], origin, None
+        sources = (previously_agreed(comparison_proposals(grading)),
+                   previously_agreed(released_proposals(grading, number)))
+    pool = {"sound": [], "weak": []}
+    for source in sources:
         group = {"sound": [], "weak": []}
-        for row, votes, origin in source:
+        for row, grade, origin, block in source:
             a, b, relation = link_id(row)
-            if (a, b) in seen or len(set(votes)) != 1 or votes[0] not in group:
+            if (a, b) in seen or grade not in group:
                 continue
             if not all(public_field(row.get(field), a, b) for field in ("note", "teaches", "gains", "list_adds", "item")):
                 continue
             seen.add((a, b))
             ancillary = {field: row[field] for field in ("gains", "list_adds", "item") if field in row}
-            group[votes[0]].append({"s": a, "o": b, "p": relation, "audit": votes[0],
-                                    "_note": row["note"], "_teaches": row["teaches"], "_sangam": True,
-                                    "_control_fields": {**ancillary, "calibration_source": origin}})
-        for items in group.values():
+            control = {"s": a, "o": b, "p": relation, "audit": grade,
+                       "_note": row["note"], "_teaches": row["teaches"], "_sangam": True,
+                       "_control_fields": {**ancillary, "calibration_source": origin}}
+            if block is not None:
+                control["_packet_block"] = block
+            group[grade].append(control)
+        for grade, items in group.items():
             rng.shuffle(items)
-        groups.append(group)
-    return {grade: groups[1][grade] + groups[0][grade] for grade in ("sound", "weak")}
+            pool[grade] = items + pool[grade]
+    return pool
