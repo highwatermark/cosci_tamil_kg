@@ -385,10 +385,24 @@ Part B for `song` (blind re-tag by graders, to measure agreement on the new fiel
   by the old Astra graders, and both new graders graded it weak in two of three runs. With it removed,
   both runs pass the control test. Commit the retry's marks with these 24 links as Wave 31; keep
   `wave31/`, `wave31-retry/` and `wave31-regrade/` as the record of the attempts.
-- **Controls from Wave 32 on** come from links Opus and Gemini graded alike (both sound or both weak):
-  first the Wave 29 comparison links (`wave29/opus-comparison/`, `neon-comparison/`), then agreed links
-  from accepted waves. Do not key new controls from Astra-graded waves 8-30; those keys are lenient and
-  count Opus's stricter reading as a miss.
+- **Controls from Wave 33 on** come only from links both graders graded alike (both sound or both
+  weak) in **two independent rounds**. One round of agreement was not stable enough: two Wave 29
+  controls that both graders called sound came back weak from both in Wave 32. The first such set is
+  Wave 31's 24 links sound in both rounds and 7 weak in both (`wave31-retry/`, `wave31-regrade/`);
+  later waves add theirs when a link is regraded. Never key controls from Astra-graded waves 8-30.
+- **Retire a control when both graders reverse it** with a reason the current briefs support (for
+  example a `Teaches` sentence that claims more than the lines show). Record it as retired with both
+  reasons in the wave's `gate.json`; it is not counted and is not used again. A reversal by one grader
+  alone is a miss, not a retirement.
+- **Wave 32.** Retire `arutpa:thani:1:27 -> tirumanthiram:331` and
+  `arutpa:thani:1:56 -> acharakkovai:97`: both graders graded them weak, because the `Teaches`
+  sentences place the scene at a hermitage and before a pupil's first lessons, details the verses do
+  not give. Keep all 83 proposal votes unchanged. Then run **one blind calibration packet** per
+  grader: 12 links from the Wave 31 set above, 8 sound and 4 weak, shuffled, with the same song grader
+  brief, each grader in a fresh session as in 4a. Nothing marks the packet as calibration. Each grader
+  must match the key on the sound line for at least 11 of 12. If both pass, commit Wave 32 with its 49
+  jointly sound links and add its 18 splits to the contested queue. If either fails, do not commit;
+  stop and report to the owner with both graders' reasons on every miss.
 - **Contested links are logged, not graded.** A proposal graded sound by one grader and weak by the
   other stays out of the graph. Append it to `kg/themes/sangam_grading/contested/queue.json` with its
   wave, run, brief, packet block, both grades and both reasons. Do not grade the queue or send it to
