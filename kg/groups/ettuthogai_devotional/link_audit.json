@@ -15,11 +15,11 @@
   "teaches_failed": 69,
   "agreement": {
    "links_graded_more_than_once": 35,
-   "grade_pairs": 104,
-   "exact": 86,
-   "exact_pct": 82.7,
-   "kappa_sound": 0.688,
-   "disagreements": 8
+   "grade_pairs": 113,
+   "exact": 87,
+   "exact_pct": 77.0,
+   "kappa_sound": 0.707,
+   "disagreements": 9
   },
   "calibration": {
    "links": 196,
@@ -41,11 +41,11 @@
     "teaches_failed": 69,
     "agreement": {
      "links_graded_more_than_once": 35,
-     "grade_pairs": 104,
-     "exact": 86,
-     "exact_pct": 82.7,
-     "kappa_sound": 0.688,
-     "disagreements": 8
+     "grade_pairs": 113,
+     "exact": 87,
+     "exact_pct": 77.0,
+     "kappa_sound": 0.707,
+     "disagreements": 9
     },
     "calibration": {
      "links": 196,
@@ -60,7 +60,7 @@
     },
     "grader_models": {
      "opus": 194,
-     "gpt-6.2-astra": 6,
+     "gpt-6.2-astra": 8,
      "sonnet": 6
     }
    }
@@ -104,11 +104,11 @@
     "teaches_failed": 28,
     "agreement": {
      "links_graded_more_than_once": 8,
-     "grade_pairs": 15,
-     "exact": 15,
-     "exact_pct": 100.0,
+     "grade_pairs": 24,
+     "exact": 16,
+     "exact_pct": 66.7,
      "kappa_sound": 1.0,
-     "disagreements": 0
+     "disagreements": 1
     },
     "calibration": {
      "links": 138,
@@ -2142,12 +2142,12 @@
    "b": "naladiyar:370",
    "type": "tension",
    "grade": "forced",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Naladiyar 370 makes புதுப்புனல் end with the rain; Paripadal 7 prays that the bathing not cease (நின் படிந்து நீங்காமை). A wish to keep bathing in the yearly flood does not deny that the flood ends, and line 85 is lacunose, so the 'reversal' is built on a shared word.",
-   "text_issue": "Paripadal 7 line 85 has a gap; line 81 repaired. | Line 85 has a lacuna; line 81 was repaired from another site. | Paripadal line 85 has a lacuna. | line 85 lacuna",
+   "text_issue": "Paripadal 7.81 is repaired and 7.85 has a gap immediately before the closing wish. Line 86 preserves ‘நீங்காமை’ but gives no assertion of an unfailing flood. | Paripadal 7.85 has a gap immediately before the closing wish. Line 86 preserves ‘நீங்காமை’ but supplies no assertion that the flood flows perpetually. | Paripadal 7 line 85 has a gap; line 81 repaired. | Line 85 has a lacuna; line 81 was repaired from another site. | Paripadal line 85 has a lacuna. | line 85 lacuna",
    "chapter": 6,
    "book": "paripadal",
    "target_book": "naladiyar",
@@ -2156,6 +2156,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -2194,6 +2212,8 @@
     }
    ],
    "reasons": [
+    "The river address ‘நின் படிந்து நீங்காமை’ expresses the bathers' desire to remain in relation to the Vaiyai. The quatrain makes a conditional comparison, ‘மாரி அறவே அறுமே’ answering to ‘வாரி அறவே அறும்’, about rain sustaining water and income sustaining the affection in question. The wish is compatible with seasonal recession, and neither passage establishes a reversal of the other's valuation.",
+    "The festival voice addresses the Vaiyai with ‘நின் படிந்து நீங்காமை’, wishing to keep its connection with the river through bathing. The quatrain pairs ‘மாரி அறவே அறுமே’ with ‘வாரி அறவே அறும்’, making love dependent on income as floodwater depends on rain. The bathers can wish to return even to a seasonal flood, and the quatrain advances no judgment about the value of their festival.",
     "Naladiyar 370 makes புதுப்புனல் end with the rain; Paripadal 7 prays that the bathing not cease (நின் படிந்து நீங்காமை). A wish to keep bathing in the yearly flood does not deny that the flood ends, and line 85 is lacunose, so the 'reversal' is built on a shared word.",
     "Naladiyar 370 says the fresh flood ends with the rain (புதுப்புனலும் மாரி அறவே அறுமே) as a figure for courtesans' love. Paripadal 7 prays that the bathing never be left (நின் படிந்து நீங்காமை), a wish about the bathers made at a yearly festival. The two claims do not conflict, and nothing shows the didactic poet 'reversing' the hymn. The link rests on a shared word, புனல்.",
     "Naladiyar 370 says the fresh flood (புதுப்புனல்) dries up with the rain, as a courtesan's love does with income. The Paripadal prays to go on bathing in the Vaiyai (நின் படிந்து நீங்காமை). A prayer for the festival to continue makes no claim that the flood is lasting, so nothing incompatible is asserted. The word புனல் is the only tie, and 'the didactic poet reversing the devotional value' invents a dialogue between them.",

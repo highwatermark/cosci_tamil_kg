@@ -2,7 +2,7 @@
 
 ## Resume
 
-Continue with Wave 27, Arutpa chapters 166–204, the remaining 534 stanzas of the sixth Thirumurai (5285–5818). Freeze the accepted Wave 26 index before dispatching the chapter markers.
+Continue with Wave 28, Arutpa chapters 205–236, the 235 grouped pathigams of Thirumurai 1–5. Freeze the accepted Wave 27 index before dispatching markers. Validate the printed constituent stanzas, and confirm that each actual member resolves to the right pathigam in the Atlas.
 
 ## Book ledger
 
@@ -14,7 +14,7 @@ Continue with Wave 27, Arutpa chapters 166–204, the remaining 534 stanzas of t
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
-| Arutpa | 3,016 | 2,084 | 165 / 248 | 792 | 92.4% | wave26 |
+| Arutpa | 3,016 | 2,618 | 204 / 248 | 1,046 | 93.0% | wave27 |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
@@ -994,3 +994,54 @@ The graders agreed on 172 of 173 proposal grades. They accepted 82 of 85 links w
 The voice of a quotation affected the experiment. The marker attributed all ten stanzas of chapter 134 to the divine father whose marriage instructions they quote. In eight, both graders assigned the voice to the poet reporting what his father said. Against the markers, voice κ was 0.484 and 0.395, compared with 0.798 between the graders. On thinai, both graders and every marker left all 538 stanzas open. The unanimous answers leave κ undefined.
 
 The rebuilt graph contains 26,412 units, 17,389 links and 3,376 sound cross-group bridges. The 13 Atlas data files occupy 51.28 MB. All 79 Chrome checks passed. The live search displayed the differing refrains at 4951 and 4961, followed by the new metre at 4962. Arutpa’s earlier formal echoes remained available as live navigation controls.
+
+### wave27 · arutpa chapters 166–204
+
+534 units marked (122 uncertain), 254 links proposed.
+Grades (strictest): 241 sound, 13 weak, 0 forced, 0 wrong (94.9% sound).
+Calibration: g1 20/28, g2 20/28. Agreement: kappa 0.688 on grade, 0.688 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: aanandhaatheetham, akappunarchi, chinnampidiththal, kanganam, karanasaththi, kodi, murasaraithal, narumanam, oththurimai, pinamputhaiththal, punithakulam. Text problems: 26 (see chapter source_issues).
+
+25 markers and 54 independent graders across 27 packets. Elapsed through publication checks 30 min 33 s.
+
+#### Ten readings
+
+- **arutpa:5285** (chapter 166). The singer calls on a bearer to signal that the lord of the hall has come and is working wonders. The last two calls announce what has come of his arrival, a good fruit bestowed and a state of siddhi attained.
+- **arutpa:5344** (chapter 170). All Siva's lovers have a place there. Here, if Siva still withholds compassion from him, the speaker asks where he could go, with whom he could grieve, and what he could do. The questions run straight into his cry to Siva with the moon in his red locks.
+- **arutpa:5403** (chapter 173). The poet follows the god from the sky to the light at its centre and to the one dancing there. The same god is honey and clear nectar sweet within the followers of Sanmarga, until the poet speaks his wonder directly to him, ‘You have become me and dwell within me.’
+- **arutpa:5463** (chapter 177). His harsh mind went the way the senses drew it, but the goddess recovered him before he followed. She set him down in the land of the compassionate Sanmarga. He now calls to her in the jewelled hall where the powers of knowledge shine forth.
+- **arutpa:5522** (chapter 182). He took my body, possessions and life, the singer says, and gave me his own body, possessions and life. After so exact an exchange, the cry that brings him joyfully near is simply ‘Father of the little hall of grace.’
+- **arutpa:5581** (chapter 187, uncertain). He remembers the lord counting all his wrong as good and giving even him the clear nectar of grace. Calling this giver the light of grace shining in the hall, who dispels affliction and dwells within those whose form he describes, he urges the world to draw near together while the good hour lasts.
+- **arutpa:5640** (chapter 192). The woman tries to count the powers that appear, those that bring things into appearance, and those that gather and send powers out to their several tasks. Her husband has authority over them all. How, she asks her friend, could anyone describe him dancing as bliss itself in the jewelled hall?
+- **arutpa:5700** (chapter 196, uncertain). The friend asks whether speaking of Brahman and speaking of Siva mark any difference at so high a stage. The bride directs her to enter the state of Samarasa Sanmarga. She describes a single reality shining as the expanse of grace, becoming all and exceeding all, and appeals to Veda and Agama for the relation between the two names.
+- **arutpa:5759** (chapter 200, uncertain). Her friend has picked up the jibe about lineage and learning and about the dancer the bride has garlanded. The bride asks what would become of the five great divine figures, of living things, and even of the friend's own flashing and tossing about if her husband ceased to dance.
+- **arutpa:5818** (chapter 204, uncertain). The woman tells her slender-waisted listener that the lord of her life comes today to sit where she is. Within two and a half nāḻikai he will mingle in her body and stay inseparably in her heart. Once that time has passed, she says, the listener herself will know the truth of the promise.
+
+Between the two blind graders, 534 song re-tags gave κ 0.982 for voice, 1.000 for thinai and 0.920 for claim presence. School-tag Jaccard was 0.918.
+
+The rebuilt Atlas contains 45 books and 26,946 marked units. Chrome loaded all 12 group shards in 0.60 s. Nilai’s first graph beat displayed 1,032 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** The markers and graders used the song briefs established in the Tiruvasagam pilot.
+
+All 534 stanzas from 5285 through 5818 agree with the 3,638 metrical lines of the local PM0146_02 Tamil HTML printing. This completes the numbered sixth Thirumurai of Vallalar’s collection. The 1,596-line Agaval at 4615 was already counted as 67 sense spans.
+
+In 3,028 distinct complete Tamil lines of at least 26 Tamil characters, nine recurred in the 26,412 earlier published units. Three examples are the first three lines of 5397, repeated from stanza 4675. The two fourth lines differ. Earlier the singer drank nectar and saw the true state. Here he asks who can reckon the sovereign’s art.
+
+A fresh comparison corrected the wording of the previously published Arutpa 4371 → Tiruvasagam 155 echo. Wave 25 recorded three words. The complete first line has four in each stanza. Vallalar prints அரும்பெரும் before ஜோதி, while the Tiruvempavai prints அரும்பெருஞ் before சோதி on the next line. The checker now recognizes this word-final nasal assimilation at a printed word boundary. The primary text and the historical grading packet preserve their printed forms. The full line meets the song brief’s echo criterion. The shorter wording alone had fallen below it.
+
+The 25 chapter markers were joined by a primary-source reader who compared the 23 opening stanzas of *Anubhava Malai* (5714–5736) with the full earlier sequence *Thalaivi Varunthal* (4211–4233). Eighteen pairs have at least four recurrent words or an entire line. Sixteen have a literal match once spacing is set aside. Two preserve the same words through sandhi. At 5721.3 the earlier printing joins போகம் and எலாம் as போகமெலாம். At 5725.1–2 and 4222.1–2 the bride’s கண்டது joins உண்டு and அலால் respectively. The latter juxtaposes a denial that she drank with her later declaration of what she drank in the Little Hall. The texts exchange the order of two arrivals, 5732 corresponding to 4230 and 5733 to 4229.
+
+Five further stanzas develop the corresponding situation with different wording. At 5719 and 4216 the companion invites the bride to eat. At 5723 and 4220 the bride recognizes the smell of camphor on her body. At 5726 and 4223 she makes the dancer’s beauty a test for depiction. The last two pairs, 5735 with 4232 and 5736 with 4233, ask what the woman can bear while waiting for him. Their verbal evidence falls below the formal echo criterion. The archived pair-by-pair receipt gives the textual grounds for all 23 comparisons. The 26 wave-wide echo fields include a second, independently attested earlier stanza at 5716. These fields describe a relation between texts and carry no implied blind grade.
+
+The eleven concept entries include the proclamation by drum, a common claim with every living being, burial in Vallalar’s dispute over funerary rites, and the fine gold bracelet the bride receives. The visual or ceremonial object called சின்னம் remains unidentified. A primary check distinguished the bride’s inward union in 5811 from the embrace she describes through taste. Its secondary placement records her marriage to the divine husband.
+
+One of the chapter markers also checked every final echo against both printed primary passages. Eight cover complete numbered lines, and eighteen quote at least four words. The source review gives physical line locations for all 26 and records fuller context for nine short quotations. At 5728 the comparison extends to a whole line with one glide in the earlier text.
+
+Within the modern group 106 of 109 links were sound (97.2%). Across groups 135 of 145 were sound (93.1%). Seventeen of eighteen Vallalar–Siddhar links were sound. At 5563 the singer rebukes his audience for seeing a hungry face and withholding food. Siddhar 348 tells the speaker’s own heart to look at the hungry. Both graders recognized the movement from attention to the meal. On 5456 and Siddhar 3 the graders divided. Both recognized the change from a hoped-for state of sleep to a present experience. One accepted the pairing, and the other questioned its classification as a parallel across domains since both passages concern spiritual experience. The strictest grade is weak.
+
+The graders each matched 20 of 28 historical control grades and 26 of 28 on sound versus other. Both called the previously sound Purananuru 191 and Naladiyar 11 comparison weak. One poem explains why a particular man has yet to grey through the conduct of those around him. The other uses the prospect of grey hair to urge early renunciation. The control keeps its earlier grade alongside these fresh judgments.
+
+On the 534 blind re-tags, the graders agreed with each other on the sole named thinai, kaikkilai at 5336. The marker had left that stanza open and assigned kurinji to 5680, where both graders refrained from naming a landscape. The marker–grader thinai κ is −0.001 for both comparisons. Marker–grader agreement on schools was also lower than agreement between the two graders, with Jaccard 0.416 and 0.417 against 0.918. The markers recorded 593 claims in 419 stanzas and 57 polemics.
+
+The rebuilt Atlas shows 26,946 units, 17,643 links and 3,511 sound bridges across groups. Its 13 data files occupy 52.43 MB. All 98 Chrome checks passed, including the 26 new echo destinations and the corrected Tiruvempavai destination from stanza 4371. After this release all 2,618 graph units of the sixth Thirumurai are marked, including the Agaval’s 67 spans. Each grader and marker used GPT-6.2 Astra in a separate session. A second model family was unavailable.

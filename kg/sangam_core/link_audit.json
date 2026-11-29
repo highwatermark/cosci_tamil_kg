@@ -17,10 +17,10 @@
   "teaches_failed": 301,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1516,
-   "exact": 1111,
-   "exact_pct": 73.3,
-   "kappa_sound": 0.667,
+   "grade_pairs": 1539,
+   "exact": 1124,
+   "exact_pct": 73.0,
+   "kappa_sound": 0.661,
    "disagreements": 100
   },
   "calibration": {
@@ -8572,12 +8572,12 @@
    "b": "akananuru:25",
    "type": "same_image",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Thithiyan of Pothiyil is named in both: in 322 'புகலரும் பொதியில் போலப் பெறலருங் குரையள்', in 25 'பொதியிற் செல்வன் ... திதியன் இன்இசை இயத்தின் கறங்கும் ... அருவிய காடு'. But 25 uses Thithiyan's music to give the sound of the falls; his hill is not used for 'the distance a husband has gone'. Teaches forces the two into opposite uses of one hill.",
-   "text_issue": null,
+   "text_issue": "25.20–22 attach Pothiyil to the chief and the sound comparison to the waterfalls. The identity of the crossed terrain matters to the proposed double use of one hill.",
    "chapter": 17,
    "book": "akananuru",
    "target_book": "akananuru",
@@ -8603,11 +8603,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Thithiyan of Pothiyil is named in both: in 322 'புகலரும் பொதியில் போலப் பெறலருங் குரையள்', in 25 'பொதியிற் செல்வன் ... திதியன் இன்இசை இயத்தின் கறங்கும் ... அருவிய காடு'. But 25 uses Thithiyan's music to give the sound of the falls; his hill is not used for 'the distance a husband has gone'. Teaches forces the two into opposite uses of one hill.",
-    "Thithiyan of Pothiyil is named in both (322 l.8 திதியன், l.14 புகலரும் பொதியில்; 25 l.20 பொதியிற் செல்வன் பொலந்தேர்த் திதியன்). 322 uses the hill's inaccessibility for the girl and 25 his music (இன்இசை இயத்தின்) for the falls of the man's road. 'Opposite uses' overstates two unrelated similes, and the general claim about puram places is thin."
+    "Thithiyan of Pothiyil is named in both (322 l.8 திதியன், l.14 புகலரும் பொதியில்; 25 l.20 பொதியிற் செல்வன் பொலந்தேர்த் திதியன்). 322 uses the hill's inaccessibility for the girl and 25 his music (இன்இசை இயத்தின்) for the falls of the man's road. 'Opposite uses' overstates two unrelated similes, and the general claim about puram places is thin.",
+    "Speaking to his heart, the man explicitly likens the woman’s inaccessibility to “புகலரும் பொதியில்,” whose peak defeats climbers. The friend in 25 identifies Thithiyan as “பொதியிற் செல்வன்,” but “இன்இசை இயத்தின் கறங்கும் ... அருவிய காடு” compares the falls in the forest crossed to his instruments. That comparison leaves the forest’s identity open, so the claim that the absent man crossed the very same hill goes too far.",
+    "The man tells his heart that the woman is hard to attain ‘புகலரும் பொதியில் போல’, explicitly comparing her to the mountain. The friend in 25 names ‘பொதியிற் செல்வன்’, but ‘இன்இசை இயத்தின் கறங்கும்’ compares the forest waterfalls to the chief’s music. The man crossed that forest, and the comparison alone does not locate his journey on the chief’s own hill."
    ],
    "within_group": true
   },
@@ -15298,7 +15318,7 @@
    "b": "kural:545",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -15329,11 +15349,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The doctrine is shared: 117 'கோஒல் செம்மையின் ... பெயல் பிழைப்பு அறியா' and 545 'இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட பெயலும் விளையுளும்'. 117 adds the overridden drought omens (மைம் மீன் புகையினும் ...). But Kural 545 says மன்னவன, not 'crowned kings', so the 'extended to a hill chief' contrast is invented. Pari is named in neither the poem nor its colophon.",
-    "The sceptre-and-rain doctrine is shared: 117 l.6-7 கோஒல் செம்மையின் ... பெயல் பிழைப்பு அறியா; 545 இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட பெயலும். Setting it above the drought omens (l.1-2) is a real addition. But neither the poem nor its colophon (patron: -) names Pari, so 'grants it to a hill chief' rests on tradition, and 545's மன்னவன் need not mean only crowned kings."
+    "The sceptre-and-rain doctrine is shared: 117 l.6-7 கோஒல் செம்மையின் ... பெயல் பிழைப்பு அறியா; 545 இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட பெயலும். Setting it above the drought omens (l.1-2) is a real addition. But neither the poem nor its colophon (patron: -) names Pari, so 'grants it to a hill chief' rests on tradition, and 545's மன்னவன் need not mean only crowned kings.",
+    "The Kural places ‘பெயலும் விளையுளும்’ together under a just ruler, and the poem gives that conjunction a particular test under ominous skies, with ‘கோஒல் செம்மையின்’ and ‘பெயல் பிழைப்பு அறியா’. But ‘மன்னவன்’ states no restriction to crowned kings, and ‘அரிவையர் தந்தை நாடே’ identifies a particular father's land without arguing that a rule previously reserved for kings now applies to every chief.",
+    "The Kural joins ‘கோலோச்சும் மன்னவன்’ to ‘பெயலும் விளையுளும்’, and the poem puts ‘கோஒல் செம்மையின்’ beside unfailing rain despite the opening omens. The omens give the rule a pointed application. The Kural supplies no restriction to crowned kings, and praise of the daughters' father's land does not establish a new rule about eligibility by rank."
    ],
    "within_group": false
   },
@@ -18406,7 +18446,7 @@
    "b": "naladiyar:11",
    "type": "tension",
    "grade": "sound",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -18448,6 +18488,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
      "run": "wave4",
      "grader": "g1",
      "model": "opus",
@@ -18479,6 +18537,8 @@
     "Grey hair is the shared subject: நரையில ஆகுதல் யாங்கு ஆகியர் (191) and நரைவரும் என்றெண்ணி ... குழவியிடத்தே துறந்தார் (N11). One credits the household and the சான்றோர் of one's town, the other counsels leaving the world before age; on the stated reading the two answers do conflict, and the teaches is specific.",
     "Both turn on grey hair: 191 answers யாண்டுபல ஆக நரையில ஆகுதல் யாங்கு by naming wife, children, servants, king and சான்றோர், while Nal. 11 says the wise, foreseeing நரை, குழவியிடத்தே துறந்தார். On the stated reading, how to meet age, the answers are opposed, and the note says which reading it depends on.",
     "Both take grey hair as the test: 191 'யாண்டுபல வாக, நரையில ஆகுதல் யாங்கு?' answers with wife, children, servants, king and 'சான்றோர் பலர் யான் வாழும் ஊரே'. N11 says 'நரைவரும் என்றெண்ணி நல்லறிவாளர் குழவியிடத்தே துறந்தார்'. On the stated reading, one stays in the household and the other leaves it early, and the note names that reading.",
+    "‘நரையில ஆகுதல் யாங்கு’ asks for the cause of one man’s present appearance, and he answers with his family, his protecting king and the ‘சான்றோர்’ of his town. ‘நரைவரும் என்றெண்ணி’ makes anticipated greying a motive for early renunciation, without claiming that renunciation prevents grey hair. The common sign of age serves two questions, and the householder expresses no fear for which he prescribes a remedy.",
+    "‘நரையில ஆகுதல் யாங்கு’ asks one man to account for an observed absence of grey hair, and he answers by describing his household, protector and ‘சான்றோர்’ in his town. ‘நரைவரும் என்றெண்ணி’ makes anticipated grey hair a reason for the wise to renounce early. Renunciation is never offered as a way to prevent greying, and the householder expresses no fear for which he prescribes a rival remedy.",
     "Naladiyar 11 answers grey hair with early renunciation (நரைவரும் என்றெண்ணி ... குழவி யிடத்தே துறந்தார்) and Pura 191 credits freedom from grey hair to wife, children, servants, king and worthy townsmen (நரையில ஆகுதல் யாங்கு ... மாண்டஎன் மனைவியோடு). On the stated reading the two are incompatible about how to meet age, and the pair is instructive.",
     "Both speak of grey hair (நரை): Naladiyar 11 has the wise renounce in infancy (குழவியிடத்தே துறந்தார்) foreseeing it, and Purananuru 191 credits a good wife, children, king and சான்றோர் for having none. The contrast of values is real, but they answer different questions (foresight of death versus why he looks young), so the tension depends on the note's hedged reading.",
     "NaL 11 says the wise renounced in infancy foreseeing grey age; Purananuru 191 credits a good household and town for the poet's lack of grey hair. These are not incompatible claims about one thing, and the note's own condition ('on the reading that both speak of how to meet old age') shows the stretch."

@@ -16,9 +16,9 @@
   "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1282,
-   "exact": 1258,
-   "exact_pct": 98.1,
+   "grade_pairs": 1302,
+   "exact": 1278,
+   "exact_pct": 98.2,
    "kappa_sound": 0.882,
    "disagreements": 21
   },
@@ -41,9 +41,9 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 755,
-     "exact": 741,
-     "exact_pct": 98.1,
+     "grade_pairs": 765,
+     "exact": 751,
+     "exact_pct": 98.2,
      "kappa_sound": 0.884,
      "disagreements": 14
     },
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1054
+     "gpt-6.2-astra": 1058
     }
    },
    "thiruvisaippa": {
@@ -73,9 +73,9 @@
     "teaches_failed": 7,
     "agreement": {
      "links_graded_more_than_once": 133,
-     "grade_pairs": 153,
-     "exact": 150,
-     "exact_pct": 98.0,
+     "grade_pairs": 158,
+     "exact": 155,
+     "exact_pct": 98.1,
      "kappa_sound": 0.886,
      "disagreements": 3
     },
@@ -91,7 +91,7 @@
      "gpt-6.2-astra": 133
     },
     "grader_models": {
-     "gpt-6.2-astra": 274
+     "gpt-6.2-astra": 276
     }
    },
    "tiruvasagam": {
@@ -105,9 +105,9 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 255,
-     "grade_pairs": 374,
-     "exact": 367,
-     "exact_pct": 98.1,
+     "grade_pairs": 379,
+     "exact": 372,
+     "exact_pct": 98.2,
      "kappa_sound": 0.875,
      "disagreements": 4
     },
@@ -123,7 +123,7 @@
      "gpt-6.2-astra": 255
     },
     "grader_models": {
-     "gpt-6.2-astra": 556
+     "gpt-6.2-astra": 558
     }
    }
   },
@@ -139,8 +139,8 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 278,
-     "grade_pairs": 410,
-     "exact": 405,
+     "grade_pairs": 420,
+     "exact": 415,
      "exact_pct": 98.8,
      "kappa_sound": 0.936,
      "disagreements": 5
@@ -264,10 +264,10 @@
     "teaches_failed": 0,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 19,
-     "exact": 18,
-     "exact_pct": 94.7,
-     "kappa_sound": 0.642,
+     "grade_pairs": 24,
+     "exact": 23,
+     "exact_pct": 95.8,
+     "kappa_sound": 0.647,
      "disagreements": 1
     },
     "calibration": {
@@ -364,8 +364,8 @@
     "teaches_failed": 10,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 434,
-     "exact": 427,
+     "grade_pairs": 439,
+     "exact": 432,
      "exact_pct": 98.4,
      "kappa_sound": 0.912,
      "disagreements": 7
@@ -12878,7 +12878,7 @@
    "b": "tirumanthiram:145",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -12909,11 +12909,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The town first renames the dead person, “பேரினை நீக்கிப் பிணமென்று பேரிட்டுச்,” and finally forgets, “நினைப்பொழிந் தார்களே.” The singer makes “எல்லோரும் பிணம்என்னவே” audible to his own “நெஞ்சமே” while it can still approach the dancer and bow.",
-    "The townspeople replace the dead person's name in ‘பேரினை நீக்கிப் பிணமென்று பேரிட்டுச்’, and their last act is ‘நினைப்பொழிந் தார்களே’. The living singer anticipates that public verdict in ‘எல்லோரும் பிணம்என்னவே’ and uses it to press his own ‘நெஞ்சமே’ to bow while it can."
+    "The townspeople replace the dead person's name in ‘பேரினை நீக்கிப் பிணமென்று பேரிட்டுச்’, and their last act is ‘நினைப்பொழிந் தார்களே’. The living singer anticipates that public verdict in ‘எல்லோரும் பிணம்என்னவே’ and uses it to press his own ‘நெஞ்சமே’ to bow while it can.",
+    "Tirumular’s mourners take away the name, “பிணமென்று பேரிட்டுச்,” and end by putting the dead person out of mind. In 851 the singer anticipates “எல்லோரும் பிணம்என்னவே” while the sense-led “நெஞ்சமே” can still approach and bow to the dancer.",
+    "The town in 145 removes a name, ‘பேரினை நீக்கிப் பிணமென்று பேரிட்டுச்’, and the funeral sequence ends with ‘நினைப்பொழிந் தார்களே’. The other singer anticipates ‘எல்லோரும் பிணம்என்னவே’ while he can still address ‘புலன்வழி போம்நெஞ்சமே’. The future word on everyone's lips gives urgency to his present call to bow."
    ],
    "within_group": false
   },
@@ -13494,7 +13514,7 @@
    "b": "paripadal:10:41-62",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -13525,11 +13545,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The she-elephant sees the crafted tiger and takes fright at once, ‘கை புனை கிளர் வேங்கை காணிய வெருவுற்று’. The worshipper addressing Siva imagines someone continuing to feel across the figures, ‘தவிராது தடவினர்’, until the wall is apparent. That discovery explains his own ‘நீயே மெய்’.",
-    "The she-elephant sees the crafted tiger and recoils immediately, «கை புனை கிளர் வேங்கை காணிய வெருவுற்று». The singer addressing Siva imagines hands continuing across a painter’s figures until all feel like wall, «தடவினர் தமக்குச் சுவராய்த் தோன்றும்». That tactile discovery explains his own «நீயே மெய்» after receiving grace."
+    "The she-elephant sees the crafted tiger and recoils immediately, «கை புனை கிளர் வேங்கை காணிய வெருவுற்று». The singer addressing Siva imagines hands continuing across a painter’s figures until all feel like wall, «தடவினர் தமக்குச் சுவராய்த் தோன்றும்». That tactile discovery explains his own «நீயே மெய்» after receiving grace.",
+    "“கை புனை கிளர் வேங்கை காணிய வெருவுற்று” makes the sight of the crafted tiger enough to terrify the she-elephant. The worshipper’s “தடவினர் தமக்குச் சுவராய்த் தோன்றும்” follows the hand across the painter’s many forms to one surface, explaining his own recognition of the lord as real through grace.",
+    "The she-elephant sees the fashioned tiger, ‘கை புனை கிளர் வேங்கை’, and ‘வெருவுற்று’ makes her fright the immediate consequence. The worshipper addressing the lord imagines those who keep touching the painted forms, ‘தவிராது தடவினர்’, until they find a wall. Touch discovering one surface explains his own grace-given recognition ‘நீயே மெய்’."
    ],
    "within_group": false
   },
@@ -25922,12 +25962,12 @@
    "b": "thirumurai11:119",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "At the bull-rider's appearance, முடியடு முடிதேய்ந்து puts crown against crown, and the செஞ் சுடர்ப்படு குவை shows the pressure of the assembled kings. Ammaiyar's விண்ணோர் பணிந்து brings their crowns against the lotus feet, where தழும்பேறி gives her a reason to exclaim பாவம் to her father.",
-   "text_issue": null,
+   "text_issue": "164.6 contains a stray ‘nbsp;’ before உக்க. It does not obscure the contact described in line 5. | 164.6 has a stray ‘nbsp;’ before உக்க. It does not obscure which crowns rub together in line 5.",
    "chapter": 16,
    "book": "thiruvisaippa",
    "target_book": "thirumurai11",
@@ -25953,11 +25993,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "At the bull-rider's appearance, முடியடு முடிதேய்ந்து puts crown against crown, and the செஞ் சுடர்ப்படு குவை shows the pressure of the assembled kings. Ammaiyar's விண்ணோர் பணிந்து brings their crowns against the lotus feet, where தழும்பேறி gives her a reason to exclaim பாவம் to her father.",
-    "முடியடு முடிதேய்ந்து places the friction between royal crowns, and the செஞ்சுடர்ப்படு குவை makes the crowd around the bull-rider visible. Ammaiyar’s விண்ணோர் பணிந்து brings the crowns against her father’s feet, where தழும்பேறி turns homage into an occasion for pity."
+    "முடியடு முடிதேய்ந்து places the friction between royal crowns, and the செஞ்சுடர்ப்படு குவை makes the crowd around the bull-rider visible. Ammaiyar’s விண்ணோர் பணிந்து brings the crowns against her father’s feet, where தழும்பேறி turns homage into an occasion for pity.",
+    "At the bull-rider’s procession ‘முடியடு முடிதேய்ந்து’ puts the friction between royal crowns and accounts for the bright heap below. In ‘விண்ணோர் பணிந்து … மணிமகுடந் தேய்ப்ப’ the bowed crowns touch the father’s feet, and ‘தழும்பேறி யேபாவம்’ turns the mark of homage into a cause for pity.",
+    "‘முடியடு முடிதேய்ந்து’ places the friction between the kings’ crowns as the bull-rider passes, with a bright heap beneath them. In 119 the heavenly ones bow, ‘மணிமகுடந் தேய்ப்ப’, and the marks appear on the feet. ‘எந்தாய் தழும்பேறி யேபாவம்’ makes the speaker’s concern for the recipient audible."
    ],
    "within_group": true
   },
@@ -33094,12 +33154,12 @@
    "b": "tirumanthiram:371",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The companion answers the question about the skeleton on the shoulder with ‘இருவர் தங்காலஞ் செய்யத் தரித்தனன்’, locating the wearing at the end of two lives. Tirumanthiram follows ‘எலும்புங் கபாலமும்’ in the other temporal direction through ‘ஏந்தில நாகில்’ to ‘இற்றுமண் ணாமே’, making their continued existence depend on his bearing them.",
-   "text_issue": "Tiruvasagam 265.3–4 identifies the former owners only as இருவர். The comparison requires no names for them. | Tiruvasagam 265.3 names the owners only as ‘இருவர்’. Their identities are unnecessary to the proposed comparison.",
+   "text_issue": "Tiruvasagam 265.3 identifies the dead only as ‘இருவர்’. The link needs no names for them. | Tiruvasagam 265.3 identifies the dead only as ‘இருவர்’. The proposed comparison does not require their names. | Tiruvasagam 265.3–4 identifies the former owners only as இருவர். The comparison requires no names for them. | Tiruvasagam 265.3 names the owners only as ‘இருவர்’. Their identities are unnecessary to the proposed comparison.",
    "chapter": 25,
    "book": "tiruvasagam",
    "target_book": "tirumanthiram",
@@ -33108,6 +33168,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave8-pilot-retry",
    "grades": [
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave8-pilot-retry",
      "grader": "g1",
@@ -33128,6 +33206,8 @@
     }
    ],
    "reasons": [
+    "The reply ‘ஆமாகேள் ... இருவர் தங்காலஞ் செய்யத் தரித்தனன்காண்’ explains the shoulder-borne skeleton by recalling the deaths of two. Tirumular's ‘ஏந்தில நாகில் ... இற்றுமண் ணாமே’ asks what would become of the remains without the bearer, making preservation a consequence of the same strange act.",
+    "The first woman asks about the skeleton on the shoulder, and ‘ஆமாகேள்’ introduces the answer that he bore it when ‘இருவர் தங்காலஞ் செய்ய’. Tirumular's ‘ஏந்தில நாகில்’ instead asks after the remains' fate without his support and gives ‘இற்றுமண் ணாமே’ as the outcome. Bearing the bones thus has a consequence as well as an occasion.",
     "The companion answers the question about the skeleton on the shoulder with ‘இருவர் தங்காலஞ் செய்யத் தரித்தனன்’, locating the wearing at the end of two lives. Tirumanthiram follows ‘எலும்புங் கபாலமும்’ in the other temporal direction through ‘ஏந்தில நாகில்’ to ‘இற்றுமண் ணாமே’, making their continued existence depend on his bearing them.",
     "The companion answers the question about the shoulder-borne skeleton by dating the wearing to ‘இருவர் / தங்காலஞ் செய்ய’, the end of two lives. Tirumanthiram repeats ‘எலும்புங் கபாலமும்’ through the counterfactual ‘ஏந்தில நாகில்’ to ‘இற்றுமண் ணாமே’, making the bearing itself account for the remains' preservation."
    ],

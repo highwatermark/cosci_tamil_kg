@@ -17,13 +17,13 @@
   },
   "sound_pct": 15.7,
   "sound_or_weak_pct": 82.9,
-  "teaches_failed": 961,
+  "teaches_failed": 962,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 557,
-   "exact": 352,
-   "exact_pct": 63.2,
-   "kappa_sound": 0.652,
+   "grade_pairs": 586,
+   "exact": 369,
+   "exact_pct": 63.0,
+   "kappa_sound": 0.654,
    "disagreements": 69
   },
   "calibration": {
@@ -82,10 +82,10 @@
     "teaches_failed": 132,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 240,
-     "exact": 175,
-     "exact_pct": 72.9,
-     "kappa_sound": 0.66,
+     "grade_pairs": 255,
+     "exact": 184,
+     "exact_pct": 72.2,
+     "kappa_sound": 0.668,
      "disagreements": 26
     },
     "calibration": {
@@ -102,7 +102,7 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 26
+     "gpt-6.2-astra": 28
     }
    },
    "soolamani": {
@@ -118,9 +118,9 @@
     "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 238,
-     "exact": 139,
-     "exact_pct": 58.4,
+     "grade_pairs": 247,
+     "exact": 142,
+     "exact_pct": 57.5,
      "kappa_sound": 0.246,
      "disagreements": 28
     },
@@ -138,7 +138,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 38
+     "gpt-6.2-astra": 40
     }
    },
    "udayana_kumara_kaviyam": {
@@ -186,13 +186,13 @@
     },
     "sound_pct": 13.5,
     "sound_or_weak_pct": 87.6,
-    "teaches_failed": 113,
+    "teaches_failed": 114,
     "agreement": {
      "links_graded_more_than_once": 14,
-     "grade_pairs": 46,
-     "exact": 22,
-     "exact_pct": 47.8,
-     "kappa_sound": 0.477,
+     "grade_pairs": 51,
+     "exact": 27,
+     "exact_pct": 52.9,
+     "kappa_sound": 0.48,
      "disagreements": 7
     },
     "calibration": {
@@ -208,7 +208,7 @@
     },
     "grader_models": {
      "sonnet": 170,
-     "gpt-6.2-astra": 8,
+     "gpt-6.2-astra": 10,
      "opus": 14
     }
    }
@@ -227,9 +227,9 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 157,
-     "exact": 100,
-     "exact_pct": 63.7,
+     "grade_pairs": 166,
+     "exact": 103,
+     "exact_pct": 62.0,
      "kappa_sound": 0.938,
      "disagreements": 10
     },
@@ -277,13 +277,13 @@
     },
     "sound_pct": 21.8,
     "sound_or_weak_pct": 88.5,
-    "teaches_failed": 364,
+    "teaches_failed": 365,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 79,
-     "exact": 47,
-     "exact_pct": 59.5,
-     "kappa_sound": 0.492,
+     "grade_pairs": 84,
+     "exact": 52,
+     "exact_pct": 61.9,
+     "kappa_sound": 0.515,
      "disagreements": 26
     },
     "calibration": {
@@ -307,10 +307,10 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 257,
-     "exact": 166,
-     "exact_pct": 64.6,
-     "kappa_sound": 0.642,
+     "grade_pairs": 272,
+     "exact": 175,
+     "exact_pct": 64.3,
+     "kappa_sound": 0.644,
      "disagreements": 23
     },
     "calibration": {
@@ -11241,7 +11241,7 @@
    "b": "kural:355",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 7,
+   "graders": 9,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -11292,6 +11292,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave5/epic",
      "grader": "g1",
      "model": "opus",
@@ -11324,6 +11342,8 @@
     "எத்தன்மைத் தாயினும் gives the Kural's criterion of understanding across objects of every kind. Answering a demand to show the soul, Neelakesi asks how any object could be disclosed குணமுகத் தாலன்றி, supplying a method consistent with that criterion. The stanza never identifies knowing and seeing as the soul's two evidentiary qualities.",
     "The Kural defines understanding by ‘அப்பொருள் மெய்ப்பொருள் காண்பது’, leaving the means of discernment open. Neelakesi answers a demand to show the soul with ‘குணமுகத் தாலன்றி’ and thereby supplies a condition on making anything known. The verse names hardness in the earth example but never identifies knowing and seeing as the soul's particular qualities.",
     "The Kural defines understanding as ‘அப்பொருள் மெய்ப்பொருள் காண்பது’ whatever the thing's nature. Neelakesi's ‘குணமுகத் தாலன்றி’ does restrict how anything, including the disputed soul, can be made known. She does not identify knowing and seeing as the soul's particular qualities in these lines.",
+    "The Kural defines understanding by மெய்ப்பொருள் காண்பது across things of whatever nature. Neelakesi’s challenge குணமுகத் தாலன்றி supplies a genuine condition on how a thing, including உயிர், can be made known. The further identification of knowing and seeing as the soul’s particular qualities is missing from her argument here.",
+    "எப்பொருள் எத்தன்மைத் தாயினும் gives the couplet's test of understanding wide scope. Neelakesi's குணமுகத் தாலன்றி supplies a defensible condition on how anything, including the உயிர் her opponent wants shown, can be made clear. The stanza gives hardness as an example in discussing earth but never identifies knowing and seeing as the soul's particular qualities.",
     "Kural 355 asks one to see the மெய்ப்பொருள் whatever a thing's nature. Neelakesi 499 argues that nothing is made known except through its qualities (குணமுகத்தால் அன்றி), against a Buddhist demand to be shown the soul. Turning the couplet's 'whatever its nature' into a Jain method stretches a general maxim to fit a technical point, and the couplet leaves no question open.",
     "Kural 355 (எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள் மெய்ப்பொருள் காண்பது) asks one to see the real thing whatever its outward nature, which points past appearances. Neelakesi 499 says nothing is known except through its qualities (குணமுகத்தாலன்றி). Making the couplet's 'whatever its nature' into the Jain method of reaching a thing through its qualities bends it toward the opposite sense.",
     "Neelakesi 499 argues that nothing is known except through its qualities (குணமுகத்தால் அன்றி), against the Buddha; Kural 355's எப்பொருள் எத்தன்மைத்தாயினும் ... மெய்ப்பொருள் காண்பது is about seeing the true thing. No words are shared except எப்பொருளும், and 'not stripping them away' is not in the Kural."
@@ -30917,12 +30937,12 @@
    "b": "tirumanthiram:266",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "1165 'சினமெனப் பட்ட தீயுட் பிறந்தது செருக்கு' is a warrior's boast; Tirumanthiram 266 'மலிந்தவர் மாளும் துணையும் ஒன்றின்றி மெலிந்த சினத்தினுள் வீழ்ந்தொழிந்தாரே' gives no origin of pride from anger and the 'மலிந்தவர்' are not clearly the proud. The 'no face or voice' gain has no basis in 266. Only the word சினம் is shared.",
-   "text_issue": "Soolamani 1–2 allows செருக்கு நன்னீர் to continue the imagery of making the sword. Tirumanthiram’s மலிந்தவர் does not unambiguously mean the proud. | Soolamani 1–4, the attachment of ‘பிறந்தது’ and ‘செருக்கு நன்னீர்’ within the sword description is decisive. Tirumanthiram’s ‘மலிந்தவர்’ does not specify pride by itself. | tirumanthiram:266 மெலிந்த சினம் is obscure.",
+   "text_issue": "Soolamani 1–2 allows செருக்கு நன்னீர் to continue the imagery of making the sword. Tirumanthiram’s மலிந்தவர் does not unambiguously mean the proud. | Soolamani 1–4, the attachment of ‘பிறந்தது’ and ‘செருக்கு நன்னீர்’ within the sword description is decisive. Tirumanthiram’s ‘மலிந்தவர்’ does not specify pride by itself. | Soolamani 1165.1–2 allows பிறந்தது to describe the sword. In Tirumanthiram 266, மலிந்தவர் does not unambiguously mean the proud. | The syntactic reach of பிறந்தது in 1165.1–2 and the sense of மலிந்தவர் in 266.3 make the continuous account of pride uncertain. ஒருவன் சொன்னான் introduces the warrior's speech at the end of 1165. | tirumanthiram:266 மெலிந்த சினம் is obscure.",
    "chapter": 52,
    "book": "soolamani",
    "target_book": "tirumanthiram",
@@ -30950,6 +30970,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -30971,6 +31009,8 @@
    "reasons": [
     "சினமெனப் பட்ட தீயுட் பிறந்தது occurs in the narrator’s extended picture of the sword at which the man glances before speaking. Tirumular associates மலிந்தவர் with anger and dying துணையும்ஒன் றின்றி, but he gives no condition on the epic image and does not trace the fate of pride specifically born of anger.",
     "The epic’s ‘தீயுட் பிறந்தது’ opens a sustained description ending in the warrior looking at his ‘ஒள்வாள்’, so attaching the birth specifically to pride is precarious. Tirumular gives ‘மலிந்தவர்’ a supportless end in anger, but does not identify them as people whose pride grew from anger. Even on the proposed readings, a later consequence would supply no condition on the epic’s claim.",
+    "The epic places “சினமெனப் பட்ட தீ” and “செருக்கு” in an extended description of the bright sword at which the man glances before speaking. Tirumular’s “துணையும்ஒன் றின்றி” does attach loss of support to the fall into anger, but neither a condition on the epic image nor a progression from anger-born pride to death is established.",
+    "The epic brings ‘சினமெனப் பட்ட தீயுட் பிறந்தது’ and ‘செருக்கு’ together in its description of the warrior and sword. Tirumular's ‘துணையும்ஒன் றின்றி’ and ‘சினத்தினுள் வீழ்ந்து’ give anger a disastrous end, without setting a condition on its relation to pride. The proposed chain also requires ‘மலிந்தவர்’ to identify precisely those whose pride anger produced.",
     "1165 'சினமெனப் பட்ட தீயுட் பிறந்தது செருக்கு' is a warrior's boast; Tirumanthiram 266 'மலிந்தவர் மாளும் துணையும் ஒன்றின்றி மெலிந்த சினத்தினுள் வீழ்ந்தொழிந்தாரே' gives no origin of pride from anger and the 'மலிந்தவர்' are not clearly the proud. The 'no face or voice' gain has no basis in 266. Only the word சினம் is shared.",
     "1165 describes a warrior as born of the fire of anger with pride (சினமெனப் பட்ட தீயுள் பிறந்தது செருக்கு) in praise of martial fury; Tirumanthiram 266 condemns மலிந்தவர், whose sense (wealth or pride) is itself uncertain, as falling into மெலிந்த சினம். The link rests on reading மலிந்தவர் as the proud and the epic's heroic anger as the same vice."
    ],
@@ -53591,10 +53631,10 @@
    "b": "yasodhara_kaviyam:265",
    "type": "tension",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "develops",
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "265 looses the hounds on the ascetic; 279 says they do not come near (ஞமலி யிவை நணுகல) and the killing karma has stopped joining the king, so the later verse reverses the earlier. That is a within-epic answer, not incompatible claims; 'before his remorse begins' is outside the verses.",
    "text_issue": "265 count wording loose; 279 flagged uncertain",
    "chapter": 14,
@@ -53605,6 +53645,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -53625,6 +53683,8 @@
     }
    ],
    "reasons": [
+    "The narrator’s ‘கவர் கின்றென விடுத்தான்’ describes the king releasing the hounds with an apparent end in view. ‘ஞமலி யிவை நணுகலகண் காணாய்’ asks the king to witness the outcome and credits the ascetic’s yoga, so the two statements fit in sequence. The failure is visible, but an active turning-back by the ascetic and the timing of the king’s remorse are more than the lines establish.",
+    "The narrator’s ‘கவர் கின்றென விடுத்தான்’ describes the king releasing the dogs for an attack. The counsellor’s ‘ஞமலி யிவை நணுகலகண் காணாய்’ asks the king to observe the outcome, so both accounts can hold in sequence. He credits the ascetic’s yoga, but the dogs’ failure to approach neither shows a deliberate act of turning them back nor dates the king’s remorse.",
     "265 looses the hounds on the ascetic; 279 says they do not come near (ஞமலி யிவை நணுகல) and the killing karma has stopped joining the king, so the later verse reverses the earlier. That is a within-epic answer, not incompatible claims; 'before his remorse begins' is outside the verses.",
     "265 looses the hounds as if to seize red flesh (செந்தசைகள் சென்றுகவர்கின்றென விடுத்தான்), and 279 says they do not come near (ஞமலி இவை நணுகல), through the greatness of the ascetic's yoga. This is an act and its reversal, which develops covers; the two verses make no incompatible claims. The link sits close to plain story order, so it is thin."
    ],

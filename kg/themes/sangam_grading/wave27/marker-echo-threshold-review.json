@@ -1,0 +1,1477 @@
+{
+  "task": "Arutpa Wave 27 primary-source review of the four-word or whole-line threshold for all filed echoes.",
+  "checked_utc": "2026-11-29T02:19:53.926041+00:00",
+  "method": "Read the individual Tamil stanzas at both ends. Count independent Tamil words across metrical spacing, with explicit treatment of inflection, enclitics and sandhi. A complete Tamil line also qualifies. The numbered lines and witness line locations below were rechecked against their Project Madurai plain-text mirrors.",
+  "summary": {
+    "chapter_range": [
+      166,
+      204
+    ],
+    "chapters_checked": 39,
+    "stanzas_inspected_for_echo_fields": 534,
+    "echoes_present": 26,
+    "pass_as_filed": 26,
+    "fail_as_filed": 0,
+    "pass_by_whole_line": 8,
+    "pass_by_word_boundary_review": 18,
+    "eligible_earlier_targets": true
+  },
+  "echo_count_by_chapter": {
+    "166": 0,
+    "167": 0,
+    "168": 0,
+    "169": 1,
+    "170": 0,
+    "171": 2,
+    "172": 0,
+    "173": 1,
+    "174": 0,
+    "175": 0,
+    "176": 1,
+    "177": 0,
+    "178": 0,
+    "179": 0,
+    "180": 1,
+    "181": 0,
+    "182": 0,
+    "183": 0,
+    "184": 0,
+    "185": 0,
+    "186": 0,
+    "187": 0,
+    "188": 0,
+    "189": 0,
+    "190": 0,
+    "191": 0,
+    "192": 0,
+    "193": 0,
+    "194": 0,
+    "195": 0,
+    "196": 0,
+    "197": 0,
+    "198": 18,
+    "199": 2,
+    "200": 0,
+    "201": 0,
+    "202": 0,
+    "203": 0,
+    "204": 0
+  },
+  "coverage_note": "Chapter 198 initially supplied ten echoes. All eighteen present in the completed chapter were reviewed, together with the eight elsewhere. Chapters 202, 203 and 204 were present and contained no echo fields.",
+  "scope_of_findings": "All filed excerpts meet the threshold. Some hide the distinctive noun or only narrowly meet the word count. Their fuller evidence gives either a longer phrase reproducible in both witnesses or the two different printed forms explicitly. Differences of inflection or lexical choice are preserved.",
+  "records": [
+    {
+      "chapter": 169,
+      "local": {
+        "id": "arutpa:5323",
+        "hymn": "தனித் திருஅலங்கல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 1320,
+            "tamil": "அருட்பெருஞ் சோதி அபயம் அபயம்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4818",
+        "hymn": "பொன்வடிவப் பேறு",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_01",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4250,
+            "tamil": "அருட்பெருஞ் சோதி அபயம் அபயம்"
+          }
+        ]
+      },
+      "cited_words": "அருட்பெருஞ் சோதி அபயம் அபயம்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "complete numbered line",
+      "whole_local_lines_in_excerpt": [
+        1
+      ],
+      "whole_target_lines_in_excerpt": [
+        1
+      ],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": null,
+      "finding": "The first line is identical in both stanzas. The repeated request for safety belongs to the part both speakers actually sing."
+    },
+    {
+      "chapter": 171,
+      "local": {
+        "id": "arutpa:5360",
+        "hymn": "தனித் திருஅலங்கல்",
+        "match_lines": [
+          7
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 7,
+            "physical_line": 1652,
+            "tamil": "கொணர்ந்தொரு பொருள்என் கரங்கொளக் கொடுத்த"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:3957",
+        "hymn": "இறை திருக்காட்சி",
+        "match_lines": [
+          5
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 5,
+            "physical_line": 915,
+            "tamil": "கொணர்ந்தொரு பொருள்என் கரத்திலே கொடுத்த"
+          }
+        ]
+      },
+      "cited_words": "கொணர்ந்தொரு பொருள்என்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "கொணர்ந்து",
+        "ஒரு",
+        "பொருள்",
+        "என்"
+      ],
+      "finding": "Four whole words are present. The first printed group contains a participle and a numeral, and the second contains a noun and the independently possessive என். Both sources then say that the guru gave the thing into the speaker's hand, with different constructions for the hand.",
+      "fuller_evidence": {
+        "kind": "context_with_different_grammar",
+        "local": "கொணர்ந்தொரு பொருள்என் கரங்கொளக் கொடுத்த",
+        "target": "கொணர்ந்தொரு பொருள்என் கரத்திலே கொடுத்த",
+        "local_lines": [
+          7
+        ],
+        "target_lines": [
+          5
+        ],
+        "assessment": "The filed text stops on 'my'. Give the two hand-phrases separately if explaining the echo. Their shared meaning does not make the inflections identical.",
+        "can_be_matched_by_current_checker": false
+      }
+    },
+    {
+      "chapter": 171,
+      "local": {
+        "id": "arutpa:5367",
+        "hymn": "தனித் திருஅலங்கல்",
+        "match_lines": [
+          8
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 8,
+            "physical_line": 1718,
+            "tamil": "நெஞ்சேநீ அஞ்சேல்உள் அஞ்சேல்அஞ் சேலே. ."
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:3821",
+        "hymn": "சிவ தரிசனம்",
+        "match_lines": [
+          8
+        ],
+        "witness": "pmuni0130",
+        "numbered_tamil": [
+          {
+            "line": 8,
+            "physical_line": 5181,
+            "tamil": "நெஞ்சேநீ அஞ்சேல்உள் அஞ்சேல்அஞ் சேலே."
+          }
+        ]
+      },
+      "cited_words": "நெஞ்சேநீ அஞ்சேல்உள் அஞ்சேல்அஞ் சேலே",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "complete numbered line",
+      "whole_local_lines_in_excerpt": [
+        8
+      ],
+      "whole_target_lines_in_excerpt": [
+        8
+      ],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": null,
+      "finding": "The entire address to the heart and its repeated prohibitions coincide. The extra punctuation in the local transcription changes no words."
+    },
+    {
+      "chapter": 173,
+      "local": {
+        "id": "arutpa:5397",
+        "hymn": "தனித் திருஅலங்கல்",
+        "match_lines": [
+          1,
+          2,
+          3
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 1931,
+            "tamil": "நான்செய்த புண்ணியம் என்னுரைக் கேன்பொது நண்ணியதோர்"
+          },
+          {
+            "line": 2,
+            "physical_line": 1932,
+            "tamil": "வான்செய்த மாமணி என்கையில் பெற்றுநல் வாழ்வடைந்தேன்"
+          },
+          {
+            "line": 3,
+            "physical_line": 1933,
+            "tamil": "ஊன்செய்த தேகம் ஒளிவடி வாகநின் றோங்குகின்றேன்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4675",
+        "hymn": "அனுபவ நிலை",
+        "match_lines": [
+          1,
+          2,
+          3
+        ],
+        "witness": "pmuni0146_01",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3188,
+            "tamil": "நான்செய்த புண்ணியம் என்னுரைக் கேன்பொது நண்ணியதோர்"
+          },
+          {
+            "line": 2,
+            "physical_line": 3189,
+            "tamil": "வான்செய்த மாமணி என்கையில் பெற்றுநல் வாழ்வடைந்தேன்"
+          },
+          {
+            "line": 3,
+            "physical_line": 3190,
+            "tamil": "ஊன்செய்த தேகம் ஒளிவடி வாகநின் றோங்குகின்றேன்"
+          }
+        ]
+      },
+      "cited_words": "நான்செய்த புண்ணியம் என்னுரைக் கேன்பொது நண்ணியதோர் வான்செய்த மாமணி என்கையில் பெற்றுநல் வாழ்வடைந்தேன் ஊன்செய்த தேகம் ஒளிவடி வாகநின் றோங்குகின்றேன்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "complete numbered line",
+      "whole_local_lines_in_excerpt": [
+        1,
+        2,
+        3
+      ],
+      "whole_target_lines_in_excerpt": [
+        1,
+        2,
+        3
+      ],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": null,
+      "finding": "Three whole lines coincide in order. The two fourth lines take different paths."
+    },
+    {
+      "chapter": 176,
+      "local": {
+        "id": "arutpa:5453",
+        "hymn": "தனித் திருஅலங்கல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 2371,
+            "tamil": "ஆதியும் நடுவும் அந்தமும் இல்லா"
+          },
+          {
+            "line": 2,
+            "physical_line": 2372,
+            "tamil": "அருட்பெருஞ் சோதிஎன் உளத்தே"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4075",
+        "hymn": "ஆன்ம தரிசனம்",
+        "match_lines": [
+          3
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 3,
+            "physical_line": 1866,
+            "tamil": "ஆதியும் நடுவும் அந்தமும் இல்லா அருட்பெருஞ் சோதிஎன் றறிந்தேன்"
+          }
+        ]
+      },
+      "cited_words": "ஆதியும் நடுவும் அந்தமும் இல்லா",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "complete numbered line",
+      "whole_local_lines_in_excerpt": [
+        1
+      ],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "ஆதியும்",
+        "நடுவும்",
+        "அந்தமும்",
+        "இல்லா"
+      ],
+      "finding": "The four words fill local line 1 and begin the earlier line 3. Both passages go on to identify the same light.",
+      "fuller_evidence": {
+        "kind": "longer_shared_words",
+        "local": "ஆதியும் நடுவும் அந்தமும் இல்லா அருட்பெருஞ் சோதி",
+        "target": "ஆதியும் நடுவும் அந்தமும் இல்லா அருட்பெருஞ் சோதி",
+        "local_lines": [
+          1,
+          2
+        ],
+        "target_lines": [
+          3
+        ],
+        "assessment": "The extended quotation identifies what has no beginning, middle or end. Stop at the light. The local என் introduces 'within me' while the earlier text continues என்று.",
+        "can_be_matched_by_current_checker": true
+      }
+    },
+    {
+      "chapter": 180,
+      "local": {
+        "id": "arutpa:5489",
+        "hymn": "சுத்த சிவநிலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 2719,
+            "tamil": "எண்ணுகின்றேன் எண்ணங்கள் எல்லாம் தருகின்றான்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:3898",
+        "hymn": "ஆனந்தானுபவம்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 366,
+            "tamil": "எண்ணுகின்றேன் எண்ணங்கள் எல்லாம் தருகின்றான்"
+          }
+        ]
+      },
+      "cited_words": "எண்ணுகின்றேன் எண்ணங்கள் எல்லாம் தருகின்றான்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "complete numbered line",
+      "whole_local_lines_in_excerpt": [
+        1
+      ],
+      "whole_target_lines_in_excerpt": [
+        1
+      ],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "எண்ணுகின்றேன்",
+        "எண்ணங்கள்",
+        "எல்லாம்",
+        "தருகின்றான்"
+      ],
+      "finding": "The first line is complete at both ends. Each stanza gives its own continuation."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5714",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4553,
+            "tamil": "அம்பலத்தே திருநடஞ்செய் அடிமலர்என் முடிமேல்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4211",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3107,
+            "tamil": "அம்பலத்தே திருநடஞ்செய் அடிமலர்என் முடிமேல்"
+          }
+        ]
+      },
+      "cited_words": "அம்பலத்தே திருநடஞ்செய் அடிமலர்என் முடிமேல்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "complete numbered line",
+      "whole_local_lines_in_excerpt": [
+        1
+      ],
+      "whole_target_lines_in_excerpt": [
+        1
+      ],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": null,
+      "finding": "A complete first line names the flower-feet of the dancing lord on the woman's head. The next line differentiates having worn them from what she said before wearing them."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5715",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4562,
+            "tamil": "கண்உறங்கேன் உறங்கினும்என் கணவரொடு கலக்கும்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4212",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3116,
+            "tamil": "கண்ணுறங்கேன் உறங்கினும்என் கணவரொடு கலக்கும்"
+          }
+        ]
+      },
+      "cited_words": "உறங்கினும்என் கணவரொடு கலக்கும்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "உறங்கினும்",
+        "என்",
+        "கணவரொடு",
+        "கலக்கும்"
+      ],
+      "finding": "The excerpt supplies four words even without the preceding declaration of sleeplessness. The entire first line has the same words when the two writings of கண் + உறங்கேன் are compared.",
+      "fuller_evidence": {
+        "kind": "whole_line_with_sandhi",
+        "local": "கண்உறங்கேன் உறங்கினும்என் கணவரொடு கலக்கும்",
+        "target": "கண்ணுறங்கேன் உறங்கினும்என் கணவரொடு கலக்கும்",
+        "local_lines": [
+          1
+        ],
+        "target_lines": [
+          1
+        ],
+        "assessment": "The first word group is split at கண் + உறங்கேன் locally and joined with a doubled consonant in the target.",
+        "can_be_matched_by_current_checker": false
+      }
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5716",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4571,
+            "tamil": "எல்லாஞ்செய் வல்லதுரை என்னைமணம் புரிந்தார்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4214",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3134,
+            "tamil": "இச்சைஎலாம் வல்லதுரை என்னைமணம் புரிந்தார்"
+          }
+        ]
+      },
+      "cited_words": "வல்லதுரை என்னைமணம் புரிந்தார்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "வல்ல",
+        "துரை",
+        "என்னை",
+        "மணம்",
+        "புரிந்தார்"
+      ],
+      "finding": "The end of each first line says the capable lord married her. The two stanzas use different words at the beginning to introduce that lord."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5716",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4571,
+            "tamil": "எல்லாஞ்செய் வல்லதுரை என்னைமணம் புரிந்தார்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4213",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3125,
+            "tamil": "எல்லாஞ்செய் வல்லதுரை என்கணவர் என்றால்"
+          }
+        ]
+      },
+      "cited_words": "எல்லாஞ்செய் வல்லதுரை",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "எல்லாம்",
+        "செய்",
+        "வல்ல",
+        "துரை"
+      ],
+      "finding": "The common opening names the lord who can do everything. The end of this local line separately matches 4214. Do not combine the two different targets into one supposed whole-line match."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5717",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4580,
+            "tamil": "இச்சைஎலாம் வல்லதுரை என்னைமணம் புரிந்தார்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4214",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3134,
+            "tamil": "இச்சைஎலாம் வல்லதுரை என்னைமணம் புரிந்தார்"
+          }
+        ]
+      },
+      "cited_words": "இச்சைஎலாம் வல்லதுரை என்னைமணம் புரிந்தார்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "complete numbered line",
+      "whole_local_lines_in_excerpt": [
+        1
+      ],
+      "whole_target_lines_in_excerpt": [
+        1
+      ],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": null,
+      "finding": "Unlike the separate 5716 comparison with the same target, here the complete first line is identical."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5718",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4589,
+            "tamil": "வஞ்சமிலாத் தலைவருக்கே மாலைமகிழ்ந் தணிந்தேன்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4215",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3143,
+            "tamil": "வஞ்சமிலாத் தலைவருக்கே மாலையிட்டேன் எல்லா"
+          }
+        ]
+      },
+      "cited_words": "வஞ்சமிலாத் தலைவருக்கே மாலை",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "வஞ்சம்",
+        "இலாத்",
+        "தலைவருக்கே",
+        "மாலை"
+      ],
+      "finding": "The two introductions name the guileless lord and the garland. The action immediately after மாலை is worded differently."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5720",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4607,
+            "tamil": "பொதுநடஞ்செய் துரைமுகத்தே தளதளஎன் றொளிரும்"
+          },
+          {
+            "line": 2,
+            "physical_line": 4608,
+            "tamil": "புன்னகையே ஒருகோடிப் பொன்பெறும்என் றுரைப்பார்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4217",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3161,
+            "tamil": "பொதுநடஞ்செய் துரைமுகத்தே தளதளஎன் றொளிரும்"
+          },
+          {
+            "line": 2,
+            "physical_line": 3162,
+            "tamil": "புன்னகைஎன் பொருள்என்றேன் அதனாலோ அன்றி"
+          }
+        ]
+      },
+      "cited_words": "பொதுநடஞ்செய் துரைமுகத்தே தளதளஎன் றொளிரும்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "complete numbered line",
+      "whole_local_lines_in_excerpt": [
+        1
+      ],
+      "whole_target_lines_in_excerpt": [
+        1
+      ],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": null,
+      "finding": "Both give the complete same first line. Its delayed grammatical subject, the smile on the dancer's face, begins the second line in both.",
+      "fuller_evidence": {
+        "kind": "longer_shared_words",
+        "local": "பொதுநடஞ்செய் துரைமுகத்தே தளதளஎன் றொளிரும் புன்னகை",
+        "target": "பொதுநடஞ்செய் துரைமுகத்தே தளதளஎன் றொளிரும் புன்னகை",
+        "local_lines": [
+          1,
+          2
+        ],
+        "target_lines": [
+          1,
+          2
+        ],
+        "assessment": "Including the noun at the head of the next line names the smile that shines. Its continuations differ.",
+        "can_be_matched_by_current_checker": true
+      }
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5721",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          3
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 3,
+            "physical_line": 4618,
+            "tamil": "எண்கலந்த போகம்எலாம் சிவபோகம் தனில்ஓர்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4218",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          3
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 3,
+            "physical_line": 3172,
+            "tamil": "எண்கலந்த போகமெலாம் சிவபோகந் தனிலே"
+          }
+        ]
+      },
+      "cited_words": "எண்கலந்த போகம்எலாம்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": false,
+      "reading_of_word_boundaries": [
+        "எண்",
+        "கலந்த",
+        "போகம்",
+        "எலாம்"
+      ],
+      "finding": "The quantity, the participle, enjoyment and the totalising word make four. The target gives final ம் plus initial எ as மெ. In both poems these pleasures are then measured within the bliss of Siva.",
+      "fuller_evidence": {
+        "kind": "longer_shared_words_with_sandhi",
+        "local": "எண்கலந்த போகம்எலாம் சிவபோகம்",
+        "target": "எண்கலந்த போகமெலாம் சிவபோகந்",
+        "local_lines": [
+          3
+        ],
+        "target_lines": [
+          3
+        ],
+        "assessment": "Both name Siva's bliss as the comparison. In the target the final nasal of போகம் assimilates before the following dental in தனிலே. Retain the actual two spellings if extending the comparison.",
+        "can_be_matched_by_current_checker": false
+      }
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5722",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4625,
+            "tamil": "மாடமிசை ஓங்குநிலா மண்டபத்தே எனது"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4219",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3179,
+            "tamil": "மாடமிசை ஓங்குநிலா மண்டபத்தே மகிழ்ந்தேன்"
+          }
+        ]
+      },
+      "cited_words": "மாடமிசை ஓங்குநிலா மண்டபத்தே",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "மாடமிசை",
+        "ஓங்கு",
+        "நிலா",
+        "மண்டபத்தே"
+      ],
+      "finding": "Four components remain even treating மாடமிசை, on the upper storey, as one. ஓங்கு qualifies the moon pavilion. The next words change to the husband in the local stanza and the woman's delight in the earlier one."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5724",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4643,
+            "tamil": "மன்னுதிருச் சபைநடுவே வயங்குநடம் புரியும்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4221",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3197,
+            "tamil": "மன்னுதிருச் சபைநடுவே மணவாள ருடனே"
+          }
+        ]
+      },
+      "cited_words": "மன்னுதிருச் சபைநடுவே",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "மன்னு",
+        "திரு",
+        "சபை",
+        "நடுவே"
+      ],
+      "finding": "The abiding, sacred hall and its middle account for the four units. Both situate the bride's specific experience with her husband there. The following wording differs."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5725",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1,
+          2
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4652,
+            "tamil": "கள்ளுண்டாள் எனப்புகன்றார் கனகசபை நடுவே"
+          },
+          {
+            "line": 2,
+            "physical_line": 4653,
+            "tamil": "கண்டதுண்டு சிற்சபையில் உண்டதும்உண் டடிநான்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4222",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1,
+          2
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3206,
+            "tamil": "கள்ளுண்டாள் எனப்புகன்றீர் கனகசபை நடுவே"
+          },
+          {
+            "line": 2,
+            "physical_line": 3207,
+            "tamil": "கண்டதலால் உண்டதிலை என்றஅத னாலோ"
+          }
+        ]
+      },
+      "cited_words": "கனகசபை நடுவே\nகண்டது",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": false,
+      "reading_of_word_boundaries": [
+        "கனக",
+        "சபை",
+        "நடுவே",
+        "கண்டது"
+      ],
+      "finding": "The golden hall, its middle and the act of seeing are spread across the same two lines. கனக qualifies சபை. In the target கண்டது + அலால் is printed கண்டதலால். Locally the same verbal noun is followed by உண்டு. The different conclusions about drinking should be preserved."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5727",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4670,
+            "tamil": "கண்ணாறு படும்எனநான் அஞ்சுகின்றேன் பலகால்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4224",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3224,
+            "tamil": "கண்ணேறு படும்எனநான் அஞ்சுகின்றேன் எனது"
+          }
+        ]
+      },
+      "cited_words": "படும்எனநான் அஞ்சுகின்றேன்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "படும்",
+        "என",
+        "நான்",
+        "அஞ்சுகின்றேன்"
+      ],
+      "finding": "The warnings have four shared words, including the quotative என and the pronoun நான். The object of the fear supplies their distinctive context. Its local spelling கண்ணாறு differs from the earlier கண்ணேறு.",
+      "fuller_evidence": {
+        "kind": "context_with_a_lexical_variant",
+        "local": "கண்ணாறு படும்எனநான் அஞ்சுகின்றேன்",
+        "target": "கண்ணேறு படும்எனநான் அஞ்சுகின்றேன்",
+        "local_lines": [
+          1
+        ],
+        "target_lines": [
+          1
+        ],
+        "assessment": "The bare four words mean 'I fear that it will befall'. The evil-eye noun explains why this is distinctive in these two bridal settings. Keep both forms of that noun visible.",
+        "can_be_matched_by_current_checker": false
+      }
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5728",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          3
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 3,
+            "physical_line": 4687,
+            "tamil": "எற்பூத நிலைஅவர்தம் திருவடித்தா மரைக்கீழ்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4225",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          3
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 3,
+            "physical_line": 3235,
+            "tamil": "எற்பூத நிலையவர்தம் திருவடித்தா மரைக்கீழ்"
+          }
+        ]
+      },
+      "cited_words": "திருவடித்தா மரைக்கீழ்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "திரு",
+        "அடி",
+        "தாமரை",
+        "கீழ்"
+      ],
+      "finding": "The excerpt can be read as sacred, foot, lotus, beneath. Treating திருவடி as a fixed compound makes the count less transparent. A stronger independent basis is the entire third line, whose only difference is the y-glide joining நிலை and அவர் in the earlier text.",
+      "fuller_evidence": {
+        "kind": "whole_line_with_sandhi",
+        "local": "எற்பூத நிலைஅவர்தம் திருவடித்தா மரைக்கீழ்",
+        "target": "எற்பூத நிலையவர்தம் திருவடித்தா மரைக்கீழ்",
+        "local_lines": [
+          3
+        ],
+        "target_lines": [
+          3
+        ],
+        "assessment": "The full third line avoids dependence on decomposing the compound for the divine feet. The earlier text writes the glide in நிலை + அவர் expressly.",
+        "can_be_matched_by_current_checker": false
+      }
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5729",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4694,
+            "tamil": "மனைஅணைந்து மலர்அணைமேல் எனைஅணைந்த போது"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4226",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3242,
+            "tamil": "மனைஅணைந்த மலரணைமேல் எனைஅணைந்த போது"
+          }
+        ]
+      },
+      "cited_words": "மேல் எனைஅணைந்த போது",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "மேல்",
+        "எனை",
+        "அணைந்த",
+        "போது"
+      ],
+      "finding": "The quoted postposition, pronoun, participle and time word make four. The noun immediately before மேல் is the flower bed in both poems, written with different sandhi. The participles before the bed differ in tense or syntactic construction and need not enter the shared phrase.",
+      "fuller_evidence": {
+        "kind": "longer_shared_words_with_sandhi",
+        "local": "மலர்அணைமேல் எனைஅணைந்த போது",
+        "target": "மலரணைமேல் எனைஅணைந்த போது",
+        "local_lines": [
+          1
+        ],
+        "target_lines": [
+          1
+        ],
+        "assessment": "The longer quotation identifies the flower bed under the bride's embrace. The target joins the final consonant of மலர் directly to the initial vowel of அணை.",
+        "can_be_matched_by_current_checker": true
+      }
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5730",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4703,
+            "tamil": "தாழ்குழலாய் எனைச்சற்றே தனிக்கவிட்டால் ஞான"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4227",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3251,
+            "tamil": "தாழ்குழலீர் எனைச்சற்றே தனிக்கவிட்டால் எனது"
+          }
+        ]
+      },
+      "cited_words": "எனைச்சற்றே தனிக்கவிட்டால்",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "எனை",
+        "சற்றே",
+        "தனிக்க",
+        "விட்டால்"
+      ],
+      "finding": "A pronoun, adverb, infinitive and finite conditional form the request to leave her alone briefly. The vocative immediately before the excerpt changes number and the following words differ."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5731",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4712,
+            "tamil": "தனித்தலைவர் வருகின்ற தருணம்இது தோழி"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4228",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3260,
+            "tamil": "தனித்தலைவர் வருகின்ற தருணம்இது மடவீர்"
+          }
+        ]
+      },
+      "cited_words": "தனித்தலைவர் வருகின்ற தருணம்இது",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "தனித்தலைவர்",
+        "வருகின்ற",
+        "தருணம்",
+        "இது"
+      ],
+      "finding": "Even treating தனித்தலைவர் as one title, the phrase contains four words. The next vocative changes from friend to women."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5732",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4721,
+            "tamil": "மணவாளர் வருகின்ற தருணம்இது மடவாய்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4230",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3278,
+            "tamil": "மணவாளர் வருகின்ற தருணம்இது மடவீர்"
+          }
+        ]
+      },
+      "cited_words": "மணவாளர் வருகின்ற தருணம்இது",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "மணவாளர்",
+        "வருகின்ற",
+        "தருணம்",
+        "இது"
+      ],
+      "finding": "The final printed group contains the time and the independent demonstrative. What follows changes from singular மடவாய் to plural or honorific மடவீர்."
+    },
+    {
+      "chapter": 198,
+      "local": {
+        "id": "arutpa:5733",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4730,
+            "tamil": "அரும்பொன்அனை யார்எனது கணவர்வரு தருணம்"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4229",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3269,
+            "tamil": "அரும்பொன்அனை யார்எனது துரைவரும்ஓர் சமயம்"
+          }
+        ]
+      },
+      "cited_words": "அரும்பொன்அனை யார்எனது",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "அரும்",
+        "பொன்",
+        "அனையார்",
+        "எனது"
+      ],
+      "finding": "Rare or precious, gold, one resembling it, and the possessive are separately meaningful. The husband is named after the words quoted, using கணவர் here and துரை earlier. The quotation should stop before the two designations diverge.",
+      "fuller_evidence": {
+        "kind": "context_with_different_designations",
+        "local": "அரும்பொன்அனை யார்எனது கணவர்வரு தருணம்",
+        "target": "அரும்பொன்அனை யார்எனது துரைவரும்ஓர் சமயம்",
+        "local_lines": [
+          1
+        ],
+        "target_lines": [
+          1
+        ],
+        "assessment": "The context supplies the arriving husband on both sides. கணவர் / துரை and தருணம் / சமயம் are changes of wording, so the filed exact excerpt ends at the possessive.",
+        "can_be_matched_by_current_checker": false
+      }
+    },
+    {
+      "chapter": 199,
+      "local": {
+        "id": "arutpa:5734",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4739,
+            "tamil": "பதிவரும்ஓர் தருணம்இது தருணம்இது தோழி"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:4231",
+        "hymn": "தலைவி வருந்தல்",
+        "match_lines": [
+          1
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 3287,
+            "tamil": "பதிவரும்ஓர் தருணம்இது நீவிர்அவர் வடிவைப்"
+          }
+        ]
+      },
+      "cited_words": "பதிவரும்ஓர் தருணம்இது",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "பதி",
+        "வரும்",
+        "ஓர்",
+        "தருணம்",
+        "இது"
+      ],
+      "finding": "The two printed groups contain five words. The local poem repeats the time announcement and addresses the friend. The earlier poem next addresses other women."
+    },
+    {
+      "chapter": 199,
+      "local": {
+        "id": "arutpa:5741",
+        "hymn": "அனுபவ மாலை",
+        "match_lines": [
+          1,
+          2
+        ],
+        "witness": "pmuni0146_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 4807,
+            "tamil": "வான்கண்ட பிரமர்களும் நாரணரும் பிறரும்"
+          },
+          {
+            "line": 2,
+            "physical_line": 4808,
+            "tamil": "மாதவம்பன் னாட்புரிந்து வருந்துகின்றார் அந்தோ"
+          }
+        ]
+      },
+      "target": {
+        "id": "arutpa:3984",
+        "hymn": "உளம் புகுந்த திறம் வியத்தல்",
+        "match_lines": [
+          1,
+          2
+        ],
+        "witness": "pmuni0135_02",
+        "numbered_tamil": [
+          {
+            "line": 1,
+            "physical_line": 1160,
+            "tamil": "வானிருக்கும் பிரமர்களும் நாரணரும் பிறரும்"
+          },
+          {
+            "line": 2,
+            "physical_line": 1161,
+            "tamil": "மாதவம்பன் னாட்புரிந்து மணிமாட நடுவே"
+          }
+        ]
+      },
+      "cited_words": "பிரமர்களும் நாரணரும் பிறரும் மாதவம்பன் னாட்புரிந்து",
+      "kind": "echo",
+      "meets_threshold": true,
+      "basis": "four or more Tamil words",
+      "whole_local_lines_in_excerpt": [],
+      "whole_target_lines_in_excerpt": [],
+      "earlier_spelling_matches_after_spacing_only": true,
+      "reading_of_word_boundaries": [
+        "பிரமர்களும்",
+        "நாரணரும்",
+        "பிறரும்",
+        "மாதவம்",
+        "பன்னாள்",
+        "புரிந்து"
+      ],
+      "finding": "The three groups of celestial beings and their many days of great austerity form a continuous phrase. The first word of the opening line and the continuation after புரிந்து differ."
+    }
+  ]
+}

@@ -17,10 +17,10 @@
   "teaches_failed": 170,
   "agreement": {
    "links_graded_more_than_once": 148,
-   "grade_pairs": 917,
-   "exact": 662,
-   "exact_pct": 72.2,
-   "kappa_sound": 0.65,
+   "grade_pairs": 940,
+   "exact": 675,
+   "exact_pct": 71.8,
+   "kappa_sound": 0.641,
    "disagreements": 64
   },
   "calibration": {
@@ -43,10 +43,10 @@
     "teaches_failed": 26,
     "agreement": {
      "links_graded_more_than_once": 26,
-     "grade_pairs": 75,
-     "exact": 49,
-     "exact_pct": 65.3,
-     "kappa_sound": 0.424,
+     "grade_pairs": 80,
+     "exact": 54,
+     "exact_pct": 67.5,
+     "kappa_sound": 0.475,
      "disagreements": 11
     },
     "calibration": {
@@ -63,7 +63,7 @@
     "grader_models": {
      "opus": 126,
      "sonnet": 4,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 4
     }
    },
    "purananuru": {
@@ -79,10 +79,10 @@
     "teaches_failed": 144,
     "agreement": {
      "links_graded_more_than_once": 122,
-     "grade_pairs": 842,
-     "exact": 613,
-     "exact_pct": 72.8,
-     "kappa_sound": 0.667,
+     "grade_pairs": 860,
+     "exact": 621,
+     "exact_pct": 72.2,
+     "kappa_sound": 0.655,
      "disagreements": 53
     },
     "calibration": {
@@ -99,7 +99,7 @@
     "grader_models": {
      "opus": 639,
      "sonnet": 25,
-     "gpt-6.2-astra": 30
+     "gpt-6.2-astra": 34
     }
    }
   },
@@ -140,10 +140,10 @@
     "teaches_failed": 70,
     "agreement": {
      "links_graded_more_than_once": 68,
-     "grade_pairs": 548,
-     "exact": 395,
-     "exact_pct": 72.1,
-     "kappa_sound": 0.673,
+     "grade_pairs": 566,
+     "exact": 403,
+     "exact_pct": 71.2,
+     "kappa_sound": 0.654,
      "disagreements": 29
     },
     "calibration": {
@@ -167,10 +167,10 @@
     "teaches_failed": 34,
     "agreement": {
      "links_graded_more_than_once": 25,
-     "grade_pairs": 124,
-     "exact": 87,
-     "exact_pct": 70.2,
-     "kappa_sound": 0.692,
+     "grade_pairs": 129,
+     "exact": 92,
+     "exact_pct": 71.3,
+     "kappa_sound": 0.698,
      "disagreements": 13
     },
     "calibration": {
@@ -863,7 +863,7 @@
    "b": "akananuru:127",
    "type": "same_image",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -894,11 +894,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The Himalayan bow and 'நன்கலம் ... வயிரமொடு' are shared, a real puram-name link. But the preface's treasure is taken from Yavanas and given away (பிறர்க்கு உதவி), while Akananuru 127's is enemy tribute heaped at Maanthai and 'நிலம்தினத் துறந்த'; nothing fixes them as one hoard. The akam poet uses it as a measure of wealth he would not stay a day for (வழிநாள் தங்கலர்), not as a moral about abandoned wealth. The source is also a late preface, not a poem.",
-    "The connection is real: both have the Himalayan bow and treasure with diamonds (patikam 10 'அருவிலை நன்கலம் வயிரமொடு', Aka 127.4-8 'இமயத்து ... வணங்குவிற் பொறித்து ... நன்கலம் ... வயிரமொடு'). But they are not shown to be 'the same hoard': the patikam's is Yavana spoil carried to the old city, Aka 127's is foes' tribute heaped at Maanthai ('மாந்தை முற்றத்து ஒன்னார் பணிதிறை'). And Aka 127 uses it as a measure of wealth he would not stay for, not to turn a moral against royal giving."
+    "The connection is real: both have the Himalayan bow and treasure with diamonds (patikam 10 'அருவிலை நன்கலம் வயிரமொடு', Aka 127.4-8 'இமயத்து ... வணங்குவிற் பொறித்து ... நன்கலம் ... வயிரமொடு'). But they are not shown to be 'the same hoard': the patikam's is Yavana spoil carried to the old city, Aka 127's is foes' tribute heaped at Maanthai ('மாந்தை முற்றத்து ஒன்னார் பணிதிறை'). And Aka 127 uses it as a measure of wealth he would not stay for, not to turn a moral against royal giving.",
+    "The Himalayan bow and “நன்கலம் வயிரமொடு” make the resemblance specific, but the preface’s captured goods brought to the old city for “பிறர்க்கு உதவி” cannot securely be identified with the tribute at Maanthai, which also includes a “பொன்செய் பாவை.” The friend’s “நிதியத்து அன்ன ... பெறினும் ... தங்கலர்” uses comparable wealth to measure how little it could delay the lover, without establishing a changed moral about the disposal of one historical hoard.",
+    "The Himalayan bow and ‘நன்கலம் வயிரமொடு’ make the resemblance specific, and ‘பிறர்க்கு உதவி’ gives the preface's wealth a different use from the friend's ‘நிலம்தினத் துறந்த நிதியத்து அன்ன’. The akam poem includes ‘பொன்செய் பாவை’, describes tribute at Maanthai, and uses its magnitude to support ‘தங்கலர்’. The overlap establishes neither an identical inventory nor a single historical hoard whose fate the poet deliberately revised."
    ],
    "within_group": false
   },
@@ -8227,7 +8247,7 @@
    "b": "kural:545",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -8258,11 +8278,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "The doctrine is shared: 117 'கோஒல் செம்மையின் ... பெயல் பிழைப்பு அறியா' and 545 'இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட பெயலும் விளையுளும்'. 117 adds the overridden drought omens (மைம் மீன் புகையினும் ...). But Kural 545 says மன்னவன, not 'crowned kings', so the 'extended to a hill chief' contrast is invented. Pari is named in neither the poem nor its colophon.",
-    "The sceptre-and-rain doctrine is shared: 117 l.6-7 கோஒல் செம்மையின் ... பெயல் பிழைப்பு அறியா; 545 இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட பெயலும். Setting it above the drought omens (l.1-2) is a real addition. But neither the poem nor its colophon (patron: -) names Pari, so 'grants it to a hill chief' rests on tradition, and 545's மன்னவன் need not mean only crowned kings."
+    "The sceptre-and-rain doctrine is shared: 117 l.6-7 கோஒல் செம்மையின் ... பெயல் பிழைப்பு அறியா; 545 இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட பெயலும். Setting it above the drought omens (l.1-2) is a real addition. But neither the poem nor its colophon (patron: -) names Pari, so 'grants it to a hill chief' rests on tradition, and 545's மன்னவன் need not mean only crowned kings.",
+    "The Kural places ‘பெயலும் விளையுளும்’ together under a just ruler, and the poem gives that conjunction a particular test under ominous skies, with ‘கோஒல் செம்மையின்’ and ‘பெயல் பிழைப்பு அறியா’. But ‘மன்னவன்’ states no restriction to crowned kings, and ‘அரிவையர் தந்தை நாடே’ identifies a particular father's land without arguing that a rule previously reserved for kings now applies to every chief.",
+    "The Kural joins ‘கோலோச்சும் மன்னவன்’ to ‘பெயலும் விளையுளும்’, and the poem puts ‘கோஒல் செம்மையின்’ beside unfailing rain despite the opening omens. The omens give the rule a pointed application. The Kural supplies no restriction to crowned kings, and praise of the daughters' father's land does not establish a new rule about eligibility by rank."
    ],
    "within_group": false
   },
@@ -11335,7 +11375,7 @@
    "b": "naladiyar:11",
    "type": "tension",
    "grade": "sound",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -11377,6 +11417,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
      "run": "wave4",
      "grader": "g1",
      "model": "opus",
@@ -11408,6 +11466,8 @@
     "Grey hair is the shared subject: நரையில ஆகுதல் யாங்கு ஆகியர் (191) and நரைவரும் என்றெண்ணி ... குழவியிடத்தே துறந்தார் (N11). One credits the household and the சான்றோர் of one's town, the other counsels leaving the world before age; on the stated reading the two answers do conflict, and the teaches is specific.",
     "Both turn on grey hair: 191 answers யாண்டுபல ஆக நரையில ஆகுதல் யாங்கு by naming wife, children, servants, king and சான்றோர், while Nal. 11 says the wise, foreseeing நரை, குழவியிடத்தே துறந்தார். On the stated reading, how to meet age, the answers are opposed, and the note says which reading it depends on.",
     "Both take grey hair as the test: 191 'யாண்டுபல வாக, நரையில ஆகுதல் யாங்கு?' answers with wife, children, servants, king and 'சான்றோர் பலர் யான் வாழும் ஊரே'. N11 says 'நரைவரும் என்றெண்ணி நல்லறிவாளர் குழவியிடத்தே துறந்தார்'. On the stated reading, one stays in the household and the other leaves it early, and the note names that reading.",
+    "‘நரையில ஆகுதல் யாங்கு’ asks for the cause of one man’s present appearance, and he answers with his family, his protecting king and the ‘சான்றோர்’ of his town. ‘நரைவரும் என்றெண்ணி’ makes anticipated greying a motive for early renunciation, without claiming that renunciation prevents grey hair. The common sign of age serves two questions, and the householder expresses no fear for which he prescribes a remedy.",
+    "‘நரையில ஆகுதல் யாங்கு’ asks one man to account for an observed absence of grey hair, and he answers by describing his household, protector and ‘சான்றோர்’ in his town. ‘நரைவரும் என்றெண்ணி’ makes anticipated grey hair a reason for the wise to renounce early. Renunciation is never offered as a way to prevent greying, and the householder expresses no fear for which he prescribes a rival remedy.",
     "Naladiyar 11 answers grey hair with early renunciation (நரைவரும் என்றெண்ணி ... குழவி யிடத்தே துறந்தார்) and Pura 191 credits freedom from grey hair to wife, children, servants, king and worthy townsmen (நரையில ஆகுதல் யாங்கு ... மாண்டஎன் மனைவியோடு). On the stated reading the two are incompatible about how to meet age, and the pair is instructive.",
     "Both speak of grey hair (நரை): Naladiyar 11 has the wise renounce in infancy (குழவியிடத்தே துறந்தார்) foreseeing it, and Purananuru 191 credits a good wife, children, king and சான்றோர் for having none. The contrast of values is real, but they answer different questions (foresight of death versus why he looks young), so the tension depends on the note's hedged reading.",
     "NaL 11 says the wise renounced in infancy foreseeing grey age; Purananuru 191 credits a good household and town for the poet's lack of grey hair. These are not incompatible claims about one thing, and the note's own condition ('on the reading that both speak of how to meet old age') shows the stretch."

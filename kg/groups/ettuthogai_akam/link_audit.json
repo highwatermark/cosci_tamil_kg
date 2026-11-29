@@ -20,10 +20,10 @@
   "teaches_failed": 427,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 1008,
-   "exact": 721,
-   "exact_pct": 71.5,
-   "kappa_sound": 0.581,
+   "grade_pairs": 1013,
+   "exact": 726,
+   "exact_pct": 71.7,
+   "kappa_sound": 0.583,
    "disagreements": 107
   },
   "calibration": {
@@ -83,10 +83,10 @@
     "teaches_failed": 112,
     "agreement": {
      "links_graded_more_than_once": 92,
-     "grade_pairs": 574,
-     "exact": 435,
-     "exact_pct": 75.8,
-     "kappa_sound": 0.705,
+     "grade_pairs": 579,
+     "exact": 440,
+     "exact_pct": 76.0,
+     "kappa_sound": 0.707,
      "disagreements": 37
     },
     "calibration": {
@@ -103,7 +103,7 @@
     "grader_models": {
      "opus": 443,
      "sonnet": 19,
-     "gpt-6.2-astra": 18
+     "gpt-6.2-astra": 20
     }
    },
    "kalittokai": {
@@ -280,10 +280,10 @@
     "teaches_failed": 209,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 437,
-     "exact": 309,
-     "exact_pct": 70.7,
-     "kappa_sound": 0.495,
+     "grade_pairs": 442,
+     "exact": 314,
+     "exact_pct": 71.0,
+     "kappa_sound": 0.501,
      "disagreements": 54
     },
     "calibration": {
@@ -21995,12 +21995,12 @@
    "b": "akananuru:25",
    "type": "same_image",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Thithiyan of Pothiyil is named in both: in 322 'புகலரும் பொதியில் போலப் பெறலருங் குரையள்', in 25 'பொதியிற் செல்வன் ... திதியன் இன்இசை இயத்தின் கறங்கும் ... அருவிய காடு'. But 25 uses Thithiyan's music to give the sound of the falls; his hill is not used for 'the distance a husband has gone'. Teaches forces the two into opposite uses of one hill.",
-   "text_issue": null,
+   "text_issue": "25.20–22 attach Pothiyil to the chief and the sound comparison to the waterfalls. The identity of the crossed terrain matters to the proposed double use of one hill.",
    "chapter": 17,
    "book": "akananuru",
    "target_book": "akananuru",
@@ -22026,11 +22026,31 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Thithiyan of Pothiyil is named in both: in 322 'புகலரும் பொதியில் போலப் பெறலருங் குரையள்', in 25 'பொதியிற் செல்வன் ... திதியன் இன்இசை இயத்தின் கறங்கும் ... அருவிய காடு'. But 25 uses Thithiyan's music to give the sound of the falls; his hill is not used for 'the distance a husband has gone'. Teaches forces the two into opposite uses of one hill.",
-    "Thithiyan of Pothiyil is named in both (322 l.8 திதியன், l.14 புகலரும் பொதியில்; 25 l.20 பொதியிற் செல்வன் பொலந்தேர்த் திதியன்). 322 uses the hill's inaccessibility for the girl and 25 his music (இன்இசை இயத்தின்) for the falls of the man's road. 'Opposite uses' overstates two unrelated similes, and the general claim about puram places is thin."
+    "Thithiyan of Pothiyil is named in both (322 l.8 திதியன், l.14 புகலரும் பொதியில்; 25 l.20 பொதியிற் செல்வன் பொலந்தேர்த் திதியன்). 322 uses the hill's inaccessibility for the girl and 25 his music (இன்இசை இயத்தின்) for the falls of the man's road. 'Opposite uses' overstates two unrelated similes, and the general claim about puram places is thin.",
+    "Speaking to his heart, the man explicitly likens the woman’s inaccessibility to “புகலரும் பொதியில்,” whose peak defeats climbers. The friend in 25 identifies Thithiyan as “பொதியிற் செல்வன்,” but “இன்இசை இயத்தின் கறங்கும் ... அருவிய காடு” compares the falls in the forest crossed to his instruments. That comparison leaves the forest’s identity open, so the claim that the absent man crossed the very same hill goes too far.",
+    "The man tells his heart that the woman is hard to attain ‘புகலரும் பொதியில் போல’, explicitly comparing her to the mountain. The friend in 25 names ‘பொதியிற் செல்வன்’, but ‘இன்இசை இயத்தின் கறங்கும்’ compares the forest waterfalls to the chief’s music. The man crossed that forest, and the comparison alone does not locate his journey on the chief’s own hill."
    ],
    "within_group": true
   },

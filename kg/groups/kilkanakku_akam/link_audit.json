@@ -22,10 +22,10 @@
   "teaches_failed": 145,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 327,
-   "exact": 221,
-   "exact_pct": 67.6,
-   "kappa_sound": 0.569,
+   "grade_pairs": 340,
+   "exact": 232,
+   "exact_pct": 68.2,
+   "kappa_sound": 0.59,
    "disagreements": 25
   },
   "calibration": {
@@ -186,10 +186,10 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 16,
-     "grade_pairs": 128,
-     "exact": 86,
-     "exact_pct": 67.2,
-     "kappa_sound": 0.611,
+     "grade_pairs": 141,
+     "exact": 97,
+     "exact_pct": 68.8,
+     "kappa_sound": 0.642,
      "disagreements": 7
     },
     "calibration": {
@@ -205,7 +205,7 @@
     },
     "grader_models": {
      "opus": 64,
-     "gpt-6.2-astra": 8,
+     "gpt-6.2-astra": 10,
      "sonnet": 2
     }
    },
@@ -320,10 +320,10 @@
     "teaches_failed": 72,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 161,
-     "exact": 113,
-     "exact_pct": 70.2,
-     "kappa_sound": 0.56,
+     "grade_pairs": 174,
+     "exact": 124,
+     "exact_pct": 71.3,
+     "kappa_sound": 0.593,
      "disagreements": 14
     },
     "calibration": {
@@ -7084,12 +7084,12 @@
    "b": "akananuru:74",
    "type": "qualifies",
    "grade": "sound",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Kar Narpathu 9 has the flowers speak 'இன்சொல் பலவும்' of his return, and Akananuru 74 has the heroine answer just such 'வன்புறை இன்சொல் நன்பல' (the friend's) by saying she could bear it 'மன்னோ' were it not for the herders' 'சிறுகுழல்' at 'புன்கண் மாலை'. The second limits the first's comfort at the mullai hour, which is a real qualification.",
-   "text_issue": "Kar Narpathu 9 line 1 உருவினை is unclear. | Kar 9 line 1 உருவினை is unclear. | kar_narpathu:9 line 1 உருவினை is unclear.",
+   "text_issue": "Kar Narpathu 9 line 1 உருவினை is unclear. | Kar Narpathu 9.1 leaves the flower behind ‘உருவினை’ uncertain. The announcement is clear in lines 3–4. | Kar Narpathu 9.1, உருவினை leaves the flower's identity uncertain. The announcement in lines 3–4 is clear. | Kar 9 line 1 உருவினை is unclear. | kar_narpathu:9 line 1 உருவினை is unclear.",
    "chapter": 1,
    "book": "kar_narpathu",
    "target_book": "akananuru",
@@ -7112,6 +7112,24 @@
      "grader": "g2",
      "model": "opus",
      "role": "proposal",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
@@ -7156,6 +7174,8 @@
    "reasons": [
     "Kar Narpathu 9 has the flowers speak 'இன்சொல் பலவும்' of his return, and Akananuru 74 has the heroine answer just such 'வன்புறை இன்சொல் நன்பல' (the friend's) by saying she could bear it 'மன்னோ' were it not for the herders' 'சிறுகுழல்' at 'புன்கண் மாலை'. The second limits the first's comfort at the mullai hour, which is a real qualification.",
     "Kar 9's flowers speak 'இன்சொற் பலவும்' of his return; Aka 74.13-17 has the heroine say she could rest on 'வன்புறை இன்சொல் நன்பல' were it not for the evening flute ('குழல் வருத்தாக் காலே'). The pair treats the same reassurance differently, one limiting the other at its own hour, which neither shows alone; Kar 9's first line is uncertain but the decisive words are clear.",
+    "The friend reads the flowers’ ‘இன்சொற் பலவும்’ as news of the absent man’s return. The heroine in 74 quotes just such a promise, ‘இன்றே வருவர்’, back to her friend, then makes her ability to rely on it conditional on the evening flute ceasing to torment her.",
+    "The friend hears the flowers announce the absent man's return in ‘வரல்கூறும் இன்சொற் பலவும்’. In 74 the woman quotes her friend's ‘இன்றே வருவர்’ before giving her own condition, ‘சிறுகுழல் வருத்தாக் காலே’: she could rely on those words if the evening flute spared her. That answer is absent from the supplied venba, though the packet cannot establish its absence throughout the collection.",
     "Kar 9's flowers speak இன்சொற் பலவும் (thurai: the friend reassures the heroine), and Akam 74's heroine quotes back the friend's வன்புறை இன்சொல் நன்பல and says she could hold firm வருத்தாக் காலே, were it not for the cowherds' flute. The same reassuring sweet words, in mullai, meet their limit at evening. That is a real qualification.",
     "Both are mullai poems of the friend's reassurance: in Kar 9 the flowers speak இன்சொற் பலவும் announcing his return, and in Aka 74 the heroine answers வன்புறை இன்சொல் நன்பல பயிற்றும் நின்வலித்து அமைகுவென் மன்னோ, were it not for the evening குழல். The akam poem limits the reassurance at its own hour, as teaches says.",
     "Both poems have the friend comfort the heroine in the rains (இன்சொற் பலவும் உரைத்து in Kar Narpathu 9; வன்புறை இன்சொல் நன்பல பயிற்றும் in Akananuru 74), and Akananuru 74 does end by saying the herders' flute (குழல் வருத்தாக் காலே) would undo her. But these are two separate poems with different speakers and sceneries, so reading 74 as 'the heroine's answer' to 9 invents a dialogue; the pair shows a stock theme.",

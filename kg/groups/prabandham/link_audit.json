@@ -15,10 +15,10 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 781,
-   "grade_pairs": 898,
-   "exact": 873,
-   "exact_pct": 97.2,
-   "kappa_sound": 0.752,
+   "grade_pairs": 923,
+   "exact": 898,
+   "exact_pct": 97.3,
+   "kappa_sound": 0.772,
    "disagreements": 25
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 29,
     "agreement": {
      "links_graded_more_than_once": 781,
-     "grade_pairs": 898,
-     "exact": 873,
-     "exact_pct": 97.2,
-     "kappa_sound": 0.752,
+     "grade_pairs": 923,
+     "exact": 898,
+     "exact_pct": 97.3,
+     "kappa_sound": 0.772,
      "disagreements": 25
     },
     "calibration": {
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 781
     },
     "grader_models": {
-     "gpt-6.2-astra": 1604
+     "gpt-6.2-astra": 1614
     }
    }
   },
@@ -75,10 +75,10 @@
     "teaches_failed": 3,
     "agreement": {
      "links_graded_more_than_once": 64,
-     "grade_pairs": 69,
-     "exact": 65,
-     "exact_pct": 94.2,
-     "kappa_sound": 0.636,
+     "grade_pairs": 74,
+     "exact": 70,
+     "exact_pct": 94.6,
+     "kappa_sound": 0.787,
      "disagreements": 4
     },
     "calibration": {
@@ -175,10 +175,10 @@
     "teaches_failed": 1,
     "agreement": {
      "links_graded_more_than_once": 66,
-     "grade_pairs": 81,
-     "exact": 79,
-     "exact_pct": 97.5,
-     "kappa_sound": 0.487,
+     "grade_pairs": 86,
+     "exact": 84,
+     "exact_pct": 97.7,
+     "kappa_sound": 0.488,
      "disagreements": 2
     },
     "calibration": {
@@ -299,10 +299,10 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 328,
-     "grade_pairs": 381,
-     "exact": 372,
-     "exact_pct": 97.6,
-     "kappa_sound": 0.811,
+     "grade_pairs": 396,
+     "exact": 387,
+     "exact_pct": 97.7,
+     "kappa_sound": 0.812,
      "disagreements": 9
     },
     "calibration": {
@@ -5506,12 +5506,12 @@
    "b": "prabandham:2813-2823",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Poigai’s அயலார் காண and final உரை ask the lord himself about sitting bound where neighbours could see him. The decade places பத்துடை யடியவர்க் கெளியவன் at the start of that very scene and returns to எளிவே at the mortar, interpreting the child’s exposed condition as accessibility to devotees.",
-   "text_issue": "2105.3, the attachment of நினைந்து is uncertain. அயலார் காண still supplies witnesses. | 2105 line 3, நினைந்தயலார், leaves the object of recollection uncertain. அயலார் காண still supplies the witnesses.",
+   "text_issue": "2105.3, the attachment of நினைந்து is uncertain. அயலார் காண still supplies witnesses. | 2105 line 3, நினைந்தயலார், leaves the object of recollection uncertain. அயலார் காண still supplies the witnesses. | 2105.3, the attachment of நினைந்து is uncertain, but அயலார் காண supplies the witnesses.",
    "chapter": 12,
    "book": "prabandham",
    "target_book": "prabandham",
@@ -5537,11 +5537,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Poigai’s அயலார் காண and final உரை ask the lord himself about sitting bound where neighbours could see him. The decade places பத்துடை யடியவர்க் கெளியவன் at the start of that very scene and returns to எளிவே at the mortar, interpreting the child’s exposed condition as accessibility to devotees.",
-    "உரலோ டுறப்பிணித்த and அயலார் காண give the binding witnesses, and உரை asks the sea-coloured lord himself to speak. The decade interprets the grieving child's எளிவே through its opening பத்துடை யடியவர்க் கெளியவன். The child's exposure thus bears on who can approach the lord."
+    "உரலோ டுறப்பிணித்த and அயலார் காண give the binding witnesses, and உரை asks the sea-coloured lord himself to speak. The decade interprets the grieving child's எளிவே through its opening பத்துடை யடியவர்க் கெளியவன். The child's exposure thus bears on who can approach the lord.",
+    "Poigai asks the lord himself to speak, உரை, of sitting bound to the mortar where the neighbours could see, அயலார் காண. The decade puts பத்துடை யடியவர்க் கெளியவன் beside the child’s உரலினோ டிணைந்திருந் தேங்கிய எளிவே. It makes the witnessed humiliation intelligible as an instance of accessibility to devotees.",
+    "The first poet asks the lord himself, உரை, about being tied உரலோடு where அயலார் காண. The decade opens with பத்துடை யடியவர்க் கெளியவன் and returns to the grieving child at the mortar in its exclamation எத்திறம் ... எளிவே. What neighbours could see becomes an instance of how far the lord makes himself accessible to the devoted."
    ],
    "within_group": true
   },
@@ -10602,7 +10622,7 @@
    "b": "prabandham:3134-3144",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -10633,11 +10653,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The command ‘தொழுநெஞ்சே’ reaches its object, ‘தாள்’, only after the heart has been shown the infant on the leaf. The mother hears her daughter specify ‘தாளிணை மேலணி தண்ணந் துழாய்’ and asks the other mothers ‘என்செய்கேன்’, giving the same feet a desired gift and a witness to the longing.",
-    "The command ‘தொழுநெஞ்சே’ reaches its object ‘தாள்’ by way of the leaf and the ‘மாயக் குழவியாய்’, giving the heart an infant's feet to picture. In member 1 the mother hears the girl specify ‘தாளிணை மேலணி தண்ணந் துழாய்’, the tulasi actually worn on those feet. Her appeal ‘நீரும்ஒ ர் பெண்பெற்று’ and repeated ‘என்செய்கேன்’ make the distance between understanding the wish and satisfying it audible."
+    "The command ‘தொழுநெஞ்சே’ reaches its object ‘தாள்’ by way of the leaf and the ‘மாயக் குழவியாய்’, giving the heart an infant's feet to picture. In member 1 the mother hears the girl specify ‘தாளிணை மேலணி தண்ணந் துழாய்’, the tulasi actually worn on those feet. Her appeal ‘நீரும்ஒ ர் பெண்பெற்று’ and repeated ‘என்செய்கேன்’ make the distance between understanding the wish and satisfying it audible.",
+    "‘தொழுநெஞ்சே’ directs the heart through the sight of the ‘ஆலிலை’ and ‘மாயக் குழவியாய்’ to the final ‘தாள்’. The mother hears her daughter name ‘தாளிணை மேலணி தண்ணந் துழாய்’ from the leaf-borne child's feet, and her repeated ‘என்செய்கேன்’ to the women shows the limit of her own power to answer the longing.",
+    "‘தொழுநெஞ்சே’ directs the heart through the scene of the ‘மாயக் குழவியாய்’ on the leaf to the final ‘தாள்’. The mother reports the girl's desire for ‘தாளிணை மேலணி தண்ணந் துழாய்’ from the leaf-borne child, then asks other mothers ‘என்செய்கேன்’. The feet the heart can worship bear a tangible adornment the daughter wants and the mother cannot supply."
    ],
    "within_group": true
   },
@@ -12666,7 +12706,7 @@
    "b": "kalittokai:51",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -12697,11 +12737,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The girl telling her friend about «மணல் சிற்றில் காலின் சிதையா» identifies the boy whose later grip she explains away to her mother with «உண்ணு நீர் விக்கினான்». Kodhai’s girls bring the house and the possible embrace together in one address to Govinda. From «சிற்றிலோடெங்கள் சிந்தையும்» they turn to «பக்கம்நின்றவ ரெஞ்சொல்லார்», leaving the witnesses’ words open.",
-    "In her account to her friend, “மணல் சிற்றில் காலின் சிதையா” identifies the boy from his earlier street play. When he later grips her wrist, she explains her cry to her mother with “உண்ணு நீர் விக்கினான்”. Kodhai’s girls bring the threatened house and their feelings together in “சிற்றிலோடெங்கள் சிந்தையும்” and ask Govinda what people nearby would say if he caught hold of them."
+    "In her account to her friend, “மணல் சிற்றில் காலின் சிதையா” identifies the boy from his earlier street play. When he later grips her wrist, she explains her cry to her mother with “உண்ணு நீர் விக்கினான்”. Kodhai’s girls bring the threatened house and their feelings together in “சிற்றிலோடெங்கள் சிந்தையும்” and ask Govinda what people nearby would say if he caught hold of them.",
+    "The girl telling her friend of “மணல் சிற்றில் காலின் சிதையா” recalls the boy’s earlier mischief before recounting a later grasp and her cover story to her mother, “உண்ணு நீர் விக்கினான்.” Kodhai’s girls address Govinda while the houses are still at stake, couple them with “எங்கள் சிந்தையும்,” and leave the bystanders’ possible account of an embrace open in “எஞ்சொல்லார்?”",
+    "The girl telling her friend about ‘மணல் சிற்றில் காலின் சிதையா’ identifies the old playmate who later grips her wrist; ‘உண்ணு நீர் விக்கினான்’ is the explanation she actually supplies to her mother. Kodhai's girls address Govinda about ‘சிற்றிலோடெங்கள் சிந்தையும்’ and ask ‘பக்கம்நின்றவர் எஞ்சொல்லார்’ if he embraces them. The same play brings the possibility of exposure into a remembered encounter and an anticipated one."
    ],
    "within_group": false
   },
@@ -25566,7 +25626,7 @@
    "b": "prabandham:607-616",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -25597,11 +25657,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘இருகையில்சங் கிவைநில்லா’ and ‘ஒருகையில்சங்’ make her slipping bangles and his securely held conch visible in one account of departure. The other lover addresses ‘ஏந்திழையீர்’ and balances ‘தாமுகக்கும்’ with ‘யாமுகக்கும்’. Her question gives the listening women grounds to judge what each lover gets to keep.",
-    "In 2075 ‘இருகையில்சங் கிவைநில்லா’ describes her wrists and ‘ஒருகையில்சங்’ describes the departing lord’s grip. ‘தாமுகக்கும் தம்கையில்’ and ‘யாமுகக்கு மெங்கையில்’ make the two attachments verbally equal in the question to ‘ஏந்திழையீர்’. The slipping bangle in the next member shows how differently the two owners fare."
+    "In 2075 ‘இருகையில்சங் கிவைநில்லா’ describes her wrists and ‘ஒருகையில்சங்’ describes the departing lord’s grip. ‘தாமுகக்கும் தம்கையில்’ and ‘யாமுகக்கு மெங்கையில்’ make the two attachments verbally equal in the question to ‘ஏந்திழையீர்’. The slipping bangle in the next member shows how differently the two owners fare.",
+    "இருகையில்சங் கிவைநில்லா describes what slips from her two hands, while ஒருகையில்சங் describes what he carries when he goes. The decade’s speaker addresses ஏந்திழையீர் and sets தாமுகக்கும் against யாமுகக்கும். She asks the women to judge the value of what each lover holds dear.",
+    "இருகையில்சங் கிவைநில்லா makes the loss visible on both her hands, while ஒருகையில்சங் shows what he holds as he comes and goes. The other woman asks ஏந்திழையீர் to weigh தாமுகக்கும் against யாமுகக்கும், using சங்கம் for what each treasures. Her closing question about தம்மை யுகப்பாரைத் தாமுகப்பர் makes the hand ornaments a test of reciprocal affection."
    ],
    "within_group": true
   },
@@ -32470,12 +32550,12 @@
    "b": "thiruppugazh:352",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "same_image",
    "teaches_holds": false,
    "reason": "‘பொன்னுடம்பு வாட’ and ‘அருந்தவத்தி னூடுபோய்’ make the bodily cost of austerity visible. The praise of Murugan explicitly names ‘உமையாள்தன்’ penance, its purpose ‘இருளைநீக்க’ and the response ‘நோக்கிக் குழைந்த’. The shared penance is identifiable, but reaching a beloved's chest and adducing that achievement as evidence for love both require more than the printed first passage.",
-   "text_issue": "2746.3–4 turns to the thousand-shouldered figure and breaks off mid-description. The cited outcome in 2747 is outside the endpoint. | 2746.4 ends mid-description. The arrival at the chest is assigned to 2747, outside this endpoint.",
+   "text_issue": "2746.3–4 turns to the thousand-shouldered figure and breaks off mid-description. The cited outcome in 2747 is outside the endpoint. | 2746.4 ends mid-description. The arrival at the chest is assigned to 2747, outside this endpoint. | 2746.3–4. The sentence continues beyond மாதிரங்கள. The proposed arrival at the chest belongs to 2747, outside the supplied endpoint. | 2746.3–4 break into the description beginning ஆயிரந்தோள். The chest and the woman's arrival assigned to 2747 are outside the endpoint.",
    "chapter": 82,
    "book": "prabandham",
    "target_book": "thiruppugazh",
@@ -32501,11 +32581,31 @@
      "grade": "weak",
      "better_type": "same_image",
      "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "‘பொன்னுடம்பு வாட’ and ‘அருந்தவத்தி னூடுபோய்’ make the bodily cost of austerity visible. The praise of Murugan explicitly names ‘உமையாள்தன்’ penance, its purpose ‘இருளைநீக்க’ and the response ‘நோக்கிக் குழைந்த’. The shared penance is identifiable, but reaching a beloved's chest and adducing that achievement as evidence for love both require more than the printed first passage.",
-    "‘பொன்னுடம்பு வாட’ and ‘அருந்தவத்தி னூடுபோய்’ establish the bodily cost of austerity, but the printed span ends among the dancer's hands before it identifies the woman's goal. The singer addressing Murugan explicitly names ‘உமையாள்தன்’ penance, its purpose ‘இருளைநீக் க’, and the lord who ‘நோக் கிக்கு ழைந்த’. The shared ascetic figure is clearer than the proposed first account of what love achieved."
+    "‘பொன்னுடம்பு வாட’ and ‘அருந்தவத்தி னூடுபோய்’ establish the bodily cost of austerity, but the printed span ends among the dancer's hands before it identifies the woman's goal. The singer addressing Murugan explicitly names ‘உமையாள்தன்’ penance, its purpose ‘இருளைநீக் க’, and the lord who ‘நோக் கிக்கு ழைந்த’. The shared ascetic figure is clearer than the proposed first account of what love achieved.",
+    "பொன்னுடம்பு வாட and அருந்தவத்தி னூடுபோய் establish the bodily cost of austerity, but the printed unit breaks off amid the description of the many hands. The praise to Murugan explicitly names உமையாள்தன், gives her purpose as இருளைநீக்க, and describes the lord as குழைந்த. The shared ascetic figure is discernible, but the first passage alone does not show her reaching his chest for love.",
+    "பொன்னுடம்பு வாட and அருந்தவத்தி னூடுபோய் show the cost of a woman's austerity, but the printed span ends among the dancer's beating hands before it gives her destination or the outcome for her love. The praise addressed to Murugan explicitly names உமையாள்தன், gives இருளைநீக்க as her purpose and describes the lord as நோக்கிக் குழைந்த. A shared portrayal of the ascetic woman is discernible, while the first half of the proposed sequence depends on a continuation."
    ],
    "within_group": false
   },

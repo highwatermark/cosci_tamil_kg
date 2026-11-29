@@ -1408,6 +1408,50 @@ def graph_tamil(ref):
     return texts[parent][start - 1:end]
 
 
+def echo_target_span(words, lines):
+    """Find an echo in the cited Tamil and return offsets in its joined Tamil letters."""
+    needle = tamil_only(words)
+    if not needle:
+        return None
+    printed = " ".join(lines)
+    letters = tamil_only(printed)
+    start = letters.find(needle)
+    if start >= 0:
+        return start, start + len(needle)
+    # A pure consonant followed by an independent vowel can be printed as one
+    # syllable, as in போகம்எலாம் / போகமெலாம் (Arutpa 5721 and 4218).
+    vowel_signs = dict(zip("அஆஇஈஉஊஎஏஐஒஓஔ", ("", *"ாிீுூெேைொோௌ")))
+    parts = re.split(r"(்[அஆஇஈஉஊஎஏஐஒஓஔ])", needle)
+    if len(parts) > 1:
+        pattern = "".join(
+            f"(?:{part}|{vowel_signs[part[1]]})" if i % 2 else re.escape(part)
+            for i, part in enumerate(parts)
+        )
+        joined = re.search(pattern, letters)
+        if joined:
+            return joined.span()
+    # The noun ending து loses its short vowel before அலால். In Arutpa
+    # 4222 the last lexical word of the citation ends inside கண்டதலால்.
+    if needle.endswith("து"):
+        contracted = needle[:-1] + "லால்"
+        for particle in re.finditer(r"தலால்(?![஀-௿])", printed):
+            end = len(tamil_only(printed[:particle.end()]))
+            start = end - len(contracted)
+            if start >= 0 and letters[start:end] == contracted:
+                return start, end - len("லால்")
+    # A word ending in ம் can be printed with ஞ் before the next word's ச.
+    # At Tiruvasagam 155 that boundary falls between the first two verse lines.
+    # Require the printed boundary so an internal ஞ்ச is never treated as ம்.
+    if needle.endswith("ம்"):
+        assimilated = needle[:-len("ம்")] + "ஞ்"
+        for boundary in re.finditer(r"ஞ்(?=\s+ச)", printed):
+            end = len(tamil_only(printed[:boundary.end()]))
+            start = end - len(assimilated)
+            if start >= 0 and letters[start:end] == assimilated:
+                return start, end
+    return None
+
+
 def check_song_mark(where, mark, text, known, errors):
     err = lambda msg: errors.append(f"{where}: {msg}")
     if not isinstance(mark, dict):
@@ -1480,7 +1524,7 @@ def check_song_mark(where, mark, text, known, errors):
         cited = graph_tamil(target)
         if not cited:
             err(f"unknown echo target {target!r}; give a full graph id")
-        elif isinstance(words, str) and tamil_only(words) not in tamil_only(" ".join(cited)):
+        elif isinstance(words, str) and echo_target_span(words, cited) is None:
             err(f"echo words do not occur together in {target}")
     polemic = mark.get("polemic")
     if polemic is not None:

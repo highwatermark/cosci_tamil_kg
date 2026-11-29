@@ -24,11 +24,11 @@
   "teaches_failed": 311,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 875,
-   "exact": 574,
-   "exact_pct": 65.6,
-   "kappa_sound": 0.508,
-   "disagreements": 108
+   "grade_pairs": 918,
+   "exact": 603,
+   "exact_pct": 65.7,
+   "kappa_sound": 0.515,
+   "disagreements": 109
   },
   "calibration": {
    "links": 160,
@@ -224,10 +224,10 @@
     "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 121,
-     "exact": 70,
-     "exact_pct": 57.9,
-     "kappa_sound": 0.15,
+     "grade_pairs": 126,
+     "exact": 75,
+     "exact_pct": 59.5,
+     "kappa_sound": 0.198,
      "disagreements": 17
     },
     "calibration": {
@@ -244,7 +244,7 @@
     "grader_models": {
      "opus": 187,
      "sonnet": 4,
-     "gpt-6.2-astra": 12
+     "gpt-6.2-astra": 14
     }
    },
    "pazhamozhi_nanooru": {
@@ -295,10 +295,10 @@
     "teaches_failed": 37,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 209,
-     "exact": 131,
-     "exact_pct": 62.7,
-     "kappa_sound": 0.66,
+     "grade_pairs": 242,
+     "exact": 154,
+     "exact_pct": 63.6,
+     "kappa_sound": 0.672,
      "disagreements": 9
     },
     "calibration": {
@@ -314,7 +314,7 @@
     },
     "grader_models": {
      "opus": 147,
-     "gpt-6.2-astra": 18,
+     "gpt-6.2-astra": 20,
      "sonnet": 5
     }
    },
@@ -330,11 +330,11 @@
     "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 120,
-     "exact": 83,
-     "exact_pct": 69.2,
-     "kappa_sound": 0.391,
-     "disagreements": 15
+     "grade_pairs": 125,
+     "exact": 84,
+     "exact_pct": 67.2,
+     "kappa_sound": 0.348,
+     "disagreements": 16
     },
     "calibration": {
      "links": 96,
@@ -350,7 +350,7 @@
     "grader_models": {
      "opus": 206,
      "sonnet": 6,
-     "gpt-6.2-astra": 6
+     "gpt-6.2-astra": 8
     }
    }
   },
@@ -418,11 +418,11 @@
     "teaches_failed": 297,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 850,
-     "exact": 558,
-     "exact_pct": 65.6,
-     "kappa_sound": 0.512,
-     "disagreements": 102
+     "grade_pairs": 893,
+     "exact": 587,
+     "exact_pct": 65.7,
+     "kappa_sound": 0.518,
+     "disagreements": 103
     },
     "calibration": {
      "links": 160,
@@ -19941,7 +19941,7 @@
    "b": "kural:302",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -19955,6 +19955,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -19975,6 +19993,8 @@
     }
    ],
    "reasons": [
+    "The quatrain ends with ‘சுருக்குக செல்லா இடத்துச் சினம்’, and its earlier ‘தருக்குக’ concerns bearing toward opponents. The Kural takes up the ineffective case and adds ‘செல்லிடத்தும் இல்அதனின் தீய பிற’. That addition extends the judgment to effective anger without making an exception to the narrower injunction.",
+    "‘சுருக்குக செல்லா இடத்துச் சினம்’ directs restraint in one case, and the separate ‘தருக்குக வொட்டாரை’ gives no express permission for anger in the other. The Kural takes up the first case nearly verbatim and adds ‘செல்லிடத்தும் இல்அதனின் தீய பிற’, extending the judgment to the more dangerous case left open.",
     "The quatrain repeats 302's own phrase செல்லா இடத்துச் சினம், with சுருக்குக, and leaves out the couplet's second half. The teaches line about that gap is true, but the verbal echo goes unnoted. list_adds says தருக்குக ஒட்டாரை partly licenses the omitted anger, which is an over-reading: pride (தருக்கு) toward enemies is not anger.",
     "The verse quotes the Kural's phrase செல்லா இடத்துச் சினம் and curbs anger only there, so teaches rightly says the Kural's second half (செல்லிடத்தும் இல் அதனின் தீய) closes the gap. List_adds is false: தருக்குக ஒட்டாரை is pride towards enemies, not anger, so the list does not partly license the anger it leaves out."
    ],
@@ -41935,12 +41955,12 @@
    "b": "kural:215",
    "type": "develops",
    "grade": "forced",
-   "graders": 16,
+   "graders": 18,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
-   "text_issue": "பார்அறம் in 62.2 is obscure. Its exact sense does not establish a graded sequence. | The sense of பார்அறம் in 62.2 is uncertain. Its wording does not establish the proposed ranking. | 62.2 ‘பார்அறம்’ leaves the exact description of the household gift uncertain. It supplies no explicit ranking of the first two gifts. | Sirupanchamoolam 62.1–2, ‘தன்இல்லுள் பார்அறம்’, leaves the precise home charity uncertain. The repeated ‘நன்று’ is clear. | Sirupanchamoolam 62.2–3 leaves some latitude in attaching “பேரறம்” across the break. The first item has no comparative marker. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
+   "text_issue": "பார்அறம் in 62.2 is obscure. Its exact sense does not establish a graded sequence. | The sense of பார்அறம் in 62.2 is uncertain. Its wording does not establish the proposed ranking. | 62.2 ‘பார்அறம்’ leaves the exact description of the household gift uncertain. It supplies no explicit ranking of the first two gifts. | Sirupanchamoolam 62.1–2, ‘தன்இல்லுள் பார்அறம்’, leaves the precise home charity uncertain. The repeated ‘நன்று’ is clear. | Sirupanchamoolam 62.2–3 leaves some latitude in attaching “பேரறம்” across the break. The first item has no comparative marker. | The precise household charity meant by “பார்அறம்” at 62.2 is uncertain. That uncertainty does not give the first three goods an internal ranking. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain in sense. | sirupanchamoolam:62 line 2 பார்அறம் is uncertain. | 62 sense uncertain | 62.1–2 leaves the exact household charity in ‘பார்அறம்’ uncertain. The repeated evaluation ‘நன்று’ is clear. | ‘பார்அறம்’ in 62.2 leaves the precise household charity uncertain.",
    "chapter": 4,
    "book": "sirupanchamoolam",
    "target_book": "kural",
@@ -42014,6 +42034,24 @@
     },
     {
      "run": "wave24",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave27",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -42103,6 +42141,8 @@
     "The simile ‘ஊருணி நீர்நிறைந் தற்றே’ makes publicly available water a figure for the wise person's wealth, while ‘நீர்அறம் நன்று’ commends providing water directly. ‘பேரறம்’ can mark out founding a temple or hall as especially great, but water and shade alike receive ‘நன்று’, with no basis for ranking water lowest or specifying a tank as the charity.",
     "«ஊருணி நீர்நிறைந் தற்றே» supplies a public drinking-water image for the wise person’s wealth, and «நீர்அறம் நன்று» does commend providing actual water. Its first place in the verse does not make water the lowest charity. The repeated «நன்று» commends several gifts together before the mention of «பேரறம்».",
     "The public supply in “ஊருணி நீர்நிறைந் தற்றே” illustrates the wise person’s wealth, and “நீர்அறம் நன்று” does give water provision as an actual good. But the repeated “நன்று” commends several gifts together. Even allowing “பேரறம்” special weight, nothing assigns water the lowest rank or makes founding a tank the first step.",
+    "The Kural’s “ஊருணி நீர்நிறைந் தற்றே” presents the wise person’s wealth as an accessible water supply, and “நீர்அறம் நன்று” names provision of water as an actual charity. “பேரறம்” distinguishes the founding of institutions, but the repeated “நன்று” gives no reason to rank water below shade or household sharing, and the verse does not specify a tank.",
+    "‘ஊருணி நீர்நிறைந் தற்றே’ pictures the wise person’s wealth as a full communal tank, and ‘நீர்அறம் நன்று’ commends an actual provision of water. ‘நிழல்நன்று’ gives shade the same commendation. The later ‘பேரறம்’ distinguishes a great charity, but being named first does not establish water as the lowest charity.",
     "The Kural's ஊருணி நீர்நிறைந் தற்றே is a figure for the wise man's wealth that all draw on; it says nothing of giving water. Linking it to நீர்அறம் rests only on the shared word water, so 'the verse makes it literal' is a stretch. list_adds is true of the verse (நன்று rising to பேரறம், the condition பாத்(து) உண்பானேல்).",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a figure for the wise man's wealth that all can draw on. நீர்அறம் is the charity of giving water. The only shared thing is water, and teaches dresses that up as 'making the figure literal'. The list_adds claims (the climb to பேரறம், the condition பாத்து உண்பானேல்) are true of the verse.",
     "Kural 215's ஊருணி நீர்நிறைந்தற்றே is a simile for a wise man's wealth; Sirupanchamoolam 62's நீர்அறம் is the literal charity of giving water. The link turns only on the word water, and the verse does not take up the Kural's image at all.",
@@ -44006,8 +44046,8 @@
    "b": "kural:544",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": "develops",
    "teaches_holds": true,
    "reason": "குடியோம்பல் வல்லான் அரசன் யாண்டும் பெறற்கரியார் is close to குடிதழீஇக் கோலோச்சும் மன்னன், and rarity is a fair addition, but saying such kings are rare does not limit or condition the Kural's claim, so qualifies is a stretch. The list_adds' 'each at odds with his station' is the marker's gloss; the verse says only இம்மூவர் யாண்டும் பெறற்கரியார்.",
@@ -44037,11 +44077,31 @@
      "grade": "weak",
      "better_type": "develops",
      "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave27",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "குடியோம்பல் வல்லான் அரசன் யாண்டும் பெறற்கரியார் is close to குடிதழீஇக் கோலோச்சும் மன்னன், and rarity is a fair addition, but saying such kings are rare does not limit or condition the Kural's claim, so qualifies is a stretch. The list_adds' 'each at odds with his station' is the marker's gloss; the verse says only இம்மூவர் யாண்டும் பெறற்கரியார்.",
-    "குடியோம்பல் வல்லான் அரசன் meets குடிதழீஇக் கோலோச்சும் மன்னன், but saying such a king is யாண்டும் பெறற்கரியார் does not limit 544's conditional claim; it is an added observation, so develops fits better. list_adds' 'each at odds with his station' is the marker's interpretation, not anything the verse says of the three."
+    "குடியோம்பல் வல்லான் அரசன் meets குடிதழீஇக் கோலோச்சும் மன்னன், but saying such a king is யாண்டும் பெறற்கரியார் does not limit 544's conditional claim; it is an added observation, so develops fits better. list_adds' 'each at odds with his station' is the marker's interpretation, not anything the verse says of the three.",
+    "‘குடிதழீஇக்’ and ‘அடிதழீஇ’ make the people’s embrace reciprocal with the king’s care in governing. By including ‘குடியோம்பல் வல்லான் அரசன்’ among those ‘யாண்டும் பெறற்கரியார்’, the triad limits how often one should expect to encounter a king who meets that condition.",
+    "The Kural's repeated ‘தழீஇ’ relates the world's embrace of the king's feet to his embrace of his subjects in governing them. Thirikadugam places ‘குடியோம்பல் வல்லான் அரசன்’ among those ‘யாண்டும் பெறற்கரி யார்’, limiting how often one could expect that reciprocity to be earned."
    ],
    "within_group": true,
    "list_adds_holds": false
