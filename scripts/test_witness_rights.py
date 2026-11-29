@@ -7,6 +7,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import export_viz
 import make_sangam_packets as packets
 import witness_rights as rights
 
@@ -42,6 +43,44 @@ class WitnessRightsTest(unittest.TestCase):
             self.assertTrue(rights.reviewed_private_passage(value), verse)
             self.assertFalse(any(line.startswith("Marker's nuance:") for line in corpus.block(verse)), verse)
         self.assertTrue(any(line.startswith("Marker's nuance:") for line in corpus.block("siddhar:866")))
+
+    def test_reviewed_readings_and_nuances_in_packets(self):
+        corpus = packets.Corpus()
+        for vid in ("siddhar:31", "siddhar:295", "thiruppugazh:259", "thiruppugazh:1028",
+                    "civaka_cintamani:3041"):
+            with self.subTest(verse=vid):
+                legacy = (corpus.nodes.get(vid) or corpus.marks[vid])["reading"]
+                self.assertTrue(rights.reviewed_private_passage(legacy))
+                self.assertFalse(rights.public_passage(legacy))
+                replacement = rights.public_reading(vid, legacy)
+                self.assertTrue(bool(replacement) and replacement != legacy)
+                lines = corpus.block(vid)
+                self.assertTrue("Marked reading: " + replacement in lines)
+                self.assertFalse(any(legacy in line for line in lines))
+        for vid in ("tirumanthiram:1538", "tirumanthiram:1670"):
+            with self.subTest(verse=vid):
+                legacy = corpus.nodes[vid]["nuance"]
+                self.assertTrue(rights.reviewed_private_passage(legacy))
+                self.assertFalse(rights.public_nuance(vid, legacy))
+                self.assertFalse(any(line.startswith("Marker's nuance:") for line in corpus.block(vid)))
+
+    def test_reviewed_link_fields_in_packets_and_atlas(self):
+        cases = (
+            ("tirumanthiram", "tirumanthiram:43", "thiruppugazh:1028", "note"),
+            ("tirumanthiram", "tirumanthiram:274", "thiruppugazh:1028", "note"),
+            ("groups/epics_great", "civaka_cintamani:2812", "civaka_cintamani:511", "teaches"),
+            ("groups/epics_minor", "neelakesi:74", "siddhar:295", "note"),
+            ("groups/ettuthogai_akam", "akananuru:366", "purananuru:24", "note"),
+        )
+        for folder, a, b, field in cases:
+            with self.subTest(source=a, target=b, field=field):
+                raw = packets.read_jsonl(rights.ROOT / "kg" / folder / "edges.jsonl")
+                edge, = (e for e in raw if e["s"] == a and e["o"] == b and field in e)
+                value = edge[field]
+                self.assertTrue(rights.reviewed_private_passage(value))
+                self.assertFalse(packets.public_link_field(value, a, b))
+                label = "Teaching note" if field == "teaches" else "Link note"
+                self.assertTrue(export_viz.link_text(value, edge, label) == f"{label} withheld from public display.")
 
     def test_editorial_lines_in_old_verses(self):
         corpus = packets.Corpus()

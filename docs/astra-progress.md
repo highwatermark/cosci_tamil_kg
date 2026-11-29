@@ -2,7 +2,7 @@
 
 ## Resume
 
-Continue with Wave 23, Arutpa chapters 7–45, containing 513 stanzas of Thirumurai VI (3267–3779). Freeze Wave 22’s accepted index for the new markers. The remaining sixth-book stanzas come before the first five Thirumurai.
+Continue with Wave 24, Arutpa chapters 46–85 (483 stanzas, 3780–4262). Freeze the accepted Wave 23 index before marking, and continue through the sixth Thirumurai before turning to books I–V.
 
 ## Book ledger
 
@@ -14,7 +14,7 @@ Continue with Wave 23, Arutpa chapters 7–45, containing 513 stanzas of Thirumu
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
-| Arutpa | 3,016 | 67 | 6 / 248 | 58 | 91.4% | wave22 |
+| Arutpa | 3,016 | 580 | 45 / 248 | 266 | 91.0% | wave23 |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
@@ -784,3 +784,60 @@ The three comparisons with Kural 666 follow the relation between an intention an
 The Agaval names an art of deathlessness at 51, learning at 955, 1065 and 1567, and a boon at 1568. The registry distinguishes learning from the grant itself. The markers recorded 213 claims in 66 spans and identified the poet as the principal voice in all 67. The blind voice and thinai comparisons each had a single value, so neither κ is defined. The two graders agreed on claim presence in every span. For each grader, agreement with the markers on claim presence was κ 0.385. No formal verbal echoes were marked.
 
 The new modern group appears in the Atlas and Nilai. The 75 applicable browser checks passed. The Agaval contains no akam frame or formal echo to click. The comparison book supplied both controls. English, Tamil and short-prefix references opened the beginning, the middle and the end of the poem, and all 1,596 line numbers resolved to their source span. The graph now has 45 books in 12 groups, 24,395 marked units, 16,655 links and 2,922 sound cross-group bridges. Its 13 Atlas data files occupy 47.70 MB.
+
+### wave23 · arutpa chapters 7–45
+
+513 units marked (113 uncertain), 208 links proposed.
+Grades (strictest): 189 sound, 18 weak, 0 forced, 1 wrong (90.9% sound).
+Calibration: g1 19/24, g2 16/24. Agreement: kappa 0.803 on grade, 0.835 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: aruludal, iraikadan, muchchukavadivam, pillaippaangu, sanmaarkkasangam, sevili, suthantharam, thanikkadavul, thiruvulam, thookkam, vatti, vinnappam. Text problems: 33 (see chapter source_issues).
+
+23 markers and 52 independent graders across 26 packets. Elapsed through publication checks 32 min 7 s.
+
+#### Ten readings
+
+- **arutpa:3267** (chapter 7). The singer gives his word that every undertaking can come to fulfilment and tells his hearer to praise the one in the hall who can do all things.
+- **arutpa:3324** (chapter 13). People call the hooded snake cruel, yet the dark-throated dancer once took pity on it. Still wasting away under the weight of his deeds, the poet takes the delay in his own case as a verdict on himself and cries that he has become crueler than the snake.
+- **arutpa:3381** (chapter 17, uncertain). When he went to see the dance in the hall, a queen named Siddhi took his hand. Buddhi, the woman already joined to him, might welcome the sight or leave him in anger. He asks whether the women will come to love each other or quarrel every day, and whether there will be offspring for both.
+- **arutpa:3438** (chapter 21). Delicious food made the poet’s mind recoil both when he saw it and when he ate it. When people dear to him invited him to stay and eat at their celebrations, he answered them affectionately, found words to slip away and hid nearby, still afraid.
+- **arutpa:3495** (chapter 24). He calls the father all the principles of existence and other than them, the light and the expanse in which lights appear, then follows him beyond the widest expanse to the little hall where grace reigns. To this just father he declares that he will never again be born, will never die and will never leave him, and still asks why his child should wither.
+- **arutpa:3551** (chapter 27, uncertain). The nurse sets rough lads in disguise, desire and its companions, on the child to frighten him over and over. He says she thinks his light of understanding wanes and has never recognized its undiminished worth. He tells his parent he has had enough of being left in her hands.
+- **arutpa:3608** (chapter 31). The light of grace endured all his errors, singled him out to receive good qualities, and filled him by mingling with him so that the Sanmarga, the true path, might shine. He twice pledges never to part from the giver even for an instant, then declares that he has gained deathlessness and come to great joy.
+- **arutpa:3665** (chapter 36). From the seed of a body, be it as minute as an atom or as large as a mountain, he follows life into the life within it and awareness into the light by which it is aware. The light becomes Chidambaram, its halls and the Siva who dances there. As guru, the dancer speaks directly to the singer and bids him perform every siddhi.
+- **arutpa:3722** (chapter 41). The dancer gives unspent bliss as the life within life, and the little dog fears being without his grace. He asks for the body that now goes to sleep to gain, in this very life, a body of ease that will never go to sleep.
+- **arutpa:3779** (chapter 45). The poet likens his arrogant thought to a rutting elephant doing harm and asks the giver to clear the bewilderment he traces to the faults of his own mind. Swearing by the lord’s feet that his life cannot hold out if help does not come, he closes with a request for kindness.
+
+Between the two blind graders, 513 song re-tags gave κ 0.888 for voice, 1.000 for thinai and 0.937 for claim presence. School-tag Jaccard was 0.821.
+
+The rebuilt Atlas contains 45 books and 24,908 marked units. Chrome loaded all 12 group shards in 0.57 s. Nilai’s first graph beat displayed 1,001 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+The published material provided no example for arutpa echo example.
+
+**Brief changes.** These chapters used the song briefs piloted on Tiruvasagam.
+
+All 513 numbered stanzas were independently located in the Tamil HTML of PM0130. The Tamil characters in each of the 3,853 verse lines agree with the core. The printing labels 3330 as a second 3320 between 3329 and 3331. It divides 3763 as “3 763”. Two verse lines contain unassigned characters in the HTML itself, at 3600 line 2 and 3662 line 2. The run archive locates each stanza in the raw file.
+
+Three markers independently identified விண்ணப்பம், the petition the poet asks the god to hear though the god knows his case already. Two markers described the child’s right to speak to a parent. The registry takes its name பிள்ளைப் பாங்கு from 3509 and uses it for the earlier appeals to a father’s obligations. In 3724 and 3727 the speaker asks for his present body to take on the nature of grace. At 3764 he calls the body he asks for இயற்கை உடம்பு. These petitions share a concept while each reading keeps its own wording. At 3756 the poet explicitly numbers three blissful forms and names only the first.
+
+The markers proposed no formal verbal echoes. An independent search compared 2,551 distinct complete Tamil lines of at least 26 Tamil characters with the 24,395 previously accepted units. None of those lines recurred in a target line after removing spacing and punctuation.
+
+Both graders accepted 35 of 38 comparisons with the earlier Agaval (92.1%), and 154 of 170 links across graph groups (90.6%). They accepted 15 of 19 Vallalar–Siddhar links (78.9%). In Vallalar 3380 the fruit has formed after a sight of the dance, but the speaker wonders whether he will ever hold or swallow it. Siddhar 821 follows the fruit all the way to a harvest shared with others. Both graders accepted this comparison. Both graded 3649 → Siddhar 304 weak. The proposal treats divine forbearance as something Vallalar is asking for, while he addresses someone who has already borne with him and claimed him.
+
+The one wrong link runs from 3319 to Agaval 97–120. Both graders accepted that caste and religious affiliation trouble the first speaker and fall away in the description of the light. Both rejected the proposal’s claim that the speaker is asking for admission to the dancing hall. He asks whether he can know the dancer’s intention, then asks where he can enter in a world of strangers. The graders assigned wrong and weak. Their explanations and the original proposal are preserved.
+
+The graders agreed exactly on 202 of the 208 proposals. On the 24 historical controls, g1 matched 19 exact grades and 22 sound/other positions. G2 matched 16 exact grades and 20 sound/other positions. Three and four controls respectively were graded weak where the historical grade was forced.
+
+The markers recorded 379 claims in 267 stanzas, including 25 reformist claims, and marked polemic in 23. They assigned 498 poet voices, 14 devotee voices and one bridal voice. Both blind graders recognized the bride in 3755 and independently assigned perunthinai at 3763, where the marker recorded the poet without a landscape. Their agreement with the markers on voice was κ 0.390 and 0.251. On named schools their Jaccard scores against the markers were 0.423 and 0.407.
+
+An initial, undispatched packet candidate included an old calibration note for Neelakesi 74 → Siddhar 295 and its target reading. An eight-word English sequence in each also occurred in the modern witness to a different Tiruvasagam stanza. The public Atlas had the same sequence in a third field at Civaka Cintamani 3041. The new grading packets used a different historical control and passed the source check before all 52 sessions began.
+
+A review of the preceding Atlas found 15 distinct fields requiring a source comparison. Three preserve Tamil that can be read directly in the cited primary verse, at Tirumanthiram 81 line 3, Kural 270 line 1 and Purananuru 166 line 14. The public edition keeps all three. Five older readings were written afresh from the Tamil, at Siddhar 31 and 295, Thiruppugazh 259 and 1028, and Civaka Cintamani 3041. Two optional Tirumanthiram nuances and five old link explanations were withheld from publication and future packets. The record identifies the exact fields and word matches. A wording match alone does not establish how a marker came to use it.
+
+Across 411 archived and current packet files, five old field occurrences had the full affected field and the cited endpoints. They were in four older packets. These five passages now carry an archival redaction label. Six surviving independent past returns saw the original input and assigned the affected links weak. Two returns echoed the same short Tamil sequence and four private answer-key rows retain the relevant historical fields. Grader returns, keys, original input digests and scores remain available for reconstructing those decisions. None of the five passages was dispatched in Wave 23.
+
+The rebuilt public shards passed a further check on 540,571 strings of annotation and metadata, with 158,481 original Tamil verse lines counted separately. Besides the three cited Tamil quotations, the scan recognized the previously examined common English expression at Tiruvasagam 219. There were zero unresolved matches. The exporter now runs that check before writing its shards.
+
+Chrome opened both 3320 and the correctly positioned 3330, both stanzas containing damaged letters, and 3763 from the spaced printed number. The bridal frame at 3755 was present. The earlier Thirumurai 11 comparison supplied two formal echoes to click. The 76 applicable checks passed. The rebuilt Atlas contains 16,863 links and 3,076 sound cross-group bridges, and its 13 data files occupy 48.73 MB.
+
+The same 12 field digests and 13 distinct wording fingerprints were checked against 22 source and published site files, including Nilai, the methods report and the landing page. None appeared there. The run archive records their locations and file hashes.

@@ -15,8 +15,8 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 781,
-   "grade_pairs": 868,
-   "exact": 843,
+   "grade_pairs": 873,
+   "exact": 848,
    "exact_pct": 97.1,
    "kappa_sound": 0.751,
    "disagreements": 25
@@ -41,8 +41,8 @@
     "teaches_failed": 29,
     "agreement": {
      "links_graded_more_than_once": 781,
-     "grade_pairs": 868,
-     "exact": 843,
+     "grade_pairs": 873,
+     "exact": 848,
      "exact_pct": 97.1,
      "kappa_sound": 0.751,
      "disagreements": 25
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 781
     },
     "grader_models": {
-     "gpt-6.2-astra": 1592
+     "gpt-6.2-astra": 1594
     }
    }
   },
@@ -200,8 +200,8 @@
     "teaches_failed": 4,
     "agreement": {
      "links_graded_more_than_once": 69,
-     "grade_pairs": 83,
-     "exact": 83,
+     "grade_pairs": 88,
+     "exact": 88,
      "exact_pct": 100.0,
      "kappa_sound": 1.0,
      "disagreements": 0
@@ -16538,7 +16538,7 @@
    "b": "paripadal:5:71-82",
    "type": "agrees",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -16569,11 +16569,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "ஐவர்க்கட் கரசளித்த leads straight into the individual’s request நின் காதலை யருளெனக்கு, and the gift of nectar similarly introduces a request for service. The group addressing the kadamba-garlanded god makes the choice explicit in யாஅம் இரப்பவை, declining பொன்னும் போகமும் and including அன்பும் among the three things asked of him.",
-    "The Vellarai singer sets «ஐவர்க்கட் கரசளித்த» beside his own «நின் காதலை யருளெனக்கு», and the gift of nectar beside his request for service. The collective «யாஅம் இரப்பவை» likewise makes love something to ask of the garlanded god, specifying «அருளும், அன்பும், அறனும்» after expressly declining gold and pleasure."
+    "The Vellarai singer sets «ஐவர்க்கட் கரசளித்த» beside his own «நின் காதலை யருளெனக்கு», and the gift of nectar beside his request for service. The collective «யாஅம் இரப்பவை» likewise makes love something to ask of the garlanded god, specifying «அருளும், அன்பும், அறனும்» after expressly declining gold and pleasure.",
+    "“ஐவர்க்கட் கரசளித்த” leads into the Vellarai singer's “நின் காதலை யருளெனக்கு”, and the nectar given to others likewise precedes his request for service. The collective “யாஅம் இரப்பவை” also includes “அன்பும்”, this time after the petitioners explicitly decline “பொருளும் பொன்னும் போகமும்”.",
+    "At Vellarai «ஐவர்க்கட் கரசளித்த» leads to «நின் காதலை யருளெனக்கு», and the gift of nectar similarly leads to a request for service. The collective «யாஅம் இரப்பவை» also includes «அன்பும்», but these petitioners mark their choice by expressly declining «பொருளும் பொன்னும் போகமும்»."
    ],
    "within_group": false
   },

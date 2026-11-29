@@ -20,12 +20,17 @@ t Tirumanthiram, p Thiruppugazh, s Siddhar songs, a Akananuru, pn Purananuru, pp
 (pp:<idyll>:<start>-<end>). A unit book's verse is <prefix>:<record>:<start>-<end> (si:2:1-11), a
 Paripadal song pr:<song> or a cut of one pr:<song>:<start>-<end>. Chapter ids are <prefix>:<N>.
 """
-import importlib.util
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import book_marks as bm
+import check_packet_sources as source_audit
+import witness_rights as rights
+
 VIZ = ROOT / "viz"
 GROUPS = ROOT / "kg" / "groups"
 LIMIT = 16 * 1024 * 1024
@@ -106,13 +111,6 @@ def shapes():
     return out
 
 
-def load_module(name, file):
-    spec = importlib.util.spec_from_file_location(name, ROOT / "scripts" / file)
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return mod
-
-
 def read_jsonl(path):
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
 
@@ -128,7 +126,6 @@ def short(node_id):
 
 
 PUBLIC_DOMAIN_COMMENTATORS = {"parimelazhagar", "manakkudavar"}
-rights = load_module("witness_rights", "witness_rights.py")
 public_note = rights.public_note
 
 
@@ -455,8 +452,61 @@ def science_links():
     return dict(out)
 
 
+def check_public_sources(core, parts):
+    """Check the final editorial fields against local witness fingerprints before publishing any shard."""
+    witness = source_audit.start_run()
+    if source_audit.issues:
+        source_audit.report_issues()
+        raise ValueError("could not verify the Atlas witness sources")
+
+    def check(value, ids, location):
+        for passage in rights.strings(value):
+            if rights.reviewed_private_passage(passage) or witness.unconfirmed_hits(passage, ids):
+                raise ValueError(f"unapproved witness text in {location}")
+
+    # The short chapter and verse IDs can be identical. Only published verses
+    # resolve to primary text, and line spans keep their entire source key.
+    ids = {}
+    chapter_members = defaultdict(list)
+    for part in parts.values():
+        for short_id, verse in part["verses"].items():
+            prefix, _, key = short_id.partition(":")
+            vid = f"{verse['book']}:{key}"
+            if prefix != PREFIX[verse["book"]] or not source_audit.ID.fullmatch(vid):
+                raise ValueError("invalid Atlas verse identifier")
+            ids[short_id] = vid
+            chapter_members[verse["ch"]].append(vid)
+
+    for field, value in core.items():
+        if field == "threads":
+            for i, thread in enumerate(value):
+                ends = tuple(dict.fromkeys(ids[end] for pair in thread["links"] for end in pair))
+                check(thread, ends, f"core.threads[{i}]")
+        elif field == "sci":
+            for short_id, findings in value.items():
+                check(findings, (ids[short_id],), f"core.sci[{short_id}]")
+        else:
+            check(value, (), f"core.{field}")
+
+    for group, part in parts.items():
+        for field, value in part.items():
+            if field == "verses":
+                for short_id, verse in value.items():
+                    for name, item in verse.items():
+                        if name != "t":
+                            check(item, (ids[short_id],), f"{group}.verses[{short_id}].{name}")
+            elif field == "chapters":
+                for cid, chapter in value.items():
+                    check(chapter, chapter_members[cid], f"{group}.chapters[{cid}]")
+            elif field == "links":
+                for i, link in enumerate(value):
+                    ends = (ids[link["a"]], ids[link["b"]])
+                    check(link, ends, f"{group}.links[{i}]")
+            else:
+                check(value, (), f"{group}.{field}")
+
+
 def main():
-    bm = load_module("book_marks", "book_marks.py")
     index = json.loads((GROUPS / "index.json").read_text(encoding="utf-8"))
     audit = json.loads((GROUPS / "all_link_audit.json").read_text(encoding="utf-8"))
     group_of = {b: g for g, e in index.items() for b in e["books"]}
@@ -525,6 +575,11 @@ def main():
     groups = {g: {"name": e["name"], "books": [b for b in e["books"] if b in books],
                   "sound_pct": (gsum.get(g) or {}).get("sound_pct"), "links": (gsum.get(g) or {}).get("links"),
                   "note": e.get("note")} for g, e in index.items()}
+    core = {"concepts": concepts, "threads": threads, "books": books, "groups": groups,
+            "sci": science_links(),
+            "summary": {k: audit["summary"][k] for k in ("by_grade", "sound_pct", "by_marker_model_wave6", "by_grader_model")},
+            "taxonomy": taxonomy, "cstats": cstats}
+    check_public_sources(core, parts)
     files = []
     sizes = {}
     VIZ.mkdir(exist_ok=True)
@@ -559,10 +614,6 @@ def main():
                             + json.dumps(chunk, ensure_ascii=False, separators=(",", ":")) + ");\n", encoding="utf-8")
             files.append(name)
             sizes[name] = path.stat().st_size
-    core = {"concepts": concepts, "threads": threads, "books": books, "groups": groups,
-            "sci": science_links(),
-            "summary": {k: audit["summary"][k] for k in ("by_grade", "sound_pct", "by_marker_model_wave6", "by_grader_model")},
-            "taxonomy": taxonomy, "cstats": cstats}
     path = VIZ / "data_core.js"
     path.write_text("window.KG = " + json.dumps(core, ensure_ascii=False, separators=(",", ":")) + ";\nwindow.KG_FILES = "
                     + json.dumps(files) + ";\n", encoding="utf-8")

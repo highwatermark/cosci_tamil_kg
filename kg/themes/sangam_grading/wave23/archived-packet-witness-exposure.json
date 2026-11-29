@@ -1,0 +1,917 @@
+{
+  "format": 1,
+  "base_revision_id": "dc7ba16dd35cbe56cf4bf7ec501fca5efa6c0621",
+  "source_review_sha256": "a208967bf3b2884414cfa5a95e6818f401bfd6dd03185cb2514d58206d72d408",
+  "atlas_scan_before_sha256": "e9177a34d14a757e87a1120f220e9789e7b7e9edc958e47055adb6febfcb277e",
+  "field_match_id": "exact_utf8_field_sha256_and_packet_endpoint_ids",
+  "gram_match_id": "scripts/check_packet_sources.py#grams",
+  "packet_match_scope_id": "all_411_packet_markdowns_including_primary_lines_and_field_boundaries",
+  "packet_manifest_hash_id": "sha256sum_sorted_by_path_relative_to_kg/themes/sangam_grading_with_final_lf",
+  "row_hash_id": "sha256_utf8_json_sorted_keys_compact_separators_ensure_ascii_false",
+  "scope": {
+    "original_historical_packet_count": 385,
+    "original_historical_packet_manifest_sha256": "1d2b676882c6f4439810aff4f6edeeb711725272926e2466a1bc4c52955e88cd",
+    "wave23_frozen_input_count": 26,
+    "wave23_blind_input_manifest_sha256": "c2b4441a4cc5dba2821269002eddaa5219f65151259b59e801e51ff8dbc1375a",
+    "wave23_unconfirmed_occurrences": 0,
+    "total_packet_count": 411,
+    "pre_redaction_packet_manifest_sha256": "81de529d5d1d0763a7aff9f789ca7a75d07fc990a6f4003d8c4f862dec5a80b7",
+    "post_redaction_packet_manifest_sha256": "610e0bc8e17fdae8574640948885698971af2e9aa28a39d34b9338dfd3bf0e87",
+    "field_counts_by_disposition": {
+      "cited_primary_tamil": 3,
+      "reviewed_shared_english": 1,
+      "unconfirmed": 12
+    },
+    "unique_gram_counts_by_disposition": {
+      "cited_primary_tamil": 5,
+      "reviewed_shared_english": 2,
+      "unconfirmed": 13
+    },
+    "unconfirmed_field_occurrences_before": 5,
+    "unconfirmed_field_occurrences_after": 0,
+    "distinct_unconfirmed_fields_in_historical_packets": 4,
+    "cited_primary_field_occurrences_before": 0,
+    "cited_primary_field_occurrences_after": 0,
+    "reviewed_shared_english_field_occurrences_before": 1,
+    "reviewed_shared_english_field_occurrences_after": 1,
+    "unattributed_packet_gram_occurrences_before": 0,
+    "unattributed_packet_gram_occurrences_after": 0,
+    "affected_historical_packet_count": 4,
+    "affected_grader_return_count": 6,
+    "affected_grader_field_exposure_occurrences": 8,
+    "private_answer_reason_fingerprint_occurrences_before_and_after": 2,
+    "private_key_fingerprint_occurrences_before_and_after": 4
+  },
+  "reference_fields": [
+    {
+      "verse_ids": [
+        "siddhar:31"
+      ],
+      "field_type": "marked_reading",
+      "atlas_field_id": [
+        "data_devotional.js",
+        "verses",
+        "s:31",
+        "r"
+      ],
+      "field_sha256": "047bd41a1f34bee800c53294b3b751f8b69c55356d06ff65ea41c4cb09955321",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "prabandham.hart": [
+          "4621616b15ed58d5a15fc85155619d92ef24d25be2b09b6a4cfd64cfe8cea137"
+        ],
+        "thirumurai.hart": [
+          "4621616b15ed58d5a15fc85155619d92ef24d25be2b09b6a4cfd64cfe8cea137",
+          "fa7f3f3b5cbb955bfcc3fb1245ddd01721329900ad3c372a174cf3810ed7aa37"
+        ],
+        "tiruvasagam.hart": [
+          "0958f7efbdfa55779c0dde0d21797409a5c6eef6e62e7abb8452ee4e8083d0c2",
+          "5e1166fa85c0a37b2a67e28dc50682e02cbe11f49c0c052e41376c821cf7f1e3",
+          "dc69797bf539856d049004ef133cafa1d032c5b8e7b333fbc2ced4a08acd51bd",
+          "fa7f3f3b5cbb955bfcc3fb1245ddd01721329900ad3c372a174cf3810ed7aa37"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "siddhar:295"
+      ],
+      "field_type": "marked_reading",
+      "atlas_field_id": [
+        "data_devotional.js",
+        "verses",
+        "s:295",
+        "r"
+      ],
+      "field_sha256": "560098c87679ee59fd61e0358d523bf8f6e55c9112308f259cd2db023c8c4410",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "tiruvasagam.hart": [
+          "27de623b7183060f5ea0c214f5ff8ba8d3adb3471bc94e2a289196fbc376511d"
+        ]
+      },
+      "archived_field_occurrences_before": 1,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "thiruppugazh:259"
+      ],
+      "field_type": "marked_reading",
+      "atlas_field_id": [
+        "data_devotional.js",
+        "verses",
+        "p:259",
+        "r"
+      ],
+      "field_sha256": "5766f22e5adfb821d29f262febee397d0d453cbee63df7889ce07e99526eda91",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "tiruvasagam.hart": [
+          "67896ca45a0e870cd2fbd3ca1790eeb1b9f030f4a1ae8a76fb4fb7a3a5462a8f",
+          "b7133c6fac2b201bc6249c5f0993eab23efe000baa31723059511b7aad4899c0"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "thiruppugazh:1028"
+      ],
+      "field_type": "marked_reading",
+      "atlas_field_id": [
+        "data_devotional.js",
+        "verses",
+        "p:1028",
+        "r"
+      ],
+      "field_sha256": "b9102e6830381243dcb6a9def44ca63429e8d2f2334565750d9bd8dd9d7f95c4",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "tiruvasagam.hart": [
+          "5f65e687f18470ce744df06045c1fef1438956a729dae153d66e9b06e0b0632d"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "tirumanthiram:1538"
+      ],
+      "field_type": "marker_nuance",
+      "atlas_field_id": [
+        "data_devotional.js",
+        "verses",
+        "t:1538",
+        "n"
+      ],
+      "field_sha256": "eea30347eab9df539832b15d12dbd8a0eb6800ea36a00d1c0738ff2ecb9f553d",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "tirumanthiram.sengalvaraya_parallels": [
+          "a46b195d3074fdf1cbb0620a48c9dfd478281f48c3ae967521b83d3a6fbea1b0"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "tirumanthiram:1670"
+      ],
+      "field_type": "marker_nuance",
+      "atlas_field_id": [
+        "data_devotional.js",
+        "verses",
+        "t:1670",
+        "n"
+      ],
+      "field_sha256": "0b5355d471fd0e91220c9842deb1067866af2174eb2299a252ef8b7356436d8e",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "siddhar.glosses": [
+          "f5b825654d873b50e4f58346917aee3d8ae549652c163315e225c2e969d22d6a"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "thiruppugazh:152",
+        "tirumanthiram:81"
+      ],
+      "field_type": "link_note",
+      "atlas_field_id": [
+        "data_devotional.js",
+        "links",
+        1533,
+        "note"
+      ],
+      "field_sha256": "b5d726d0f599f779b5963e45f28505d27594fe0a73d3e5e74067a9ae97af5e81",
+      "disposition_id": "cited_primary_tamil",
+      "witness_fingerprint_ids": {
+        "tirumanthiram.sengalvaraya_parallels": [
+          "10b57e0a5884983d1877dec45d6ce6f89f544f3bfd016fa8690022825ff6a8d8",
+          "a2b04b264f280f947e1ba7c048d25d2eb7b5aaaf68f8f6e0aabc416e42f73d53",
+          "f17d9de9296f5b946ccc8ff267bfb77f92bdc466f6ae7fe014c2157fcd5b6170"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0,
+      "primary_verse_and_line_ids": {
+        "a2b04b264f280f947e1ba7c048d25d2eb7b5aaaf68f8f6e0aabc416e42f73d53": [
+          [
+            "tirumanthiram:81",
+            3
+          ]
+        ],
+        "10b57e0a5884983d1877dec45d6ce6f89f544f3bfd016fa8690022825ff6a8d8": [
+          [
+            "tirumanthiram:81",
+            3
+          ]
+        ],
+        "f17d9de9296f5b946ccc8ff267bfb77f92bdc466f6ae7fe014c2157fcd5b6170": [
+          [
+            "tirumanthiram:81",
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "verse_ids": [
+        "tirumanthiram:43",
+        "thiruppugazh:1028"
+      ],
+      "field_type": "link_note",
+      "atlas_field_id": [
+        "data_devotional.js",
+        "links",
+        2923,
+        "note"
+      ],
+      "field_sha256": "6231ddecfffd95bd295f8d9b612ecb4a7029f7e047ca3c45538b8628753235d2",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "tiruvasagam.hart": [
+          "5f65e687f18470ce744df06045c1fef1438956a729dae153d66e9b06e0b0632d"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "tirumanthiram:274",
+        "thiruppugazh:1028"
+      ],
+      "field_type": "link_note",
+      "atlas_field_id": [
+        "data_devotional.js",
+        "links",
+        3155,
+        "note"
+      ],
+      "field_sha256": "7b7213da66a6ba8b999c9d2fe1fc9a5a2a816c6d4dd81b012ddeebb91ca46369",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "tiruvasagam.hart": [
+          "5f65e687f18470ce744df06045c1fef1438956a729dae153d66e9b06e0b0632d"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "civaka_cintamani:3041"
+      ],
+      "field_type": "marked_reading",
+      "atlas_field_id": [
+        "data_epics_great.js",
+        "verses",
+        "cc:3041",
+        "r"
+      ],
+      "field_sha256": "d0308a3c50524ff253332ac01b6c37eb6b4cf102bac7ba3e49cbb98c13a5ff7f",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "tiruvasagam.hart": [
+          "27de623b7183060f5ea0c214f5ff8ba8d3adb3471bc94e2a289196fbc376511d"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "civaka_cintamani:2812",
+        "civaka_cintamani:511"
+      ],
+      "field_type": "link_teaches",
+      "atlas_field_id": [
+        "data_epics_great.js",
+        "links",
+        982,
+        "te"
+      ],
+      "field_sha256": "a5135b3e47a87536d4bf5702a0aa711d79e366250a8d631be9743666e5b2d629",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "prabandham.hart": [
+          "ec4dc9a1278699e4b9d6a772319c0e56d9622e9b44ed30676ff438ce067cbc1e"
+        ]
+      },
+      "archived_field_occurrences_before": 1,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "neelakesi:74",
+        "siddhar:295"
+      ],
+      "field_type": "link_note",
+      "atlas_field_id": [
+        "data_epics_minor.js",
+        "links",
+        101,
+        "note"
+      ],
+      "field_sha256": "570afd722aa96b5f04075b2c6f25c4a9a741bcf647f9cd1122f95307b5b51590",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "tiruvasagam.hart": [
+          "27de623b7183060f5ea0c214f5ff8ba8d3adb3471bc94e2a289196fbc376511d"
+        ]
+      },
+      "archived_field_occurrences_before": 1,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "kural:330",
+        "kural:270"
+      ],
+      "field_type": "link_note",
+      "atlas_field_id": [
+        "data_ethics.js",
+        "links",
+        646,
+        "note"
+      ],
+      "field_sha256": "3e0460736bf547723fbaa35ab08a4085e3e567b573b6eca5457b1467d8553ca8",
+      "disposition_id": "cited_primary_tamil",
+      "witness_fingerprint_ids": {
+        "purananuru.duraisamy_pillai.commentary": [
+          "cf6a8dfb3f289e4b5e74fe482851669517fbf9b4b9fe4070f9effc7e9cd6aeca"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0,
+      "primary_verse_and_line_ids": {
+        "cf6a8dfb3f289e4b5e74fe482851669517fbf9b4b9fe4070f9effc7e9cd6aeca": [
+          [
+            "kural:270",
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "verse_ids": [
+        "akananuru:366",
+        "purananuru:24"
+      ],
+      "field_type": "link_note",
+      "atlas_field_id": [
+        "data_ettuthogai_akam.js",
+        "links",
+        583,
+        "note"
+      ],
+      "field_sha256": "07d6c33b9d607bd8a8985af1dc6a00afb14d4444ab892fb7df91087790e95c0f",
+      "disposition_id": "unconfirmed",
+      "witness_fingerprint_ids": {
+        "purananuru.duraisamy_pillai.commentary": [
+          "a4a725c0c73ad64e2dcf4f1bebf32eba4a36c336551814fc144c86000a350b59"
+        ]
+      },
+      "archived_field_occurrences_before": 2,
+      "archived_field_occurrences_after": 0
+    },
+    {
+      "verse_ids": [
+        "purananuru:166"
+      ],
+      "field_type": "marker_nuance",
+      "atlas_field_id": [
+        "data_ettuthogai_puram.js",
+        "verses",
+        "pn:166",
+        "n"
+      ],
+      "field_sha256": "876d48694126af0b9acaefa03904487d6963fa4fda301f4e1722875750935d8f",
+      "disposition_id": "cited_primary_tamil",
+      "witness_fingerprint_ids": {
+        "purananuru.duraisamy_pillai.commentary": [
+          "04d3dfae070ec6d6bb52c3958da4e939d7f6e7911fde50ea57555986333159be"
+        ]
+      },
+      "archived_field_occurrences_before": 0,
+      "archived_field_occurrences_after": 0,
+      "primary_verse_and_line_ids": {
+        "04d3dfae070ec6d6bb52c3958da4e939d7f6e7911fde50ea57555986333159be": [
+          [
+            "purananuru:166",
+            14
+          ]
+        ]
+      }
+    },
+    {
+      "verse_ids": [
+        "tiruvasagam:219"
+      ],
+      "field_type": "marked_reading",
+      "atlas_field_id": [
+        "data_thirumurai.js",
+        "verses",
+        "tvs:219",
+        "r"
+      ],
+      "field_sha256": "5a7ee0f203ff2c42fb2e1f4ffbbb5df226cda0975db796d2cefc80dcc9f4763a",
+      "disposition_id": "reviewed_shared_english",
+      "witness_fingerprint_ids": {
+        "tiruvasagam.hart": [
+          "5f43373e159984c5a42b3667c3cf9e1800990d8cca359bb654b5d8a1316f30ab",
+          "a95ebb396f580d2b1806765ff90628eab79e5ed005d2edb7947658d725dda354"
+        ]
+      },
+      "archived_field_occurrences_before": 1,
+      "archived_field_occurrences_after": 1
+    }
+  ],
+  "fingerprint_occurrences": [
+    {
+      "sha256": "04d3dfae070ec6d6bb52c3958da4e939d7f6e7911fde50ea57555986333159be",
+      "disposition_id": "cited_primary_tamil",
+      "token_count": 4,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "0958f7efbdfa55779c0dde0d21797409a5c6eef6e62e7abb8452ee4e8083d0c2",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "10b57e0a5884983d1877dec45d6ce6f89f544f3bfd016fa8690022825ff6a8d8",
+      "disposition_id": "cited_primary_tamil",
+      "token_count": 4,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "27de623b7183060f5ea0c214f5ff8ba8d3adb3471bc94e2a289196fbc376511d",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 2,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "4621616b15ed58d5a15fc85155619d92ef24d25be2b09b6a4cfd64cfe8cea137",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "5e1166fa85c0a37b2a67e28dc50682e02cbe11f49c0c052e41376c821cf7f1e3",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "5f43373e159984c5a42b3667c3cf9e1800990d8cca359bb654b5d8a1316f30ab",
+      "disposition_id": "reviewed_shared_english",
+      "token_count": 8,
+      "all_packets_before": 1,
+      "all_packets_after": 1
+    },
+    {
+      "sha256": "5f65e687f18470ce744df06045c1fef1438956a729dae153d66e9b06e0b0632d",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "67896ca45a0e870cd2fbd3ca1790eeb1b9f030f4a1ae8a76fb4fb7a3a5462a8f",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "a2b04b264f280f947e1ba7c048d25d2eb7b5aaaf68f8f6e0aabc416e42f73d53",
+      "disposition_id": "cited_primary_tamil",
+      "token_count": 4,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "a46b195d3074fdf1cbb0620a48c9dfd478281f48c3ae967521b83d3a6fbea1b0",
+      "disposition_id": "unconfirmed",
+      "token_count": 4,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "a4a725c0c73ad64e2dcf4f1bebf32eba4a36c336551814fc144c86000a350b59",
+      "disposition_id": "unconfirmed",
+      "token_count": 4,
+      "all_packets_before": 2,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "a95ebb396f580d2b1806765ff90628eab79e5ed005d2edb7947658d725dda354",
+      "disposition_id": "reviewed_shared_english",
+      "token_count": 8,
+      "all_packets_before": 1,
+      "all_packets_after": 1
+    },
+    {
+      "sha256": "b7133c6fac2b201bc6249c5f0993eab23efe000baa31723059511b7aad4899c0",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "cf6a8dfb3f289e4b5e74fe482851669517fbf9b4b9fe4070f9effc7e9cd6aeca",
+      "disposition_id": "cited_primary_tamil",
+      "token_count": 4,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "dc69797bf539856d049004ef133cafa1d032c5b8e7b333fbc2ced4a08acd51bd",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "ec4dc9a1278699e4b9d6a772319c0e56d9622e9b44ed30676ff438ce067cbc1e",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 1,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "f17d9de9296f5b946ccc8ff267bfb77f92bdc466f6ae7fe014c2157fcd5b6170",
+      "disposition_id": "cited_primary_tamil",
+      "token_count": 4,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "f5b825654d873b50e4f58346917aee3d8ae549652c163315e225c2e969d22d6a",
+      "disposition_id": "unconfirmed",
+      "token_count": 4,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    },
+    {
+      "sha256": "fa7f3f3b5cbb955bfcc3fb1245ddd01721329900ad3c372a174cf3810ed7aa37",
+      "disposition_id": "unconfirmed",
+      "token_count": 8,
+      "all_packets_before": 0,
+      "all_packets_after": 0
+    }
+  ],
+  "archived_packet_changes": [
+    {
+      "packet_id": "round2/packet_2.md",
+      "original_packet_first_revision_id": "3c4eba6638df3235061cf7e9d4318b7156c558b5",
+      "original_delivered_packet_sha256": "30be2e3237c2bb874f409bbdfcde7780164c211bba4c2ed41ec10aa67f493410",
+      "archived_packet_before_sha256": "4d69116f079c50ec4331191831b6b8afb8663266ff75cb2a04cd9c1820532827",
+      "archived_packet_after_sha256": "a027ffc5190084d5a02614f49480b09d66a09f7775daeda8a915b544b9778a05",
+      "part_id": "A",
+      "part_order": 35,
+      "item_verse_ids": [
+        "akananuru:366",
+        "purananuru:24"
+      ],
+      "key_kind_id": "proposal",
+      "link_type_id": "same_image",
+      "key_row_sha256": "785a97661d316069230cabe70c2ce7fd7e436e36f4910548e614876ef130767b",
+      "key_id": "round2/key.json",
+      "model_provenance_id": "round2/models.json",
+      "calibration_scores_id": "round2/scores.json",
+      "private_key_fingerprint_fields": [
+        {
+          "field_id": [
+            "note"
+          ],
+          "field_sha256": "07d6c33b9d607bd8a8985af1dc6a00afb14d4444ab892fb7df91087790e95c0f",
+          "fingerprint_occurrences": {
+            "a4a725c0c73ad64e2dcf4f1bebf32eba4a36c336551814fc144c86000a350b59": 1
+          }
+        }
+      ],
+      "archived_fields": [
+        {
+          "verse_ids": [
+            "akananuru:366",
+            "purananuru:24"
+          ],
+          "field_type": "link_note",
+          "line": 1394,
+          "old_field_sha256": "07d6c33b9d607bd8a8985af1dc6a00afb14d4444ab892fb7df91087790e95c0f",
+          "archive_redaction_value_sha256": "ba6d0a1496c9ad6a9a33c3fc01a634f9f7491ee9be6013f60a06b9e0907d6d26",
+          "fingerprint_occurrences_before": {
+            "a4a725c0c73ad64e2dcf4f1bebf32eba4a36c336551814fc144c86000a350b59": 1
+          },
+          "unconfirmed_occurrences_after": 0
+        }
+      ],
+      "recorded_answers": [
+        {
+          "grader_id": "g1",
+          "model_id": "opus",
+          "grade_id": "weak",
+          "answer_file_id": "round2/graded/packet_2.g1.json",
+          "answer_file_sha256": "821b7ce600f7b870a2f4af897544dfda10196478090132c66b7e280983e3d465",
+          "answer_row_sha256": "180d0835a49666701597f8eefe85a7f4fc5f7007ba43d10cb23a017611d864ea",
+          "answer_first_revision_id": "d95296b2c63f6ee734d224e14b8b0e7ab944d4c7",
+          "packet_sha256_at_answer_first_revision": "30be2e3237c2bb874f409bbdfcde7780164c211bba4c2ed41ec10aa67f493410",
+          "archived_answer_fingerprint_fields": [
+            {
+              "field_id": [
+                "links",
+                34,
+                "reason"
+              ],
+              "field_sha256": "a0f8dac358b6ba93f436822b88257b438ec8b1dbed4966b8114e1b3331bbaecb",
+              "fingerprint_occurrences": {
+                "a4a725c0c73ad64e2dcf4f1bebf32eba4a36c336551814fc144c86000a350b59": 1
+              }
+            }
+          ]
+        },
+        {
+          "grader_id": "g2",
+          "model_id": "opus",
+          "grade_id": "weak",
+          "answer_file_id": "round2/graded/packet_2.g2.json",
+          "answer_file_sha256": "2bbc6e1e46fdcd29a769d0f9559da8eae19392b186a4eb78c11faa62b256ac0c",
+          "answer_row_sha256": "43a32214cf9db6dde122938e7fb5dae039591926717e25d11335b99c32520c05",
+          "answer_first_revision_id": "d95296b2c63f6ee734d224e14b8b0e7ab944d4c7",
+          "packet_sha256_at_answer_first_revision": "30be2e3237c2bb874f409bbdfcde7780164c211bba4c2ed41ec10aa67f493410",
+          "archived_answer_fingerprint_fields": []
+        }
+      ]
+    },
+    {
+      "packet_id": "wave5/epic/packet_19.md",
+      "original_packet_first_revision_id": "54df5f11317533ac25dd979250206d201e8dcd57",
+      "original_delivered_packet_sha256": "fdd31714d37bb910f31fb0a3a1df95abbf426d37fae969ed2432e0bd3597910d",
+      "archived_packet_before_sha256": "d24feb8168b8eb6d1e0ac06eae135e62fe31c668eb6fe028ea42c657ba0e1297",
+      "archived_packet_after_sha256": "c6c078fb574ac649ff18466325b31971f19933226beec108502db1bc169984c6",
+      "part_id": "A",
+      "part_order": 24,
+      "item_verse_ids": [
+        "akananuru:366",
+        "purananuru:24"
+      ],
+      "key_kind_id": "calibration",
+      "link_type_id": "same_image",
+      "key_row_sha256": "41c885232e582a65cb4c99be994ab7de9a1c3297531683685bb76b3e92be6f8c",
+      "key_id": "wave5/epic/key.json",
+      "model_provenance_id": "wave5/epic/models.json",
+      "calibration_scores_id": "wave5/scores.json",
+      "private_key_fingerprint_fields": [
+        {
+          "field_id": [
+            "note"
+          ],
+          "field_sha256": "07d6c33b9d607bd8a8985af1dc6a00afb14d4444ab892fb7df91087790e95c0f",
+          "fingerprint_occurrences": {
+            "a4a725c0c73ad64e2dcf4f1bebf32eba4a36c336551814fc144c86000a350b59": 1
+          }
+        }
+      ],
+      "archived_fields": [
+        {
+          "verse_ids": [
+            "akananuru:366",
+            "purananuru:24"
+          ],
+          "field_type": "link_note",
+          "line": 1129,
+          "old_field_sha256": "07d6c33b9d607bd8a8985af1dc6a00afb14d4444ab892fb7df91087790e95c0f",
+          "archive_redaction_value_sha256": "ba6d0a1496c9ad6a9a33c3fc01a634f9f7491ee9be6013f60a06b9e0907d6d26",
+          "fingerprint_occurrences_before": {
+            "a4a725c0c73ad64e2dcf4f1bebf32eba4a36c336551814fc144c86000a350b59": 1
+          },
+          "unconfirmed_occurrences_after": 0
+        }
+      ],
+      "recorded_answers": [
+        {
+          "grader_id": "g1",
+          "model_id": "opus",
+          "grade_id": "weak",
+          "answer_file_id": "wave5/epic/graded/packet_19.g1.json",
+          "answer_file_sha256": "fd9e1745adbefd77d5000c4263ebe15c69d587a3daa60fc7077357e3dda97e14",
+          "answer_row_sha256": "8d01f697439746a77c86bd60ae67e02fed37114b6602c81bee77a392d1e5c51a",
+          "answer_first_revision_id": "58f24194f9df529731606b02aa40c3140c6b8909",
+          "packet_sha256_at_answer_first_revision": "fdd31714d37bb910f31fb0a3a1df95abbf426d37fae969ed2432e0bd3597910d",
+          "archived_answer_fingerprint_fields": [
+            {
+              "field_id": [
+                "links",
+                23,
+                "reason"
+              ],
+              "field_sha256": "8b586b257643b07aee1b4746b1c8d21a091f6cdd041182e9ac61e49e53ca4f5a",
+              "fingerprint_occurrences": {
+                "a4a725c0c73ad64e2dcf4f1bebf32eba4a36c336551814fc144c86000a350b59": 1
+              }
+            }
+          ]
+        }
+      ],
+      "known_calibration_grade_id": "weak"
+    },
+    {
+      "packet_id": "wave5/epic/packet_24.md",
+      "original_packet_first_revision_id": "54df5f11317533ac25dd979250206d201e8dcd57",
+      "original_delivered_packet_sha256": "00e16cff843ccca8d78c3a79b43657c5201d9ab7ca4a24ca27ca9af94e700667",
+      "archived_packet_before_sha256": "e156f2fc73b55a39a5c1222065c230efac6e0540bfd4fc08692a7b6b3bc93ea2",
+      "archived_packet_after_sha256": "74e73404c70316903024c0b82824ab51b21aa5644d3565a27c737aca9316132c",
+      "part_id": "A",
+      "part_order": 6,
+      "item_verse_ids": [
+        "neelakesi:74",
+        "siddhar:295"
+      ],
+      "key_kind_id": "proposal",
+      "link_type_id": "tension",
+      "key_row_sha256": "5bd21dd48f9aa4c257e4e7646e3759f0be3203f074b237fe7cb2bfbdc1ae7679",
+      "key_id": "wave5/epic/key.json",
+      "model_provenance_id": "wave5/epic/models.json",
+      "calibration_scores_id": "wave5/scores.json",
+      "private_key_fingerprint_fields": [
+        {
+          "field_id": [
+            "note"
+          ],
+          "field_sha256": "570afd722aa96b5f04075b2c6f25c4a9a741bcf647f9cd1122f95307b5b51590",
+          "fingerprint_occurrences": {
+            "27de623b7183060f5ea0c214f5ff8ba8d3adb3471bc94e2a289196fbc376511d": 1
+          }
+        }
+      ],
+      "archived_fields": [
+        {
+          "verse_ids": [
+            "neelakesi:74",
+            "siddhar:295"
+          ],
+          "field_type": "link_note",
+          "line": 201,
+          "old_field_sha256": "570afd722aa96b5f04075b2c6f25c4a9a741bcf647f9cd1122f95307b5b51590",
+          "archive_redaction_value_sha256": "ba6d0a1496c9ad6a9a33c3fc01a634f9f7491ee9be6013f60a06b9e0907d6d26",
+          "fingerprint_occurrences_before": {
+            "27de623b7183060f5ea0c214f5ff8ba8d3adb3471bc94e2a289196fbc376511d": 1
+          },
+          "unconfirmed_occurrences_after": 0
+        },
+        {
+          "verse_ids": [
+            "siddhar:295"
+          ],
+          "field_type": "marked_reading",
+          "line": 217,
+          "old_field_sha256": "560098c87679ee59fd61e0358d523bf8f6e55c9112308f259cd2db023c8c4410",
+          "archive_redaction_value_sha256": "ba6d0a1496c9ad6a9a33c3fc01a634f9f7491ee9be6013f60a06b9e0907d6d26",
+          "fingerprint_occurrences_before": {
+            "27de623b7183060f5ea0c214f5ff8ba8d3adb3471bc94e2a289196fbc376511d": 1
+          },
+          "unconfirmed_occurrences_after": 0
+        }
+      ],
+      "recorded_answers": [
+        {
+          "grader_id": "g1",
+          "model_id": "opus",
+          "grade_id": "weak",
+          "answer_file_id": "wave5/epic/graded/packet_24.g1.json",
+          "answer_file_sha256": "af7fcd5a2f53bf46c56cc45c55779f668e63307c73da9c3974c871a93f616768",
+          "answer_row_sha256": "cd8ceae07a2d6128a4cf49b075a60b07cb2f8e1a80af2d1bdba4086ebf900c0a",
+          "answer_first_revision_id": "58f24194f9df529731606b02aa40c3140c6b8909",
+          "packet_sha256_at_answer_first_revision": "00e16cff843ccca8d78c3a79b43657c5201d9ab7ca4a24ca27ca9af94e700667",
+          "archived_answer_fingerprint_fields": []
+        },
+        {
+          "grader_id": "g2",
+          "model_id": "opus",
+          "grade_id": "weak",
+          "answer_file_id": "wave5/epic/graded/packet_24.g2.json",
+          "answer_file_sha256": "af9713cac4d0b678d5330222cf21eb10d89bc660038153db6ac39a3a0ebf7fa8",
+          "answer_row_sha256": "507ae62761e94c3fbba8ece6c98a4853fa81a16699329fe00380913c3eaae87c",
+          "answer_first_revision_id": "58f24194f9df529731606b02aa40c3140c6b8909",
+          "packet_sha256_at_answer_first_revision": "00e16cff843ccca8d78c3a79b43657c5201d9ab7ca4a24ca27ca9af94e700667",
+          "archived_answer_fingerprint_fields": []
+        }
+      ]
+    },
+    {
+      "packet_id": "wave6/packet_37.md",
+      "original_packet_first_revision_id": "74d70f6661f7122e2ac9adf6d657d61e56e33631",
+      "original_delivered_packet_sha256": "019e5e29285d4df5d5133426578badacfbb4e7323e4b117783a4583ca5809539",
+      "archived_packet_before_sha256": "99d7e5eb8c58648c1f16d0810a767eb066146768082fd5e60dee31e69a77fdbb",
+      "archived_packet_after_sha256": "c6f30a4a4fc37b6ab47b9fe8e484ba74f60699c9815f23bd955da4be0a40cd3c",
+      "part_id": "A",
+      "part_order": 41,
+      "item_verse_ids": [
+        "civaka_cintamani:2812",
+        "civaka_cintamani:511"
+      ],
+      "key_kind_id": "proposal",
+      "link_type_id": "develops",
+      "key_row_sha256": "b6969cb4e0487d4dc5e827f6fda0c54648c8751d8035e34cc604b391aa247387",
+      "key_id": "wave6/key.json",
+      "model_provenance_id": "wave6/models.json",
+      "calibration_scores_id": "wave6/scores.json",
+      "private_key_fingerprint_fields": [
+        {
+          "field_id": [
+            "teaches"
+          ],
+          "field_sha256": "a5135b3e47a87536d4bf5702a0aa711d79e366250a8d631be9743666e5b2d629",
+          "fingerprint_occurrences": {
+            "ec4dc9a1278699e4b9d6a772319c0e56d9622e9b44ed30676ff438ce067cbc1e": 1
+          }
+        }
+      ],
+      "archived_fields": [
+        {
+          "verse_ids": [
+            "civaka_cintamani:2812",
+            "civaka_cintamani:511"
+          ],
+          "field_type": "link_teaches",
+          "line": 1028,
+          "old_field_sha256": "a5135b3e47a87536d4bf5702a0aa711d79e366250a8d631be9743666e5b2d629",
+          "archive_redaction_value_sha256": "ba6d0a1496c9ad6a9a33c3fc01a634f9f7491ee9be6013f60a06b9e0907d6d26",
+          "fingerprint_occurrences_before": {
+            "ec4dc9a1278699e4b9d6a772319c0e56d9622e9b44ed30676ff438ce067cbc1e": 1
+          },
+          "unconfirmed_occurrences_after": 0
+        }
+      ],
+      "recorded_answers": [
+        {
+          "grader_id": "g1",
+          "model_id": "sonnet",
+          "grade_id": "weak",
+          "answer_file_id": "wave6/graded/packet_37.g1.json",
+          "answer_file_sha256": "e44e1d6fea66785860f1cbd7507531149c093eab1d0f221cdd91480f528836b7",
+          "answer_row_sha256": "75c5f0cc9bd5c785cdbf6d8bd64fb2710e1834f6021f421e89b298ee726bb177",
+          "answer_first_revision_id": "0a659b05d07335fc373ec9287fb21b83ebdd8aa7",
+          "packet_sha256_at_answer_first_revision": "019e5e29285d4df5d5133426578badacfbb4e7323e4b117783a4583ca5809539",
+          "archived_answer_fingerprint_fields": []
+        }
+      ]
+    }
+  ],
+  "retained_packet_fields": [
+    {
+      "packet_id": "wave8/packet_1.md",
+      "verse_ids": [
+        "tiruvasagam:219"
+      ],
+      "item_verse_ids": [
+        "tiruvasagam:219",
+        "kural:350"
+      ],
+      "line": 1399,
+      "field_type": "marked_reading",
+      "field_sha256": "5a7ee0f203ff2c42fb2e1f4ffbbb5df226cda0975db796d2cefc80dcc9f4763a",
+      "packet_sha256_before_and_after": "b0d5d0a2cca2aef88633030d70e425b56a4a44f1c0de366f9e02d203cfbe320e",
+      "fingerprint_occurrences_before_and_after": {
+        "5f43373e159984c5a42b3667c3cf9e1800990d8cca359bb654b5d8a1316f30ab": 1,
+        "a95ebb396f580d2b1806765ff90628eab79e5ed005d2edb7947658d725dda354": 1
+      }
+    }
+  ],
+  "preserved_evidence_files": {
+    "round2/key.json": "f7f1796aec597634585af2c55573af3777968a59fa8269098006661b3621bbc0",
+    "round2/models.json": "9cc65d4f6a52a8e514666ee63d4653be6b6bad34135f150b30bad0b08d956ced",
+    "round2/scores.json": "58b269d4a1bfea760931a700e6dd1a12c11ad8c3149e8718d740a81466269aaf",
+    "round2/graded/packet_2.g1.json": "821b7ce600f7b870a2f4af897544dfda10196478090132c66b7e280983e3d465",
+    "round2/graded/packet_2.g2.json": "2bbc6e1e46fdcd29a769d0f9559da8eae19392b186a4eb78c11faa62b256ac0c",
+    "wave5/epic/key.json": "e712e9ec2dd072ded1c5631deab32321330090c73689c1f056fdb384d6e87761",
+    "wave5/epic/models.json": "d81303935d4b004233cb5b5790bb06f1ff74d3ee0fc938148b33776a8a9ce4be",
+    "wave5/scores.json": "dc19c4efcf6c19c6379ac8c28eea5a393ffd17a79262cacaf5a5deaa27b9b8a1",
+    "wave5/epic/graded/packet_19.g1.json": "fd9e1745adbefd77d5000c4263ebe15c69d587a3daa60fc7077357e3dda97e14",
+    "wave5/epic/graded/packet_24.g1.json": "af7fcd5a2f53bf46c56cc45c55779f668e63307c73da9c3974c871a93f616768",
+    "wave5/epic/graded/packet_24.g2.json": "af9713cac4d0b678d5330222cf21eb10d89bc660038153db6ac39a3a0ebf7fa8",
+    "wave6/key.json": "9b017b6295ea2b88ce96e3965e766176971f1d1a9dbbff01e6a70883d82976e5",
+    "wave6/models.json": "24ff8e9604ed25a97b3f24caac2299e9efad722a781081685fa918de5e658b20",
+    "wave6/scores.json": "6f592befb7b3b1ef072cf89469b404897de3928bffa5f4347d0556175e7230e7",
+    "wave6/graded/packet_37.g1.json": "e44e1d6fea66785860f1cbd7507531149c093eab1d0f221cdd91480f528836b7"
+  }
+}

@@ -17,11 +17,11 @@
   "teaches_failed": 301,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1401,
-   "exact": 1044,
-   "exact_pct": 74.5,
+   "grade_pairs": 1458,
+   "exact": 1082,
+   "exact_pct": 74.2,
    "kappa_sound": 0.656,
-   "disagreements": 99
+   "disagreements": 100
   },
   "calibration": {
    "links": 264,
@@ -1322,12 +1322,12 @@
    "b": "kural:1268",
    "type": "agrees",
    "grade": "weak",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": "qualifies",
    "teaches_holds": false,
    "reason": "The situation is the same (the king's war, then home): வினைகலந்து வென்றீக வேந்தன் மனைகலந்து மாலை அயர்கம் விருந்து and வந்துவினை முடித்தனன் வேந்தனும் ... இன்துயில் பெறவே. But the Kural is a wish during unfinished war (வென்றீக), 44 a return after it is won; the teaches calls the couplet the formula 'reduced', which neither text shows, and misses that difference.",
-   "text_issue": "Colophon thinai of 44 is flagged (commentary gives பாலை).",
+   "text_issue": "Colophon thinai of 44 is flagged (commentary gives பாலை). | Kural 1268 does not identify the speaker of அயர்கம் as the returning warrior. Either partner can wish for the king's victory to free them for reunion.",
    "chapter": 3,
    "book": "akananuru",
    "target_book": "kural",
@@ -1364,6 +1364,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -1377,6 +1395,8 @@
     "The situation is the same (the king's war, then home): வினைகலந்து வென்றீக வேந்தன் மனைகலந்து மாலை அயர்கம் விருந்து and வந்துவினை முடித்தனன் வேந்தனும் ... இன்துயில் பெறவே. But the Kural is a wish during unfinished war (வென்றீக), 44 a return after it is won; the teaches calls the couplet the formula 'reduced', which neither text shows, and misses that difference.",
     "The verbal echo is strong: வந்து வினை முடித்தனன் வேந்தனும் and வினைகலந்து வென்றீக வேந்தன் மனைகலந்து மாலை. But the note does not use the real difference: the Kural is an optative wish before the end (வென்றீக), while 44 speaks after the war is won. The teaches only names the shared formula.",
     "The wording matches: வந்துவினை முடித்தனன் வேந்தனும் ... இன்துயில் பெறவே and வினைகலந்து வென்றீக வேந்தன் மனைகலந்து மாலை அயர்கம் விருந்து. But the couplet is a wish spoken while the king's war is still on (வென்றீக), and 44 is the war finished and the man driving home, so calling the couplet the homecoming formula 'reduced' misses that one waits and the other returns.",
+    "The warrior says “வினை முடித்தனன் வேந்தனும்” and urges “ஊர்க, பாக!” to reach his beloved, whereas “வென்றீக வேந்தன் … மாலை அயர்கம் விருந்து” still wishes for victory and an evening together. The order of hopes is shared, but the couplet leaves open which partner voices it, and the longer poem ends in desired sleep on her breast without specifying an evening feast.",
+    "«வினை முடித்தனன் வேந்தனும்» makes it possible for the man to urge «ஊர்க, பாக!» and hope for «ஆகத்து இன்துயில்». The Kural puts the same sequence into two wishes, «வென்றீக வேந்தன்» and «மனைகலந்து மாலை அயர்கம் விருந்து»; the homecoming pattern holds even though the couplet leaves open who voices the household's hope.",
     "Akananuru 44 has the war over and the man bidding the charioteer drive home (ஊர்க பாக ... இன்துயில் பெறவே); Kural 1268 says let the king win and let us feast at home. The shared pattern is real but 'the Kural reduces the akam formula' is a claim of derivation that the pair does not show, and the Kural's speaker is disputed."
    ],
    "within_group": false
@@ -8684,12 +8704,12 @@
    "b": "akananuru:337",
    "type": "develops",
    "grade": "weak",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Both men argue with a wealth-bent heart, and both roads have killers. But 327's killers grieve only for a missed arrow (கோல்கழிபு இரங்கும்) and weigh nothing by what a man carries. Only 337 has the Mazhavar killing on the chance of gold (பொன்னா குதலும் உண்டு), so the teaches sentence rests on one poem, and the shared killers are paalai stock.",
-   "text_issue": null,
+   "text_issue": "The colophon to 337 prints «தலைமகள்». The recollection addressed to the returning heart and the third-person «வருந்துவள்» support distinguishing the speaker from the woman left behind. | 337’s colophon has தலைமகள், while lines 19–21 distinguish the returning traveller from the woman whose suffering prompted the return.",
    "chapter": 17,
    "book": "akananuru",
    "target_book": "akananuru",
@@ -8717,6 +8737,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave4",
      "grader": "g1",
      "model": "opus",
@@ -8738,6 +8776,8 @@
    "reasons": [
     "Both men argue with a wealth-bent heart, and both roads have killers. But 327's killers grieve only for a missed arrow (கோல்கழிபு இரங்கும்) and weigh nothing by what a man carries. Only 337 has the Mazhavar killing on the chance of gold (பொன்னா குதலும் உண்டு), so the teaches sentence rests on one poem, and the shared killers are paalai stock.",
     "Both are paalai poems where the man argues with a wealth-bent heart and paints desert killers. But 327's killers grieve only for the missed arrow (கொன்றோர் கோல்கழிபு இரங்கும்) and kill regardless of what is carried; only 337's Mazhavar kill a man thinking he might carry gold (பொன்னா குதலும் உண்டு). So 'the road weighing a life by what he might carry' holds for one poem only, and the pairing is mostly a shared paalai topic.",
+    "Both speakers argue with the heart about separation, and 337 gives the roadside killing a specific motive in the killers' own «பொன்னா குதலும் உண்டு». In 327 «சென்றோர் செல்புறத்து இரங்கார் … கோல்கழிபு இரங்கும்» shows where the killers spend their pity, without saying that they value a traveller by his baggage. The gold calculation gives the second scene a further point, but equating it with the heart's valuation of the woman overstates the common argument.",
+    "327 warns its நெஞ்சே of killers who grieve at கோல்கழிபு, a wasted shot, without saying that they price their victims by their possessions. 337 does supply that motive in the killers’ own பொன்னா குதலும் உண்டு, but the heart’s remembered decision, அவணதாகப் பொருள், was to leave wealth there for the suffering woman’s sake. The specific murder develops the road’s danger more securely than it establishes an identical reckoning in heart and killer.",
     "Both are the man arguing with a heart bent on wealth, and both use the desert's killers. But Akananuru 327's killers grieve only when the arrow misses (கொன்றோர் கோல்கழிபு இரங்கும்), which says nothing about what the victim carries. Only 337's Mazhavar kill for possible gold (பொன்னா குதலும் உண்டு), so 'weighing a life by what he might carry' fits one poem only.",
     "Both poems have a heart pressed to go for wealth through a killing waste. 327 does not weigh a man by what he carries (கொன்றோர் கோல்கழிபு இரங்கும்), so the road \"weighing life by cargo\" is only 337. 337 does not develop 327."
    ],
@@ -13598,7 +13638,7 @@
    "b": "kural:552",
    "type": "agrees",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -13647,13 +13687,33 @@
      "grade": "weak",
      "better_type": null,
      "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Both name a king's levy as begging: 75 குடிபுரவு இரக்கும் and 552 கோலொடு நின்றான் இரவு. 75 adds what the Kural lacks, the petty heir's valuing of rule (எய்தினம் சிறப்பு) against the worthy man for whom it is light as dry kidai (வெண்கிடை ... வறல் போல ... நொய்து).",
     "Both name a king's levy on his people with the root இர-: 'குடிபுரவு இரக்கும் கூரில் ஆண்மைச் சிறியோன்' (75) and 'கோலொடு நின்றான் இரவு' (552), and both condemn it. The teaches is specific: 75 sets the petty heir who prizes the throne as revenue against the worthy man to whom kingship is light 'சிறுகோல் வெண்கிடை என்றூழ் வாடுவறல் போல'.",
     "“குடிபுரவு இரக்கும்” and “கோலொடு நின்றான் இரவு” both expose a king in the posture of asking, and the Kural brings out the coercion through the spearman’s “இடு.” The heir’s thought is “எய்தினம் சிறப்பு,” an exultation in rank, while the worthy man’s lightness follows his strength in battle. The poem gives too little basis for making a view of the throne as extractable wealth the cause of the demand.",
-    "‘குடிபுரவு இரக்கும்’ and ‘கோலொடு நின்றான் இரவு’ both expose the indignity of royal asking, and the Kural's ‘இடு’ makes its coercion audible. The heir boasts ‘எய்தினம் சிறப்பு’, while the worthy ruler's battle strength makes kingship ‘நொய்து’. The poem associates boasting with exaction but does not give the desire to extract wealth as the heir's stated reason for valuing the throne."
+    "‘குடிபுரவு இரக்கும்’ and ‘கோலொடு நின்றான் இரவு’ both expose the indignity of royal asking, and the Kural's ‘இடு’ makes its coercion audible. The heir boasts ‘எய்தினம் சிறப்பு’, while the worthy ruler's battle strength makes kingship ‘நொய்து’. The poem associates boasting with exaction but does not give the desire to extract wealth as the heir's stated reason for valuing the throne.",
+    "“குடிபுரவு இரக்கும்” and “கோலொடு நின்றான் இரவு” both expose a ruler in the posture of asking, and “இடுவென்று” makes the coercion audible in the Kural. The proposed motive is too definite: the petty heir exults in having gained “சிறப்பு,” while the dry-stick comparison follows the worthy heir’s capacity to bear battle, “மண்டுஅமர்ப் பரிக்கும்.” Neither detail establishes that the difference lies in valuing the throne as personal wealth.",
+    "«குடிபுரவு இரக்கும்» and «கோலொடு நின்றான் இரவு» both expose the indignity of a ruler asking, and the Kural makes the coercion audible in «இடு». The heir thinks «எய்தினம் சிறப்பு», but the poem explains the worthy ruler’s light burden through his battle-bearing «நோன்தாள்». The claim that the petty heir values the throne specifically as a source of wealth goes beyond his words."
    ],
    "within_group": false
   },
@@ -18704,7 +18764,7 @@
    "b": "kural:1060",
    "type": "agrees",
    "grade": "weak",
-   "graders": 6,
+   "graders": 8,
    "disagree": false,
    "better_type": "qualifies",
    "teaches_holds": false,
@@ -18746,6 +18806,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
      "run": "wave3/ethics",
      "grader": "g1",
      "model": "opus",
@@ -18777,6 +18855,8 @@
     "Kural 1060 asks the asker not to be angry (இரப்பான் வெகுளாமை வேண்டும்). 196 names the king's fault sharply (இரப்போர் வாட்டல் ... புரப்போர் புகழ்குறை) and then blesses (நோயிலர் ஆகநின் புதல்வர்), with வெயிலென முனியேன். It is a fair reading that rebuke and absence of anger go together, but 'agrees' is loose: 196 adds open blame the Kural's patience does not allow.",
     "196 does part without rancour (நோயிலர் ஆக நின் புதல்வர்; வெயிலென முனியேன்). But its rebuke blames the giver's false refusal, while Kural 1060 counsels patience because the giver may really lack. That is a qualification, not agreement.",
     "196 does not show an asker without anger: it states the rule plainly as a fault (ஒல்லாது ஒல்லும் என்றலும் ... புகழ்குறை படூஉம் வாயில்) before it blesses (நோயிலர் ஆகநின் புதல்வர்). It refines Kural 1060's இரப்பான் வெகுளாமை by letting the asker name the fault without cursing, so the relation is qualifies rather than agrees, and the Kural's reason (நிரப்பிடும்பை as proof) is absent from the poem.",
+    "“இரப்பான் வெகுளாமை வேண்டும்” expressly governs the asker’s anger. The Puram poet’s maxim governs the giver’s honesty and names the resulting harm, “இரப்போர் வாட்டல்.” “நோயிலர் ஆகநின் புதல்வர்” shows how an asker can rebuke a patron and still bless his family, but the blessing leaves the poet’s own anger an open question.",
+    "«இரப்பான் வெகுளாமை வேண்டும்» explicitly governs the asker’s anger, whereas the Puram poet’s maxim concerns how a patron can cause «இரப்போர் வாட்டல்» and diminish his own fame. «நோயிலர் ஆகநின் புதல்வர்» shows that the poet can voice a rebuke and still pronounce a blessing. It leaves his anger open, and «வெயிலென முனியேன்» concerns the sun on his journey.",
     "The poem's rule of four cases ends in blessing (நோயிலர் ஆகநின் புதல்வர், சிறக்க நின் நாளே), which fits Kural 1060's இரப்பான் வெகுளாமை. But the poet protests openly (இரப்போர் வாட்டல், புகழ்குறை படூஉம்), so the pair shows a limit on the couplet (the asker may rebuke) rather than plain agreement.",
     "Purananuru 196 states the giver's fault as a rule (ஒல்லுவது இல்லென மறுத்தலும் ... புரப்போர் புகழ்குறை படூஉம்) and still blesses (நோயிலர் ஆகநின் புதல்வர்). Kural 1060 asks the asker not to be angry because the refuser may have cause. The poem shares the absence of anger but denies the Kural's ground, so it qualifies rather than agrees.",
     "The poet blesses the king's sons (நோயிலர் ஆகநின் புதல்வர்) and leaves without anger, which fits the couplet. The poem names the fault only as a general rule about promising and refusing (lines 4-7), not as the king's fault, so the note overstates the 'plain naming'."
@@ -25870,7 +25950,7 @@
    "b": "kural:221",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 8,
+   "graders": 10,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -25899,6 +25979,24 @@
      "model": "opus",
      "role": "proposal",
      "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
      "better_type": null,
      "teaches_holds": false
     },
@@ -25960,6 +26058,8 @@
    "reasons": [
     "The bard in 394 is poor (இரும்பேர் ஒக்கல் பெரும்புலம்பு), so the elephants are given to one in want and meet Kural 221's test (வறியார்க்கு). The claim that the Kural 'would hardly count' this as ஈகை is therefore unfounded. 394's point is the gift's excess in a mock complaint, which Kural 221 does not address.",
     "The bard of 394 is in want ('இரும்பேர் ஒக்கல் பெரும்புலம்பு'), so by 221's test ('வறியார்க்கொன்று ஈவதே ஈகை') Kuttuvan's gift to him is ஈகை. The poem's point is mock-complaint praise ('சிறிதென உணர்ந்தமை நாணி'). 'The Kural's definition would hardly count it as ஈகை' does not follow from either verse.",
+    "“அஞ்சி யான்அது பெயர்த்தனென்” and “சிறிதென உணர்ந்தமை நாணி” show a real mismatch between the bard's fear and Kuttuvan's reason for giving another elephant. But “வறியார்க்கொன்று ஈவதே ஈகை” identifies the recipient by poverty, and “குறியெதிர்ப்பை” concerns an expected return. Neither establishes that a frightening or ill-chosen gift to a poor recipient falls outside ஈகை.",
+    "«அஞ்சி யான்அது பெயர்த்தனென்» and «சிறிதென … நாணி» expose the gap between what frightens the bard and what shames the giver. The Kural's test is giving «வறியார்க்கொன்று», with an expected return as the countercase; the elephant's unsuitability alone cannot exclude it from ஈகை, and the bard names his fear rather than hunger as his reason for returning it.",
     "The bard in 394 is himself in want (இரும்பேர் ஒக்கல் பெரும்புலம்பு உறினும்), so Kuttuvan's elephants go to a வறியார். The poem is praise by mock complaint, not a gift Kural 221 would exclude from ஈகை, and 'useless to a hungry bard' is not stated. The qualification depends on stretching the poem.",
     "Kural 221 defines giving by the receiver's want (வறியார்க்கு), and the bard of 394 is needy (இரும்பேர் ஒக்கல் பெரும்புலம்பு), so the Kural would count the gift. Reading the elephant as useless to him takes the poem's mock complaint literally; the link is the giving topic with a contrary spin.",
     "Puram 394's bard is needy (இரும்பேர் ஒக்கல் பெரும்புலம்பு), so Kural 221's வறியார்க்கு ஈவது covers the gift; teaches' claim that the Kural would hardly count it as ஈகை is contradicted. It also takes the poem's mock complaint (உள்ளல் ஓம்புமின்) literally as a useless gift, though the poem praises the king.",

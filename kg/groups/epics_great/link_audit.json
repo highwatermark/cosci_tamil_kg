@@ -20,10 +20,10 @@
   "teaches_failed": 924,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 518,
-   "exact": 347,
-   "exact_pct": 67.0,
-   "kappa_sound": 0.589,
+   "grade_pairs": 538,
+   "exact": 359,
+   "exact_pct": 66.7,
+   "kappa_sound": 0.597,
    "disagreements": 83
   },
   "calibration": {
@@ -47,10 +47,10 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 154,
-     "exact": 101,
-     "exact_pct": 65.6,
-     "kappa_sound": 0.297,
+     "grade_pairs": 159,
+     "exact": 106,
+     "exact_pct": 66.7,
+     "kappa_sound": 0.299,
      "disagreements": 31
     },
     "calibration": {
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 24
+     "gpt-6.2-astra": 26
     }
    },
    "kundalakesi": {
@@ -152,10 +152,10 @@
     "teaches_failed": 105,
     "agreement": {
      "links_graded_more_than_once": 63,
-     "grade_pairs": 144,
-     "exact": 106,
-     "exact_pct": 73.6,
-     "kappa_sound": 0.674,
+     "grade_pairs": 159,
+     "exact": 113,
+     "exact_pct": 71.1,
+     "kappa_sound": 0.692,
      "disagreements": 19
     },
     "calibration": {
@@ -172,7 +172,7 @@
     "grader_models": {
      "opus": 448,
      "sonnet": 7,
-     "gpt-6.2-astra": 10
+     "gpt-6.2-astra": 12
     }
    },
    "valayapathi": {
@@ -225,10 +225,10 @@
     "teaches_failed": 91,
     "agreement": {
      "links_graded_more_than_once": 21,
-     "grade_pairs": 76,
-     "exact": 56,
-     "exact_pct": 73.7,
-     "kappa_sound": 0.378,
+     "grade_pairs": 81,
+     "exact": 61,
+     "exact_pct": 75.3,
+     "kappa_sound": 0.385,
      "disagreements": 10
     },
     "calibration": {
@@ -305,10 +305,10 @@
     "teaches_failed": 341,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 214,
-     "exact": 128,
-     "exact_pct": 59.8,
-     "kappa_sound": 0.51,
+     "grade_pairs": 229,
+     "exact": 135,
+     "exact_pct": 59.0,
+     "kappa_sound": 0.52,
      "disagreements": 30
     },
     "calibration": {
@@ -38759,12 +38759,12 @@
    "b": "siddhar:329",
    "type": "tension",
    "grade": "forced",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "3033 is the bees' lament for hair and garland (கொங்குடைக் கோதை), and Siddhar 329 is a contented list of what the renouncer needs. These are not incompatible claims on one thing; the bees' complaint is a conceit that, by the marker, does not argue against renunciation. 'Cost of renunciation' is read in.",
-   "text_issue": null,
+   "text_issue": "Civaka Cintamani 3033.3–4 gives the speakers a collective நாம். The fragrant garland fits the identification as bees, though the stanza does not name them.",
    "chapter": 129,
    "book": "civaka_cintamani",
    "target_book": "siddhar",
@@ -38773,6 +38773,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -38793,6 +38811,8 @@
     }
    ],
    "reasons": [
+    "“கோதையுங் கொய்து நீக்கினாய்” leads the dependants to ask “எங்குச் செல்பவே,” where they can go after the loss. The Siddhar inventories what he has, from “கோவணமுண்டு” to “ஈசர்திருநாமமுண்டு.” His sufficiency answers a different person’s need and gives no verdict that discarding an ornament was pure gain.",
+    "The dependants address the one who removed the fragrant garland, «கொங்குடைக் கோதையுங் கொய்து நீக்கினாய்», and ask «எங்குச் செல்பவே». The Siddhar inventories what is available to his own ascetic life, from «கோவணமுண்டு» to «ஈசர்திருநாமமுண்டு». He gives no verdict on discarded ornament or its cost to the bees, so these speakers have no incompatible answers to the same question.",
     "3033 is the bees' lament for hair and garland (கொங்குடைக் கோதை), and Siddhar 329 is a contented list of what the renouncer needs. These are not incompatible claims on one thing; the bees' complaint is a conceit that, by the marker, does not argue against renunciation. 'Cost of renunciation' is read in.",
     "Calling these a tension stretches them. 3033's bees lament that the hair and garland they lived by are gone (நுங்கடை நோக்கிநாம் வாழும் வாக்கையம்), a poet's conceit that argues nothing against renunciation, and Siddhar 329 lists what suffices to the renouncer. There is no incompatible claim, only a difference of tone, and the bees' loss is not a 'cost' that tests the Siddhar."
    ],
@@ -63302,12 +63322,12 @@
    "b": "kural:380",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 7,
+   "graders": 9,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The teaches says Kannaki 'keeps the burning of Madurai as her own act', but the unit says only that she lost her husband when வல்வினை வந்து உருத்தகாலை and that Madurai and its kingship came to ruin. கடுவினையேன் is most naturally the common self-description 'I of harsh fate', not a claim of agency. The 'fate and agent together' reading stretches one word.",
-   "text_issue": "Silappathikaram line 6 leaves the force of கடுவினையேன் open. No verb in her answer assigns the city's destruction to her. | Epic line 6, «கடுவினையேன்» associates the speaker with grievous deeds or their burden without identifying a particular deed she performed.",
+   "text_issue": "Silappathikaram line 6 leaves the force of கடுவினையேன் open. No verb in her answer assigns the city's destruction to her. | Epic line 6, «கடுவினையேன்» associates the speaker with grievous deeds or their burden without identifying a particular deed she performed. | Silappathikaram 24.5–6. The interpretation of கடுவினையேன் as ownership of one particular act goes beyond the words of her reply. | At 24.5–6 அரசுகேடுற describes ruin and கடுவினையேன் describes the speaker. The causal connection the proposal draws between them is uncertain.",
    "chapter": 31,
    "book": "silappathikaram",
    "target_book": "kural",
@@ -63353,6 +63373,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave5/epic",
      "grader": "g1",
      "model": "opus",
@@ -63385,6 +63423,8 @@
     "Asked who she is, Kannaki says வல்வினைவந் துருத்தகாலைக் கணவனையங்கு இழந்துபோந்த and calls herself கடுவினையேன். This associates her with grievous deeds or their burden, but supplies no assertion that she burned Madurai, and no case in which a human device limits the couplet's தான்முந் துறும்.",
     "Answering the hill women, Kannaki says that வல்வினை pressed upon her and calls herself கடுவினையேன். The act she explicitly recounts is losing her husband and coming away, கணவனையங்கு இழந்துபோந்த. She never says here that she burned Madurai, so her self-description supplies no clear limit to the couplet’s தான்முந் துறும், fate arriving ahead of any expedient.",
     "The couplet gives fate priority even over a devised alternative, «சூழினுந் தான்முந் துறும்». Answering the hill women, Kannaki says «வல்வினைவந் துருத்தகாலை» and identifies herself as «கடுவினையேன்», but her first-person account specifies losing her husband. She never says here that she burned Madurai or that her action limits fate’s priority.",
+    "தான்முந் துறும் gives fate priority even over a countermeasure, and Kannaki's reply to the hill women gives such overwhelming force a human cost in கணவனையங்கு இழந்துபோந்த. கடுவினையேன் can associate her with cruel deeds or their burden, but அரசுகேடுற reports the ruin without having her say that she burned the city. Her reply thus supplies no stated limit on fate's priority.",
+    "The Kural’s சூழினுந் தான்முந் துறும் asserts fate’s priority even over an attempted alternative. In her answer to the hill women, Kannaki dates the loss of her husband to வல்வினைவந் துருத்தகாலை and calls herself கடுவினையேன். That epithet can associate her with cruel deeds or grievous karma, but it does not identify burning Madurai as her deed or establish a limit to fate’s priority.",
     "The teaches says Kannaki 'keeps the burning of Madurai as her own act', but the unit says only that she lost her husband when வல்வினை வந்து உருத்தகாலை and that Madurai and its kingship came to ruin. கடுவினையேன் is most naturally the common self-description 'I of harsh fate', not a claim of agency. The 'fate and agent together' reading stretches one word.",
     "The link turns on கடுவினையேன் as 'the woman of cruel deeds' who owns the burning. In வல்வினைவந் துருத்தகாலைக் கணவனையங்கு இழந்துபோந்த கடுவினையேன் the word reads at least as naturally as 'I, of harsh fate', the one the strong deed struck. The claim that she 'keeps the burning as her own act' and 'does not hide behind' fate stretches one word.",
     "Kannaki blames strong karma (வல்வினை வந்துருத்த) and calls herself கடுவினையேன், which agrees with the couplet's ஊழ் priority. Her burning of Madurai is not in these lines, so the claim that she keeps it as her own deed is unsupported."

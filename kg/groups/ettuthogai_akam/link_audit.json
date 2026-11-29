@@ -20,11 +20,11 @@
   "teaches_failed": 426,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 924,
-   "exact": 666,
-   "exact_pct": 72.1,
-   "kappa_sound": 0.563,
-   "disagreements": 105
+   "grade_pairs": 959,
+   "exact": 696,
+   "exact_pct": 72.6,
+   "kappa_sound": 0.567,
+   "disagreements": 106
   },
   "calibration": {
    "links": 280,
@@ -47,10 +47,10 @@
     "teaches_failed": 140,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 123,
-     "exact": 86,
-     "exact_pct": 69.9,
-     "kappa_sound": 0.436,
+     "grade_pairs": 140,
+     "exact": 103,
+     "exact_pct": 73.6,
+     "kappa_sound": 0.509,
      "disagreements": 20
     },
     "calibration": {
@@ -67,7 +67,7 @@
     "grader_models": {
      "opus": 418,
      "sonnet": 13,
-     "gpt-6.2-astra": 8
+     "gpt-6.2-astra": 14
     }
    },
    "akananuru": {
@@ -83,11 +83,11 @@
     "teaches_failed": 112,
     "agreement": {
      "links_graded_more_than_once": 92,
-     "grade_pairs": 535,
-     "exact": 415,
-     "exact_pct": 77.6,
-     "kappa_sound": 0.704,
-     "disagreements": 36
+     "grade_pairs": 553,
+     "exact": 428,
+     "exact_pct": 77.4,
+     "kappa_sound": 0.695,
+     "disagreements": 37
     },
     "calibration": {
      "links": 84,
@@ -103,7 +103,7 @@
     "grader_models": {
      "opus": 443,
      "sonnet": 19,
-     "gpt-6.2-astra": 12
+     "gpt-6.2-astra": 16
     }
    },
    "kalittokai": {
@@ -253,11 +253,11 @@
     "teaches_failed": 160,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 322,
-     "exact": 235,
-     "exact_pct": 73.0,
-     "kappa_sound": 0.517,
-     "disagreements": 39
+     "grade_pairs": 338,
+     "exact": 246,
+     "exact_pct": 72.8,
+     "kappa_sound": 0.503,
+     "disagreements": 40
     },
     "calibration": {
      "links": 276,
@@ -280,10 +280,10 @@
     "teaches_failed": 208,
     "agreement": {
      "links_graded_more_than_once": 109,
-     "grade_pairs": 413,
-     "exact": 285,
-     "exact_pct": 69.0,
-     "kappa_sound": 0.464,
+     "grade_pairs": 432,
+     "exact": 304,
+     "exact_pct": 70.4,
+     "kappa_sound": 0.489,
      "disagreements": 54
     },
     "calibration": {
@@ -5873,7 +5873,7 @@
    "b": "akananuru:38",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -5887,6 +5887,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -5907,6 +5925,8 @@
     }
    ],
    "reasons": [
+    "The woman tells her friend that bathing together has become அரிய for him and says மருண்டனென், leaving the cause open. The friend’s ஆடா மையின் explains the pool’s clarity, and அறிவுறல் மறந்திசின் explains why the man might miss them. Neither woman places the first speaker inside a house or establishes confinement as the explanation for his difficulty.",
+    "The woman tells her friend that ‘நம்மோடு ஆடல்’ has become difficult ‘அவர்க்கினி’, and ‘மருண்டனென்’ leaves the cause open. The friend’s ‘ஆடா மையின் கலுழ்புஇல’ explains the clear water by the cessation of play, but neither her forgotten directions nor the harvested field establishes confinement as an exception to a charge of neglect.",
     "The bathing does connect them: அருவி நம்மோடு ஆடல் எளிய மன் ... அரிய ஆகுதல் and the pool clear because the girls ஆடாமையின். But 224 does not blame his growing distance. அவர்க்கு இனி அரிய ஆகுதல் fits her being confined just as well, so 'neglect from inside the house' set against 'confinement' is an invented contrast. The lost hill trysts are a common kurinji subject.",
     "Both mark the end of shared bathing (அருவி நம்மோடு ஆடல் ... அரிய ஆகுதல்; பாய்புஉடன் ஆடாமையின் கலுழ்புஇல தேறி), a real link. But 224 does not say the change is his neglect: அவர்க்கு இனி அரிய can as well follow from her being kept at home, which is Akananuru 38's situation, so the contrast teaches builds between neglect and confinement depends on one reading."
    ],
@@ -8471,7 +8491,7 @@
    "b": "akananuru:39",
    "type": "qualifies",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -8485,6 +8505,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -8505,6 +8543,8 @@
     }
    ],
    "reasons": [
+    "“சிறிதுகண் படுப்பினும் காண்குவென் மன்ற” promises the traveller a sight of the woman as soon as he sleeps. The returned lover can answer “உள்ளியும் அறிதிரோ, எம்?” with just such a vision, but “வறுங்கை காட்டிய வாய்அல் கனவின்” sets its limit at the moment he tries to hold her.",
+    "«சிறிதுகண் படுப்பினும் காண்குவென் மன்ற» makes even a moment's sleep on the road promise sight of the woman. The returning lover answers «உள்ளியும் அறிதிரோ» with an account of touching her in sleep, then «வறுங்கை காட்டிய வாய்அல் கனவின்» sets an exact limit to the reunion that such sight affords.",
     "The road-dream of her at home is shared and specific: 'சிறிதுகண் படுப்பினும் காண்குவென் மன்ற ... நளிமனை' against the dream that 'வறுங்கை காட்டிய வாய்அல் கனவின்'. Akananuru 39 limits the traveller's confidence by its waking, which fits qualifies and makes the comfort-and-torment point true.",
     "Ainkurunuru 324 has the traveller sure of the dream ('சிறிதுகண் படுப்பினும் காண்குவென் மன்ற'). Akananuru 39 has the same road-dream end in 'வறுங்கை காட்டிய வாய்அல் கனவின் ஏற்று ஏக்கற்ற உலமரல்' (23-24), which the returned man then offers as proof against 'உள்ளியும் அறிதிரோ, எம்?'. The second limits the first's comfort and puts it to use in the oodal, as the teaches sentence says."
    ],
@@ -8515,12 +8555,12 @@
    "b": "kural:1201",
    "type": "develops",
    "grade": "weak",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The core is plausible: 325 says the waste does not harm him (அருஞ்சுரம் நலியாது) because he has her nature as companion (பண்புதுணைப் பெற்று), and 1201 says thinking of love brings unfailing joy (உள்ளினும் தீராப் பெருமகிழ்). But 'memory' is inferred from பண்பு துணை, and the Kural's claim is joy compared with toddy, not protection, so the fit is looser than 'puts that claim to a test'.",
-   "text_issue": "ainkurunuru:325 line 2 புகாவுண்ணாது is uncertain | Line 2 புகாவுண்ணாது is uncertain; the marker flagged the sense.",
+   "text_issue": "Ainkurunuru 325. The supplied repair in line 1 and the division of “புகாவுண்ணாது” in line 2 affect the bird scene. The companion is explicit in line 4. | ainkurunuru:325 line 2 புகாவுண்ணாது is uncertain | Line 2 புகாவுண்ணாது is uncertain; the marker flagged the sense.",
    "chapter": 33,
    "book": "ainkurunuru",
    "target_book": "kural",
@@ -8529,6 +8569,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -8558,6 +8616,8 @@
     }
    ],
    "reasons": [
+    "The Kural’s ‘உள்ளினும் தீராப் பெருமகிழ்’ gains a credible travelling counterpart in ‘காதலி பண்புதுணைப் பெற்றே’, the reason the hard pass does not distress the lover. ‘அருஞ்சுரம் நலியாது’ establishes endurance, but the departing bird does not establish that the country is uninhabited or that the man’s life depends on the memory.",
+    "The Kural's “உள்ளினும் தீராப் பெருமகிழ்” does acquire a concrete application when the traveller says the hard passage does not afflict him because he has his beloved's qualities as “பண்புதுணை.” The frightened bird establishes the harshness of the passage, but “அருஞ்சுரம் நலியாது” falls short of saying the place is uninhabited or his survival depends on the memory.",
     "The core is plausible: 325 says the waste does not harm him (அருஞ்சுரம் நலியாது) because he has her nature as companion (பண்புதுணைப் பெற்று), and 1201 says thinking of love brings unfailing joy (உள்ளினும் தீராப் பெருமகிழ்). But 'memory' is inferred from பண்பு துணை, and the Kural's claim is joy compared with toddy, not protection, so the fit is looser than 'puts that claim to a test'.",
     "Kural 1201 says remembered love gives unfailing joy (உள்ளினும் தீராப் பெருமகிழ்); Ainkurunuru 325 says the waste does not harm him because he has her nature as companion (காதலி பண்புதுணைப் பெற்றே). Joy and protection are different claims, and பண்பு துணை need not mean memory (in an இடைச்சுரப் பத்து she may be with him), so the teaches rests on one reading.",
     "Both have the lover travelling or longing sustained by the beloved (எம் வெம் காதலி பண்பு துணை / உள்ளினும் தீராப் பெருமகிழ்). But 325 does not say remembered joy never fails, and 'puts it to a test' assumes an order of composition. Sense flagged uncertain."
@@ -14645,12 +14705,12 @@
    "b": "kural:1268",
    "type": "agrees",
    "grade": "weak",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": "qualifies",
    "teaches_holds": false,
    "reason": "The situation is the same (the king's war, then home): வினைகலந்து வென்றீக வேந்தன் மனைகலந்து மாலை அயர்கம் விருந்து and வந்துவினை முடித்தனன் வேந்தனும் ... இன்துயில் பெறவே. But the Kural is a wish during unfinished war (வென்றீக), 44 a return after it is won; the teaches calls the couplet the formula 'reduced', which neither text shows, and misses that difference.",
-   "text_issue": "Colophon thinai of 44 is flagged (commentary gives பாலை).",
+   "text_issue": "Colophon thinai of 44 is flagged (commentary gives பாலை). | Kural 1268 does not identify the speaker of அயர்கம் as the returning warrior. Either partner can wish for the king's victory to free them for reunion.",
    "chapter": 3,
    "book": "akananuru",
    "target_book": "kural",
@@ -14687,6 +14747,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -14700,6 +14778,8 @@
     "The situation is the same (the king's war, then home): வினைகலந்து வென்றீக வேந்தன் மனைகலந்து மாலை அயர்கம் விருந்து and வந்துவினை முடித்தனன் வேந்தனும் ... இன்துயில் பெறவே. But the Kural is a wish during unfinished war (வென்றீக), 44 a return after it is won; the teaches calls the couplet the formula 'reduced', which neither text shows, and misses that difference.",
     "The verbal echo is strong: வந்து வினை முடித்தனன் வேந்தனும் and வினைகலந்து வென்றீக வேந்தன் மனைகலந்து மாலை. But the note does not use the real difference: the Kural is an optative wish before the end (வென்றீக), while 44 speaks after the war is won. The teaches only names the shared formula.",
     "The wording matches: வந்துவினை முடித்தனன் வேந்தனும் ... இன்துயில் பெறவே and வினைகலந்து வென்றீக வேந்தன் மனைகலந்து மாலை அயர்கம் விருந்து. But the couplet is a wish spoken while the king's war is still on (வென்றீக), and 44 is the war finished and the man driving home, so calling the couplet the homecoming formula 'reduced' misses that one waits and the other returns.",
+    "The warrior says “வினை முடித்தனன் வேந்தனும்” and urges “ஊர்க, பாக!” to reach his beloved, whereas “வென்றீக வேந்தன் … மாலை அயர்கம் விருந்து” still wishes for victory and an evening together. The order of hopes is shared, but the couplet leaves open which partner voices it, and the longer poem ends in desired sleep on her breast without specifying an evening feast.",
+    "«வினை முடித்தனன் வேந்தனும்» makes it possible for the man to urge «ஊர்க, பாக!» and hope for «ஆகத்து இன்துயில்». The Kural puts the same sequence into two wishes, «வென்றீக வேந்தன்» and «மனைகலந்து மாலை அயர்கம் விருந்து»; the homecoming pattern holds even though the couplet leaves open who voices the household's hope.",
     "Akananuru 44 has the war over and the man bidding the charioteer drive home (ஊர்க பாக ... இன்துயில் பெறவே); Kural 1268 says let the king win and let us feast at home. The shared pattern is real but 'the Kural reduces the akam formula' is a claim of derivation that the pair does not show, and the Kural's speaker is disputed."
    ],
    "within_group": false
@@ -22007,12 +22087,12 @@
    "b": "akananuru:337",
    "type": "develops",
    "grade": "weak",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Both men argue with a wealth-bent heart, and both roads have killers. But 327's killers grieve only for a missed arrow (கோல்கழிபு இரங்கும்) and weigh nothing by what a man carries. Only 337 has the Mazhavar killing on the chance of gold (பொன்னா குதலும் உண்டு), so the teaches sentence rests on one poem, and the shared killers are paalai stock.",
-   "text_issue": null,
+   "text_issue": "The colophon to 337 prints «தலைமகள்». The recollection addressed to the returning heart and the third-person «வருந்துவள்» support distinguishing the speaker from the woman left behind. | 337’s colophon has தலைமகள், while lines 19–21 distinguish the returning traveller from the woman whose suffering prompted the return.",
    "chapter": 17,
    "book": "akananuru",
    "target_book": "akananuru",
@@ -22040,6 +22120,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave4",
      "grader": "g1",
      "model": "opus",
@@ -22061,6 +22159,8 @@
    "reasons": [
     "Both men argue with a wealth-bent heart, and both roads have killers. But 327's killers grieve only for a missed arrow (கோல்கழிபு இரங்கும்) and weigh nothing by what a man carries. Only 337 has the Mazhavar killing on the chance of gold (பொன்னா குதலும் உண்டு), so the teaches sentence rests on one poem, and the shared killers are paalai stock.",
     "Both are paalai poems where the man argues with a wealth-bent heart and paints desert killers. But 327's killers grieve only for the missed arrow (கொன்றோர் கோல்கழிபு இரங்கும்) and kill regardless of what is carried; only 337's Mazhavar kill a man thinking he might carry gold (பொன்னா குதலும் உண்டு). So 'the road weighing a life by what he might carry' holds for one poem only, and the pairing is mostly a shared paalai topic.",
+    "Both speakers argue with the heart about separation, and 337 gives the roadside killing a specific motive in the killers' own «பொன்னா குதலும் உண்டு». In 327 «சென்றோர் செல்புறத்து இரங்கார் … கோல்கழிபு இரங்கும்» shows where the killers spend their pity, without saying that they value a traveller by his baggage. The gold calculation gives the second scene a further point, but equating it with the heart's valuation of the woman overstates the common argument.",
+    "327 warns its நெஞ்சே of killers who grieve at கோல்கழிபு, a wasted shot, without saying that they price their victims by their possessions. 337 does supply that motive in the killers’ own பொன்னா குதலும் உண்டு, but the heart’s remembered decision, அவணதாகப் பொருள், was to leave wealth there for the suffering woman’s sake. The specific murder develops the road’s danger more securely than it establishes an identical reckoning in heart and killer.",
     "Both are the man arguing with a heart bent on wealth, and both use the desert's killers. But Akananuru 327's killers grieve only when the arrow misses (கொன்றோர் கோல்கழிபு இரங்கும்), which says nothing about what the victim carries. Only 337's Mazhavar kill for possible gold (பொன்னா குதலும் உண்டு), so 'weighing a life by what he might carry' fits one poem only.",
     "Both poems have a heart pressed to go for wealth through a killing waste. 327 does not weigh a man by what he carries (கொன்றோர் கோல்கழிபு இரங்கும்), so the road \"weighing life by cargo\" is only 337. 337 does not develop 327."
    ],

@@ -198,7 +198,7 @@ Marker's nuance: The chariot that ruins the girls' sand dolls (line 12) on the d
 Marker's fields: akam/puram: akam; marker's thinai: neythal; uri: irangal
 
 ## LINK neelakesi:74 -> siddhar:295 type=TENSION
-Note: Both call birth a sickness with a medicine: the Neelakesi's sage names the medicine as dharma that cuts the diseases of birth; Pattinathar names it as never forgetting the lotus feet of the Lord of the Tillai hall.
+Note: [Archive redaction. The historical graders received the original field. A later source check identified wording shared with a modern witness.]
 Teaches: The two traditions agree on the diagnosis and part on the cure: the Jain medicine is a dharma one takes up oneself with no god named, while the Siddhar's medicine is remembrance of the Lord's feet.
 Gains: epic side: the Jain sermon's medicine is set against a Saiva one, showing that it names no saviour | other side: the Siddhar's medicine of the feet is seen as one answer among rival cures for the same disease
 
@@ -214,7 +214,7 @@ Marker's event: The sage offers to teach birth and its cure, and Neelakesi sits 
 
 ### siddhar:295: Siddhar 295 (பட்டினத்தார், திருத்தில்லை)
 Tamil: பிறவாதிருக்க வரம்பெறல் வேண்டும், பிறந்துவிட்டா / லிறவாதிருக்க மருந்துண்டு காணிது வெப்படியோ / அறமார் புகழ்த்தில்லை யம்பலவாண ரடிக்கமல / மறவா திருமனமே, யதுகாணநல் மருந்துனக்கே
-Marked reading: One must win the boon of not being born; and having been born, there is a medicine for not dying, see how it is: heart, do not forget the lotus feet of the Lord of the dharma-rich hall of Tillai; see, that is the good medicine for you.
+Marked reading: [Archive redaction. The historical graders received the original field. A later source check identified wording shared with a modern witness.]
 Marker's nuance: இறவாதிருக்க மருந்து, a medicine against dying, is the Siddhars' promise, usually kept by breath or kalpa herbs; Pattinathar names remembrance of the feet as the drug. Whether the deathlessness is bodily or the end of rebirth is not said.
 
 ## LINK neelakesi:388 -> manimekalai:27:183-201 type=TENSION

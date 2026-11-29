@@ -21,12 +21,12 @@
   },
   "sound_pct": 52.3,
   "sound_or_weak_pct": 95.9,
-  "teaches_failed": 307,
+  "teaches_failed": 308,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 761,
-   "exact": 494,
-   "exact_pct": 64.9,
+   "grade_pairs": 779,
+   "exact": 504,
+   "exact_pct": 64.7,
    "kappa_sound": 0.489,
    "disagreements": 106
   },
@@ -220,13 +220,13 @@
     },
     "sound_pct": 52.7,
     "sound_or_weak_pct": 96.6,
-    "teaches_failed": 34,
+    "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 102,
-     "exact": 59,
-     "exact_pct": 57.8,
-     "kappa_sound": 0.166,
+     "grade_pairs": 109,
+     "exact": 62,
+     "exact_pct": 56.9,
+     "kappa_sound": 0.144,
      "disagreements": 16
     },
     "calibration": {
@@ -243,7 +243,7 @@
     "grader_models": {
      "opus": 187,
      "sonnet": 4,
-     "gpt-6.2-astra": 6
+     "gpt-6.2-astra": 8
     }
    },
    "pazhamozhi_nanooru": {
@@ -259,10 +259,10 @@
     "teaches_failed": 72,
     "agreement": {
      "links_graded_more_than_once": 81,
-     "grade_pairs": 168,
-     "exact": 116,
-     "exact_pct": 69.0,
-     "kappa_sound": 0.398,
+     "grade_pairs": 179,
+     "exact": 123,
+     "exact_pct": 68.7,
+     "kappa_sound": 0.468,
      "disagreements": 33
     },
     "calibration": {
@@ -278,7 +278,7 @@
     },
     "grader_models": {
      "opus": 577,
-     "gpt-6.2-astra": 10,
+     "gpt-6.2-astra": 12,
      "sonnet": 21
     }
    },
@@ -414,13 +414,13 @@
     },
     "sound_pct": 52.6,
     "sound_or_weak_pct": 96.1,
-    "teaches_failed": 293,
+    "teaches_failed": 294,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 736,
-     "exact": 478,
-     "exact_pct": 64.9,
-     "kappa_sound": 0.494,
+     "grade_pairs": 754,
+     "exact": 488,
+     "exact_pct": 64.7,
+     "kappa_sound": 0.493,
      "disagreements": 100
     },
     "calibration": {
@@ -18388,10 +18388,10 @@
    "b": "kural:159",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "வைதாரின் நல்லர் பொறுப்பவர் ranks forbearance against the reviler (பைத்தெழுந்து), where Kural 159 ranks it up with துறந்தார். The pair gives two different measures of the same act. The verse's other gems are 'better than' rankings of poverty over hoarding, as list_adds says.",
    "text_issue": "Line 4 (செய்தாரின் நல்லர் சிதையாதவர்) is obscure.",
    "chapter": 4,
@@ -18402,6 +18402,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -18431,6 +18449,8 @@
     }
    ],
    "reasons": [
+    "வைதாரின் நல்லர் பொறுப்பவர் ranks bearing abuse against the immediately available response of reviling. The Kural carries the valuation further in துறந்தாரின் தூய்மை உடையர், crediting those who endure இன்னாச்சொல் with a renouncer’s purity. That purity is a standing they already possess.",
+    "‘வைதாரின் நல்லர் பொறுப்பவர்’ ranks the person who bears abuse above the one who reviles, while ‘இன்னாச்சொல் நோற்கிற் பவர்’ possess ‘துறந்தாரின் தூய்மை’. The ascetic comparison gives a further measure of the same excellence, but the Kural describes a purity the person possesses. Calling it a reward introduces a consequence the couplet never states.",
     "வைதாரின் நல்லர் பொறுப்பவர் ranks forbearance against the reviler (பைத்தெழுந்து), where Kural 159 ranks it up with துறந்தார். The pair gives two different measures of the same act. The verse's other gems are 'better than' rankings of poverty over hoarding, as list_adds says.",
     "நோற்கிற்பவர் இன்னாச்சொல் and பைத்தெழுந்து வைதாரின் நல்லர் பொறுப்பவர் both concern bearing abuse. The couplet measures the bearer against துறந்தார் and the verse against the reviler, so teaches is specific. The verse's chain of நல்லர் rankings, with poverty set over hoarding, supports list_adds.",
     "Both rank the one who bears abuse (வைதாரின் நல்லர் பொறுப்பவர் / இன்னாச்சொல் நோற்கிற்பவர் ... துறந்தாரின் தூய்மை உடையர்), and the difference in what each compares against is accurate. Still, it is the shared topic of forbearance with a small observation added. Calling the renouncer comparison a 'reward' is loose."
@@ -24204,12 +24224,12 @@
    "b": "naladiyar:147",
    "type": "same_image",
    "grade": "forced",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Naladiyar 147's decayed house that still keeps a dry corner (பெய்யா ஒருசிறை) is a clear image; Pazhamozhi 60's 'குழுவத்தார் மேயிருந்த என்றூடு அறுப்பினும் மன்று' is obscure, and reading it as a damaged building that stays a hall is a guess the note itself admits. A same_image link built on an uncertain proverb, with a teaches that rests on that guess, is forced.",
-   "text_issue": "Line 4 என்றூடு is obscure and may be corrupt; the proverb's construction is not secure. | Line 4 என்றூடு is obscure; the proverb's sense is not secure. | 60 flagged uncertain; என்றூடு obscure. | pazhamozhi_nanooru:60 lines 3–4, especially ‘என்றூடு அறுப்பினும்’, leave uncertain what is cut and what happens to the assembly place. | Pazhamozhi 60.3–4, especially என்றூடு அறுப்பினும், leaves the object of the cutting uncertain. The proposed common physical image depends on that object.",
+   "text_issue": "Pazhamozhi 60.3–4, especially «என்றூடு அறுப்பினும்», does not securely identify physical damage to the assembly hall. The shared-image claim depends on that construction. | Pazhamozhi 60.3–4, especially என்றூடு அறுப்பினும், does not securely identify what is cut. The proposed common physical image depends on that identification. | Line 4 என்றூடு is obscure and may be corrupt; the proverb's construction is not secure. | Line 4 என்றூடு is obscure; the proverb's sense is not secure. | 60 flagged uncertain; என்றூடு obscure. | pazhamozhi_nanooru:60 lines 3–4, especially ‘என்றூடு அறுப்பினும்’, leave uncertain what is cut and what happens to the assembly place. | Pazhamozhi 60.3–4, especially என்றூடு அறுப்பினும், leaves the object of the cutting uncertain. The proposed common physical image depends on that object.",
    "chapter": 8,
    "book": "pazhamozhi_nanooru",
    "target_book": "naladiyar",
@@ -24218,6 +24238,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/ethics",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/ethics",
      "grader": "g1",
@@ -24265,6 +24303,8 @@
     }
    ],
    "reasons": [
+    "The Naladiyar unmistakably gives the damaged mansion a surviving function in «பெய்யா ஒருசிறை», then compares it to worthy action in hardship. «குழுவத்தார் மேயிருந்த … அறுப்பினும் மன்று» can suggest a hall retaining its standing, but the object of cutting and the survival of a building's function are uncertain. The warning in «சிறியர் என» supports the point about disparagement more securely than it supports the proposed architectural parallel.",
+    "பெய்யா ஒருசிறை identifies the surviving dry corner of a ruined house and makes its continuing usefulness answer to செய்வர் செயற்பாலவை. The proverb gives an assembly and a மன்று, and the surrounding rebuke concerns calling people சிறியர், but the damaged fabric and surviving function of its hall both depend on a doubtful construction.",
     "Naladiyar 147's decayed house that still keeps a dry corner (பெய்யா ஒருசிறை) is a clear image; Pazhamozhi 60's 'குழுவத்தார் மேயிருந்த என்றூடு அறுப்பினும் மன்று' is obscure, and reading it as a damaged building that stays a hall is a guess the note itself admits. A same_image link built on an uncertain proverb, with a teaches that rests on that guess, is forced.",
     "The shared image rests on a doubtful reading of P60's proverb: என்றூடு அறுப்பினும் மன்று does not clearly describe a damaged building, while Naladiyar 147's செய்கை யழிந்து சிதல்மண்டிற் றாயினும் plainly does. The note concedes the proverb is uncertain, so the pairing is built on a guess.",
     "147's decayed house keeps a dry corner (பெய்யா ஒருசிறை) while 60's proverb about a hall cut into (அறுப்பினும் மன்று) is obscure; the shared 'damaged building keeps its use' rests on the note's own uncertain reading of என்றூடு.",

@@ -16,8 +16,8 @@
   "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1174,
-   "exact": 1150,
+   "grade_pairs": 1214,
+   "exact": 1190,
    "exact_pct": 98.0,
    "kappa_sound": 0.876,
    "disagreements": 21
@@ -41,10 +41,10 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 682,
-     "exact": 668,
-     "exact_pct": 97.9,
-     "kappa_sound": 0.874,
+     "grade_pairs": 712,
+     "exact": 698,
+     "exact_pct": 98.0,
+     "kappa_sound": 0.875,
      "disagreements": 14
     },
     "calibration": {
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1028
+     "gpt-6.2-astra": 1040
     }
    },
    "thiruvisaippa": {
@@ -105,10 +105,10 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 255,
-     "grade_pairs": 354,
-     "exact": 347,
-     "exact_pct": 98.0,
-     "kappa_sound": 0.874,
+     "grade_pairs": 364,
+     "exact": 357,
+     "exact_pct": 98.1,
+     "kappa_sound": 0.875,
      "disagreements": 4
     },
     "calibration": {
@@ -123,7 +123,7 @@
      "gpt-6.2-astra": 255
     },
     "grader_models": {
-     "gpt-6.2-astra": 548
+     "gpt-6.2-astra": 552
     }
    }
   },
@@ -139,8 +139,8 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 278,
-     "grade_pairs": 381,
-     "exact": 376,
+     "grade_pairs": 391,
+     "exact": 386,
      "exact_pct": 98.7,
      "kappa_sound": 0.928,
      "disagreements": 5
@@ -214,9 +214,9 @@
     "teaches_failed": 1,
     "agreement": {
      "links_graded_more_than_once": 116,
-     "grade_pairs": 136,
-     "exact": 134,
-     "exact_pct": 98.5,
+     "grade_pairs": 146,
+     "exact": 144,
+     "exact_pct": 98.6,
      "kappa_sound": 0.85,
      "disagreements": 2
     },
@@ -239,10 +239,10 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 143,
-     "exact": 140,
-     "exact_pct": 97.9,
-     "kappa_sound": 0.789,
+     "grade_pairs": 153,
+     "exact": 150,
+     "exact_pct": 98.0,
+     "kappa_sound": 0.79,
      "disagreements": 3
     },
     "calibration": {
@@ -364,10 +364,10 @@
     "teaches_failed": 10,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 399,
-     "exact": 392,
-     "exact_pct": 98.2,
-     "kappa_sound": 0.911,
+     "grade_pairs": 409,
+     "exact": 402,
+     "exact_pct": 98.3,
+     "kappa_sound": 0.912,
      "disagreements": 7
     },
     "calibration": {
@@ -11026,12 +11026,12 @@
    "b": "ainkurunuru:165",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The shore woman makes “துறைவன் சொல்லிய சொல்” the grammatical taker of “எல்வளை,” giving his word an effect visible on her wrist. The Arur lover addresses “மாசற்ற சோதி” as the taker in “வளைகொண்டாய்” and specifies who saw it in “மடவார்கண் முன்னே.”",
-   "text_issue": "755.3–4 is difficult to construe around மாற்றார், but the accusation and its witnesses are already explicit in lines 1–2.",
+   "text_issue": "755.3–4 is difficult to construe around மாற்றார், but the accusation and its witnesses are already explicit in lines 1–2. | The syntax of மாற்றார் in 755.3–4 is uncertain. The addressee, accusation and witnesses are identifiable in lines 1–2. | The closing மாற்றாரூர் கின்ற மயல் in 755 is difficult to divide. The taker and the witnessing women are identifiable in lines 1–2.",
    "chapter": 51,
    "book": "thirumurai11",
    "target_book": "ainkurunuru",
@@ -11057,11 +11057,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The shore woman makes “துறைவன் சொல்லிய சொல்” the grammatical taker of “எல்வளை,” giving his word an effect visible on her wrist. The Arur lover addresses “மாசற்ற சோதி” as the taker in “வளைகொண்டாய்” and specifies who saw it in “மடவார்கண் முன்னே.”",
-    "‘வளைகொண்டாய்’ addresses the light of Arur as the taker, and ‘மடவார்கண் முன்னே’ supplies witnesses. In the shore poem the grammatical taker of ‘எல்வளை’ is ‘துறைவன் சொல்லிய சொல்’. The lost bangles let one woman confront the beloved and the other describe what his words have done to her."
+    "‘வளைகொண்டாய்’ addresses the light of Arur as the taker, and ‘மடவார்கண் முன்னே’ supplies witnesses. In the shore poem the grammatical taker of ‘எல்வளை’ is ‘துறைவன் சொல்லிய சொல்’. The lost bangles let one woman confront the beloved and the other describe what his words have done to her.",
+    "வளைகொண்டாய் is a repeated second-person accusation to the light of Arur, and மடவார்கண் முன்னே makes the loss public. The shore lover gives the same taking to துறைவன் சொல்லிய சொல், letting the man's words continue to act on her wrist in his absence.",
+    "In the shore poem துறைவன் சொல்லிய சொல் is the grammatical agent that takes the woman’s எல்வளை, giving his speech a bodily consequence. The Arur lover instead tells the light வளைகொண்டாய் repeatedly and specifies மடவார்கண் முன்னே, giving her accusation both a direct addressee and witnesses to the taking."
    ],
    "within_group": false
   },
@@ -13418,7 +13438,7 @@
    "b": "tirumanthiram:252",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -13449,11 +13469,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘யாவர்க்கு மாம்’ presents the single green leaf for God as attainable by everyone, alongside other small acts of giving. The singer approaching the lotus feet first offers ‘பச்சிலை’ as a substitute, then goes further with ‘ஏதும் பெறாவிடில் நெஞ்சுண்டன்றே’. Even the absence of the cheapest material gift can be faced.",
-    "«யாவர்க்கு மாம்» governs the leaf for God in 252 along with the other modest acts of giving. In 877 «பச்சிலை உண்டு» answers the lack of flowers, but «ஏதும் பெறாவிடில் நெஞ்சுண்டன்றே» tests a further deprivation. The heart gives access to the feet even when the smallest outward gift is beyond reach."
+    "«யாவர்க்கு மாம்» governs the leaf for God in 252 along with the other modest acts of giving. In 877 «பச்சிலை உண்டு» answers the lack of flowers, but «ஏதும் பெறாவிடில் நெஞ்சுண்டன்றே» tests a further deprivation. The heart gives access to the feet even when the smallest outward gift is beyond reach.",
+    "Tirumular’s repeated ‘யாவர்க்கு மாம்’ places ‘ஒரு பச்சிலை’ among gifts anyone can make. The Tonipuram poet offers the leaf when a flower fails, then takes the argument a step further with ‘ஏதும் பெறாவிடில் நெஞ்சுண்டன்றே’, preserving access to the feet even in total material want.",
+    "“யாவர்க்கு மாம்” makes the leaf for God one of several gifts accessible to anyone. The Tonipuram singer takes “பச்சிலை” through a further contingency: “ஏதும் பெறாவிடில் நெஞ்சுண்டன்றே” preserves access to the feet even when the worshipper has exhausted the material alternatives."
    ],
    "within_group": false
   },
@@ -19750,7 +19790,7 @@
    "b": "thirumurai11:1252",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -19781,11 +19821,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "In 1252 the mother reports her girl naming Sambandar and acquiring gold across her breasts as she loses her conch bangles, “பொன்கொண்டு சங்கிழந் தாள்”. The speaker of 1337 addresses him as the agent who takes white bangles and pays red gold, and “பிள்ளை யாவது தெரிந்தது” makes the terms of the bargain a joke about his age.",
-    "The mother reports பொன்கொண்டு சங்கிழந்தாள் of என்றன் மொய்குழல், pairing the gold appearing on her girl with the conch ornaments lost. Addressing the beloved, 1337 gives him both verbs in வெள்வளை வாங்கிச் செம்பொன் கொடுத்தலின். The extravagant payment explains the teasing inference பிள்ளை யாவது தெரிந்தது."
+    "The mother reports பொன்கொண்டு சங்கிழந்தாள் of என்றன் மொய்குழல், pairing the gold appearing on her girl with the conch ornaments lost. Addressing the beloved, 1337 gives him both verbs in வெள்வளை வாங்கிச் செம்பொன் கொடுத்தலின். The extravagant payment explains the teasing inference பிள்ளை யாவது தெரிந்தது.",
+    "என்றன் மொய்குழலே identifies the girl whose gold colour and lost bangles the mother observes in பொன்கொண்டு சங்கிழந் தாள். In the direct address, வெள்வளை வாங்கிச் செம்பொன் கொடுத்தலின் assigns both sides of the bargain to the beloved and supplies the reason others recognize him as a பிள்ளை.",
+    "‘என்றன் மொய்குழலே’ marks the mother’s relation to the girl who ‘பொன்கொண்டு சங்கிழந்தாள்’ on naming Sambandar. The direct address makes him the trader in ‘வெள்வளை வாங்கிச் செம்பொன் கொடுத்தலின்’, and ‘பிள்ளை யாவது தெரிந்தது’ explicitly draws the teasing inference from his bargain."
    ],
    "within_group": true
   },
@@ -19882,12 +19942,12 @@
    "b": "kural:350",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The Kural’s repeated பற்றுக commands an attachment for the sake of பற்று விடற்கு. Nampi brings சம்பந்தற் காளாய்த் and காழி கைகூப்பித் into his judgment of people who perform மாதவங்கள் and still grow old with their பந்தம் unresolved. Service and the folded hands give the paradox a particular application.",
-   "text_issue": "1341 line 2 prints முலைத்டங்கள் irregularly. The precise object of renunciation is less secure than the argument from austerity in lines 1–4. | முலைத்டங்கள் in 1341 line 2 is irregularly printed. The concession நீத்தாலும் and the contrast with service and release are still legible.",
+   "text_issue": "1341 line 2 prints முலைத்டங்கள் irregularly. The precise object of renunciation is less secure than the argument from austerity in lines 1–4. | முலைத்டங்கள் in 1341 line 2 is irregularly printed. The concession நீத்தாலும் and the contrast with service and release are still legible. | Thirumurai 11.1341.2 prints ‘முலைத்டங்கள்’ irregularly. The argument about renunciation still has explicit support in ‘மாதவங்கள் செய்து’ and ‘நீத்தாலும்’. | Thirumurai11 1341, line 2. “முலைத்டங்கள்” is irregular, affecting the precise description of abstinence. The austerities, service, gesture and bonds are independently legible.",
    "chapter": 85,
    "book": "thirumurai11",
    "target_book": "kural",
@@ -19913,11 +19973,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The Kural’s repeated பற்றுக commands an attachment for the sake of பற்று விடற்கு. Nampi brings சம்பந்தற் காளாய்த் and காழி கைகூப்பித் into his judgment of people who perform மாதவங்கள் and still grow old with their பந்தம் unresolved. Service and the folded hands give the paradox a particular application.",
-    "பற்றுக … பற்று விடற்கு commands a purposeful attachment as a means of release. Nampi gives that movement a particular object and gesture in சம்பந்தற் காளாய்த் தடங்காழி கைகூப்பித், then uses the persistence of தம்பந்தம் to assess what even severe austerities achieve."
+    "பற்றுக … பற்று விடற்கு commands a purposeful attachment as a means of release. Nampi gives that movement a particular object and gesture in சம்பந்தற் காளாய்த் தடங்காழி கைகூப்பித், then uses the persistence of தம்பந்தம் to assess what even severe austerities achieve.",
+    "The Kural repeats ‘பற்றுக’ and makes the purpose of this attachment ‘பற்று விடற்கு’. Nampi places ‘சம்பந்தற் காளாய்த் தடங்காழி கைகூப்பி’ immediately before ‘தம்பந்தம் தீராதார்’, making service and a gesture at Kazhi the test that mountain austerities by themselves fail.",
+    "The Kural commands a deliberate attachment, “பற்றுக,” for the purpose “பற்று விடற்கு.” Nampi gives that structure a particular devotional practice in “சம்பந்தற் காளாய்த் தடங்காழி கைகூப்பித்,” against which the austerities of those whose own bonds persist can be judged."
    ],
    "within_group": false
   },
@@ -20806,12 +20886,12 @@
    "b": "kuruntokai:338",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "In 1372 the rain, konrai and “கலைமான் ஒன்றின” lead to the companion’s invitation to look at the returning chariot, “அதுகாண் மங்கையே”. In 338 the stag rests “பிணையோடு” in the late dew season before “வந்தன்று பெருவிறல் தேரே” announces the return that will end the woman’s loneliness.",
-   "text_issue": null,
+   "text_issue": "1372.7 leaves the sex of the accompanying deer unstated. Kuruntokai 338.5 supplies the seasonal contrast in the repaired reading printed here.",
    "chapter": 88,
    "book": "thirumurai11",
    "target_book": "kuruntokai",
@@ -20837,11 +20917,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "In 1372 the rain, konrai and “கலைமான் ஒன்றின” lead to the companion’s invitation to look at the returning chariot, “அதுகாண் மங்கையே”. In 338 the stag rests “பிணையோடு” in the late dew season before “வந்தன்று பெருவிறல் தேரே” announces the return that will end the woman’s loneliness.",
-    "In 338 the stag rests பிணையோடு before வந்தன்று பெருவிறல் தேரே announces relief for the lonely woman in the last days of dew. In 1372 rain and konrai frame கலைமான் ஒன்றின before the companion tells the girl அருகே வந்தது அதுகாண். The paired deer anticipate the return in both scenes despite the distinct seasons."
+    "In 338 the stag rests பிணையோடு before வந்தன்று பெருவிறல் தேரே announces relief for the lonely woman in the last days of dew. In 1372 rain and konrai frame கலைமான் ஒன்றின before the companion tells the girl அருகே வந்தது அதுகாண். The paired deer anticipate the return in both scenes despite the distinct seasons.",
+    "Among falling rain and konrai, «கலைமான் ஒன்றின» immediately prepares the girl's summons «நுமர்தேர் … அருகே வந்தது அதுகாண்». The Kuruntokai dwells longer on the stag «பிணையோ டல்குநிழ லசைஇ» before «வந்தன்று பெருவிறல் தேரே» promises relief from loneliness. The deer anticipate reunion under distinct seasonal signs, even though only the second poem explicitly identifies the doe.",
+    "கலைமான் ஒன்றின sets deer coming together among the rain and konrai immediately before the companion’s அருகே வந்தது அதுகாண் மங்கையே. The Kuruntokai gives the stag an explicit partner in பிணையோடு and locates their rest in the late dew season before வந்தன்று பெருவிறல் தேரே brings relief to the lonely woman."
    ],
    "within_group": false
   },
@@ -21398,7 +21498,7 @@
    "b": "thirumurai11:1254",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -21429,11 +21529,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "In 1254 ‘ஓடஞ் செலுத்தின’ receives its agent at the close in ‘இருந்தமிழே’. In 1393 the final ‘கவித்தொகையே’ governs both the completed marvel ‘எதிர்பஃறி உய்த்தன’ and the promise ‘பல் பிறவியை ஒழிச்சுவன’. The same attribution gives past deeds a bearing on what the poems can still do.",
-    "In 1254 ‘நீர்எதிர் ஓடஞ் செலுத்தின’ waits for ‘இருந்தமிழே’ to say what moved the boat. In 1393 both the accomplished ‘எதிர்பஃறி உய்த்தன’ and the promise ‘பல் பிறவியை ஒழிச்சுவன’ resolve into ‘கவித்தொகையே’, giving the collected songs' past power a further bearing on repeated birth."
+    "In 1254 ‘நீர்எதிர் ஓடஞ் செலுத்தின’ waits for ‘இருந்தமிழே’ to say what moved the boat. In 1393 both the accomplished ‘எதிர்பஃறி உய்த்தன’ and the promise ‘பல் பிறவியை ஒழிச்சுவன’ resolve into ‘கவித்தொகையே’, giving the collected songs' past power a further bearing on repeated birth.",
+    "In 1254 the reader reaches இருந்தமிழே only after hearing that a boat went நீர்எதிர். In 1393 the delayed கவித்தொகையே governs both எதிர்பஃறி உய்த்தன and பிறவியை ஒழிச்சுவன, so the poems credited with the past feat are also the agents of the promise about rebirth.",
+    "In 1254 the reader reaches இருந்தமிழே only after the boat has gone நீர்எதிர். In 1393 the final கவித்தொகையே governs both the past எதிர்பஃறி உய்த்தன and the prospective பிறவியை ஒழிச்சுவன, giving the promise about birth the same agent as the remembered feat."
    ],
    "within_group": true
   },
@@ -30230,12 +30350,12 @@
    "b": "pazhamozhi_nanooru:358",
    "type": "parallel_domain",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "In the proverb, giving and doing good at a fit occasion, ‘தக்குழி நோக்கி அறஞ்செய்யின்’, constitute the ‘எய்ப்பினில் வைப்பு’ available in need. The singer addresses his king as the servants' own ‘வைப்பனே’ in exhaustion, then asks ‘எனை வைப்பதோ’ of the very reserve to which he appeals.",
-   "text_issue": "tiruvasagam:102 line 6 prints ‘எய்ப்பனில்’, varying from the proverb's ‘எய்ப்பினில்’. Its proximity to ‘வைப்பனே’ supports the connection. | Tiruvasagam 102.6 prints எய்ப்பனில் beside the proverb’s எய்ப்பினில். The comparison rests on the recognizable phrase and the repeated வைப்பு root.",
+   "text_issue": "Tiruvasagam 102.6 prints «எய்ப்பனில்» against the proverb's «எய்ப்பினில்». The adjacent «வைப்பனே எனை வைப்பதோ» makes the play on keeping clear. | Tiruvasagam 102.6 prints எய்ப்பனில், close to the proverb’s எய்ப்பினில். The vocative and the following question are clear. | tiruvasagam:102 line 6 prints ‘எய்ப்பனில்’, varying from the proverb's ‘எய்ப்பினில்’. Its proximity to ‘வைப்பனே’ supports the connection. | Tiruvasagam 102.6 prints எய்ப்பனில் beside the proverb’s எய்ப்பினில். The comparison rests on the recognizable phrase and the repeated வைப்பு root.",
    "chapter": 14,
    "book": "tiruvasagam",
    "target_book": "pazhamozhi_nanooru",
@@ -30244,6 +30364,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave8",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave8",
      "grader": "g1",
@@ -30264,6 +30402,8 @@
     }
    ],
    "reasons": [
+    "The proverb transfers the name of a reserve from stored property to timely generosity, «தக்குழி நோக்கி அறஞ்செய்யின் … எய்ப்பினில் வைப்பு». The singer addresses a personal reserve for weary servants, «தொழும்பாளர் எய்ப்பனில் வைப்பனே», then asks that very person «எனை வைப்பதோ» in a world where he languishes. His ability to question the reserve is the distinctive devotional turn.",
+    "தக்குழி நோக்கி அறஞ்செய்யின் identifies well-timed good action as the reserve available in exhaustion, எய்ப்பினில் வைப்பு. The singer addresses the king as his servants’ வைப்பனே and immediately asks எனை வைப்பதோ, turning available help into a person answerable for keeping him here to languish.",
     "In the proverb, giving and doing good at a fit occasion, ‘தக்குழி நோக்கி அறஞ்செய்யின்’, constitute the ‘எய்ப்பினில் வைப்பு’ available in need. The singer addresses his king as the servants' own ‘வைப்பனே’ in exhaustion, then asks ‘எனை வைப்பதோ’ of the very reserve to which he appeals.",
     "தக்குழி நோக்கி அறஞ்செய்யின் connects timely generosity with the reserve called எய்ப்பினில் வைப்பு. The petitioner addresses his king as தொழும்பாளர் எய்ப்பனில் வைப்பனே, then turns the root back on him in எனை வைப்பதோ, asking that living reserve why it keeps him here to languish."
    ],
@@ -34930,7 +35070,7 @@
    "b": "siddhar:302",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -34944,6 +35084,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave8",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave8",
      "grader": "g1",
@@ -34964,6 +35122,8 @@
     }
    ],
    "reasons": [
+    "“போயினர் யான் பாவியேன்” sets the servants’ departure against the petitioner’s present condition in the “புழுக்கணுடைப் புன்குரம்பை.” The Siddhar calls the body a “சிறுபுழுக் குரம்பையை,” then specifies when he wants shelter at Siva’s feet: “பிணமெனப் படுத்தியான் புறப்படும் பொழுது,” when he lays it down and leaves.",
+    "After «பழுத்தமனத் தடியருடன் போயினர்», the speaker asking his owner for shelter still has his «புழுக்கணுடைப் புன்குரம்பை». The Siddhar calls the body a «சிறுபுழுக் குரம்பை» and asks for shelter at Siva’s feet specifically «பிணமெனப் படுத்தியான் புறப்படும் பொழுது». The hut locates one appeal in continued bodily life and the other at departure.",
     "After saying the ripe-hearted servants have gone, போயினர், the petitioner calls his own lodging a புழுக்கணுடைப் புன்குரம்பை and asks its owner for shelter. The Siddhar also calls the body a சிறுபுழுக் குரம்பை, but பிணமெனப் படுத்தியான் புறப்படும் பொழுது places his appeal at the moment he will leave it.",
     "In 408, ‘போயினர்’ describes the ripe-hearted servants, while the speaker still calls to his master from his ‘புன்குரம்பை’. The Siddhar calls his body a ‘சிறுபுழுக் குரம்பை’ and asks for refuge at the moment ‘பிணமெனப் படுத்தியான் புறப்படும்’. What departs in each prayer gives the worm-filled hut its particular force."
    ],

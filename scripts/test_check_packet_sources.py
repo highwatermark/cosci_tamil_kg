@@ -1,6 +1,7 @@
 """Run with python3 -I scripts/test_check_packet_sources.py. All reference probes are synthetic."""
 from collections import defaultdict
 from contextlib import redirect_stdout
+import hashlib
 from io import StringIO
 import json
 from pathlib import Path
@@ -61,6 +62,34 @@ class PacketSourceTest(unittest.TestCase):
         self.witness.public = audit.normalized(words)
         self.witness.check(value, self.ids, "note")
         self.assertFalse(audit.issues)
+
+    def test_four_tamil_tokens_confirmed_from_the_cited_primary(self):
+        vid = "kural:270"
+        first, second = map(audit.packets.bm.tamil_only, audit.packets.bm.graph_tamil(vid))
+        # A fresh division into four tokens straddles the two printed lines.
+        tamil = " ".join((first[-8:-4], first[-4:], second[:4], second[4:8]))
+        self.witness.add(tamil, "synthetic")
+        self.assertEqual(self.witness.hits(tamil), ["synthetic"])
+        self.assertEqual(self.witness.unconfirmed_hits(tamil, ("kural:1", vid)), [])
+        self.assertEqual(self.witness.unconfirmed_hits(tamil, ("kural:1",)), ["synthetic"])
+        self.assertEqual(self.witness.unconfirmed_hits(tamil, ()), ["synthetic"])
+
+        english = "paper lanterns hover above seven blue shipping crates"
+        self.witness.add(english, "synthetic")
+        self.witness.check(tamil + " " + english, (vid,), "note")
+        self.assertIn("exclusive overlap synthetic", self.reasons())
+
+    def test_eight_word_english_exception_requires_exact_source_field_and_id(self):
+        english = "paper lanterns hover above seven blue shipping crates"
+        self.assertEqual(len(audit.tokenize(english)), 8)
+        self.witness.add(english, "synthetic")
+        self.witness.add(english, "second-source")
+        vid = "kural:1"
+        digest = hashlib.sha256(english.encode()).hexdigest()
+        with patch.dict(audit.REVIEWED, {(vid, digest, "synthetic"): "test fixture"}):
+            self.assertEqual(self.witness.unconfirmed_hits(english, (vid,)), ["second-source"])
+            self.assertEqual(self.witness.unconfirmed_hits(english + ".", (vid,)), ["second-source", "synthetic"])
+            self.assertEqual(self.witness.unconfirmed_hits(english, ("kural:2",)), ["second-source", "synthetic"])
 
     def test_modern_near_match(self):
         source = "twelve paper lanterns hover above seven blue wooden shipping crates"

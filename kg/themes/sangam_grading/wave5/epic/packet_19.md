@@ -1126,7 +1126,7 @@ Marker's event: None
   claim (line 78, buddhist, asserted, voiced by அறவண அடிகள் (aravanar)): those who avoid them, keep the precepts and give are born as gods, humans and Brahmas
 
 ## LINK akananuru:366 -> purananuru:24 type=SAME_IMAGE
-Note: Evvi is the unsparing giver (ஓம்பா ஈகை மாவேள் எவ்வி) in the Purananuru poem and the lord who gives toddy to the fishermen to end a brawl in 366.
+Note: [Archive redaction. The historical graders received the original field. A later source check identified wording shared with a modern witness.]
 Teaches: The Purananuru names Evvi's giving as a title, while the akam simile shows it as a scene of keeping peace between farmers and salt-makers and makes his shade a measure of a woman's comfort, so a patron's fame for protection became an akam image of shelter.
 
 ### akananuru:366 (Akananuru 366, நித்திலக்கோவை)

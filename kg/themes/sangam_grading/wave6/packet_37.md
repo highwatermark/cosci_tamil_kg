@@ -1025,7 +1025,7 @@ Marker's nuance: The verse says both kinds, so good deeds are also among what mu
 
 ## LINK civaka_cintamani:2812 -> civaka_cintamani:511 type=DEVELOPS
 Note: On the sea the merchants are told not to weep over the suffering ripened deeds have brought but to think on the flower-feet of the lord; here the lotus feet of the Lord under the asoka are praised and wished upon the head.
-Teaches: The sea-scene told the crew to take refuge in the feet of the Lord, and this sermon names whose feet they are and why they save.
+Teaches: [Archive redaction. The historical graders received the original field. A later source check identified wording shared with a modern witness.]
 
 ### civaka_cintamani:2812 (Civaka Cintamani 2812, முத்தி இலம்பகம்)
    1 கொங்கு விம்மு குளிர்பிண்டிக் குழவி ஞாயிற் றெழிலேய்ப்பச்

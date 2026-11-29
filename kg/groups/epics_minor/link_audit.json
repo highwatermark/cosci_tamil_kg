@@ -20,11 +20,11 @@
   "teaches_failed": 961,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 441,
-   "exact": 277,
-   "exact_pct": 62.8,
-   "kappa_sound": 0.656,
-   "disagreements": 67
+   "grade_pairs": 464,
+   "exact": 287,
+   "exact_pct": 61.9,
+   "kappa_sound": 0.64,
+   "disagreements": 69
   },
   "calibration": {
    "links": 376,
@@ -82,11 +82,11 @@
     "teaches_failed": 132,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 205,
-     "exact": 150,
-     "exact_pct": 73.2,
-     "kappa_sound": 0.673,
-     "disagreements": 25
+     "grade_pairs": 210,
+     "exact": 151,
+     "exact_pct": 71.9,
+     "kappa_sound": 0.64,
+     "disagreements": 26
     },
     "calibration": {
      "links": 132,
@@ -102,7 +102,7 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 20
+     "gpt-6.2-astra": 22
     }
    },
    "soolamani": {
@@ -118,11 +118,11 @@
     "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 157,
-     "exact": 89,
-     "exact_pct": 56.7,
-     "kappa_sound": 0.234,
-     "disagreements": 27
+     "grade_pairs": 175,
+     "exact": 98,
+     "exact_pct": 56.0,
+     "kappa_sound": 0.238,
+     "disagreements": 28
     },
     "calibration": {
      "links": 244,
@@ -138,7 +138,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 28
+     "gpt-6.2-astra": 32
     }
    },
    "udayana_kumara_kaviyam": {
@@ -227,11 +227,11 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 106,
-     "exact": 68,
-     "exact_pct": 64.2,
+     "grade_pairs": 111,
+     "exact": 70,
+     "exact_pct": 63.1,
      "kappa_sound": 0.936,
-     "disagreements": 9
+     "disagreements": 10
     },
     "calibration": {
      "links": 316,
@@ -253,11 +253,11 @@
     "teaches_failed": 66,
     "agreement": {
      "links_graded_more_than_once": 22,
-     "grade_pairs": 56,
-     "exact": 36,
-     "exact_pct": 64.3,
-     "kappa_sound": 0.531,
-     "disagreements": 8
+     "grade_pairs": 61,
+     "exact": 37,
+     "exact_pct": 60.7,
+     "kappa_sound": 0.43,
+     "disagreements": 9
     },
     "calibration": {
      "links": 268,
@@ -307,10 +307,10 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 197,
-     "exact": 124,
-     "exact_pct": 62.9,
-     "kappa_sound": 0.634,
+     "grade_pairs": 210,
+     "exact": 131,
+     "exact_pct": 62.4,
+     "kappa_sound": 0.636,
      "disagreements": 23
     },
     "calibration": {
@@ -9536,12 +9536,12 @@
    "b": "manimekalai:27:183-201",
    "type": "tension",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": "same_image",
    "teaches_holds": true,
    "reason": "Both units use the same stock example of gram cooked into a mash (கும்மாயம்; Manimekalai பயற்றுத் தன்மை கெடாது கும்மாயம் இயற்றி), and the teaches point about which side voices the objection is fair. But the two make no incompatible claims: the Manimekalai reports the Jain example and Mokkalan attacks it in a debate the Jain work then answers. That is a shared example, not a tension.",
-   "text_issue": "Neelakesi 388 line 1 (பயற்றியல்டே) is corrupt. | 388 line 1 பயற்றியல்டே is corrupt.",
+   "text_issue": "Neelakesi 388.1 has the damaged பயற்றியல்டே. The demand in lines 2–4 and the reference to the mash still identify the disputed example. | Neelakesi 388.1 has the damaged பயற்றியல்டே. The demand in lines 2–4 remains legible, and Manimekalai 27.185–186 supplies the clear formulation of the example. | Neelakesi 388 line 1 (பயற்றியல்டே) is corrupt. | 388 line 1 பயற்றியல்டே is corrupt.",
    "chapter": 18,
    "book": "neelakesi",
    "target_book": "manimekalai",
@@ -9550,6 +9550,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -9570,6 +9588,8 @@
     }
    ],
    "reasons": [
+    "The Jain speaker in Manimekalai affirms பயற்றுத் தன்மை கெடாது even as the particular gram perishes in making கும்மாயம், then continues his exposition. Mokkalan challenges his interlocutor to identify the one பொருள் in both conditions and threatens to call it ஆமை மயிர். The clash is between those speakers, and the Jain epic gives the objection to the Buddhist.",
+    "The Jain’s பயற்றுத் தன்மை கெடாது explicitly preserves the nature of the gram even as அப் பயறு அழிதலும் allows its destruction. Mokkalan challenges his interlocutor to identify ஓர் பொருள் across the two states, threatening the verdict ஆமை மயிர் if she cannot. The objection belongs to the quoted challenger, while the Jain in Manimekalai proceeds directly to the next part of his account.",
     "Both units use the same stock example of gram cooked into a mash (கும்மாயம்; Manimekalai பயற்றுத் தன்மை கெடாது கும்மாயம் இயற்றி), and the teaches point about which side voices the objection is fair. But the two make no incompatible claims: the Manimekalai reports the Jain example and Mokkalan attacks it in a debate the Jain work then answers. That is a shared example, not a tension.",
     "The stock example is truly shared: Manimekalai 185-186 பயற்றுத் தன்மை கெடாது கும்மாயம் இயற்றி and Mokkalan's கும்மாயத்திரிபு with his demand to show the one persisting thing or call it ஆமை மயிர். The two texts do not make incompatible claims about it; one records the Jain's illustration, the other a Buddhist attack on it, which is a shared figure used differently rather than a tension."
    ],
@@ -30817,12 +30837,12 @@
    "b": "tirumanthiram:266",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "1165 'சினமெனப் பட்ட தீயுட் பிறந்தது செருக்கு' is a warrior's boast; Tirumanthiram 266 'மலிந்தவர் மாளும் துணையும் ஒன்றின்றி மெலிந்த சினத்தினுள் வீழ்ந்தொழிந்தாரே' gives no origin of pride from anger and the 'மலிந்தவர்' are not clearly the proud. The 'no face or voice' gain has no basis in 266. Only the word சினம் is shared.",
-   "text_issue": "tirumanthiram:266 மெலிந்த சினம் is obscure.",
+   "text_issue": "Soolamani 1–2 allows செருக்கு நன்னீர் to continue the imagery of making the sword. Tirumanthiram’s மலிந்தவர் does not unambiguously mean the proud. | Soolamani 1–4, the attachment of ‘பிறந்தது’ and ‘செருக்கு நன்னீர்’ within the sword description is decisive. Tirumanthiram’s ‘மலிந்தவர்’ does not specify pride by itself. | tirumanthiram:266 மெலிந்த சினம் is obscure.",
    "chapter": 52,
    "book": "soolamani",
    "target_book": "tirumanthiram",
@@ -30831,6 +30851,24 @@
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -30851,6 +30889,8 @@
     }
    ],
    "reasons": [
+    "சினமெனப் பட்ட தீயுட் பிறந்தது occurs in the narrator’s extended picture of the sword at which the man glances before speaking. Tirumular associates மலிந்தவர் with anger and dying துணையும்ஒன் றின்றி, but he gives no condition on the epic image and does not trace the fate of pride specifically born of anger.",
+    "The epic’s ‘தீயுட் பிறந்தது’ opens a sustained description ending in the warrior looking at his ‘ஒள்வாள்’, so attaching the birth specifically to pride is precarious. Tirumular gives ‘மலிந்தவர்’ a supportless end in anger, but does not identify them as people whose pride grew from anger. Even on the proposed readings, a later consequence would supply no condition on the epic’s claim.",
     "1165 'சினமெனப் பட்ட தீயுட் பிறந்தது செருக்கு' is a warrior's boast; Tirumanthiram 266 'மலிந்தவர் மாளும் துணையும் ஒன்றின்றி மெலிந்த சினத்தினுள் வீழ்ந்தொழிந்தாரே' gives no origin of pride from anger and the 'மலிந்தவர்' are not clearly the proud. The 'no face or voice' gain has no basis in 266. Only the word சினம் is shared.",
     "1165 describes a warrior as born of the fire of anger with pride (சினமெனப் பட்ட தீயுள் பிறந்தது செருக்கு) in praise of martial fury; Tirumanthiram 266 condemns மலிந்தவர், whose sense (wealth or pride) is itself uncertain, as falling into மெலிந்த சினம். The link rests on reading மலிந்தவர் as the proud and the epic's heroic anger as the same vice."
    ],
@@ -35112,7 +35152,7 @@
    "b": "naladiyar:93",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 6,
+   "graders": 8,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -35163,6 +35203,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave23",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -35186,6 +35244,8 @@
     "The narrator gives several grounds for the prince's delight, from ‘தெவ்வரங் கின்மை யாலுந்’ to ‘திருவினாலுஞ்’, without claiming that his prosperity must last. ‘விடுக்கும் வினையுலந்தக் கால்’ explains when wealth slips away in the maxim, but applying that account to this prince supplies a premise and leaves no assertion in the epic whose scope it limits.",
     "The narrator gives immediate grounds for the prince’s joy, from ‘தெவ்வரங் கின்மை யாலுந்’ to ‘திருவினாலுஞ் செருக்கிய’, without saying how long his wealth will last. ‘நில்லாது செல்வம் … வினையுலந்தக் கால்’ supplies a karmic account one can bring to the scene, but the prince’s present elation makes no claim about permanence for that account to limit.",
     "The epic gives several causes for the prince being ‘செருக்கிய களியன்’, including the absence of enemies and the presence of ‘செவ்வலர்த் திரு’. It leaves the origin and duration of that prosperity open. ‘நில்லாது செல்வம் ... வினையுலந்தக் கால்’ supplies an external account of its possible end, but the epic makes no claim of permanence for that condition to limit.",
+    "The epic gives immediate reasons for the prince’s joy, from ‘தெவ்வரங் கின்மையாலும்’ to ‘திருவினாலும்’, without explaining the ultimate source of his prosperity. ‘நில்லாது செல்வம் … வினையுலந்தக் கால்’ supplies a karmic reading one could apply to that prosperity, but the epic makes no claim about its duration for the maxim to qualify.",
+    "The epic's repeated “யாலுந்” and “யாலுஞ்” give reasons for the prince's “செருக்கிய களி,” without making a claim about how long his fortune must last. “விடுக்கும் வினையுலந்தக் கால்” conditions the persistence of wealth in the Naladiyar. Applying it to this prince supplies an interpretation from outside his story, with no corresponding assertion in the epic for it to qualify.",
     "1552 'செருக்கிய களியன் ஆனான்' says nothing of the source of his fortune, and the teaches line concedes 'the verse says no such thing'. Naladiyar 93 (செல்வம் ... விடுக்கும் வினை உலந்தக் கால்) is brought in as a karmic gloss the epic does not offer, which is a shared theme, not a qualification.",
     "1552 states only the prince's elation with no foe, wife, earth and Fortune (செருக்கிய களியன் ஆனான்); the teaches sentence itself concedes 'the verse says no such thing' about karma. Naladiyar 93's claim (விடுக்கும் வினையுலந்தக் கால்) is imported onto a verse that neither tests nor illustrates it."
    ],

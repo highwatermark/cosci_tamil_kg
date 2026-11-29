@@ -2,7 +2,9 @@
 Usage: python3 -I scripts/check_packet_sources.py RUN CHAPTER.json [...]
 
 Checks source coverage, packet structure, exclusive 4-token Tamil and 8-token
-English overlaps, and shorter quotations against their aligned witness. A long
+English overlaps, and shorter quotations against their aligned witness. A
+Tamil overlap can be retained if its letters occur in the cited primary verse
+under the edition's word divisions. A long
 near-match separated by a single changed token also requires source review.
 No packet is written and diagnostics print only controlled labels, IDs and counts.
 The coverage report identifies reference material absent from a filtered checkout.
@@ -105,6 +107,13 @@ def normalized(value):
     return " " + " ".join(tokenize(value)) + " "
 
 
+@lru_cache(maxsize=1024)
+def primary_letters(vid):
+    """Tamil of a cited verse, joined across the edition's word and line divisions."""
+    lines = packets.bm.graph_tamil(vid) or ()
+    return packets.bm.tamil_only(" ".join(rights.public_tamil(vid, lines)))
+
+
 class WitnessIndex:
     """In-memory reference fingerprints. Never serialize or log the source passages."""
 
@@ -182,6 +191,25 @@ class WitnessIndex:
     def hits(self, value):
         return sorted({source for gram in grams(value) for source in self.sources.get(gram, ())})
 
+    def unconfirmed_hits(self, value, ids):
+        """Return witness overlaps lacking a reviewed field or the cited original Tamil."""
+        hits = self.hits(value)
+        if not hits:
+            return []
+        digest = hashlib.sha256(value.encode()).hexdigest()
+        unresolved = []
+        for source in hits:
+            if any((vid, digest, source) in REVIEWED for vid in ids):
+                counts["independently reviewed overlap occurrences"] += 1
+                continue
+            matches = [g for g in grams(value) if source in self.sources.get(g, ())]
+            if all(g[0][0] >= "\u0b80" and any("".join(g) in primary_letters(vid) for vid in ids)
+                   for g in matches):
+                counts["overlap occurrences verified in the cited primary Tamil"] += 1
+                continue
+            unresolved.append(source)
+        return unresolved
+
     @lru_cache(maxsize=16384)
     def near_hits(self, value, vid):
         """Two aligned runs separated by a single substitution, addition, or deletion."""
@@ -228,12 +256,8 @@ class WitnessIndex:
                 counts["reviewed public-domain editor annotations"] += 1
         if not neutral:
             require(not MODERN_ATTRIBUTION.search(value), "unnamed modern interpretation", where)
-        for source in self.hits(value):
-            digest = hashlib.sha256(value.encode()).hexdigest()
-            if any((v, digest, source) in REVIEWED for v in ids):
-                counts["independently reviewed overlap occurrences"] += 1
-            else:
-                require(False, "exclusive overlap " + source, where)
+        for source in self.unconfirmed_hits(value, ids):
+            require(False, "exclusive overlap " + source, where)
         for vid in ids:
             for source in self.near_hits(value, vid):
                 require(False, "aligned near-match " + source, where)

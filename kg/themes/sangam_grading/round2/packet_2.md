@@ -1391,7 +1391,7 @@ Marker's nuance: The gift is praised by its consequence: one night's giving ende
 Marker's fields: akam/puram: puram; marker's thinai: paadaan
 
 ## LINK akananuru:366 -> purananuru:24 type=SAME_IMAGE
-Note: Evvi is the unsparing giver (ஓம்பா ஈகை மாவேள் எவ்வி) in the Purananuru poem and the lord who gives toddy to the fishermen to end a brawl in 366.
+Note: [Archive redaction. The historical graders received the original field. A later source check identified wording shared with a modern witness.]
 Teaches: The Purananuru names Evvi's giving as a title, while the akam simile shows it as a scene of keeping peace between farmers and salt-makers and makes his shade a measure of a woman's comfort, so a patron's fame for protection became an akam image of shelter.
 
 ### akananuru:366 (Akananuru 366, நித்திலக்கோவை)
