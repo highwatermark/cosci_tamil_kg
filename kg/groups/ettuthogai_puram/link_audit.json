@@ -17,10 +17,10 @@
   "teaches_failed": 170,
   "agreement": {
    "links_graded_more_than_once": 148,
-   "grade_pairs": 889,
-   "exact": 645,
-   "exact_pct": 72.6,
-   "kappa_sound": 0.64,
+   "grade_pairs": 896,
+   "exact": 652,
+   "exact_pct": 72.8,
+   "kappa_sound": 0.642,
    "disagreements": 64
   },
   "calibration": {
@@ -79,10 +79,10 @@
     "teaches_failed": 144,
     "agreement": {
      "links_graded_more_than_once": 122,
-     "grade_pairs": 814,
-     "exact": 596,
-     "exact_pct": 73.2,
-     "kappa_sound": 0.657,
+     "grade_pairs": 821,
+     "exact": 603,
+     "exact_pct": 73.4,
+     "kappa_sound": 0.659,
      "disagreements": 53
     },
     "calibration": {
@@ -99,7 +99,7 @@
     "grader_models": {
      "opus": 639,
      "sonnet": 25,
-     "gpt-6.2-astra": 26
+     "gpt-6.2-astra": 28
     }
    }
   },
@@ -140,10 +140,10 @@
     "teaches_failed": 70,
     "agreement": {
      "links_graded_more_than_once": 68,
-     "grade_pairs": 520,
-     "exact": 378,
-     "exact_pct": 72.7,
-     "kappa_sound": 0.659,
+     "grade_pairs": 527,
+     "exact": 385,
+     "exact_pct": 73.1,
+     "kappa_sound": 0.663,
      "disagreements": 29
     },
     "calibration": {
@@ -4835,7 +4835,7 @@
    "b": "naladiyar:241",
    "type": "agrees",
    "grade": "weak",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -4868,6 +4868,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave5/epic",
      "grader": "g1",
      "model": "opus",
@@ -4880,6 +4898,8 @@
    "reasons": [
     "Both put shame on the attacker, but the foe in 36 is not humbled: he sits at ease (ஆங்குஇனி திருந்த வேந்தன்). Naladiyar 241's shame is before பகைவர் பணிவிடம். The overlap is partial, and 'the poets used this to bring wars to an end' goes beyond 36's அடுநை யாயினும் விடுநை யாயினும்.",
     "Shame falls on the victor in both: 36 மலைத்தனை எண்பது நாணுத்தகவு உடைத்தே, and the Naladiyar தாமேயும் நாணித் தலைச்செல்லார். But the Naladiyar's foe is humbled (பகைவர் பணிவிடம்), while 36's foe sits at ease behind his walls (ஆங்குஇனி திருந்த வேந்தன்). 'The poets used this sense of honour to bring wars to an end' generalises from one poem.",
+    "“பகைவர் பணிவிடம்” is the occasion for the worthy to feel shame and refrain from advancing, whereas the rival in 36 remains seated behind his walls and “மலைத்தனை எண்பது நாணுத்தகவு” locates the disgrace in claiming to have fought him. “அடுநை யாயினும், விடுநை யாயினும்” leaves the king a choice, supporting an appeal to his honour but giving no outcome or basis for a general claim that such appeals ended wars.",
+    "The siege poet tells the king that to claim battle with a rival who stayed inside would be “நாணுத்தகவு,” leaving the choice with him in “அடுநை யாயினும், விடுநை யாயினும்.” The maxim explicitly makes the enemy’s “பணிவிடம்” the occasion for the worthy to feel shame and withhold their advance. The appeal to the stronger party’s honour is shared, but remaining behind walls does not establish submission, and the poem gives no general history of how poets ended wars.",
     "36 ends மலைத்தனை எண்பது நாணுத்தகவு உடைத்தே, shame for the besieger, and Naladiyar 241 says the worthy தாமேயும் நாணித் தலைச்செல்லார் when foes are humbled. In 36, though, the enemy is not humbled (பணிவிடம்): he sits at ease behind his walls (இனிது இருந்த வேந்தனொடு). Teaches also generalises from one poem to what 'the poets' did."
    ],
    "within_group": false

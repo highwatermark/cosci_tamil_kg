@@ -24,11 +24,11 @@
   "teaches_failed": 310,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 822,
-   "exact": 537,
-   "exact_pct": 65.3,
-   "kappa_sound": 0.507,
-   "disagreements": 106
+   "grade_pairs": 861,
+   "exact": 566,
+   "exact_pct": 65.7,
+   "kappa_sound": 0.515,
+   "disagreements": 107
   },
   "calibration": {
    "links": 160,
@@ -154,10 +154,10 @@
     "teaches_failed": 28,
     "agreement": {
      "links_graded_more_than_once": 15,
-     "grade_pairs": 52,
-     "exact": 35,
-     "exact_pct": 67.3,
-     "kappa_sound": 0.346,
+     "grade_pairs": 57,
+     "exact": 40,
+     "exact_pct": 70.2,
+     "kappa_sound": 0.374,
      "disagreements": 7
     },
     "calibration": {
@@ -173,7 +173,8 @@
     },
     "grader_models": {
      "opus": 85,
-     "sonnet": 4
+     "sonnet": 4,
+     "gpt-6.2-astra": 2
     }
    },
    "muthumozhikkanchi": {
@@ -223,10 +224,10 @@
     "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 109,
-     "exact": 62,
-     "exact_pct": 56.9,
-     "kappa_sound": 0.144,
+     "grade_pairs": 116,
+     "exact": 69,
+     "exact_pct": 59.5,
+     "kappa_sound": 0.178,
      "disagreements": 16
     },
     "calibration": {
@@ -243,7 +244,7 @@
     "grader_models": {
      "opus": 187,
      "sonnet": 4,
-     "gpt-6.2-astra": 8
+     "gpt-6.2-astra": 10
     }
    },
    "pazhamozhi_nanooru": {
@@ -259,11 +260,11 @@
     "teaches_failed": 73,
     "agreement": {
      "links_graded_more_than_once": 81,
-     "grade_pairs": 184,
-     "exact": 128,
-     "exact_pct": 69.6,
-     "kappa_sound": 0.493,
-     "disagreements": 33
+     "grade_pairs": 206,
+     "exact": 140,
+     "exact_pct": 68.0,
+     "kappa_sound": 0.507,
+     "disagreements": 34
     },
     "calibration": {
      "links": 76,
@@ -278,7 +279,7 @@
     },
     "grader_models": {
      "opus": 577,
-     "gpt-6.2-astra": 14,
+     "gpt-6.2-astra": 18,
      "sonnet": 21
     }
    },
@@ -329,10 +330,10 @@
     "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 115,
-     "exact": 78,
-     "exact_pct": 67.8,
-     "kappa_sound": 0.345,
+     "grade_pairs": 120,
+     "exact": 83,
+     "exact_pct": 69.2,
+     "kappa_sound": 0.391,
      "disagreements": 15
     },
     "calibration": {
@@ -349,7 +350,7 @@
     "grader_models": {
      "opus": 206,
      "sonnet": 6,
-     "gpt-6.2-astra": 4
+     "gpt-6.2-astra": 6
     }
    }
   },
@@ -417,11 +418,11 @@
     "teaches_failed": 296,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 797,
-     "exact": 521,
-     "exact_pct": 65.4,
-     "kappa_sound": 0.511,
-     "disagreements": 100
+     "grade_pairs": 836,
+     "exact": 550,
+     "exact_pct": 65.8,
+     "kappa_sound": 0.52,
+     "disagreements": 101
     },
     "calibration": {
      "links": 160,
@@ -9283,12 +9284,12 @@
    "b": "innaa_narpathu:24",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "ஏமமில் மூதூர் (24) and கட்டில்லா மூதூர் (25) are a real repeated figure. But teaches depends on verse 23, which is not printed, and on reading கட்டு as bonds of order, when it can as well mean guard or fastening, which would make 25 repeat 24 rather than move 'from stone to order'.",
-   "text_issue": "Innaa 25 line 1 has printed variants (இடுக்க ணனிகண்டா னன்கின்னா / கண்டாற் பெரிதின்னா). | the packet flags a variant reading in line 1 of innaa_narpathu:25",
+   "text_issue": "Innaa Narpathu 25.3, ‘கட்டு’, can suggest restraint or order, but the line gives no particulars of the missing safeguard. Verse 23 is outside the paired texts. | Innaa Narpathu 25.3, «கட்டில்லா». Whether the lack concerns physical enclosure or social order matters to the proposed progression. | Innaa 25 line 1 has printed variants (இடுக்க ணனிகண்டா னன்கின்னா / கண்டாற் பெரிதின்னா). | the packet flags a variant reading in line 1 of innaa_narpathu:25",
    "chapter": 2,
    "book": "innaa_narpathu",
    "target_book": "innaa_narpathu",
@@ -9297,6 +9298,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -9317,6 +9336,8 @@
     }
    ],
    "reasons": [
+    "‘ஏமமில் மூதூ ரிருத்தல்’ and ‘கட்டில்லா மூதூ ருறை’ both count residence in a town lacking a safeguard as painful. The two entries give little basis for making the latter specifically about social ties, and neither supplies the stone wall required for the proposed three-stage progression.",
+    "«ஏமமில் மூதூ ரிருத்தல்» and «கட்டில்லா மூதூ ருறை» closely match as judgments about painful places to live. But «கட்டு» does not specify social bonds as the distinct next step beyond protection, and the proposed starting point in verse 23 is outside the two printed texts.",
     "ஏமமில் மூதூர் (24) and கட்டில்லா மூதூர் (25) are a real repeated figure. But teaches depends on verse 23, which is not printed, and on reading கட்டு as bonds of order, when it can as well mean guard or fastening, which would make 25 repeat 24 rather than move 'from stone to order'.",
     "The series is real: சிறையில்லாத மூதூர் (23), ஏமமில் மூதூர் (24), கட்டில்லா மூதூர் (25). But 'from its stone to its order' needs கட்டு to mean bonds of order, and it can as well mean guard or fence, which would make 25 another defence. Teaches rests on that reading."
    ],
@@ -20603,7 +20624,7 @@
    "b": "pazhamozhi_nanooru:14",
    "type": "agrees",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -20617,6 +20638,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -20646,6 +20685,8 @@
     }
    ],
    "reasons": [
+    "“கற்றான் ஒருவனும் பாடிலனே” makes even the learned person's standing depend on appearing before a receptive audience. Addressing the hill-country lord, the proverb applies the same dependence to learned speech itself, since before “கல்லார்முன்” even “நல்லவும் தீயவாம்”. The two consequences fall respectively on the speaker and on what is said.",
+    "“கற்றான் ஒருவனும் பாடிலனே” gives even a learned person little standing before the foolish. Addressing the hill lord, the proverb locates the corresponding loss in what is said there, “கல்லார்முன் சொல்லிய நல்லவும் தீயவாம்.” Both make the reception of learning depend on the audience.",
     "Both make the same specific claim about learning before the unlearned (கற்றான் ஒருவனும் பாடிலனே கல்லாதார் ... முன்னர்ப் படின் / சுழிநுட்பம் கல்லார்முன் சொல்லிய நல்லவும் தீயவாம்), and item 3 carries it. teaches is true: one counts the loss to the man (பாடிலன்), the other to the words (தீயவாம்).",
     "Both put learning before the unlearned. Pazhamozhi says சொல்லிய நல்லவும் தீயவாம், the words go bad, while Nanmanikkadigai says கற்றான் ஒருவனும் பாடிலனே, the man loses standing. Damage to the teaching and to the teacher is a true account of what the pair shows. Item 3 is the right item.",
     "Pazhamozhi 14 says the good things said before the unlearned turn bad (நல்லவும் தீயவாம்), Nanmanikkadigai 97 that the learned man himself has no standing there (கற்றான் ஒருவனும் பாடிலனே). The note reports both accurately and the words/speaker distinction is a real, specific difference."
@@ -24244,12 +24285,12 @@
    "b": "naladiyar:147",
    "type": "same_image",
    "grade": "forced",
-   "graders": 7,
+   "graders": 9,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Naladiyar 147's decayed house that still keeps a dry corner (பெய்யா ஒருசிறை) is a clear image; Pazhamozhi 60's 'குழுவத்தார் மேயிருந்த என்றூடு அறுப்பினும் மன்று' is obscure, and reading it as a damaged building that stays a hall is a guess the note itself admits. A same_image link built on an uncertain proverb, with a teaches that rests on that guess, is forced.",
-   "text_issue": "Pazhamozhi 60.3–4, especially «என்றூடு அறுப்பினும்», does not securely identify physical damage to the assembly hall. The shared-image claim depends on that construction. | Pazhamozhi 60.3–4, especially என்றூடு அறுப்பினும், does not securely identify what is cut. The proposed common physical image depends on that identification. | Line 4 என்றூடு is obscure and may be corrupt; the proverb's construction is not secure. | Line 4 என்றூடு is obscure; the proverb's sense is not secure. | 60 flagged uncertain; என்றூடு obscure. | pazhamozhi_nanooru:60 lines 3–4, especially ‘என்றூடு அறுப்பினும்’, leave uncertain what is cut and what happens to the assembly place. | Pazhamozhi 60.3–4, especially என்றூடு அறுப்பினும், leaves the object of the cutting uncertain. The proposed common physical image depends on that object.",
+   "text_issue": "Pazhamozhi 60.3–4, especially «என்றூடு அறுப்பினும்», does not securely identify physical damage to the assembly hall. The shared-image claim depends on that construction. | Pazhamozhi 60.3–4, especially என்றூடு அறுப்பினும், does not securely identify what is cut. The proposed common physical image depends on that identification. | Pazhamozhi 60.3–4, especially ‘என்றூடு அறுப்பினும்’. What is cut, and in what sense the assembly remains, determine whether the proposed architectural image exists. | Pazhamozhi 60.3–4, especially «என்றூடு அறுப்பினும் மன்று». What is cut or broken off determines whether the shared architectural image holds. | Line 4 என்றூடு is obscure and may be corrupt; the proverb's construction is not secure. | Line 4 என்றூடு is obscure; the proverb's sense is not secure. | 60 flagged uncertain; என்றூடு obscure. | pazhamozhi_nanooru:60 lines 3–4, especially ‘என்றூடு அறுப்பினும்’, leave uncertain what is cut and what happens to the assembly place. | Pazhamozhi 60.3–4, especially என்றூடு அறுப்பினும், leaves the object of the cutting uncertain. The proposed common physical image depends on that object.",
    "chapter": 8,
    "book": "pazhamozhi_nanooru",
    "target_book": "naladiyar",
@@ -24269,6 +24310,24 @@
     },
     {
      "run": "wave23",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -24325,6 +24384,8 @@
    "reasons": [
     "The Naladiyar unmistakably gives the damaged mansion a surviving function in «பெய்யா ஒருசிறை», then compares it to worthy action in hardship. «குழுவத்தார் மேயிருந்த … அறுப்பினும் மன்று» can suggest a hall retaining its standing, but the object of cutting and the survival of a building's function are uncertain. The warning in «சிறியர் என» supports the point about disparagement more securely than it supports the proposed architectural parallel.",
     "பெய்யா ஒருசிறை identifies the surviving dry corner of a ruined house and makes its continuing usefulness answer to செய்வர் செயற்பாலவை. The proverb gives an assembly and a மன்று, and the surrounding rebuke concerns calling people சிறியர், but the damaged fabric and surviving function of its hall both depend on a doubtful construction.",
+    "The mansion demonstrably retains shelter in ‘பெய்யா ஒருசிறை’, just as the well-born still ‘செய்வர் செயற்பா லவை’. The warning against treating people as ‘சிறியர்’ supports the point about regard, but ‘அறுப்பினும் மன்று’ does not securely identify a damaged building that continues to serve its purpose.",
+    "The Naladiyar specifies what the damaged house can still do in «பெய்யா ஒருசிறை», a corner sheltered from rain, and applies it to the conduct of the well-born. The warning to the coastal lord against treating people as «சிறியர்» and the closing «மன்று» support a comparison about standing, but «என்றூடு அறுப்பினும்» does not securely describe physical damage to a functioning hall.",
     "Naladiyar 147's decayed house that still keeps a dry corner (பெய்யா ஒருசிறை) is a clear image; Pazhamozhi 60's 'குழுவத்தார் மேயிருந்த என்றூடு அறுப்பினும் மன்று' is obscure, and reading it as a damaged building that stays a hall is a guess the note itself admits. A same_image link built on an uncertain proverb, with a teaches that rests on that guess, is forced.",
     "The shared image rests on a doubtful reading of P60's proverb: என்றூடு அறுப்பினும் மன்று does not clearly describe a damaged building, while Naladiyar 147's செய்கை யழிந்து சிதல்மண்டிற் றாயினும் plainly does. The note concedes the proverb is uncertain, so the pairing is built on a guess.",
     "147's decayed house keeps a dry corner (பெய்யா ஒருசிறை) while 60's proverb about a hall cut into (அறுப்பினும் மன்று) is obscure; the shared 'damaged building keeps its use' rests on the note's own uncertain reading of என்றூடு.",
@@ -26788,12 +26849,12 @@
    "b": "naladiyar:68",
    "type": "develops",
    "grade": "weak",
-   "graders": 3,
-   "disagree": false,
+   "graders": 5,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Naladiyar 68 says 'நீசர் வெகுளி ... பரக்கும்'; Pazhamozhi 111 has 'குலத்துச் சிறியார்' going in to calm a quarrel and rising even against those who part the fighters. There is no anger word in 111, its proverb (வெண்மா, காதி) is obscure, and the note passes over that 111 ranks the quarrelsome by birth, so the link needs a generous reading.",
-   "text_issue": "Lines 3-4 வெண்மாத் தலைக்கீழாக் காதி are obscure. | Lines 3-4 வெண்மாத் தலைக்கீழாக் காதி விடல் are obscure. | 111 proverb obscure (வெண்மாத் தலைக்கீழாக் காதி விடல்)",
+   "text_issue": "Pazhamozhi 111.3–4 leaves the physical action in the proverb obscure. The turn against the interveners is stated in lines 1–2. | The proverb beginning வெண்மாத் in 111.3–4 is obscure. The application to those intervening is already stated in lines 1–2. | Lines 3-4 வெண்மாத் தலைக்கீழாக் காதி are obscure. | Lines 3-4 வெண்மாத் தலைக்கீழாக் காதி விடல் are obscure. | 111 proverb obscure (வெண்மாத் தலைக்கீழாக் காதி விடல்)",
    "chapter": 13,
    "book": "pazhamozhi_nanooru",
    "target_book": "naladiyar",
@@ -26802,6 +26863,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/ethics",
    "grades": [
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/ethics",
      "grader": "g1",
@@ -26831,6 +26910,8 @@
     }
    ],
    "reasons": [
+    "‘கெடுங்காலம் இன்றிப் பரக்கும்’ describes anger that keeps extending, in contrast with the worthy person's anger that cools by itself. ‘கலாந்தணிப்பான் புக்கு விலக்குவார் மேலும் எழுதல்’ supplies a further target for such anger in the very people who step in to quiet a quarrel.",
+    "The Naladiyar's “நெடுங்காலம் ஓடினும் … கெடுங்காலம் இன்றிப் பரக்கும்” chiefly marks how long the anger of those it calls low persists. The Pazhamozhi supplies a further target for such anger in “விலக்குவார் மேலும் எழுதல்,” turning even on those who intervene to separate the fighters.",
     "Naladiyar 68 says 'நீசர் வெகுளி ... பரக்கும்'; Pazhamozhi 111 has 'குலத்துச் சிறியார்' going in to calm a quarrel and rising even against those who part the fighters. There is no anger word in 111, its proverb (வெண்மா, காதி) is obscure, and the note passes over that 111 ranks the quarrelsome by birth, so the link needs a generous reading.",
     "Naladiyar 68 says நீசர் வெகுளி spreads without end (கெடுங்காலம் இன்றிப் பரக்கும்); P111 shows குலத்துச் சிறியார் rising against those who would part them (விலக்குவார் மேலும் எழுதல்). The meeting is mainly the shared 'anger of the low', and the concrete path rests on an obscure proverb; the note also passes over the birth term குலத்துச் சிறியார்.",
     "68 says the low's anger spreads and never dies (நீசர் வெகுளி ... பரக்கும்); 111 has the low-born rise even against those who part the fighters (விலக்குவார் மேலும் எழுதல்). The fit is plausible, but 111 does not name anger and its closing proverb is obscure (flagged), so the concrete 'path' is partly inferred."
@@ -43995,7 +44076,7 @@
    "b": "kural:233",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -44026,11 +44107,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Item 1, வான்புகழ் நட்டான், echoes 233's உயர்ந்த புகழ், and சாவா உடம்பு echoes பொன்றாது நிற்பது. The verse then adds a கற்புடையாள் and a கூவல் as equal routes to the same deathlessness. It widens the routes and does not contradict 233.",
-    "Kural 233 says nothing but புகழ் is பொன்றாது; Thirikadugam's சாவா உடம்பு goes to the fame-planter (வான்புகழ் நட்டான்) and also to the man who wins a chaste wife and the man who digs a well. So the pair shows the single deathless thing reached by three routes, and item 1 is the point where the two texts meet."
+    "Kural 233 says nothing but புகழ் is பொன்றாது; Thirikadugam's சாவா உடம்பு goes to the fame-planter (வான்புகழ் நட்டான்) and also to the man who wins a chaste wife and the man who digs a well. So the pair shows the single deathless thing reached by three routes, and item 1 is the point where the two texts meet.",
+    "The Kural reserves “பொன்றாது நிற்பது” for “உயர்ந்த புகழ்”. Thirikadugam takes the person who planted “வான்புகழ்” and groups him with the husband of a chaste woman and the digger of a drinking well under “இம்மூவர் சாவா உடம்பெய்தினார்”. Its extension concerns who enjoys such permanence, while the identification of their undying body with enduring renown is a figurative reading.",
+    "The Kural reserves standing imperishably for “உயர்ந்த புகழல்லால்.” Thirikadugam begins with planting “வான்புகழ்,” then includes the husband and the digger of a drinking well in “இம்மூவர் சாவா உடம்பெய்தினார்.” Read through the couplet, the enduring body is their renown, and the added examples give it a household and a public application."
    ],
    "within_group": true,
    "list_adds_holds": true

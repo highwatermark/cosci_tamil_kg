@@ -231,7 +231,7 @@ class WitnessIndex:
                             result.add(source)
         return result
 
-    def check(self, value, ids, where, allow_neutral=False):
+    def check(self, value, ids, where, allow_neutral=False, *, deity_label=False):
         books = {i.partition(":")[0] for i in ids}
         if not isinstance(value, str) or not value:
             return
@@ -244,6 +244,12 @@ class WitnessIndex:
         if neutral:
             counts["neutral witness-status fields"] += 1
         named = AUTHORS.search(value) or rights.COMMENTATOR.search(value) or rights.HART.search(value)
+        # Vallalar addresses the deity as கருணாநிதி, also the name of a modern commentator.
+        # Resolve a homonym only for a complete Tamil deity label attested in this verse.
+        if named and deity_label and len(ids) == 1 and re.fullmatch(r"[\u0b80-\u0bff\s]+", value):
+            if packets.bm.tamil_only(value) in primary_letters(ids[0]):
+                named = None
+                counts["divine names verified in the cited primary Tamil"] += 1
         require(neutral or (not named and not ("naladiyar" in books and rights.MUDALIAR.search(value))),
                 "named-witness", where)
         if not neutral and "naladiyar" in books:
@@ -279,14 +285,17 @@ class WitnessIndex:
                         break
 
 
-def scan_tree(obj, ids, where, witness, neutral=False):
+def scan_tree(obj, ids, where, witness, neutral=False, *, verse_fields=False):
     if isinstance(obj, dict):
         for k, v in obj.items():
             if k.casefold() in WITNESS_KEYS:
                 require(False, "restricted structured field", where)
             # Only known schema field names enter logs. No user-supplied key text.
             field = k if re.fullmatch(r"[a-z_]{1,30}", k) else "entry"
-            scan_tree(v, ids, where + "." + field, witness, neutral or k == "source_issues")
+            if verse_fields and k == "deity" and isinstance(v, str):
+                witness.check(v, ids, where + ".deity", deity_label=True)
+            else:
+                scan_tree(v, ids, where + "." + field, witness, neutral or k == "source_issues")
     elif isinstance(obj, list):
         for i, v in enumerate(obj):
             scan_tree(v, ids, f"{where}[{i}]", witness, neutral)
@@ -311,7 +320,7 @@ def chapter_inputs(paths, witness, loaded=None):
         obj = json.loads(p.read_text()) if loaded is None else loaded[p]
         for k, v in obj["verses"].items():
             vid = safe_ref(book, k)
-            scan_tree(v, (vid,), vid, witness)
+            scan_tree(v, (vid,), vid, witness, verse_fields=True)
         for i, link in enumerate(obj["links"]):
             ends = tuple(safe_ref(book, link[k]) for k in ("a", "b"))
             expected_a[(*ends, link["type"].lower())] += 1
@@ -456,7 +465,9 @@ def check_link(row, block, corpus, witness, where):
             for line in lines[1:]:
                 if PRIMARY_LINE.match(line) or line.startswith(("Pope:", "Tamil:")):
                     continue
-                witness.check(line.partition(": ")[2] or line, (vid,), f"{where}.{vid}", line.startswith("FLAG "))
+                label, _, value = line.partition(": ")
+                witness.check(value or line, (vid,), f"{where}.{vid}", line.startswith("FLAG "),
+                              deity_label=label == "deity")
     counts["Part A links"] += 1
     return a, b, row["type"]
 

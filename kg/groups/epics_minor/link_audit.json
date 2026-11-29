@@ -20,10 +20,10 @@
   "teaches_failed": 961,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 496,
-   "exact": 305,
-   "exact_pct": 61.5,
-   "kappa_sound": 0.644,
+   "grade_pairs": 521,
+   "exact": 322,
+   "exact_pct": 61.8,
+   "kappa_sound": 0.648,
    "disagreements": 69
   },
   "calibration": {
@@ -118,10 +118,10 @@
     "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 196,
-     "exact": 111,
-     "exact_pct": 56.6,
-     "kappa_sound": 0.241,
+     "grade_pairs": 221,
+     "exact": 128,
+     "exact_pct": 57.9,
+     "kappa_sound": 0.244,
      "disagreements": 28
     },
     "calibration": {
@@ -138,7 +138,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 34
+     "gpt-6.2-astra": 36
     }
    },
    "udayana_kumara_kaviyam": {
@@ -227,10 +227,10 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 132,
-     "exact": 83,
-     "exact_pct": 62.9,
-     "kappa_sound": 0.937,
+     "grade_pairs": 157,
+     "exact": 100,
+     "exact_pct": 63.7,
+     "kappa_sound": 0.938,
      "disagreements": 10
     },
     "calibration": {
@@ -23587,12 +23587,12 @@
    "b": "tirumanthiram:494",
    "type": "tension",
    "grade": "forced",
-   "graders": 12,
+   "graders": 14,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "கேவலம் here is one word with two doctrines: the Jain full knowledge as bride (கேவலப் பெண்) and Saiva kevala as the soul's first bound state (கேவலத்தாரது விட்டவர்). Different schools, same word, no claim about one thing; this is not a tension, and 'gains' on the epic side names nothing a Jain verse lacks.",
-   "text_issue": "Tirumanthiram 494.1 compresses the classification in கேவலத் தாரது விட்டவர் and supplies no explicit sequence of stages. | Tirumanthiram 494, first line. How ‘அது விட்டவர்’ attaches to ‘கேவலத் தார்’ affects the proposed account of what the knowers have left. | The division of «கேவலத் தாரது விட்டவர்» in tirumanthiram:494 line 1 complicates the precise classification. Even the proposed reading does not establish a common referent. | The division and reference of «கேவலத் தாரது» in 494.1 affect how precisely the abandoned condition can be specified. | Tirumanthiram 494, first line. The compressed classification supports departure more directly than it establishes the ordinal description ‘first’. | Tirumanthiram:494 line 1, the division and reference of கேவலத் தாரது affect precisely what விட்டவர் says has been left. | 494.1, «கேவலத் தாரது விட்டவர்», is compressed about what is left. Its place in a chronological series is unspecified. | 494.1 compresses the subject and object of ‘விட்டவர்’. Line 4 explicitly names ‘ஆணவம்’ with another act of leaving. | 494.1 compresses கேவலத் தாரது விட்டவர். The precise object of விட்டவர் and its place in a sequence are less explicit than the proposal suggests. | 494.1 compresses the relation of «கேவலத் தாரது» to «விட்டவர்». The verse does not itself enumerate an initial bound state. | both verses flagged uncertain; TM 494 reading is loose",
+   "text_issue": "Tirumanthiram 494.1 compresses the classification in கேவலத் தாரது விட்டவர் and supplies no explicit sequence of stages. | Tirumanthiram 494, first line. How ‘அது விட்டவர்’ attaches to ‘கேவலத் தார்’ affects the proposed account of what the knowers have left. | The division of «கேவலத் தாரது விட்டவர்» in tirumanthiram:494 line 1 complicates the precise classification. Even the proposed reading does not establish a common referent. | The division and reference of «கேவலத் தாரது» in 494.1 affect how precisely the abandoned condition can be specified. | Tirumanthiram 494, first line. The compressed classification supports departure more directly than it establishes the ordinal description ‘first’. | Tirumanthiram:494 line 1, the division and reference of கேவலத் தாரது affect precisely what விட்டவர் says has been left. | 494.1, «கேவலத் தாரது விட்டவர்», is compressed about what is left. Its place in a chronological series is unspecified. | 494.1 compresses the subject and object of ‘விட்டவர்’. Line 4 explicitly names ‘ஆணவம்’ with another act of leaving. | 494.1 compresses கேவலத் தாரது விட்டவர். The precise object of விட்டவர் and its place in a sequence are less explicit than the proposal suggests. | 494.1 compresses the relation of «கேவலத் தாரது» to «விட்டவர்». The verse does not itself enumerate an initial bound state. | 494, first line. The division of “கேவலத் தாரது விட்டவர்” and the referent of “அது” matter to the proposed identification. | 494 line 1, “கேவலத் தாரது விட்டவர்,” leaves the construction and the object of “விட்டவர்” compressed. No sequence beginning with bondage is set out here. | both verses flagged uncertain; TM 494 reading is loose",
    "chapter": 26,
    "book": "soolamani",
    "target_book": "tirumanthiram",
@@ -23692,6 +23692,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -23721,6 +23739,8 @@
     "The radiant ‘கேவலப் பெண்’ is received ‘ஆவியுள்’ at a wedding, whereas ‘கேவலத் தாரது விட்டவர்’ describes a class of knowers through a leaving. This distinguishes uses of a word without establishing contrary judgments about one state under common conditions. The Tirumanthiram verse also gives no explicit temporal ranking of kevala as the soul's first bondage.",
     "The wedding account makes inwardly receiving ‘கேவலப் பெண்’ a distinction even among the gods. ‘கேவலத் தாரது விட்டவர்’ associates the term with what the knowers have left, but the shared word does not establish a common state about which the speakers disagree. The enumeration also does not explicitly call it the soul’s first bound state.",
     "The narrative speaker makes «கேவலப் பெண்» a radiant bride received «ஆவியுள்», after which the man is hard even for the gods to reach. On the proposed division, «கேவலத் தாரது விட்டவர்» identifies a class of knowers by what they have left. The opposite valuations warn against aligning the two ladders, but a bride and a state in a classification have not been shown to denote the same condition.",
+    "In 560 the luminous “கேவலப் பெண்” is taken “ஆவியுள்,” after which the man is rare even to the gods. The classification in 494 associates “கேவலத் தாரது” with “விட்டவர்,” but does not establish that what is left is the bride's attainment or explicitly call it the soul's first bound state. The opposed movements make the different uses worth comparing without establishing incompatible answers about one state.",
+    "The narrator’s “கேவலப் பெண்” is a radiant bride taken into the soul, after which the man is “அமரர்க்கும் அரியன்.” The classification in 494 sets “கேவலத்” beside “விட்டவர்.” These uses warrant distinguishing the senses of the word, but establish neither a disagreement about one condition nor the precise identification of the latter as the soul’s first bound state.",
     "கேவலம் here is one word with two doctrines: the Jain full knowledge as bride (கேவலப் பெண்) and Saiva kevala as the soul's first bound state (கேவலத்தாரது விட்டவர்). Different schools, same word, no claim about one thing; this is not a tension, and 'gains' on the epic side names nothing a Jain verse lacks.",
     "The tension is one of words only: Soolamani 560's கேவலப் பெண் is the Jain kevala knowledge, while Tirumanthiram 494's கேவலத்து ஆரது விட்டவர் uses the Siddhanta term for the soul's state under anava alone. The two texts make no claims about the same thing, so this is a homonym across schools, not an incompatible claim. The Tirumanthiram gains nothing about its own doctrine."
    ],

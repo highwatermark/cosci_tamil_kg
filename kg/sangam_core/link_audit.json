@@ -17,10 +17,10 @@
   "teaches_failed": 301,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1467,
-   "exact": 1087,
-   "exact_pct": 74.1,
-   "kappa_sound": 0.657,
+   "grade_pairs": 1495,
+   "exact": 1101,
+   "exact_pct": 73.6,
+   "kappa_sound": 0.663,
    "disagreements": 100
   },
   "calibration": {
@@ -9368,7 +9368,7 @@
    "b": "purananuru:92",
    "type": "same_image",
    "grade": "forced",
-   "graders": 10,
+   "graders": 12,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -9437,6 +9437,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave3/ethics",
      "grader": "g1",
      "model": "opus",
@@ -9480,6 +9498,8 @@
     "352 l.12-16 measures sweetness by a new mode composed by a famed பாண்மகன் for Anji's praise; it says nothing of Avvai or of babble. Purananuru 92's மழலை is Avvai's modest self-description. Only Anji's name links them, and teaches merges the bard's tune with Avvai's poems.",
     "The bride addressing ‘காதல் அம்தோழீஇ’ measures sweetness against a bard's musical invention, ‘புதுவது புனைந்த திறத்தினும்’. Avvai tells Anji ‘புதல்வர்தம் மழலை; என்வாய்ச் சொல்லும் அன்ன’, comparing his gracious hearing to a father's delight in babble that fails to accord with the lute. Anji connects the settings, but neither poem identifies Avvai's offering with the music celebrated in 352 or establishes its later reception.",
     "Anji and the value of praise connect the poems, but 352 invokes a bard's ‘புதுவது புனைந்த திறம்’ to measure sweetness, whereas the singer of 92 compares her words to ‘புதல்வர்தம் மழலை’ to explain the patron's ‘அருளல்’. The akam poem identifies neither that singer nor that performance, so the pair cannot establish that her song became the musical benchmark.",
+    "The bride addresses “காதல் அம்தோழீஇ” and measures sweetness against a “பாண்மகன்” composing something “புதுவது” within established modes. The singer addressing Anji likens her own words to “புதல்வர்தம் மழலை”, expressly saying “யாழொடும் கொள்ளா”. Anji connects the occasions, but the babble models a father's tenderness, and nothing identifies this utterance with the bard's musical achievement.",
+    "The bride tells the friend “நல்லை,” but the masculine “இனியனால் எமக்கே” makes the hill lord the one sweeter than the bard's invention and the wedding day. Avvai likens her own words to “புதல்வர்தம் மழலை” to explain Anji's tenderness. The bard's “புதுவது புனைந்த” music supplies no identification with Avvai's utterance or evidence of its reception.",
     "352's பாண்மகன் composes a new mode for the பனுவல் that set Anji's fame (அஞ்சி நல்லிசை நிறுத்த நயம்வரு பனுவல்). Nothing makes that Avvai's song, still less 92's மழலை. Both name Anji, but no image is shared and the identification is supplied.",
     "Anji is a real shared name (Akam 352 நெடுந்தேர் அஞ்சி நல்லிசை நிறுத்த நயம்வரு பனுவல்; Pura 92 நெடுமான் அஞ்சி). But the tune praised in Akam 352 is a bard's new mode (பாண்மகன் ... புதுவது புனைந்த திறத்தினும்), not Avvai's self-styled babble (யாழொடும் கொள்ளா); the teaches conflates the two.",
     "There is no shared image: Purananuru 92 likens Avvai's words to a child's மழலை, while Akananuru 352 measures the friend's sweetness against a bard's new mode (பாண்மகன் ... புதுவது புனைந்த திறத்தினும்) for Anji's praise. The teaches conflates the bard's composition with Avvai's songs and leans on taking 352's நெடுந்தேர் அஞ்சி as Avvai's patron, which the verse does not state.",
@@ -11886,7 +11906,7 @@
    "b": "naladiyar:241",
    "type": "agrees",
    "grade": "weak",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -11919,6 +11939,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave5/epic",
      "grader": "g1",
      "model": "opus",
@@ -11931,6 +11969,8 @@
    "reasons": [
     "Both put shame on the attacker, but the foe in 36 is not humbled: he sits at ease (ஆங்குஇனி திருந்த வேந்தன்). Naladiyar 241's shame is before பகைவர் பணிவிடம். The overlap is partial, and 'the poets used this to bring wars to an end' goes beyond 36's அடுநை யாயினும் விடுநை யாயினும்.",
     "Shame falls on the victor in both: 36 மலைத்தனை எண்பது நாணுத்தகவு உடைத்தே, and the Naladiyar தாமேயும் நாணித் தலைச்செல்லார். But the Naladiyar's foe is humbled (பகைவர் பணிவிடம்), while 36's foe sits at ease behind his walls (ஆங்குஇனி திருந்த வேந்தன்). 'The poets used this sense of honour to bring wars to an end' generalises from one poem.",
+    "“பகைவர் பணிவிடம்” is the occasion for the worthy to feel shame and refrain from advancing, whereas the rival in 36 remains seated behind his walls and “மலைத்தனை எண்பது நாணுத்தகவு” locates the disgrace in claiming to have fought him. “அடுநை யாயினும், விடுநை யாயினும்” leaves the king a choice, supporting an appeal to his honour but giving no outcome or basis for a general claim that such appeals ended wars.",
+    "The siege poet tells the king that to claim battle with a rival who stayed inside would be “நாணுத்தகவு,” leaving the choice with him in “அடுநை யாயினும், விடுநை யாயினும்.” The maxim explicitly makes the enemy’s “பணிவிடம்” the occasion for the worthy to feel shame and withhold their advance. The appeal to the stronger party’s honour is shared, but remaining behind walls does not establish submission, and the poem gives no general history of how poets ended wars.",
     "36 ends மலைத்தனை எண்பது நாணுத்தகவு உடைத்தே, shame for the besieger, and Naladiyar 241 says the worthy தாமேயும் நாணித் தலைச்செல்லார் when foes are humbled. In 36, though, the enemy is not humbled (பணிவிடம்): he sits at ease behind his walls (இனிது இருந்த வேந்தனொடு). Teaches also generalises from one poem to what 'the poets' did."
    ],
    "within_group": false

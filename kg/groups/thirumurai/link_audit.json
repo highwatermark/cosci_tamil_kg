@@ -16,10 +16,10 @@
   "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1234,
-   "exact": 1210,
+   "grade_pairs": 1268,
+   "exact": 1244,
    "exact_pct": 98.1,
-   "kappa_sound": 0.876,
+   "kappa_sound": 0.882,
    "disagreements": 21
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 717,
-     "exact": 703,
-     "exact_pct": 98.0,
-     "kappa_sound": 0.875,
+     "grade_pairs": 746,
+     "exact": 732,
+     "exact_pct": 98.1,
+     "kappa_sound": 0.884,
      "disagreements": 14
     },
     "calibration": {
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1042
+     "gpt-6.2-astra": 1052
     }
    },
    "thiruvisaippa": {
@@ -105,8 +105,8 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 255,
-     "grade_pairs": 364,
-     "exact": 357,
+     "grade_pairs": 369,
+     "exact": 362,
      "exact_pct": 98.1,
      "kappa_sound": 0.875,
      "disagreements": 4
@@ -123,7 +123,7 @@
      "gpt-6.2-astra": 255
     },
     "grader_models": {
-     "gpt-6.2-astra": 552
+     "gpt-6.2-astra": 554
     }
    }
   },
@@ -139,10 +139,10 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 278,
-     "grade_pairs": 396,
-     "exact": 391,
-     "exact_pct": 98.7,
-     "kappa_sound": 0.928,
+     "grade_pairs": 410,
+     "exact": 405,
+     "exact_pct": 98.8,
+     "kappa_sound": 0.936,
      "disagreements": 5
     },
     "calibration": {
@@ -214,10 +214,10 @@
     "teaches_failed": 1,
     "agreement": {
      "links_graded_more_than_once": 116,
-     "grade_pairs": 146,
-     "exact": 144,
-     "exact_pct": 98.6,
-     "kappa_sound": 0.85,
+     "grade_pairs": 156,
+     "exact": 154,
+     "exact_pct": 98.7,
+     "kappa_sound": 0.851,
      "disagreements": 2
     },
     "calibration": {
@@ -239,9 +239,9 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 153,
-     "exact": 150,
-     "exact_pct": 98.0,
+     "grade_pairs": 158,
+     "exact": 155,
+     "exact_pct": 98.1,
      "kappa_sound": 0.79,
      "disagreements": 3
     },
@@ -364,9 +364,9 @@
     "teaches_failed": 10,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 424,
-     "exact": 417,
-     "exact_pct": 98.3,
+     "grade_pairs": 429,
+     "exact": 422,
+     "exact_pct": 98.4,
      "kappa_sound": 0.912,
      "disagreements": 7
     },
@@ -1110,7 +1110,7 @@
    "b": "tirumanthiram:1798",
    "type": "develops",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -1159,13 +1159,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Tirumantiram asks ‘அருள்எங்கும் கண்ணானது ஆர்அறி வாரே’ after locating grace in ‘ஐங் கருமத்து’. The first-person ‘அருளாலே மெய்ப்பொருளை நோக்கும் விதியுடையேன்’ supplies an instance of such sight from someone who also credits grace with ‘உலகெலாம் ஆள்விப்பது’.",
     "‘அருள்எங்கும் கண்ணானது ஆர்அறி வாரே’ asks who recognizes grace as the very capacity to see, after naming its subtlety in the five acts. ‘அருளாலே மெய்ப்பொருளை நோக்கும் விதியுடையேன்’ supplies a personal instance, and ‘அருளே உலகெலாம் ஆள்விப்பது’ connects that experience with the ordering of the world.",
     "«அருள்எங்கும் கண்ணானது ஆர்அறி வாரே» asks who grasps the perceptive power of the grace subtle in the five acts. Ammaiyar's «அருளாலே மெய்ப்பொருளை நோக்கும் விதியுடையேன்» supplies a personal instance. Her earlier «அருளே உலகெலாம் ஆள்விப்பது» connects what enables this very act of looking to what governs the world.",
-    "Tirumular passes from grace's subtlety in ஐங் கருமத்து to asking who knows it as கண்ணானது everywhere. Ammaiyar supplies a personal instance: the grace credited with உலகெலாம் ஆள்விப்பது is the means, அருளாலே, by which she can look on மெய்ப்பொருள்."
+    "Tirumular passes from grace's subtlety in ஐங் கருமத்து to asking who knows it as கண்ணானது everywhere. Ammaiyar supplies a personal instance: the grace credited with உலகெலாம் ஆள்விப்பது is the means, அருளாலே, by which she can look on மெய்ப்பொருள்.",
+    "Tirumular moves from grace's subtlety in “ஐங் கருமத்து” to the question “அருள்எங்கும் கண்ணானது ஆர்அறிவாரே.” Ammaiyar supplies a personal instance in “அருளாலே மெய்ப்பொருளை நோக்கும் விதியுடையேன்,” having named grace itself as what governs the world.",
+    "Tirumular moves from grace’s subtlety in “ஐங் கருமத்து” to the question who knows it as the eye everywhere, “கண்ணானது ஆர்அறிவாரே.” The speaker of 52 supplies an instance in “அருளாலே மெய்ப்பொருளை நோக்கும் விதியுடையேன்,” crediting her own capacity for sight to the grace that “உலகெலாம் ஆள்விப்பது.”"
    ],
    "within_group": false
   },
@@ -1918,7 +1938,7 @@
    "b": "kuruntokai:148",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -1949,11 +1969,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "போதீன் கொன்றை is evidence the woman can put to someone denying the season: காரன் றென்றி யாயிற் leads to her question whether she is dreaming. Ammaiyar combines கொன்றை மலர்தழைப்ப with a river in flood so that a viewer of the golden head can see ஓர் கார் there.",
-    "The woman's ‘காரன் றென்றி யாயிற் கனவோ’ challenges her listener to explain away the ‘போதீன் கொன்றை’ she can see. Ammaiyar combines ‘கொன்றை மலர்தழைப்ப’ with the river in spate until anyone looking at the god's crown sees ‘செவ்வேயோர் கார்’."
+    "The woman's ‘காரன் றென்றி யாயிற் கனவோ’ challenges her listener to explain away the ‘போதீன் கொன்றை’ she can see. Ammaiyar combines ‘கொன்றை மலர்தழைப்ப’ with the river in spate until anyone looking at the god's crown sees ‘செவ்வேயோர் கார்’.",
+    "The woman puts «போதீன் கொன்றை» before the person who says «காரன் றென்றி», asking whether what she sees can be a dream. Ammaiyar joins «கொன்றை மலர்தழைப்ப» to a river in flood, giving an onlooker enough signs to see «ஓர் கார்» on the lord’s head.",
+    "The woman answers «காரன் றென்றி யாயிற்» with the visible evidence of «போதீன் கொன்றை» and asks whether she can be dreaming. The hymn puts «கொன்றை மலர்தழைப்ப» beside a swelling river so that a viewer of the golden head can recognize «ஓர் கார்» there."
    ],
    "within_group": false
   },
@@ -8562,12 +8602,12 @@
    "b": "tirumanthiram:1888",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": "same_image",
    "teaches_holds": false,
    "reason": "Both poems consider the same divine beggar. ‘இரந் துண்ணினும் ... உலகாளத் தருவர்’ measures what Sankara can give his dependants, while ‘எற்றுக்கு இரக்கும்’ asks how the creator's begging serves those who reach his feet. Whether the devotees learn by begging for food themselves depends on who performs ‘இரந்துண்டு’.",
-   "text_issue": "Tirumanthiram 1888.4, ‘இரந்துண்டு’ can continue the Lord's action or describe the devotees' action. Only the latter explicitly gives them the same way of obtaining food. | Tirumanthiram 1888, final line. The subject of ‘இரந்துண்டு’ determines whether the devotees themselves share the practice.",
+   "text_issue": "Tirumanthiram 1888.4, ‘இரந்துண்டு’ can continue the Lord's action or describe the devotees' action. Only the latter explicitly gives them the same way of obtaining food. | Tirumanthiram 1888, final line. The subject of ‘இரந்துண்டு’ determines whether the devotees themselves share the practice. | Tirumanthiram 1888, final phrase. The subject of “இரந்துண்டு” need not switch to the devotees, and the claim of imitation depends on that switch. | Tirumanthiram 1888, final line. “இரந்துண்டு” can describe the lord's own action throughout, leaving imitation by the devotees unstated.",
    "chapter": 40,
    "book": "thirumurai11",
    "target_book": "tirumanthiram",
@@ -8593,11 +8633,31 @@
      "grade": "weak",
      "better_type": "same_image",
      "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
     }
    ],
    "reasons": [
     "Both poems consider the same divine beggar. ‘இரந் துண்ணினும் ... உலகாளத் தருவர்’ measures what Sankara can give his dependants, while ‘எற்றுக்கு இரக்கும்’ asks how the creator's begging serves those who reach his feet. Whether the devotees learn by begging for food themselves depends on who performs ‘இரந்துண்டு’.",
-    "Both passages concern the divine beggar and his dependants. ‘இரந் துண்ணினும் ... உலகாளத் தருவர்’ sets Sankara’s alms against his power to give, while ‘எற்றுக்கு இரக்கும் ... தன்கழல் எட்டச்செய் தானே’ explains his begging by the devotees’ access to his feet. The latter consequence is clear even on a reading where the lord alone begs."
+    "Both passages concern the divine beggar and his dependants. ‘இரந் துண்ணினும் ... உலகாளத் தருவர்’ sets Sankara’s alms against his power to give, while ‘எற்றுக்கு இரக்கும் ... தன்கழல் எட்டச்செய் தானே’ explains his begging by the devotees’ access to his feet. The latter consequence is clear even on a reading where the lord alone begs.",
+    "“இரந் துண்ணினும்” sets Sankara's begging beside his ability to give his dependants a world to rule, “உலகாளத் தருவர்”. Tirumular likewise questions the creator's begging, but “இரந்துண்டு தன்கழல் எட்டச்செய் தானே” can mean that he begged and thereby enabled devotees to reach his feet. The divine beggar is a distinctive common figure, while the proposed lesson requires the devotees themselves to beg.",
+    "“இரந் துண்ணினும் ... உலகாளத் தருவர்” asks hearers to recognize a giver of sovereignty in the ash-white beggar. Tirumular asks why the creator begs and connects “இரந்துண்டு” with his enabling servants to reach his feet. Both interpret Siva's begging, but the lesson that devotees share his manner of eating requires a particular assignment of the action."
    ],
    "within_group": false
   },
@@ -9918,12 +9978,12 @@
    "b": "kural:1157",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The Kural's “துறந்தமை தூற்றாகொல்” makes the sliding bangle capable of publishing the lover's departure. In 637 “எனக்குவளை நில்லா எழில்இழந்தேன்” lets the sufferer speak of the bodily sign herself, and “என்னும்” lets us hear someone relay her words.",
-   "text_issue": "The closing address “நெஞ்சேகாக் கை” in 637.4 is obscure. The reporting verb in line 1 does not specify the reporter's relationship. | The final «நெஞ்சேகாக் கை» in 637.4 leaves the charge to the heart uncertain. The reporting turn precedes it.",
+   "text_issue": "The closing address “நெஞ்சேகாக் கை” in 637.4 is obscure. The reporting verb in line 1 does not specify the reporter's relationship. | The final «நெஞ்சேகாக் கை» in 637.4 leaves the charge to the heart uncertain. The reporting turn precedes it. | Thirumurai11 637.4, ‘நெஞ்சேகாக் கை’, leaves the final instruction to the heart unclear. The report of the bangle loss precedes it. | Thirumurai 637.4, «நெஞ்சேகாக் கை», leaves the final instruction to the heart unclear. The reporting turn is already audible in line 1.",
    "chapter": 45,
    "book": "thirumurai11",
    "target_book": "kural",
@@ -9949,11 +10009,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The Kural's “துறந்தமை தூற்றாகொல்” makes the sliding bangle capable of publishing the lover's departure. In 637 “எனக்குவளை நில்லா எழில்இழந்தேன்” lets the sufferer speak of the bodily sign herself, and “என்னும்” lets us hear someone relay her words.",
-    "The Kural's «துறந்தமை தூற்றாகொல்» lets the slipping wrist ornament announce a departure on its wearer's behalf. In 637 the sufferer herself links «எனக்குவளை நில்லா» to «எழில்இழந்தேன்», but «என்னும்» lets us hear her explanation through the person reporting it."
+    "The Kural's «துறந்தமை தூற்றாகொல்» lets the slipping wrist ornament announce a departure on its wearer's behalf. In 637 the sufferer herself links «எனக்குவளை நில்லா» to «எழில்இழந்தேன்», but «என்னும்» lets us hear her explanation through the person reporting it.",
+    "The Kural gives the slipping bangle the power to tell others of the departure in ‘துறந்தமை தூற்றாகொல்’. In the andadhi ‘எனக்குவளை நில்லா எழில்இழந்தேன்’ is already a woman's account of what her body shows, and ‘என்னும்’ lets another voice relay it.",
+    "The woman in the Kural asks whether the slipping «வளை» will «தூற்றா», tell abroad that the shore lord has left. In the andadhi, «எனக்குவளை நில்லா எழில்இழந்தேன் என்னும்» lets someone else repeat the sufferer's own explanation of the visible sign, and the complaint names «காரோணத் தெம்மான்»."
    ],
    "within_group": false
   },
@@ -20642,7 +20722,7 @@
    "b": "thirumurai11:300",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -20673,11 +20753,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The age sequence introduced by ‘பேதை முதலாகப் பேரிளம்பெண் ஈறாக’ culminates in a woman's own complaint to Siva, ‘வளைகவர்ந்தாய் ... இதுவோ தகவு’. In 1358 the formula returns in reverse order, and women address the rider as ‘கோவே’, asking whether the loss of bangles by those who bow is his ‘செங்கோன்மை’. The narrator's ‘செப்புவார்’ makes this a challenge voiced from the crowd.",
-    "The span ‘பேதை முதலாகப் பேரிளம்பெண் ஈறாக’ in 300 culminates in one woman's charge to Siva, ‘வளைகவர்ந்தாய் … இதுவோ தகவென்று’. In 1358 the age formula returns with its phrases in reverse order, and ‘கோவே’ gives the crowd's question a public standard: how can those who worship his feet lose their bangles under his ‘செங்கோன்மை’? ‘செப்புவார்’ assigns that challenge to the women."
+    "The span ‘பேதை முதலாகப் பேரிளம்பெண் ஈறாக’ in 300 culminates in one woman's charge to Siva, ‘வளைகவர்ந்தாய் … இதுவோ தகவென்று’. In 1358 the age formula returns with its phrases in reverse order, and ‘கோவே’ gives the crowd's question a public standard: how can those who worship his feet lose their bangles under his ‘செங்கோன்மை’? ‘செப்புவார்’ assigns that challenge to the women.",
+    "The procession in 300 ranges from ‘பேதை முதலாகப் பேரிளம்பெண் ஈறாக’ to the last woman's personal reckoning with Siva, ‘வளைகவர்ந்தாய்’ and ‘இதுவோ தகவு’. In 1358 the age formula returns with its clauses reversed, and ‘கோவே’ turns the loss suffered by ‘கழல்கள் தொழுவார்கள்’ into a question about Sambandar's ‘செங்கோன்மை’. ‘செப்புவார்’ assigns that challenge to voices in the crowd.",
+    "The range “பேதை முதலாகப் பேரிளம்பெண் ஈறாக” culminates in the older woman's personal complaint to Siva, “வளைகவர்ந்தாய் … இதுவோ தகவு.” Nambi reverses the order of the age phrases at 237 and makes women address Sambandar as “கழுமலர்த்தார் கோவே,” asking whether those who bow should lose their bangles under his “செங்கோன்மை.” “என்று செப்புவார்” leaves that challenge with the women who voice it."
    ],
    "within_group": true
   },
@@ -30822,7 +30922,7 @@
    "b": "kural:7",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -30836,6 +30936,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave8",
    "grades": [
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave8",
      "grader": "g1",
@@ -30856,6 +30974,8 @@
     }
    ],
    "reasons": [
+    "The couplet connects «தனக்குவமை இல்லாதான்» with the difficulty of dispelling «மனக்கவலை». The petitioner’s «உன்னை ஒப்பாய்» preserves that incomparability, while «அஞ்சல் என்பவர் இன்றி» and «அன்னை ஒப்பாய் எனக்கு» explain what consolation from this particular addressee would mean to him.",
+    "The couplet makes relief of «மனக்கவலை» difficult except for those who reach the feet of «தனக்குவமை இல்லாதான்». The wanderer gives that difficulty a voice in «அஞ்சல் என்பவர் இன்றி» and gives consolation a personal shape by addressing the one comparable to himself as «அன்னை ஒப்பாய் எனக்கு அத்தன் ஒப்பாய்».",
     "The couplet connects reaching the feet of தனக்குவமை இல்லாதான் with relief from மனக்கவலை. The wanderer who lacked anyone to say அஞ்சல் tells the king both உன்னை ஒப்பாய் and அன்னை ஒப்பாய் எனக்கு, giving the incomparable one a parental likeness within this particular relationship.",
     "The couplet connects தனக்குவமை இல்லாதான் with the difficulty of dispelling மனக்கவலை. The wanderer's உன்னை ஒப்பாய் retains that incomparability, while அன்னை ஒப்பாய் எனக்கு and his longing to hear அஞ்சல் give the relief an intimate voice."
    ],

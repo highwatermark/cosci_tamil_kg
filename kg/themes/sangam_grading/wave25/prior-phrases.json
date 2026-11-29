@@ -1,0 +1,410 @@
+{
+  "wave": 25,
+  "evidence": "Previous occurrences of the two Tamil strings in the nine echo declarations.",
+  "snapshot": {
+    "commit": "09fd4f90b9fe19544f5de01da6968a0c3d898cd4",
+    "index": "/private/tmp/astra/wave25/index.txt",
+    "index_sha256": "b32716ff687a455005652112c019874c3b53a99d245815dec62315b2ecdd740f",
+    "declarations": "/private/tmp/astra/wave25/verbal-recurrences.json",
+    "declarations_sha256": "86b65e778168c3c4c1cc586b99943a29704535722ad6804c900b21cef180a953",
+    "eligible_units": 25391,
+    "published_eligible_units_searched": 25391,
+    "books": 45,
+    "published_primary_lines": 161885,
+    "unavailable_eligible_units": [],
+    "eligible_units_without_primary_text": [],
+    "duplicate_eligible_units": [],
+    "published_units_outside_index": 0,
+    "source_shards": [
+      "viz/data_devotional.js",
+      "viz/data_epics_great.js",
+      "viz/data_epics_minor.js",
+      "viz/data_ethics.js",
+      "viz/data_ettuthogai_akam.js",
+      "viz/data_ettuthogai_devotional.js",
+      "viz/data_ettuthogai_puram.js",
+      "viz/data_kilkanakku_akam.js",
+      "viz/data_modern.js",
+      "viz/data_pattupattu.js",
+      "viz/data_prabandham.js",
+      "viz/data_thirumurai.js"
+    ]
+  },
+  "method": "Read the t (Tamil) lines of every published verse in the twelve pinned shards. Match only full IDs present in the frozen index. Following the marking checker's normalization, retain Unicode characters U+0B80 through U+0BFF and strip other characters, including whitespace and trailing stops. Search concatenated lines within each unit and map every occurrence back to its line boundaries. Check the nine declared source and target lines against the primary core Tamil separately. Character offsets in the prior positions count normalized Unicode code points, beginning at zero.",
+  "counts": {
+    "declared_records": 9,
+    "distinct_strings": 2,
+    "declared_records_matching_the_given_lines": 9,
+    "whole_printed_line_pairs": 8,
+    "phrase_in_longer_line_pairs": 1,
+    "distinct_pre_wave_positions": 3
+  },
+  "phrases": [
+    {
+      "words": "ஆதியும் அந்தமும் இல்லா",
+      "eligible_prior_positions": [
+        {
+          "unit": "tirumanthiram:2453",
+          "line_in_unit": [
+            1,
+            1
+          ],
+          "whole_line": false,
+          "matched_line_text": [
+            "ஆதியும் அந்தமும் இல்லா அரும்பதி"
+          ],
+          "normalized_start_in_line": 0,
+          "normalized_end_in_line": 20
+        },
+        {
+          "unit": "tiruvasagam:155",
+          "line_in_unit": [
+            1,
+            1
+          ],
+          "whole_line": false,
+          "matched_line_text": [
+            "ஆதியும் அந்தமும் இல்லா அரும்பெருஞ்"
+          ],
+          "normalized_start_in_line": 0,
+          "normalized_end_in_line": 20
+        }
+      ],
+      "source_units": [
+        "arutpa:4371"
+      ],
+      "interpretation": "The exact string has three words and opens longer lines in all three units. The Tiruvempavai continues அரும்பெருஞ் / சோதியை, and Vallalar continues அரும்பெரும் / ஜோதியரே. Both invoke the rare, great light. The Tamil spelling, sandhi and grammatical ending differ. Tirumanthiram continues அரும்பதி and develops the manifestation of the supreme radiance. The exact shared opening has two eligible earlier attestations."
+    },
+    {
+      "words": "அருட்பெருஞ் சோதிஎன் அரசே",
+      "eligible_prior_positions": [
+        {
+          "unit": "arutpa:3757",
+          "line_in_unit": [
+            8,
+            8
+          ],
+          "whole_line": true,
+          "matched_line_text": [
+            "அருட்பெருஞ் சோதிஎன் அரசே."
+          ],
+          "normalized_start_in_line": 0,
+          "normalized_end_in_line": 22
+        }
+      ],
+      "source_units": [
+        "arutpa:4617",
+        "arutpa:4618",
+        "arutpa:4619",
+        "arutpa:4620",
+        "arutpa:4621",
+        "arutpa:4622",
+        "arutpa:4623",
+        "arutpa:4624"
+      ],
+      "interpretation": "All eight octet stanzas repeat the same complete eighth line, including the same final stop in the primary Tamil. Only 3757.8 contains that exact refrain in the frozen pre-wave corpus. The eight declarations therefore document eight placements of one earlier line."
+    }
+  ],
+  "declared_pairs": [
+    {
+      "words": "ஆதியும் அந்தமும் இல்லா",
+      "source": {
+        "unit": "arutpa:4371",
+        "numbered_line": 1,
+        "text": "ஆதியும் அந்தமும் இல்லா அரும்பெரும்",
+        "span": "phrase_in_longer_printed_line",
+        "position": "opening"
+      },
+      "declared_target": {
+        "unit": "tiruvasagam:155",
+        "numbered_line": 1,
+        "text": "ஆதியும் அந்தமும் இல்லா அரும்பெருஞ்",
+        "span": "phrase_in_longer_printed_line",
+        "position": "opening"
+      }
+    },
+    {
+      "words": "அருட்பெருஞ் சோதிஎன் அரசே",
+      "source": {
+        "unit": "arutpa:4617",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      },
+      "declared_target": {
+        "unit": "arutpa:3757",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      }
+    },
+    {
+      "words": "அருட்பெருஞ் சோதிஎன் அரசே",
+      "source": {
+        "unit": "arutpa:4618",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      },
+      "declared_target": {
+        "unit": "arutpa:3757",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      }
+    },
+    {
+      "words": "அருட்பெருஞ் சோதிஎன் அரசே",
+      "source": {
+        "unit": "arutpa:4619",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      },
+      "declared_target": {
+        "unit": "arutpa:3757",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      }
+    },
+    {
+      "words": "அருட்பெருஞ் சோதிஎன் அரசே",
+      "source": {
+        "unit": "arutpa:4620",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      },
+      "declared_target": {
+        "unit": "arutpa:3757",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      }
+    },
+    {
+      "words": "அருட்பெருஞ் சோதிஎன் அரசே",
+      "source": {
+        "unit": "arutpa:4621",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      },
+      "declared_target": {
+        "unit": "arutpa:3757",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      }
+    },
+    {
+      "words": "அருட்பெருஞ் சோதிஎன் அரசே",
+      "source": {
+        "unit": "arutpa:4622",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      },
+      "declared_target": {
+        "unit": "arutpa:3757",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      }
+    },
+    {
+      "words": "அருட்பெருஞ் சோதிஎன் அரசே",
+      "source": {
+        "unit": "arutpa:4623",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      },
+      "declared_target": {
+        "unit": "arutpa:3757",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      }
+    },
+    {
+      "words": "அருட்பெருஞ் சோதிஎன் அரசே",
+      "source": {
+        "unit": "arutpa:4624",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      },
+      "declared_target": {
+        "unit": "arutpa:3757",
+        "numbered_line": 8,
+        "text": "அருட்பெருஞ் சோதிஎன் அரசே.",
+        "span": "entire_printed_line",
+        "position": "whole"
+      }
+    }
+  ],
+  "primary_contexts": {
+    "tiruvasagam:155": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "சோதியை யாம்பாடக்கேட்டேயும்",
+        "மாதே வளருதியோ",
+        "ஈதே எந்தோழி பரிசேலோர் எம்பாவாய்."
+      ],
+      "context": "In the opening Tiruvempavai stanza, the women’s ‘we’ sings of the light. Their direct addressee is the woman they ask whether she sleeps on or has hard ears. They recount a woman hearing the street resound with praise of Mahadeva’s ankleted feet, sobbing, losing awareness and rolling from her flowered bed. They end by speaking of their friend."
+    },
+    "tirumanthiram:2453": {
+      "lines": [
+        1,
+        4
+      ],
+      "evidence": [
+        "ஆதியும் அந்தமும் இல்லா அரும்பதி",
+        "சோதிப் பரஞ்சுடர் தோன்றத்தோன் றாமையின்",
+        "போதம் உணர்ந்தவர் புண்ணியத் தோரே."
+      ],
+      "context": "The speaker identifies the beginningless, endless rare Pati with supreme radiance and considers its appearing and remaining unmanifest. The final line calls those who realize that supreme awareness meritorious."
+    },
+    "arutpa:4371": {
+      "lines": [
+        1,
+        3
+      ],
+      "evidence": [
+        "ஆதியும் அந்தமும் இல்லா அரும்பெரும்",
+        "ஜோதிய ரேஇங்கு வாரீர்",
+        "வேதிய ரேஇங்கு வாரீர். வாரீர்"
+      ],
+      "context": "The singer addresses the rare, great light in the second person, calls it the Vedic one and repeatedly asks it to come here. The companion addressed in the Tiruvempavai has given way to a direct invitation to the light that was the object of the earlier women’s song."
+    },
+    "arutpa:3757": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "தருணம்இஞ் ஞான்றே சுத்தசன் மார்க்கத்",
+        "தனிநெறி உலகெலாம் தழைப்பக்",
+        "கருணையும் சிவமே பொருள்எனக் கருதும்",
+        "அருள்நயந் தருள்வாய் திருச்சிற்றம் பலத்தே"
+      ],
+      "context": "The singer names today as the time for the pure sanmarga to flourish throughout the world. He asks for compassion and the understanding that Sivam is reality, joy for people like himself and the growth of clarity and merit. His closing ‘great light of grace, my king’ addresses the one from whom he asks grace in the Little Hall."
+    },
+    "arutpa:4617": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "அருட்பெரும் பீடத் தருட்பெரு வடிவில்",
+        "அருட்பெருஞ் சித்திஎன் அமுதே"
+      ],
+      "context": "The opening stanza places the lord on a seat and in a form in the great world and expanse of grace. As the addresses accumulate, the enthroned one becomes treasure, attainment, nectar, gladness and joy before the singer calls him his king."
+    },
+    "arutpa:4618": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "நிலவிய பிண்டப் பகுதிகள் முழுதும்",
+        "விலகுறா தகத்தும் புறத்துமேல் இடத்தும்",
+        "மெய்அறி வானந்தம் விளங்க"
+      ],
+      "context": "The poet moves between innumerable cosmic regions, the smaller embodied worlds and their many contents. He addresses the radiance that shines ceaselessly within, outside and above them as true knowledge and bliss."
+    },
+    "arutpa:4619": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "கண்முதல் பொறியால் மனமுதல் கரணக்",
+        "விண்முதல் பரையால் பராபர அறிவால்",
+        "விளங்குவ தரிதென உணர்ந்தோர்"
+      ],
+      "context": "Starting with the eye among the senses and the mind among the faculties, the stanza moves through Purusha and higher kinds of awareness. It frames the difficulty of knowing the light through any of these as something the discerning have themselves recognized."
+    },
+    "arutpa:4620": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "நண்ணியும் கண்ணுறா தந்தோ",
+        "திசைத்தமா மறைகள் உயங்கின மயங்கித்",
+        "அசைத்திடற் கரிதென் றுணர்ந்துளோர் வழுத்தும்"
+      ],
+      "context": "The great Vedas approach the height they seek, fail to see it and turn back bewildered. Those who grasp their predicament wonder how they could move their own tongues to say even a little, yet it is their praise that the refrain voices."
+    },
+    "arutpa:4621": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "சுத்தவே தாந்த மவுனமோ",
+        "சுத்தசித் தாந்தரா சியமோ",
+        "பொருள்இயல் அறிந்திலம் எனவே"
+      ],
+      "context": "The speakers try Vedanta’s silence, Siddhanta’s secret, the experience at the end of nada, a further culmination and the nectar of concord as possible descriptions. Their admission that they do not know the nature of this reality itself becomes repeated praise."
+    },
+    "arutpa:4622": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "ஏகமோ அன்றி அனேகமோ என்றும்",
+        "தேகமோ பொதுவோ சிறப்பதோ பெண்ணோ",
+        "யோகமோ பிரிவோ ஒளியதோ வெளியோ"
+      ],
+      "context": "One or many, natural or made, spirit or body, general or particular, female or male, union or separation, light or space are questions put to the divine reality. People discerning the difficulty of saying which can still join in calling it the great light of grace."
+    },
+    "arutpa:4623": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "தத்துவம் அனைத்தும் தனித்தனி கடந்தேம்",
+        "சிவநிலை தெரிந்திடச் சென்றேம்",
+        "யாமும்எம் உணர்வும்",
+        "ஒருங்குறக் கரைந்துபோ யினம்என்"
+      ],
+      "context": "The poet gives the realized ones a first-person plural voice. They say that they passed the tattvas one by one and went on to know the state of Siva. At that point both ‘we’ and ‘our awareness’ melted away together. The last lines return to the poet’s account of their praise."
+    },
+    "arutpa:4624": {
+      "lines": [
+        1,
+        8
+      ],
+      "evidence": [
+        "எங்குமாய் விளங்கும் சிற்சபை இடத்தே",
+        "தந்தெனைத் தன்மயம் ஆக்கிப்",
+        "அங்கையில் கனிபோன் றமர்ந்தருள் புரிந்த"
+      ],
+      "context": "The octet ends in the poet’s own account of an experience given in the Little Hall that shines everywhere. The king makes the singer like himself, gives him nectar and settles in his heart like fruit resting in the palm of a hand."
+    }
+  }
+}

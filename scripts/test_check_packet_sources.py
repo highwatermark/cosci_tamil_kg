@@ -52,6 +52,21 @@ class PacketSourceTest(unittest.TestCase):
         audit.scan_tree({"outer": [{"hart": "placeholder"}]}, self.ids, "record", self.witness)
         self.assertIn("restricted structured field", self.reasons())
 
+    def test_tamil_divine_name_which_also_names_a_commentator(self):
+        name = "கருணாநிதி"
+        source = ("arutpa:4706",)
+        audit.scan_tree({"deity": name}, source, source[0], self.witness, verse_fields=True)
+        self.assertFalse(audit.issues)
+        self.assertEqual(audit.counts["divine names verified in the cited primary Tamil"], 1)
+        for row, ids in [({"deity": name}, ("kural:1",)),
+                         ({"reading": name}, source),
+                         ({"claims": [{"deity": name}]}, source),
+                         ({"deity": name + " உரை"}, source)]:
+            with self.subTest(row=row, ids=ids):
+                audit.issues.clear()
+                audit.scan_tree(row, ids, ids[0], self.witness, verse_fields=True)
+                self.assertIn("named-witness", self.reasons())
+
     def test_short_exclusive_quote_and_primary_exception(self):
         words = "மாதிரிச் சோதனைச் சொற்றொடர்"
         self.witness.aligned["naladiyar:42"].append(("synthetic", audit.normalized(words)))

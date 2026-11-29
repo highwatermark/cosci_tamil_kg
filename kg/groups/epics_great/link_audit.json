@@ -20,11 +20,11 @@
   "teaches_failed": 925,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 563,
-   "exact": 376,
-   "exact_pct": 66.8,
-   "kappa_sound": 0.606,
-   "disagreements": 83
+   "grade_pairs": 580,
+   "exact": 386,
+   "exact_pct": 66.6,
+   "kappa_sound": 0.617,
+   "disagreements": 85
   },
   "calibration": {
    "links": 388,
@@ -47,11 +47,11 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 164,
-     "exact": 111,
-     "exact_pct": 67.7,
-     "kappa_sound": 0.301,
-     "disagreements": 31
+     "grade_pairs": 169,
+     "exact": 113,
+     "exact_pct": 66.9,
+     "kappa_sound": 0.303,
+     "disagreements": 32
     },
     "calibration": {
      "links": 244,
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 28
+     "gpt-6.2-astra": 30
     }
    },
    "kundalakesi": {
@@ -153,11 +153,11 @@
     "teaches_failed": 105,
     "agreement": {
      "links_graded_more_than_once": 63,
-     "grade_pairs": 159,
-     "exact": 113,
-     "exact_pct": 71.1,
-     "kappa_sound": 0.692,
-     "disagreements": 19
+     "grade_pairs": 171,
+     "exact": 121,
+     "exact_pct": 70.8,
+     "kappa_sound": 0.716,
+     "disagreements": 20
     },
     "calibration": {
      "links": 132,
@@ -172,8 +172,8 @@
     },
     "grader_models": {
      "opus": 448,
-     "sonnet": 7,
-     "gpt-6.2-astra": 12
+     "gpt-6.2-astra": 16,
+     "sonnet": 7
     }
    },
    "valayapathi": {
@@ -306,11 +306,11 @@
     "teaches_failed": 342,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 254,
-     "exact": 152,
-     "exact_pct": 59.8,
-     "kappa_sound": 0.533,
-     "disagreements": 30
+     "grade_pairs": 264,
+     "exact": 159,
+     "exact_pct": 60.2,
+     "kappa_sound": 0.568,
+     "disagreements": 31
     },
     "calibration": {
      "links": 388,
@@ -384,11 +384,11 @@
     "teaches_failed": 28,
     "agreement": {
      "links_graded_more_than_once": 12,
-     "grade_pairs": 21,
-     "exact": 14,
-     "exact_pct": 66.7,
-     "kappa_sound": 0.341,
-     "disagreements": 4
+     "grade_pairs": 28,
+     "exact": 17,
+     "exact_pct": 60.7,
+     "kappa_sound": 0.449,
+     "disagreements": 5
     },
     "calibration": {
      "links": 240,
@@ -11012,8 +11012,8 @@
    "b": "kural:500",
    "type": "tension",
    "grade": "forced",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": "same_image",
    "teaches_holds": false,
    "reason": "814 answers a doubt about plot (சிறுபடையவர் வென்று செகுப்பவோ) by the lion that kills many elephants; 500 says a jackal kills an elephant stuck in mud (காலாழ் களரில் நரி அடும்). These are not rival accounts of one thing: 500 is advice about ground, 814 an assertion that one strong fighter can rout many. Only the beast-over-elephant image is shared.",
@@ -11026,6 +11026,24 @@
    "marker_model": "opus",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -11046,6 +11064,8 @@
     }
    ],
    "reasons": [
+    "The narrator answers a doubt about ‘சிறுபடை’ with ‘வேழப் பேரினஞ் செகுத்த’ and the single tiger confronting a herd. The couplet's ‘காலாழ் களரில் நரியடும்’ concerns one elephant rendered vulnerable to one jackal by the ground. Neither speaker makes his explanation exclusive, and only the epic poses a problem of numbers.",
+    "The epic narrator answers a question about “சிறுபடை” overcoming a larger force with the elephant herd “வேழப் பேரினம்” and the single tiger “புலி யொன்று.” The Kural's “காலாழ் களரில் நரியடும் … களிறு” pits one jackal against one immobilized elephant. The defeated elephant is a point of comparison, but the couplet never poses a numerical problem, and neither account excludes the other's cause.",
     "814 answers a doubt about plot (சிறுபடையவர் வென்று செகுப்பவோ) by the lion that kills many elephants; 500 says a jackal kills an elephant stuck in mud (காலாழ் களரில் நரி அடும்). These are not rival accounts of one thing: 500 is advice about ground, 814 an assertion that one strong fighter can rout many. Only the beast-over-elephant image is shared.",
     "814 says a lion (செறியெயிற் றாளி) routs an elephant herd and one tiger a deer herd; Kural 500 says a jackal kills the elephant காலாழ் களரில். These are different situations, the strong one's nature and the weak one's ground, and both can hold, so there is no incompatible claim; the gains invent a rival explanation."
    ],
@@ -54910,12 +54930,12 @@
    "b": "purananuru:66",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 3,
-   "disagree": false,
+   "graders": 5,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The epic names only திருமா வளவன, and Puram 66 is addressed to கரிகால் வளவ. Nothing in these lines fixes that they are one king, and the marker himself notes that the Tamil supports only a shared name. The teaches about 'the later memory of the Chola' losing the Sangam check depends entirely on that identification.",
-   "text_issue": "sense flagged uncertain",
+   "text_issue": "The epic names «திருமா வளவன்» at 5.90 and the praise poem addresses «கரிகால் வளவ» at 66.3. The passages do not settle their identity. | silappathikaram:5:90 names திருமா வளவன், while purananuru:66 line 3 names கரிகால் வளவ. Their identity is essential to the historical claim and is unestablished here. | sense flagged uncertain",
    "chapter": 6,
    "book": "silappathikaram",
    "target_book": "purananuru",
@@ -54924,6 +54944,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -54953,6 +54991,8 @@
     }
    ],
    "reasons": [
+    "«வென்றோய், நின்னினும் நல்லன் அன்றே» limits what victory at Venni establishes about the victor’s worth. The epic’s «பகைவிலக்கியது இப் பயம்கெழு மலை» concerns an obstacle to another campaign and says nothing about the honour of a defeated man. The difference in emphasis cannot establish a historical loss of moral judgment.",
+    "«வென்றோய், நின்னினும் நல்லன்» explicitly grants Karikal victory while ranking the man ashamed of his back wound above him. «பகைவிலக் கியதுஇப் பயம்கெழு மலை» explains where Thirumavalavan’s advance ended in an account of the city’s monuments. Neither the military obstacle nor the shared title establishes that a later memory of the same king discarded the earlier moral judgment.",
     "The epic names only திருமா வளவன, and Puram 66 is addressed to கரிகால் வளவ. Nothing in these lines fixes that they are one king, and the marker himself notes that the Tamil supports only a shared name. The teaches about 'the later memory of the Chola' losing the Sangam check depends entirely on that identification.",
     "The epic names திருமா வளவன, and Purananuru 66 addresses கரிகால் வளவ. The link joins them as one king by the shared Valavan name alone, which the brief rules forced. The epic also does not 'remove every human limit': it says only that he found no foes (பொருநரைப் பெறாஅ) and that the mountain stopped him, so the claimed loss of the Sangam check is the proposer's construction.",
     "The Silappathikaram unit names திருமா வளவன் but the Tamil does not fix him as Karikal Valavan of Purananuru 66, who is praised and then ranked below the Cheral who died of a back wound. The 'moral limit lost' comparison is the proposer's construction on a shared name."
@@ -62915,12 +62955,12 @@
    "b": "naladiyar:51",
    "type": "qualifies",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Naladiyar 51 limits austerity by time: sin cannot stand before 'தவத்தின் முன்', but evil returns 'நல்வினை தீர்விடத்து'. The goddess limits it morally: 'உம்மை வினைவந்து உருத்த காலைச் செம்மையிலோர்க்குச் செய்தவம் உதவாது'. Two distinct conditions on what penance can do make a true qualification.",
-   "text_issue": "செம்மையிலோர் (172) is not identified in the unit, and the verse's sense was flagged uncertain. | Unit flagged uncertain; who the செம்மையிலோர் are is not stated.",
+   "text_issue": "Line 172 gives a general description, செம்மையிலோர், without expressly naming the person to whom it applies. | Line 172 leaves the particular person included in செம்மையிலோர் unnamed. The condition can be read without deciding that identity. | செம்மையிலோர் (172) is not identified in the unit, and the verse's sense was flagged uncertain. | Unit flagged uncertain; who the செம்மையிலோர் are is not stated.",
    "chapter": 29,
    "book": "silappathikaram",
    "target_book": "naladiyar",
@@ -62929,6 +62969,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -62949,6 +63007,8 @@
     }
    ],
    "reasons": [
+    "The quatrain compares ‘தவத்தின்முன் நில்லாதாம் பாவம்’ to darkness dispelled by a lamp and allows evil back ‘நல்வினை தீர்விடத்து’. After recounting the curse, the goddess tells Kannaki ‘உம்மை வினைவந் துருத்த காலைச் செம்மையி லோர்க்குச் செய்தவ முதவாது’, adding a limit involving both the return of the deed and the doer's uprightness.",
+    "The quatrain's “தவத்தின்முன் நில்லாதாம் பாவம்” is bounded by the return of evil at “நல்வினை தீர்விடத்து,” figured as the lamp's oil failing. After reporting the woman's curse, the goddess tells her listener that when former action takes effect, “செம்மையி லோர்க்குச் செய்தவ முதவாது,” adding a limit concerning the character of the person who performed the penance.",
     "Naladiyar 51 limits austerity by time: sin cannot stand before 'தவத்தின் முன்', but evil returns 'நல்வினை தீர்விடத்து'. The goddess limits it morally: 'உம்மை வினைவந்து உருத்த காலைச் செம்மையிலோர்க்குச் செய்தவம் உதவாது'. Two distinct conditions on what penance can do make a true qualification.",
     "The goddess says that when a former deed rises, penance does not help those not upright (உம்மை வினைவந் துருத்த காலைச் செம்மையிலோர்க்குச் செய்தவம் உதவாது); Naladiyar 51 lets sin stand once merit is spent (நல்வினை தீர்விடத்து நிற்குமாம் தீது). Two different limits on austerity, the one of time and the other moral, are correctly set side by side."
    ],

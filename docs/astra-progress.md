@@ -2,7 +2,7 @@
 
 ## Resume
 
-Continue with Wave 25, Arutpa chapters 86–125 (483 marking units). Start with stanza 4263 and end at 4746. The Agaval at 4615 was accepted in Wave 22. Freeze the accepted Wave 24 index before dispatching new chapter workers.
+Continue with Wave 26, Arutpa chapters 126–165, the next 538 stanzas of the sixth Thirumurai, beginning at 4747. Freeze the accepted Wave 25 index before dispatching the chapter workers.
 
 ## Book ledger
 
@@ -14,7 +14,7 @@ Continue with Wave 25, Arutpa chapters 86–125 (483 marking units). Start with 
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
-| Arutpa | 3,016 | 1,063 | 85 / 248 | 456 | 92.1% | wave24 |
+| Arutpa | 3,016 | 1,546 | 125 / 248 | 619 | 91.9% | wave25 |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
@@ -894,3 +894,52 @@ The two graders matched on 186 of 190 proposals and each matched 15/20 exact his
 The graph now contains 25,391 marked units, 17,053 links and 3,199 sound cross-group bridges. Its 13 Atlas data files occupy 49.72 MB.
 
 Of the 78 Chrome checks, 77 applied to the published examples and passed. The mother, friend and bride each opened their own voice pivot. The search for 4067 displayed both printed gaps in place. Thirumurai 11 again provided the formal echoes for the browser check.
+
+### wave25 · arutpa chapters 86–125
+
+483 units marked (109 uncertain), 163 links proposed.
+Grades (strictest): 149 sound, 14 weak, 0 forced, 0 wrong (91.4% sound).
+Calibration: g1 16/20, g2 15/20. Agreement: kappa 0.870 on grade, 0.870 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: abayam, aththuvitham, orumai, punniyam. Text problems: 25 (see chapter source_issues).
+
+16 markers and 50 independent graders across 25 packets. Elapsed through publication checks 27 min 53 s.
+
+#### Ten readings
+
+- **arutpa:4263** (chapter 86). The poet calls the king who dances a fragrant golden flower and the red honey that dwells in it. He finds him again in the three fruits and in what their taste yields, until he can say to that inward light, ‘You gave me the nectar of grace.’
+- **arutpa:4317** (chapter 90). The master in the hall clears away the faults that encumber a person and gives wealth in their place. The poet specifies what that wealth consists of when he calls it the wealth of grace.
+- **arutpa:4370** (chapter 93, uncertain). The singer invites a great light difficult to see even beyond the heights associated with the ādhāras. The last invitation finds the same guest in the sweetness one tastes in sugarcane.
+- **arutpa:4424** (chapter 97, uncertain). The poet searches his thoughts and can find no thought of his own apart from the lord’s. He invites the one to whom he also owes his வண்ணம், the colouring or character he has been given.
+- **arutpa:4477** (chapter 100, uncertain). She calls the light of grace that wanted love and put an end to suffering. It is time for the answering song, she says to the one who takes alms and who has already accepted her song.
+- **arutpa:4531** (chapter 106). His lord gladly gives him its own golden body. The singer tries to say what belongs to whom when the medicine is self-knowledge, has given him his very self and can be called his own.
+- **arutpa:4584** (chapter 109). The light wholly of Siva crowns the singer with a jewelled crown of light. He sings of its mercy in letting him rule as its very self, then gives the last three lines entirely back to the call ‘சிவசிவ’.
+- **arutpa:4639** (chapter 115). The poet says grace has made a person of consequence of him so that all who suffer may become happy, leave the harmful path and receive Sanmarga. He calls that grace his kinsman and companion, then marvels that the giver lives beside him and he beside the giver.
+- **arutpa:4692** (chapter 120). The poet rejects his first low estimate of himself. He is like a worm bred in excrement, lower even than the worm bred in earth. Yet the father he calls his treasure of mercy has given him leadership in a company that heaven praises and delights to dwell in his heart.
+- **arutpa:4746** (chapter 125). The poet says he has put away every evil so that, from today onward, only deeds of well-being and joy may shine. All the true siddhis desire him, mingle with him and dance, while the lord of the compassionate dance comes to dwell in his heart. He vouches for this as true.
+
+Between the two blind graders, 483 song re-tags gave κ 0.909 for voice, 0.666 for thinai and 0.917 for claim presence. School-tag Jaccard was 0.835.
+
+The rebuilt Atlas contains 45 books and 25,874 marked units. Chrome loaded all 12 group shards in 0.55 s. Nilai’s first graph beat displayed 1,018 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** The song marking and grading briefs used in the earlier Vallalar waves also apply to this section.
+
+All 483 stanzas and 2,120 line positions agree with the two Tamil HTML printings. PM0135_02 supplies 352 stanzas, 4263–4614. PM0146_01 supplies 131, 4616–4746. The long Agaval at 4615 has already been published in 67 spans. In the earlier volume, 287 printed stanzas put a short piece of the refrain in a cell to the right of the final line. Thirteen songs print their opening refrain again in an unnumbered final row. All thirteen sets of Tamil words match the openings. In 4481 the word note numbered 312 belongs to the following row and is excluded from the verse. The stored Tamil preserves the musical repetitions and their position.
+
+A search of 1,467 distinct complete Tamil lines at least 26 Tamil characters long found no match in an earlier published line among 25,391 units. The search compared letters irrespective of spacing and punctuation.
+
+The nine marked echoes are shorter than this whole-line screen. Eight stanzas (4617–4624) close by addressing the great light of grace as “my king,” அருட்பெருஞ் சோதிஎன் அரசே. Its 22 Tamil characters appear together in just one earlier published unit, as the entire eighth line of 3757. At 4371.1 the three-word opening ஆதியும் அந்தமும் இல்லா also opens Tiruvasagam 155 and Tirumanthiram 2453. Vallalar and the Tiruvasagam continue by naming a great light, which gives the proposed echo its closer context. The opening alone cannot establish a single source.
+
+The first source check stopped at 4706. Vallalar calls the deity கருணாநிதி, “treasure of compassion,” in the first line. A modern commentator bears the same name. The check now accepts a homonymous deity label only when the complete Tamil label occurs in that verse. The reading, link notes and other fields still undergo the attribution checks. The candidate stopped before packet assembly. All 25 dispatched packets passed, and 19 packet-source and witness-rights regression tests passed.
+
+Four new concepts have primary-line support. In 4298 the singer tells others that as soon as they grieve, the one in the hall will say “do not fear.” At 4313 he identifies this protector by the feet already laid upon their heads. At 4443 he sets twoness within oneness. In the bridal hymn the favoured woman wonders what merit could account for what she has received (4487 and 4495). Three markers independently named nonduality. Vallalar calls his reciprocal becoming with the dancer அத்துவிதம் at 4515.2, and the later hymn names the light as nondual bliss.
+
+The markers assigned 402 stanzas to the poet, 52 to the woman addressing the beloved and 29 to someone addressing fellow devotees. They marked 409 claims in 314 stanzas, including 30 reported claims and one refutation. Fourteen stanzas contain a polemic. In 4421 the narrator expressly attributes a judgement on the religions to his teacher. The singer takes responsibility for the attacks on inherited rank and stages of life in 4503 and on the distinctions people carry in thought in 4508.
+
+Both graders accepted 53 of 56 links within Arutpa (94.6%) and 96 of 107 across groups (89.7%). Twelve of fifteen Vallalar–Siddhar links were sound. At 4607 the speaker attributes the objection to the world and answers by calling on people to see the dead recovered. Sivavakkiyar 1011 denies that a life returns to the body, comparing such a return to milk going back into the udder. The graders accepted the tension on the stated reading of recovery as bodily restoration. All 29 proposals to the Thirumurai graph group were sound.
+
+In 4488 the sacred horn speaks the beloved’s arrival into the woman’s ears. In Natrinai 287 a girl listening at night wonders whether a birdcall might be the bell of a chariot. Both graders accepted that difference and graded the link weak. The proposed account added a mother to whom the woman supposedly relays the message. The two printed lines of 4488 give no such listener.
+
+Of the 163 proposals, the graders agreed on the exact grade for 160. Their calibration scores were 16/20 and 15/20 on four grades, and 19/20 each on sound versus other. Both passed one historical weak control as sound. The marker–grader school Jaccards were 0.275 and 0.296, compared with 0.835 between graders. The markers left thinai open in all 483 stanzas. Both graders identified marutham at 4499, where the beloved who left has returned to the door and the woman orders it shut to keep him there. One also proposed perunthinai at 4461. With a landscape assigned to only two distinct stanzas across both returns, the between-grader κ of 0.666 depends on very few instances.
+
+The rebuilt graph has 25,874 units, 17,216 links and 3,295 sound cross-group bridges. Its 13 Atlas data files occupy 50.47 MB. All 90 Chrome checks passed. Each of the nine echo chips opened the cited verse. The first and last Agaval spans retained all their printed lines between the surrounding songs. Both the deity and poet-voice pivots from 4706 led back to its opening address.

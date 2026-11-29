@@ -1,0 +1,1337 @@
+{
+  "assetMode": "normal",
+  "public": "/Users/harilakshmanan/Cursor/cosci_knowledge_graph/public",
+  "chrome": "Chrome/158.0.8127.89",
+  "fallbackAssets": [],
+  "checks": [
+    {
+      "name": "Atlas initialized",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "All Atlas shards reached final progress count",
+      "passed": true,
+      "detail": {
+        "files": 12,
+        "parts": 12,
+        "missing": [],
+        "messages": [
+          "Loading the books…",
+          "Loading the books… 0 of 12 files",
+          "Loading the books… 1 of 12 files",
+          "Loading the books… 2 of 12 files",
+          "Loading the books… 3 of 12 files",
+          "Loading the books… 4 of 12 files",
+          "Loading the books… 5 of 12 files",
+          "Loading the books… 6 of 12 files",
+          "Loading the books… 7 of 12 files",
+          "Loading the books… 8 of 12 files",
+          "Loading the books… 9 of 12 files",
+          "Loading the books… 10 of 12 files",
+          "Loading the books… 11 of 12 files",
+          "Loading the books… 12 of 12 files"
+        ],
+        "readyMs": 547.0999984741211,
+        "books": 45,
+        "verses": 25874,
+        "d3": "7.9.0"
+      }
+    },
+    {
+      "name": "arutpa registered book",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "arutpa English and Tamil names and shape in book list",
+      "passed": true,
+      "detail": "Thiruvarutpa திருவருட்பா ar marked 1,546 of 3,016"
+    },
+    {
+      "name": "arutpa marked count equals published verse rows",
+      "passed": true,
+      "detail": [
+        1546,
+        1546,
+        3016
+      ]
+    },
+    {
+      "name": "arutpa total count provided",
+      "passed": true,
+      "detail": 3016
+    },
+    {
+      "name": "arutpa marked/total visible in registry and header",
+      "passed": true,
+      "detail": [
+        "Thiruvarutpa · திருவருட்பாmarked 1,546 of 3,016 · 412 of 1546",
+        "Thiruvarutpa திருவருட்பா ar marked 1,546 of 3,016"
+      ]
+    },
+    {
+      "name": "arutpa grid click sets verse hash and opens Tamil",
+      "passed": true,
+      "detail": {
+        "hash": "#verse-ar:4371",
+        "head": "Thiruvarutpa 4371"
+      }
+    },
+    {
+      "name": "arutpa wave verse displays its field set",
+      "passed": true,
+      "detail": {
+        "fs": "song",
+        "expected": "Song frame",
+        "present": true,
+        "visibleEvidence": true
+      }
+    },
+    {
+      "name": "arutpa reference search Thiruvarutpa",
+      "passed": true,
+      "detail": [
+        "Thiruvarutpa",
+        "4371",
+        "Thiruvarutpa 4371"
+      ]
+    },
+    {
+      "name": "arutpa bare name search Thiruvarutpa",
+      "passed": true,
+      "detail": {
+        "head": "“Thiruvarutpa”",
+        "bookMatch": true,
+        "note": "1,546 verses, 0 other matches: listed on the right."
+      }
+    },
+    {
+      "name": "arutpa reference search திருவருட்பா",
+      "passed": true,
+      "detail": [
+        "திருவருட்பா",
+        "4371",
+        "Thiruvarutpa 4371"
+      ]
+    },
+    {
+      "name": "arutpa bare name search திருவருட்பா",
+      "passed": true,
+      "detail": {
+        "head": "“திருவருட்பா”",
+        "bookMatch": true,
+        "note": "1,546 verses, 0 other matches: listed on the right."
+      }
+    },
+    {
+      "name": "arutpa distinctive Tamil word finds the wave verse",
+      "passed": true,
+      "detail": [
+        "அரும்பெரும்",
+        "3 verses, 0 other matches: listed on the right."
+      ]
+    },
+    {
+      "name": "arutpa Song frame heading",
+      "passed": true,
+      "detail": "ar:4371"
+    },
+    {
+      "name": "arutpa frame and clickable voice",
+      "passed": true,
+      "detail": [
+        "ar:4371",
+        "poet",
+        60
+      ]
+    },
+    {
+      "name": "arutpa full-text pivot voice",
+      "passed": true,
+      "detail": [
+        "ar:4371",
+        "poet"
+      ]
+    },
+    {
+      "name": "arutpa frame and clickable deity",
+      "passed": true,
+      "detail": [
+        "ar:4371",
+        "ஜோதிய ரே",
+        1
+      ]
+    },
+    {
+      "name": "arutpa full-text pivot deity",
+      "passed": true,
+      "detail": [
+        "ar:4371",
+        "ஜோதிய ரே"
+      ]
+    },
+    {
+      "name": "arutpa frame and clickable place",
+      "passed": true,
+      "detail": [
+        "ar:4615:25-48",
+        "சிற்சபை",
+        12
+      ]
+    },
+    {
+      "name": "arutpa full-text pivot place",
+      "passed": true,
+      "detail": [
+        "ar:4615:25-48",
+        "சிற்சபை"
+      ]
+    },
+    {
+      "name": "arutpa frame and clickable school",
+      "passed": true,
+      "detail": [
+        "ar:4371",
+        "saiva",
+        56
+      ]
+    },
+    {
+      "name": "arutpa full-text pivot school",
+      "passed": true,
+      "detail": [
+        "ar:4371",
+        "saiva"
+      ]
+    },
+    {
+      "name": "arutpa echo opens its target",
+      "passed": true,
+      "detail": [
+        "ar:4371",
+        "tvs:155"
+      ]
+    },
+    {
+      "name": "arutpa akam frame visible",
+      "passed": true,
+      "detail": [
+        "ar:3755",
+        "The speaker addresses the beloved who formally married her and appeals to him on the strength of their existing union."
+      ]
+    },
+    {
+      "name": "arutpa polemic visible",
+      "passed": true,
+      "detail": [
+        "ar:4615:193-216",
+        "Claims made for caste, creed and sect as true distinctions"
+      ]
+    },
+    {
+      "name": "thirumurai11 registered book",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "thirumurai11 English and Tamil names and shape in book list",
+      "passed": true,
+      "detail": "Thirumurai 11 பதினோராம் திருமுறை t11 "
+    },
+    {
+      "name": "thirumurai11 marked count equals published verse rows",
+      "passed": true,
+      "detail": [
+        1419,
+        1419,
+        1419
+      ]
+    },
+    {
+      "name": "thirumurai11 total count provided",
+      "passed": true,
+      "detail": 1419
+    },
+    {
+      "name": "thirumurai11 grid click sets verse hash and opens Tamil",
+      "passed": true,
+      "detail": {
+        "hash": "#verse-t11:300",
+        "head": "Thirumurai 11 300"
+      }
+    },
+    {
+      "name": "thirumurai11 wave verse displays its field set",
+      "passed": true,
+      "detail": {
+        "fs": "song",
+        "expected": "Song frame",
+        "present": true,
+        "visibleEvidence": true
+      }
+    },
+    {
+      "name": "thirumurai11 reference search Thirumurai 11",
+      "passed": true,
+      "detail": [
+        "Thirumurai 11",
+        "300",
+        "Thirumurai 11 300"
+      ]
+    },
+    {
+      "name": "thirumurai11 bare name search Thirumurai 11",
+      "passed": true,
+      "detail": {
+        "head": "“Thirumurai 11”",
+        "bookMatch": true,
+        "note": "1,419 verses, 0 other matches: listed on the right."
+      }
+    },
+    {
+      "name": "thirumurai11 reference search பதினோராம் திருமுறை",
+      "passed": true,
+      "detail": [
+        "பதினோராம் திருமுறை",
+        "300",
+        "Thirumurai 11 300"
+      ]
+    },
+    {
+      "name": "thirumurai11 bare name search பதினோராம் திருமுறை",
+      "passed": true,
+      "detail": {
+        "head": "“பதினோராம் திருமுறை”",
+        "bookMatch": true,
+        "note": "1,419 verses, 0 other matches: listed on the right."
+      }
+    },
+    {
+      "name": "thirumurai11 distinctive Tamil word finds the wave verse",
+      "passed": true,
+      "detail": [
+        "டொன்றெழுதாதோடித்",
+        "1 verses, 0 other matches: listed on the right."
+      ]
+    },
+    {
+      "name": "thirumurai11 Song frame heading",
+      "passed": true,
+      "detail": "t11:300"
+    },
+    {
+      "name": "thirumurai11 frame and clickable voice",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "poet",
+        60
+      ]
+    },
+    {
+      "name": "thirumurai11 full-text pivot voice",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "poet"
+      ]
+    },
+    {
+      "name": "thirumurai11 frame and clickable deity",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "சிவனே",
+        27
+      ]
+    },
+    {
+      "name": "thirumurai11 full-text pivot deity",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "சிவனே"
+      ]
+    },
+    {
+      "name": "thirumurai11 frame and clickable place",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "சிவபுரத்தில்",
+        1
+      ]
+    },
+    {
+      "name": "thirumurai11 full-text pivot place",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "சிவபுரத்தில்"
+      ]
+    },
+    {
+      "name": "thirumurai11 frame and clickable school",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "saiva",
+        56
+      ]
+    },
+    {
+      "name": "thirumurai11 full-text pivot school",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "saiva"
+      ]
+    },
+    {
+      "name": "thirumurai11 echo opens its target",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "k:752"
+      ]
+    },
+    {
+      "name": "thirumurai11 echo opens its target",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "k:1101"
+      ]
+    },
+    {
+      "name": "thirumurai11 akam frame visible",
+      "passed": true,
+      "detail": [
+        "t11:300",
+        "A woman longs to embrace the lord as he passes, but he does not come within her reach. She takes on the gold colour of his konrai flowers. The sequence gives her desire and its bodily sign without giving him an answering declaration."
+      ]
+    },
+    {
+      "name": "thirumurai11 polemic visible",
+      "passed": true,
+      "detail": [
+        "t11:72",
+        "People who deride Siva on seeing his ash and bones"
+      ]
+    },
+    {
+      "name": "Numbered Arutpa reference 4263 opens the printed stanza",
+      "passed": true,
+      "detail": {
+        "number": 4263,
+        "printed_number": 4263,
+        "edition": "pmuni0135_02",
+        "html_lines": [
+          3867,
+          3871
+        ]
+      }
+    },
+    {
+      "name": "Numbered Arutpa reference 4614 opens the printed stanza",
+      "passed": true,
+      "detail": {
+        "number": 4614,
+        "printed_number": 4614,
+        "edition": "pmuni0135_02",
+        "html_lines": [
+          6055,
+          6064
+        ]
+      }
+    },
+    {
+      "name": "Numbered Arutpa reference 4298 opens the printed stanza",
+      "passed": true,
+      "detail": {
+        "number": 4298,
+        "printed_number": 4298,
+        "edition": "pmuni0135_02",
+        "html_lines": [
+          4090,
+          4092
+        ]
+      }
+    },
+    {
+      "name": "Numbered Arutpa reference 4319 opens the printed stanza",
+      "passed": true,
+      "detail": {
+        "number": 4319,
+        "printed_number": 4319,
+        "edition": "pmuni0135_02",
+        "html_lines": [
+          4176,
+          4182
+        ]
+      }
+    },
+    {
+      "name": "Numbered Arutpa reference 4481 opens the printed stanza",
+      "passed": true,
+      "detail": {
+        "number": 4481,
+        "printed_number": 4481,
+        "edition": "pmuni0135_02",
+        "html_lines": [
+          5179,
+          5191
+        ]
+      }
+    },
+    {
+      "name": "Numbered Arutpa reference 4616 opens the printed stanza",
+      "passed": true,
+      "detail": {
+        "number": 4616,
+        "printed_number": 4616,
+        "edition": "pmuni0146_01",
+        "html_lines": [
+          2587,
+          2589
+        ]
+      }
+    },
+    {
+      "name": "Numbered Arutpa reference 4746 opens the printed stanza",
+      "passed": true,
+      "detail": {
+        "number": 4746,
+        "printed_number": 4746,
+        "edition": "pmuni0146_01",
+        "html_lines": [
+          3713,
+          3716
+        ]
+      }
+    },
+    {
+      "name": "Agaval boundary 4615 opens its complete primary span",
+      "passed": true,
+      "detail": {
+        "query": "4615",
+        "target": "#verse-ar:4615:1-24",
+        "lines": 24
+      }
+    },
+    {
+      "name": "Agaval boundary 4615:1596 opens its complete primary span",
+      "passed": true,
+      "detail": {
+        "query": "4615:1596",
+        "target": "#verse-ar:4615:1577-1596",
+        "lines": 20
+      }
+    },
+    {
+      "name": "4706 preserves the printed opening address",
+      "passed": true,
+      "detail": {
+        "html_lines": [
+          3391,
+          3395
+        ],
+        "opening": "கருணாநிதி யேஅடி யேன்இரு கண்ணுளானே"
+      }
+    },
+    {
+      "name": "ar:4706 primary deity opens a pivot and returns to the source stanza",
+      "passed": true,
+      "detail": {
+        "before": "கருணாநிதி யேஅடி யேன்இரு கண்ணுளானே",
+        "label": "கருணாநிதி",
+        "pivot": "#pivot-deity-கருணாநிதி",
+        "returned": "#verse-ar:4706",
+        "after": "கருணாநிதி யேஅடி யேன்இரு கண்ணுளானே"
+      }
+    },
+    {
+      "name": "ar:4706 primary voice opens a pivot and returns to the source stanza",
+      "passed": true,
+      "detail": {
+        "before": "கருணாநிதி யேஅடி யேன்இரு கண்ணுளானே",
+        "label": "poet",
+        "pivot": "#pivot-voice-poet",
+        "returned": "#verse-ar:4706",
+        "after": "கருணாநிதி யேஅடி யேன்இரு கண்ணுளானே"
+      }
+    },
+    {
+      "name": "Printed echo arutpa:4371 opens its marked target",
+      "passed": true,
+      "detail": [
+        "ar:4371",
+        "tvs:155",
+        {
+          "found": true,
+          "words": true,
+          "line": true,
+          "href": "#verse-tvs:155",
+          "hash": "#verse-tvs:155"
+        }
+      ]
+    },
+    {
+      "name": "Printed echo arutpa:4617 opens its marked target",
+      "passed": true,
+      "detail": [
+        "ar:4617",
+        "ar:3757",
+        {
+          "found": true,
+          "words": true,
+          "line": true,
+          "href": "#verse-ar:3757",
+          "hash": "#verse-ar:3757"
+        }
+      ]
+    },
+    {
+      "name": "Printed echo arutpa:4618 opens its marked target",
+      "passed": true,
+      "detail": [
+        "ar:4618",
+        "ar:3757",
+        {
+          "found": true,
+          "words": true,
+          "line": true,
+          "href": "#verse-ar:3757",
+          "hash": "#verse-ar:3757"
+        }
+      ]
+    },
+    {
+      "name": "Printed echo arutpa:4619 opens its marked target",
+      "passed": true,
+      "detail": [
+        "ar:4619",
+        "ar:3757",
+        {
+          "found": true,
+          "words": true,
+          "line": true,
+          "href": "#verse-ar:3757",
+          "hash": "#verse-ar:3757"
+        }
+      ]
+    },
+    {
+      "name": "Printed echo arutpa:4620 opens its marked target",
+      "passed": true,
+      "detail": [
+        "ar:4620",
+        "ar:3757",
+        {
+          "found": true,
+          "words": true,
+          "line": true,
+          "href": "#verse-ar:3757",
+          "hash": "#verse-ar:3757"
+        }
+      ]
+    },
+    {
+      "name": "Printed echo arutpa:4621 opens its marked target",
+      "passed": true,
+      "detail": [
+        "ar:4621",
+        "ar:3757",
+        {
+          "found": true,
+          "words": true,
+          "line": true,
+          "href": "#verse-ar:3757",
+          "hash": "#verse-ar:3757"
+        }
+      ]
+    },
+    {
+      "name": "Printed echo arutpa:4622 opens its marked target",
+      "passed": true,
+      "detail": [
+        "ar:4622",
+        "ar:3757",
+        {
+          "found": true,
+          "words": true,
+          "line": true,
+          "href": "#verse-ar:3757",
+          "hash": "#verse-ar:3757"
+        }
+      ]
+    },
+    {
+      "name": "Printed echo arutpa:4623 opens its marked target",
+      "passed": true,
+      "detail": [
+        "ar:4623",
+        "ar:3757",
+        {
+          "found": true,
+          "words": true,
+          "line": true,
+          "href": "#verse-ar:3757",
+          "hash": "#verse-ar:3757"
+        }
+      ]
+    },
+    {
+      "name": "Printed echo arutpa:4624 opens its marked target",
+      "passed": true,
+      "detail": [
+        "ar:4624",
+        "ar:3757",
+        {
+          "found": true,
+          "words": true,
+          "line": true,
+          "href": "#verse-ar:3757",
+          "hash": "#verse-ar:3757"
+        }
+      ]
+    },
+    {
+      "name": "arutpa Bridges matrix sound percentages and zero ungraded",
+      "passed": true,
+      "detail": {
+        "pairs": {
+          "ethics|modern": [
+            91,
+            84
+          ],
+          "devotional|modern": [
+            194,
+            173
+          ],
+          "modern|prabandham": [
+            30,
+            26
+          ],
+          "modern|thirumurai": [
+            120,
+            116
+          ],
+          "epics_great|modern": [
+            14,
+            13
+          ],
+          "epics_minor|modern": [
+            1,
+            0
+          ],
+          "modern|modern": [
+            153,
+            143
+          ],
+          "ettuthogai_puram|modern": [
+            7,
+            7
+          ],
+          "ettuthogai_akam|modern": [
+            6,
+            5
+          ],
+          "kilkanakku_akam|modern": [
+            1,
+            1
+          ],
+          "ettuthogai_devotional|modern": [
+            2,
+            1
+          ]
+        },
+        "errors": [],
+        "ungraded": 0,
+        "matrix": true,
+        "heads": [
+          "",
+          "Ettuthogai akam",
+          "Kilkanakku akam",
+          "Ettuthogai puram",
+          "Pattupattu",
+          "Paripadal",
+          "Ethics",
+          "Devotional, mystic",
+          "Thirumurai",
+          "Prabandham",
+          "Great epics",
+          "Minor epics",
+          "Vallalar and Bharathiyar"
+        ]
+      }
+    },
+    {
+      "name": "thirumurai11 Bridges matrix sound percentages and zero ungraded",
+      "passed": true,
+      "detail": {
+        "pairs": {
+          "devotional|thirumurai": [
+            278,
+            252
+          ],
+          "epics_great|thirumurai": [
+            33,
+            32
+          ],
+          "ettuthogai_puram|thirumurai": [
+            14,
+            13
+          ],
+          "thirumurai|thirumurai": [
+            280,
+            257
+          ],
+          "ethics|thirumurai": [
+            116,
+            108
+          ],
+          "ettuthogai_akam|thirumurai": [
+            100,
+            91
+          ],
+          "kilkanakku_akam|thirumurai": [
+            15,
+            13
+          ],
+          "pattupattu|thirumurai": [
+            11,
+            10
+          ],
+          "ettuthogai_devotional|thirumurai": [
+            19,
+            17
+          ],
+          "epics_minor|thirumurai": [
+            3,
+            2
+          ],
+          "prabandham|thirumurai": [
+            85,
+            79
+          ],
+          "modern|thirumurai": [
+            120,
+            116
+          ]
+        },
+        "errors": [],
+        "ungraded": 0,
+        "matrix": true,
+        "heads": [
+          "",
+          "Ettuthogai akam",
+          "Kilkanakku akam",
+          "Ettuthogai puram",
+          "Pattupattu",
+          "Paripadal",
+          "Ethics",
+          "Devotional, mystic",
+          "Thirumurai",
+          "Prabandham",
+          "Great epics",
+          "Minor epics",
+          "Vallalar and Bharathiyar"
+        ]
+      }
+    },
+    {
+      "name": "375px Bridges document width",
+      "passed": true,
+      "detail": {
+        "width": 375,
+        "doc": 375,
+        "body": 375,
+        "overflow": []
+      }
+    },
+    {
+      "name": "375px grid document width",
+      "passed": true,
+      "detail": {
+        "width": 375,
+        "doc": 375,
+        "body": 375,
+        "overflow": []
+      }
+    },
+    {
+      "name": "375px book headings and counts fit inside the grid",
+      "passed": true,
+      "detail": [
+        341,
+        341
+      ]
+    },
+    {
+      "name": "arutpa fresh verse URL opens at 375px",
+      "passed": true,
+      "detail": {
+        "width": 375,
+        "doc": 375,
+        "body": 375,
+        "overflow": [],
+        "hash": "#verse-ar:4371",
+        "head": "Thiruvarutpa 4371"
+      }
+    },
+    {
+      "name": "thirumurai11 fresh verse URL opens at 375px",
+      "passed": true,
+      "detail": {
+        "width": 375,
+        "doc": 375,
+        "body": 375,
+        "overflow": [],
+        "hash": "#verse-t11:300",
+        "head": "Thirumurai 11 300"
+      }
+    },
+    {
+      "name": "Nilai first graph beat labels do not collide",
+      "passed": true,
+      "detail": {
+        "visible": 57,
+        "collisions": [],
+        "groups": 12,
+        "dots": 1018,
+        "renderedDots": 1018,
+        "circles": 1057,
+        "step": "8 / 105",
+        "scrollUnits": 14.21
+      }
+    },
+    {
+      "name": "Nilai first graph beat displays every representative dot",
+      "passed": true,
+      "detail": [
+        1018,
+        1018
+      ]
+    },
+    {
+      "name": "Nilai desktop book labels remain visible",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Nilai first graph beat keeps labels clear of plotted dots",
+      "passed": true,
+      "detail": {}
+    },
+    {
+      "name": "arutpa Nilai constellation includes marked units",
+      "passed": true,
+      "detail": [
+        {
+          "t": "Thiruvarutpa",
+          "tt": "திருவருட்பா",
+          "g": 11,
+          "n": 1546,
+          "dots": 45,
+          "angle": -1.310351164660458,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "arutpa Nilai book label is visible beside its cluster",
+      "passed": true,
+      "detail": [
+        {
+          "t": "Thiruvarutpa",
+          "tt": "திருவருட்பா",
+          "g": 11,
+          "n": 1546,
+          "dots": 45,
+          "angle": -1.310351164660458,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "thirumurai11 Nilai constellation includes marked units",
+      "passed": true,
+      "detail": [
+        {
+          "t": "Thirumurai 11",
+          "tt": "பதினோராம் திருமுறை",
+          "g": 9,
+          "n": 1419,
+          "dots": 43,
+          "angle": -2.045071686620285,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "thirumurai11 Nilai book label is visible beside its cluster",
+      "passed": true,
+      "detail": [
+        {
+          "t": "Thirumurai 11",
+          "tt": "பதினோராம் திருமுறை",
+          "g": 9,
+          "n": 1419,
+          "dots": 43,
+          "angle": -2.045071686620285,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Nilai ta 1440px labels and plotted dots",
+      "passed": true,
+      "detail": {
+        "language": "ta",
+        "visible_labels": 57,
+        "visible_books": 45,
+        "dots": 1018,
+        "overlapping_names": [],
+        "names_over_dots": {}
+      }
+    },
+    {
+      "name": "Nilai ta 375px labels and plotted dots",
+      "passed": true,
+      "detail": {
+        "language": "ta",
+        "visible_labels": 44,
+        "visible_books": 37,
+        "dots": 1018,
+        "overlapping_names": [],
+        "names_over_dots": {}
+      }
+    },
+    {
+      "name": "Nilai en 375px labels and plotted dots",
+      "passed": true,
+      "detail": {
+        "language": "en",
+        "visible_labels": 49,
+        "visible_books": 41,
+        "dots": 1018,
+        "overlapping_names": [],
+        "names_over_dots": {}
+      }
+    },
+    {
+      "name": "Browser console and resource requests",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "externalRequests": [
+    {
+      "page": "Atlas",
+      "url": "https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600&family=Noto+Serif+Tamil:wght@400;600&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js",
+      "kind": "Script",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX9ocCU-MkOA.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfKaMXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX4IcCU-MkOKQC.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfBaQXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX-IcCU-MkOKQC.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfKaMXaMEpEp4L_wx2.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600&family=Noto+Serif+Tamil:wght@400;600&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js",
+      "kind": "Script",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX9ocCU-MkOA.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfKaMXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX4IcCU-MkOKQC.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfBaQXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600&family=Noto+Serif+Tamil:wght@400;600&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js",
+      "kind": "Script",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX9ocCU-MkOA.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfKaMXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xx0e2p98ZvDXdZQIOcpqjX4IcCU-MkOKQC.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Atlas deep link",
+      "url": "https://fonts.gstatic.com/s/hindmadurai/v13/f0Xu0e2p98ZvDXdZQIOcpqjfBaQXfsEpEp4L_w.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4Y3qwzQ.woff2",
+      "kind": "Font"
+    },
+    {
+      "page": "Nilai",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tDMQCjDDUXmAz.woff2",
+      "kind": "Font"
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4Y3qwzQ.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai first graph beat",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tDMQCjDDUXmAz.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 1440px",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 1440px",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 1440px",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 1440px",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tDMQCjDDUXmAz.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 1440px",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4Y3qwzQ.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 375px",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 375px",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 375px",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 375px",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tDMQCjDDUXmAz.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai ta 375px",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4Y3qwzQ.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai en 375px",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap",
+      "kind": "Stylesheet",
+      "status": 200
+    },
+    {
+      "page": "Nilai en 375px",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL340JYDezsHVMc.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai en 375px",
+      "url": "https://fonts.gstatic.com/s/notoseriftamil/v31/LYjUdHr-klIgTfc40komjQ5OObazYp-6H94dBF-RX6nNRL3u0JYDezsH.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai en 375px",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9tDMQCjDDUXmAz.woff2",
+      "kind": "Font",
+      "status": 200
+    },
+    {
+      "page": "Nilai en 375px",
+      "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4Y3qwzQ.woff2",
+      "kind": "Font",
+      "status": 200
+    }
+  ],
+  "elapsedSeconds": 6.46
+}

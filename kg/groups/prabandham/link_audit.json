@@ -15,10 +15,10 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 781,
-   "grade_pairs": 893,
-   "exact": 868,
+   "grade_pairs": 898,
+   "exact": 873,
    "exact_pct": 97.2,
-   "kappa_sound": 0.751,
+   "kappa_sound": 0.752,
    "disagreements": 25
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 29,
     "agreement": {
      "links_graded_more_than_once": 781,
-     "grade_pairs": 893,
-     "exact": 868,
+     "grade_pairs": 898,
+     "exact": 873,
      "exact_pct": 97.2,
-     "kappa_sound": 0.751,
+     "kappa_sound": 0.752,
      "disagreements": 25
     },
     "calibration": {
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 781
     },
     "grader_models": {
-     "gpt-6.2-astra": 1602
+     "gpt-6.2-astra": 1604
     }
    }
   },
@@ -299,8 +299,8 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 328,
-     "grade_pairs": 376,
-     "exact": 367,
+     "grade_pairs": 381,
+     "exact": 372,
      "exact_pct": 97.6,
      "kappa_sound": 0.811,
      "disagreements": 9
@@ -33878,7 +33878,7 @@
    "b": "prabandham:945",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -33909,11 +33909,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave25",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "In 945 Satakopan acts on the pupil through song, ‘என் நெஞ்சுள் நிறுத்தினான்’. In 3921 Ramanuja himself houses the Tamil Veda in ‘தன் பத்தியென்னும் வீட்டின்கண்’, and the speaker longs to see the ‘ஈட்டங்கள்’ of people who understand the praise of that keeper.",
-    "In 945 Satakopan sings the Veda's inner sense and ‘என் நெஞ்சுள் நிறுத்தினான்’, giving the pupil a personal account of its reception. In 3921 Ramanuja houses the Kurukai singer's Tamil in ‘தன் பத்தியென்னும் வீட்டின்கண்’, and the poet longs to see the ‘ஈட்டங்கள்’ of people who understand the praise of that keeper."
+    "In 945 Satakopan sings the Veda's inner sense and ‘என் நெஞ்சுள் நிறுத்தினான்’, giving the pupil a personal account of its reception. In 3921 Ramanuja houses the Kurukai singer's Tamil in ‘தன் பத்தியென்னும் வீட்டின்கண்’, and the poet longs to see the ‘ஈட்டங்கள்’ of people who understand the praise of that keeper.",
+    "In 945 Satakopan is the agent of “என் நெஞ்சுள் நிறுத்தினான்,” making the Veda's inner meaning endure in the pupil who speaks. In 3921 Ramanuja houses the Tamil song in “தன் பத்தியென்னும் வீட்டின்கண்,” and the speaker's own longing reaches the “ஈட்டங்கள்” of those who understand Ramanuja's praise.",
+    "In 945 Satakopan sings the Veda’s “உட்பொருள்” and establishes it in the pupil, “என் நெஞ்சுள் நிறுத்தினான்.” In 3921 Ramanuja keeps the Tamil song in “தன் பத்தியென்னும் வீட்டின்கண்,” and the poet longs to see the “ஈட்டங்கள்” of those who understand Ramanuja’s praise. The second poem traces a further relationship formed around a receiver of the song."
    ],
    "within_group": true
   },
