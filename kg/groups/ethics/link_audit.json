@@ -21,14 +21,14 @@
   },
   "sound_pct": 52.3,
   "sound_or_weak_pct": 95.9,
-  "teaches_failed": 310,
+  "teaches_failed": 311,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 861,
-   "exact": 566,
-   "exact_pct": 65.7,
-   "kappa_sound": 0.515,
-   "disagreements": 107
+   "grade_pairs": 875,
+   "exact": 574,
+   "exact_pct": 65.6,
+   "kappa_sound": 0.508,
+   "disagreements": 108
   },
   "calibration": {
    "links": 160,
@@ -224,11 +224,11 @@
     "teaches_failed": 35,
     "agreement": {
      "links_graded_more_than_once": 28,
-     "grade_pairs": 116,
-     "exact": 69,
-     "exact_pct": 59.5,
-     "kappa_sound": 0.178,
-     "disagreements": 16
+     "grade_pairs": 121,
+     "exact": 70,
+     "exact_pct": 57.9,
+     "kappa_sound": 0.15,
+     "disagreements": 17
     },
     "calibration": {
      "links": 84,
@@ -244,7 +244,7 @@
     "grader_models": {
      "opus": 187,
      "sonnet": 4,
-     "gpt-6.2-astra": 10
+     "gpt-6.2-astra": 12
     }
    },
    "pazhamozhi_nanooru": {
@@ -292,13 +292,13 @@
     },
     "sound_pct": 45.6,
     "sound_or_weak_pct": 93.9,
-    "teaches_failed": 36,
+    "teaches_failed": 37,
     "agreement": {
      "links_graded_more_than_once": 19,
-     "grade_pairs": 200,
-     "exact": 124,
-     "exact_pct": 62.0,
-     "kappa_sound": 0.681,
+     "grade_pairs": 209,
+     "exact": 131,
+     "exact_pct": 62.7,
+     "kappa_sound": 0.66,
      "disagreements": 9
     },
     "calibration": {
@@ -314,7 +314,7 @@
     },
     "grader_models": {
      "opus": 147,
-     "gpt-6.2-astra": 16,
+     "gpt-6.2-astra": 18,
      "sonnet": 5
     }
    },
@@ -415,14 +415,14 @@
     },
     "sound_pct": 52.6,
     "sound_or_weak_pct": 96.1,
-    "teaches_failed": 296,
+    "teaches_failed": 297,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 836,
-     "exact": 550,
-     "exact_pct": 65.8,
-     "kappa_sound": 0.52,
-     "disagreements": 101
+     "grade_pairs": 850,
+     "exact": 558,
+     "exact_pct": 65.6,
+     "kappa_sound": 0.512,
+     "disagreements": 102
     },
     "calibration": {
      "links": 160,
@@ -20345,8 +20345,8 @@
    "b": "kural:67",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": true,
    "reason": "மக்களைக் கல்லா வளர விடல் தீது does pair with Kural 67's father's duty, but 67 names no learning: அவையத்து முந்தி இருப்பச் செயல் implies it at most. list_adds says the verse 'ranks' neglect 'with killing everywhere'. எல்லா விடத்தும் belongs to கொலை alone; the neglect is listed next to killing, not ranked with it.",
@@ -20359,6 +20359,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -20379,6 +20397,8 @@
     }
    ],
    "reasons": [
+    "The Kural measures «தந்தை மகற்காற்று நன்றி» by the son’s ability to sit foremost «அவையத்து», leaving the education that would fit him for that standing implicit. The quatrain explicitly condemns «மக்களைக் கல்லா வளர விடல்», and the immediate repetition of «தீது» after «கொலைதீது» gives educational neglect moral weight without equating the two acts.",
+    "«அவையத்து முந்தி இருப்பச் செயல்» describes a father’s good through what he equips his son to attain. The quatrain makes learning explicit and condemns neglect through the adjoining judgments «கொலைதீது» and «கல்லா வளர விடல்தீது», giving the educational responsibility moral weight without equating the two offences.",
     "மக்களைக் கல்லா வளர விடல் தீது does pair with Kural 67's father's duty, but 67 names no learning: அவையத்து முந்தி இருப்பச் செயல் implies it at most. list_adds says the verse 'ranks' neglect 'with killing everywhere'. எல்லா விடத்தும் belongs to கொலை alone; the neglect is listed next to killing, not ranked with it.",
     "மக்களைக் கல்லா வளர விடல் தீது does sit beside கொலை தீது, against the couplet's positive duty (அவையத்து முந்தி இருப்பச் செயல்), so teaches holds. But list_adds says the neglect is ranked with killing everywhere, while எல்லா விடத்தும் qualifies killing alone. The couplet also names no learning, only the son's place in the assembly."
    ],
@@ -40235,12 +40255,12 @@
    "b": "sirupanchamoolam:20",
    "type": "develops",
    "grade": "weak",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "20 bans கரியாரை நள்ளான் beside theft and gambling. On the marker's construal, 27's புறன்நட்டான் கண்டெடுத்துக் கள்களவு சூது makes that bad company the way the vices are learned. But the construal of lines 2-4 is uncertain, and so is 20's கள்ளான்கு தென்றும், so the link needs a generous reading.",
-   "text_issue": "Line 1 of verse 20 (கள்ளான்கு தென்றும்) and lines 2-4 of verse 27 are uncertain. | The division of Sirupanchamoolam 20 line 1 (கள்ளான்கு தென்றும்) is uncertain. | Sirupanchamoolam 20 line 1 கள்ளான்கு தென்றும் is corrupt (read as கள்ளான் சூது என்றும்); 27 lines 2-4 are hard to divide. | sirupanchamoolam:20 line 1 division (கள்ளான்கு தென்றும்) and 27 lines 2-4 construal uncertain",
+   "text_issue": "20 line 1 prints ‘கள்ளான்கு தென்றும்’ where the proposal needs ‘கள்ளான் சூது என்றும்’. In 27 lines 2–4 the attachment of ‘கண்டெடுத்துக்’ and ‘பயின்று’ affects how explicitly the companion is said to learn the vices. | 20.1 prints ‘கள்ளான்கு தென்றும்’ where the proposal reads ‘கள்ளான் சூது என்றும்’. In 27.2–4 the subjects and the connection of ‘கண்டெடுத்துக்’ and ‘பயின்று’ to the friend are uncertain. | Line 1 of verse 20 (கள்ளான்கு தென்றும்) and lines 2-4 of verse 27 are uncertain. | The division of Sirupanchamoolam 20 line 1 (கள்ளான்கு தென்றும்) is uncertain. | Sirupanchamoolam 20 line 1 கள்ளான்கு தென்றும் is corrupt (read as கள்ளான் சூது என்றும்); 27 lines 2-4 are hard to divide. | sirupanchamoolam:20 line 1 division (கள்ளான்கு தென்றும்) and 27 lines 2-4 construal uncertain",
    "chapter": 2,
    "book": "sirupanchamoolam",
    "target_book": "sirupanchamoolam",
@@ -40249,6 +40269,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/ethics",
    "grades": [
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave3/ethics",
      "grader": "g1",
@@ -40287,6 +40325,8 @@
     }
    ],
    "reasons": [
+    "Verse 20 places ‘கரியாரை நள்ளான்’ among abstentions, although recovering gambling from its opening requires a repair. In 27, ‘புறன்நட்டான்’ leads into ‘கண்டெடுத்துக் கள்களவு சூது’ and ‘பயின்று’, supporting the idea that association teaches a person vices. The social consequence is discernible even though the exact correspondence between the two lists is less secure.",
+    "Verse 20 clearly includes ‘கரியாரை நள்ளான்’ among abstentions, and 27 places ‘புறன்நட்டான்’ near ‘கள்களவு சூது’ and ‘பயின்று’. That supports a connection between association and practised vice, but the claim that such friends teach the vices depends on how the clauses are joined. Even verse 20's gambling term requires a repair.",
     "20 bans கரியாரை நள்ளான் beside theft and gambling. On the marker's construal, 27's புறன்நட்டான் கண்டெடுத்துக் கள்களவு சூது makes that bad company the way the vices are learned. But the construal of lines 2-4 is uncertain, and so is 20's கள்ளான்கு தென்றும், so the link needs a generous reading.",
     "Verse 20's கரியாரை நள்ளான் beside கள்ளான் and சூது, and verse 27's புறன்நட்டான் picking up கள் களவு சூது, make bad company the way into the vices, and teaches says this well. But both readings are uncertain: கள்ளான்கு தென்றும் has to be re-divided, and lines 2-4 of 27 are hard to construe.",
     "Both verses group theft, gambling and bad company (20: கள்ளான், கழுமான், கரியாரை நள்ளான்; 27: புறன்நட்டான் ... கள்களவு சூது), and 27 does present the vices as picked up through company. But both texts are corrupt and the construal of each is uncertain, so the causal claim rests on a reconstruction.",

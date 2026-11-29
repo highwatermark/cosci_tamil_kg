@@ -20,11 +20,11 @@
   "teaches_failed": 427,
   "agreement": {
    "links_graded_more_than_once": 249,
-   "grade_pairs": 999,
-   "exact": 720,
-   "exact_pct": 72.1,
-   "kappa_sound": 0.578,
-   "disagreements": 106
+   "grade_pairs": 1008,
+   "exact": 721,
+   "exact_pct": 71.5,
+   "kappa_sound": 0.581,
+   "disagreements": 107
   },
   "calibration": {
    "links": 280,
@@ -47,11 +47,11 @@
     "teaches_failed": 141,
     "agreement": {
      "links_graded_more_than_once": 56,
-     "grade_pairs": 145,
-     "exact": 108,
-     "exact_pct": 74.5,
-     "kappa_sound": 0.515,
-     "disagreements": 20
+     "grade_pairs": 154,
+     "exact": 109,
+     "exact_pct": 70.8,
+     "kappa_sound": 0.524,
+     "disagreements": 21
     },
     "calibration": {
      "links": 184,
@@ -66,8 +66,8 @@
     },
     "grader_models": {
      "opus": 418,
-     "sonnet": 13,
-     "gpt-6.2-astra": 16
+     "gpt-6.2-astra": 18,
+     "sonnet": 13
     }
    },
    "akananuru": {
@@ -253,11 +253,11 @@
     "teaches_failed": 160,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 352,
-     "exact": 258,
-     "exact_pct": 73.3,
-     "kappa_sound": 0.511,
-     "disagreements": 40
+     "grade_pairs": 361,
+     "exact": 259,
+     "exact_pct": 71.7,
+     "kappa_sound": 0.518,
+     "disagreements": 41
     },
     "calibration": {
      "links": 276,
@@ -3165,12 +3165,12 @@
    "b": "kural:1225",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 4,
-   "disagree": false,
+   "graders": 6,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "The link turns on one reading of an obscure line, காலை யன்ன காலைமுந் துறுத்தே, which the marker admits is hard to fix. It then builds a historical claim on that reading, that the couplet is a 'later tidying', which neither text supports. The shared evening grief is a stock subject.",
-   "text_issue": "116 line 4 is uncertain. | Ainkurunuru 116 line 4 is obscure (repeated காலை). | line 4 repeated காலை is uncertain",
+   "text_issue": "Ainkurunuru 116.4 repeats காலை in a compressed comparison. The claim that morning itself was hostile depends on its construction. | Ainkurunuru 116.4 repeats காலை in a compressed comparison. The claim that morning was as grievous as evening depends on its construction. | 116 line 4 is uncertain. | Ainkurunuru 116 line 4 is obscure (repeated காலை). | line 4 repeated காலை is uncertain",
    "chapter": 12,
    "book": "ainkurunuru",
    "target_book": "kural",
@@ -3179,6 +3179,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -3217,6 +3235,8 @@
     }
    ],
    "reasons": [
+    "The Kural's speaker opposes “காலைக்குச் செய்தநன்று” to “மாலைக்குச் செய்த பகை,” while the woman telling her friend “நாம் அழ” may bring morning within the grief of evening in “காலை யன்ன காலைமுந் துறுத்தே.” That reading can qualify the contrast between hours. Neither voice establishes a history in which the couplet tidied up the other poem's account.",
+    "The Kural speaker opposes ‘காலைக்குச் செய்தநன்று’ to ‘மாலைக்குச் செய்த பகை’, whereas the woman telling her friend ‘நாம் அழ’ may include morning in the misery of evening. Even on that reading of ‘காலை யன்ன காலைமுந் துறுத்தே’, neither speaker supplies evidence that the couplet historically revised the other poem's grief.",
     "The link turns on one reading of an obscure line, காலை யன்ன காலைமுந் துறுத்தே, which the marker admits is hard to fix. It then builds a historical claim on that reading, that the couplet is a 'later tidying', which neither text supports. The shared evening grief is a stock subject.",
     "The whole contrast rests on one reading of line 4 (காலை யன்ன காலைமுந் துறுத்தே), which the marker flagged and which the Tamil does not fix; on another reading there is no 'evening swallowing morning' at all. The claim that the couplet is 'a later tidying' is a historical story neither verse supports.",
     "The pairing depends on reading காலை யன்ன காலைமுந் துறுத்தே as evening swallowing the morning, a line the marker calls hard to fix. On that uncertain reading teaches builds a historical claim, that the couplet is a later tidying, which neither text shows.",

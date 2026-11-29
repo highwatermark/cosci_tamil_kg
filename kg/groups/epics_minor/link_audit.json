@@ -20,10 +20,10 @@
   "teaches_failed": 961,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 521,
-   "exact": 322,
-   "exact_pct": 61.8,
-   "kappa_sound": 0.648,
+   "grade_pairs": 557,
+   "exact": 352,
+   "exact_pct": 63.2,
+   "kappa_sound": 0.652,
    "disagreements": 69
   },
   "calibration": {
@@ -82,10 +82,10 @@
     "teaches_failed": 132,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 221,
-     "exact": 156,
-     "exact_pct": 70.6,
-     "kappa_sound": 0.648,
+     "grade_pairs": 240,
+     "exact": 175,
+     "exact_pct": 72.9,
+     "kappa_sound": 0.66,
      "disagreements": 26
     },
     "calibration": {
@@ -102,7 +102,7 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 24
+     "gpt-6.2-astra": 26
     }
    },
    "soolamani": {
@@ -118,10 +118,10 @@
     "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 221,
-     "exact": 128,
-     "exact_pct": 57.9,
-     "kappa_sound": 0.244,
+     "grade_pairs": 238,
+     "exact": 139,
+     "exact_pct": 58.4,
+     "kappa_sound": 0.246,
      "disagreements": 28
     },
     "calibration": {
@@ -138,7 +138,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 36
+     "gpt-6.2-astra": 38
     }
    },
    "udayana_kumara_kaviyam": {
@@ -307,10 +307,10 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 221,
-     "exact": 136,
-     "exact_pct": 61.5,
-     "kappa_sound": 0.638,
+     "grade_pairs": 257,
+     "exact": 166,
+     "exact_pct": 64.6,
+     "kappa_sound": 0.642,
      "disagreements": 23
     },
     "calibration": {
@@ -9309,12 +9309,12 @@
    "b": "kural:331",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 9,
+   "graders": 11,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Kural 331 warns against நில்லாத வற்றை நிலையின என்றுணரும் புல்லறிவு, a moral error about wealth and life. Mokkalan's dilemma (நிலையுதல் ... நாசத்தவமெனில் ... நவநவமாம்) is an ontological argument about whether a thing can act if it lasts. The pairing rests on the shared idea of lasting, and the couplet assumes no metaphysical division.",
-   "text_issue": "Neelakesi 377.2, ‘காயத்தின் றன்மைய’ is difficult to construe. The closing address and reporting verb still identify the stanza as the objection. | Neelakesi 377.2. ‘காயத்தின் றன்மைய’ is difficult, but line 4 still presents the argument as an objection to the addressee. | 377 line 2, especially “காயத்தின் றன்மைய”, makes the first limb of the objection difficult to construe precisely. | 377 line 2, காயத்தின் றன்மைய, leaves the exact premise about action uncertain. The speaker's objection is identifiable through line 4. | 377.2, காயத்தின் றன்மைய is difficult. The closing attribution in line 4 remains decisive about whose objection is voiced. | 377.2 காயத்தின் றன்மைய is difficult, and the woman's reply falls outside the endpoint. | The detail of Neelakesi 377 line 2 is unclear. | Neelakesi 377 line 2 காயத்தின் றன்மைய is unclear. | 377 flagged uncertain",
+   "text_issue": "Neelakesi 377.2, ‘காயத்தின் றன்மைய’ is difficult to construe. The closing address and reporting verb still identify the stanza as the objection. | Neelakesi 377.2. ‘காயத்தின் றன்மைய’ is difficult, but line 4 still presents the argument as an objection to the addressee. | 377 line 2, especially “காயத்தின் றன்மைய”, makes the first limb of the objection difficult to construe precisely. | 377 line 2, காயத்தின் றன்மைய, leaves the exact premise about action uncertain. The speaker's objection is identifiable through line 4. | 377.2, காயத்தின் றன்மைய is difficult. The closing attribution in line 4 remains decisive about whose objection is voiced. | 377.2 காயத்தின் றன்மைய is difficult, and the woman's reply falls outside the endpoint. | Neelakesi 377 line 2, ‘காயத்தின் றன்மைய’, is difficult. The speaker's challenge is identifiable, but the woman's reply is outside the unit. | 377.2, especially ‘காயத்தின் றன்மைய’, obscures part of the objection. The respondent's positive doctrine would still require words outside the unit. | The detail of Neelakesi 377 line 2 is unclear. | Neelakesi 377 line 2 காயத்தின் றன்மைய is unclear. | 377 flagged uncertain",
    "chapter": 18,
    "book": "neelakesi",
    "target_book": "kural",
@@ -9378,6 +9378,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave5/epic",
      "grader": "g1",
      "model": "opus",
@@ -9412,6 +9430,8 @@
     "நில்லாத வற்றை நிலையின என்றுணரும் condemns a particular error of judgment and leaves open whether a thing can endure in one respect and change in another. Mokkalan's நவநவமாம் and நின் பொருள் press an objection against his interlocutor. Her proposed distinction between substance and modes receives no statement in this unit, so it cannot supply the claimed qualification.",
     "‘நில்லாத வற்றை நிலையின என்றுணரும்’ condemns misjudging something impermanent. It requires no exhaustive theory of which aspects of a thing can last. ‘நவநவமாம் ... தோசத்த வா நின் பொருள்’ belongs to the challenger addressing the woman, and the unit supplies neither her substance-and-modes answer nor an exception to the Kural.",
     "நில்லாத வற்றை நிலையின என்றுணரும் condemns mistaking an impermanent thing for a permanent one, which requires no exhaustive division of substances. The debater addresses the woman and objects to her பொருள் on the alternatives of persistence and நவநவமாம் renewal. Her proposed distinction between enduring substance and changing modes is missing from this unit, so it cannot supply the claimed qualification.",
+    "The Kural condemns judging ‘நில்லாத வற்றை நிலையின’, a particular mistake that requires no exhaustive division of beings into two classes. Mokkalan addresses the woman with an objection ending ‘தோசத்த வா நின் பொருள்’. His alternatives of persistence and renewed arising do not supply her proposed answer about substance and modes or establish an exception to the couplet.",
+    "‘நில்லாத வற்றை நிலையின என்றுணரும்’ condemns a particular misjudgment without asserting that everything must be wholly lasting or wholly passing. In 377 the address ‘வேயொத்த தோளி’ and objection ‘தோசத்த வாநின் பொருள்’ give the challenger the floor. The distinction between enduring substance and changing modes required for the proposed qualification receives no answer from the woman in this stanza.",
     "Kural 331 warns against நில்லாத வற்றை நிலையின என்றுணரும் புல்லறிவு, a moral error about wealth and life. Mokkalan's dilemma (நிலையுதல் ... நாசத்தவமெனில் ... நவநவமாம்) is an ontological argument about whether a thing can act if it lasts. The pairing rests on the shared idea of lasting, and the couplet assumes no metaphysical division.",
     "Kural 331 (நில்லாதவற்றை நிலையின என்றுணரும் புல்லறிவு) is a moral warning against trusting passing things. Neelakesi 377 is Mokkalan's technical dilemma about whether a lasting thing can act (நிலையுதல் ... கருமமும் காண்பரிது). The link joins them on the word நிலை and credits the couplet with a metaphysical assumption it does not make.",
     "377 is Mokkalan's objection that what stays cannot act (the reply is in the next verse); Kural 331 is the moral error of taking what passes for what lasts. Joining them by நிலை, and the Jain doctrine of substance and mode, is supplied from outside."
@@ -35212,7 +35232,7 @@
    "b": "naladiyar:93",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 8,
+   "graders": 10,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -35281,6 +35301,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -35306,6 +35344,8 @@
     "The epic gives several causes for the prince being ‘செருக்கிய களியன்’, including the absence of enemies and the presence of ‘செவ்வலர்த் திரு’. It leaves the origin and duration of that prosperity open. ‘நில்லாது செல்வம் ... வினையுலந்தக் கால்’ supplies an external account of its possible end, but the epic makes no claim of permanence for that condition to limit.",
     "The epic gives immediate reasons for the prince’s joy, from ‘தெவ்வரங் கின்மையாலும்’ to ‘திருவினாலும்’, without explaining the ultimate source of his prosperity. ‘நில்லாது செல்வம் … வினையுலந்தக் கால்’ supplies a karmic reading one could apply to that prosperity, but the epic makes no claim about its duration for the maxim to qualify.",
     "The epic's repeated “யாலுந்” and “யாலுஞ்” give reasons for the prince's “செருக்கிய களி,” without making a claim about how long his fortune must last. “விடுக்கும் வினையுலந்தக் கால்” conditions the persistence of wealth in the Naladiyar. Applying it to this prince supplies an interpretation from outside his story, with no corresponding assertion in the epic for it to qualify.",
+    "The epic gives grounds for the prince's elation, including “தெவ்வரங் கின்மை யாலும்” and “திருவினாலும்,” without saying how long his fortune will last. “விடுக்கும் வினையுலந்தக் கால்” supplies a karmic account a reader can apply to that fortune, but the epic makes no claim of permanence for this condition to qualify.",
+    "The narrator gives several grounds for the prince's delight, from தெவ்வரங் கின்மை யாலும் to திருவினாலும், without claiming that his fortune will last. விடுக்கும் வினையுலந்தக் கால் sets a limit on how long wealth can be held, but applying that maxim to the prince supplies an outside interpretation of his fortune rather than a qualification of anything the narrator asserts about its duration.",
     "1552 'செருக்கிய களியன் ஆனான்' says nothing of the source of his fortune, and the teaches line concedes 'the verse says no such thing'. Naladiyar 93 (செல்வம் ... விடுக்கும் வினை உலந்தக் கால்) is brought in as a karmic gloss the epic does not offer, which is a shared theme, not a qualification.",
     "1552 states only the prince's elation with no foe, wife, earth and Fortune (செருக்கிய களியன் ஆனான்); the teaches sentence itself concedes 'the verse says no such thing' about karma. Naladiyar 93's claim (விடுக்கும் வினையுலந்தக் கால்) is imported onto a verse that neither tests nor illustrates it."
    ],

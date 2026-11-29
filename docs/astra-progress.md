@@ -2,7 +2,7 @@
 
 ## Resume
 
-Continue with Wave 26, Arutpa chapters 126–165, the next 538 stanzas of the sixth Thirumurai, beginning at 4747. Freeze the accepted Wave 25 index before dispatching the chapter workers.
+Continue with Wave 27, Arutpa chapters 166–204, the remaining 534 stanzas of the sixth Thirumurai (5285–5818). Freeze the accepted Wave 26 index before dispatching the chapter markers.
 
 ## Book ledger
 
@@ -14,7 +14,7 @@ Continue with Wave 26, Arutpa chapters 126–165, the next 538 stanzas of the si
 | Thirumurai 11 | 1,419 | 1,419 | 92 / 92 | 481 | 91.1% | wave12 |
 | Thiruvisaippa and Thiruppallandu | 301 | 301 | 29 / 29 | 133 | 91.7% | wave13 |
 | Prabandham | 1,341 | 1,341 | 90 / 90 | 781 | 92.2% | wave21 |
-| Arutpa | 3,016 | 1,546 | 125 / 248 | 619 | 91.9% | wave25 |
+| Arutpa | 3,016 | 2,084 | 165 / 248 | 792 | 92.4% | wave26 |
 | Bharathiyar | 390 | 0 | 0 / 69 | 0 | — | — |
 | Avvaiyar | 274 | 0 | 0 / 16 | 0 | — | — |
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
@@ -943,3 +943,54 @@ In 4488 the sacred horn speaks the beloved’s arrival into the woman’s ears. 
 Of the 163 proposals, the graders agreed on the exact grade for 160. Their calibration scores were 16/20 and 15/20 on four grades, and 19/20 each on sound versus other. Both passed one historical weak control as sound. The marker–grader school Jaccards were 0.275 and 0.296, compared with 0.835 between graders. The markers left thinai open in all 483 stanzas. Both graders identified marutham at 4499, where the beloved who left has returned to the door and the woman orders it shut to keep him there. One also proposed perunthinai at 4461. With a landscape assigned to only two distinct stanzas across both returns, the between-grader κ of 0.666 depends on very few instances.
 
 The rebuilt graph has 25,874 units, 17,216 links and 3,295 sound cross-group bridges. Its 13 Atlas data files occupy 50.47 MB. All 90 Chrome checks passed. Each of the nine echo chips opened the cited verse. The first and last Agaval spans retained all their printed lines between the surrounding songs. Both the deity and poet-voice pivots from 4706 led back to its opening address.
+
+### wave26 · arutpa chapters 126–165
+
+538 units marked (151 uncertain), 173 links proposed.
+Grades (strictest): 163 sound, 10 weak, 0 forced, 0 wrong (94.2% sound).
+Calibration: g1 13/20, g2 13/20. Agreement: kappa 0.944 on grade, 0.944 on sound.
+Markers: gpt-6.2-astra. Graders: g1 gpt-6.2-astra, g2 gpt-6.2-astra.
+New concepts: arutpaattu, ezhnilaimaadam, mangalakkolam, panthaadal, poruththam, pothunalam, sakunanikunam, sangoodhal, santham, thookkiyeduththal. Text problems: 34 (see chapter source_issues).
+
+18 markers and 54 independent graders across 27 packets. Elapsed through publication checks 24 min 15 s.
+
+#### Ten readings
+
+- **arutpa:4747** (chapter 126). The servant swears by the one whose two feet he has grasped that he will neither suffer nor fear again, listen to others’ words nor let himself be tricked into letting go. With the dancer’s light in his heart he ventures the last refusal, to die, and credits grace with his having become himself.
+- **arutpa:4807** (chapter 131). The poet calls his father the treasure he can draw on when his strength gives out. He says it was this father who brought him into the world, gave him unfailing tantra and mantra, lifted its burning distress and appointed him to perform the five acts.
+- **arutpa:4866** (chapter 135). Calling to Sivam in the Little Hall, the singer follows the light into the very flesh of those who practise austerity. He addresses it as true awareness and as the life of his own life, then calls upon the one who will make him into himself as king, mother and father. With that one he takes refuge.
+- **arutpa:4926** (chapter 140, uncertain). On the last of the seven levels, the singer gathers all the jewels named into one view and calls what appears there crystal. After so many separate colours, படிகம் fills the answering line by itself.
+- **arutpa:4986** (chapter 145). His eyes twitch to see the treasury of compassion, and just thinking that he will see makes his skin prickle. He hurries to sing and dance in praise of the feet that enact the play of grace, and thinking of their dancing hall melts his heart.
+- **arutpa:5045** (chapter 148). The singer calls the giver nectar for ending his fear, taking him into service, bearing every fault and settling within. He then calls the same indwelling one his teacher, who has fulfilled his desires and given him the learning of never dying.
+- **arutpa:5105** (chapter 152). The singer hails the ruler of the country at sound's end. His next breath gives that ruler two names, Nataraja and lord of the assembly.
+- **arutpa:5165** (chapter 155, uncertain). What the singer first calls the supreme dance he identifies as Siva's dance at Chidambaram. The holy dance is the supreme guru's dance, and the sky itself figures in its last naming as நவநடமே.
+- **arutpa:5224** (chapter 159, uncertain). The singer calls the king of the hall an enemy to the realm of the senses and its renunciation. He then claims this same king as the austerity and the Siva of his own people, and calls him the Brahmins' lord.
+- **arutpa:5284** (chapter 165). All four messages for the conch are now in the poet’s own first person. He has left falsehood behind, become a person of merit, touched what is real and stood there, and seen the expanse above.
+
+Between the two blind graders, 538 song re-tags gave κ 0.798 for voice, undefined for thinai and 0.907 for claim presence. School-tag Jaccard was 0.722.
+
+The rebuilt Atlas contains 45 books and 26,412 marked units. Chrome loaded all 12 group shards in 0.58 s. Nilai’s first graph beat displayed 1,025 dots with zero label collisions. All edge files had zero unaudited links. The run’s `browser/` directory holds the checks and screenshot.
+
+**Brief changes.** The Vallalar markers and graders used the song briefs established in the Tiruvasagam pilot.
+
+The 538 stanzas (4747–5284) contain 2,212 printed lines. PM0146_01 supplies 317 stanzas and 1,624 lines. PM0146_02 supplies 221 and 588. All lines match the Tamil text in those two printed volumes. In 146 stanzas of the first volume, the printer put a short refrain in a separate cell on the last line. Three songs repeat their opening exactly at the end (4913, 4946 and 5063).
+
+The fourth refrain changes. At 4951 both lines repeat the call to play ball. The two lines printed after numbered stanza 4961 bring back that invitation in the first line. The second asks the listener to see the great light of grace and play. The following four lines are separately numbered as 4962, under a change of metre. The source check initially missed the adjacent cells and final refrains in 150 stanzas. Reading the complete table rows reconciled all 150. The differing opening and closing lines are preserved.
+
+A search of 1,628 distinct whole Tamil lines at least 26 Tamil characters long found no match in the 25,874 previously published units. It compared letters regardless of spacing and punctuation.
+
+Of 151 uncertain readings, 106 occur in the 221 short songs from PM0146_02. The marker left 15 of the 18 readings in chapter 153 uncertain. In couplets such as 5130–5131, repeated and varied syllables are audible even where their word divisions remain doubtful. The ten divine speeches belong to chapter 134, where a father tells his son to prepare for a wedding to the lady of grace. The other voices were 512 poet and 16 devotee. The markers identified 336 claims in 248 stanzas, including 14 reported claims, and marked 21 polemics.
+
+The selection includes ball play as a sung exchange, wedding dress, grace as a hand that lifts someone from where he lies, and a conch commanded to announce particular news. At 4962 the singer turns directly to the ball. At 5098 a two-line wordplay on அருட்பாட்டு and மருட்பாட்டு makes the song of the hall the singer’s criterion for a song of grace. At 5200 the singer applies paired terms for possessing and lacking attributes to the same refuge.
+
+Two separate markers read the same two-line question about the accord between the singer and his addressee, once as the opening of a song at 4963 and once as its closing refrain at 5063. Both readings noticed the repeated question. During vocabulary review both received the term பொருத்தம், verified against all the Tamil words in both lines. At 4909 and 4913 the named Hall of Knowledge belongs in the place field. The common concept is Sanmarga, expressly named in both stanzas.
+
+At 4848 the poet tells the personified power of concealment that the night has dawned, then limits his dismissal to his own case. Siddhar 82 still asks when that power will show the way to grace. Both graders judged the qualification sound. They also accepted 4853 → Siddhar 1495. The Siddhar who cannot still himself wonders whether Death would flee before someone who could. Vallalar’s speaker orders Death to flee and invokes his guru as witness.
+
+Two weaker comparisons show what a stanza can support on its own. At 4918 the singer sees a seven-storeyed mansion above the hall. The Jain epic Naga Kumara Kaviyam 11 places seven divisions around a sacred seat. Both graders marked the link weak. The successive views upstairs come in the later stanzas of Vallalar’s song. At 5278 the conch is told to announce both deathlessness and capacity as gifts. Kural 269 names the strength acquired through austerity. Both graders found the claim that Vallalar names the giver of that same ascetic strength went beyond the conch song’s words.
+
+The graders agreed on 172 of 173 proposal grades. They accepted 82 of 85 links within Arutpa (96.5%) and 81 of 88 across groups (92.0%), including 12 of 13 to the Siddhar songs and all seven to Prabandham. Each grader matched 13/20 exact historical calibration grades. On sound versus other the scores were 18/20 and 17/20. Both independently called one historical sound control wrong, Paripadal Thirattu 12 → Purananuru 38. The fragment praises the giver and the receiver. The royal praise locates people thinking of the king’s country even in enemy territory. Both graders found that the control had placed them in the gods’ grove and inferred a historical transfer neither poem establishes. The audit retains both regrades alongside the historical grade.
+
+The voice of a quotation affected the experiment. The marker attributed all ten stanzas of chapter 134 to the divine father whose marriage instructions they quote. In eight, both graders assigned the voice to the poet reporting what his father said. Against the markers, voice κ was 0.484 and 0.395, compared with 0.798 between the graders. On thinai, both graders and every marker left all 538 stanzas open. The unanimous answers leave κ undefined.
+
+The rebuilt graph contains 26,412 units, 17,389 links and 3,376 sound cross-group bridges. The 13 Atlas data files occupy 51.28 MB. All 79 Chrome checks passed. The live search displayed the differing refrains at 4951 and 4961, followed by the new metre at 4962. Arutpa’s earlier formal echoes remained available as live navigation controls.

@@ -16,8 +16,8 @@
   "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1268,
-   "exact": 1244,
+   "grade_pairs": 1282,
+   "exact": 1258,
    "exact_pct": 98.1,
    "kappa_sound": 0.882,
    "disagreements": 21
@@ -41,8 +41,8 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 746,
-     "exact": 732,
+     "grade_pairs": 755,
+     "exact": 741,
      "exact_pct": 98.1,
      "kappa_sound": 0.884,
      "disagreements": 14
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1052
+     "gpt-6.2-astra": 1054
     }
    },
    "thiruvisaippa": {
@@ -105,8 +105,8 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 255,
-     "grade_pairs": 369,
-     "exact": 362,
+     "grade_pairs": 374,
+     "exact": 367,
      "exact_pct": 98.1,
      "kappa_sound": 0.875,
      "disagreements": 4
@@ -123,7 +123,7 @@
      "gpt-6.2-astra": 255
     },
     "grader_models": {
-     "gpt-6.2-astra": 554
+     "gpt-6.2-astra": 556
     }
    }
   },
@@ -239,10 +239,10 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 158,
-     "exact": 155,
-     "exact_pct": 98.1,
-     "kappa_sound": 0.79,
+     "grade_pairs": 167,
+     "exact": 164,
+     "exact_pct": 98.2,
+     "kappa_sound": 0.791,
      "disagreements": 3
     },
     "calibration": {
@@ -364,8 +364,8 @@
     "teaches_failed": 10,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 429,
-     "exact": 422,
+     "grade_pairs": 434,
+     "exact": 427,
      "exact_pct": 98.4,
      "kappa_sound": 0.912,
      "disagreements": 7
@@ -21006,7 +21006,7 @@
    "b": "kuruntokai:338",
    "type": "same_image",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -21055,13 +21055,33 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "In 1372 the rain, konrai and “கலைமான் ஒன்றின” lead to the companion’s invitation to look at the returning chariot, “அதுகாண் மங்கையே”. In 338 the stag rests “பிணையோடு” in the late dew season before “வந்தன்று பெருவிறல் தேரே” announces the return that will end the woman’s loneliness.",
     "In 338 the stag rests பிணையோடு before வந்தன்று பெருவிறல் தேரே announces relief for the lonely woman in the last days of dew. In 1372 rain and konrai frame கலைமான் ஒன்றின before the companion tells the girl அருகே வந்தது அதுகாண். The paired deer anticipate the return in both scenes despite the distinct seasons.",
     "Among falling rain and konrai, «கலைமான் ஒன்றின» immediately prepares the girl's summons «நுமர்தேர் … அருகே வந்தது அதுகாண்». The Kuruntokai dwells longer on the stag «பிணையோ டல்குநிழ லசைஇ» before «வந்தன்று பெருவிறல் தேரே» promises relief from loneliness. The deer anticipate reunion under distinct seasonal signs, even though only the second poem explicitly identifies the doe.",
-    "கலைமான் ஒன்றின sets deer coming together among the rain and konrai immediately before the companion’s அருகே வந்தது அதுகாண் மங்கையே. The Kuruntokai gives the stag an explicit partner in பிணையோடு and locates their rest in the late dew season before வந்தன்று பெருவிறல் தேரே brings relief to the lonely woman."
+    "கலைமான் ஒன்றின sets deer coming together among the rain and konrai immediately before the companion’s அருகே வந்தது அதுகாண் மங்கையே. The Kuruntokai gives the stag an explicit partner in பிணையோடு and locates their rest in the late dew season before வந்தன்று பெருவிறல் தேரே brings relief to the lonely woman.",
+    "Among the showers and konrai, “கலைமான் ஒன்றின” anticipates the companion's invitation “அதுகாண் மங்கையே” to see the approaching chariot. The stag resting “பிணையோ டல்குநிழல்” likewise precedes “வந்தன்று பெருவிறல் தேரே,” this time in “பின்பனிக் கடைநாள்,” as the woman's loneliness is about to lift.",
+    "Amid showers and konrai, ‘கலைமான் ஒன்றின’ prepares the companion's invitation to the woman to look at ‘நுமர்தேர்’. The stag lingering ‘பிணையோடு’ in the late dew season likewise anticipates ‘வந்தன்று பெருவிறல் தேரே’ and the wife's relief from loneliness."
    ],
    "within_group": false
   },
@@ -36778,12 +36798,12 @@
    "b": "tiruvasagam:100",
    "type": "qualifies",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "In 100 the lord is the subject of both “பிச்சன்ஆக்கினாய்” and “உரியன் ஆக்கினாய்”, joining madness at his door to belonging among his lovers. In 487 “உன்மத்தன்” occurs in the speech of people who see the singer, while “மெய்யன்பை ... பெறநான் வேண்டும்மே” is his own petition to the master. The observers can recognize conduct that startles them without conferring the place the lord gives.",
-   "text_issue": "487 line 3, “வருவாய்”, leaves the person of the quoted cry uncertain. “என்றிங் கெனைக்கண்டார்” still distinguishes the observers from the petitioner. | 487.3, ‘வருவாய்’ leaves the exact wording and person of the reported cry uncertain. ‘என்றிங் கெனைக்கண்டார்’ still distinguishes the onlookers from the petitioner.",
+   "text_issue": "487.3 “வருவாய்” makes the exact wording of the onlookers' cry uncertain. “எனைக்கண்டார்” and the following plea still distinguish their reaction from the poet's prayer. | 487.3 “வருவாய்” makes the exact wording of the onlookers' cry uncertain. “எனைக்கண்டார்” and the petition in line 4 distinguish their perception from the singer's request. | 487 line 3, “வருவாய்”, leaves the person of the quoted cry uncertain. “என்றிங் கெனைக்கண்டார்” still distinguishes the observers from the petitioner. | 487.3, ‘வருவாய்’ leaves the exact wording and person of the reported cry uncertain. ‘என்றிங் கெனைக்கண்டார்’ still distinguishes the onlookers from the petitioner.",
    "chapter": 45,
    "book": "tiruvasagam",
    "target_book": "tiruvasagam",
@@ -36792,6 +36812,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave9",
    "grades": [
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave9",
      "grader": "g1",
@@ -36812,6 +36850,8 @@
     }
    ],
    "reasons": [
+    "In 100 the repeated “ஆக்கினாய்” credits the master both with making the singer a madman at the temple door and with giving him a place among the great lovers. In 487 “உன்மத்தன்” belongs to the people who see him, while “மெய்யன்பை ... பெறநான் வேண்டும்மே” remains his request to the master. Being recognized as mad gives him no comparable assurance on its own.",
+    "In 100 the singer credits the master with both acts, “பிச்சன்ஆக்கினாய்” and “பெரிய அன்பருக்கு உரியன் ஆக்கினாய்.” In 487 “உன்மத்தன்” belongs to the people who see him, while the singer still asks the master for “மெய்யன்பை.” This limits what one can infer about belonging from a public identification as mad.",
     "In 100 the lord is the subject of both “பிச்சன்ஆக்கினாய்” and “உரியன் ஆக்கினாய்”, joining madness at his door to belonging among his lovers. In 487 “உன்மத்தன்” occurs in the speech of people who see the singer, while “மெய்யன்பை ... பெறநான் வேண்டும்மே” is his own petition to the master. The observers can recognize conduct that startles them without conferring the place the lord gives.",
     "In 100 the paired ‘பிச்சன்ஆக்கினாய்’ and ‘உரியன் ஆக்கினாய்’ attribute both the madness and the place among lovers to the master. In 487 ‘உன்மத்தன்’ belongs to the encounter with ‘எனைக்கண்டார்’, while the singer asks his master for ‘மெய்யன்பை’. An observer can recognize an appearance of madness without conferring the belonging that accompanied it at the temple door."
    ],

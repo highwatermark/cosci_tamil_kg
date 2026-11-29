@@ -17,14 +17,14 @@
   },
   "sound_pct": 29.4,
   "sound_or_weak_pct": 89.8,
-  "teaches_failed": 925,
+  "teaches_failed": 926,
   "agreement": {
    "links_graded_more_than_once": 219,
-   "grade_pairs": 580,
-   "exact": 386,
-   "exact_pct": 66.6,
-   "kappa_sound": 0.617,
-   "disagreements": 85
+   "grade_pairs": 600,
+   "exact": 399,
+   "exact_pct": 66.5,
+   "kappa_sound": 0.618,
+   "disagreements": 87
   },
   "calibration": {
    "links": 388,
@@ -47,11 +47,11 @@
     "teaches_failed": 718,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 169,
-     "exact": 113,
-     "exact_pct": 66.9,
-     "kappa_sound": 0.303,
-     "disagreements": 32
+     "grade_pairs": 174,
+     "exact": 114,
+     "exact_pct": 65.5,
+     "kappa_sound": 0.305,
+     "disagreements": 33
     },
     "calibration": {
      "links": 244,
@@ -68,7 +68,7 @@
     "grader_models": {
      "sonnet": 1128,
      "opus": 74,
-     "gpt-6.2-astra": 30
+     "gpt-6.2-astra": 32
     }
    },
    "kundalakesi": {
@@ -150,14 +150,14 @@
     },
     "sound_pct": 44.4,
     "sound_or_weak_pct": 93.6,
-    "teaches_failed": 105,
+    "teaches_failed": 106,
     "agreement": {
      "links_graded_more_than_once": 63,
-     "grade_pairs": 171,
-     "exact": 121,
-     "exact_pct": 70.8,
-     "kappa_sound": 0.716,
-     "disagreements": 20
+     "grade_pairs": 181,
+     "exact": 128,
+     "exact_pct": 70.7,
+     "kappa_sound": 0.69,
+     "disagreements": 21
     },
     "calibration": {
      "links": 132,
@@ -172,7 +172,7 @@
     },
     "grader_models": {
      "opus": 448,
-     "gpt-6.2-astra": 16,
+     "gpt-6.2-astra": 20,
      "sonnet": 7
     }
    },
@@ -188,10 +188,10 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 25,
-     "grade_pairs": 77,
-     "exact": 34,
-     "exact_pct": 44.2,
-     "kappa_sound": 0.057,
+     "grade_pairs": 82,
+     "exact": 39,
+     "exact_pct": 47.6,
+     "kappa_sound": 0.097,
      "disagreements": 19
     },
     "calibration": {
@@ -207,8 +207,8 @@
     },
     "grader_models": {
      "opus": 86,
-     "sonnet": 6,
-     "gpt-6.2-astra": 2
+     "gpt-6.2-astra": 4,
+     "sonnet": 6
     }
    }
   },
@@ -250,14 +250,14 @@
     },
     "sound_pct": 35.9,
     "sound_or_weak_pct": 92.0,
-    "teaches_failed": 425,
+    "teaches_failed": 426,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 180,
-     "exact": 129,
-     "exact_pct": 71.7,
-     "kappa_sound": 0.643,
-     "disagreements": 35
+     "grade_pairs": 190,
+     "exact": 136,
+     "exact_pct": 71.6,
+     "kappa_sound": 0.631,
+     "disagreements": 36
     },
     "calibration": {
      "links": 388,
@@ -306,11 +306,11 @@
     "teaches_failed": 342,
     "agreement": {
      "links_graded_more_than_once": 74,
-     "grade_pairs": 264,
-     "exact": 159,
+     "grade_pairs": 274,
+     "exact": 165,
      "exact_pct": 60.2,
-     "kappa_sound": 0.568,
-     "disagreements": 31
+     "kappa_sound": 0.597,
+     "disagreements": 32
     },
     "calibration": {
      "links": 388,
@@ -5332,8 +5332,8 @@
    "b": "kural:378",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "347 says a deed of a former birth (உம்மை நின்றது ஓர் ஊழ்வினை) made her suffer and she reached the hermitage; it does not say she renounces, and the later grief inside the hermitage is not in the verse. The Kural does not 'answer in the negative' any question about tapas ending suffering.",
@@ -5346,6 +5346,24 @@
    "marker_model": "opus",
    "proposed_in": "wave6",
    "grades": [
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave6",
      "grader": "g1",
@@ -5366,6 +5384,8 @@
     }
    ],
    "reasons": [
+    "The Kural makes renunciation by “துப்புர வில்லார்” conditional on their allotted suffering passing them by. The epic attributes present distress to “ஓர் ஊழ்வினை” and says the woman “எய்தினாள்” the ascetics' dwelling. Reaching it establishes neither her own renunciation nor continued grief for a son there, both of which the proposed exception requires.",
+    "The couplet makes renunciation by துப்புர வில்லார் conditional on what they must suffer passing them by. The narrator connects ஊழ்வினை with இவ் இடர் and says the woman எய்தினாள் the தவப் பள்ளி, but reaching the ascetics' dwelling establishes neither her own renunciation nor continuing grief for her son within it.",
     "347 says a deed of a former birth (உம்மை நின்றது ஓர் ஊழ்வினை) made her suffer and she reached the hermitage; it does not say she renounces, and the later grief inside the hermitage is not in the verse. The Kural does not 'answer in the negative' any question about tapas ending suffering.",
     "347 does name a former-birth deed (உம்மை நின்றது ஓர் ஊழ்வினை) and brings Vijayai to the tapas grove (தவப் பள்ளியே). Kural 378, though, is an ironic claim that fate will not let the destitute renounce (உறற்பால ஊட்டா கழியுமெனின்). 347 does not say she renounces. The 'following verses' and 'the Kural answers in the negative' in teaches and gains go beyond both texts."
    ],
@@ -56298,7 +56318,7 @@
    "b": "silappathikaram:7:61-68",
    "type": "same_image",
    "grade": "weak",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
@@ -56312,6 +56332,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -56332,6 +56370,8 @@
     }
    ],
    "reasons": [
+    "The conch ploughs up “மாதர் வரிமணல்மேல் வண்டல்”, and the girl's response holds the gaze of passers-by. The later singer gives the spoiling of “எம் பொய்தல்” to a man, but “போனார்” leads to “நம் மையல் மனம்விட்டு அகல்வார் அல்லர்”. His continuing hold on the heart is explicit, while a charge of desertion goes beyond the departure she recounts.",
+    "The conch ploughs up the girls' sand-play, “வண்டல் உழுதுஅழிப்ப,” and the garland scene ends with passers-by unable to go on. The answering voice gives the damage to a man, “எம் பொய்தல் அழித்துப் போனார்,” but immediately insists “மனம்விட்டு அகல்வார் அல்லர்.” His departure from the place and persistence in the heart give the answer its poignancy, while an accusation of desertion goes beyond the words.",
     "The spoiled play really recurs: a conch ploughs through the girl's sand-play (வண்டல் உழுது அழிப்ப) and a man spoils their play and goes (பொய்தல் அழித்துப் போனார்). But the 61-68 marking itself calls the spoiled sand-play a stock neythal sign, so 'Madhavi takes Kovalan's own image' claims a dependence the stanzas do not show. Line 253 says he will not leave their heart, which is softer than a charge of desertion.",
     "Both use the stock neithal spoiled sand-play, but in different words (வண்டல் உழுது அழிப்ப / பொய்தல் அழித்து), and the motif is too common to prove that Madhavi takes Kovalan's stanza. Her lines end அவர் நம் மையல் மனம்விட்டு அகல்வார் அல்லர், which affirms he stays in the heart, so 'a charge of desertion' overstates the turn."
    ],
@@ -62616,10 +62656,10 @@
    "b": "silappathikaram:23:1-17",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "The venba's மாமகள் நாமகள் ... மாமயிடற் செற்றுகந்த கோமகள் is pictured in the next kaathai as a goddess with a lotus in one hand and a sword in the other, a கழல் on one foot and a சிலம்பு on the other. This is description in story order. Saraswati has no part in the picture, and the divided body (also சடையும் பிறையும்) is not built only from the venba's three goddesses.",
    "text_issue": null,
    "chapter": 28,
@@ -62630,6 +62670,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -62650,6 +62708,8 @@
     }
    ],
    "reasons": [
+    "The narrator first names three goddesses in relation to Madurapathi's “கொற்றம்,” then pictures her holding a “தாமரை” in her left hand and a “கொடுவாள்” in her right. The portrait develops the introduction, but the first verse attributes victory to the three together and gives no division of their powers that explains the two halves.",
+    "The narrator gathers ‘மாமகளும் நாமகளும்’ and the buffalo-slayer into the account of Madurapathi's ‘கொற்றம்’. The next description gives that composite majesty a visible form in the lotus-bearing ‘இடக்கை’ and the ‘கொடுவாள்’ in the right hand, without requiring a separate bodily feature for each goddess.",
     "The venba's மாமகள் நாமகள் ... மாமயிடற் செற்றுகந்த கோமகள் is pictured in the next kaathai as a goddess with a lotus in one hand and a sword in the other, a கழல் on one foot and a சிலம்பு on the other. This is description in story order. Saraswati has no part in the picture, and the divided body (also சடையும் பிறையும்) is not built only from the venba's three goddesses.",
     "The venba's மாமகளும் நாமகளும் மாமயிடற் செற்றுகந்த கோமகளும் is pictured in the next kaathai's lotus in the left hand and sword in the right, half dark and half gold (23:5-8), so 'named then pictured' holds in part. நாமகள் has no counterpart in the portrait, and the two units are a venba and the kaathai that follows it, close to plain sequence."
    ],
@@ -68255,7 +68315,7 @@
    "b": "kural:345",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -68269,6 +68329,24 @@
    "marker_model": "opus",
    "proposed_in": "wave3/epic",
    "grades": [
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave3/epic",
      "grader": "g1",
@@ -68289,6 +68367,8 @@
     }
    ],
    "reasons": [
+    "The fragment carries “மற்றும் தொடர்ப்பாடு எவன்கொல்” through to the Kural's judgment “உடம்பும் மிகை,” with a small change at the join. Its continuation “அவை உள்வழிப்” leads into “வினையாய்ப் பலபல யோனிகள்,” explaining the excess of body and ties through the births that follow while they remain.",
+    "The fragment reproduces the question மற்றும் தொடர்ப்பாடு எவன்கொல் and reaches உடம்பு மிகை where the couplet ends with உடம்பும் மிகை. Its continuation அவை உள்வழிப் brings body and ties into the account of வினை and wandering through பலபல யோனிகள், giving a reason for the couplet's severe estimate of the body.",
     "Lines 1-2 (மற்றும் தொடர்ப்பா(டு) எவன்கொல் பிறப்(பு)அறுக்கல் உற்றார்க்(கு) உடம்பு மிகை) are Kural 345 almost word for word, a genuine quotation. Lines 3-4 add the reason the couplet leaves unstated, that while these remain karma clings (பற்றா வினையாய்) and the soul wanders through many wombs (பலபல யோனிகள்), so the development and both gains hold.",
     "Lines 1-2 are Kural 345 nearly word for word (மற்றும் தொடர்ப்பாடு எவன்கொல் பிறப்பறுக்கல் உற்றார்க்கு உடம்பு மிகை). Lines 3-4 give the reason the couplet leaves out: while body and ties remain (அவை உள்வழி), karma clings (பற்றா வினையாய்) and drives the soul through many wombs (பலபல யோனிகள்)."
    ],

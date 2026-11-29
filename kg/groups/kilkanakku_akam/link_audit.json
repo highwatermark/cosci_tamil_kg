@@ -22,10 +22,10 @@
   "teaches_failed": 145,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 310,
-   "exact": 208,
-   "exact_pct": 67.1,
-   "kappa_sound": 0.559,
+   "grade_pairs": 327,
+   "exact": 221,
+   "exact_pct": 67.6,
+   "kappa_sound": 0.569,
    "disagreements": 25
   },
   "calibration": {
@@ -115,10 +115,10 @@
     "teaches_failed": 27,
     "agreement": {
      "links_graded_more_than_once": 7,
-     "grade_pairs": 39,
-     "exact": 23,
-     "exact_pct": 59.0,
-     "kappa_sound": 0.458,
+     "grade_pairs": 56,
+     "exact": 36,
+     "exact_pct": 64.3,
+     "kappa_sound": 0.472,
      "disagreements": 2
     },
     "calibration": {
@@ -134,7 +134,7 @@
     },
     "grader_models": {
      "opus": 56,
-     "gpt-6.2-astra": 6,
+     "gpt-6.2-astra": 8,
      "sonnet": 1
     }
    },
@@ -320,10 +320,10 @@
     "teaches_failed": 72,
     "agreement": {
      "links_graded_more_than_once": 39,
-     "grade_pairs": 144,
-     "exact": 100,
-     "exact_pct": 69.4,
-     "kappa_sound": 0.534,
+     "grade_pairs": 161,
+     "exact": 113,
+     "exact_pct": 70.2,
+     "kappa_sound": 0.56,
      "disagreements": 14
     },
     "calibration": {
@@ -5358,7 +5358,7 @@
    "b": "kuruntokai:320",
    "type": "tension",
    "grade": "forced",
-   "graders": 8,
+   "graders": 10,
    "disagree": true,
    "better_type": "same_image",
    "teaches_holds": false,
@@ -5409,6 +5409,24 @@
      "teaches_holds": true
     },
     {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
      "run": "wave4",
      "grader": "g1",
      "model": "opus",
@@ -5450,6 +5468,8 @@
     "The woman guarding “இறவுணங்கல்” remembers a lover who lied and “நலனுண்ட”. The woman describing fish and prawns spread over the dunes denies even “ஒருநாள் நக்கதோர் பழி” despite the town's gossip. The drying catch gives the two women a common coastal setting, but their statements concern different encounters and can both be true.",
     "இறவுணங்கல் belongs to the first woman’s account of the lover who பொய்த்தெம்மை and நலனுண்ட. The drying இறவின் வாடல் identifies the other woman’s shore, where she denies even ஒருநாள் நக்கதோர் பழி despite the town’s அலர். These are different encounters, so her defence and the first woman’s accusation can both be true.",
     "The woman guarding இறவுணங்கல் recalls the shore lord who spoke falsely and நலனுண்ட, whereas the woman describing இறவின் வாடல் denies even ஒருநாள் நக்கதோர் பழி and blames the gossiping town. These are different women’s accounts of different relationships, so the drying catch supports the comparison of accusation and defence without producing a contradiction.",
+    "Beside the drying prawns, the Kainnilai speaker recalls the shore lord who «பொய்த்தெம்மைச் சொன்னலம் கூறி நலனுண்ட» and wonders how to see him. The Kuruntokai speaker describes a shore of drying catch and protests «ஒருநாள் நக்கதோர் பழியு மிலமே» against town gossip. The setting serves accusation and defence, but the women are speaking of distinct encounters and both accounts can hold.",
+    "«இறவுணங்கல்» locates the encounter in which the Kainnilai lover spoke falsely and «நலனுண்ட»; in Kuruntokai the spread of «இறவின் வாடலொடு» characterizes the shore whose people gossip despite «நக்கதோர் பழியு மிலமே». The drying catch thus serves an accusation and a defence, but the women speak about different encounters and their accounts can both be true.",
     "Kuruntokai 320 says நக்கதோர் பழியு மிலமே of a different heroine, and its drying fish and prawns (மீன் உணங்கல், இறவின் வாடல்) are only the epithet of the துறைவன், not a place where she sat; Kainnilai 54's இறவுணங்கல் is where she guarded the catch. Two speakers in two situations are not incompatible claims, and the drying ground is not 'the scene of an innocence' in 320.",
     "In Kuruntokai 320 the drying catch (கொண்மீன் உணங்கல் ... இறவின் வாடலொடு) only describes the துறைவன்'s shore; it is not the place of any meeting, and the denial (நக்கதோர் பழியு மிலமே) is about the town's gossip. Kainnilai 54's heroine guarding prawns (இறவுணங்கல் யாம்கடிந்து) was deceived (பொய்த்து ... நலனுண்ட). Two different heroines in different situations are not incompatible claims about one thing; the link is a shared shore detail dressed up as a tension.",
     "These are different heroines in different poems. Kuruntokai 320 (நக்கதோர் பழியும் இலமே) and Kainnilai 54 (பொய்த்தெம்மை ... நலனுண்ட சேர்ப்பனை) make no incompatible claim about the same case. What they share is the prawn-drying shore (இறவுணங்கல்; இறவின் வாடல்), which the teaches sentence uses well as a same_image link.",

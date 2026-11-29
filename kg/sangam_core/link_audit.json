@@ -17,10 +17,10 @@
   "teaches_failed": 301,
   "agreement": {
    "links_graded_more_than_once": 242,
-   "grade_pairs": 1495,
-   "exact": 1101,
-   "exact_pct": 73.6,
-   "kappa_sound": 0.663,
+   "grade_pairs": 1516,
+   "exact": 1111,
+   "exact_pct": 73.3,
+   "kappa_sound": 0.667,
    "disagreements": 100
   },
   "calibration": {
@@ -12194,7 +12194,7 @@
    "b": "kural:745",
    "type": "tension",
    "grade": "forced",
-   "graders": 10,
+   "graders": 12,
    "disagree": true,
    "better_type": "qualifies",
    "teaches_holds": false,
@@ -12242,6 +12242,24 @@
      "role": "proposal",
      "grade": "forced",
      "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave26",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "qualifies",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave26",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "qualifies",
      "teaches_holds": false
     },
     {
@@ -12304,6 +12322,8 @@
     "Kural 745 defines a good fort (கொளற்கரிதாய்க் கொண்டகூழ்த்தாகி); 44 shames a king who neither yields nor fights while his fort starves (பாலில் குழவி அலறவும்). These are different situations, and the starving fort lacks the stored food the couplet requires, so the two rather agree; the note's own hedge shows the tension needs a constructed reading.",
     "Kural 745 defines a good fort as one with stored food (கொண்டகூழ்த்தாகி), but 44's fort is one where that has failed: unfed elephants, babies without milk (பாலில் குழவி), houses without water. 44 shames the king's hiding (ஒருசிறை ஒடுங்குதல்), not the fort, so the two do not judge one thing incompatibly. The 'tension' needs the note's own hedged reading.",
     "745 defines a good fort as hard to take, holding stored food (கொண்டகூழ்த்து) and easy to hold; 44's fort has no food or water (நெல்லுடைக் கவளமொடு ... பெறாஅ, பாலில் குழவி, நீரில் ... இனைகூஉ), so it simply fails 745's terms. 44 judges a king's conduct in a siege, 745 a fort's qualities: different situations, not incompatible claims.",
+    "“கொண்டகூழ்த் தாகி” makes provisions a condition of the Kural's description of a defensible fort. The poet confronting the king hears “பாலில் குழவி அலறவும்” and condemns “திறவாது அடைத்த” gates in those circumstances. The poem sets a moral limit on holding out, but the Kural never endorses the king's conduct in such a siege.",
+    "“கொண்டகூழ்த் தாகி அகத்தார் நிலைக்கெளிதாம்” specifies provisions and the defenders' ability to hold their ground as features of a good fort. The poet who hears “பாலில் குழவி அலறவும்” judges the king's refusal to open the gates under those conditions. The passages can illuminate the limits of a fort's military value, but the Kural supplies neither a judgment on this king nor a reason to persist in this siege.",
     "Kural 745 defines a fort as கொண்டகூழ்த்து, provisioned, and easy to hold; Puram 44's fort is the opposite case, with unfed elephants, பாலில் குழவி and houses crying for நீர். Kovur Kizhar condemns holding out in that starving state, which the couplet does not claim to cover, so there is no incompatible claim on the same thing.",
     "Kural 745 defines a good fort as one that is hard to take and holds food ('கொண்டகூழ்த்து'). The fort of Puram 44 is one whose people starve ('பாலில் குழவி அலறவும்'), so it fails the Kural's own test rather than contradicting it. The Kural also does not judge a king who holds out; the tension comes from a shared topic, the fort.",
     "The Kural's fort is defined as 'கொண்டகூழ்த் தாகி', provisioned, and that is exactly what Purananuru 44's fort is not: 'நெல்லுடைக் கவளமொடு நெய்ம்மிதி பெறாஅ', 'பாலில் குழவி அலறவும்', 'நீரில் ... இனைகூஉ'. So the two do not judge one situation incompatibly. The poem shows the cost when the Kural's condition fails, which limits it rather than contradicting it, and 'two views of one siege' overstates this.",

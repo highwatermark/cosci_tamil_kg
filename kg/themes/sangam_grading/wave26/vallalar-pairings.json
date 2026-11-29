@@ -1,0 +1,185 @@
+{
+ "book": "arutpa",
+ "run": "wave26",
+ "strictest": {
+  "sound": 163,
+  "weak": 10
+ },
+ "within_and_across": {
+  "within": {
+   "sound": 82,
+   "weak": 3
+  },
+  "across": {
+   "sound": 81,
+   "weak": 7
+  }
+ },
+ "target_books": {
+  "arutpa": {
+   "sound": 82,
+   "weak": 3
+  },
+  "kural": {
+   "sound": 12,
+   "weak": 1
+  },
+  "naga_kumara_kaviyam": {
+   "weak": 1
+  },
+  "naladiyar": {
+   "sound": 1
+  },
+  "paripadal": {
+   "sound": 1
+  },
+  "pattupattu": {
+   "sound": 1
+  },
+  "pazhamozhi_nanooru": {
+   "sound": 1
+  },
+  "prabandham": {
+   "sound": 7
+  },
+  "siddhar": {
+   "sound": 12,
+   "weak": 1
+  },
+  "silappathikaram": {
+   "sound": 2
+  },
+  "thirumurai11": {
+   "sound": 1
+  },
+  "thiruppugazh": {
+   "sound": 4
+  },
+  "tirumanthiram": {
+   "sound": 19,
+   "weak": 3
+  },
+  "tiruvasagam": {
+   "sound": 20,
+   "weak": 1
+  }
+ },
+ "siddhar_pairs": [
+  {
+   "source": "arutpa:4853",
+   "target": "siddhar:1495",
+   "type": "develops",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4871",
+   "target": "siddhar:2057",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4944",
+   "target": "siddhar:220",
+   "type": "same_image",
+   "strict": "weak",
+   "grader_1": "weak",
+   "grader_2": "weak"
+  },
+  {
+   "source": "arutpa:4848",
+   "target": "siddhar:82",
+   "type": "qualifies",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4988",
+   "target": "siddhar:706",
+   "type": "develops",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4835",
+   "target": "siddhar:2624",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4851",
+   "target": "siddhar:1816",
+   "type": "develops",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4782",
+   "target": "siddhar:2624",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:5263",
+   "target": "siddhar:1011",
+   "type": "tension",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:5108",
+   "target": "siddhar:148",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4907",
+   "target": "siddhar:1011",
+   "type": "tension",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:4764",
+   "target": "siddhar:2624",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  },
+  {
+   "source": "arutpa:5056",
+   "target": "siddhar:1992",
+   "type": "same_image",
+   "strict": "sound",
+   "grader_1": "sound",
+   "grader_2": "sound"
+  }
+ ],
+ "controls": {
+  "g1": {
+   "n": 20,
+   "exact": 13,
+   "binary": 18
+  },
+  "g2": {
+   "n": 20,
+   "exact": 13,
+   "binary": 17
+  }
+ }
+}
