@@ -20,10 +20,10 @@
   "teaches_failed": 962,
   "agreement": {
    "links_graded_more_than_once": 165,
-   "grade_pairs": 586,
-   "exact": 369,
-   "exact_pct": 63.0,
-   "kappa_sound": 0.654,
+   "grade_pairs": 634,
+   "exact": 395,
+   "exact_pct": 62.3,
+   "kappa_sound": 0.658,
    "disagreements": 69
   },
   "calibration": {
@@ -82,10 +82,10 @@
     "teaches_failed": 132,
     "agreement": {
      "links_graded_more_than_once": 82,
-     "grade_pairs": 255,
-     "exact": 184,
-     "exact_pct": 72.2,
-     "kappa_sound": 0.668,
+     "grade_pairs": 282,
+     "exact": 200,
+     "exact_pct": 70.9,
+     "kappa_sound": 0.679,
      "disagreements": 26
     },
     "calibration": {
@@ -102,7 +102,7 @@
     "grader_models": {
      "opus": 466,
      "sonnet": 17,
-     "gpt-6.2-astra": 28
+     "gpt-6.2-astra": 34
     }
    },
    "soolamani": {
@@ -118,10 +118,10 @@
     "teaches_failed": 544,
     "agreement": {
      "links_graded_more_than_once": 51,
-     "grade_pairs": 247,
-     "exact": 142,
-     "exact_pct": 57.5,
-     "kappa_sound": 0.246,
+     "grade_pairs": 268,
+     "exact": 152,
+     "exact_pct": 56.7,
+     "kappa_sound": 0.248,
      "disagreements": 28
     },
     "calibration": {
@@ -138,7 +138,7 @@
     "grader_models": {
      "sonnet": 722,
      "opus": 51,
-     "gpt-6.2-astra": 40
+     "gpt-6.2-astra": 42
     }
    },
    "udayana_kumara_kaviyam": {
@@ -227,9 +227,9 @@
     "teaches_failed": 129,
     "agreement": {
      "links_graded_more_than_once": 27,
-     "grade_pairs": 166,
-     "exact": 103,
-     "exact_pct": 62.0,
+     "grade_pairs": 173,
+     "exact": 110,
+     "exact_pct": 63.6,
      "kappa_sound": 0.938,
      "disagreements": 10
     },
@@ -307,10 +307,10 @@
     "teaches_failed": 384,
     "agreement": {
      "links_graded_more_than_once": 57,
-     "grade_pairs": 272,
-     "exact": 175,
-     "exact_pct": 64.3,
-     "kappa_sound": 0.644,
+     "grade_pairs": 313,
+     "exact": 194,
+     "exact_pct": 62.0,
+     "kappa_sound": 0.647,
      "disagreements": 23
     },
     "calibration": {
@@ -3502,7 +3502,7 @@
    "b": "naladiyar:121",
    "type": "develops",
    "grade": "forced",
-   "graders": 5,
+   "graders": 7,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -3527,6 +3527,24 @@
     },
     {
      "run": "wave15",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave28",
      "grader": "g2",
      "model": "gpt-6.2-astra",
      "role": "calibration",
@@ -3565,6 +3583,8 @@
    "reasons": [
     "Naladiyar makes the eater's ‘வயிறு’ a ‘காடே’ for beasts and birds, turning the cremation ground into an ethical judgment. Neelakesi places ‘சுடலையும் உடலமும்’ beside the eating demon hosts and the shrine ‘கூளி தாய்க்கென’, giving a literal scene for the same association. The stanza stages neither an offering nor a quarrel about one, so that proposed further step depends on material outside it.",
     "Naladiyar makes the eater’s «வயிறு» a «காடே» for animals and birds, turning a cremation ground into a judgment on the eater. Neelakesi places «உண் பேய்க்கணம்» amid «சுடலையு முடலமும்» around a shrine. This gives the image a literal setting, but the stanza presents neither a flesh offering nor a quarrel that develops the quatrain’s judgment.",
+    "The Naladiyar makes the fool’s belly a burning ground for ‘விலங்கிற்கும் புள்ளிற்கும்’, judging the eater by where the animals end up. The Neelakesi narrator places ‘உண் பேய்க்கண’ and the shrine ‘கூளி தாய்க்கென’ amid the bodies of an actual ‘சுடலை’. The shared scene is recognizable, but the stanza describes the shrine without staging a quarrel or carrying the quatrain’s judgment forward.",
+    "The Naladiyar speaker calls the fool's belly a burning ground for ‘விலங்கிற்கும் புள்ளிற்கும்’, making the eater carry within him the fate of the animals he eats. The Neelakesi narrator brings ‘சுடலையு முடலமுந்’ together with ‘உண் பேய்க்கண’ around a shrine, which gives the two passages a distinctive shared image. The stanza locates the shrine, but no one offers flesh or disputes the eating of it here, so the claimed next step in the argument is unestablished.",
     "Naladiyar 121 makes the meat-eater's belly a burning ground (புல்லறிவாளர் வயிறு) as a metaphor. Neelakesi 32 describes a literal சுடலை with flesh-eating demons around the shrine of the கூளி தாய், with no word on eating flesh as a fault. The link rests on the shared word 'burning ground'.",
     "Naladiyar 121's burning ground is a figure for the meat-eater's belly (புல்லறிவாளர் வயிறு). Neelakesi 32 describes a real cremation ground with demons that eat bodies (யாக்கை ... உண் பேய்க்கணம்) round a goddess's shrine, and says nothing of human flesh-eating. A shared setting is dressed up as the epic literalising the quatrain.",
     "NLD 121 says the meat-eater's வயிறு is a காடு for beasts and birds; Neelakesi 32 only describes a shrine among pyres with demons eating bodies. Nothing in 32 stages the quatrain's metaphor; the pair shares the word for burning ground."
@@ -13043,12 +13063,12 @@
    "b": "naladiyar:139",
    "type": "qualifies",
    "grade": "weak",
-   "graders": 4,
+   "graders": 6,
    "disagree": true,
    "better_type": "same_image",
    "teaches_holds": false,
    "reason": "Both verses really have the image of flower scent passing through a new pot into water (புத்தோடு, தண்ணீர்), so this is a shared image. Neelakesi uses it against the Buddhist trace (வாசனை யாதினதாகும்), not to limit the quatrain's teaching on good company. The claims that the Naladiyar 'quietly assumes' a theory of transmission, and that the image explains why the Buddhist chose it, are not in either text.",
-   "text_issue": "Neelakesi 622.3 யோதன is unclear. The conditional உடன்கெடின் and the demand for a bearer remain legible. | ஓதன at 622.3 is unclear, but the conditional கெடின் and the ensuing question are legible. | 622 line 3 (ஓதன கந்தம்) is unclear; the marker flagged the sense. | 622 line 3 ஓதன is unclear; the marker flagged the sense.",
+   "text_issue": "Neelakesi 622.3 யோதன is unclear. The conditional உடன்கெடின் and the demand for a bearer remain legible. | ஓதன at 622.3 is unclear, but the conditional கெடின் and the ensuing question are legible. | Neelakesi 622.3, “யோதன கந்த,” is uncertain. The conditional “உடன்கெடின்” and the question in line 4 remain intelligible. | Neelakesi 622.3 ‘யோதன’ is unclear. The conditional ‘உடன்கெடின்’ and the question in line 4 still distinguish the debate from the ethical simile. | 622 line 3 (ஓதன கந்தம்) is unclear; the marker flagged the sense. | 622 line 3 ஓதன is unclear; the marker flagged the sense.",
    "chapter": 28,
    "book": "neelakesi",
    "target_book": "naladiyar",
@@ -13076,6 +13096,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": false
+    },
+    {
      "run": "wave5/epic",
      "grader": "g1",
      "model": "opus",
@@ -13097,6 +13135,8 @@
    "reasons": [
     "பாதிரிப்பூச் சேர்தலால் gives the Naladiyar an analogy for what continued association with the learned can do, கற்றாரைச் சேர்ந்தொழுகின். Neelakesi's challenge வாசனை யாதின தாகும் asks her interlocutor to account for a trace on the assumption of perishing, but the maxim never makes its ethical observation depend on a theory of the scent's enduring owner.",
     "பாதிரிப்பூச் சேர்தலால் illustrates the gain from continuing learned company, கற்றாரைச் சேர்ந்தொழுகின். Neelakesi presses her interlocutor with வாசனை யாதினதாகும் under the hypothesis உடன்கெடின். The ethical comparison supplies no premise about a scent surviving its source, so the debater’s question places no condition on its claim about learning.",
+    "The Naladiyar pairs “கற்றாரைச் சேர்ந்தொழுகின்” with “பாதிரிப்பூச் சேர்தலால்,” so that contact explains how the water gains fragrance and the learner gains understanding. Neelakesi presses her interlocutor with “உடன்கெடின் வாசனை யாதின தாகும்,” asking whose scent could persist on his account of its perishing. That question gives the scented pot a different argumentative use, but supplies no condition that the Naladiyar places on learning through company.",
+    "In 139 ‘கற்றாரைச் சேர்ந்தொழுகின்’ and ‘பாதிரிப்பூச் சேர்தலால்’ make contact the point of the perfumed pot. In 622 the debater takes up the transfer her opponent describes and asks ‘வாசனை யாதின தாகு’ if the scent perishes with its source. The pot gives them a precise image in common, but the pupil's daily gain in understanding requires no decision about what bears a scent after the flower perishes.",
     "Both verses really have the image of flower scent passing through a new pot into water (புத்தோடு, தண்ணீர்), so this is a shared image. Neelakesi uses it against the Buddhist trace (வாசனை யாதினதாகும்), not to limit the quatrain's teaching on good company. The claims that the Naladiyar 'quietly assumes' a theory of transmission, and that the image explains why the Buddhist chose it, are not in either text.",
     "The image is genuinely shared: 622's போதின்கண் நின்றும் புத்தோட்டில் பொருந்திய தாதின நாற்றம் தண்ணீருக்கு answers the quatrain's பாதிரிப்பூச் சேர்தலால் புத்தோடு தண்ணீர்க்கு. But 622 asks யாதினதாகும் வாசனை if the scent perishes with the flower, a question about the Buddhist trace (வாசனை), and the quatrain's flowers are simply placed in the pot; the claim that the debate exposes what the Naladiyar 'quietly assumes' about company is the proposer's construction, so neither gains clause is shown by the Tamil."
    ],
@@ -16924,12 +16964,12 @@
    "b": "tirumanthiram:1805",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Neelakesi 878 only asks what cause ('ஏது') joins the elements, against the materialist. Tirumanthiram 1805 calls maya, the instruments, elements and senses 'அருள் ஐந்தும் ஆம் அருட் செய்கை', and does not argue against self-assembling matter. Neither 'the Jain leaves the cause in the soul and its deeds' nor 'the materialist opponent it presupposes' is in either verse; it is a shared topic dressed as a qualification.",
-   "text_issue": "Tirumanthiram 1805 line 1 is uncertain (whether ஆயும் அறிவு is the soul). | Tirumanthiram 1805 flagged uncertain.",
+   "text_issue": "Tirumanthiram 1805, “ஆயும் அறிவோடு.” Identifying the knowing principle specifically as the soul is an interpretation. Even on that reading, the Jain verse supplies no causal role for deeds. | Tirumanthiram 1805 contrasts knowing with unknowing maya. Identifying «அறிவு» specifically as the individual soul is interpretive. | Tirumanthiram 1805 line 1 is uncertain (whether ஆயும் அறிவு is the soul). | Tirumanthiram 1805 flagged uncertain.",
    "chapter": 40,
    "book": "neelakesi",
    "target_book": "tirumanthiram",
@@ -16938,6 +16978,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": "develops",
+     "teaches_holds": false
+    },
     {
      "run": "wave5/epic",
      "grader": "g1",
@@ -16967,6 +17025,8 @@
     }
    ],
    "reasons": [
+    "Neelakesi asks her opponent “பூதங்கள் சேர்வதற் கேதுவென்” and makes her concession conditional on his explaining their combination. She gives no account here of a soul and its deeds causing that combination. Tirumular distinguishes “அறியாத மாமாயை” from knowing and calls the apparatus of elements and senses “அருட் செய்கையே,” supplying a Saiva answer to a related causal question without placing a condition on the debater’s objection.",
+    "Neelakesi asks her opponent «பூதங்கள் சேர்வதற் கேதுவென்» and makes acceptance of his account conditional on his proposed combination. Tirumular sets «அறிவோடு அறியாத மாமாயை» alongside the elements and senses and calls their ordering «அருட் செய்கையே». This supplies a possible answer to the causal question, but Neelakesi never names the soul and its deeds as the cause whose scope grace would qualify.",
     "Neelakesi 878 only asks what cause ('ஏது') joins the elements, against the materialist. Tirumanthiram 1805 calls maya, the instruments, elements and senses 'அருள் ஐந்தும் ஆம் அருட் செய்கை', and does not argue against self-assembling matter. Neither 'the Jain leaves the cause in the soul and its deeds' nor 'the materialist opponent it presupposes' is in either verse; it is a shared topic dressed as a qualification.",
     "Neelakesi 878 asks what cause joins the elements (பூதங்கள் சேர்வதற்கு ஏது என்); Tirumanthiram 1805 calls maya, the instruments, elements and senses the fivefold work of grace (அருள்ஐந்து மாம் அருட் செய்கையே). Neither verse says the Jain leaves the cause 'in the soul and its deeds', and 1805 is not addressed to materialists, so the qualification and both gains are built on what the texts leave unsaid.",
     "878 asks what cause joins the elements (பூதங்கள் சேர்வதற்கு ஏது), mocking the materialist; 1805 says maya that does not know and the elements it makes are grace's fivefold work. 878 does not say the cause lies in the soul and its deeds, and 1805 says nothing of unknowing matter failing to assemble into a knower, so 'both deny' is read in. No gains line was given."
@@ -35272,7 +35332,7 @@
    "b": "naladiyar:93",
    "type": "qualifies",
    "grade": "forced",
-   "graders": 10,
+   "graders": 12,
    "disagree": true,
    "better_type": null,
    "teaches_holds": false,
@@ -35359,6 +35419,24 @@
      "teaches_holds": false
     },
     {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "forced",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
      "run": "wave6",
      "grader": "g1",
      "model": "sonnet",
@@ -35386,6 +35464,8 @@
     "The epic's repeated “யாலுந்” and “யாலுஞ்” give reasons for the prince's “செருக்கிய களி,” without making a claim about how long his fortune must last. “விடுக்கும் வினையுலந்தக் கால்” conditions the persistence of wealth in the Naladiyar. Applying it to this prince supplies an interpretation from outside his story, with no corresponding assertion in the epic for it to qualify.",
     "The epic gives grounds for the prince's elation, including “தெவ்வரங் கின்மை யாலும்” and “திருவினாலும்,” without saying how long his fortune will last. “விடுக்கும் வினையுலந்தக் கால்” supplies a karmic account a reader can apply to that fortune, but the epic makes no claim of permanence for this condition to qualify.",
     "The narrator gives several grounds for the prince's delight, from தெவ்வரங் கின்மை யாலும் to திருவினாலும், without claiming that his fortune will last. விடுக்கும் வினையுலந்தக் கால் sets a limit on how long wealth can be held, but applying that maxim to the prince supplies an outside interpretation of his fortune rather than a qualification of anything the narrator asserts about its duration.",
+    "The epic gives several grounds for the prince’s joy, from ‘தெவ்வரங் கின்மை யாலுந்’ to ‘செவ்வலர்த் திருவினாலுஞ்’, while leaving the origin of his fortune open. ‘மிடுக்குற்றுப் பற்றினும் நில்லாது செல்வம்’ and ‘வினையுலந்தக் கால்’ explain the limits of holding wealth, but the prince makes no claim about keeping it for this maxim to qualify. Applying that account to his particular fortune requires an inference beyond the epic.",
+    "The narrator gives immediate grounds for the prince’s joy, from ‘தெவ்வரங் கின்மை யாலுந்’ to ‘திருவினாலுஞ் செருக்கிய களிய னானான்’. ‘மிடுக்குற்றுப் பற்றினும் நில்லாது செல்வம்’ and ‘வினையுலந்தக் கால்’ explain why even tightly held wealth departs. The prince makes no claim that his fortune will last, and assigning his particular prosperity to deeds imports the maxim into the narrative.",
     "1552 'செருக்கிய களியன் ஆனான்' says nothing of the source of his fortune, and the teaches line concedes 'the verse says no such thing'. Naladiyar 93 (செல்வம் ... விடுக்கும் வினை உலந்தக் கால்) is brought in as a karmic gloss the epic does not offer, which is a shared theme, not a qualification.",
     "1552 states only the prince's elation with no foe, wife, earth and Fortune (செருக்கிய களியன் ஆனான்); the teaches sentence itself concedes 'the verse says no such thing' about karma. Naladiyar 93's claim (விடுக்கும் வினையுலந்தக் கால்) is imported onto a verse that neither tests nor illustrates it."
    ],

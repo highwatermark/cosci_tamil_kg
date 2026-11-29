@@ -15,10 +15,10 @@
   "teaches_failed": 69,
   "agreement": {
    "links_graded_more_than_once": 35,
-   "grade_pairs": 113,
-   "exact": 87,
-   "exact_pct": 77.0,
-   "kappa_sound": 0.707,
+   "grade_pairs": 120,
+   "exact": 94,
+   "exact_pct": 78.3,
+   "kappa_sound": 0.73,
    "disagreements": 9
   },
   "calibration": {
@@ -41,10 +41,10 @@
     "teaches_failed": 69,
     "agreement": {
      "links_graded_more_than_once": 35,
-     "grade_pairs": 113,
-     "exact": 87,
-     "exact_pct": 77.0,
-     "kappa_sound": 0.707,
+     "grade_pairs": 120,
+     "exact": 94,
+     "exact_pct": 78.3,
+     "kappa_sound": 0.73,
      "disagreements": 9
     },
     "calibration": {
@@ -60,7 +60,7 @@
     },
     "grader_models": {
      "opus": 194,
-     "gpt-6.2-astra": 8,
+     "gpt-6.2-astra": 10,
      "sonnet": 6
     }
    }
@@ -230,10 +230,10 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 5,
-     "grade_pairs": 11,
-     "exact": 8,
-     "exact_pct": 72.7,
-     "kappa_sound": 0.459,
+     "grade_pairs": 18,
+     "exact": 15,
+     "exact_pct": 83.3,
+     "kappa_sound": 0.609,
      "disagreements": 2
     },
     "calibration": {
@@ -2260,12 +2260,12 @@
    "b": "pattupattu:1:160-176",
    "type": "develops",
    "grade": "sound",
-   "graders": 3,
+   "graders": 5,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "நால்வேறு இயற்கைப் பதினொரு மூவர் is 33 in four kinds, and Paripadal 8 counts பதின்மரும் இருவரும் (12), மருந்து உரை இருவரும் (2), எண்மரும் (8), and the பன்னொருவர் of Aathirai's lord (11). Both make the gods come to Murugan; the pairing is accurate and specific.",
-   "text_issue": "Paripadal 8 line 9 has a gap. | paripadal:8 line 9 has a lacuna, but the count is in lines 4-7",
+   "text_issue": "Paripadal line 9 breaks off late in the list. The four counts in lines 4–7 and the address in lines 10–11 survive. | Paripadal 8.9 breaks off before ‘பற்றாகின்று’ in line 10, leaving the precise action of the assembly uncertain. The group counts in lines 4–7 are intact. | Paripadal 8 line 9 has a gap. | paripadal:8 line 9 has a lacuna, but the count is in lines 4-7",
    "chapter": 7,
    "book": "paripadal",
    "target_book": "pattupattu",
@@ -2274,6 +2274,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -2303,6 +2321,8 @@
     }
    ],
    "reasons": [
+    "The guide counts “நால்வேறு இயற்கைப் பதினொரு மூவரொடு,” four kinds totalling thirty-three, among those who come “வந்துடன் காணத்” to see Murugan. Paripadal gives the divisions their own descriptions and numbers: “பதின்மரும், இருவரும்” who dispel darkness, “மருந்து உரை இருவரும்,” “திருந்து நூல் எண்மரும்” and “நாதர் பன்னொருவரும்.” The sum is the same, and “நின் காரணமாக” ties this gathering on Parankunru to the god addressed.",
+    "The guide counts ‘நால்வேறு இயற்கைப் பதினொரு மூவரொடு’ among those who come ‘வந்துடன் காணத்’ at Avinankudi. Paripadal gives the four divisions separately as ‘பதின்மரும், இருவரும்’ who dispel darkness, ‘மருந்து உரை இருவரும்’, ‘எண்மரும்’ and ‘நாதர் பன்னொருவரும்’. The twelve, two, eight and eleven account for the guide’s thirty-three, and ‘நின் காரணமாக’ gathers the list around the Murugan whom the poet addresses.",
     "நால்வேறு இயற்கைப் பதினொரு மூவர் is 33 in four kinds, and Paripadal 8 counts பதின்மரும் இருவரும் (12), மருந்து உரை இருவரும் (2), எண்மரும் (8), and the பன்னொருவர் of Aathirai's lord (11). Both make the gods come to Murugan; the pairing is accurate and specific.",
     "Thirumurugatruppadai 167's நால்வேறு இயற்கைப் பதினொரு மூவர் is exactly spelled out in Paripadal 8: பதின்மரும் இருவரும் (12), மருந்து உரை இருவரும் (2), திருந்து நூல் எண்மரும் (8), and ஆதிரை முதல்வனின் கிளந்த நாதர் பன்னொருவரும் (11), four groups making 33. In both the gods come to Murugan (வந்துடன் காண; பற்றாகின்று, நின் காரணமாக). This is specific and correct.",
     "Paripadal 8.4-7 counts பதின்மரும் இருவரும், மருந்து உரை இருவரும், எண்மரும், பன்னொருவரும், which make 33, and Murugatruppadai 167 gives நால்வேறு இயற்கைப் பதினொரு மூவர். Both make the gods come to Murugan (பற்றாகின்று நின் காரணமாக; வந்துடன் காண). The Paripadal spells out by group the sum the guide poem gives."

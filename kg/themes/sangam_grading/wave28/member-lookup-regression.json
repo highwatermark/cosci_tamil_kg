@@ -1,0 +1,748 @@
+{
+  "method": "Original Wave 24 primary-text oracle, all 75 queries and exhaustive bounds. The real patched group_book_verses exporter attaches member ranges to a temporary projected graph. Tests use the actual findVerse, resolveRef, Enter handler and hash route from viz/index.html. Existing release controls run on published shards.",
+  "verified": {
+    "wave24_reference_cases": 75,
+    "attested_members_direct_and_resolver": 11435,
+    "absent_member_queries_direct_and_resolver": 1131,
+    "source_groups": 1025,
+    "arutpa_members": 3261,
+    "thevaram_members": 8174,
+    "emitted_membership_bytes_all_groups": 15752,
+    "ambiguous_unresolved_labels": 5,
+    "physical_volume_six_gap_numbers": 99,
+    "extra_spelling_and_full_ID_cases": 10,
+    "partial_publication_cases": 6,
+    "search_and_route_cases": 21
+  },
+  "primary_facts": {
+    "arutpa": {
+      "groups": 235,
+      "members": 3261,
+      "groups_by_number_of_contiguous_runs": {
+        "1": 234,
+        "2": 1
+      },
+      "holes_between_first_and_last_member": 1,
+      "first_chapter_with_pathigams": 205,
+      "missing_canonical_numbers": [
+        698,
+        997,
+        998,
+        999,
+        1000
+      ],
+      "uninterrupted_groups_representable_by_first_number_and_line_count": 234,
+      "3226_variant": [
+        {
+          "source": "pmuni0128",
+          "printed_number": 3227,
+          "source_lines": [
+            2106,
+            2116
+          ],
+          "kind": "variant in same edition"
+        }
+      ],
+      "561_and_581_printed_labels": [
+        561,
+        561
+      ],
+      "570_and_miscellany_have_same_Tamil": true
+    },
+    "thevaram": {
+      "groups": 790,
+      "members": 8174,
+      "groups_by_number_of_contiguous_runs": {
+        "1": 723,
+        "2": 66,
+        "3": 1
+      },
+      "holes_between_first_and_last_member": 104,
+      "first_chapter_with_pathigams": 1,
+      "groups_representable_by_1_to_line_count": 722,
+      "first_attested_member_above_1": {
+        "4.109": 3
+      },
+      "canonical_and_printed_volume_running_numbers": {
+        "6.41.2": [
+          409,
+          409
+        ],
+        "6.51.1": [
+          410,
+          509
+        ]
+      },
+      "printed_running_numbers_shared_across_hymns": {
+        "1:80": [
+          "1.8.5",
+          "1.9.2"
+        ],
+        "1:360": [
+          "1.33.11",
+          "1.34.1"
+        ],
+        "1:511": [
+          "1.46.10",
+          "1.47.8"
+        ],
+        "1:512": [
+          "1.46.11",
+          "1.47.9"
+        ],
+        "1:1152": [
+          "1.106.10",
+          "1.107.1"
+        ]
+      },
+      "printed_numbers_present_inside_6_410_to_508": [],
+      "5.9.7_and_5.10.10_have_same_Tamil": true
+    }
+  },
+  "ambiguousChecks": [
+    {
+      "printed": "1:80",
+      "result": "unresolved",
+      "destinations": [
+        {
+          "member": "1.8.5",
+          "id": "tvr:1.8"
+        },
+        {
+          "member": "1.9.2",
+          "id": "tvr:1.9"
+        }
+      ]
+    },
+    {
+      "printed": "1:360",
+      "result": "unresolved",
+      "destinations": [
+        {
+          "member": "1.33.11",
+          "id": "tvr:1.33"
+        },
+        {
+          "member": "1.34.1",
+          "id": "tvr:1.34"
+        }
+      ]
+    },
+    {
+      "printed": "1:511",
+      "result": "unresolved",
+      "destinations": [
+        {
+          "member": "1.46.10",
+          "id": "tvr:1.46"
+        },
+        {
+          "member": "1.47.8",
+          "id": "tvr:1.47"
+        }
+      ]
+    },
+    {
+      "printed": "1:512",
+      "result": "unresolved",
+      "destinations": [
+        {
+          "member": "1.46.11",
+          "id": "tvr:1.46"
+        },
+        {
+          "member": "1.47.9",
+          "id": "tvr:1.47"
+        }
+      ]
+    },
+    {
+      "printed": "1:1152",
+      "result": "unresolved",
+      "destinations": [
+        {
+          "member": "1.106.10",
+          "id": "tvr:1.106"
+        },
+        {
+          "member": "1.107.1",
+          "id": "tvr:1.107"
+        }
+      ]
+    }
+  ],
+  "volumeVI": {
+    "unclaimed": "Thevaram 6:410 through 6:508",
+    "also_unclaimed": [
+      "6:409",
+      "6:509"
+    ],
+    "canonical": [
+      "6.41.2",
+      "6.51.1"
+    ]
+  },
+  "beforeProjection": [
+    {
+      "q": "ar 17",
+      "observed": "NO arutpa 17"
+    },
+    {
+      "q": "Thevaram 1.1.4",
+      "observed": "NO BOOK OR LITERAL"
+    }
+  ],
+  "interfaces": [
+    {
+      "entry": "Enter",
+      "q": "arutpa:pathigam:2.13",
+      "id": "ar:pathigam:2.13"
+    },
+    {
+      "entry": "Enter",
+      "q": "arutpa:thani:7:12",
+      "id": "ar:thani:7:12"
+    },
+    {
+      "entry": "Enter",
+      "q": "arutpa:4615:25-48",
+      "id": "ar:4615:25-48"
+    },
+    {
+      "entry": "Enter",
+      "q": "thevaram:3.A1",
+      "id": "tvr:3.A1"
+    },
+    {
+      "entry": "Enter",
+      "q": "thevaram:3.a2",
+      "id": "tvr:3.A2"
+    },
+    {
+      "entry": "Enter",
+      "q": "THEVARAM:3.a3.11",
+      "id": "tvr:3.A3"
+    },
+    {
+      "entry": "Enter",
+      "q": "தேவாரம் 1.1.4",
+      "id": "tvr:1.1"
+    },
+    {
+      "entry": "Enter",
+      "q": "Thiruvarutpa 705",
+      "id": "ar:pathigam:2.14"
+    },
+    {
+      "entry": "Enter",
+      "q": "ar 0017",
+      "id": "ar:pathigam:1.1"
+    },
+    {
+      "entry": "Enter",
+      "q": "tvr 1.1.04",
+      "id": "tvr:1.1"
+    },
+    {
+      "entry": "Enter",
+      "q": "1101",
+      "id": "k:1101"
+    },
+    {
+      "entry": "Enter",
+      "q": "dp 2700",
+      "id": "dp:2673"
+    },
+    {
+      "entry": "Enter",
+      "q": "ar 4615:1596",
+      "id": "ar:4615:1577-1596"
+    },
+    {
+      "entry": "Enter",
+      "q": "tvr 1:80",
+      "display": "No Thevaram verse 1:80."
+    },
+    {
+      "entry": "Enter",
+      "q": "ar 698",
+      "display": "No Thiruvarutpa verse 698."
+    },
+    {
+      "entry": "exact verse hash",
+      "id": "ar:pathigam:2.13"
+    },
+    {
+      "entry": "exact verse hash",
+      "id": "tvr:3.A1"
+    },
+    {
+      "entry": "exact verse hash",
+      "id": "ar:4615:25-48"
+    },
+    {
+      "entry": "exact verse hash",
+      "id": "dp:2673"
+    },
+    {
+      "entry": "exact verse hash",
+      "id": "k:1101"
+    },
+    {
+      "entry": "text search hash",
+      "q": "breath"
+    }
+  ],
+  "cases": [
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 1",
+      "expected": "ar:pathigam:1.1",
+      "actual": "ar:pathigam:1.1"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "Thiruvarutpa 17",
+      "expected": "ar:pathigam:1.1",
+      "actual": "ar:pathigam:1.1"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "திருவருட்பா 31",
+      "expected": "ar:pathigam:1.1",
+      "actual": "ar:pathigam:1.1"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 32",
+      "expected": "ar:pathigam:1.2",
+      "actual": "ar:pathigam:1.2"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 561",
+      "expected": "ar:pathigam:1.52",
+      "actual": "ar:pathigam:1.52"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 570",
+      "expected": "ar:pathigam:1.52",
+      "actual": "ar:pathigam:1.52"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 581",
+      "expected": "ar:pathigam:2.2",
+      "actual": "ar:pathigam:2.2"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 697",
+      "expected": "ar:pathigam:2.13",
+      "actual": "ar:pathigam:2.13"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 699",
+      "expected": "ar:pathigam:2.13",
+      "actual": "ar:pathigam:2.13"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 703",
+      "expected": "ar:pathigam:2.14",
+      "actual": "ar:pathigam:2.14"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 705",
+      "expected": "ar:pathigam:2.14",
+      "actual": "ar:pathigam:2.14"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 713",
+      "expected": "ar:pathigam:2.15",
+      "actual": "ar:pathigam:2.15"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 996",
+      "expected": "ar:pathigam:2.37",
+      "actual": "ar:pathigam:2.37"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 1001",
+      "expected": "ar:pathigam:2.38",
+      "actual": "ar:pathigam:2.38"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 1263",
+      "expected": "ar:pathigam:2.63",
+      "actual": "ar:pathigam:2.63"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 1465",
+      "expected": "ar:pathigam:2.75",
+      "actual": "ar:pathigam:2.75"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 2505",
+      "expected": "ar:pathigam:3.19",
+      "actual": "ar:pathigam:3.19"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 2506",
+      "expected": "ar:pathigam:3.20",
+      "actual": "ar:pathigam:3.20"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 3226",
+      "expected": "ar:pathigam:5.9",
+      "actual": "ar:pathigam:5.9"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "ar 3227",
+      "expected": "ar:pathigam:5.9",
+      "actual": "ar:pathigam:5.9"
+    },
+    {
+      "category": "Arutpa canonical member",
+      "query": "arutpa:3266",
+      "expected": "ar:pathigam:5.12",
+      "actual": "ar:pathigam:5.12"
+    },
+    {
+      "category": "Arutpa gap or noncanonical misprint",
+      "query": "ar 698",
+      "expected": "NO arutpa 698",
+      "actual": "NO arutpa 698"
+    },
+    {
+      "category": "Arutpa gap or noncanonical misprint",
+      "query": "ar 997",
+      "expected": "NO arutpa 997",
+      "actual": "NO arutpa 997"
+    },
+    {
+      "category": "Arutpa gap or noncanonical misprint",
+      "query": "ar 998",
+      "expected": "NO arutpa 998",
+      "actual": "NO arutpa 998"
+    },
+    {
+      "category": "Arutpa gap or noncanonical misprint",
+      "query": "ar 999",
+      "expected": "NO arutpa 999",
+      "actual": "NO arutpa 999"
+    },
+    {
+      "category": "Arutpa gap or noncanonical misprint",
+      "query": "ar 1000",
+      "expected": "NO arutpa 1000",
+      "actual": "NO arutpa 1000"
+    },
+    {
+      "category": "Arutpa gap or noncanonical misprint",
+      "query": "ar 19070",
+      "expected": "NO arutpa 19070",
+      "actual": "NO arutpa 19070"
+    },
+    {
+      "category": "Arutpa literal",
+      "query": "ar:pathigam:1.1",
+      "expected": "ar:pathigam:1.1",
+      "actual": "ar:pathigam:1.1"
+    },
+    {
+      "category": "Arutpa literal",
+      "query": "ar:pathigam:2.13",
+      "expected": "ar:pathigam:2.13",
+      "actual": "ar:pathigam:2.13"
+    },
+    {
+      "category": "Arutpa literal",
+      "query": "ar:pathigam:5.9",
+      "expected": "ar:pathigam:5.9",
+      "actual": "ar:pathigam:5.9"
+    },
+    {
+      "category": "Arutpa literal",
+      "query": "ar:thani:7:12",
+      "expected": "ar:thani:7:12",
+      "actual": "ar:thani:7:12"
+    },
+    {
+      "category": "Arutpa literal",
+      "query": "Thiruvarutpa pathigam:2.38",
+      "expected": "ar:pathigam:2.38",
+      "actual": "ar:pathigam:2.38"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "Thevaram 1.1.4",
+      "expected": "tvr:1.1",
+      "actual": "tvr:1.1"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "தேவாரம் 1.5.3",
+      "expected": "tvr:1.5",
+      "actual": "tvr:1.5"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "tvr:4.109.3",
+      "expected": "tvr:4.109",
+      "actual": "tvr:4.109"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "tvr:4.110.10",
+      "expected": "tvr:4.110",
+      "actual": "tvr:4.110"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "tvr 5.78.10",
+      "expected": "tvr:5.78",
+      "actual": "tvr:5.78"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "tvr 6.41.2",
+      "expected": "tvr:6.41",
+      "actual": "tvr:6.41"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "tvr 6.51.1",
+      "expected": "tvr:6.51",
+      "actual": "tvr:6.51"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "tvr:3.A1.6",
+      "expected": "tvr:3.A1",
+      "actual": "tvr:3.A1"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "Thevaram 3.a3.11",
+      "expected": "tvr:3.A3",
+      "actual": "tvr:3.A3"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "tvr:5.9.7",
+      "expected": "tvr:5.9",
+      "actual": "tvr:5.9"
+    },
+    {
+      "category": "Thevaram traditional member",
+      "query": "tvr:5.10.10",
+      "expected": "tvr:5.10",
+      "actual": "tvr:5.10"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 1.5.2",
+      "expected": "NO thevaram 1.5.2",
+      "actual": "NO thevaram 1.5.2"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 4.109.1",
+      "expected": "NO thevaram 4.109.1",
+      "actual": "NO thevaram 4.109.1"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 4.109.2",
+      "expected": "NO thevaram 4.109.2",
+      "actual": "NO thevaram 4.109.2"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 4.110.3",
+      "expected": "NO thevaram 4.110.3",
+      "actual": "NO thevaram 4.110.3"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 4.110.9",
+      "expected": "NO thevaram 4.110.9",
+      "actual": "NO thevaram 4.110.9"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 5.78.7",
+      "expected": "NO thevaram 5.78.7",
+      "actual": "NO thevaram 5.78.7"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 5.78.8",
+      "expected": "NO thevaram 5.78.8",
+      "actual": "NO thevaram 5.78.8"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 5.78.9",
+      "expected": "NO thevaram 5.78.9",
+      "actual": "NO thevaram 5.78.9"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 6.41.3",
+      "expected": "NO thevaram 6.41.3",
+      "actual": "NO thevaram 6.41.3"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 6.42.1",
+      "expected": "NO thevaram 6.42.1",
+      "actual": "NO thevaram 6.42.1"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 6.50.1",
+      "expected": "NO thevaram 6.50.1",
+      "actual": "NO thevaram 6.50.1"
+    },
+    {
+      "category": "Thevaram gap",
+      "query": "tvr 3.A1.12",
+      "expected": "NO thevaram 3.a1.12",
+      "actual": "NO thevaram 3.a1.12"
+    },
+    {
+      "category": "Thevaram literal",
+      "query": "tvr:1.1",
+      "expected": "tvr:1.1",
+      "actual": "tvr:1.1"
+    },
+    {
+      "category": "Thevaram literal",
+      "query": "tvr:6.41",
+      "expected": "tvr:6.41",
+      "actual": "tvr:6.41"
+    },
+    {
+      "category": "Thevaram literal",
+      "query": "tvr:3.A1",
+      "expected": "tvr:3.A1",
+      "actual": "tvr:3.A1"
+    },
+    {
+      "category": "Thevaram appendix case folding",
+      "query": "Thevaram 3.A1",
+      "expected": "tvr:3.A1",
+      "actual": "tvr:3.A1"
+    },
+    {
+      "category": "Unscoped running numbers repeat across Thevaram volumes",
+      "query": "Thevaram 80",
+      "expected": "NO thevaram 80",
+      "actual": "NO thevaram 80"
+    },
+    {
+      "category": "Published regression control",
+      "query": "ar 3267",
+      "expected": "ar:3267",
+      "actual": "ar:3267"
+    },
+    {
+      "category": "Published regression control",
+      "query": "ar 3330",
+      "expected": "ar:3330",
+      "actual": "ar:3330"
+    },
+    {
+      "category": "Published regression control",
+      "query": "ar 4615",
+      "expected": "ar:4615:1-24",
+      "actual": "ar:4615:1-24"
+    },
+    {
+      "category": "Published regression control",
+      "query": "ar:4615:1-24",
+      "expected": "ar:4615:1-24",
+      "actual": "ar:4615:1-24"
+    },
+    {
+      "category": "Published regression control",
+      "query": "ar 4615:25",
+      "expected": "ar:4615:25-48",
+      "actual": "ar:4615:25-48"
+    },
+    {
+      "category": "Published regression control",
+      "query": "ar 4615:1596",
+      "expected": "ar:4615:1577-1596",
+      "actual": "ar:4615:1577-1596"
+    },
+    {
+      "category": "Published regression control",
+      "query": "ar 4615:1597",
+      "expected": "NO arutpa 4615:1597",
+      "actual": "NO arutpa 4615:1597"
+    },
+    {
+      "category": "Published regression control",
+      "query": "dp 2794",
+      "expected": "dp:2791-2801",
+      "actual": "dp:2791-2801"
+    },
+    {
+      "category": "Published regression control",
+      "query": "dp 2673–2712",
+      "expected": "dp:2673",
+      "actual": "dp:2673"
+    },
+    {
+      "category": "Published regression control",
+      "query": "dp 2700",
+      "expected": "dp:2673",
+      "actual": "dp:2673"
+    },
+    {
+      "category": "Published regression control",
+      "query": "1101",
+      "expected": "k:1101",
+      "actual": "k:1101"
+    },
+    {
+      "category": "Published regression control",
+      "query": "nm:0b",
+      "expected": "nm:0b",
+      "actual": "nm:0b"
+    },
+    {
+      "category": "Published regression control",
+      "query": "pr:thirattu:1:1-17",
+      "expected": "pr:thirattu:1:1-17",
+      "actual": "pr:thirattu:1:1-17"
+    },
+    {
+      "category": "Published regression control",
+      "query": "pp 120",
+      "expected": "pp:1:103-125",
+      "actual": "pp:1:103-125"
+    },
+    {
+      "category": "Published regression control",
+      "query": "pp 1:120",
+      "expected": "pp:1:103-125",
+      "actual": "pp:1:103-125"
+    }
+  ]
+}

@@ -234,6 +234,19 @@ def verse_name(n):
     return f"{name} {rest}", f"{pre}{rest}"
 
 
+def pathigam_member_ranges(book, member_ids):
+    """Inclusive runs of attested Arutpa verse numbers or Thevaram stanza numbers."""
+    separator = ":" if book == "arutpa" else "."
+    runs = []
+    for member_id in member_ids:
+        number = int(member_id.rsplit(separator, 1)[1])
+        if runs and number == runs[-1][1] + 1:
+            runs[-1][1] = number
+        else:
+            runs.append([number, number])
+    return runs
+
+
 def group_book_verses(group, part, bm, marker, field_sets):
     nodes = read_jsonl(GROUPS / group / "nodes.jsonl")
     edges = read_jsonl(GROUPS / group / "edges.jsonl")
@@ -258,6 +271,10 @@ def group_book_verses(group, part, bm, marker, field_sets):
                  "nm": nm, "lb": lb}
             if n.get("number_end"):
                 v["ne"] = n["number_end"]
+            if b in ("arutpa", "thevaram") and n.get("kind") == "pathigam":
+                key = n["id"].split(":", 1)[1]
+                members = bm.load_new(b)[0][key]["member_ids"]
+                v["mr"] = pathigam_member_ranges(b, members)
             model = n["marker_model"]
             if model != "opus":
                 v["mm"] = 1 if model == "sonnet" else model

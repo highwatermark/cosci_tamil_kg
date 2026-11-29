@@ -16,11 +16,11 @@
   "teaches_failed": 30,
   "agreement": {
    "links_graded_more_than_once": 869,
-   "grade_pairs": 1302,
-   "exact": 1278,
-   "exact_pct": 98.2,
-   "kappa_sound": 0.882,
-   "disagreements": 21
+   "grade_pairs": 1327,
+   "exact": 1292,
+   "exact_pct": 97.4,
+   "kappa_sound": 0.858,
+   "disagreements": 24
   },
   "calibration": {
    "links": 192,
@@ -41,11 +41,11 @@
     "teaches_failed": 15,
     "agreement": {
      "links_graded_more_than_once": 481,
-     "grade_pairs": 765,
-     "exact": 751,
-     "exact_pct": 98.2,
-     "kappa_sound": 0.884,
-     "disagreements": 14
+     "grade_pairs": 780,
+     "exact": 762,
+     "exact_pct": 97.7,
+     "kappa_sound": 0.855,
+     "disagreements": 15
     },
     "calibration": {
      "links": 106,
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 481
     },
     "grader_models": {
-     "gpt-6.2-astra": 1058
+     "gpt-6.2-astra": 1064
     }
    },
    "thiruvisaippa": {
@@ -105,11 +105,11 @@
     "teaches_failed": 8,
     "agreement": {
      "links_graded_more_than_once": 255,
-     "grade_pairs": 379,
-     "exact": 372,
-     "exact_pct": 98.2,
-     "kappa_sound": 0.875,
-     "disagreements": 4
+     "grade_pairs": 389,
+     "exact": 375,
+     "exact_pct": 96.4,
+     "kappa_sound": 0.851,
+     "disagreements": 6
     },
     "calibration": {
      "links": 54,
@@ -123,7 +123,7 @@
      "gpt-6.2-astra": 255
     },
     "grader_models": {
-     "gpt-6.2-astra": 558
+     "gpt-6.2-astra": 562
     }
    }
   },
@@ -139,8 +139,8 @@
     "teaches_failed": 11,
     "agreement": {
      "links_graded_more_than_once": 278,
-     "grade_pairs": 420,
-     "exact": 415,
+     "grade_pairs": 425,
+     "exact": 420,
      "exact_pct": 98.8,
      "kappa_sound": 0.936,
      "disagreements": 5
@@ -239,11 +239,11 @@
     "teaches_failed": 5,
     "agreement": {
      "links_graded_more_than_once": 100,
-     "grade_pairs": 167,
-     "exact": 164,
-     "exact_pct": 98.2,
-     "kappa_sound": 0.791,
-     "disagreements": 3
+     "grade_pairs": 172,
+     "exact": 165,
+     "exact_pct": 95.9,
+     "kappa_sound": 0.613,
+     "disagreements": 4
     },
     "calibration": {
      "links": 176,
@@ -364,11 +364,11 @@
     "teaches_failed": 10,
     "agreement": {
      "links_graded_more_than_once": 280,
-     "grade_pairs": 439,
-     "exact": 432,
-     "exact_pct": 98.4,
-     "kappa_sound": 0.912,
-     "disagreements": 7
+     "grade_pairs": 454,
+     "exact": 440,
+     "exact_pct": 96.9,
+     "kappa_sound": 0.89,
+     "disagreements": 9
     },
     "calibration": {
      "links": 186,
@@ -15642,12 +15642,12 @@
    "b": "kalittokai:103",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": "same_image",
    "teaches_holds": true,
    "reason": "«மார்விடை வைகல் பெறுவார் தழுவ மழவிடையே» compresses the two embraces, while «கோடு அஞ்சுவானை மறுமையும் புல்லாளே» lets the herding women spell out their condition. Both passages stage the same pastoral courtship practice. Locating the pasture at Ekambar's Kachi does not give the contest a second domain of application.",
-   "text_issue": "1016.2–4 compresses the identity of those releasing the bull. The relation between the suitor's two embraces survives that uncertainty. | 1016 lines 2–4 leave the identity of those releasing the bull less clear than the pairing of the two embraces.",
+   "text_issue": "1016.2–4 compresses the identity of those releasing the bull. The relation between the suitor's two embraces survives that uncertainty. | 1016 lines 2–4 leave the identity of those releasing the bull less clear than the pairing of the two embraces. | Thirumurai 1016.2–4 leaves the identity of ‘அண்டர்’ and the possessive ‘தம்’ open. The connection between the two embraces survives either reading. | In 1016 lines 2–4, ‘அண்டர்’ leaves the releasers’ identity open. The final line still connects the two embraces.",
    "chapter": 66,
    "book": "thirumurai11",
    "target_book": "kalittokai",
@@ -15673,11 +15673,31 @@
      "grade": "weak",
      "better_type": "same_image",
      "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "«மார்விடை வைகல் பெறுவார் தழுவ மழவிடையே» compresses the two embraces, while «கோடு அஞ்சுவானை மறுமையும் புல்லாளே» lets the herding women spell out their condition. Both passages stage the same pastoral courtship practice. Locating the pasture at Ekambar's Kachi does not give the contest a second domain of application.",
-    "In 1016 மார்விடை வைகல் பெறுவார் and தழுவ மழவிடையே compress bodily intimacy and the bull contest into one line. The herding women explain the same courtship practice in கோடு அஞ்சுவானை மறுமையும் புல்லாளே. Ekambar's place name locates the contest, but the bull embrace serves the same pastoral purpose in both scenes."
+    "In 1016 மார்விடை வைகல் பெறுவார் and தழுவ மழவிடையே compress bodily intimacy and the bull contest into one line. The herding women explain the same courtship practice in கோடு அஞ்சுவானை மறுமையும் புல்லாளே. Ekambar's place name locates the contest, but the bull embrace serves the same pastoral purpose in both scenes.",
+    "The Ekambam verse recalls the dark one’s seven embraces before bringing ‘மார்விடை வைகல் பெறுவார்’ up against the immediate challenge, ‘தழுவ மழவிடையே’. The herding women spell out the courtship condition compressed into that ending: ‘கொல் ஏற்றுக் கோடு அஞ்சுவானை மறுமையும் புல்லாளே, ஆய மகள்’ makes fear of the horn disqualify a man from the woman’s embrace.",
+    "The women in the Kali voice the courtship condition in ‘கொல் ஏற்றுக் கோடு அஞ்சுவானை மறுமையும் புல்லாளே’ and claim the custom as their own in ‘எம் இனத்து ஆயர் மகளிர்’. The Kachi singer sets the contest beside the dark one’s earlier ‘அன்றேழ் தழுவினும்’ and compresses its reward and trial into ‘மார்விடை வைகல் பெறுவார் தழுவ மழவிடையே’, naming the intimacy before the bull that must be embraced."
    ],
    "within_group": false
   },
@@ -17138,12 +17158,12 @@
    "b": "thirumurai11:536",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Nampi asks the hearer to look at Chandi, placing ‘தந்தை தாள்இரண்டும்’ beside the milk and flowers he sets on ‘ஈசன் மணிமுடிமேல்’. The Venkadu poet identifies the worshipper through the stroke at his father’s foot, then adds the lord’s response in ‘தாளெறிந் தாற்கருள் செய்த’.",
-   "text_issue": null,
+   "text_issue": "The difficult ‘கடல்நெஞ்சம்’ in 536 line 2 affects the throat episode. The axe, the father and the grant of grace in lines 3–4 are legible independently. | The Venkadu poem's ‘கடல்நெஞ்சம்’ in line 2 obscures the preceding throat episode. The axe, father and gift of grace in lines 3–4 remain legible.",
    "chapter": 74,
    "book": "thirumurai11",
    "target_book": "thirumurai11",
@@ -17169,11 +17189,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "Nampi asks the hearer to look at Chandi, placing ‘தந்தை தாள்இரண்டும்’ beside the milk and flowers he sets on ‘ஈசன் மணிமுடிமேல்’. The Venkadu poet identifies the worshipper through the stroke at his father’s foot, then adds the lord’s response in ‘தாளெறிந் தாற்கருள் செய்த’.",
-    "Nampi asks the hearers to see Chandi through both “தந்தை தாள்இரண்டும் ... எறிந்து” and the milk and flowers placed on “ஈசன் மணிமுடிமேல்.” In the Venkadu praise, “தாளெறிந் தாற்கருள் செய்த” identifies the recipient by the violent deed and adds the lord's response to him."
+    "Nampi asks the hearers to see Chandi through both “தந்தை தாள்இரண்டும் ... எறிந்து” and the milk and flowers placed on “ஈசன் மணிமுடிமேல்.” In the Venkadu praise, “தாளெறிந் தாற்கருள் செய்த” identifies the recipient by the violent deed and adds the lord's response to him.",
+    "Nampi’s ‘சண்டிகண் டீர்’ directs the hearer to the man who struck ‘தந்தை தாள்இரண்டும்’ with the axe and poured milk and set flowers on ‘ஈசன் மணிமுடிமேல்’. The Venkadu singer identifies the worshipper through the blow to his father’s foot and adds the divine response in ‘தாளெறிந் தாற்கருள் செய்த’. Read together, the verses specify both the worship and the grace given to that worshipper.",
+    "Nampi bids the hearer look at Chandi, placing ‘தந்தை தாள்இரண்டும்’ under his axe and ‘பால் சொரிந்தலர் சூட்டிய’ at the god's crown. The Venkadu singer identifies the recipient by the same blow to his father and adds ‘தாளெறிந் தாற்கருள் செய்த’, making the lord's response explicit. Read together, the verses show both the worship compressed out of that allusion and the grace absent from Nampi's account of the two acts."
    ],
    "within_group": true
   },
@@ -17314,12 +17354,12 @@
    "b": "tirumanthiram:68",
    "type": "develops",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "நந்தி அருளாலே மூலனை நாடினோம் credits Nandi for the seeking but supplies neither an occupation nor an account of entering a body. Nampi's கோக்குலம் மேய்ப்போன் குரம்பைபுக்கு supplies both details in the story of the one he names மூலன்.",
-   "text_issue": "In 68, மூலனை நாடினோம் leaves the referent and the nature of the seeking open. The cowherd reading gains its specificity from 1162. | 68, second line. The referent of “மூலனை” matters to the interpretation. The verb “நாடினோம்” alone does not signify bodily entry.",
+   "text_issue": "In 68, மூலனை நாடினோம் leaves the referent and the nature of the seeking open. The cowherd reading gains its specificity from 1162. | 68, second line. The referent of “மூலனை” matters to the interpretation. The verb “நாடினோம்” alone does not signify bodily entry. | In 68, “மூலனை நாடினோம்” does not identify the object of seeking as a cowherd or mention his body. That identification depends on reading the two passages together. | In Tirumanthiram 68, «மூலனை நாடினோம்» alone does not identify a cowherd or specify what seeking Mūlan entailed.",
    "chapter": 75,
    "book": "thirumurai11",
    "target_book": "tirumanthiram",
@@ -17345,11 +17385,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "நந்தி அருளாலே மூலனை நாடினோம் credits Nandi for the seeking but supplies neither an occupation nor an account of entering a body. Nampi's கோக்குலம் மேய்ப்போன் குரம்பைபுக்கு supplies both details in the story of the one he names மூலன்.",
-    "“நந்தி அருளாலே மூலனை நாடினோம்” attributes the seeking to Nandi's grace and leaves the encounter undescribed. Nampi's “கோக்குலம் மேய்ப்போன் குரம்பைபுக்கு” supplies a herdsman and entry into his bodily dwelling, giving the reader a specific way to understand the earlier words."
+    "“நந்தி அருளாலே மூலனை நாடினோம்” attributes the seeking to Nandi's grace and leaves the encounter undescribed. Nampi's “கோக்குலம் மேய்ப்போன் குரம்பைபுக்கு” supplies a herdsman and entry into his bodily dwelling, giving the reader a specific way to understand the earlier words.",
+    "The first-person “நந்தி அருளாலே மூலனை நாடினோம்” credits Nandi's grace with the seeking but gives no account of what it involved. Nampi supplies a cowherd and an act of entry in “கோக்குலம் மேய்ப்போன் குரம்பைபுக்கு,” then names Mulan as the one whose foot rests on his own crown. His account gives the earlier phrase a possible narrative reading.",
+    "In «நந்தி அருளாலே மூலனை நாடினோம்» the speaker credits Nandi for the seeking, without describing an occupation or a body. Nampi's praise of Mūlan supplies both in «கோக்குலம் மேய்ப்போன் குரம்பைபுக்கு», entering the bodily hut of the man who tended the cattle. That narrative gives a concrete way to read the seeking while preserving the earlier line's openness."
    ],
    "within_group": false
   },
@@ -29386,12 +29446,12 @@
    "b": "tiruvasagam:343",
    "type": "parallel_domain",
    "grade": "sound",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Where the heavenly company ‘எய்துமாறு அறியாத’, the father acts for the wayless servant by ‘வடிவு காட்டி’. In the domestic exchange framed by ‘அன்னே என்னும்’, the daughter knows the one whom ‘மாலயன் காண்கிலார்’ through his abiding ‘என்நெஞ்சில்’ and can tell her mother of it.",
-   "text_issue": "The object printed ‘மலர்க்கிழல்கள்’ in 29.6 is uncertain. ‘வடிவு காட்டி’ independently establishes revelation.",
+   "text_issue": "In 29.6 ‘மலர்க்கிழல்கள்’ is uncertain. The act of showing his form is clear in 29.5. | In 29 line 6, “மலர்க்கிழல்கள்” is uncertain. The claim about revelation stands on “வடிவு காட்டி” in line 5. | The object printed ‘மலர்க்கிழல்கள்’ in 29.6 is uncertain. ‘வடிவு காட்டி’ independently establishes revelation.",
    "chapter": 7,
    "book": "tiruvasagam",
    "target_book": "tiruvasagam",
@@ -29400,6 +29460,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave8",
    "grades": [
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
     {
      "run": "wave8",
      "grader": "g1",
@@ -29420,6 +29498,8 @@
     }
    ],
    "reasons": [
+    "Both passages make the same claim about access to Siva. The gods know no way to him, yet the father shows the singer his form, ‘வடிவு காட்டி’, and the woman says ‘மன்னுவ தென்நெஞ்சில்’ of the very one ‘மாலயன் காண்கிலார்’. The repeated ‘அன்னே என்னும்’ gives the comparison its gain by reporting her wonder as news for her mother, though the relation between divine inaccessibility and personal intimacy stays in the same devotional domain.",
+    "In 29 the singer tells his father that the gods' thought falters while the father acts for him, “வடிவு காட்டி” even to “வழி அற்றேனை.” In 343 the repeated “அன்னே என்னும்” reports the woman's words to her mother. Her juxtaposition of “மன்னுவ தென்நெஞ்சில்” with “மாலயன் காண்கிலார்” gives the same disparity in access the intimacy of telling someone where the beloved lives.",
     "Where the heavenly company ‘எய்துமாறு அறியாத’, the father acts for the wayless servant by ‘வடிவு காட்டி’. In the domestic exchange framed by ‘அன்னே என்னும்’, the daughter knows the one whom ‘மாலயன் காண்கிலார்’ through his abiding ‘என்நெஞ்சில்’ and can tell her mother of it.",
     "The heavenly company cannot find a way, ‘எய்துமாறு அறியாத’, but the father takes the initiative with the wayless servant, ‘வடிவு காட்டி’. In the reported family exchange, ‘மன்னுவ தென்நெஞ்சில்’ gives the woman something intimate to tell her mother about the very one ‘மாலயன் காண்கிலார்’."
    ],
@@ -39922,8 +40002,8 @@
    "b": "tiruvasagam:427",
    "type": "develops",
    "grade": "weak",
-   "graders": 2,
-   "disagree": false,
+   "graders": 4,
+   "disagree": true,
    "better_type": null,
    "teaches_holds": false,
    "reason": "427 supplies the wording of a wish, but “பவளத் திருவாயால் அஞ்சேல் என்ன” already assigns the desired reassurance to the lord's mouth. The remembered “வருகஎன்று அஞ்சேல்என் றருளியவா” in 654 develops the wish into a gift received. The change is in whether the lord has spoken, while the servant frames both tellings.",
@@ -39936,6 +40016,24 @@
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave9",
    "grades": [
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "wrong",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave9",
      "grader": "g1",
@@ -39956,6 +40054,8 @@
     }
    ],
    "reasons": [
+    "In 427, ‘பவளத் திருவாயால் அஞ்சேல் என்ன ஆசைப்பட்டேன்’ specifies whose mouth the frightened poet longs to hear. In 654 the servant tells his master that he received grace and recalls the master’s words, ‘வருகஎன்று அஞ்சேல்என் றருளியவா’. The development from desired speech to remembered speech holds, but the claim that the reassurance changes speakers contradicts both passages: the master voices the reassurance in each, and the poet frames both tellings.",
+    "In 427 the petitioner voices his wish, but «பவளத் திருவாயால் அஞ்சேல் என்ன» assigns the desired reassurance to the lord's coral mouth. In 654 the servant addresses the master who actually spoke it, «உடையானே ... வருகஎன்று அஞ்சேல்என் றருளியவா». The movement from longing to grateful recollection holds, but the proposed change of speaker contradicts both speech frames.",
     "427 supplies the wording of a wish, but “பவளத் திருவாயால் அஞ்சேல் என்ன” already assigns the desired reassurance to the lord's mouth. The remembered “வருகஎன்று அஞ்சேல்என் றருளியவா” in 654 develops the wish into a gift received. The change is in whether the lord has spoken, while the servant frames both tellings.",
     "‘பவளத் திருவாயால் அஞ்சேல் என்ன ஆசைப்பட்டேன்’ assigns the hoped-for reassurance to the master just as ‘வருகஎன்று அஞ்சேல்என் றருளியவாறு’ assigns the remembered welcome to him. The development from wish to recollection holds, but calling it a change of speaker confuses the servant who voices both prayers with the master whose words they contain."
    ],

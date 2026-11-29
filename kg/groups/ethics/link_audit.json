@@ -21,14 +21,14 @@
   },
   "sound_pct": 52.3,
   "sound_or_weak_pct": 95.9,
-  "teaches_failed": 311,
+  "teaches_failed": 312,
   "agreement": {
    "links_graded_more_than_once": 246,
-   "grade_pairs": 918,
-   "exact": 603,
-   "exact_pct": 65.7,
-   "kappa_sound": 0.515,
-   "disagreements": 109
+   "grade_pairs": 925,
+   "exact": 604,
+   "exact_pct": 65.3,
+   "kappa_sound": 0.504,
+   "disagreements": 110
   },
   "calibration": {
    "links": 160,
@@ -257,14 +257,14 @@
     },
     "sound_pct": 59.9,
     "sound_or_weak_pct": 96.9,
-    "teaches_failed": 73,
+    "teaches_failed": 74,
     "agreement": {
      "links_graded_more_than_once": 81,
-     "grade_pairs": 206,
-     "exact": 140,
-     "exact_pct": 68.0,
-     "kappa_sound": 0.507,
-     "disagreements": 34
+     "grade_pairs": 213,
+     "exact": 141,
+     "exact_pct": 66.2,
+     "kappa_sound": 0.465,
+     "disagreements": 35
     },
     "calibration": {
      "links": 76,
@@ -279,7 +279,7 @@
     },
     "grader_models": {
      "opus": 577,
-     "gpt-6.2-astra": 18,
+     "gpt-6.2-astra": 20,
      "sonnet": 21
     }
    },
@@ -415,14 +415,14 @@
     },
     "sound_pct": 52.6,
     "sound_or_weak_pct": 96.1,
-    "teaches_failed": 297,
+    "teaches_failed": 298,
     "agreement": {
      "links_graded_more_than_once": 235,
-     "grade_pairs": 893,
-     "exact": 587,
-     "exact_pct": 65.7,
-     "kappa_sound": 0.518,
-     "disagreements": 103
+     "grade_pairs": 900,
+     "exact": 588,
+     "exact_pct": 65.3,
+     "kappa_sound": 0.507,
+     "disagreements": 104
     },
     "calibration": {
      "links": 160,
@@ -38653,10 +38653,10 @@
    "b": "kural:1051",
    "type": "qualifies",
    "grade": "sound",
-   "graders": 3,
-   "disagree": false,
+   "graders": 5,
+   "disagree": true,
    "better_type": null,
-   "teaches_holds": true,
+   "teaches_holds": false,
    "reason": "Kural 1051 lays the blame of withholding on the giver (அவர்பழி தம்பழி அன்று); Pazhamozhi 384 gives a case where even the never-refusing man (மறாஅ தவனும்) hides what he has, out of pity for those who will go without (பெறாஅஅன் பேதுறுதல் எண்ணி), so that numbers are what is bad (இரந்தூட்குப் பன்மையோ தீது). That is a true condition on the couplet.",
    "text_issue": null,
    "chapter": 35,
@@ -38667,6 +38667,24 @@
    "marker_model": "opus",
    "proposed_in": "wave5/ethics",
    "grades": [
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false
+    },
     {
      "run": "wave5/ethics",
      "grader": "g1",
@@ -38696,6 +38714,8 @@
     }
    ],
    "reasons": [
+    "The Kural reassures the asker with an explicit judgment about blame, “கரப்பின் அவர்பழி தம்பழி அன்று.” The proverb gives a reason even a generous person might conceal a gift when “பலரொன் றிரந்தால்” and he cannot bear another's disappointment. Its conclusion, “இரந்தூட்குப் பன்மையோ தீது,” identifies the disadvantage of many people asking for one thing, but leaves the crowd's moral blame unestablished.",
+    "The Kural advises the asker and assigns blame explicitly in “கரப்பின் அவர்பழி தம்பழி அன்று”. The proverb explains why even a willing giver conceals something when “பலரொன் றிரந்தால்”, but “இரந்தூட்குப் பன்மையோ தீது” identifies the disadvantage of asking in numbers. The giver’s pity complicates the judgment of his conduct without establishing that the askers incur his blame.",
     "Kural 1051 lays the blame of withholding on the giver (அவர்பழி தம்பழி அன்று); Pazhamozhi 384 gives a case where even the never-refusing man (மறாஅ தவனும்) hides what he has, out of pity for those who will go without (பெறாஅஅன் பேதுறுதல் எண்ணி), so that numbers are what is bad (இரந்தூட்குப் பன்மையோ தீது). That is a true condition on the couplet.",
     "Both turn on concealment: கரப்பின் அவர்பழி in Kural 1051 and கரந்துள்ள தூஉம் மறைக்கும் in Pazhamozhi 384. Pazhamozhi gives a never-refusing giver (மறாஅ தவனும்) a cause for withholding, pity for many askers, and puts the fault on the numbers (இரந்தூட்குப் பன்மையோ தீது). That conditions the couplet's blame.",
     "1051 puts the blame on the worthy giver who withholds (கரப்பின் அவர்பழி). 384's giver hides what he has out of pity (பெறாஅன் பேதுறுதல் எண்ணிப் பொறாஅன் கரந்து) and the proverb blames numbers (பன்மையோ தீது), a real limit on the rule."

@@ -1,7 +1,7 @@
 """Blind grading packets for marked chapters of any registered book.
 
 Usage (from the repository root):
-  python3 -I scripts/make_sangam_packets.py OUTDIR BOOK:CH [BOOK:CH ...] [--seed N] [--pilot]
+  python3 -I scripts/make_sangam_packets.py OUTDIR BOOK:CH [BOOK:CH ...] [--seed N] [--pilot] [--max-song-packet-chars N]
   e.g. python3 -I scripts/make_sangam_packets.py /tmp/out akananuru:3 thirikadugam:1 silappathikaram:26
 
 BOOK is one of the Sangam books (akananuru, purananuru, pattupattu) or a book registered in NEW of
@@ -35,6 +35,9 @@ Part B, by field set (the marker's tags are never printed; they go to key.json):
   puram and devotional books have no Part B.
   song       voice, akam thinai, whether the unit asserts a claim and the schools it names.
 --pilot distributes exactly three hidden controls across the link packets for each brief.
+--max-song-packet-chars N subdivides completed song packets at item boundaries. The limit
+counts Unicode characters in the packet Markdown, including headings and both sections.
+An indivisible item above the limit is reported before any output is written.
 Part B items go to a packet whose Part A does not print them. For ethics and narrative, whose Part A
 prints the very tags Part B re-tags, an item that every link packet prints goes to a Part-B-only
 packet instead (at most PER_PACKET_B items); an akam poem goes to the least-loaded packet, as before,
@@ -44,6 +47,7 @@ Writes packet_N.md and key.json (one entry per item, with the proposer's tags an
 links, the known grade). Grades go in graded/packet_N.<grader>.json beside them and are scored by
 scripts/score_sangam_grades.py.
 """
+import argparse
 import json
 import math
 import random
@@ -579,7 +583,23 @@ def part_b_lines(corpus, q, j):
     return lines + [""]
 
 
-def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters):
+def divide_song_packet(links, retags, sizes):
+    """Divide one sealed packet by rendered size, retaining order within each section."""
+    sides = [[], []]
+    loads = [0, 0]
+    for index in sorted(range(len(sizes)), key=sizes.__getitem__, reverse=True):
+        side = 0 if loads[0] <= loads[1] else 1
+        sides[side].append(index)
+        loads[side] += sizes[index]
+    result = []
+    for side in sides:
+        ordered = sorted(side)
+        result.append(([links[i] for i in ordered if i < len(links)],
+                       [retags[i - len(links)] for i in ordered if i >= len(links)]))
+    return result
+
+
+def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters, max_song_packet_chars=None):
     """Render one brief without changing the destination."""
     props, retags, books = [], [], []
     for book, c in chs:
@@ -662,6 +682,12 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters):
                        "teaches_derived": not e.get("_sangam"), "book": book_of(e["s"]), "target_book": book_of(e["o"]),
                        "group_a": ga, "group_b": gb, "within_group": ga == gb})
         rng.shuffle(pk)
+    # Controls and blind assignments are now fixed. A subdivision cannot add an overlap.
+    pending = list(reversed(list(zip(link_packets, b_packets))))
+    while pending:
+        pk, pp = pending.pop()
+        pi = len(files) + 1
+        starts = []
         kinds = {q["fieldset"] for q in pp}
         assert len(kinds) <= 1, "a packet's Part B mixes field sets"
         kind = kinds.pop() if kinds else None
@@ -680,6 +706,7 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters):
         if pk:
             lines += [f"# Part A: links ({len(pk)})", ""]
         for j, l in enumerate(pk, 1):
+            starts.append(len(lines))
             lines += [f"## LINK {l['a']} -> {l['b']} type={l['type'].upper()}",
                       f"Note: {l['note']}", f"Teaches: {l['teaches']}"]
             if "item" in l:
@@ -690,7 +717,6 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters):
                 lines.append(f"Gains: epic side: {l['gains'].get('a')} | other side: {l['gains'].get('b')}")
             lines.append("")
             lines += corpus.block(l["a"]) + [""] + corpus.block(l["b"]) + [""]
-            key.append(l | {"packet": pi, "part": "A", "order": j})
         if pp:
             head = {"akam": "blind re-tag of ullurai and iraicchi",
                     "ethics": "blind re-tag of domain, items, norm and the Pazhamozhi story",
@@ -698,18 +724,36 @@ def assemble(out, chs, rng, corpus, pool, brief, pilot, chapters):
                     "song": "blind re-tag of voice, akam thinai and claims"}[kind]
             lines += [f"# Part B: {head} ({len(pp)} {bkey})", ""]
             for j, q in enumerate(pp, 1):
+                starts.append(len(lines))
                 lines += part_b_lines(corpus, q, j)
-                key.append(q | {"packet": pi, "part": "B", "order": j})
-        files[f"packet_{pi}.md"] = "\n".join(lines)
+        text = "\n".join(lines)
+        if brief == "song" and max_song_packet_chars is not None and len(text) > max_song_packet_chars:
+            if len(starts) == 1:
+                item = f"{pk[0]['a']} -> {pk[0]['b']}" if pk else pp[0]["id"]
+                sys.exit(f"Complete song item {item} requires {len(text)} packet characters; "
+                         f"--max-song-packet-chars is {max_song_packet_chars}.")
+            ends = starts[1:] + [len(lines)]
+            sizes = [sum(len(line) + 1 for line in lines[a:z]) for a, z in zip(starts, ends)]
+            pending.extend(reversed(divide_song_packet(pk, pp, sizes)))
+            continue
+        files[f"packet_{pi}.md"] = text
+        for part, rows in (("A", pk), ("B", pp)):
+            key.extend(row | {"packet": pi, "part": part, "order": j} for j, row in enumerate(rows, 1))
         npr = sum(1 for l in pk if l["kind"] == "proposal")
+        ncal = len(pk) - npr
         summary.append(f"[{brief}] packet_{pi}.md: {len(pk)} links ({npr} proposed, {ncal} calibration), "
                        f"{len(pp)} {bkey}" + (f" ({kind})" if kind else ""))
-    summary.append(f"[{brief}] {len(props)} proposed links and {len(retags)} Part B items in {len(link_packets)} packets -> {out}")
+    summary.append(f"[{brief}] {len(props)} proposed links and {len(retags)} Part B items in {len(files)} packets -> {out}")
     return files, key, summary
 
 
 def main():
-    args = sys.argv[1:]
+    parser = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
+    parser.add_argument("--max-song-packet-chars", type=int)
+    options, args = parser.parse_known_args()
+    limit = options.max_song_packet_chars
+    if limit is not None and limit <= 0:
+        usage("--max-song-packet-chars needs a positive integer")
     pilot = "--pilot" in args
     out, chs, seed = parse_args([arg for arg in args if arg != "--pilot"])
     rng = random.Random(seed)
@@ -739,7 +783,7 @@ def main():
     for brief in BRIEF:
         if brief in by_brief:
             dest = out / brief if len(by_brief) > 1 else out
-            files, key, summary = assemble(dest, by_brief[brief], rng, corpus, pool, brief, pilot, chapters)
+            files, key, summary = assemble(dest, by_brief[brief], rng, corpus, pool, brief, pilot, chapters, limit)
             other_books = sorted({book for book, _ in by_brief[brief]} - set(SANGAM))
             audit.check_packet_set(key, files, files.__getitem__, corpus, witness, seen_a, seen_b, other_books)
             if audit.issues:

@@ -1421,6 +1421,15 @@ def echo_target_span(words, lines):
     # A pure consonant followed by an independent vowel can be printed as one
     # syllable, as in போகம்எலாம் / போகமெலாம் (Arutpa 5721 and 4218).
     vowel_signs = dict(zip("அஆஇஈஉஊஎஏஐஒஓஔ", ("", *"ாிீுூெேைொோௌ")))
+    # After the connective மற்று the opening vowel of the cited words can
+    # attach to its final consonant: மற்று + இதற்கு becomes மற்றிதற்கு.
+    initial_sign = vowel_signs.get(needle[0])
+    if initial_sign:
+        joined = initial_sign + needle[1:]
+        for connective in re.finditer(r"(?<![஀-௿])மற்ற(?=" + initial_sign + ")", printed):
+            start = len(tamil_only(printed[:connective.end()]))
+            if letters.startswith(joined, start):
+                return start, start + len(joined)
     parts = re.split(r"(்[அஆஇஈஉஊஎஏஐஒஓஔ])", needle)
     if len(parts) > 1:
         pattern = "".join(

@@ -32,6 +32,15 @@ class SongEchoTest(unittest.TestCase):
         self.assertEqual(printed[start:end], "எண்கலந்தபோகமெலாம்")
         self.assertIsNone(book_marks.echo_target_span(words, ["எண்கலந்த போகமேலாம்"]))
 
+    def test_quotation_starts_after_connective(self):
+        words = "இதற்கென் செய்கேன் வினையேனே"
+        target = book_marks.graph_tamil("tiruvasagam:40")
+        start, end = book_marks.echo_target_span(words, target)
+        self.assertEqual(book_marks.tamil_only(" ".join(target))[start:end],
+                         "ிதற்கென்செய்கேன்வினையேனே")
+        for other in ("கற்றிதற்", "அமற்றிதற்", "மற்றுதற்"):
+            self.assertIsNone(book_marks.echo_target_span(words, [other + " கென்செய்கேன் வினையேனே"]))
+
     def test_contracted_word_before_alaal(self):
         words = "கனகசபை நடுவே கண்டது"
         target = book_marks.graph_tamil("arutpa:4222")

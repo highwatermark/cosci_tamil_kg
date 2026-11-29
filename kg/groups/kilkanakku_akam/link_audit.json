@@ -22,10 +22,10 @@
   "teaches_failed": 145,
   "agreement": {
    "links_graded_more_than_once": 68,
-   "grade_pairs": 340,
-   "exact": 232,
-   "exact_pct": 68.2,
-   "kappa_sound": 0.59,
+   "grade_pairs": 349,
+   "exact": 241,
+   "exact_pct": 69.1,
+   "kappa_sound": 0.595,
    "disagreements": 25
   },
   "calibration": {
@@ -81,10 +81,10 @@
     "teaches_failed": 20,
     "agreement": {
      "links_graded_more_than_once": 6,
-     "grade_pairs": 17,
-     "exact": 15,
-     "exact_pct": 88.2,
-     "kappa_sound": 0.605,
+     "grade_pairs": 26,
+     "exact": 24,
+     "exact_pct": 92.3,
+     "kappa_sound": 0.629,
      "disagreements": 1
     },
     "calibration": {
@@ -100,7 +100,8 @@
     },
     "grader_models": {
      "opus": 51,
-     "sonnet": 1
+     "sonnet": 1,
+     "gpt-6.2-astra": 2
     }
    },
    "kainnilai": {
@@ -293,10 +294,10 @@
     "teaches_failed": 42,
     "agreement": {
      "links_graded_more_than_once": 18,
-     "grade_pairs": 99,
-     "exact": 58,
-     "exact_pct": 58.6,
-     "kappa_sound": 0.459,
+     "grade_pairs": 108,
+     "exact": 67,
+     "exact_pct": 62.0,
+     "kappa_sound": 0.465,
      "disagreements": 7
     },
     "calibration": {
@@ -3052,12 +3053,12 @@
    "b": "kural:1203",
    "type": "tension",
    "grade": "weak",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": "same_image",
    "teaches_holds": true,
    "reason": "The signs differ: the Kural's sneeze is aborted (தும்மல் சினைப்பது போன்று கெடும்) and the venba's sneezes repeat (அடுத்தடுத்து ஒள்ளிய தும்மல் வரும்), so the same belief gives different verdicts on different evidence, which is not a tension. The teaches sentence about one folk belief serving doubt and hope is true; the pairing is a shared image.",
-   "text_issue": "The marker flagged Ainthinai Ezhupathu 41's sense. | Ainthinai Ezhupathu 41 is flagged as uncertain in sense.",
+   "text_issue": "Ainthinai 41.3, ‘கள்ளிய தன்மையர்’, leaves the precise inference about the absent man uncertain. The recurrence of the sneezes is clear. | Ainthinai 41.3, «கள்ளிய தன்மையர்», leaves the precise inference about the absent man uncertain, especially the suggestion of secrecy. | The marker flagged Ainthinai Ezhupathu 41's sense. | Ainthinai Ezhupathu 41 is flagged as uncertain in sense.",
    "chapter": 3,
    "book": "ainthinai_ezhupathu",
    "target_book": "kural",
@@ -3066,6 +3067,24 @@
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "same_image",
+     "teaches_holds": true
+    },
     {
      "run": "wave4",
      "grader": "g1",
@@ -3104,6 +3123,8 @@
     }
    ],
    "reasons": [
+    "The woman in the venba hears herself sneeze repeatedly, ‘அடுத்தடுத்(து) ஒள்ளிய தும்மல் வரும்’, and ventures a hopeful ‘போலும்’ about the man who left. In the Kural the sneeze dies away, ‘சினைப்பது போன்று கெடும்’, prompting the question ‘நினையார்கொல்’. The change in what her body does explains the change from hope to doubt, so the two inferences are compatible.",
+    "In the venba, sneezes actually come, «அடுத்தடுத்(து) ... தும்மல் வரும்», and the woman draws a tentative inference about the absent man, marked by «போலும்». In the Kural, the sneeze dies away, «சினைப்பது போன்று கெடும்», and «நினையார்கொல்» turns that bodily hesitation into a question about his thoughts. The change in the sign explains how the same belief can sustain hope and doubt without producing conflicting verdicts under the same conditions.",
     "The signs differ: the Kural's sneeze is aborted (தும்மல் சினைப்பது போன்று கெடும்) and the venba's sneezes repeat (அடுத்தடுத்து ஒள்ளிய தும்மல் வரும்), so the same belief gives different verdicts on different evidence, which is not a tension. The teaches sentence about one folk belief serving doubt and hope is true; the pairing is a shared image.",
     "Both read sneezes by the folk belief that the absent one is thinking of you: repeated sneezes (அடுத்தடுத்து ஒள்ளிய தும்மல்) mean he does, a sneeze that dies (சினைப்பது போன்று கெடும்) means he nearly does not. The signs differ, so the verdicts do not conflict; the teaches rightly says it depends on what the body did, which is agreement on the belief, not tension.",
     "Both read the sneeze as a sign of the absent lover's thought (அடுத்தடுத்து ஒள்ளிய தும்மல் / தும்மல் சினைப்பது போன்று கெடும்). Different bodily outcomes lead to different verdicts, but that is the same belief applied to two situations, not incompatible claims, so the type is wrong. The teaches line itself describes it as a shared belief.",

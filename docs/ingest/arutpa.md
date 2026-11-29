@@ -49,6 +49,8 @@ The Agaval in pmuni0031 has a checkpoint at each tenth line and at the closing 1
 
 The Malai’s numbered base occupies 1385–1486 in pmuni0136_01, including its invocation. The standalone witness in pmuni0031 skips label 79. Its next stanza, marked 80, opens like the canon’s 1464. It passes over 1465 and agrees again at 1466. Witness locations accompany each of the 101 alignments. The miscellany’s closing venba duplicates I 570 after spaces and punctuation are removed. Both transmitted positions keep their own IDs.
 
+The 101 paired Malai stanzas occupy 404 lines in the numbered edition and 403 in the standalone printing. Stanza 1456 accounts for the difference. In the standalone text, label 71 has three lines. Its last line begins with எண்ணப் and moves directly to the golden form and the closing jewel address. The numbered witness gives the image of a painting in its third line before turning to gold in the fourth. Across the two editions, 313 complete line pairs have identical Tamil letters when spacing and punctuation are set aside. [Primary line locations](../../kg/themes/sangam_grading/wave28/arutpa-manikka-malai-source.json)
+
 ## Text and rights
 
 The parser checks the header and body/footer delimiters of each of the 13 listed files. Their Project Madurai notices permit redistribution of their e-text files with the original header retained. The untouched mirrored files carry those notices and the transcription credits. The fields below distinguish Vallalar’s verse from later editorial material.

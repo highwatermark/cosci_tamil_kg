@@ -15,8 +15,8 @@
   "teaches_failed": 29,
   "agreement": {
    "links_graded_more_than_once": 781,
-   "grade_pairs": 923,
-   "exact": 898,
+   "grade_pairs": 933,
+   "exact": 908,
    "exact_pct": 97.3,
    "kappa_sound": 0.772,
    "disagreements": 25
@@ -41,8 +41,8 @@
     "teaches_failed": 29,
     "agreement": {
      "links_graded_more_than_once": 781,
-     "grade_pairs": 923,
-     "exact": 898,
+     "grade_pairs": 933,
+     "exact": 908,
      "exact_pct": 97.3,
      "kappa_sound": 0.772,
      "disagreements": 25
@@ -59,7 +59,7 @@
      "gpt-6.2-astra": 781
     },
     "grader_models": {
-     "gpt-6.2-astra": 1614
+     "gpt-6.2-astra": 1618
     }
    }
   },
@@ -175,10 +175,10 @@
     "teaches_failed": 1,
     "agreement": {
      "links_graded_more_than_once": 66,
-     "grade_pairs": 86,
-     "exact": 84,
-     "exact_pct": 97.7,
-     "kappa_sound": 0.488,
+     "grade_pairs": 91,
+     "exact": 89,
+     "exact_pct": 97.8,
+     "kappa_sound": 0.489,
      "disagreements": 2
     },
     "calibration": {
@@ -324,10 +324,10 @@
     "teaches_failed": 3,
     "agreement": {
      "links_graded_more_than_once": 85,
-     "grade_pairs": 95,
-     "exact": 91,
-     "exact_pct": 95.8,
-     "kappa_sound": 0.479,
+     "grade_pairs": 100,
+     "exact": 96,
+     "exact_pct": 96.0,
+     "kappa_sound": 0.481,
      "disagreements": 4
     },
     "calibration": {
@@ -2806,7 +2806,7 @@
    "b": "kalittokai:51",
    "type": "same_image",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -2837,11 +2837,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "The girl telling her friend of the boy who took the «வரிப் பந்து» and spoiled the sand house later tells her mother «உண்ணு நீர் விக்கினான்», concealing his grasp of her wrist. The cowherd girl demands her ball back from Nambi himself, recalls «எங்கள் சிற்றில்» spoiled by his foot, and insists even to the world-swallower «உனக்கேலும் பிழைபிழையே».",
-    "The girl telling her friend about the boy who wrecked the «மணல் சிற்றில்» and took the «வரிப் பந்து» gives her mother a different account of the wrist-grabbing, «உண்ணு நீர் விக்கினான்». The cowherd girl speaks straight to the taker of her ball, «தந்து போகு நம்பீ», and accuses his sacred foot of destruction at their little house. «உனக்கேலும் பிழைபிழையே» makes his standing as lord part of her reproach."
+    "The girl telling her friend about the boy who wrecked the «மணல் சிற்றில்» and took the «வரிப் பந்து» gives her mother a different account of the wrist-grabbing, «உண்ணு நீர் விக்கினான்». The cowherd girl speaks straight to the taker of her ball, «தந்து போகு நம்பீ», and accuses his sacred foot of destruction at their little house. «உனக்கேலும் பிழைபிழையே» makes his standing as lord part of her reproach.",
+    "The Kalittokai girl tells her friend how the boy broke the sand house and ran off with «வரிப் பந்து», then recounts shielding him after he seized her wrist by telling her mother «உண்ணு நீர் விக்கினான்». The cowherd girl addresses the teasing beloved directly, demanding «என்னுடைய பந்தும் சுழலும் தந்து போகு» and calling the foot that spoiled the girls’ playhouse «உன் திருவடியால்». That reverent name sharpens her insistence that even he can do wrong, «உனக்கேலும் பிழைபிழையே».",
+    "The Kalittokai girl reminds her friend of the sand house kicked apart and the boy who ran off with the “வரிப் பந்து.” When he seizes her wrist she gives her mother a different account, “உண்ணு நீர் விக்கினான்,” and recounts his sidelong smile to her friend. The cowherd girl brings the play directly into her quarrel with the beloved, demanding “என்னுடைய பந்தும் சுழலும் தந்து போகு” and blaming his own sacred foot, “அழித்தாயுன் திருவடியால்,” for the damage."
    ],
    "within_group": false
   },
@@ -22154,7 +22174,7 @@
    "b": "tiruvasagam:427",
    "type": "agrees",
    "grade": "sound",
-   "graders": 2,
+   "graders": 4,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -22185,11 +22205,31 @@
      "grade": "sound",
      "better_type": null,
      "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g1",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
+    },
+    {
+     "run": "wave28",
+     "grader": "g2",
+     "model": "gpt-6.2-astra",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true
     }
    ],
    "reasons": [
     "‘அடைக்கலம்பு குந்தவென்னை யஞ்சலென்ன வேண்டுமே’ asks the herdsman to acknowledge the singer's entry into refuge by speaking. ‘நானோர் துணைகாணேன்’ explains why the second singer longs to hear ‘அஞ்சேல்’ from the lord's ‘பவளத் திருவாயால்’.",
-    "‘அடைக்கலம்பு குந்தவென்னை … அஞ்சலென்ன வேண்டுமே’ asks the herdsman to speak reassurance to the person who has taken refuge. ‘நானோர் துணைகாணேன்’ gives the Siva singer his reason for longing to hear precisely that reassurance ‘பவளத் திருவாயால்’."
+    "‘அடைக்கலம்பு குந்தவென்னை … அஞ்சலென்ன வேண்டுமே’ asks the herdsman to speak reassurance to the person who has taken refuge. ‘நானோர் துணைகாணேன்’ gives the Siva singer his reason for longing to hear precisely that reassurance ‘பவளத் திருவாயால்’.",
+    "In the address to the herdsman, ‘அடைக்கலம்பு குந்தவென்னை’ gives the speaker grounds to ask for ‘அஞ்சல்’ as the answer due to one who has taken refuge. In the prayer to Siva, ‘நானோர் துணைகாணேன்’ explains why the speaker longs to hear ‘அஞ்சேல்’ from the god’s own ‘பவளத் திருவாயால்’. Both ask to hear protection in the god’s voice, with ‘வேண்டுமே’ expressing an expectation and ‘ஆசைப்பட்டேன்’ a longing.",
+    "In ‘அடைக்கலம்பு குந்தவென்னை’ the poet grounds his request in having taken shelter with the herdsman, and ‘யஞ்சலென்ன வேண்டுமே’ asks him to say “fear not.” In 427, ‘நானோர் துணைகாணேன்’ explains why the poet longs for the same assurance, and ‘பவளத் திருவாயால்’ makes clear whose voice he wants to hear."
    ],
    "within_group": false
   },

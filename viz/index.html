@@ -624,9 +624,27 @@ function resolveBook(name) {
   name = name.trim();
   return name ? BY_PREFIX[name] || NAME_BOOK[loose(name)] || null : null;
 }
+let arutpaPathigams = null;
+function containsMember(verse, number) {
+  return verse?.mr?.some(([first, last]) => first <= number && number <= last);
+}
 function findVerse(book, rest) {
   const p = PREFIX[book];
   if (verses[`${p}:${rest}`]) return `${p}:${rest}`;
+  if (book === "arutpa" && /^\d+$/.test(rest)) {
+    arutpaPathigams ??= Object.entries(verses).filter(([, v]) => v.book === book && v.mr);
+    const number = Number(rest);
+    const group = arutpaPathigams.find(([, v]) => containsMember(v, number));
+    if (group) return group[0];
+  }
+  if (book === "thevaram") {
+    const address = rest.match(/^(\d+\.(?:\d+|A\d+))(?:\.(\d+))?$/i);
+    if (address) {
+      const id = `${p}:${address[1].toUpperCase()}`;
+      if (!verses[id]) return null;
+      return !address[2] || containsMember(verses[id], Number(address[2])) ? id : null;
+    }
+  }
   const unitsOf = rec => {
     const prefix = rec ? `${p}:${rec}:` : `${p}:`;
     return Object.keys(verses).filter(id => id.startsWith(prefix)).map(id => {
