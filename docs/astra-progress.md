@@ -2,7 +2,9 @@
 
 ## Resume
 
-Wave 29 completes Vallalar, all 3,016 literary units in 248 chapters. On the preselected Wave 29 packet, the original Astra G1 and a fresh Claude Opus 5.5 G2 matched 3/3 and 1/3 calibration grades, respectively. Their sound agreement was κ 0.151, below the 0.5 pilot threshold. The owner authorized Wave 30, Bharathiyar chapters 1–10, the 48 songs of Gnana Paadalgal and Kannan Paattu. Begin marking these songs from the Tamil. Record the second-grader decision before dispatching the Wave 30 packets. The comparison page preserves the [Opus sample](report/wave29-model-comparison.html#opus-pilot) and the [full Astra–Sol comparison](report/wave29-model-comparison.html).
+Wave 29 is the last accepted graph wave. The full [Astra–Sol–Opus comparison](report/wave29-model-comparison.html#opus-full) is ready for the owner’s review. Opus graded all 62 real proposals and all eight controls. On the 31 links accepted by both Astra G1 and Opus, the mixed pair’s sound rate would be 50.0%. The current published graph uses the original Astra grades.
+
+Wave 30, Bharathiyar chapters 1–10, has all 48 poems marked and validated. Four sealed packets hold 31 proposed links, four hidden controls and 48 blind song re-tags. All four Astra G1 returns are checked and saved in `kg/themes/sangam_grading/wave30/graded/` (170,730 tokens total). The owner requested a review of Wave 29 before switching the second grader. Resume with that choice, record the chosen model in Wave 30’s `models.json`, and dispatch only G2 into the prepared two-file folders under `/private/tmp/astra/wave30/`. Collect both sets of returns, run §6.5, update the ledger and commit the wave. Next are Bharathiyar’s national songs, chapters 11–21.
 
 ## Book ledger
 
@@ -1166,3 +1168,26 @@ These ten Arutpa readings follow the first ten distinct proposal sources in pack
 10. `arutpa:thani:1:33` — A Vedic book shines in a soft hand, the feet appear as lotuses, and sacred ash dusts the body with light. At the sight even stones and trees could melt.
 
 [HTML comparison](report/wave29-model-comparison.html#opus-pilot) · [Score and provenance](../kg/themes/sangam_grading/wave29/opus-pilot/)
+
+### wave29 · extended Opus comparison
+
+Three independent Claude Opus 5.5 workers graded packets 1, 3 and 4 with the original blind brief. They were selected because they were all the remaining packets with hidden controls. The last worker finished in 263.7 seconds. Astra’s frozen G1 answers were reused. These 47 proposals gave 23 sound, 23 weak, 1 forced and 0 wrong under the stricter grade (48.9% sound). Exact calibration was Astra 3/5 and Opus 5/5. Both were 5/5 on the sound boundary. There were 28/47 exact proposal grades in agreement, κ 0.208 on the four grades and κ 0.246 on the sound boundary.
+
+Including the original packet, all 62 proposals gave 31 sound, 30 weak, 1 forced and 0 wrong under the mixed pair (50.0% sound). Exact controls were 6/8 for both graders, on different items. Binary controls were Astra 8/8 and Opus 7/8. Exact agreement was 37/62, four-grade κ 0.196 and sound κ 0.226. Opus moved 24 Astra-sound grades to weak and one Astra-weak grade to forced. The original Astra pair kept 55 sound and the Sol pair kept 48. On 40 independent song re-tags, voice κ was 0.750, thinai κ was undefined, claim-presence κ was 0.538 and school Jaccard was 0.500. The other seven packets were re-tag-only and had already supplied the full Astra–Sol comparison.
+
+The additional Claude calls recorded 209,732 tokens, giving 272,390 across all four. Astra G2’s archived count for these four packets was 191,909. The existing project briefs and calibration key were used verbatim. The owner’s challenges to the horn supplied in the Neelakesi note and to the intertextual answer proposed for Prabandham 2580 are recorded next to both calibration measures in the HTML. The published Wave 29 audit uses its original two graders.
+
+These ten readings come from ten distinct proposal sources in the three additional packets, spread across their ordered contents.
+
+1. `arutpa:thani:1:93` — Sanjalan gladly plucks fragrant koṉṟai, jasmine, tumpai and many other blossoms, along with aruku grass and fragrant kūviḷam leaves. True devotion rises in his heart as he gathers them in bodily purity, keeping the five letters in mind there in the garden.
+2. `arutpa:thani:1:73` — Sañcalan's hair rises all over his body, his heart melts, his eyes well with a whole sea of joy, and his hands and feet tremble. As delight opens his face like a flower unfolding all its petals and the mass of bonds falls away, he stands ready to praise, with love itself for his form.
+3. `arutpa:thani:1:83` — While Sanjalan still spent his days running and playing with the other children, the one he now praises had already settled within him and given him a little capacity to seek him in love. Sanjalan thanks that same presence for becoming his teacher here and giving him the means to sing as he thinks of him.
+4. `arutpa:thani:7:7` — What the Vedic path lays down generally and the Agama particularly is union with Siva in which both deficiency and fullness fall away. To show the pupil how to take that as his aim, the sage appears with the matted hair and the dark throat hidden. The pupil hails the ray of grace that removes the impurity holding him captive.
+5. `arutpa:thani:1:111` — In the temple of the generous lord whom Mal and Ayan find hard to reach, Sanchalan attends to what the night requires. In particular he sees to the burning of the sacred ghee lamp, one of the basic services he performs there.
+6. `arutpa:thani:1:70` — Sañcalan calls Ganapati the first one who breaks obstructions. Compassion bursts a sluice like the musth of a mountain-sized elephant, and the breaking continues within the worshipper as the five-handed lord lifts sorrow, gives joy and breaks through the barrier of maya.
+7. `arutpa:thani:1:105` — Sanchalan studies with relish, inwardly as glad as someone who has drunk clear nectar. Still marvelling, he sets out when his teacher releases him and makes his way back to the temple precinct.
+8. `arutpa:thani:1:91` — Going outside, Sanjalan inspects the ground beyond the temple wall, around the sacred tank and along the street of mansions. He removes thorns, stones and grass that might catch a foot, then lovingly undertakes errands for Siva’s devotees, whose worship cuts attachment and whose conduct follows virtue.
+9. `arutpa:thani:1:76` — While the Vedas, Ayan and Māl keep searching, the lord never leaves the flower within the hearts of those who love him, even for an instant. Sañcalan praises Oṟṟi's lord as a cool moon that never wanes and a radiant gem that no one has threaded.
+10. `arutpa:thani:1:20` — Here stands an establishment of blameless practice called the Nandi hermitage. The poet traces its standing to the grace of the dusk-coloured lord who accepted Vanti's food and ate it.
+
+[Read all five judgments and both Tamil sources](report/wave29-model-comparison.html#readings) · [Grading records and measured token use](../kg/themes/sangam_grading/wave29/opus-comparison/)

@@ -1,0 +1,326 @@
+{
+  "plan": {
+    "selection": "Every remaining original Wave 29 packet with at least one hidden control. Keep archived Astra G1 as the comparison grader. Pool the original sample with this extension after reporting both separately.",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "first_packet": 2,
+    "packets": {
+      "1": {
+        "counts": {
+          "proposal": 16,
+          "calibration": 1,
+          "retag": 10
+        },
+        "sha256": {
+          "packet_1.md": "22f569387130a639ae3b9d11aa49a6d94e0b0b7f026a45a903702df45431a31c",
+          "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+        }
+      },
+      "3": {
+        "counts": {
+          "proposal": 17,
+          "calibration": 1,
+          "retag": 8
+        },
+        "sha256": {
+          "packet_3.md": "7515b6fa6b5f40257c587267f118bd6ab4e598a3253d29aec94535d6db6f10d7",
+          "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+        }
+      },
+      "4": {
+        "counts": {
+          "proposal": 14,
+          "calibration": 3,
+          "retag": 12
+        },
+        "sha256": {
+          "packet_4.md": "7445708f2ba0b447c37c38c586f1c8fcf553dc26cd4e9e07807675ad93510b9c",
+          "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+        }
+      }
+    },
+    "measures": [
+      "Exact calibration against the historical key",
+      "Binary sound calibration against the same unaltered key",
+      "Proposal counts and individual and strict grades",
+      "Cohen’s kappa on proposals, excluding controls",
+      "Comparison with the four frozen Astra and Sol judgments where available",
+      "Raw tokens per provider and per packet"
+    ]
+  },
+  "cli_version": "2.1.331",
+  "sessions": {
+    "1": {
+      "session_id": "dc5eb4b3-4b74-4ac5-91fe-de2682821580",
+      "reported_model": "claude-opus-5-5",
+      "num_turns": 1,
+      "duration_ms": 208463,
+      "input_including_cache": 43055,
+      "output": 22292,
+      "total_tokens": 65347,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 43053,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 22292,
+        "output_tokens_details": {
+          "thinking_tokens": 16281
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 43053,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 22292,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 43053,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 43053
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 22292,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 43053,
+          "webSearchRequests": 0,
+          "costUSD": 0.7902720000000001,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 16281,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 43053,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "old_astra_g2_tokens": 47493,
+      "input_sha256": {
+        "packet_1.md": "22f569387130a639ae3b9d11aa49a6d94e0b0b7f026a45a903702df45431a31c",
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+      },
+      "raw_return_sha256": "b06dad6f278b0c83fe22eb3a8cda01383cb66bdc2bc97eba03a8b57dec6fe2ef",
+      "astra_g1_return_sha256": "0b6e8fd17687893c03e49eb2212d34f8a4a7d7e80037059180a27fd8b8ce1dc0"
+    },
+    "2": {
+      "session_id": "29e6466c-ecb9-437c-8c10-f06a04f64f0b",
+      "reported_model": "claude-opus-5-5",
+      "num_turns": 1,
+      "duration_ms": 204401,
+      "input_including_cache": 40557,
+      "output": 22101,
+      "total_tokens": 62658,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 40555,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 22101,
+        "output_tokens_details": {
+          "thinking_tokens": 15304
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 40555,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 22101,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 40555,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 40555
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 22101,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 40555,
+          "webSearchRequests": 0,
+          "costUSD": 0.7664679999999999,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 15304,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 40555,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "old_astra_g2_tokens": 47844,
+      "input_sha256": {
+        "packet_2.md": "becefd6208d61aa344b441b0a3930c225f525d8e8a4387a7a033b001823845e8",
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+      },
+      "raw_return_sha256": "d3ff9476a4fa387a3d4a6fb8942c350f5750187f1fbf3c8788117ee15f9e86f3",
+      "astra_g1_return_sha256": "83cd4114734618be0e2e74a1f132a5b8e4b0ef8b8661603e4e83129897de945e"
+    },
+    "3": {
+      "session_id": "ed03a9a5-b650-4875-bd08-bb2e8dc8fb3a",
+      "reported_model": "claude-opus-5-5",
+      "num_turns": 1,
+      "duration_ms": 263655,
+      "input_including_cache": 46323,
+      "output": 28968,
+      "total_tokens": 75291,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 46321,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 28968,
+        "output_tokens_details": {
+          "thinking_tokens": 21748
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 46321,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 28968,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 46321,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 46321
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 28968,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 46321,
+          "webSearchRequests": 0,
+          "costUSD": 0.949936,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 21748,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 46321,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "old_astra_g2_tokens": 46032,
+      "input_sha256": {
+        "packet_3.md": "7515b6fa6b5f40257c587267f118bd6ab4e598a3253d29aec94535d6db6f10d7",
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+      },
+      "raw_return_sha256": "6d25f35a543228300e6490ea299b1cba00ea09f5d10a86d85e7d867831520d58",
+      "astra_g1_return_sha256": "192253c60cee38350ebae242635b42552daf101c4401f33def42e632a213987e"
+    },
+    "4": {
+      "session_id": "9dd70270-3b04-4d93-bf8f-9e58301eaa8c",
+      "reported_model": "claude-opus-5-5",
+      "num_turns": 1,
+      "duration_ms": 214963,
+      "input_including_cache": 46519,
+      "output": 22575,
+      "total_tokens": 69094,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 46517,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 22575,
+        "output_tokens_details": {
+          "thinking_tokens": 15310
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 46517,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 22575,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 46517,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 46517
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "model_usage": {
+        "claude-opus-5-5": {
+          "inputTokens": 2,
+          "outputTokens": 22575,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 46517,
+          "webSearchRequests": 0,
+          "costUSD": 0.823644,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 15310,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 46517,
+          "canonicalModel": "claude-opus-5-5",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "old_astra_g2_tokens": 50540,
+      "input_sha256": {
+        "packet_4.md": "7445708f2ba0b447c37c38c586f1c8fcf553dc26cd4e9e07807675ad93510b9c",
+        "song-grader-brief.md": "61a7be340d6ca12ff36486e32566c2c2042238ac66341496a6295e6f9db43f32"
+      },
+      "raw_return_sha256": "6b1dea8c1f5ec61a5ab3746f2621dfba1326140b68bd308a8ccc6625ff3f4dfe",
+      "astra_g1_return_sha256": "06e48b58b96d22b1d081c97fa8f5b03d3150afdf2b9fa49610ea3ac4af68f098"
+    }
+  }
+}
