@@ -497,7 +497,117 @@ vals = dict(
 tpl = open(os.path.join(os.path.dirname(__file__), '..', 'docs', 'report', 'template.html')).read()
 out = tpl.replace('{{CORPUS_ROWS}}', corpus_rows)
 out = out.replace('{{WAVE_AGREEMENT_ROWS}}', wave_agreement_rows())
+
+# ---------- agents, models and tokens (section 3) ----------
+def agents_section():
+    """Sessions by runtime, model and role, counted from ballot files, session receipts and the audit."""
+    import glob, re, collections
+    G = os.path.join(R, 'kg/themes/sangam_grading')
+    def wnum(run):
+        m = re.match(r'(?:wave(\d+))', run); return int(m.group(1)) if m else 0  # rounds and pilots before Wave 1 count as 0
+    votes = collections.defaultdict(collections.Counter)
+    for l in audit['links']:
+        for g in l.get('grades', []):
+            votes[(g['run'], g['grader'])][g['model']] += 1
+    rows = collections.OrderedDict()
+    def add(key, n=1, tokens=0, receipts=0, chapters=0):
+        r = rows.setdefault(key, collections.Counter()); r['n'] += n; r['tok'] += tokens; r['rc'] += receipts; r['ch'] += chapters
+    # graders up to Wave 29: one ballot file per blind session
+    for f in glob.glob(os.path.join(G, '**', '*.g[12].json'), recursive=True):
+        run = os.path.relpath(os.path.dirname(f), G).replace('/graded', '')
+        if wnum(run) >= 30:
+            continue
+        g = re.search(r'\.(g\d)\.json$', f).group(1)
+        if run.endswith('sol-comparison'):
+            model = 'gpt-6.2-sol'
+        elif 'opus-' in run:
+            model = 'claude-opus-5-5'
+        elif 'neon-' in run:
+            model = 'gemini-4-neon-high'
+        else:
+            c = votes.get((run, g)) or votes.get((run.split('/')[0], g))
+            model = c.most_common(1)[0][0] if c else 'gpt-6.2-astra'  # the unpublished first pilot used Astra graders
+        add(('grade', model, 'early' if model in ('opus', 'sonnet') else 'astra'))
+    # graders and markers from Wave 30: signed session receipts, each session once
+    seen = set()
+    for f in sorted(glob.glob(os.path.join(G, '*', 'models.json'))):
+        d = json.load(open(f))
+        for k in ('marker_sessions', 'new_marker_sessions', 'grader_sessions', 'retained_g1_sessions', 'unscored_grader_attempts'):
+            v = d.get(k); v = list(v.values()) if isinstance(v, dict) else (v or [])
+            for x in v:
+                if not isinstance(x, dict):
+                    continue
+                role = 'mark' if 'marker' in k else 'grade'
+                sid = x.get('session_id') or x.get('agent') or json.dumps([x.get('book'), x.get('chapters'), x.get('packet'), x.get('role')])  # a regrade re-lists the markers it reused
+                if (role, sid) in seen:
+                    continue
+                seen.add((role, sid))
+                model = x.get('reported_model') or x.get('model') or x.get('requested_model') or 'gpt-6.2-astra'
+                u = x.get('usage') or {}
+                t = (u['total_tokens'] if 'total_tokens' in u else
+                     u.get('input_tokens', 0) + u.get('cache_creation_input_tokens', 0) + u.get('cache_read_input_tokens', 0) + u.get('output_tokens', 0)) if u else 0
+                add((role, model, 'late'), tokens=t, receipts=1 if u else 0, chapters=len(x.get('chapters') or []))
+    # chapters each marker model wrote, from every wave's chapter-to-model map
+    chap = collections.Counter(); late_ch = collections.Counter(); seen_ch = set()
+    for f in sorted(glob.glob(os.path.join(G, '*', 'models.json'))):
+        run = os.path.basename(os.path.dirname(f))
+        for book, chs in (json.load(open(f)).get('marker') or {}).items():
+            for c, m in (chs.items() if isinstance(chs, dict) else []):
+                if (book, c) in seen_ch:
+                    continue
+                seen_ch.add((book, c)); chap[m] += 1
+                if wnum(run) >= 31: late_ch[m] += 1
+    NAME = {'opus': 'Claude Opus (earlier release)', 'sonnet': 'Claude Sonnet (earlier release)',
+            'gpt-6.2-astra': 'GPT-6.2 Astra', 'gpt-6.2-sol': 'GPT-6.2 Sol',
+            'claude-opus-5-5': 'Claude Opus 5.5', 'gemini-4-neon-high': 'Gemini 4 Neon High'}
+    RUNTIME = {'opus': 'Claude Code subagents', 'sonnet': 'Claude Code subagents', 'gpt-6.2-astra': 'Astra (Codex CLI)',
+               'gpt-6.2-sol': 'Astra (Codex CLI)', 'claude-opus-5-5': 'Claude Code (<code>claude -p</code>)',
+               'gemini-4-neon-high': 'Antigravity (<code>agy</code>)'}
+    def g(role, model, era):
+        return rows.get((role, model, era), collections.Counter())
+    early_m = sum(chap[m] for m in ('opus', 'sonnet'))
+    astra_mid_ch = chap['gpt-6.2-astra'] - late_ch['gpt-6.2-astra']
+    lm = g('mark', 'gpt-6.2-astra', 'late')
+    out = []
+    def row(runtime, model, role, waves, sessions, tokens):
+        out.append(f'<tr><td>{runtime}</td><td>{model}</td><td>{role}</td><td>{waves}</td><td class="n">{sessions}</td><td class="n">{tokens}</td></tr>')
+    f_ = lambda n: f'{n:,}'
+    tok = lambda r: (f'{r["tok"]/1e6:,.2f} M' if r['tok'] < 1e6 else f'{r["tok"]/1e6:,.1f} M')
+    tok = lambda r, _t=tok: (_t(r) + ('' if r['rc'] == r['n'] else f' <span class="exp">({r["rc"]} of {r["n"]} sessions)</span>')) if r['rc'] else 'not recorded'
+    row(RUNTIME['opus'], 'Claude Opus and Sonnet (earlier releases)', 'marking', 'Rounds 1–2, pilots, Waves 3–7',
+        f'{f_(early_m)} chapters', 'not recorded')
+    for m in ('opus', 'sonnet'):
+        row(RUNTIME[m], NAME[m], 'blind grading', 'Rounds 1–2, pilots, Waves 3–7', f_(g('grade', m, 'early')['n']), 'not recorded')
+    row(RUNTIME['gpt-6.2-astra'], NAME['gpt-6.2-astra'], 'marking', 'Waves 8–30', f'{f_(astra_mid_ch)} chapters', 'not recorded')
+    row(RUNTIME['gpt-6.2-astra'], NAME['gpt-6.2-astra'], 'marking', 'Waves 31–38', f'{f_(lm["n"])} sessions, {f_(late_ch["gpt-6.2-astra"])} chapters', tok(lm))
+    a_mid = g('grade', 'gpt-6.2-astra', 'astra'); a_late = g('grade', 'gpt-6.2-astra', 'late')
+    a_all = a_mid + a_late
+    row(RUNTIME['gpt-6.2-astra'], NAME['gpt-6.2-astra'], 'blind grading', 'Waves 8–30', f_(a_all['n']), tok(a_all))
+    row(RUNTIME['gpt-6.2-sol'], NAME['gpt-6.2-sol'], 'comparison grading', 'Wave 29', f_(g('grade', 'gpt-6.2-sol', 'astra')['n']), 'not recorded')
+    for m in ('claude-opus-5-5', 'gemini-4-neon-high'):
+        e29, late = g('grade', m, 'astra'), g('grade', m, 'late')
+        row(RUNTIME[m], NAME[m], 'blind grading', 'Wave 29 comparison, Waves 30–38', f_(e29['n'] + late['n']), tok(late))
+    graders = sum(r['n'] for k, r in rows.items() if k[0] == 'grade')
+    total_tok = sum(r['tok'] for r in rows.values())
+    models = len({k[1] for k in rows} | {m for m in chap})
+    return (
+        '<h3 id="agents">Agents, models and tokens</h3>'
+        f'<p>Every proposal and grade came from a separate, short-lived AI session. Across the project <b>{graders:,}</b> blind grading sessions ran, '
+        f'each on one sealed packet, and markers wrote <b>{len(seen_ch):,}</b> graded chapters. {models} models took part, through three runtimes: '
+        'Claude Code subagents for the first waves, Astra (GPT-6.2 through the Codex CLI) as orchestrator and marker from Wave 8, '
+        'and from Wave 30 Claude Opus 5.5 and Gemini 4 Neon High as the two independent graders. '
+        f'Sessions with token receipts, from Wave 30 on, used <b>{total_tok/1e6:,.1f} million</b> tokens in all; earlier runs kept no per-session receipts.</p>'
+        '<div class="tw"><table><thead><tr><th>Runtime</th><th>Model</th><th>Role</th><th>Waves</th><th class="n">Sessions</th><th class="n">Tokens recorded</th></tr></thead>'
+        f'<tbody>{"".join(out)}</tbody></table></div>'
+        '<p>Grading sessions up to Wave 29 are counted from their ballot files, one per session; from Wave 30 from the signed session receipts, each session once. '
+        'Marker sessions before Wave 31 were not logged one by one, so those rows give the chapters marked. Each runtime counts tokens its own way: '
+        'Codex and Claude totals include cached input, and Gemini’s total includes its thinking. '
+        'The five earlier graphs (Kural, Naladiyar, Tirumanthiram, Thiruppugazh, Siddhar songs) were built by Claude agents before these records began and are not counted here.</p>'
+        + src('kg/themes/sangam_grading/*/models.json (marker, marker_sessions, grader_sessions)', 'kg/themes/sangam_grading/**/*.g1.json, *.g2.json', 'kg/groups/all_link_audit.json (grades)')
+    )
+
 out = out.replace('{{FRAME_AGREEMENT}}', frame_results())
+out = out.replace('{{AGENTS}}', agents_section())
 out = out.replace('{{WAVE32_CONTROL_HISTORY}}', wave32_control_history())
 for k, v in vals.items():
     if isinstance(v, float):
