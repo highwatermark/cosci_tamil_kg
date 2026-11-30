@@ -46,6 +46,69 @@ the project by design.
 
 The sections below record how the corpus and the early graph were built.
 
+## Licence
+
+- **Code** (scripts, build scripts, page code): MIT, in [LICENSE](LICENSE).
+- **The project's data and writing** (readings, concepts, links, grades, frame tags, briefs,
+  reports, Nilai's text and images): CC BY 4.0, in [LICENSE-DATA](LICENSE-DATA).
+- **Tamil source texts**: public-domain works in Project Madurai's electronic editions. They are
+  not relicensed here. Credit Project Madurai, and keep its header pages if you redistribute
+  its files. [NOTICE](NOTICE) lists every source and what is deliberately left out.
+
+## Set it up yourself
+
+Everything needed to rebuild or extend the graph is in this repository except the source mirror,
+which you fetch yourself from Project Madurai. Python 3 standard library only, unless noted.
+
+1. **Clone and enable the copyright filter.** Do this before your first `git add`:
+
+   ```bash
+   git config filter.strip-modern.clean "python3 -I scripts/git_strip_modern_commentary.py"
+   git config filter.strip-modern.smudge cat
+   git config filter.strip-modern.required false
+   ```
+
+2. **Fetch the mirror.** The crawler downloads the Project Madurai list of works and every linked
+   file into `data/raw/`, waiting 0.5 s between requests; it can be stopped and restarted. Then
+   extract plain text into `data/text/`. Both folders are git-ignored and never committed. Each
+   Project Madurai file may be redistributed only with its header page intact, and some works are
+   modern contributions shared with Project Madurai alone, so keep the mirror local.
+
+   ```bash
+   python3 -I scripts/crawl.py
+   python3 -I scripts/extract.py
+   ```
+
+   `--extras` on `crawl.py` also fetches the modern commentaries used as local reference witnesses
+   (Kalaignar, Mudaliar, Shanmuganar). They are in copyright: `.gitignore` keeps them out, and the
+   filter in step 1 blanks their quotations in committed files.
+
+3. **You don't need the mirror to use the graph.** The verse text the pages show is already
+   committed in `kg/core/*.jsonl`, and the marks, grades and links in `kg/themes/` and `kg/groups/`.
+   The mirror is needed only to re-parse a book or add a new one with `scripts/parse_<book>.py`.
+
+4. **Add or extend a book.** Parse it into `kg/core/`, register it in `scripts/book_marks.py` and
+   `scripts/export_viz.py`, then mark and grade it in waves. `docs/astra-brief.md` is the full
+   method: the marking briefs, blind packets with hidden controls (`scripts/make_sangam_packets.py`),
+   scoring (`scripts/score_sangam_grades.py`), the publication rules, and `docs/astra-progress.md`
+   logs every wave as a worked example.
+
+5. **Rebuild the graph and the pages**, in this order:
+
+   ```bash
+   python3 -I scripts/merge_sangam_grades.py
+   python3 -I scripts/build_group_graphs.py
+   python3 -I scripts/export_viz.py
+   python3 -I site/nilai/v4/validate_chapters.py
+   python3 -I site/nilai/v4/build.py
+   python3 -I scripts/gen_report.py
+   python3 -I scripts/build_publish.py
+   python3 -I -m http.server 8821 --bind 127.0.0.1 --directory public
+   ```
+
+   Then open `http://localhost:8821/`. `pdf_review.py` alone needs the hash-pinned package in
+   `requirements.txt`.
+
 ## Terms of use & corpus setup
 
 This repository (private since 30 November 2026) contains the **crawler/extraction scripts, catalog metadata, knowledge graph (`kg/`), and Nilai bilingual explorer (`site/`)**, which reference and link across works using brief verbatim quotes.

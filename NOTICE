@@ -1,0 +1,44 @@
+Tamil Literary Knowledge Graph (cosci_tamil_kg): sources and third-party material
+
+Software: MIT (see LICENSE). Project data and writing: CC BY 4.0 (see LICENSE-DATA).
+The material below is not ours and is not relicensed by either file.
+
+TAMIL SOURCE TEXTS
+
+The classical Tamil works in this repository are in the public domain: the Sangam anthologies
+and idylls, the Pathinenkilkanakku, the Tholkappiyam, the five great and five minor epics, the
+Thirumurai, the Divya Prabandham, Tirumanthiram, Thiruppugazh, the Siddhar songs, Avvaiyar,
+Vallalar's Thiruvarutpa and Bharathiyar's poetry.
+
+The verse text in `kg/core/*.jsonl` was parsed from the electronic editions of Project Madurai
+(https://www.projectmadurai.org/). The Project Madurai file numbers (pmuniNNNN) for each book
+are named in its parser (`scripts/parse_*.py`, `scripts/build_*_core.py`) and its ingest report
+in `docs/ingest/`. Many records also carry the file number in a `source` field. Project
+Madurai's files carry the notice "You are welcome to freely distribute
+this file, provided this header page is kept intact." This repository does not redistribute
+those files; it holds parsed verse text with its source reference. Anyone redistributing
+Project Madurai files themselves must keep their header pages. Credit Project Madurai when
+reusing the verse text.
+
+Line repairs to the Sangam texts were checked against the Tamil Virtual Academy
+(tamilvu.org) text and sangamtamil.com. Only the Tamil readings were used, and every repair is
+logged with its authority in `kg/core/*_repairs.jsonl`. No translation from either site is
+included.
+
+PUBLIC-DOMAIN COMMENTARY AND TRANSLATION
+
+Parimelazhagar and Manakkudavar (commentaries on the Tirukkural), Arumuga Navalar, and G. U.
+Pope's English translations of the Tirukkural and the Naladiyar are in the public domain and
+are quoted in places.
+
+MATERIAL NOT INCLUDED
+
+Modern commentaries and translations still in copyright are not distributed here: Kalaignar
+(M. Karunanidhi) on the Tirukkural; V. Mahadeva Mudaliar and Sundara Shanmuganar on the
+Naladiyar, Nalvazhi and Thirumurugaatruppadai; and George L. Hart's translations. The project's
+own English paraphrases of their positions remain; their wording does not. A git clean filter
+(`scripts/git_strip_modern_commentary.py`) blanks such quotations in committed files.
+
+The Project Madurai mirror (`data/raw/`, `data/text/`, `data/pdf_text/`) is not in this
+repository. Fetch it yourself with `scripts/crawl.py` and `scripts/extract.py`; see README,
+"Set it up yourself".
