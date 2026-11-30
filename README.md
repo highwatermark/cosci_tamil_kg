@@ -48,9 +48,9 @@ The sections below record how the corpus and the early graph were built.
 
 ## Terms of use & corpus setup
 
-This private repository contains the **crawler/extraction scripts, catalog metadata, knowledge graph (`kg/`), and Nilai bilingual explorer (`site/`)**, which reference and link across works using brief verbatim quotes.
+This public repository contains the **crawler/extraction scripts, catalog metadata, knowledge graph (`kg/`), and Nilai bilingual explorer (`site/`)**, which reference and link across works using brief verbatim quotes.
 
-Full source texts (`data/raw/`, `data/text/`, and `data/pdf_text/`) are intentionally **excluded and gitignored** here because Project Madurai includes both public-domain classical works and modern contributions/translations hosted with author consent given specifically to Project Madurai.
+Full source texts (`data/raw/`, `data/text/`, and `data/pdf_text/`) are **excluded and gitignored** from the current tree because Project Madurai includes both public-domain classical works and modern contributions/translations hosted with author consent given specifically to Project Madurai.
 
 To rebuild the local text corpus yourself:
 
@@ -95,7 +95,7 @@ The clean filter empties private editorial gloss lists in committed Siddhar core
 
   A fresh clone checks out the blanked copies, so the builders there see empty quotations
   for these commentators until they are rebuilt from the re-fetched sources.
-- Earlier commits still contain these texts; history has not been rewritten.
+- **Known issue:** commits before `e6f4f6d` still contain the full mirror (`data/raw/`, `data/text/`), including these commentaries, and commits before the clean filter contain unblanked quotations in `kg/core/commentaries.jsonl`. History has not been rewritten yet.
 
 ## Layout
 
