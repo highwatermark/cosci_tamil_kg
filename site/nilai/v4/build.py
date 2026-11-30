@@ -150,10 +150,10 @@ active_groups = {g for g, _, _ in constellation_books}
 GROUP_ORDER = [g for g in GROUP_ORDER if g in active_groups]
 TA = json.loads((HERE / 'story_ta.json').read_text(encoding='utf-8'))
 UI = TA['ui']
-GROUP_LABEL = {'devotional': 'devotional', 'ethics': 'ethics', 'kilkanakku_akam': 'Kilkanakku akam',
+GROUP_LABEL = {'devotional': 'Devotional', 'ethics': 'Ethics', 'kilkanakku_akam': 'Kilkanakku akam',
                'ettuthogai_akam': 'Ettuthogai akam', 'ettuthogai_puram': 'Ettuthogai puram',
-               'ettuthogai_devotional': 'Paripadal', 'pattupattu': 'Pattuppattu', 'epics_minor': 'minor epics',
-               'epics_great': 'great epics', 'thirumurai': 'Thirumurai', 'prabandham': 'Divya Prabandham',
+               'ettuthogai_devotional': 'Paripadal', 'pattupattu': 'Pattuppattu', 'epics_minor': 'Minor epics',
+               'epics_great': 'Great epics', 'thirumurai': 'Thirumurai', 'prabandham': 'Divya Prabandham',
                'modern': 'Vallalar and Bharathiyar', 'grammar': 'Grammar'}
 group_labels_ta = TA['groups'] | {'grammar': 'இலக்கணம்'}
 GROUP_INK = {'thirumurai': '#613d63', 'prabandham': '#2c5369', 'modern': '#705025'}
@@ -690,8 +690,9 @@ g0_en = '%d books. %s verses.' % (N_BOOKS, '{:,}'.format(N_VERSES))
 g0_ta = UI['g0_big'] % (N_BOOKS, '{:,}'.format(N_VERSES))
 if frame_books:
     units = sum(n for _, _, n in frame_books)
-    g0_en = f'{N_BOOKS} literary books. {N_VERSES:,} verses. {units:,} grammar units.'
-    g0_ta = f'{N_BOOKS} இலக்கிய நூல்கள். {N_VERSES:,} பாடல்கள். {units:,} இலக்கணப் பதிவுகள்.'
+    # the Tholkappiyam counts as a book, as in the stats below
+    g0_en = f'{N_BOOKS + len(frame_books)} books. {N_VERSES:,} literary verses. {units:,} grammar verses.'
+    g0_ta = f'{N_BOOKS + len(frame_books)} நூல்கள். {N_VERSES:,} இலக்கியப் பாடல்கள். {units:,} இலக்கண நூற்பாக்கள்.'
 # the whole graph in six numbers, read from the group index and the all-period pair matrix
 _pairs = json.load(open(KG / 'groups' / 'bridges_summary.json', encoding='utf-8'))['pairs']
 _all_links = sum(p['links'] for p in _pairs.values())
