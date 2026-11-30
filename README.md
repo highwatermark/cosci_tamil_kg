@@ -48,7 +48,7 @@ The sections below record how the corpus and the early graph were built.
 
 ## Terms of use & corpus setup
 
-This public repository contains the **crawler/extraction scripts, catalog metadata, knowledge graph (`kg/`), and Nilai bilingual explorer (`site/`)**, which reference and link across works using brief verbatim quotes.
+This repository (private since 30 November 2026) contains the **crawler/extraction scripts, catalog metadata, knowledge graph (`kg/`), and Nilai bilingual explorer (`site/`)**, which reference and link across works using brief verbatim quotes.
 
 Full source texts (`data/raw/`, `data/text/`, and `data/pdf_text/`) are **excluded and gitignored** from the current tree because Project Madurai includes both public-domain classical works and modern contributions/translations hosted with author consent given specifically to Project Madurai.
 
