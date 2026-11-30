@@ -1,4 +1,27 @@
-# Corpus summary: every book marked, graded and bridged
+# Corpus summary
+
+<!-- astra-stage4-current -->
+## Current graph, 29 November 2026 Pacific time (30 November UTC)
+
+The seven-book literary phase closed at Wave 35-retry, commit `855809a`. The Atlas has **47 literary book entries in 12 groups, 28,008 marking units and 532 shared concepts**. The 18,119 visible links comprise 10,108 from the marking audit and 8,011 from the five older retained graphs. [Literary release verification](../kg/themes/sangam_grading/wave35-retry/verified-release.json) · [Atlas registry](../viz/data_core.js)
+
+| Current measure | Total | Sound | Weak | Forced | Wrong | Sound rate |
+|---|---:|---:|---:|---:|---:|---:|
+| All marking proposals in the blind audit | 10,254 | 5,387 | 4,225 | 603 | 39 | 52.5% |
+| All visible literary links | 18,119 | 10,709 | 6,437 | 915 | 58 | 59.1% |
+| Visible within-group links | 11,066 | 6,875 | 3,713 | 441 | 37 | 62.1% |
+| Visible cross-group links | 7,053 | 3,834 | 2,724 | 474 | 21 | 54.4% |
+
+The audit retains 146 later proposals that the publication rules withheld. The graph gained 7,402 literary units and 3,172 visible links over the corrected Stage 0 baseline. The seven added books account for 2,928 sound proposals among 3,318 audited. The separate owner queue has 86 entries, including 12 from the unsuccessful first Wave 35 attempt. [Merged audit](../kg/groups/all_link_audit.json) · [Group matrix](../kg/groups/bridges_summary.json) · [Queue](../kg/themes/sangam_grading/contested/queue.json) · [Stage 0 baseline](astra-progress.md#engineering-baseline)
+
+Tholkappiyam closed at `5d760c7`, adding 1,603 grammar units in 76 chapters. The three readers agreed on 37,439 of 41,678 field values. Of the agreed values, 32,648 are explicit nulls or empty sets and 4,791 are nonempty. The separate frame queue holds the 4,239 disagreements. The Atlas displays the Tamil and edition citation for every unit. All 1,603 English readings were withheld because their wording differed. The complete grammar contributes zero literary links. [Stage 4 grammar figures](song-wave-report.md#tholkappiyam) · [Final verification](../kg/themes/sangam_grading/wave38/verified-release.json)
+
+The November 29 scope defers Thevaram, Thirukkovaiyar, Periya Puranam, the remaining genres and the census. Thevaram, Thirukkovaiyar and Periya Puranam have parsed records and zero marked units. The counts above describe the selected literary corpus. [Scope and exclusions](astra-brief.md#9-will-this-complete-the-tamil-corpus)
+<!-- end astra-stage4-current -->
+
+## Historical snapshot after Wave 6, 27 November 2026
+
+**Corpus summary: every book marked, graded and bridged**
 
 State on 2026-11-27, after wave 6. Every book in the corpus is marked (kg/themes/<book>/ch*.json),
 registered in scripts/book_marks.py and graded blind (kg/themes/sangam_grading/). This page is the
@@ -14,7 +37,7 @@ python3 -I scripts/export_viz.py            # viz/data_core.js, viz/data_<group>
 No translation or commentary text is stored. Verses carry the Tamil original (public domain) and the
 marking agent's own readings.
 
-## Counts
+### Counts
 
 40 books in nine groups (docs/corpus-groups.md), 20,606 verses or reading units, 14,947 links in the
 explorer (6,936 from the marking pass, 8,011 from the five kept graphs), 354 shared concepts.
@@ -46,7 +69,7 @@ existing agandhai). No existing id was renamed. 92 verse marks in 25 chapter fil
 the kept id and the redundant declarations dropped; `book_marks.py check` passes for every
 registered book, and naladiyar_marks.py and chapter_marks.py pass for the Naladiyar and Kural.
 
-## Grades
+### Grades
 
 6,916 of the 6,936 proposed links were graded blind (20 in Paripadal and Pattupattu were in no
 packet). Where graders differed the strictest grade is kept; every grade is recorded with its run,
@@ -60,7 +83,7 @@ grader and model.
 sound/not sound 0.59. Against the 828 hidden calibration links of known grade, graders were exact
 65.6% of the time, stricter 181 times and more lenient 104. `teaches` was failed on 3,012 links.
 
-### By group (links proposed from the group's books)
+#### By group (links proposed from the group's books)
 
 | Group | Links | Sound % | Agreement (exact %, kappa sound) | Calibration exact % |
 |---|---|---|---|---|
@@ -73,7 +96,7 @@ sound/not sound 0.59. Against the 828 hidden calibration links of known grade, g
 | Great epics | 1,897 | 28.8 | 70.6, 0.55 | 54.6 |
 | Minor epics | 1,493 | 15.6 | 72.9, 0.69 | 54.3 |
 
-### By book
+#### By book
 
 | Book | Group | Ch. | Verses | Links | Sound | Sound % | Graded twice | Exact % | Kappa | Marker |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -116,7 +139,7 @@ sound/not sound 0.59. Against the 828 hidden calibration links of known grade, g
 Per-book calibration is in kg/groups/all_link_audit.json (`by_book`); it counts the calibration links
 in the packets that held the book's links, so neighbouring books share packets and numbers.
 
-## How the groups connect: the bridge matrix
+### How the groups connect: the bridge matrix
 
 Sound links over graded links, both directions, for every pair of groups (kg/groups/bridges_summary.json;
 the explorer's Bridges view draws the same matrix and lists the links of any cell). The diagonal, in
@@ -153,7 +176,7 @@ What the matrix says:
   karma and renunciation to the Siddhars and Naladiyar is weak (15% and 22%); Murugan across
   Paripadal, Pattupattu and the Thiruppugazh is thin (Paripadal to devotional 5 of 15, Pattupattu 1).
 
-## Models and cost
+### Models and cost
 
 - Marking: Opus for every book except wave 6's last stretch: Civaka Cintamani chapters 102-133,
   Soolamani, Naga Kumara, Udayana Kumara and Yasodhara Kaviyam were marked by Sonnet (wave 6 was
@@ -170,7 +193,7 @@ What the matrix says:
   figures, for the earlier Kural link pass (about 1.2 million tokens per 443 links audited). Grading
   packets: 11 runs, 183 g1 packets and 34 g2 packets.
 
-## Known weak spots
+### Known weak spots
 
 - **The Jain epics (wave 6).** 303 of 2,242 links sound (13.5%; the Opus spot-check gave 16%);
   the Sonnet grader failed `teaches` on 1,534 and `gains` on 977 of 1,217 bridges. Soolamani 9%, Udayana Kumara 7%,

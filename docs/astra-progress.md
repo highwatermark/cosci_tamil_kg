@@ -1,14 +1,14 @@
 # Astra progress
 
-## Resume
+## Completion
 
-wave38 passed the grammar calibration gate and release checks. Tholkappiyam now has 1,603/1,603 frame units in 76/76 chapters, with 37,439 published and 4,239 withheld fields across accepted waves. The Atlas has 28,008 literary units and 18,119 literary links. The literary queue holds 86 pairs. The frame queue holds 4,239 unit/field entries, including 1,674 from this wave. [Release verification](../kg/themes/sangam_grading/wave38/verified-release.json) · [Browser checks](../kg/themes/sangam_grading/wave38/browser/checks.json)
+**Stage 4 is complete. Work stopped at the owner’s November 29 scope boundary.** The sealed Tholkappiyam pilot was committed as `4f64284`, Wave 37 as `46fa118` and Wave 38 as `5d760c7`. The Atlas has all 1,603 grammar units in 76 chapters, alongside 28,008 literary units and 18,119 literary links. The three readers agreed on 37,439 grammar field values. The frame queue records the other 4,239. The literary queue contains 86 pairs. [Stage 4 report](song-wave-report.md) · [Corpus summary](corpus-summary.md) · [Owner’s stopping point](astra-brief.md#23-order-of-work)
 
-All 76 grammar chapters are accepted. Commit this release before writing the Stage 4 report and updating the corpus summary. [Owner’s grammar rule](astra-brief.md#4-models-and-the-quality-bar)
+The final Chrome run passed all 280 applicable checks across the seven literary additions and the grammar. Four checks were inapplicable. All 69 repository tests passed. The completed report records the initial Arutpa URL failures and their fresh-session repeat. [Final Atlas check](song-wave-report.md#final-atlas-check) · [Browser evidence](report/stage4-check/checks.json)
 
 ## Book ledger
 
-“Units” counts the literary units a marker receives. A pathigam or decade can contain multiple printed verses. The grammar has its own frame-tagging pilot and contributes no literary verse nodes. Marked and grades in this table count accepted Astra waves. The dash means there are no graded proposals yet.
+For literary books, “Units” counts the texts a marker receives. A pathigam or decade can contain multiple printed verses. The Tholkappiyam row counts grammar units with a published three-reader field record. “Sound” is the percentage of proposed literary links graded sound across each book’s accepted waves. A dash means the book has no graded literary proposals.
 
 | Book | Units | Marked | Chapters done / total | Proposals | Sound | Last wave |
 |---|---:|---:|---:|---:|---:|---|
@@ -1769,5 +1769,5 @@ The 10 readings below are stratified by source position. A marker sample quotes 
 | `tholkappiyam:porul:9:37` | 73 | 11 / 10 | 4578–4579 | Marker sample · reading withheld | ஒருத்தல் applies to males of the புல்வாய், tiger, உழை, மரை and கவரி, as well as the கரா crocodile. |
 | `tholkappiyam:porul:9:112` | 76 | 26 / 4 | 4811–4838 | Marker sample · reading withheld | The techniques of a treatise include ordering and dividing its subject, reasoning between what has been said and what remains unstated, weighing rival positions, and assigning further cases to their kind after careful examination. |
 
-All 76 grammar chapters are accepted. Commit this release before writing the Stage 4 report and updating the corpus summary.
+All 76 grammar chapters were accepted in `5d760c7`. The Stage 4 report and final Atlas check followed this commit. [Stage 4 report](song-wave-report.md) · [Final browser results](report/stage4-check/checks.json)
 <!-- end frame-release wave38 -->
