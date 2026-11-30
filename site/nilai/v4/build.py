@@ -131,7 +131,7 @@ N_VERSES = sum(b[2] for b in BOOKS)
 frame_books = [('grammar', book, n) for book, n in index.get('grammar', {}).get('frame_units_by_book', {}).items() if n]
 SOUND = [x for x in bridges if x['grade'] == 'sound']
 N_SOUND = len(SOUND)
-FMT = {'books': N_BOOKS, 'sound': '{:,}'.format(N_SOUND), 'verses': '{:,}'.format(N_VERSES)}
+FMT = {'books': N_BOOKS + len(frame_books), 'sound': '{:,}'.format(N_SOUND), 'verses': '{:,}'.format(N_VERSES)}
 N_CH_VERSES = sum(len(ch['verses']) for ch in CH)
 N_CH_BOOKS = len({v['book'] for ch in CH for v in ch['verses']})
 N_CH_GROUPS = len({v['group'] for ch in CH for v in ch['verses']})
@@ -712,7 +712,8 @@ G0_STATS = [
      '%s / %s' % (_f(_ff.get('published', 0)), _f(_ff.get('withheld', 0)))),
     ('Links, all graded', 'மதிப்பிட்ட இணைப்புகள்',
      '%s, of which %s sound' % (_f(_all_links), _f(_all_sound)), '%s; %s நிலைத்தவை' % (_f(_all_links), _f(_all_sound))),
-    ('Links between groups', 'தொகுதிகளிடை இணைப்புகள்', _f(_cross), _f(_cross)),
+    ('Links between groups', 'தொகுதிகளிடை இணைப்புகள்', '%s, of which %s sound' % (_f(_cross), _f(N_SOUND)),
+     '%s; %s நிலைத்தவை' % (_f(_cross), _f(N_SOUND))),
 ]
 # rows 2 and 3 repeat the card's headline; a phone drops them so the rest fits beside the graph
 g0_stats = '<dl class="stats">%s</dl>' % ''.join(
@@ -730,7 +731,7 @@ cards += [
      % (X(E(OP['G0']['kick']), E(TO['G0']['kick'])), X(E(g0_en), E(g0_ta)),
         X(E(OP['G0']['body']), E(TO['G0']['body'])), g0_stats)),
     ('<article class="card" data-beat="G1"><p class="kick">%s</p><p class="big">%s</p><p class="rd">%s</p></article>'
-     % (X(E(OP['G1']['kick']), E(TO['G1']['kick'])), X('%s links that held.' % '{:,}'.format(N_SOUND), E(UI['g1_big'] % '{:,}'.format(N_SOUND))),
+     % (X(E(OP['G1']['kick']), E(TO['G1']['kick'])), X('%s links between groups that held.' % '{:,}'.format(N_SOUND), E(UI['g1_big'] % '{:,}'.format(N_SOUND))),
         X(E(OP['G1']['body']), E(TO['G1']['body'])))),
     ('<article class="card" data-beat="G2"><p class="kick">%s</p><p class="big">%s</p>'
      '<p class="rd">%s</p><ol class="path two">%s</ol></article>'
