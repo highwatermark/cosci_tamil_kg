@@ -97,8 +97,8 @@
     },
     "grader_models": {
      "gpt-6.2-astra": 31,
-     "gemini-4-neon-high": 312,
-     "claude-opus-5-5": 281
+     "gemini-4-neon-high": 316,
+     "claude-opus-5-5": 285
     }
    }
   },
@@ -61438,7 +61438,7 @@
    "b": "tirumanthiram:270",
    "type": "agrees",
    "grade": "sound",
-   "graders": 4,
+   "graders": 6,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
@@ -61501,13 +61501,39 @@
      "packet": 3,
      "order": 13,
      "reason": "Both texts affirm the identity of love and Sivam: Tirumanthiram 270 rejects the ignorant view that they are two (அன்பு சிவம் இரண்டு என்பர் அறிவிலார்) and states that those who know love itself is Siva abide as love-Siva (அன்பே சிவமாவது ஆரும் அறிந்தபின் அன்பே சிவமாய் அமர்ந்திருந் தாரே), while Bharathi 8.39–42 quotes the Buddha as declaring அன்பு சிவம் and that all worldly sorrow passes away in love (உல கத்துயர் யாவையும் அன்பினிற் போகும் என்றே... புத்தன் மொழி) before claiming those words as the mother's speech (எங்கள் அன்னை மொழி). The note respects the nested speaker attribution in Bharathi 8 and Teaches accurately distinguishes the two consequences of the shared proposition."
+    },
+    {
+     "run": "wave38",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 9,
+     "order": 1,
+     "reason": "Bharathi's lines 39–42 state the specific identity 'அன்பு சிவம்' and add 'உலகத்துயர் யாவையும் அன்பினிற் போகும்'. They attribute both to the Buddha ('மொழிந்து ... புத்தன் மொழி') and then call that speech the mother's. Tirumular states the same identity: 'அன்பே சிவமாவது', set against the ignorant who say 'அன்பு சிவம் இரண்டு'. He ends with knowers who 'அன்பே சிவமாய் அமர்ந்திருந்தாரே'. The shared claim is exact, and the Teaches sentence correctly contrasts two emphases: love dispelling the world's sorrow, and knowers abiding as love-that-is-Siva."
+    },
+    {
+     "run": "wave38",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 9,
+     "order": 1,
+     "reason": "Bharathi's lines 39–42 put the saying அன்பு சிவம் and உலகத் துயர் யாவையும் அன்பினிற் போகும் in the Buddha's mouth (மொழிந்து ... புத்தன், noting the text reads மொழிந்து rather than மொழிந்த) and endorse it as எங்கள் அன்னை மொழி. Tirumanthiram 270 rejects the ignorant claim that அன்பு சிவம் இரண்டு and affirms that those who know அன்பே சிவமாவது rest as அன்பே சிவமாய் அமர்ந்திருந்தாரே. Both texts make the same specific identity claim, and the pairing accurately distinguishes Bharathi's link between love and the passing of worldly sorrow from Tirumular's depiction of abiding as love-Sivam."
     }
    ],
    "reasons": [
     "Bharathi's 'அன்பு சிவம்' is given to the Buddha ('முன்பு மொழிந்துல காண்டதோர் புத்தன் மொழி') and identifies love with Sivam. This matches Tirumular's 'அன்பே சிவமாவது'. The consequences differ: the saying has the world's sorrows pass through love ('உலகத் துயர் யாவையும் அன்பினிற் போகும்'), while Tirumular's knowers come to 'அன்பே சிவமாய் அமர்ந்திருந் தாரே'. The Teaches captures this outward-social versus contemplative difference.",
     "Tirumanthiram 270 rejects the ignorant view that love and Siva are two (அன்பு சிவம் இரண்டு என்பர் அறிவிலார்) and affirms their identity, saying those who realize it abide as love that is Siva (அன்பே சிவமாவது ஆரும் அறிந்தபின் அன்பே சிவமாய் அமர்ந்திருந் தாரே). Bharathi 8.39–42 quotes the Buddha's saying that love is Sivam and that all worldly sorrow passes away through love (அன்பு சிவம்உல கத்துயர் யாவையும் அன்பினிற் போகும் என்றே ... மொழிந்துல காண்டதோர் புத்தன்) and claims it as the Mother's own speech (மொழி எங்கள் அன்னை மொழி). Both state the same proposition, the reported attribution is accurately tracked, and Teaches cleanly contrasts the two consequences attached to it.",
     "The same proposition and wording appear at both ends. Bharathi's quotation closed by என்றே, அன்பு சிவம் உலகத் துயர் யாவையும் அன்பினிற் போகும், is attributed to புத்தன் மொழி. Tirumular affirms அன்பே சிவமாவது against those who say அன்பு சிவம் இரண்டு. The Teaches correctly distinguishes consequences: Bharathi's saying has sorrow pass away through love, while Tirumular has the knowers abide as love (அமர்ந்திருந் தாரே). In the Buddha's mouth சிவம் could also be read as 'the auspicious', which would soften the identity with Siva, but the shared wording sustains the agreement.",
-    "Both texts affirm the identity of love and Sivam: Tirumanthiram 270 rejects the ignorant view that they are two (அன்பு சிவம் இரண்டு என்பர் அறிவிலார்) and states that those who know love itself is Siva abide as love-Siva (அன்பே சிவமாவது ஆரும் அறிந்தபின் அன்பே சிவமாய் அமர்ந்திருந் தாரே), while Bharathi 8.39–42 quotes the Buddha as declaring அன்பு சிவம் and that all worldly sorrow passes away in love (உல கத்துயர் யாவையும் அன்பினிற் போகும் என்றே... புத்தன் மொழி) before claiming those words as the mother's speech (எங்கள் அன்னை மொழி). The note respects the nested speaker attribution in Bharathi 8 and Teaches accurately distinguishes the two consequences of the shared proposition."
+    "Both texts affirm the identity of love and Sivam: Tirumanthiram 270 rejects the ignorant view that they are two (அன்பு சிவம் இரண்டு என்பர் அறிவிலார்) and states that those who know love itself is Siva abide as love-Siva (அன்பே சிவமாவது ஆரும் அறிந்தபின் அன்பே சிவமாய் அமர்ந்திருந் தாரே), while Bharathi 8.39–42 quotes the Buddha as declaring அன்பு சிவம் and that all worldly sorrow passes away in love (உல கத்துயர் யாவையும் அன்பினிற் போகும் என்றே... புத்தன் மொழி) before claiming those words as the mother's speech (எங்கள் அன்னை மொழி). The note respects the nested speaker attribution in Bharathi 8 and Teaches accurately distinguishes the two consequences of the shared proposition.",
+    "Bharathi's lines 39–42 state the specific identity 'அன்பு சிவம்' and add 'உலகத்துயர் யாவையும் அன்பினிற் போகும்'. They attribute both to the Buddha ('மொழிந்து ... புத்தன் மொழி') and then call that speech the mother's. Tirumular states the same identity: 'அன்பே சிவமாவது', set against the ignorant who say 'அன்பு சிவம் இரண்டு'. He ends with knowers who 'அன்பே சிவமாய் அமர்ந்திருந்தாரே'. The shared claim is exact, and the Teaches sentence correctly contrasts two emphases: love dispelling the world's sorrow, and knowers abiding as love-that-is-Siva.",
+    "Bharathi's lines 39–42 put the saying அன்பு சிவம் and உலகத் துயர் யாவையும் அன்பினிற் போகும் in the Buddha's mouth (மொழிந்து ... புத்தன், noting the text reads மொழிந்து rather than மொழிந்த) and endorse it as எங்கள் அன்னை மொழி. Tirumanthiram 270 rejects the ignorant claim that அன்பு சிவம் இரண்டு and affirms that those who know அன்பே சிவமாவது rest as அன்பே சிவமாய் அமர்ந்திருந்தாரே. Both texts make the same specific identity claim, and the pairing accurately distinguishes Bharathi's link between love and the passing of worldly sorrow from Tirumular's depiction of abiding as love-Sivam."
    ],
    "publication": "published",
    "proposal": {
@@ -62121,12 +62147,12 @@
    "b": "kural:765",
    "type": "same_image",
    "grade": "weak",
-   "graders": 8,
+   "graders": 10,
    "disagree": false,
    "better_type": null,
    "teaches_holds": false,
    "reason": "Death appears in both: in the Kural as the aggressor (கூற்றுடன்று மேல்வரினும் கூடி எதிர்நிற்கும்), and in Bharathi as the one afraid (காலனும் அஞ்சக் கலக்கும் மராட்டர்). The fearful-Death hyperbole is stock heroic praise, and the Teaches only restates each side. It also misses that the song's real counterpart to கூடி is சேர்ந்ததைக் காப்பது காணீர் (39). Singling out one contingent does not show what the image's changed role reveals.",
-   "text_issue": "bharathi:desiya:14 line 10: மாணங்க்கப் is corrupt; it does not bear on the link. | bharathi:desiya:14 line 10 மாணங்க்கப் is uncertain. It does not bear on the link. | Bharathi 14 line 10 மாணங்க்கப் is uncertain, but the link does not depend on it. | Line 10 மாணங்க்கப் is garbled, but the link does not depend on it. | bharathi:desiya:14 line 10 contains an uncertain/corrupt form (மாணங்க்கப்), though the link does not depend on that line.",
+   "text_issue": "bharathi:desiya:14 line 10: மாணங்க்கப் is corrupt; it does not bear on the link. | bharathi:desiya:14 line 10 மாணங்க்கப் is uncertain. It does not bear on the link. | Bharathi 14 line 10 மாணங்க்கப் is uncertain, but the link does not depend on it. | Line 10 மாணங்க்கப் is garbled, but the link does not depend on it. | bharathi:desiya:14 line 10 contains an uncertain/corrupt form (மாணங்க்கப்), though the link does not depend on that line. | The Bharathi text has evident corruptions. மாணங்க்கப் (10) is doubtful, and ஓட்டிய ரோடு (27) is probably ஒட்டியரோடு (Oriyas). பொனகர் (29) is likely பொன்னகர், and நம்பற்க் (17) is likely நம்புதற்கு. None of these affects lines 28 or 39. | In bharathi:desiya:14, line 10 prints malformed மாணங்க்கப், line 17 splits நம்பற்குரியர் as நம்பற்க் குரியர், and line 29 prints பொனகர்த் (likely for பொன்னகர்த்); lines 27–28 and kural:765 are intact.",
    "chapter": 13,
    "book": "bharathi",
    "target_book": "kural",
@@ -62235,6 +62261,32 @@
      "order": 4,
      "reason": "The note accurately reads both texts' martial invocation of Death: கூற்றுடன்று மேல்வரினும் கூடி எதிர்நிற்கும் in Kural 765 and காலனும் அஞ்சக் கலக்கும் மராட்டர் in lines 27-28. However, making Yama fear a warrior is a stock Tamil martial hyperbole occupying a brief regional epithet within a 42-line flag song, and teaches simply paraphrases each text separately rather than naming an insight yielded by the pairing.",
      "text_issue": "bharathi:desiya:14 line 10 contains an uncertain/corrupt form (மாணங்க்கப்), though the link does not depend on that line."
+    },
+    {
+     "run": "wave38",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "agrees",
+     "teaches_holds": false,
+     "packet": 17,
+     "order": 1,
+     "reason": "The Death figure is real in both: in the Kural, Death rages against the army (கூற்றுடன்று மேல்வரினும்). Bharathi's hyperbole about Marathas in battle (காலனும் அஞ்சக் கலக்கும் மராட்டர், 28) is a stock heroic topos, it applies to one contingent only, and it reverses the Kural's scene, so the image is not distinctive enough to carry a same_image pairing. The stronger link is the claim both make about united resistance: the Kural's கூடி எதிர்நிற்கும் matches Bharathi's ranks standing அணியணி யாயவர் நிற்கும் (19), ready to give நல்லுயிர் ஈந்தும் (18), and together guarding the flag, சேர்ந்ததைக் காப்பது காணீர் (39). The note and Teaches miss this and only restate the Death motif.",
+     "text_issue": "The Bharathi text has evident corruptions. மாணங்க்கப் (10) is doubtful, and ஓட்டிய ரோடு (27) is probably ஒட்டியரோடு (Oriyas). பொனகர் (29) is likely பொன்னகர், and நம்பற்க் (17) is likely நம்புதற்கு. None of these affects lines 28 or 39."
+    },
+    {
+     "run": "wave38",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": null,
+     "teaches_holds": false,
+     "packet": 17,
+     "order": 1,
+     "reason": "Both passages accurately invoke Death in a martial setting: Kural 765 defines an army by its strength to stand together even if Death rages upon it (கூற்றுடன்று மேல்வரினும் கூடி எதிர்நிற்கும்), and Bharathi 14.28 describes the Marathas as terrifying even Death in battle (காலனும் அஞ்சக் கலக்கும் மராட்டர்). However, using Death as a foil for martial prowess—with different terms, கூற்று and காலன்—is a stock heroic hyperbole rather than a distinctive shared image, and in Bharathi's 42-line flag poem it is only a passing epithet for one regional group. The Teaches sentence merely restates both passages side by side without delivering a specific insight from the pairing.",
+     "text_issue": "In bharathi:desiya:14, line 10 prints malformed மாணங்க்கப், line 17 splits நம்பற்குரியர் as நம்பற்க் குரியர், and line 29 prints பொனகர்த் (likely for பொன்னகர்த்); lines 27–28 and kural:765 are intact."
     }
    ],
    "reasons": [
@@ -62245,7 +62297,9 @@
     "Death in battle appears in both texts, as \"கூற்றுடன்று மேல்வரினும் கூடி எதிர்நிற்கும்\" in the Kural and \"காலனும் அஞ்சக் கலக்கும் மராட்டர்\" in Bharathi. This is a common martial hyperbole, and the two texts give it different roles: Death attacks the army in one and fears a contingent in the other. Teaches only restates each passage and does not draw out what the change shows. The Kural's point about acting together, \"கூடி\", corresponds more closely to Bharathi's \"சேர்ந்ததைக் காப்பது காணீர்\" (line 39), which the note does not use.",
     "Both texts mention Death in battle—Kural 765 tests an army's collective steadiness against advancing Death (கூற்றுடன்று மேல்வரினும் கூடி எதிர்நிற்கும்), while Bharathi 14.27-28 characterizes the Marathas as making Death afraid (போரில் காலனும் அஞ்சக் கலக்கும் மராட்டர்). However, Death as a measure of martial fierceness is a conventional heroic hyperbole, and in Bharathi 14 it appears only as a brief epithet within a regional catalogue rather than a developed image interacting with the Kural's focus on unity. The Teaches statement merely paraphrases each verse's literal content side by side without establishing a substantive comparative gain.",
     "The Kural's point is collective resistance: கூற்றுடன்று மேல்வரினும் கூடி எதிர்நிற்கும். Bharathi's காலனும் அஞ்சக் கலக்கும் மராட்டர் is a stock heroic hyperbole about one contingent's ferocity, and it reverses who fears whom. The closer parallel to கூடி would be சேர்ந்ததைக் காப்பது காணீர் (39), which the link does not use. The teaches sentence only describes each end.",
-    "The note accurately reads both texts' martial invocation of Death: கூற்றுடன்று மேல்வரினும் கூடி எதிர்நிற்கும் in Kural 765 and காலனும் அஞ்சக் கலக்கும் மராட்டர் in lines 27-28. However, making Yama fear a warrior is a stock Tamil martial hyperbole occupying a brief regional epithet within a 42-line flag song, and teaches simply paraphrases each text separately rather than naming an insight yielded by the pairing."
+    "The note accurately reads both texts' martial invocation of Death: கூற்றுடன்று மேல்வரினும் கூடி எதிர்நிற்கும் in Kural 765 and காலனும் அஞ்சக் கலக்கும் மராட்டர் in lines 27-28. However, making Yama fear a warrior is a stock Tamil martial hyperbole occupying a brief regional epithet within a 42-line flag song, and teaches simply paraphrases each text separately rather than naming an insight yielded by the pairing.",
+    "The Death figure is real in both: in the Kural, Death rages against the army (கூற்றுடன்று மேல்வரினும்). Bharathi's hyperbole about Marathas in battle (காலனும் அஞ்சக் கலக்கும் மராட்டர், 28) is a stock heroic topos, it applies to one contingent only, and it reverses the Kural's scene, so the image is not distinctive enough to carry a same_image pairing. The stronger link is the claim both make about united resistance: the Kural's கூடி எதிர்நிற்கும் matches Bharathi's ranks standing அணியணி யாயவர் நிற்கும் (19), ready to give நல்லுயிர் ஈந்தும் (18), and together guarding the flag, சேர்ந்ததைக் காப்பது காணீர் (39). The note and Teaches miss this and only restate the Death motif.",
+    "Both passages accurately invoke Death in a martial setting: Kural 765 defines an army by its strength to stand together even if Death rages upon it (கூற்றுடன்று மேல்வரினும் கூடி எதிர்நிற்கும்), and Bharathi 14.28 describes the Marathas as terrifying even Death in battle (காலனும் அஞ்சக் கலக்கும் மராட்டர்). However, using Death as a foil for martial prowess—with different terms, கூற்று and காலன்—is a stock heroic hyperbole rather than a distinctive shared image, and in Bharathi's 42-line flag poem it is only a passing epithet for one regional group. The Teaches sentence merely restates both passages side by side without delivering a specific insight from the pairing."
    ],
    "publication": "rejected",
    "proposal": {
@@ -64094,12 +64148,12 @@
    "b": "arutpa:5021",
    "type": "same_image",
    "grade": "sound",
-   "graders": 8,
+   "graders": 10,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "Both texts use a dog given a seat of honour. In Bharathi a contemptuous speaker uses it as an absurdity to deny his listener, குப்பை விரும்பும் நாய்க்கே அடிமை கொற்றத் தவிசு முண்டோ?. In the Arutpa grace actually performs it, நாய்க்குத் தவிசிட் டொருபொன் முடியும் ... நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டி. The reversal from 'impossible' to 'done' is what the Teaches identifies.",
-   "text_issue": "Bharathi 34: the speaker's identity as an English official does not appear in the printed lines. The words establish only a speaker who keeps calling his listener அடிமை, and the link does not depend on more. | That the speaker is an English official comes from the marker's edition. The verse supports a hostile speaker of the ruling side (அடிமை; வெள்ளை நிறத்தைக் கண்டால்), and the comparison does not depend on the exact identity. | bharathi:desiya:34 has minor spelling corruptions in unused lines (உடல்பில் in line 18 for உடலில்/உடம்பில்; சிறது in line 30 for சிறிது); arutpa:5021 line 4 ends with a stray trailing incipit/refrain (எனக்கும் உனக்கும்) after the period.",
+   "text_issue": "Bharathi 34: the speaker's identity as an English official does not appear in the printed lines. The words establish only a speaker who keeps calling his listener அடிமை, and the link does not depend on more. | That the speaker is an English official comes from the marker's edition. The verse supports a hostile speaker of the ruling side (அடிமை; வெள்ளை நிறத்தைக் கண்டால்), and the comparison does not depend on the exact identity. | bharathi:desiya:34 has minor spelling corruptions in unused lines (உடல்பில் in line 18 for உடலில்/உடம்பில்; சிறது in line 30 for சிறிது); arutpa:5021 line 4 ends with a stray trailing incipit/refrain (எனக்கும் உனக்கும்) after the period. | The Bharathi text has minor typographical slips (உடல்பில், line 18; சிறது, line 30). Arutpa line 4 ends with a refrain fragment, எனக்கும் உனக்கும். Neither affects the link. | arutpa:5021 line 4 ends with a dangling refrain or catchword fragment ('எனக்கும் உனக்கும்'); bharathi:desiya:34 has minor spelling slips ('உடல்பில்' in line 18 and 'சிறது' in line 30).",
    "chapter": 17,
    "book": "bharathi",
    "target_book": "arutpa",
@@ -64206,6 +64260,32 @@
      "order": 2,
      "reason": "The two poems share the striking, specific image of setting a dog on a seat of honour (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ in 34.15–16 and நாய்க்குத் தவிசிட்டு ... நட்ட நடுவே வைத்தாய் in 5021.3–4). The pairing genuinely teaches a sharp inversion: what the speaker in Bharathi 34 treats as a scornful impossibility is celebrated in Arutpa 5021 as an accomplished act of grace alongside பொன் முடியும் நன்று சூட்டி and கருணை அமுதம் ஊட்டி.",
      "text_issue": "bharathi:desiya:34 has minor spelling corruptions in unused lines (உடல்பில் in line 18 for உடலில்/உடம்பில்; சிறது in line 30 for சிறிது); arutpa:5021 line 4 ends with a stray trailing incipit/refrain (எனக்கும் உனக்கும்) after the period."
+    },
+    {
+     "run": "wave38",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 26,
+     "order": 1,
+     "reason": "Both passages share a distinctive image: a dog given a seat of honour. Bharathi's speaker asks குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ? to call such an appointment absurd. The Arutpa verse has the dancer actually perform it: நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டியே / நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டியே. The pairing is instructive because one poem mocks the enthronement as impossible and the other presents it as an act of grace.",
+     "text_issue": "The Bharathi text has minor typographical slips (உடல்பில், line 18; சிறது, line 30). Arutpa line 4 ends with a refrain fragment, எனக்கும் உனக்கும். Neither affects the link."
+    },
+    {
+     "run": "wave38",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "sound",
+     "better_type": null,
+     "teaches_holds": true,
+     "packet": 26,
+     "order": 1,
+     "reason": "Both passages turn on the distinctive image of seating a dog on a throne or seat of honour (தவிசு). In bharathi:desiya:34, the contemptuous speaker asks rhetorically whether a rubbish-loving dog gets a royal seat (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ ?, lines 15–16) to dismiss the addressee's claim to freedom as absurd, whereas arutpa:5021 celebrates the dancer in the golden hall actually placing the dog on a seat of honour, crowning it, setting it right in the center, and feeding it the nectar of compassion (நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி யே / நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டி யே, lines 3–4). The shared image carries real contrastive weight between scornful exclusion and gracious enthronement, though identifying the speaker of 34 specifically as an official rests on the edition's attribution rather than an explicit title in the verse itself.",
+     "text_issue": "arutpa:5021 line 4 ends with a dangling refrain or catchword fragment ('எனக்கும் உனக்கும்'); bharathi:desiya:34 has minor spelling slips ('உடல்பில்' in line 18 and 'சிறது' in line 30)."
     }
    ],
    "reasons": [
@@ -64216,7 +64296,9 @@
     "The official's sneer \"குப்பை விரும்பும் நாய்க்கே - அடிமை கொற்றத் தவிசு முண்டோ?\" presents a dog on a royal seat as self-evidently absurd. Arutpa describes exactly that act as grace: \"நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி யே நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டி யே\". The figure is distinctive and its work is reversed between the two texts. Teaches accurately states that contrast without claiming more than either verse says.",
     "Both texts hinge on the striking image of a dog placed on a seat of honour (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ in 34.15-16; நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி யே நட்ட நடுவே வைத்தாய் in 5021.3-4). In Bharathi 34 the contemptuous speaker invokes the image as a rhetorical absurdity to deny political sovereignty to his listener, whereas in Arutpa 5021 the poet marvels that the dancer actually performs this enthronement while feeding the dog கருணை அமுதம். The comparison accurately captures both passages and the reversal in the image's work.",
     "Both poems seat a dog on a seat of honour, with the same word: குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ asks whether such a dog gets a royal seat, and நாய்க்குத் தவிசிட் டொருபொன் முடியும் ... நட்ட நடுவே வைத்தாய் has the dancer do exactly that. The official's taunt treats the enthronement as absurd, while the hymn makes it the act of grace, with கருணை அமுதம் ஊட்டி. The teaches states this inversion accurately.",
-    "The two poems share the striking, specific image of setting a dog on a seat of honour (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ in 34.15–16 and நாய்க்குத் தவிசிட்டு ... நட்ட நடுவே வைத்தாய் in 5021.3–4). The pairing genuinely teaches a sharp inversion: what the speaker in Bharathi 34 treats as a scornful impossibility is celebrated in Arutpa 5021 as an accomplished act of grace alongside பொன் முடியும் நன்று சூட்டி and கருணை அமுதம் ஊட்டி."
+    "The two poems share the striking, specific image of setting a dog on a seat of honour (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ in 34.15–16 and நாய்க்குத் தவிசிட்டு ... நட்ட நடுவே வைத்தாய் in 5021.3–4). The pairing genuinely teaches a sharp inversion: what the speaker in Bharathi 34 treats as a scornful impossibility is celebrated in Arutpa 5021 as an accomplished act of grace alongside பொன் முடியும் நன்று சூட்டி and கருணை அமுதம் ஊட்டி.",
+    "Both passages share a distinctive image: a dog given a seat of honour. Bharathi's speaker asks குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ? to call such an appointment absurd. The Arutpa verse has the dancer actually perform it: நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டியே / நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டியே. The pairing is instructive because one poem mocks the enthronement as impossible and the other presents it as an act of grace.",
+    "Both passages turn on the distinctive image of seating a dog on a throne or seat of honour (தவிசு). In bharathi:desiya:34, the contemptuous speaker asks rhetorically whether a rubbish-loving dog gets a royal seat (குப்பை விரும்பும் நாய்க்கே ... கொற்றத் தவிசு முண்டோ ?, lines 15–16) to dismiss the addressee's claim to freedom as absurd, whereas arutpa:5021 celebrates the dancer in the golden hall actually placing the dog on a seat of honour, crowning it, setting it right in the center, and feeding it the nectar of compassion (நாய்க்குத் தவிசிட் டொருபொன் முடியும் நன்று சூட்டி யே / நட்ட நடுவே வைத்தாய் கருணை அமுதம் ஊட்டி யே, lines 3–4). The shared image carries real contrastive weight between scornful exclusion and gracious enthronement, though identifying the speaker of 34 specifically as an official rests on the edition's attribution rather than an explicit title in the verse itself."
    ],
    "publication": "published",
    "proposal": {
@@ -65617,12 +65699,12 @@
    "b": "kural:1033",
    "type": "parallel_domain",
    "grade": "weak",
-   "graders": 10,
+   "graders": 12,
    "disagree": false,
    "better_type": null,
    "teaches_holds": true,
    "reason": "The pairing of plougher and bower is real. The Kural has 'உழுதுண்டு வாழ்வாரே வாழ்வார்' against 'தொழுதுண்டு பின்செல் பவர்'. Bharathi has 'உழுதுவிதைத் தறுப்பாருக் குணவில்லை' against 'பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு'. But Bharathi inverts the Kural's order within one corrupt state, so the same relation is not running in a second domain. 'Parallel domain' misdescribes an overturned norm. The Teaches point about the farmer's labour reaching harvest before 'உணவில்லை' is accurate but thin, and it leaves out the inversion of the bowing figure that gives the pairing its force.",
-   "text_issue": "Bharathi 52 line 23 சிவேரியங்லே is garbled, but the link does not depend on it. | bharathi:desiya:52 has minor text glitches in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), and 38 (புயற்காற்றுங் குறை தன்னில்), none affecting lines 17-20. | The Bharathi text shows damage elsewhere: a stray ஈ in நோக்கினாள்ஈ (line 32), the garbled place name சிவேரியங்லே (line 23) and wording the marker flags as insecure in line 38. Lines 17–20, on which the link rests, are clear. | bharathi:desiya:52 has minor transcription corruptions in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), 33 (வீந்ததுபோல்), and 38 (புயற்காற்றுங் குறை தன்னில்), though lines 17–20 and kural:1033 are intact.",
+   "text_issue": "Bharathi 52 line 23 சிவேரியங்லே is garbled, but the link does not depend on it. | bharathi:desiya:52 has minor text glitches in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), and 38 (புயற்காற்றுங் குறை தன்னில்), none affecting lines 17-20. | The Bharathi text shows damage elsewhere: a stray ஈ in நோக்கினாள்ஈ (line 32), the garbled place name சிவேரியங்லே (line 23) and wording the marker flags as insecure in line 38. Lines 17–20, on which the link rests, are clear. | bharathi:desiya:52 has minor transcription corruptions in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), 33 (வீந்ததுபோல்), and 38 (புயற்காற்றுங் குறை தன்னில்), though lines 17–20 and kural:1033 are intact. | The marker flagged the verse's sense as uncertain. Line 32 has a stray character (நோக்கினாள்ஈ), line 23 looks garbled (சிவேரியங்லே), and line 38 (புயற்காற்றுங் குறை) is insecure. Lines 17–20 are unaffected. | Bharathi 52 contains several apparent print/OCR corruptions outside lines 17–20: சிவேரியங்லே (line 23), a stray ஈ in நோக்கினாள்ஈ (line 32), வீந்ததுபோல் for வீழ்ந்ததுபோல் (line 33), and the garbled phrase புயற்காற்றுங் குறை தன்னில் (line 38). Lines 17–20 used in the link are intact.",
    "chapter": 21,
    "book": "bharathi",
    "target_book": "kural",
@@ -65754,6 +65836,32 @@
      "order": 1,
      "reason": "Both passages pair ploughing with bowing in relation to sustenance: Kural 1033 contrasts those who live by ploughing and eating (உழுதுண்டு வாழ்வாரே) with all others who bow to eat and follow behind (தொழுதுண்டு பின்செல்பவர்), while Bharathi 52.17–20 depicts Tsarist Russia where those who plough, sow, and reap have no food (உழுதுவிதைத் தறுப்பாருக் குணவில்லை) and those who bow in servitude to falsehood gain wealth (பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு). Because both passages deal with literal farmers and bowing dependents rather than two separate spheres—and Bharathi inverts Kural's pattern under tyranny instead of repeating it—parallel_domain does not fit, whereas qualifies captures how tyrannical rule limits Kural's premise. The Teaches point holds because Kural fuses ploughing and eating into உழுதுண்டு, while Bharathi extends the farmer's work all the way to harvest before denying food.",
      "text_issue": "bharathi:desiya:52 has minor transcription corruptions in lines 23 (சிவேரியங்லே), 32 (நோக்கினாள்ஈ), 33 (வீந்ததுபோல்), and 38 (புயற்காற்றுங் குறை தன்னில்), though lines 17–20 and kural:1033 are intact."
+    },
+    {
+     "run": "wave38",
+     "grader": "g1",
+     "model": "claude-opus-5-5",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "develops",
+     "teaches_holds": true,
+     "packet": 34,
+     "order": 1,
+     "reason": "The verbal contrast is real and correctly cited. Kural 1033 sets உழுதுண்டு வாழ்வாரே வாழ்வார் against தொழுதுண்டு பின்செல் பவர, and Bharathi 52.17–20 sets உழுதுவிதைத் தறுப்பாருக் குணவில்லை against பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு. However, Bharathi does not repeat the Kural's pattern in another sphere. He applies the same plough/bow contrast to the Tsar's state and shows that state inverting the Kural's order, since the ploughers starve while those who bow prosper. That inversion is an application and extension of the Kural's idea, so develops fits better than parallel_domain. The Teaches sentence makes a precise and accurate point: the single word உழுதுண்டு fuses the ploughing with the eating, while Bharathi's உழுதுவிதைத் தறுப்பார் stretches the labour through to harvest and then ends with உணவில்லை.",
+     "text_issue": "The marker flagged the verse's sense as uncertain. Line 32 has a stray character (நோக்கினாள்ஈ), line 23 looks garbled (சிவேரியங்லே), and line 38 (புயற்காற்றுங் குறை) is insecure. Lines 17–20 are unaffected."
+    },
+    {
+     "run": "wave38",
+     "grader": "g2",
+     "model": "gemini-4-neon-high",
+     "role": "calibration",
+     "grade": "weak",
+     "better_type": "qualifies",
+     "teaches_holds": true,
+     "packet": 34,
+     "order": 1,
+     "reason": "The verbal and conceptual echo between Kural 1033 (உழுதுண்டு வாழ்வாரே வாழ்வார் against தொழுதுண்டு பின்செல் பவர்) and Bharathi 52.17–20 (உழுதுவிதைத் தறுப்பாருக் குணவில்லை against பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு) is genuine, and the Teaches sentence accurately captures how Kural fuses ploughing and eating in உழுதுண்டு while Bharathi stretches labour through harvest before denying food. However, PARALLEL_DOMAIN does not fit: both passages address the same social sphere of agrarian labour versus servile bowing rather than two distinct spheres, and Bharathi does not repeat Kural's pattern. Instead, Bharathi qualifies Kural's unconditional claim by showing a political condition of tyranny (கொடுமையே அறமாகித் தீர்ந்த போதில், line 27–28) under which ploughers starve and servility to falsehood is rewarded.",
+     "text_issue": "Bharathi 52 contains several apparent print/OCR corruptions outside lines 17–20: சிவேரியங்லே (line 23), a stray ஈ in நோக்கினாள்ஈ (line 32), வீந்ததுபோல் for வீழ்ந்ததுபோல் (line 33), and the garbled phrase புயற்காற்றுங் குறை தன்னில் (line 38). Lines 17–20 used in the link are intact."
     }
    ],
    "reasons": [
@@ -65766,7 +65874,9 @@
     "The connection is strong. Bharathi pairs உழுதுவிதைத் தறுப்பாருக் குணவில்லை with பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்களுண்டு, which inverts the Kural's உழுதுண்டு / தொழுதுண்டு pair. That is not the same pattern in another domain. It is a case the rule does not foresee: under the Tsar the plougher does not eat and the one who bows prospers, which limits the Kural's claim. The teaches sentence makes a true but minor word-level point and leaves the inversion unnamed.",
     "Bharathi 52.17-20 directly echoes and inverts Kural 1033's contrast between உழுதுண்டு and தொழுதுண்டு: under Tsarist tyranny, those who plough, sow, and reap have no food (உழுதுவிதைத் தறுப்பாருக் குணவில்லை), while those who bow in servitude to falsehood have wealth (பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு). Teaches sharply notes how Bharathi pulls ploughing and eating apart across an entire harvest. The link type PARALLEL_DOMAIN does not fit, however, because both texts inhabit the same domain of farming livelihood and servility, and Bharathi qualifies Kural 1033 by showing a tyrannical political order that breaks its rule.",
     "The verbal pairing is real and distinctive: the Kural sets உழுதுண்டு against தொழுதுண்டு பின்செல்பவர், and Bharathi sets உழுதுவிதைத் தறுப்பாருக் குணவில்லை against பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்களுண்டு. Both passages concern the same sphere, livelihood and dependence, so they do not show one pattern in two different domains. Bharathi applies the Kural's plough-versus-bow contrast to indict the Tsar's order, where the ranking is inverted, so the pairing is better read as development than as parallel_domain. The Teaches observation is accurate: the Kural's single form உழுதுண்டு joins ploughing and eating, while Bharathi's உழுது-விதைத்து-அறுப்பார் carries the labour through to harvest and then denies the food.",
-    "Both passages pair ploughing with bowing in relation to sustenance: Kural 1033 contrasts those who live by ploughing and eating (உழுதுண்டு வாழ்வாரே) with all others who bow to eat and follow behind (தொழுதுண்டு பின்செல்பவர்), while Bharathi 52.17–20 depicts Tsarist Russia where those who plough, sow, and reap have no food (உழுதுவிதைத் தறுப்பாருக் குணவில்லை) and those who bow in servitude to falsehood gain wealth (பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு). Because both passages deal with literal farmers and bowing dependents rather than two separate spheres—and Bharathi inverts Kural's pattern under tyranny instead of repeating it—parallel_domain does not fit, whereas qualifies captures how tyrannical rule limits Kural's premise. The Teaches point holds because Kural fuses ploughing and eating into உழுதுண்டு, while Bharathi extends the farmer's work all the way to harvest before denying food."
+    "Both passages pair ploughing with bowing in relation to sustenance: Kural 1033 contrasts those who live by ploughing and eating (உழுதுண்டு வாழ்வாரே) with all others who bow to eat and follow behind (தொழுதுண்டு பின்செல்பவர்), while Bharathi 52.17–20 depicts Tsarist Russia where those who plough, sow, and reap have no food (உழுதுவிதைத் தறுப்பாருக் குணவில்லை) and those who bow in servitude to falsehood gain wealth (பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு). Because both passages deal with literal farmers and bowing dependents rather than two separate spheres—and Bharathi inverts Kural's pattern under tyranny instead of repeating it—parallel_domain does not fit, whereas qualifies captures how tyrannical rule limits Kural's premise. The Teaches point holds because Kural fuses ploughing and eating into உழுதுண்டு, while Bharathi extends the farmer's work all the way to harvest before denying food.",
+    "The verbal contrast is real and correctly cited. Kural 1033 sets உழுதுண்டு வாழ்வாரே வாழ்வார் against தொழுதுண்டு பின்செல் பவர, and Bharathi 52.17–20 sets உழுதுவிதைத் தறுப்பாருக் குணவில்லை against பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு. However, Bharathi does not repeat the Kural's pattern in another sphere. He applies the same plough/bow contrast to the Tsar's state and shows that state inverting the Kural's order, since the ploughers starve while those who bow prosper. That inversion is an application and extension of the Kural's idea, so develops fits better than parallel_domain. The Teaches sentence makes a precise and accurate point: the single word உழுதுண்டு fuses the ploughing with the eating, while Bharathi's உழுதுவிதைத் தறுப்பார் stretches the labour through to harvest and then ends with உணவில்லை.",
+    "The verbal and conceptual echo between Kural 1033 (உழுதுண்டு வாழ்வாரே வாழ்வார் against தொழுதுண்டு பின்செல் பவர்) and Bharathi 52.17–20 (உழுதுவிதைத் தறுப்பாருக் குணவில்லை against பொய்யைத் தொழுதடிமை செய்வாருக்குச் செல்வங்க ளுண்டு) is genuine, and the Teaches sentence accurately captures how Kural fuses ploughing and eating in உழுதுண்டு while Bharathi stretches labour through harvest before denying food. However, PARALLEL_DOMAIN does not fit: both passages address the same social sphere of agrarian labour versus servile bowing rather than two distinct spheres, and Bharathi does not repeat Kural's pattern. Instead, Bharathi qualifies Kural's unconditional claim by showing a political condition of tyranny (கொடுமையே அறமாகித் தீர்ந்த போதில், line 27–28) under which ploughers starve and servility to falsehood is rewarded."
    ],
    "publication": "rejected",
    "proposal": {

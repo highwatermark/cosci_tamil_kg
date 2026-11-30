@@ -2,9 +2,9 @@
 
 ## Resume
 
-wave37 passed the grammar calibration gate and release checks. Tholkappiyam now has 923/1,603 frame units in 44/76 chapters, with 21,433 published and 2,565 withheld fields across accepted waves. The Atlas has 28,008 literary units and 18,119 literary links. The literary queue holds 86 pairs. The frame queue holds 2,565 unit/field entries, including 2,426 from this wave. [Release verification](../kg/themes/sangam_grading/wave37/verified-release.json) · [Browser checks](../kg/themes/sangam_grading/wave37/browser/checks.json)
+wave38 passed the grammar calibration gate and release checks. Tholkappiyam now has 1,603/1,603 frame units in 76/76 chapters, with 37,439 published and 4,239 withheld fields across accepted waves. The Atlas has 28,008 literary units and 18,119 literary links. The literary queue holds 86 pairs. The frame queue holds 4,239 unit/field entries, including 1,674 from this wave. [Release verification](../kg/themes/sangam_grading/wave38/verified-release.json) · [Browser checks](../kg/themes/sangam_grading/wave38/browser/checks.json)
 
-Wave 38’s 32 chapters (44–45, 47–76) have passed marking validation. Seal their packets with the current controls and collect Opus and Gemini’s blind returns. Then verify and commit Wave 38, write the Stage 4 report and check the final Atlas. [Owner’s grammar rule](astra-brief.md#4-models-and-the-quality-bar)
+All 76 grammar chapters are accepted. Commit this release before writing the Stage 4 report and updating the corpus summary. [Owner’s grammar rule](astra-brief.md#4-models-and-the-quality-bar)
 
 ## Book ledger
 
@@ -22,7 +22,7 @@ Wave 38’s 32 chapters (44–45, 47–76) have passed marking validation. Seal 
 | Thirukkovaiyar | 400 | 0 | 0 / 34 | 0 | — | — |
 | Thevaram | 790 | 0 | 0 / 103 | 0 | — | — |
 | Periya Puranam | 4,286 | 0 | 0 / 217 | 0 | — | — |
-| Tholkappiyam | 1,603 | 923 | 44 / 76 | 0 | — | wave37 |
+| Tholkappiyam | 1,603 | 1,603 | 76 / 76 | 0 | — | wave38 |
 
 ## Engineering baseline
 
@@ -1726,3 +1726,48 @@ The 10 readings below are stratified by source position. A marker sample quotes 
 
 Wave 38’s 32 chapters (44–45, 47–76) have passed marking validation. Seal their packets with the current controls and collect Opus and Gemini’s blind returns. Then verify and commit Wave 38, write the Stage 4 report and check the final Atlas.
 <!-- end frame-release wave37 -->
+
+### Wave 38 · Gemini usage limit
+
+At 00:09 UTC on 30 November 2026 (4:09 p.m. Pacific on 29 November), Antigravity reported its individual quota limit on packets 23 and 24. Packet 22 had already started. Gemini had returned packets 1–21 and Opus had returned all 34. The client placed the reset at approximately 01:52 UTC (5:52 p.m. Pacific). All 680 units were already marked. The remaining packets are queued under their original seals, with two Gemini sessions permitted after the reset. [Client messages and timings](../kg/themes/sangam_grading/wave38/quota-history.json) · [Packet seals](../kg/themes/sangam_grading/wave38/blind-inputs.json)
+
+Packet 22 returned at 00:11 UTC. The twelve queued packets are 23–34. The completed ballots remain in the original run.
+
+Gemini resumed at 01:52:04 UTC with two isolated sessions. The twelve remaining ballots arrived by 02:12:24 UTC. All 34 accepted Gemini ballots have distinct session IDs and match their signed output digests. [Pause, resume and completion](../kg/themes/sangam_grading/wave38/quota-history.json)
+
+<!-- frame-release wave38 -->
+### wave38 · Tholkappiyam chapters 44–45, 47–76 · accepted
+
+680 units in 32 chapters (44–45, 47–76), 2,021 primary Tamil lines (col 44, porul 636). Markers flagged 161 uncertain units and recorded 12 source-issue entries. [Primary Tamil and edition locations](../kg/themes/sangam_grading/wave38/tholkappiyam-source.json) · [Source checks](../kg/themes/sangam_grading/wave38/source-check.txt)
+
+25 marker sessions used gpt-6.2-astra (high effort). claude-opus-5-5 (g1, high effort) and gemini-4-neon-high (g2, high effort) returned 68 sealed ballots over 34 packets. Each reader tagged every unit. Independent grading ran from 2026-11-29 23:46:48 UTC to 2026-11-30 02:12:23 UTC (2 h 25 min 35 s). From the recorded marking start at 2026-11-29 23:24:28 UTC to the last returned ballot took 2 h 47 min 55 s. [Provider models and receipts](../kg/themes/sangam_grading/wave38/models.json)
+
+g1 matched 4/4 controls exactly and 4/4 at the sound boundary. g2 matched 4/4 controls exactly and 4/4 at the sound boundary. The wave proposed zero literary links. Joint literary sound, grade κ and sound κ are undefined. [Sealed packet scores and controls](../kg/themes/sangam_grading/wave38/scores.json) · [Exact and Cohen κ for every field](../kg/themes/sangam_grading/wave38/gate.json) · [Published field masks](../kg/themes/sangam_grading/wave38/publication.json)
+
+The three readers agreed on 16,006/17,680 individual field values. The release withholds 1,674 values. Each of the 680 units has 26 decisions. 0 units have all fields public, 680 have some, and 0 have none. Of the admitted values, 2,023 are nonempty and 13,983 are explicit nulls, empty sets or empty strings. The graph publishes 0/680 English reading fields and omits the remaining 680. Tholkappiyam now has 1,603/1,603 frame units in 76/76 chapters, with 37,439 published and 4,239 withheld fields across accepted waves. The Atlas has 28,008 literary units and 18,119 literary links. [Field-level release](../kg/themes/sangam_grading/wave38/publication.json)
+
+The literary queue holds 86 pairs. The frame queue holds 4,239 unit/field entries, including 1,674 from this wave. [Literary contested queue](../kg/themes/sangam_grading/contested/queue.json) · [Withheld frame fields](../kg/themes/sangam_grading/contested/frame-queue.json)
+
+Release verification passed. Browser checks passed 76/76 applicable checks in 8.73 seconds. 2 inapplicable checks were recorded (tholkappiyam song frame, avvaiyar song frame). [Release verification](../kg/themes/sangam_grading/wave38/verified-release.json) · [Browser checks](../kg/themes/sangam_grading/wave38/browser/checks.json)
+
+The archived marker and grader briefs match the files used in wave37. [Marker brief](../kg/themes/sangam_grading/wave38/briefs/tholkappiyam-tagging-brief.md) · [Grader brief](../kg/themes/sangam_grading/wave38/briefs/tholkappiyam-grader-brief.md) · [Owner’s rule](astra-brief.md#4-models-and-the-quality-bar)
+
+#### Readings from the primary source
+
+The 10 readings below are stratified by source position. A marker sample quotes the archived marker’s reading when the three readers supplied different wording. The Atlas publishes a reading only on exact three-reader agreement.
+
+| Source unit | Chapter | Packet / item | Edition body lines | Status of reading | Reading |
+|---|---:|---:|---:|---|---|
+| `tholkappiyam:col:9:24` | 44 | 16 / 14 | 2629 | Marker sample · reading withheld | Every compound has the grammatical behaviour of one word. |
+| `tholkappiyam:porul:1:52` | 48 | 29 / 6 | 2868 | Marker sample · reading withheld | The other kind of comparison can be understood on its own. |
+| `tholkappiyam:porul:3:40` | 52 | 23 / 19 | 3344–3345 | Marker sample · reading withheld | A kuṟi is a rendezvous made known clearly enough to be recognized, whether by night or by day. |
+| `tholkappiyam:porul:5:11` | 56 | 1 / 2 | 3675–3676 | Marker sample · reading withheld | The friend has license for the speech of standing by what is right only when the occasion for such a disclosure arises. |
+| `tholkappiyam:porul:7:8` | 60 | 28 / 18 | 3895 | Marker sample · reading withheld | The image used for comparison must resemble the subject it is applied to. |
+| `tholkappiyam:porul:8:45` | 63 | 15 / 10 | 4053 | Marker sample · reading withheld | There are occasions when the வஞ்சி line also comes with three feet. |
+| `tholkappiyam:porul:8:121` | 67 | 3 / 15 | 4195 | Marker sample · reading withheld | The kind of அங்கதம் that speaks its meaning plainly is called வசை, or open reproach. |
+| `tholkappiyam:porul:8:196` | 70 | 30 / 10 | 4382–4383 | Marker sample · reading withheld | மெய்ப்பாடு brings the matter before the reader so manifestly that its sense can be grasped without inference. |
+| `tholkappiyam:porul:9:37` | 73 | 11 / 10 | 4578–4579 | Marker sample · reading withheld | ஒருத்தல் applies to males of the புல்வாய், tiger, உழை, மரை and கவரி, as well as the கரா crocodile. |
+| `tholkappiyam:porul:9:112` | 76 | 26 / 4 | 4811–4838 | Marker sample · reading withheld | The techniques of a treatise include ordering and dividing its subject, reasoning between what has been said and what remains unstated, weighing rival positions, and assigning further cases to their kind after careful examination. |
+
+All 76 grammar chapters are accepted. Commit this release before writing the Stage 4 report and updating the corpus summary.
+<!-- end frame-release wave38 -->
