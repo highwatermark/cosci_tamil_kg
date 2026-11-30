@@ -1,12 +1,54 @@
 # Tamil Literary Knowledge Graph
 
-A mirror of the [Project Madurai list of works](https://www.projectmadurai.org/pmworks.html),
-prepared for text mining and knowledge graph construction. Crawled 2026-10-31; the list
-was last updated by the site on 20 May 2026.
+A knowledge graph of classical and devotional Tamil literature, built from a mirror of the
+[Project Madurai list of works](https://www.projectmadurai.org/pmworks.html) (crawled 2026-10-31;
+the list was last updated by the site on 20 May 2026).
+
+## Status: complete (29 November 2026)
+
+The project reached its planned end with Stage 4 (commit `5fbe61d`). By the owner's decision of
+29 November 2026, the scope closed after Bharathiyar, Avvaiyar and the Tholkappiyam.
+
+| | |
+|---|---|
+| Books | 48, in 13 groups (47 literary books and the Tholkappiyam) |
+| Literary verses and units | 28,008, each with a reading and concepts |
+| Grammar verses (Tholkappiyam) | 1,603 in 76 chapters (the payiram and 1,602 nurpas) |
+| Grammar tags, published / held back | 37,439 / 4,239 (published only where the marker and both graders agree) |
+| Links, all graded | 18,119, of which 10,709 sound |
+| Links between groups | 7,053, of which 3,834 sound |
+| Shared concepts | 532 |
+
+**Where to start.** Build the site with `python3 -I scripts/build_publish.py`, serve it with
+`python3 -I -m http.server 8821 --bind 127.0.0.1 --directory public`, and open
+`http://localhost:8821/`. The landing page links to:
+
+- **Tamil Corpus Atlas** (`viz/index.html`): every marked verse, link, concept and bridge.
+- **Nilai** (`site/nilai/v4/index.html`): thirteen bilingual walks through the graph.
+- **Methods report** (`docs/report/index.html`): grader agreement by wave and field.
+- **Research Atlas** (`research-atlas/dist/index.html`).
+
+**Reports.** [docs/song-wave-report.md](docs/song-wave-report.md) is the Stage 4 report for the final
+seven books and the grammar. [docs/corpus-summary.md](docs/corpus-summary.md) gives the whole graph's
+current counts. [docs/astra-progress.md](docs/astra-progress.md) logs every wave.
+[docs/astra-brief.md](docs/astra-brief.md) holds the method and publication rules.
+
+**How links were graded.** Each proposed link was graded blind by two models, and the stricter grade
+won. From Wave 31 a link enters the graph only if both graders call it sound. Links one grader passed
+and the other did not (86) are logged in `kg/themes/sangam_grading/contested/queue.json`. Grammar tags
+the three readers did not all agree on are logged in `contested/frame-queue.json`. Both queues are
+kept ungraded for a later decision. No Tamil scholar has reviewed any of this.
+
+**Not covered.** Thevaram (Thirumurai 1–7), Thirukkovaiyar and Periya Puranam are parsed but
+unmarked. Kamban, Villi, the puranams, later grammars, the remaining genres and the corpus census are
+deferred (`docs/astra-brief.md` §2.4–2.5). Prose, folk song and authors still in copyright are outside
+the project by design.
+
+The sections below record how the corpus and the early graph were built.
 
 ## Terms of use & corpus setup
 
-This public repository contains the **crawler/extraction scripts, catalog metadata, knowledge graph (`kg/`), and Nilai bilingual explorer (`site/`)**, which reference and link across works using brief verbatim quotes.
+This private repository contains the **crawler/extraction scripts, catalog metadata, knowledge graph (`kg/`), and Nilai bilingual explorer (`site/`)**, which reference and link across works using brief verbatim quotes.
 
 Full source texts (`data/raw/`, `data/text/`, and `data/pdf_text/`) are intentionally **excluded and gitignored** here because Project Madurai includes both public-domain classical works and modern contributions/translations hosted with author consent given specifically to Project Madurai.
 
@@ -277,12 +319,9 @@ No thread failed its audit, against one of 15 in the first round. The links were
 so a higher pass rate is expected, but both auditors were Claude, and each thread's `limits` and
 `audit_issue` should be read with its claim. Each thread also lists what it doesn't claim.
 
-**Graph explorer.** `viz/index.html` shows the verses, links, concepts and threads as an interactive
-graph. It loads `viz/data.js`, so serve the folder rather than opening the file directly:
-
-```bash
-python3 -I -m http.server 8817 --bind 127.0.0.1 --directory viz
-```
+**Graph explorer.** `viz/index.html` (the Tamil Corpus Atlas) shows the verses, links, concepts and
+threads. It loads `viz/data_core.js` and one data file per group, so serve it rather than opening the
+file directly. Serve `public/` (see "Status" above) so its links to Nilai and the Research Atlas work.
 
 Rebuild with:
 
@@ -307,17 +346,9 @@ python3 -I scripts/export_viz.py
 `docs/reading-order.md` sets the order and depth for the books after the Kural. Each book is first
 ingested into `kg/core/<book>.jsonl` by `scripts/parse_<book>.py`; `docs/ingest/` has a report on each.
 
-| Book | Units ingested | Marked | Linked and graded |
-|---|---|---|---|
-| Naladiyar | 400 quatrains | all 40 chapters | 457 links (370 to the Kural): 381 sound, 72 weak, 4 forced |
-| Tirumanthiram | 2,783 verses (1155-1418 absent in the corpus) | no | no |
-| Thiruppugazh | 1,326 songs | no | no |
-| Tiruvasagam | 661 stanzas, Thiruvempavai included | no | no |
-| Avvaiyar | 270 lines and verses in four works | no | no |
-| Thirumurai | 14,580 verses (Thirumurai 6 lacks 6.41.3-6.50) | no | no |
-| Purananuru | 398 poems | no | no |
-| Siddhar songs | 2,702 units in 43 works | no | no |
-| Divya Prabandham | 3,961 records for all 4,000 pasurams | no | no |
+Every book listed there is now marked, graded and bridged except Thevaram (Thirumurai 1–7),
+Thirukkovaiyar and Periya Puranam. See [docs/corpus-summary.md](docs/corpus-summary.md) for the
+current counts by book and group.
 
 **Naladiyar.** The marks are in `kg/themes/naladiyar/`, validated by `scripts/naladiyar_marks.py
 check`, and built into `kg/naladiyar/` by `scripts/build_naladiyar_graph.py`. Concepts are shared with

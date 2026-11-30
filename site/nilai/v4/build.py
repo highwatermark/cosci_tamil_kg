@@ -692,6 +692,31 @@ if frame_books:
     units = sum(n for _, _, n in frame_books)
     g0_en = f'{N_BOOKS} literary books. {N_VERSES:,} verses. {units:,} grammar units.'
     g0_ta = f'{N_BOOKS} இலக்கிய நூல்கள். {N_VERSES:,} பாடல்கள். {units:,} இலக்கணப் பதிவுகள்.'
+# the whole graph in six numbers, read from the group index and the all-period pair matrix
+_pairs = json.load(open(KG / 'groups' / 'bridges_summary.json', encoding='utf-8'))['pairs']
+_all_links = sum(p['links'] for p in _pairs.values())
+_all_sound = sum(p['sound'] for p in _pairs.values())
+_cross = sum(p['links'] for k, p in _pairs.items() if k.split('|')[0] != k.split('|')[1])
+_ff = index.get('grammar', {}).get('frame_fields', {})
+_n_groups = sum(1 for v in index.values() if v.get('books'))
+_grammar_units = sum(n for _, _, n in frame_books)
+_f = '{:,}'.format
+G0_STATS = [
+    ('Books', 'நூல்கள்', '%d, in %d groups' % (N_BOOKS + len(frame_books), _n_groups),
+     '%d, %d தொகுதிகளில்' % (N_BOOKS + len(frame_books), _n_groups)),
+    ('Literary verses and units', 'இலக்கியப் பாடல்களும் பதிவுகளும்', _f(N_VERSES), _f(N_VERSES)),
+    ('Grammar verses (Tholkappiyam)', 'இலக்கண நூற்பாக்கள் (தொல்காப்பியம்)', _f(_grammar_units), _f(_grammar_units)),
+    ('Grammar tags, published / held back', 'இலக்கணக் குறிகள், வெளியானவை / நிறுத்தியவை',
+     '%s / %s' % (_f(_ff.get('published', 0)), _f(_ff.get('withheld', 0))),
+     '%s / %s' % (_f(_ff.get('published', 0)), _f(_ff.get('withheld', 0)))),
+    ('Links, all graded', 'மதிப்பிட்ட இணைப்புகள்',
+     '%s, of which %s sound' % (_f(_all_links), _f(_all_sound)), '%s; %s நிலைத்தவை' % (_f(_all_links), _f(_all_sound))),
+    ('Links between groups', 'தொகுதிகளிடை இணைப்புகள்', _f(_cross), _f(_cross)),
+]
+# rows 2 and 3 repeat the card's headline; a phone drops them so the rest fits beside the graph
+g0_stats = '<dl class="stats">%s</dl>' % ''.join(
+    '<div%s><dt>%s</dt><dd>%s</dd></div>' % (' class="dup"' if i in (1, 2) else '', X(E(le), E(lt)), X(E(ve), E(vt)))
+    for i, (le, lt, ve, vt) in enumerate(G0_STATS))
 cards = ['<article class="card pro" data-beat="%s" aria-hidden="true"></article>' % k for k in ('O0', 'O1', 'O2', 'O3', 'O6')]
 cards += [
     ('<article class="card" data-beat="P0"><p class="kick">%s</p><p class="big">%s</p><p class="rd">%s</p></article>'
@@ -700,9 +725,9 @@ cards += [
      '<p class="cite">%s</p></article>'
      % (X(E(OP['P1']['kick']), E(TO['P1']['kick'])), X(E(OP['P1']['big']), E(TO['P1']['big'])), X(E(OP['P1']['body']), E(TO['P1']['body'])),
         X('Purananuru 6 and Maduraikkanchi, the first walk’s first link', E(UI['p1_cite'])))),
-    ('<article class="card" data-beat="G0"><p class="kick">%s</p><p class="big">%s</p><p class="rd">%s</p></article>'
+    ('<article class="card" data-beat="G0"><p class="kick">%s</p><p class="big">%s</p><p class="rd">%s</p>%s</article>'
      % (X(E(OP['G0']['kick']), E(TO['G0']['kick'])), X(E(g0_en), E(g0_ta)),
-        X(E(OP['G0']['body']), E(TO['G0']['body'])))),
+        X(E(OP['G0']['body']), E(TO['G0']['body'])), g0_stats)),
     ('<article class="card" data-beat="G1"><p class="kick">%s</p><p class="big">%s</p><p class="rd">%s</p></article>'
      % (X(E(OP['G1']['kick']), E(TO['G1']['kick'])), X('%s links that held.' % '{:,}'.format(N_SOUND), E(UI['g1_big'] % '{:,}'.format(N_SOUND))),
         X(E(OP['G1']['body']), E(TO['G1']['body'])))),
