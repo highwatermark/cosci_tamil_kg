@@ -7,8 +7,14 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parse_siddhar as parser
 
+# Tests that read Project Madurai source files run only where the local mirror exists;
+# a fresh clone skips them (README, "Set it up yourself").
+NEEDS_MIRROR = unittest.skipUnless((Path(__file__).resolve().parent.parent / "data" / "text").is_dir(),
+                                   "needs the local Project Madurai mirror in data/text/")
+
 
 class PattinatharTest(unittest.TestCase):
+    @NEEDS_MIRROR
     def test_marked_verse_line_and_its_numbered_variant(self):
         work = "thirukkazhumala-mummanikkovai"
         seg = next(s for s in parser.SEGMENTS if s[4] == work)
@@ -27,6 +33,7 @@ class PattinatharTest(unittest.TestCase):
         self.assertEqual(record["variant_notes"], unit.notes)
 
 
+@NEEDS_MIRROR
 class SivavakkiyamTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

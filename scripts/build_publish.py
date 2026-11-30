@@ -183,12 +183,16 @@ def main():
         copy("viz/" + f.name)
     write_page(atlas, "viz/index.html")
 
-    # the Tamil Research Atlas and its evidence
+    # the Tamil Research Atlas and its evidence. It keeps its own git repository inside this
+    # folder (git-ignored here), so a fresh clone of this repository has no copy of it.
     ra = ROOT / "research-atlas/dist"
-    for f in sorted(ra.rglob("*")):
-        if f.is_file() and f.name != "index.html":
-            copy(str(f.relative_to(ROOT)))
-    write_page((ra / "index.html").read_text(encoding="utf-8"), "research-atlas/dist/index.html")
+    if (ra / "index.html").exists():
+        for f in sorted(ra.rglob("*")):
+            if f.is_file() and f.name != "index.html":
+                copy(str(f.relative_to(ROOT)))
+        write_page((ra / "index.html").read_text(encoding="utf-8"), "research-atlas/dist/index.html")
+    else:
+        print("note: research-atlas/dist/ is absent (a separate repository); publishing without the Research Atlas")
 
     # The methods report and its matched Wave 29 grader comparison.
     for report in ("docs/report/index.html", "docs/report/wave29-model-comparison.html"):
@@ -206,6 +210,8 @@ def main():
             if re.match(r"(?i)^(https?:|mailto:|data:|javascript:|blob:)|[$'+{]", u) or not u.strip():
                 continue
             if not (base / u).resolve().exists():
+                if "research-atlas/" in u and not (ra / "index.html").exists():
+                    continue  # the optional Research Atlas, reported above
                 fail("%s links to %s, which is not in public/" % (page.relative_to(OUT), u))
 
     if FAIL:
@@ -268,8 +274,10 @@ def landing():
         {"href": "viz/index.html", "name": "Tamil Corpus Atlas", "ta": "தமிழ்த் தொகுப்பு அட்லஸ்",
          "body": f"Read the marked verses from {books} {literary}books and follow their shared concepts and published literary links across the corpus."
                  + (" Read the Tholkappiyam’s grammar units alongside their frame tags." if grammar_units else "")},
+    ] + ([
         {"href": "research-atlas/dist/index.html", "name": "Tamil Research Atlas", "ta": "ஆய்வு அட்லஸ்",
          "body": "The workbench behind the science parallels: blinded Siddhar-and-science comparisons with their controls, sources and a corpus census."},
+    ] if (ROOT / "research-atlas/dist/index.html").exists() else []) + [
         {"href": "docs/report/index.html", "name": "How the graph was built", "ta": "முறையியல்",
          "body": "The methods report: how the books were marked, how every link was graded blind, and what the grades and controls show."},
     ]

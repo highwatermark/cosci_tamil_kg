@@ -6,8 +6,14 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from parse_prabandham import raw_units, recover_thandakam_line, split_tail
 
+# Tests that read Project Madurai source files run only where the local mirror exists;
+# a fresh clone skips them (README, "Set it up yourself").
+NEEDS_MIRROR = unittest.skipUnless((Path(__file__).resolve().parent.parent / "data" / "text").is_dir(),
+                                   "needs the local Project Madurai mirror in data/text/")
+
 
 class PrabandhamNumberTest(unittest.TestCase):
+    @NEEDS_MIRROR
     def test_verse_line_lost_at_malformed_html_break_in_2035(self):
         stanza = next(u for u in raw_units() if u["file"] == "pmuni0007" and u["label"] == 2035)
         lines, ref = split_tail(stanza["lines"])

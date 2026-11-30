@@ -13,6 +13,11 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_packet_sources as audit
 
+# Tests that read Project Madurai source files run only where the local mirror exists;
+# a fresh clone skips them (README, "Set it up yourself").
+NEEDS_MIRROR = unittest.skipUnless((Path(__file__).resolve().parent.parent / "data" / "text").is_dir(),
+                                   "needs the local Project Madurai mirror in data/text/")
+
 
 class PacketSourceTest(unittest.TestCase):
     def setUp(self):
@@ -127,6 +132,7 @@ class PacketSourceTest(unittest.TestCase):
         self.assertIn("ineligible Part B line", self.reasons())
 
 
+    @NEEDS_MIRROR
     def test_printed_bharathi_heading_is_exempt_only_in_its_bibliographic_field(self):
         corpus = audit.packets.Corpus()
         for vid in ("bharathi:kuyil:9:1-30", "bharathi:panchali:2:763-782"):

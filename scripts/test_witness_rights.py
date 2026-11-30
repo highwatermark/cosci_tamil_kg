@@ -12,8 +12,14 @@ import export_viz
 import make_sangam_packets as packets
 import witness_rights as rights
 
+# Tests that read Project Madurai source files run only where the local mirror exists;
+# a fresh clone skips them (README, "Set it up yourself").
+NEEDS_MIRROR = unittest.skipUnless((Path(__file__).resolve().parent.parent / "data" / "text").is_dir(),
+                                   "needs the local Project Madurai mirror in data/text/")
+
 
 class WitnessRightsTest(unittest.TestCase):
+    @NEEDS_MIRROR
     def test_narrative_heading_requires_its_printed_title_range_and_field(self):
         section = packets.bm.load_new("bharathi")[1][58]
         title = section["record"]["poem_title"]

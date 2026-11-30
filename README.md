@@ -83,9 +83,13 @@ which you fetch yourself from Project Madurai. Python 3 standard library only, u
    (Kalaignar, Mudaliar, Shanmuganar). They are in copyright: `.gitignore` keeps them out, and the
    filter in step 1 blanks their quotations in committed files.
 
-3. **You don't need the mirror to use the graph.** The verse text the pages show is already
-   committed in `kg/core/*.jsonl`, and the marks, grades and links in `kg/themes/` and `kg/groups/`.
-   The mirror is needed only to re-parse a book or add a new one with `scripts/parse_<book>.py`.
+3. **What needs the mirror.** Viewing needs nothing extra: the verse text the pages show is
+   committed in `kg/core/*.jsonl`, the marks, grades and links in `kg/themes/` and `kg/groups/`,
+   and the Atlas data in `viz/data_*.js`. Without the mirror you can also rebuild the group
+   graphs, Nilai and the methods report, and run the tests (six that read source files skip).
+   You need the mirror to re-parse or add a book (`scripts/parse_<book>.py`) and to rebuild the
+   Atlas data, because `scripts/export_viz.py` re-checks Bharathiyar's printed headings against
+   the source text.
 
 4. **Add or extend a book.** Parse it into `kg/core/`, register it in `scripts/book_marks.py` and
    `scripts/export_viz.py`, then mark and grade it in waves. `docs/astra-brief.md` is the full
@@ -106,8 +110,16 @@ which you fetch yourself from Project Madurai. Python 3 standard library only, u
    python3 -I -m http.server 8821 --bind 127.0.0.1 --directory public
    ```
 
-   Then open `http://localhost:8821/`. `pdf_review.py` alone needs the hash-pinned package in
-   `requirements.txt`.
+   Then open `http://localhost:8821/`. Run the tests with
+   `python3 -I -m unittest discover -s scripts -p 'test_*.py'`.
+
+   - The Tamil Research Atlas (`research-atlas/`) is a separate repository, git-ignored here.
+     Without it, `build_publish.py` publishes everything else and leaves it out.
+   - On a fresh checkout, `site/nilai/v4/build.py` may re-encode the `.webp` images in
+     `site/nilai/assets/web/` because it compares file times. Discard those changes with
+     `git checkout -- site/nilai/assets/web`.
+   - `pdf_review.py` alone needs the hash-pinned package in `requirements.txt`. Nilai's image
+     step uses `cwebp`.
 
 ## Terms of use & corpus setup
 
