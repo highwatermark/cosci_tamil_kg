@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ULAGAM · World of Tirukkural (300 BCE → 2526 CE)</title>
+<link rel="stylesheet" href="world.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1><span class="ta">உலகம்</span> <span class="sep">·</span> <span id="book-title">Tirukkural World</span></h1>
+    <span class="sub" id="book-sub">Loading Knowledge Graph world…</span>
+  </div>
+
+  <div class="mode-bar" role="tablist" aria-label="Simulation mode">
+    <button class="mode-btn" id="m-explore" role="tab" aria-selected="true">World &amp; Time</button>
+    <button class="mode-btn" id="m-ripple" role="tab" aria-selected="false">▶ Idea Ripple Sim</button>
+    <button class="mode-btn" id="m-dialectic" role="tab" aria-selected="false">⚡ Dialectics</button>
+    <button class="mode-btn" id="m-shock" role="tab" aria-selected="false">✦ 2526 Shock Sim</button>
+  </div>
+
+  <div class="top-tools">
+    <div class="search-wrap">
+      <input id="q" type="search" placeholder="Search 1–1330, Tamil, reading, concept…" autocomplete="off" aria-label="Search Tirukkural world">
+      <div id="q-drop" class="q-drop" hidden></div>
+    </div>
+    <button id="btn-fit" class="icon-btn" title="Reset camera to full world">Fit</button>
+    <button id="btn-theme" class="icon-btn" title="Toggle dark / light parchment theme">◐</button>
+  </div>
+</header>
+
+<main class="workspace">
+  <!-- Main Interactive World Viewport -->
+  <section class="stage-wrap" aria-label="Interactive Book-World Canvas">
+    <canvas id="world-canvas"></canvas>
+
+    <!-- Floating Context Ribbon (Simulation / Filter / Shock Controls) -->
+    <div id="sim-ribbon" class="sim-ribbon" hidden></div>
+
+    <!-- Floating Top-Left Era & World Telemetry -->
+    <div class="hud-tl" id="hud-tl">
+      <div class="hud-era" id="hud-era">~100–300 CE · Inside Tirukkural</div>
+      <div class="hud-desc" id="hud-desc">133 chapters · 1,330 couplets · 1,964 internal sound links</div>
+    </div>
+
+    <!-- Floating Bottom-Left Legend + Zoom Altitude Indicator -->
+    <div class="hud-bl">
+      <div class="legend-pills" id="legend-pills">
+        <span><i class="sw" style="background:var(--aram)"></i>Aram</span>
+        <span><i class="sw" style="background:var(--porul)"></i>Porul</span>
+        <span><i class="sw" style="background:var(--inbam)"></i>Inbam</span>
+        <span><i class="sw" style="background:var(--tension)"></i>Tension</span>
+        <span><i class="sw" style="background:var(--leap)"></i>2526 Leap</span>
+      </div>
+      <div class="altitude" id="hud-alt">Scroll to zoom into chapters · Drag to pan · Click any settlement or portal</div>
+    </div>
+
+    <!-- Floating Hover Tooltip -->
+    <div id="tip" class="tip" hidden></div>
+
+    <!-- Bottom Time-Travel Scrubber Dock (300 BCE → 2526 CE) -->
+    <div class="time-dock" aria-label="Time travel controller">
+      <div class="time-row">
+        <button id="btn-play" class="play-btn" title="Animate across 2,800 years">
+          <span id="play-ico">▶</span> <span id="play-lbl">Travel Time</span>
+        </button>
+        <div class="slider-track">
+          <input id="time-slider" type="range" min="0" max="100" step="0.5" value="20" aria-label="Timeline from 300 BCE to 2526 CE">
+          <div class="time-stops" id="time-stops"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Right Knowledge Graph & Time-Leap Inspector -->
+  <aside class="drawer" id="drawer" aria-live="polite"></aside>
+</main>
+
+<script src="data/kural_world.js"></script>
+<script src="world.js"></script>
+</body>
+</html>

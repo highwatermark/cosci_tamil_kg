@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ULAGAM v1 · Living Tamil Worlds &amp; Real-World Guide (48 Books)</title>
+<script>
+try {
+  const saved = localStorage.getItem("ulagam-v1-theme");
+  if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+} catch (e) {}
+</script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="shell">
+  <!-- Clean Top Header -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="ta brand-glyph">உலகம்</span>
+        <h1>ULAGAM <span class="badge-v1">v1</span></h1>
+      </div>
+      <p class="brand-sub" id="corpus-sub">
+        Loading Tamil Corpus Atlas summary…
+      </p>
+    </div>
+
+    <nav class="main-nav" role="tablist" aria-label="Ulagam views">
+      <button class="nav-tab" role="tab" data-tab="hooks" aria-selected="true">
+        <span class="nav-num">1</span> Real-World Guides
+      </button>
+      <button class="nav-tab" role="tab" data-tab="worlds" aria-selected="false">
+        <span class="nav-num">2</span> Literature Worlds
+      </button>
+      <button class="nav-tab" role="tab" data-tab="threads" aria-selected="false">
+        <span class="nav-num">3</span> Shared Threads
+      </button>
+      <button class="nav-tab" role="tab" data-tab="ask" aria-selected="false">
+        <span class="nav-num">4</span> Ask Anything
+      </button>
+    </nav>
+
+    <div class="top-actions">
+      <button id="btn-bookmarks" class="pill-btn" aria-label="My ledger (saved verses and Line 14)" title="My ledger (saved verses and Line 14)">
+        My ledger (<span id="bm-count">0</span>)
+      </button>
+      <a class="pill-link" href="../../viz/index.html" target="_blank" rel="noopener">48-Book Atlas ↗</a>
+      <a class="pill-link" href="../../research-atlas/dist/index.html" target="_blank" rel="noopener">Science Atlas ↗</a>
+      <button id="btn-theme" class="pill-btn" aria-label="Toggle light and dark theme">Theme</button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="content">
+    <!-- ACT 1: REAL-WORLD HOOKS -->
+    <section id="panel-hooks" class="tab-panel" role="tabpanel">
+      <div class="hero-strip">
+        <div>
+          <p class="eyebrow">Start from your real moment — literature as living artifact, not textbook</p>
+          <h2>What are you navigating right now?</h2>
+        </div>
+        <button id="jump-ask-btn" class="cta-ghost">Have a specific question? Ask Anything →</button>
+      </div>
+
+      <div id="hook-cards" class="hook-grid" role="list"></div>
+
+      <div id="hook-workspace" class="hook-workspace"></div>
+    </section>
+
+    <!-- ACT 2: LITERATURE WORLDS (ALL 48 BOOKS / 13 WORLDS) -->
+    <section id="panel-worlds" class="tab-panel" role="tabpanel" hidden>
+      <div class="hero-strip">
+        <div>
+          <p class="eyebrow">48 books across 13 distinct worlds + Tholkappiyam Grammar Compass</p>
+          <h2>Step Inside the Literary Worlds</h2>
+        </div>
+        <div id="era-filter-pills" class="pill-row"></div>
+      </div>
+
+      <div class="world-map-card">
+        <div class="card-bar">
+          <div>
+            <strong>2,300-Year World Atlas</strong>
+            <span class="muted"> — Click any of the 13 worlds to enter. Hover highlights only its top cross-world bridges (zero hairball).</span>
+          </div>
+          <span class="muted small">Left → Right: Sangam (~300 BCE) to Vallalar &amp; Bharathiyar (1921 CE)</span>
+        </div>
+        <div class="map-wrap">
+          <canvas id="worlds-canvas" aria-label="Interactive map of 13 Tamil literary worlds"></canvas>
+          <div id="world-tip" class="canvas-tip" hidden></div>
+        </div>
+      </div>
+
+      <div id="world-sheet" class="world-sheet"></div>
+    </section>
+
+    <!-- ACT 3: SHARED THREADS (13 ESSENCES · 532 CONCEPTS · 16 VOICES) -->
+    <section id="panel-threads" class="tab-panel" role="tabpanel" hidden>
+      <div class="hero-strip">
+        <div>
+          <p class="eyebrow">How 48 books speak to one another across 2,300 years — step by legible step</p>
+          <h2>Shared Conceptual Threads &amp; Cross-Century Voices</h2>
+        </div>
+        <div class="seg-switch" role="group" aria-label="Thread exploration mode">
+          <button id="mode-concepts" class="seg-btn" aria-pressed="true">By Concept (532)</button>
+          <button id="mode-voices" class="seg-btn" aria-pressed="false">By Voices &amp; Debates (16)</button>
+        </div>
+      </div>
+
+      <div id="threads-concepts-view"></div>
+      <div id="threads-voices-view" hidden></div>
+    </section>
+
+    <!-- ACT 4: ASK ANYTHING -->
+    <section id="panel-ask" class="tab-panel" role="tabpanel" hidden>
+      <div class="ask-hero">
+        <p class="eyebrow" id="ask-eyebrow">Answers built from verses and graded links in the graph</p>
+        <h2>Ask Anything — Explore Verified Verses &amp; Links</h2>
+        <p class="muted ask-desc" id="ask-desc">
+          Describe a real-life dilemma, an AI/work question, a feeling, a scientific claim, or name two Tamil poets.
+          Answers are built from verbatim public-domain Tamil verses, graded links in the graph, and blinded science controls.
+        </p>
+
+        <form id="ask-form" class="ask-form">
+          <input id="ask-input" type="search" autocomplete="off"
+                 placeholder="Try: 'How do I lead an AI team ethically?' or 'Avvaiyar vs Bharathiyar on women' or 'breath and burnout'…"
+                 aria-label="Ask any question across the Tamil corpus">
+          <button type="submit" class="btn-primary">Generate Space</button>
+        </form>
+
+        <div class="examples-wrap">
+          <span class="small muted">Starter provocations:</span>
+          <div id="ask-examples" class="pill-row"></div>
+        </div>
+      </div>
+
+      <div id="ask-output" class="ask-output"></div>
+    </section>
+  </main>
+</div>
+
+<!-- Airy Artifact Proof Inspector Modal -->
+<div id="artifact-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <div id="modal-kicker" class="eyebrow"></div>
+        <h3 id="modal-title"></h3>
+      </div>
+      <button id="modal-close" class="pill-btn" aria-label="Close artifact">Close ✕</button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+  </div>
+</div>
+
+<!-- My Ledger / Bookmarks Modal -->
+<div id="ledger-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="ledger-title">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <div class="eyebrow">nilai.md · Personal 2526 Ledger</div>
+        <h3 id="ledger-title">Your Saved Artifacts &amp; Line 14</h3>
+      </div>
+      <button id="ledger-close" class="pill-btn" aria-label="Close ledger">Close ✕</button>
+    </div>
+    <div id="ledger-body" class="modal-body"></div>
+  </div>
+</div>
+
+<script src="data/ulagam_core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
