@@ -339,6 +339,6 @@ For a one-line saying, identify the word or clause that makes that contribution.
 other verse supplies a consequence, ask what the saying contributes in return. Brevity alone
 gives the reader no additional claim. Read the final line of each venba before describing
 its counsel. It can change the audience or redirect an earlier comparison.
-Write from the Tamil in `show`. The modern Shanmuganar and Ramabharathi witnesses are private
-references for a difficult sense. Keep their wording out of readings, packets and exports.
+Write from the Tamil in `show`. Shanmuganar (modern, in copyright) and Ramabharathi (public domain, a
+later poet's reworking) are private references for a difficult sense. Keep their wording out of readings, packets and exports.
 Use the ethics reply format above.

@@ -99,7 +99,7 @@ His editor names both readings in the preface as variants of the printed Aathich
 |---|---|---|---|
 | (base) | Avvaiyar | medieval | public domain |
 | `navalar` | Arumuga Navalar; the edition's notes are by an unnamed editor (they cite T. Kanagasundaram Pillai, 1863-1922) | 1822-1879; printed 1914-1921 | public domain |
-| `ramabharathi` | Ramabharathi; stories by V. Kanagasabapathi Iyer and A. Kumaraswamy Pulavar (1854-1922); edited by E. Muthukumaraswamy Kurukkal | poet undated, before the 19th century; edition dated Plava year (likely 1901) | public domain (probable) |
+| `ramabharathi` | Ramabharathi; stories by V. Kanagasabapathi Iyer and A. Kumaraswamy Pulavar (1854-1922); edited by E. Muthukumaraswamy Kurukkal | poet undated, before the 19th century; edition dated Plava year (likely 1901) | public domain (probable): see below |
 | `shanmuganar` | Sundara Shanmuganar | 1922-1997; this print 1993 | **modern, in copyright** |
 
 Sidecar rights map:
@@ -107,6 +107,8 @@ Sidecar rights map:
 ```json
 {"navalar": "public_domain", "ramabharathi": "public_domain", "shanmuganar": "modern"}
 ```
+
+**Why Ramabharathi is treated as public domain (checked 30 November 2026).** The edition prints "பிலவ வருடம் ஆடி மாதம்", and one story writer, A. Kumaraswamy Pulavar, died in 1922. The Plava year before his death that fits a printed school edition is 1901. The poet is undated and the preface says nothing more is known of him. Kumaraswamy Pulavar's work entered the public domain in India in 1983 (life plus 60 years). A work published in 1901 is public domain in the United States. The one open question is the death dates of the other two story writers, V. Kanagasabapathi Iyer of Nallur and E. Balasubramania Iyer of Tellippalai. Both wrote by 1901, so they are unlikely to have lived past 1965. The full venbas and stories (107 records) are committed. They stay reference-only in grading, as a later poet's reading rather than Avvaiyar's text, not because of copyright.
 
 ## Text problems
 

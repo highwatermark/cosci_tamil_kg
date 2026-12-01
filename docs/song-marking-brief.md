@@ -63,6 +63,6 @@ For a `parallel_domain` link, name who acts, what they do, and who or what recei
 
 ## Rights and reply
 
-The mirrored Tamil is the source. Write every reading from it. Pope and Navalar can help check a difficult sense. Hart, Shanmuganar, Ramabharathi, T. N. Ramachandran and other modern or undated witnesses are reference-only. Keep their wording and paraphrases out of readings, reasons, packets and publications. The marking view exposes only primary text and source facts. Use local files alone. Declare a genuinely missing concept with `id`, `tamil`, `gloss` and `label_source` and report its proposed taxonomy placement to the orchestrator.
+The mirrored Tamil is the source. Write every reading from it. Pope and Navalar can help check a difficult sense. Hart, Shanmuganar, T. N. Ramachandran and other modern or undated witnesses are reference-only, and so is Ramabharathi's public-domain reworking of the Aathichudi. Keep their wording and paraphrases out of readings, reasons, packets and publications. The marking view exposes only primary text and source facts. Use local files alone. Declare a genuinely missing concept with `id`, `tamil`, `gloss` and `label_source` and report its proposed taxonomy placement to the orchestrator.
 
 Run the checker. Reply with the chapters, new concept IDs and proposed placements, counts of links by target book, uncertainties, and text problems. The orchestrator handles shared registries and commits.

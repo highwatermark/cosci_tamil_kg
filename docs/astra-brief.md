@@ -19,9 +19,12 @@ Repository: `/Users/harilakshmanan/Cursor/cosci_knowledge_graph` (private). You 
    to check a hard sense. They are **never quoted, never closely paraphrased, never put in a grading
    packet, never exported** to `viz/` or `site/`, and never shown to a grader. They are:
    - `kg/core/tiruvasagam.jsonl` field `hart`
-   - `kg/core/avvaiyar.jsonl` fields `shanmuganar` and `ramabharathi`
+   - `kg/core/avvaiyar.jsonl` field `shanmuganar`
    - T. N. Ramachandran's English Bharathiyar (Project Madurai pmuni0992-pmuni1010) and any other
      translation or commentary whose author died after 1960 or whose date you cannot establish
+   The `ramabharathi` field (`kg/core/avvaiyar.jsonl`) follows the same handling for a different
+   reason. It is very likely public domain (a 1901 Jaffna edition; see NOTICE), but it is a later
+   poet's reworking of Avvaiyar, so keep it out of packets and exports to keep readings independent.
    - Public-domain witnesses that may be read freely (still never copied into a reading): Pope's 1900
      Tiruvasagam (`pope`), Arumuga Navalar (`navalar`), Parimelazhagar, Manakkudavar.
 5. **No web search for meanings.** The only sources are the files in the repository.
@@ -543,7 +546,7 @@ echoes (each a link to its verse) and polemic, with the same styles as the other
 compactly in `group_book_verses()` of `export_viz.py` (short keys, as the other frames do: e.g. `vo`,
 `af`, `dy`, `pl`, `cl`, `ec`, `pm`). Make deity, place, voice and school **clickable pivots** like the
 existing poet and karu pivots (`#pivot-<kind>-<name>`), and add them to the full-text search's pivot
-results. Never export a `hart`, `shanmuganar`, `ramabharathi` or other modern field.
+results. Never export a `hart`, `shanmuganar` or other modern field, nor the reference-only `ramabharathi` field.
 
 ### 6.3 Progress in the atlas
 
