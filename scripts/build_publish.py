@@ -181,6 +181,10 @@ def main():
     atlas = (ROOT / "viz/index.html").read_text(encoding="utf-8")
     for f in sorted((ROOT / "viz").glob("data_*.js")):
         copy("viz/" + f.name)
+    if not (ROOT / "research-atlas/dist/index.html").exists():
+        # no Research Atlas to link to: drop the header link rather than publish a dead one.
+        # (Nilai's button stays hidden on its own unless the page answers.)
+        atlas = re.sub(r'\s*<a href="\.\./research-atlas/[^"]*">[^<]*</a>', "", atlas)
     write_page(atlas, "viz/index.html")
 
     # the Tamil Research Atlas and its evidence. It keeps its own git repository inside this

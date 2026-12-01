@@ -6,7 +6,7 @@ the list was last updated by the site on 20 May 2026).
 
 ## Status: complete (29 November 2026)
 
-The project reached its planned end with Stage 4 (commit `5fbe61d`). By the owner's decision of
+The project reached its planned end with Stage 4 (commit `7434acf`). By the owner's decision of
 29 November 2026, the scope closed after Bharathiyar, Avvaiyar and the Tholkappiyam.
 
 | | |
@@ -26,7 +26,6 @@ The project reached its planned end with Stage 4 (commit `5fbe61d`). By the owne
 - **Tamil Corpus Atlas** (`viz/index.html`): every marked verse, link, concept and bridge.
 - **Nilai** (`site/nilai/v4/index.html`): thirteen bilingual walks through the graph.
 - **Methods report** (`docs/report/index.html`): grader agreement by wave and field.
-- **Research Atlas** (`research-atlas/dist/index.html`).
 
 **Reports.** [docs/song-wave-report.md](docs/song-wave-report.md) is the Stage 4 report for the final
 seven books and the grammar. [docs/corpus-summary.md](docs/corpus-summary.md) gives the whole graph's
@@ -123,7 +122,7 @@ which you fetch yourself from Project Madurai. Python 3 standard library only, u
 
 ## Terms of use & corpus setup
 
-This repository (private since 30 November 2026) contains the **crawler/extraction scripts, catalog metadata, knowledge graph (`kg/`), and Nilai bilingual explorer (`site/`)**, which reference and link across works using brief verbatim quotes.
+This repository contains the **crawler/extraction scripts, catalog metadata, knowledge graph (`kg/`), and Nilai bilingual explorer (`site/`)**, which reference and link across works using brief verbatim quotes.
 
 Full source texts (`data/raw/`, `data/text/`, and `data/pdf_text/`) are **excluded and gitignored** from the current tree because Project Madurai includes both public-domain classical works and modern contributions/translations hosted with author consent given specifically to Project Madurai.
 
@@ -145,7 +144,7 @@ and Pope are public domain and stay.
 The clean filter empties private editorial gloss lists in committed Siddhar core records and preserves the Tamil verse, source locators and public-domain 1887 variant notes.
 
 - **Source files** (`pmuni0612`, `0518`, `0774`, `0777`, `0778` in `data/raw/utf8/`,
-  `data/text/` and `data/raw/pdf/`) are listed in `.gitignore` and live only on this machine.
+  `data/text/` and `data/raw/pdf/`) are listed in `.gitignore` and are not in this repository.
   A fresh clone lacks them; `crawl.py` fetches any file its log records but the disk lacks,
   and `extract.py` rebuilds the text:
 
@@ -170,7 +169,7 @@ The clean filter empties private editorial gloss lists in committed Siddhar core
 
   A fresh clone checks out the blanked copies, so the builders there see empty quotations
   for these commentators until they are rebuilt from the re-fetched sources.
-- **Known issue:** commits before `e6f4f6d` still contain the full mirror (`data/raw/`, `data/text/`), including these commentaries, and commits before the clean filter contain unblanked quotations in `kg/core/commentaries.jsonl`. History has not been rewritten yet.
+- **History:** on 30 November 2026 the history was rewritten. The Project Madurai mirror (`data/raw/`, `data/text/`, `data/pdf_text/`) and the in-copyright commentary and translation quotations were removed from every commit, and this repository was recreated from the cleaned history. No commit in it holds them.
 
 ## Layout
 
@@ -396,7 +395,7 @@ so a higher pass rate is expected, but both auditors were Claude, and each threa
 
 **Graph explorer.** `viz/index.html` (the Tamil Corpus Atlas) shows the verses, links, concepts and
 threads. It loads `viz/data_core.js` and one data file per group, so serve it rather than opening the
-file directly. Serve `public/` (see "Status" above) so its links to Nilai and the Research Atlas work.
+file directly. Serve `public/` (see "Status" above) so its links to Nilai work.
 
 Rebuild with:
 
