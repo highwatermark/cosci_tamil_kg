@@ -26,6 +26,7 @@ The project reached its planned end with Stage 4 (commit `7434acf`). By the owne
 - **Tamil Corpus Atlas** (`viz/index.html`): every marked verse, link, concept and bridge.
 - **Nilai** (`site/nilai/v4/index.html`): thirteen bilingual walks through the graph.
 - **Methods report** (`docs/report/index.html`): grader agreement by wave and field.
+- **Research Atlas** (`research-atlas/dist/index.html`): the Siddhar-and-science comparisons, with their controls and sources.
 
 **Reports.** [docs/song-wave-report.md](docs/song-wave-report.md) is the Stage 4 report for the final
 seven books and the grammar. [docs/corpus-summary.md](docs/corpus-summary.md) gives the whole graph's
@@ -112,8 +113,8 @@ which you fetch yourself from Project Madurai. Python 3 standard library only, u
    Then open `http://localhost:8821/`. Run the tests with
    `python3 -I -m unittest discover -s scripts -p 'test_*.py'`.
 
-   - The Tamil Research Atlas (`research-atlas/`) is a separate repository, git-ignored here.
-     Without it, `build_publish.py` publishes everything else and leaves it out.
+   - The Tamil Research Atlas is built into `research-atlas/dist/` by
+     `python3 -I research-atlas/assemble.py`, which reads its comparisons and sources from this repository.
    - On a fresh checkout, `site/nilai/v4/build.py` may re-encode the `.webp` images in
      `site/nilai/assets/web/` because it compares file times. Discard those changes with
      `git checkout -- site/nilai/assets/web`.
@@ -395,7 +396,7 @@ so a higher pass rate is expected, but both auditors were Claude, and each threa
 
 **Graph explorer.** `viz/index.html` (the Tamil Corpus Atlas) shows the verses, links, concepts and
 threads. It loads `viz/data_core.js` and one data file per group, so serve it rather than opening the
-file directly. Serve `public/` (see "Status" above) so its links to Nilai work.
+file directly. Serve `public/` (see "Status" above) so its links to Nilai and the Research Atlas work.
 
 Rebuild with:
 

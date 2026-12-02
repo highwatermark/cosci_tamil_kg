@@ -1,0 +1,216 @@
+<!doctype html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="../../"><title>Reading across all 45 indexed Tamil collections</title><style>body{margin:2rem auto;padding:0 1.2rem;max-width:55rem;font:17px/1.65 system-ui;color:#1d2836}a{color:#155e70}h1,h2,h3{line-height:1.2}pre{overflow:auto;padding:1rem;background:#f0f4f2}table{border-collapse:collapse}th,td{padding:.55rem;border-bottom:1px solid #bbb;text-align:left;vertical-align:top}</style><main><a href="index.html">Research atlas</a><h1>Reading across all 45 indexed Tamil collections</h1><p>Start with a word that changes its meaning as it travels. In Kural 948 a physician should investigate an illness and its cause. In Ainthinai Ezhupathu 5 a lover&#x27;s kindly glance is life-sustaining medicine. In Manimekalai 19 a bowl of food is called life medicine just before a king is asked to convert a prison into a charitable institution. A graph can correctly connect all three passages by vocabulary and still misrepresent all three if it assigns them the same kind of remedy.</p>
+<p>There are <strong>45 readings, one for each of the 45 book identifiers</strong> in the snapshot of 41,583 indexed Tamil units. Some identifiers cover multiple works. Units can be couplets, stanzas, poems or editorial line ranges. All 45 selected passages received a Tamil-first interpretive reading. The other 41,538 units did not receive that treatment in this ledger. The English accounts are one machine reader&#x27;s paraphrases. They have no human scholarly sign-off or independent translation accuracy score.</p>
+<h3>Four paths through the evidence</h3>
+<p class="report-item">• <strong>What does knowing within change?</strong> In Sivavakkiyam 215 inner realization has an explicit social consequence in the denial of caste difference. In Tirumanthiram 725 recognizing a temple within changes how the speaker cares for the body. In Prabandham 1222 an injunction addressed to the mind leads outward to a temple. A graph can label these outcomes separately as equality, bodily care and worship.</p>
+<p class="report-item">• <strong>What did measurement mean to the speaker?</strong> Pattupattu 9 traces goods going ashore and out to sea and calls their number beyond reckoning. Purananuru 18 makes water provision a ruler&#x27;s practical responsibility. Thirumurai 2.99.9 imagines divine extent defeating two gods&#x27; attempt to measure it. Reading the verb alone loses the measured object, the agent and whether the attempt succeeds.</p>
+<p class="report-item">• <strong>Which comparisons can lead to a study?</strong> Akananuru 85 supplies a concrete animal-feeding scene that a reader can compare with other elephant scenes, coding food, recipient, location and narrative function. Thiruppugazh 344 supplies recurring syllables one could compare across identified performances, annotating pauses, duration and repetitions. These are research designs. The passages do not report the observations such studies would collect.</p>
+<p class="report-item">• <strong>Where should a proposed link stop?</strong> Paripadal 3 names elements and celestial bodies within a hymn to Māyōn. Its encompassing divine reality supports a comparison about devotional cosmology. The passage specifies no physical field, coupling, energy unit or detector that would make universal energy transfer a testable inference. Likewise, Tolkappiyam&#x27;s attribution of one faculty to grasses and trees invites a history of classification. It cannot settle a contemporary question about subjective experience in plants.</p>
+<h3>Following a reading</h3>
+<p>Find the listed Tamil phrase in the linked edition and read the surrounding lines. The link opens the whole edition. Project Madurai sometimes joins or separates words differently from the indexed line, so searching for a shorter portion may help. Ask who speaks, whom they address, what a comparison is doing and whether a second reading might account for the wording. Each entry gives an interpretive limit that a reviewer can challenge.</p>
+<h3>Coverage and reproduction</h3>
+<p>Selection was purposive. We inspected Tamil passages containing words associated with illness, medicine, rain, sense, inquiry and measurement, as well as passages chosen for a relevant argument, fragment or counterexample. This selection overrepresents medical and weather vocabulary. The number of examples here cannot estimate the frequency of a theme, the accuracy of the full translation corpus or the strength of links within a tradition. Chronology and priority require separately dated witnesses.</p>
+<p>The machine-readable ledger supplies the exact anchor, canonical identifier and Project Madurai edition key for every entry. To recheck from the repository root, run the following with Python 3. It compares the book set with the live index, verifies exact line membership, checks each local edition&#x27;s catalogued SHA-256 digest and searches its visible text with spacing and punctuation folded. It verifies citation integrity. A second reader must still assess the English interpretation and plausible alternatives. When ingestion adds a book the set comparison reports the outstanding identifier.</p>
+<pre><code>python3 - &lt;&lt;&#x27;PYTHON&#x27;
+from pathlib import Path
+import hashlib, html, json, re, sys
+sys.path.insert(0, &#x27;scripts&#x27;)
+from science_inquiry import folded, rows, units
+corpus = dict(units())
+notes = list(rows(Path(&#x27;kg/science/consciousness/book-readings.jsonl&#x27;)))
+books = {i.partition(&#x27;:&#x27;)[0] for i in corpus}
+reviewed = {r[&#x27;book&#x27;] for r in notes}
+assert reviewed == books, sorted(books ^ reviewed)
+assert len(notes) == len(reviewed)
+catalog = {r[&#x27;id&#x27;]: r for r in rows(Path(&#x27;data/catalog/documents.jsonl&#x27;))}
+for r in notes:
+    assert r[&#x27;book&#x27;] == r[&#x27;id&#x27;].partition(&#x27;:&#x27;)[0]
+    assert any(r[&#x27;anchor&#x27;] in line for line in corpus[r[&#x27;id&#x27;]]), r[&#x27;id&#x27;]
+    edition = catalog[&#x27;utf8__&#x27; + r[&#x27;source&#x27;]]
+    assert r[&#x27;source_url&#x27;] == edition[&#x27;url&#x27;]
+    raw = Path(edition[&#x27;raw_path&#x27;]).read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == edition[&#x27;sha256&#x27;]
+    text = html.unescape(re.sub(&#x27;&lt;[^&gt;]+&gt;&#x27;, &#x27; &#x27;, raw.decode(&#x27;utf-8-sig&#x27;)))
+    assert folded(r[&#x27;anchor&#x27;]) in folded(text), r[&#x27;id&#x27;]
+print(len(notes), &#x27;readings verified across&#x27;, len(corpus), &#x27;available units&#x27;)
+PYTHON</code></pre>
+<h3>Book-by-book readings</h3>
+<h4>acharakkovai:32</h4>
+<p><strong>உமிழ்வோடு</strong> · Conduct</p>
+<p>A person of discernment refrains from spitting or relieving themselves in ten named places. Path, cattle enclosure and sacred precinct share one rule of conduct.</p>
+<p>The verse gives a rule of place and bodily comportment. An explanation in terms of germs would need separate evidence. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0024.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0024</a></p>
+<h4>ainkurunuru:243</h4>
+<p><strong>அறியா வேலன்</strong> · Love lyric</p>
+<p>The speaker asks whether the mother will accept a ritual specialist&#x27;s account of a young woman&#x27;s suffering. Calling him unknowing brings authority itself into question.</p>
+<p>A contested explanation in a love poem cannot establish a medical diagnosis or a rejection of all ritual. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0028.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0028</a></p>
+<h4>ainthinai_aimpathu:5</h4>
+<p><strong>துளிகலந்து வீழ்தருங் கண்</strong> · Love lyric</p>
+<p>When clouds crowd the mountain and wind brings rain, drops also fall from the watching eye. The poem lets the reader feel a season through someone&#x27;s tears.</p>
+<p>The correspondence supplies no measure of how weather affects mood. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0027.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0027</a></p>
+<h4>ainthinai_ezhupathu:5</h4>
+<p><strong>இன்னுயிர் தாங்கும் மருந்து</strong> · Love lyric</p>
+<p>The addressee is asked to give the young woman a kindly look. His regard is the medicine that can sustain her life.</p>
+<p>The proposed remedy is relational. No drug or preparation is identified. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0027.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0027</a></p>
+<h4>akananuru:85</h4>
+<p><strong>முற்றா மூங்கில் முளைதருபு, ஊட்டும்</strong> · Love lyric</p>
+<p>An elephant supplies tender bamboo in a scene of calf hunger and care. The friend places that scene within a reminder of the season when the absent lover promised to return.</p>
+<p>This is evidence for the poem&#x27;s representation of animal care. Frequency and species-wide behaviour remain unmeasured. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0229.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0229</a></p>
+<h4>avvaiyar:moodurai:20</h4>
+<p><strong>மாமலையில் உள்ள மருந்தே</strong> · Moral verse</p>
+<p>Disease can arise in one&#x27;s own body while the cure grows on a distant mountain. The reversal prepares the point that someone outside the family can be a true help.</p>
+<p>No particular mountain drug or curative effect can be recovered here. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0002.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0002</a></p>
+<h4>civaka_cintamani:2785</h4>
+<p><strong>வீழ்பிடிகள் சிந்தித்தும்</strong> · Epic narrative</p>
+<p>Wounded elephants tremble, remember their female companions and suffer inwardly. The narration gives animal memory a place in the cost of combat.</p>
+<p>Narrative access to an animal&#x27;s thoughts supplies neither an observation protocol nor neural evidence. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0672_03.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0672_03</a></p>
+<h4>elathi:57</h4>
+<p><strong>கருஞ்சிரங்கு வெண்தொழுநோய்</strong> · Moral verse</p>
+<p>The naming of bodily afflictions leads into a duty to relieve distress and feed sufferers. The verse imagines kingship as recompense for care.</p>
+<p>Mapping these historical names to particular modern diseases needs more than a shared symptom. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0029.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0029</a></p>
+<h4>iniyavai_narpathu:2</h4>
+<p><strong>நிலையாமை நோக்கி</strong> · Moral verse</p>
+<p>The praise of household life is conditional. Contemplating impermanence can also make renunciation desirable.</p>
+<p>Impermanence is a reason for choosing a way of life. No lifespan is calculated. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0025.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0025</a></p>
+<h4>innaa_narpathu:1</h4>
+<p><strong>மந்திரம் வாயா விடின்</strong> · Moral verse</p>
+<p>Among painful outcomes the poet includes the case where a mantra fails. The little conditional ending matters to how the claim is read.</p>
+<p>The admission of failure gives no rate of success or test of efficacy. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0025.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0025</a></p>
+<h4>kainnilai:33</h4>
+<p><strong>களையாரோ நீயுற்ற நோய்</strong> · Fragmentary love lyric</p>
+<p>A question survives about whether a chariot-borne arrival might relieve someone&#x27;s distress. Visible gaps in the opening lines interrupt the scene.</p>
+<p>The surviving text leaves the full circumstances of the affliction unresolved. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0051.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0051</a></p>
+<h4>kalavazhi_narpathu:3</h4>
+<p><strong>களிற்றுக்கோ டூன்றி யெழுவர்</strong> · Battle poem</p>
+<p>People slipping amid flowing blood use an elephant tusk for support to rise. The sound of rain belongs to the description of the battle drum.</p>
+<p>A literal search for rain would misclassify the setting. The episode gives no casualty rate. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0025.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0025</a></p>
+<h4>kalittokai:99</h4>
+<p><strong>வடுக் காட்டக், கண் காணாதற்று</strong> · Love lyric</p>
+<p>An eye with reach into the distance cannot see its own blemish. The speaker uses this asymmetry to expose the powerful addressee&#x27;s failure to see a woman&#x27;s suffering.</p>
+<p>The comparison turns on recognition and responsibility. No test of eyesight is described. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0221.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0221</a></p>
+<h4>kar_narpathu:40</h4>
+<p><strong>நோய்தீர் மருந்தாகி</strong> · Seasonal love lyric</p>
+<p>For the woman distressed that the promised signs have come while her lover has stayed away, the darkening sky becomes medicine. Expectation changes the sky&#x27;s significance.</p>
+<p>The poem does not identify a pharmacological action of clouds. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0029.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0029</a></p>
+<h4>kundalakesi:5</h4>
+<p><strong>நெய்யினா லவிக்க லாமோ</strong> · Argument in verse</p>
+<p>Can ghee extinguish a fire? The question challenges the claim that indulging desire will consume desire itself.</p>
+<p>An argumentative analogy cannot determine the effects of a treatment for addiction. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0507.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0507</a></p>
+<h4>kural:948</h4>
+<p><strong>நோய்முதல் நாடி</strong> · Medical maxim</p>
+<p>Investigate the illness, its source and the means of easing it, then act fittingly. Repetition of the verb for inquiry makes the order of reasoning audible.</p>
+<p>The maxim names no clinical trial, remedy or outcome. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0001</a></p>
+<h4>kuruntokai:3</h4>
+<p><strong>கருங்கோற் குறிஞ்சிப் பூக்கொண்டு</strong> · Love lyric</p>
+<p>Land, sky and water become measures that a bond exceeds. Then a bee&#x27;s mountain flower and its honey bring the scale of the claim close to hand.</p>
+<p>The superlatives measure the speaker&#x27;s attachment. They give no cosmological dimensions. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0110.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0110</a></p>
+<h4>manimekalai:19:144-162</h4>
+<p><strong>உயிர் மருந்து இது</strong> · Epic dialogue</p>
+<p>A miraculous begging bowl relieves hunger. Asked what he can do, the king receives a request to turn the prison into a charitable institution. The movement from food to policy matters to what &#x27;life medicine&#x27; means.</p>
+<p>The narrative can motivate a question about institutions and hunger. Its bowl supplies no reproducible treatment. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0141.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0141</a></p>
+<h4>muthumozhikkanchi:33</h4>
+<p><strong>நாணில் வாழ்க்கை</strong> · Moral maxim</p>
+<p>A life without a sense of shame is weighed against hunger. The ethical cost is expressed in terms of a bodily deprivation anyone can recognize.</p>
+<p>This comparison gives no physiological ranking of hunger and shame. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0025.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0025</a></p>
+<h4>naga_kumara_kaviyam:22</h4>
+<p><strong>கறமழை யைப்பெயுந்</strong> · Epic devotional scene</p>
+<p>The ascetic&#x27;s teaching falls as a rain of virtue upon living beings. The devotee reveres the teacher whose words carry it.</p>
+<p>Reading rain as actual precipitation would erase the teacher and the act of hearing. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0601.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0601</a></p>
+<h4>naladiyar:247</h4>
+<p><strong>பிரியப் பிரியுமாம் நோய்</strong> · Moral verse</p>
+<p>Association with discerning people increases joy. Distance from people who fail to understand lets distress recede. The repeated verbs convey a gradual change.</p>
+<p>The relation is an ethical judgment about company. It supplies no psychiatric diagnosis. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0016.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0016</a></p>
+<h4>nanmanikkadigai:47</h4>
+<p><strong>மழையின்றி மாநிலத்தார்க் கில்லை</strong> · Moral verse</p>
+<p>The need for rain begins a chain that also makes rain depend on ascetics, austerity on kingship and kingship on householders. The circular dependence puts ordinary households inside political order.</p>
+<p>Ecological dependence and a moral account of rain have different evidential standing. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0047.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0047</a></p>
+<h4>natrinai:160</h4>
+<p><strong>மழைக் கண் காணா ஊங்கே</strong> · Love lyric</p>
+<p>The speaker claims to have understood honour and right conduct before seeing the woman&#x27;s rain-like eyes. Encounter changes what that earlier confidence is worth.</p>
+<p>The rain epithet characterizes eyes within the encounter. It records no weather event. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0296.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0296</a></p>
+<h4>neelakesi:235</h4>
+<p><strong>வீடு பேறும் வினையு முரைப்புழி</strong> · Debate narrative</p>
+<p>A seated teacher expounds liberation and action before an audience. Attribution to a particular speaker matters in a work staged around debate.</p>
+<p>This scene alone cannot establish the narrator&#x27;s assent to every doctrine taught there. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0538.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0538</a></p>
+<h4>paripadal:3</h4>
+<p><strong>தீ வளி விசும்பு நிலன் நீர் ஐந்தும்</strong> · Devotional hymn</p>
+<p>Fire, air, space, earth and water join sun, moon and other beings in a catalogue addressed to Māyōn. Multiplicity is gathered into the relation to the deity.</p>
+<p>A sacred whole here gives no physical field, instrument or test of cosmic consciousness. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0087.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0087</a></p>
+<h4>patitruppattu:45</h4>
+<p><strong>மழைகொளக் குறையாது புனல்புக நிறையாது</strong> · Royal praise</p>
+<p>An ocean neither visibly emptied by rain-taking nor filled by incoming water magnifies the feat of facing its waves. Observe where the description lands in this praise of power.</p>
+<p>The apparent constancy of the sea gives no quantified water balance. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0038.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0038</a></p>
+<h4>pattupattu:9:127-139</h4>
+<p><strong>நீரினின்று நிலத்தேற்றவும்</strong> · Port-city poem</p>
+<p>Rain and mountain runoff introduce cargo moving in both directions between ship and land. The tiger mark and piled sacks make the movement of goods unusually concrete.</p>
+<p>The weather analogy gives no rainfall or cargo volumes. The text itself calls the goods beyond reckoning. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0077.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0077</a></p>
+<h4>pazhamozhi_nanooru:93</h4>
+<p><strong>விதைத்தாலும் நாறாத வித்துள</strong> · Proverb verse</p>
+<p>Some flowers yield no fruit and some sown seeds never sprout. These everyday failures challenge the expectation that anyone instructed will acquire understanding.</p>
+<p>The counterexamples work rhetorically. They give neither a germination rate nor a general law of learning. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0036.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0036</a></p>
+<h4>prabandham:1222</h4>
+<p><strong>வணங்கென் மனனே</strong> · Devotional hymn</p>
+<p>Cuckoos, peacocks and rain-washed groves locate the temple at Nāṅgūr. The closing direction to the speaker&#x27;s own mind is to bow there.</p>
+<p>Inner address coexists with public temple worship. A simple inward-versus-external classification misses this. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0006_01</a></p>
+<h4>purananuru:18</h4>
+<p><strong>நீரும் நிலனும்</strong> · Counsel to a king</p>
+<p>Joining water and land is credited with creating bodily life. The address to a ruler makes provision for water a public obligation and connects it to food.</p>
+<p>A practical rationale for water management does not supply a measured yield or hydraulic design. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0057.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0057</a></p>
+<h4>siddhar:sivavakkiyam:215</h4>
+<p><strong>தம்முளே பெற்றுணர்ந்த ஞானிகள்</strong> · Siddhar verse</p>
+<p>The verse moves from an expansive divine radiance to knowers who realize it within themselves, then denies caste difference. Social equality is part of what this realization entails here.</p>
+<p>The sequence establishes a religious and social claim. It identifies no universal energy signal or means of measuring one. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0269.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0269</a></p>
+<h4>silappathikaram:7:186-189</h4>
+<p><strong>வண்டல் திரைஅழிப்பக்</strong> · Coastal song within an epic</p>
+<p>Waves destroy a construction on the shore and hands scoop sand in response. The coastal voice surrounds an accusation about the lingering affliction brought to women.</p>
+<p>The seaside action belongs to an address with emotional stakes. It gives no erosion rate. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0046.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0046</a></p>
+<h4>sirupanchamoolam:payiram</h4>
+<p><strong>சிறுபஞ்ச மூலம்செய் தான்</strong> · Prefatory praise</p>
+<p>The preface names the maker and the work and praises relief from affliction. Its threshold position matters when interpreting the medicinal title of a book of ethical verses.</p>
+<p>Praise in a preface does not establish the ingredients, dose or efficacy of a five-root medicine. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0029.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0029</a></p>
+<h4>soolamani:396</h4>
+<p><strong>ரழிபசி யகற்றும்</strong> · Epic praise</p>
+<p>Relieving the severe hunger of the distressed opens the verse. Praise then turns to virtue, restraint of sensory enjoyment and the holy teacher&#x27;s words.</p>
+<p>The conjunction invites inquiry into the ethics of feeding. It supplies no biological mechanism of liberation. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0035_02.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0035_02</a></p>
+<h4>thinaimalai_nootraimpathu:142</h4>
+<p><strong>மாலும்மா றாநோய் மருந்து</strong> · Love lyric</p>
+<p>The woman&#x27;s persistent affliction finds its remedy in the man&#x27;s chest. The opening image of water birds belongs to an address to the man of the cultivated fields.</p>
+<p>Literalizing the remedy would miss its bodily and relational referent. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0056.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0056</a></p>
+<h4>thinaimozhi_aimpathu:45</h4>
+<p><strong>உடலுள் உறுநோய்</strong> · Coastal love lyric</p>
+<p>Pearls and the women who wear them locate the coastal lord. A friend&#x27;s affliction is said to be inside the body as her condition is voiced to him.</p>
+<p>An embodied description of longing is insufficient for retrospective diagnosis. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0027.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0027</a></p>
+<h4>thirikadugam:96</h4>
+<p><strong>பெய்எனப் பெய்யும் மழை</strong> · Moral verse</p>
+<p>The wife who discerns intention, the ascetic who acts fittingly and the king who avoids wrongdoing are granted the power to call rain. Gender and rank organize this ideal of conduct.</p>
+<p>The praise gives no observations testing whether virtue changes weather. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0048.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0048</a></p>
+<h4>thirumurai:2.99.9</h4>
+<p><strong>சென்றளந்துங் காண்கிலா</strong> · Temple hymn</p>
+<p>Vishnu and Brahma go to measure and cannot see the divine extent. The movement of the stanza is toward visiting Kōṭikāvu, with relief from affliction promised.</p>
+<p>The thwarted attempt marks divine immeasurability. No measurement result or medical outcome is recorded. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0162.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0162</a></p>
+<h4>thiruppugazh:344</h4>
+<p><strong>இச்சிறுமி நொந்து</strong> · Devotional petition</p>
+<p>The moon and the sounding sea trouble a young woman. The voice asks for reassurance and turns to the peacock-riding lord. Repeated syllables give the petition an insistent audible shape.</p>
+<p>The words support a study of repetition in performance. Effects on listeners would require recordings and a listening study. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0187.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0187</a></p>
+<h4>tholkappiyam:porul:9:28</h4>
+<p><strong>புல்லும் மரனும் ஓர் அறிவினவே</strong> · Classification in a grammar</p>
+<p>Grasses and trees are grouped as beings with one faculty of knowing. The next line explicitly allows other members of the same class: a category is taught through examples without closing its membership.</p>
+<p>This historical sensory taxonomy provides no evidence that plant signalling today equals a particular subjective experience. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0100.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0100</a></p>
+<h4>tirumanthiram:725</h4>
+<p><strong>உடம்பினுக் குள்ளே யுறுபொருள் கண்டேன்</strong> · Devotional reflection</p>
+<p>The speaker formerly despised the body. Finding an abiding reality within and recognizing the divine temple there changes the speaker&#x27;s practice to caring for the body.</p>
+<p>The verse&#x27;s reversal gives a reason for bodily care. It prescribes no breathing schedule, drug or quantum mechanism. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0009_01.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0009_01</a></p>
+<h4>tiruvasagam:640</h4>
+<p><strong>வீணை முரன்றெழும் ஓசையில்</strong> · Devotional hymn</p>
+<p>The sound of the vīṇā and anticipated delight belong to a succession of questions that culminate in the Lord&#x27;s gracious appearance. The music is imagined within that condition.</p>
+<p>This evocation of sound supplies neither a recording nor evidence for a therapeutic frequency. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0003_02.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0003_02</a></p>
+<h4>udayana_kumara_kaviyam:361</h4>
+<p><strong>பொறிகளை மனத்தடக்கிப்</strong> · Ascetic epic</p>
+<p>Protecting six classes of embodied beings stands beside drawing the senses under the mind, vows and meditation. Cultivation of attention occurs within an ethic of care.</p>
+<p>The scene offers no controlled assessment of fasting or meditation and no warrant for medical prescriptions. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0597.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0597</a></p>
+<h4>valayapathi:59</h4>
+<p><strong>கொம்பிடை வாழுங் குரங்கும்</strong> · Fragmentary moral verse</p>
+<p>Women depicted as moving from the less wealthy lover to the wealthier are compared to branch-dwelling monkeys. The simile exposes the speaker&#x27;s judgment about attachment and wealth.</p>
+<p>This gendered comparison cannot establish the actual behaviour of either women or monkeys. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0062.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0062</a></p>
+<h4>yasodhara_kaviyam:255</h4>
+<p><strong>பிறவியின் மறுகு வெந்நோய்</strong> · Religious epic</p>
+<p>A collective voice recalls earlier births and credits a religious teacher with escape from the burning sickness of rebirth. Memory is narrated within a claim about liberation.</p>
+<p>The testimony gives the narrative&#x27;s understanding of rebirth. It supplies no independent verification of past-life recall. <a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0508_02.html" target="_blank" rel="noopener noreferrer">Tamil edition pmuni0508_02</a></p></main></html>
