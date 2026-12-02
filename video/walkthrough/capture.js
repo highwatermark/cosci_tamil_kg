@@ -3,8 +3,8 @@
 // timeline.json gives each scene's length in seconds (from the narration). Needs playwright-core and
 // a Chromium build; set PW_CORE and PW_CHROME if they are not at the defaults below.
 const fs = require('fs'), path = require('path');
-const { chromium } = require(process.env.PW_CORE || '/Users/harilakshmanan/Cursor/career_ops/node_modules/playwright-core');
-const CHROME = process.env.PW_CHROME || (process.env.HOME + '/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing');
+const { chromium } = require(process.env.PW_CORE || 'playwright-core');
+const CHROME = process.env.PW_CHROME || undefined;  // undefined: Playwright's own Chromium
 const SITE = 'https://highwatermark.github.io/cosci_tamil_kg/';
 const [OUT, TIMELINE, ...ONLY] = process.argv.slice(2);
 const T = JSON.parse(fs.readFileSync(TIMELINE, 'utf8'));
