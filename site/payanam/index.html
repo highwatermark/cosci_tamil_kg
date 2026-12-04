@@ -320,6 +320,7 @@ function lensSentence(id) {
   let s = l === "speaks" ? `<b>${esc(r.en)} is at the centre of this verse:</b> the reading opens with your role, speaking or acting.`
     : l === "appears" ? `<b>${esc(r.en)} is in this verse,</b> though someone else is at its centre.`
     : l === "concerns" ? `<b>${esc(r.en)} is not named here,</b> but the verse turns on your role's concerns.`
+    : S.quest && S.quest.traveller ? `<b>${esc(r.en)} is not in this verse.</b> You're walking this thread as a traveller, so read it for the concept.`
     : `<b>${esc(r.en)} is not in this verse.</b> Read it as an outsider to its world.`;
   if (mine.length) s += `<br>Your concerns here: <span class="ta">${esc(mine.join(", "))}</span>.`;
   return s;
@@ -346,7 +347,7 @@ const hopsWord = n => n === 1 ? "1 hop" : n + " hops";
 function questBooks(c) { return Object.entries(D.conceptBooks[c] || {}).filter(([b]) => b !== "tholkappiyam" && route(S.book, b)).sort((a, b) => b[1] - a[1]); }
 // A thread: verses that all carry the concept, each joined to the next by a sound link, each in a
 // different book. Prefer threads that visit more books and verses with the role at their centre.
-function planThread(c, role) {
+function planThread(c, role) { // for a traveller; role threads come from roleThreads
   const edges = (D.threads[c] || []).filter(i => !adultL(i)).map(i => LINKS[i]), adj = new Map();
   for (const l of edges) for (const [u, v] of [[l.a, l.b], [l.b, l.a]]) { if (!adj.has(u)) adj.set(u, []); adj.get(u).push([v, l.i]); }
   const bonus = id => { const l = role ? lensOf(id, role) : null; return l === "speaks" ? 4 : l === "appears" ? 2 : 0; };
@@ -367,15 +368,29 @@ function planThread(c, role) {
   for (const s of starts.slice(0, 80)) { if (budget < 0) break; dfs([s], [], new Set([bookOf(s)]), bonus(s) * 1.5); }
   return best && best.stops.length >= 3 ? best : null;
 }
+// Under a role, a thread stops only where the role is present (planned in build_payanam.py as roleThreads).
+// A concept with no such chain is walked as a traveller, and the game says so before you start.
+function roleThread(c, role) { const t = role && (D.roleThreads[role] || {})[c]; return t ? {stops: t[0], links: t[1]} : null; }
+const thTa = q => q.walk ? ROLE[q.role].ta : D.concepts[q.concept][0];
+const thGloss = q => q.walk ? `following ${ROLE[q.role].en.toLowerCase()} from book to book` : D.concepts[q.concept][1].split(";")[0];
+function startWalk() {
+  const w = D.roleWalks[S.role]; if (!w) return;
+  beginThread({type: "thread", walk: true, role: S.role, concept: null, stops: w[0], links: w[1]});
+}
+function beginThread(q) {
+  Object.assign(q, {step: 0, found: {}, voiced: {}, goal: q.stops.length});
+  S.quest = q; S.epic = null;
+  const first = bookOf(q.stops[0]);
+  save(); closeOverlay();
+  if (S.book !== first) { S.book = first; S.trail.push(first); }
+  S.view = "map"; cam.x = BOOK[first].x; cam.y = BOOK[first].y; focusBook(first, .9);
+  refresh(); coachMaybe(); showQuestPanel();
+  if (q.traveller) toast(`${esc(ROLE[S.role].en)} is not in a chain of verses about <span class="ta">${esc(D.concepts[q.concept][0])}</span>, so you walk this thread as a traveller.`);
+}
 async function startConceptQuest(c) {
-  const th = planThread(c, S.role);
+  const mine = roleThread(c, S.role), th = mine || planThread(c, null);
   if (th) {
-    S.quest = {type: "thread", concept: c, stops: th.stops, links: th.links, step: 0, found: {}, voiced: {}, goal: th.stops.length}; S.epic = null;
-    const first = bookOf(th.stops[0]);
-    save(); closeOverlay();
-    if (S.book !== first) { S.book = first; S.trail.push(first); }
-    S.view = "map"; cam.x = BOOK[first].x; cam.y = BOOK[first].y; focusBook(first, .9);
-    refresh(); coachMaybe(); showQuestPanel();
+    beginThread({type: "thread", concept: c, role: mine ? S.role : null, traveller: !!S.role && !mine, stops: th.stops, links: th.links});
     return;
   }
   const goal = Math.min(7, questBooks(c).length);
@@ -420,7 +435,7 @@ function onOpenVerse(id) {
   if (S.quest && S.quest.type === "thread" && threadNext() === id) {
     const q = S.quest; q.found[b] = id; q.step++;
     if (S.role && lensOf(id, S.role) === "speaks") q.voiced[b] = id;
-    toast(`✦ Stop ${q.step} of ${q.stops.length}: <span class="ta">${esc(D.concepts[q.concept][0])}</span> in ${esc(BOOK[b].name)}.`, "gold");
+    toast(`✦ Stop ${q.step} of ${q.stops.length}: <span class="ta">${esc(thTa(q))}</span> in ${esc(BOOK[b].name)}.`, "gold");
     if (questDone()) setTimeout(showComplete, 2200);
   } else if (S.quest && S.quest.type === "concept") {
     const v = verse(id);
@@ -513,7 +528,16 @@ function leaveEpic() { S.epic = null; save(); refresh(); showBookPanel(S.book); 
 
 // ---------- persistence ----------
 function save() { if (S.quest || S.epic || S.role) store.set("picked", true); store.set("state", {role: S.role, quest: S.quest, epic: S.epic, book: S.book, hops: S.hops, trail: S.trail.slice(-60), visitedLandmarks: S.visitedLandmarks}); }
-function restore() { const s = store.get("state", null); if (s && s.book && BOOK[s.book]) Object.assign(S, s); }
+function restore() {
+  const s = store.get("state", null); if (s && s.book && BOOK[s.book]) Object.assign(S, s);
+  // a thread saved before role threads existed may stop where the role is absent: replan it, or mark it a traveller's
+  const q = S.quest;
+  if (q && q.type === "thread" && S.role && !q.walk && !("role" in q)) {
+    const mine = roleThread(q.concept, S.role);
+    if (mine) Object.assign(q, {role: S.role, stops: mine.stops, links: mine.links, step: 0, found: {}, voiced: {}, goal: mine.stops.length});
+    else q.traveller = true;
+  }
+}
 
 // ---------- guide: one clear next step ----------
 function guideState() {
@@ -532,7 +556,7 @@ function guideState() {
     return {k: `Grand tour · ${i} of ${n}`, t: `Next landmark: <b>${esc(lm.title)}</b> in ${esc(BOOK[lm.book].name)}, ${hopsWord(r.length - 1)} away.`, a: [[`Hop to ${BOOK[r[1]].name}`, `hop('${r[1]}')`]]};
   }
   if (S.quest.type === "thread") {
-    const q = S.quest, cn = D.concepts[q.concept][0], k = `Thread · ${cn} · stop ${Math.min(q.step + 1, q.stops.length)} of ${q.stops.length}`;
+    const q = S.quest, cn = thTa(q), k = `${q.walk ? "Journey" : "Thread"} · ${cn}${q.traveller ? " · as a traveller" : ""} · stop ${Math.min(q.step + 1, q.stops.length)} of ${q.stops.length}`;
     const next = threadNext(), prev = threadPrev(), nb = BOOK[bookOf(next)];
     if (!prev) return {k, t: `Your thread begins in <b>${esc(nb.name)}</b>. Read the first verse.`, a: [["Read stop 1", "readStop()"]]};
     const l = LINKS[q.links[q.step - 1]], tn = TYPES[l.t][0].toLowerCase();
@@ -921,8 +945,9 @@ async function openVerse(id) {
   if (arr) { const l = LINKS[arr.link], rec = linkRecord(l); h += `<div class="arrive"><b>You crossed from ${esc(BOOK[bookOf(arr.from)].name)} · ${esc(arr.from)}</b> by a <i>${esc(TYPES[l.t][0].toLowerCase())}</i> link. ${esc(clip(rec && rec.note, 220))}<div class="row" style="margin-top:8px"><button class="btn ghost" type="button" onclick="crossing(${arr.link},'${id}')">◀ Go back</button></div></div>`; }
   const tq = S.quest && S.quest.type === "thread" ? S.quest : null, ti = tq ? tq.stops.indexOf(id) : -1;
   if (tq && ti >= 0 && ti < tq.step) {
-    const cn = D.concepts[tq.concept][0], nextId = tq.stops[ti + 1];
-    h += `<div class="lens" style="border-color:var(--gold)"><b>✦ Stop ${ti + 1} of ${tq.stops.length} on your thread of <span class="ta">${esc(cn)}</span></b> (${esc(D.concepts[tq.concept][1].split(";")[0])}). Read how this verse holds it.`;
+    const cn = thTa(tq), nextId = tq.stops[ti + 1];
+    h += tq.walk ? `<div class="lens" style="border-color:var(--gold)"><b>✦ Stop ${ti + 1} of ${tq.stops.length} following <span class="ta">${esc(cn)}</span> ${esc(ROLE[tq.role].en.toLowerCase())}</b>. Read what ${esc(ROLE[tq.role].en.toLowerCase())} does or says here.`
+      : `<div class="lens" style="border-color:var(--gold)"><b>✦ Stop ${ti + 1} of ${tq.stops.length} on your thread of <span class="ta">${esc(cn)}</span></b> (${esc(thGloss(tq))}). Read how this verse holds it.`;
     if (nextId) { const l = LINKS[tq.links[ti]]; h += `<br>Next, it links to <b>${esc(BOOK[bookOf(nextId)].name)}</b>: <i>${esc(TYPES[l.t][0].toLowerCase())}</i>.<div class="row" style="margin-top:8px"><button class="btn green" type="button" onclick="crossing(${l.i},'${id}')">See the link ▶</button></div>`; }
     else h += `<br>This is the last stop.`;
     h += `</div>`;
@@ -971,10 +996,11 @@ function showQuestPanel() {
   if (!S.quest) return showBookPanel(S.book);
   let h = "";
   if (S.quest.type === "thread") {
-    const q = S.quest, c = q.concept;
-    h += `<div class="kick">Your thread${S.role ? " · " + esc(ROLE[S.role].en.toLowerCase()) : ""}</div><h2><span class="ta" lang="ta">${esc(D.concepts[c][0])}</span></h2><p class="sub">${esc(D.concepts[c][1])}</p>`;
+    const q = S.quest, who = q.role ? ROLE[q.role].en.toLowerCase() : "";
+    h += `<div class="kick">${q.walk ? "Your journey" : "Your thread"}${q.role ? " · " + esc(who) : q.traveller ? " · as a traveller" : ""}</div><h2><span class="ta" lang="ta">${esc(thTa(q))}</span>${q.walk ? " " + esc(ROLE[q.role].en) : ""}</h2><p class="sub">${esc(q.walk ? thGloss(q) : D.concepts[q.concept][1])}</p>`;
     h += `<div class="meter"><i style="width:${100 * q.step / q.stops.length}%"></i></div>`;
-    h += `<p class="sub">${q.stops.length} verses in ${q.stops.length} books, each carrying this concept, each joined to the next by a link two readers graded sound. Read a verse, see why it links to the next, cross, and read on.</p>`;
+    h += `<p class="sub">${q.stops.length} verses in ${q.stops.length} books, ${q.walk ? `each with ${esc(who)} in it` : q.role ? `each carrying this concept with ${esc(who)} in it` : "each carrying this concept"}, each joined to the next by a link two readers graded sound. Read a verse, see why it links to the next, cross, and read on.</p>`;
+    if (q.traveller) h += `<div class="lens">${esc(ROLE[S.role].en)} is not in a chain of verses about this concept, so this thread is walked as a traveller. For a thread that keeps ${esc(ROLE[S.role].en.toLowerCase())} at every stop, pick one from ${esc(ROLE[S.role].en.toLowerCase())}'s journeys.<div class="row" style="margin-top:8px"><button class="btn ghost" type="button" onclick="pickRole('${S.role}')">${esc(ROLE[S.role].en)}'s journeys</button></div></div>`;
     h += `<h3>The route</h3><div class="vlist">`;
     q.stops.forEach((id, i) => {
       const b = BOOK[bookOf(id)], done = i < q.step, cur = i === q.step, l = i > 0 ? LINKS[q.links[i - 1]] : null;
@@ -1043,29 +1069,36 @@ function showStart() {
 }
 function pickRole(id) {
   S.role = id; store.set("picked", true); save(); refresh();
-  const r = id ? ROLE[id] : null, cs = r ? r.concepts : ["aram", "anbu", "kaamam", "eegai", "arivu", "nilaiyaamai", "arul", "selvam"];
-  const qc = cs.filter(c => D.conceptBooks[c] && !(FAMILY && ADCON.has(c))).map(c => { const bk = D.conceptBooks[c], n = Object.values(bk).reduce((a, x) => a + x, 0); return `<button class="qc" type="button" onclick="startConceptQuest('${c}')"><div class="ta" lang="ta">${esc(D.concepts[c][0])}</div><div class="en">${esc(D.concepts[c][1])}</div><div class="n">${n.toLocaleString()} verses · ${Object.keys(bk).length} books</div></button>`; }).join("");
+  const r = id ? ROLE[id] : null, rt = r ? D.roleThreads[id] || {} : {};
+  // a role offers only threads that keep the role at every stop, longest first, its own concepts breaking ties
+  const walkKey = r && D.roleWalks[id] ? D.roleWalks[id][0].join() : "";
+  const cs = r ? Object.keys(rt).filter(c => !(FAMILY && ADCON.has(c)) && rt[c][0].join() !== walkKey).sort((x, y) => rt[y][0].length - rt[x][0].length || r.concepts.includes(y) - r.concepts.includes(x)).slice(0, 8)
+    : ["aram", "anbu", "kaamam", "eegai", "arivu", "nilaiyaamai", "arul", "selvam"].filter(c => D.conceptBooks[c]);
+  const who = r ? r.en.toLowerCase() : "", walk = r && D.roleWalks[id];
+  const qc = (walk ? `<button class="qc feat" type="button" onclick="startWalk()"><div class="ta" lang="ta">${esc(r.ta)}</div><div class="en">Follow ${esc(who)} from book to book</div><div class="n">${walk[0].length} books, ${esc(who)} in every verse</div></button>` : "")
+    + cs.map(c => { const bk = D.conceptBooks[c] || {}, n = Object.values(bk).reduce((a, x) => a + x, 0); return `<button class="qc" type="button" onclick="startConceptQuest('${c}')"><div class="ta" lang="ta">${esc(D.concepts[c][0])}</div><div class="en">${esc(D.concepts[c][1])}</div><div class="n">${r ? `A thread of ${rt[c][0].length} books, ${esc(who)} in every stop` : `${n.toLocaleString()} verses · ${Object.keys(bk).length} books`}</div></button>`; }).join("");
   openOverlay(`<button class="back" type="button" onclick="showStart()">← Roles and journeys</button>
   ${r ? `<div class="emb bigemb">${ROLE_EMBLEM[r.id] || ""}</div>` : ""}<div class="kick">${r ? `You are ${esc(r.en.toLowerCase())}` : "No role"}</div>
   <h1 style="font-size:clamp(32px,5vw,48px)">${r ? `<span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(r.ta)}</span> ${esc(r.en)}` : "A traveller"}</h1>
-  <p class="lede">${r ? esc(r.blurb) + " " : ""}Pick a concept. You'll look for it in up to seven books, hopping only along sound links. ${r ? `Verses with ${esc(r.en.toLowerCase())} at the centre shine white inside each book.` : ""}</p>
+  <p class="lede">${r ? esc(r.blurb) + " " : ""}${r ? `Each journey here keeps ${esc(who)} in every verse you stop at, book to book along sound links.` : "Pick a concept. You'll follow it verse to verse through up to seven books, along sound links."}</p>
   <div class="quests">${qc}</div>
-  <p class="small" style="margin-top:18px">Or search every concept in the graph:</p>
+  <p class="small" style="margin-top:18px">Or search every concept in the graph${r ? `. Where ${esc(who)} is not in a chain of verses about it, you walk it as a traveller` : ""}:</p>
   <input class="search" type="search" placeholder="e.g. rain, friendship, நட்பு" autocomplete="off" oninput="conceptSearch(this.value)"><div class="quests" id="cres"></div>
   <div class="row"><button class="btn ghost" type="button" onclick="S.quest=null;save();refresh();closeOverlay();showBookPanel(S.book)">Just roam</button></div>`);
 }
 function conceptSearch(q) {
   q = q.trim().toLowerCase(); const out = $("#cres"); if (q.length < 2) { out.innerHTML = ""; return; }
   const hits = Object.entries(D.concepts).filter(([id]) => !(FAMILY && ADCON.has(id))).filter(([id, [ta, gl]]) => id.includes(q) || ta.includes(q) || gl.toLowerCase().includes(q)).slice(0, 18);
-  out.innerHTML = hits.map(([c, [ta, gl]]) => { const bk = D.conceptBooks[c] || {}; return `<button class="qc" type="button" onclick="startConceptQuest('${c}')"><div class="ta" lang="ta">${esc(ta)}</div><div class="en">${esc(gl)}</div><div class="n">${Object.values(bk).reduce((a, x) => a + x, 0)} verses · ${Object.keys(bk).length} books</div></button>`; }).join("") || `<p class="small">No concept matches.</p>`;
+  const mine = S.role && roleThread, who = S.role ? ROLE[S.role].en.toLowerCase() : "";
+  out.innerHTML = hits.map(([c, [ta, gl]]) => { const bk = D.conceptBooks[c] || {}, rt = mine && roleThread(c, S.role); return `<button class="qc" type="button" onclick="startConceptQuest('${c}')"><div class="ta" lang="ta">${esc(ta)}</div><div class="en">${esc(gl)}</div><div class="n">${Object.values(bk).reduce((a, x) => a + x, 0)} verses · ${Object.keys(bk).length} books${S.role ? (rt ? ` · ${esc(who)} in every stop` : " · walked as a traveller") : ""}</div></button>`; }).join("") || `<p class="small">No concept matches.</p>`;
 }
 function showComplete() {
   if (!S.quest) return;
   let h = `<div class="kick">Quest complete</div>`;
   if (S.quest.type === "thread") {
-    const q = S.quest, c = q.concept;
-    h += `<h1 style="font-size:clamp(32px,5vw,52px)">A thread of <span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(D.concepts[c][0])}</span></h1>`;
-    h += `<p class="lede">${esc(D.concepts[c][1].split(";")[0])}, followed through ${q.stops.length} books, verse to verse, over links two readers graded sound.${S.role && Object.keys(q.voiced).length ? ` ${Object.keys(q.voiced).length} of the stops ${Object.keys(q.voiced).length === 1 ? "has" : "have"} ${esc(ROLE[S.role].en.toLowerCase())} at the centre.` : ""}</p><div class="found" style="margin-top:20px">`;
+    const q = S.quest;
+    h += `<h1 style="font-size:clamp(32px,5vw,52px)">${q.walk ? "Following" : "A thread of"} <span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(thTa(q))}</span>${q.walk ? " " + esc(ROLE[q.role].en) : ""}</h1>`;
+    h += `<p class="lede">${esc(q.walk ? ROLE[q.role].en : thGloss(q))}, followed through ${q.stops.length} books, verse to verse, over links two readers graded sound.${S.role && Object.keys(q.voiced).length ? ` ${Object.keys(q.voiced).length} of the stops ${Object.keys(q.voiced).length === 1 ? "has" : "have"} ${esc(ROLE[S.role].en.toLowerCase())} at the centre.` : ""}</p><div class="found" style="margin-top:20px">`;
     q.stops.forEach((id, i) => {
       const v = verse(id) || {}, l = i > 0 ? LINKS[q.links[i - 1]] : null, rec = l ? linkRecord(l) : null;
       if (l) h += `<div class="carrow" style="text-align:left;color:var(--sound)">↓ ${esc(TYPES[l.t][0].toLowerCase())}${rec && rec.note ? `: <span style="font-weight:400;color:var(--ink2)">${esc(clip(rec.note, 200))}</span>` : ""}</div>`;

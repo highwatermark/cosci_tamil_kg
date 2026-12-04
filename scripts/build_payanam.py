@@ -17,6 +17,8 @@ Output:
   roleBooks  role -> book -> [at the centre, appears, concerns]
   concepts   id -> [tamil, gloss]; conceptBooks: concept -> book -> verse count
   threads    concept -> indices of sound links joining two books' verses that both carry it
+  roleThreads role -> concept -> [stops, link indices]: a thread whose every stop has the role in it
+  roleWalks  role -> [stops, link indices]: the role itself followed from book to book
   landmarks  the eight illustrated stops, each a verse and one of its sound links
 """
 import json
@@ -148,11 +150,21 @@ ADULT = re.compile(
     r"disembowel\w*|flesh-eating|eat(?:s|ing)? (?:the )?flesh|toddy|liquor|drunken\w*|drunkards?|intoxicat\w*|arrack|"
     r"other wom[ae]n(?:'s)?|another woman(?:'s)?|rival wi\w*|co-wi\w*|second wife|new wife|new wedding|new bride|"
     r"unfaithful\w*|infidelit\w*|philander\w*|womani[sz]\w*|faithless\w*|wed another|marry another|"
-    r"bright-jewelled women)\b",
+    r"bright-jewelled women|"
+    # added after reading every role thread by hand: love poems that dwell on the body or the bed, other men's
+    # wives, the widow's pyre, a wife told to be struck, courtesans named another way
+    r"breast\w*|(?:his|her|man's|broad|soft|small) chest|girdle|soft bed|slept\b.*\bshoulders|spent sweetly|"
+    r"shoulders? (?:for|as) (?:a )?(?:companion|pillow)|the day he took her|desire pressing|axe of desire|"
+    r"desire rises|breaks her restraint|door of restraint|menses|menstru\w*|(?:another|other) man's wife|"
+    r"neighbou?r's wife|another's wife|others' wives|other men's wives|strike me|capture men|straying wives|"
+    r"pyre|long fire)\b",
     re.I)
-ADULT_CONCEPTS = ["punarchi", "parathai", "varaivinmagalir", "kal"]
+ADULT_CONCEPTS = ["punarchi", "parathai", "varaivinmagalir", "kal", "piranil", "kaimmai"]
 # Read by hand and found suitable, though the word list catches them (a god and his consort).
 ADULT_ALLOW = {"ar:4034"}
+# Read by hand and hidden, though the word list misses them: a girl described by her body and waist; the god as a
+# visitor with many homes; a night visit; her warmth in the cold season.
+ADULT_DENY = {"nt:8", "ar:pathigam:2.99", "ai:229", "ku:376"}
 
 TYPES = ["agrees", "develops", "qualifies", "tension", "same_image", "parallel_domain"]
 GRADES = ["sound", "weak", "forced", "wrong"]
@@ -253,7 +265,8 @@ def main():
         return c in (verses[vid].get("c") or []) and vid not in off.get(c, ())
 
     adult_v = {vid for vid, v in verses.items()
-               if vid not in ADULT_ALLOW and (ADULT.search(v.get("r") or "") or ADULT.search(v.get("n") or ""))}
+               if vid in ADULT_DENY or (vid not in ADULT_ALLOW
+                                        and (ADULT.search(v.get("r") or "") or ADULT.search(v.get("n") or "")))}
     notes = {}
     for name in files:
         for l in load_part(name)["links"]:
@@ -271,6 +284,71 @@ def main():
         for c in set(verses[a].get("c") or []) & set(verses[b].get("c") or []):
             if carries(a, c) and carries(b, c):
                 threads.setdefault(c, []).append(i)
+
+    # role threads: under a role, a thread stops only on verses where that role is present (at the centre or
+    # named), so the game never asks you to read a verse "as the mother" when she is not in it. Planned here,
+    # with the family filter applied, so the game and the checks see the same routes.
+    adult_l_set = set(adult_l)
+
+    def present(vid, letter):
+        return letter.lower() in lens.get(vid, "").lower()
+
+    def plan(edges, bonus, min_stops):
+        adj = {}
+        for i in edges:
+            a, b = links[i][0], links[i][1]
+            adj.setdefault(a, []).append((b, i))
+            adj.setdefault(b, []).append((a, i))
+        best, best_score, budget = None, -1, [60000]
+
+        def dfs(path, used, books, score):
+            budget[0] -= 1
+            if budget[0] < 0:
+                return
+            nonlocal best, best_score
+            sc = len(path) * 10 + score
+            if sc > best_score:
+                best_score, best = sc, (path[:], used[:])
+            if len(path) >= 7:
+                return
+            for w, i in adj.get(path[-1], []):
+                wb = book_of(w)
+                if wb in books:
+                    continue
+                path.append(w); used.append(i); books.add(wb)
+                dfs(path, used, books, score + bonus(w))
+                path.pop(); used.pop(); books.discard(wb)
+
+        starts = sorted(adj, key=lambda s: (-bonus(s), -len(adj[s]), s))
+        for s in starts[:80]:
+            if budget[0] < 0:
+                break
+            dfs([s], [], {book_of(s)}, bonus(s) * 1.5)
+        return best if best and len(best[0]) >= min_stops else None
+
+    sound_cross = [i for i, (a, b, t, g, fi) in enumerate(links)
+                   if g == "sound" and book_of(a) != book_of(b) and i not in adult_l_set]
+    role_threads, role_walks = {}, {}
+    for role in ROLES:
+        L = role["letter"]
+        rc = set(role["concepts"])
+
+        def bonus(vid, L=L, rc=rc):
+            code = lens.get(vid, "")
+            return (4 if L in code else 2 if L.lower() in code else 0) + (1 if rc & set(verses[vid].get("c") or []) else 0)
+        mine = {}
+        for c, idx in threads.items():
+            if c in ADULT_CONCEPTS:
+                continue
+            edges = [i for i in idx if i not in adult_l_set and present(links[i][0], L) and present(links[i][1], L)]
+            th = plan(edges, bonus, 3) if edges else None
+            if th:
+                mine[c] = [th[0], th[1]]
+        role_threads[role["id"]] = mine
+        walk_edges = [i for i in sound_cross if present(links[i][0], L) and present(links[i][1], L)]
+        w = plan(walk_edges, bonus, 2)
+        if w:
+            role_walks[role["id"]] = [w[0], w[1]]
 
     concept_books = {}
     for vid, v in verses.items():
@@ -311,7 +389,7 @@ def main():
         "lens": lens, "roleBooks": role_books,
         "concepts": {c: [v["tamil"], v["gloss"]] for c, v in concepts.items()},
         "conceptBooks": concept_books,
-        "threads": threads,
+        "threads": threads, "roleThreads": role_threads, "roleWalks": role_walks,
         "offSense": {c: sorted(ids) for c, ids in sorted(off_sense.items())},
         "adult": {"verses": sorted(adult_v), "links": adult_l, "chapters": adult_ch, "concepts": ADULT_CONCEPTS},
         "landmarks": landmarks,
@@ -325,6 +403,9 @@ def main():
     print("wrote %s: %.0f KB; %d books, %d verses, %d grammar units, %d links (%d sound), %d bridges, %d lens entries"
           % (OUT.relative_to(ROOT), OUT.stat().st_size / 1024, t["books"], t["verses"], t["grammarUnits"],
              t["links"], t["sound"], len(bridges), len(lens)))
+    for r in ROLES:
+        rt = role_threads[r["id"]]
+        print("  %-8s %2d role threads, walk of %d books" % (r["id"], len(rt), len(role_walks.get(r["id"], [[]])[0])))
     for r in ROLES:
         rb = role_books[r["id"]]
         print("  %-8s centre %5d  appears %5d  concerns %5d" % (r["id"], sum(v[0] for v in rb.values()),
