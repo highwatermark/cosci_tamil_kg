@@ -46,6 +46,14 @@
       <circle cx="100" cy="72" r="16" fill="#d68ce6"/>
       <ellipse cx="100" cy="140" rx="34" ry="16" fill="#f2d7e8"/><circle cx="76" cy="134" r="10" fill="#f2d7e8"/>
       <path class="e-flame" d="M156 54 C162 44 168 46 164 58 C162 64 154 62 156 54 Z" fill="#ffd25e"/><rect x="152" y="60" width="14" height="6" rx="3" fill="#a0522d"/></svg>`,
+    // the father: a child carried on the shoulders, a bow at his side, the lamp of the house behind
+    father: `<svg viewBox="0 0 200 200" aria-hidden="true">${shadow}
+      <circle class="e-glow" cx="100" cy="96" r="60" fill="#f3c76a" opacity=".16"/>
+      <path d="M70 180 L76 118 C78 104 88 96 100 96 C112 96 122 104 124 118 L130 180 Z" fill="#8a5a2b"/>
+      <circle cx="100" cy="78" r="15" fill="#c98f6b"/>
+      <g class="e-walker"><circle cx="100" cy="44" r="10" fill="#e7b48f"/><path d="M86 66 C90 56 110 56 114 66" stroke="#e7b48f" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+      <path d="M140 92 C160 112 160 152 140 172" stroke="#c9a86a" stroke-width="5" fill="none"/><line x1="140" y1="92" x2="140" y2="172" stroke="#e7cfa3" stroke-width="1.5"/>
+      <path class="e-flame" d="M48 118 C54 108 60 110 56 122 C54 128 46 126 48 118 Z" fill="#ffd25e"/><rect x="44" y="124" width="14" height="6" rx="3" fill="#a0522d"/></svg>`,
     // the poet: the yal, the bow-harp of the bards, with notes rising
     poet: `<svg viewBox="0 0 200 200" aria-hidden="true">${shadow}
       <path d="M58 168 C40 120 52 60 110 30" stroke="#c98b4a" stroke-width="12" fill="none" stroke-linecap="round"/>

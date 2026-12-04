@@ -13,8 +13,8 @@ Output:
   bridges    every pair of books with graded links between them, counted by grade
   links      every graded link, compact: a|b|type|grade|shard
   roles      the characters a player can take, with how each one is read from the verses
-  lens       verse id -> role letters (upper case: the role speaks; lower case: the role appears)
-  roleBooks  role -> book -> [speaks, appears, concerns]
+  lens       verse id -> role letters (upper case: the role is at the centre; lower case: it appears)
+  roleBooks  role -> book -> [at the centre, appears, concerns]
   concepts   id -> [tamil, gloss]; conceptBooks: concept -> book -> verse count
   landmarks  the eight illustrated stops, each a verse and one of its sound links
 """
@@ -44,7 +44,8 @@ def load_part(name):
     return json.loads(text[len(head):].rstrip().rstrip(";").rstrip(")"))
 
 
-# The characters of the books. A role "speaks" when the graph's reading opens with that speaker, and
+# The characters of the books. A role is "at the centre" when the graph's reading opens with that person
+# (speaking or acting), and
 # "appears" when the reading names it. Concerns are the concepts that belong to the role's world.
 ROLES = [
     {"id": "king", "letter": "K", "en": "The king", "ta": "அரசன்",
@@ -77,6 +78,13 @@ ROLES = [
      "speak": r"^(?:The|A|Her|His) (?:mother|foster-mother|foster mother|nurse)\b",
      "about": r"\b(?:mother|mothers|foster-mother|foster mother)\b",
      "concepts": ["makkal", "anbu", "acham", "pirivu"]},
+    {"id": "father", "letter": "P", "en": "The father", "ta": "தந்தை",
+     "blurb": "The heroine's father who guards the house, the father who sends a son to war, the fathers of the epic heroes. The books mostly speak about him rather than let him speak. In the hymns 'Father' is usually the god, so this lens reads only the Sangam, ethics and epic books and Bharathi.",
+     "speak": r"^(?:The|A|Her|His) (?:father|foster-father)\b",
+     "about": r"\b(?:father|fathers|father's|foster-father)\b",
+     "groups": ["ettuthogai_akam", "ettuthogai_puram", "pattupattu", "ethics", "kilkanakku_akam", "epics_great", "epics_minor"],
+     "books": ["bharathi"],
+     "concepts": ["makkal", "maram", "kalvi", "pugazh", "selvam"]},
     {"id": "poet", "letter": "B", "en": "The poet", "ta": "புலவர்",
      "blurb": "The bards and poets inside the poems: singing a patron's praise, asking for gifts, and in the hymns, speaking for themselves.",
      "speak": r"^(?:The|A) (?:bard|minstrel|poet|poetess|singer|panan)\b",
@@ -167,12 +175,21 @@ def main():
         if missing:
             raise SystemExit("role %s names unknown concepts %s" % (role["id"], missing))
     compiled = [(r, re.compile(r["speak"], re.I), re.compile(r["about"], re.I), set(r["concepts"])) for r in ROLES]
+    books_group = {b: m["group"] for b, m in books_meta.items()}
+
+    def in_scope(role, book):
+        """A role with groups or books reads only those books (the father: not the hymns, where 'Father' is the god)."""
+        if "groups" not in role and "books" not in role:
+            return True
+        return books_group[book] in role.get("groups", []) or book in role.get("books", [])
     lens, role_books = {}, {r["id"]: {} for r in ROLES}
     for vid, v in verses.items():
         reading = v.get("r") or ""
         code = ""
         for role, sp, ab, cs in compiled:
             counts = role_books[role["id"]].setdefault(v["book"], [0, 0, 0])
+            if not in_scope(role, v["book"]):
+                continue
             if sp.search(reading):
                 code += role["letter"]
                 counts[0] += 1
@@ -234,7 +251,7 @@ def main():
              t["links"], t["sound"], len(bridges), len(lens)))
     for r in ROLES:
         rb = role_books[r["id"]]
-        print("  %-8s speaks %5d  appears %5d  concerns %5d" % (r["id"], sum(v[0] for v in rb.values()),
+        print("  %-8s centre %5d  appears %5d  concerns %5d" % (r["id"], sum(v[0] for v in rb.values()),
               sum(v[1] for v in rb.values()), sum(v[2] for v in rb.values())))
 
 

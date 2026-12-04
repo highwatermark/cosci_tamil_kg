@@ -310,8 +310,8 @@ function lensSentence(id) {
   if (!S.role) return "";
   const r = ROLE[S.role], l = lensOf(id, S.role), v = verse(id) || {};
   const mine = (v.c || []).filter(c => r.concepts.includes(c)).map(c => D.concepts[c][0] + " (" + D.concepts[c][1].split(";")[0] + ")");
-  let s = l === "speaks" ? `<b>${esc(r.en)} speaks this verse.</b> This is your role's own voice.`
-    : l === "appears" ? `<b>${esc(r.en)} is in this verse,</b> though someone else speaks it.`
+  let s = l === "speaks" ? `<b>${esc(r.en)} is at the centre of this verse:</b> the reading opens with your role, speaking or acting.`
+    : l === "appears" ? `<b>${esc(r.en)} is in this verse,</b> though someone else is at its centre.`
     : l === "concerns" ? `<b>${esc(r.en)} is not named here,</b> but the verse turns on your role's concerns.`
     : `<b>${esc(r.en)} is not in this verse.</b> Read it as an outsider to its world.`;
   if (mine.length) s += `<br>Your concerns here: <span class="ta">${esc(mine.join(", "))}</span>.`;
@@ -367,7 +367,7 @@ function onOpenVerse(id) {
     if (v && (v.c || []).includes(S.quest.concept) && !S.quest.found[b]) {
       S.quest.found[b] = id;
       const voiced = S.role && lensOf(id, S.role) === "speaks"; if (voiced) S.quest.voiced[b] = id;
-      toast(`✦ Found <span class="ta">${esc(D.concepts[S.quest.concept][0])}</span> in ${esc(BOOK[b].name)}: ${Object.keys(S.quest.found).length} of ${S.quest.goal}${voiced ? ", in your role's own voice" : ""}.`, "gold");
+      toast(`✦ Found <span class="ta">${esc(D.concepts[S.quest.concept][0])}</span> in ${esc(BOOK[b].name)}: ${Object.keys(S.quest.found).length} of ${S.quest.goal}${voiced ? ", with your role at its centre" : ""}.`, "gold");
       if (questDone()) setTimeout(showComplete, 1400);
     }
   } else if (S.quest && S.quest.type === "tour") {
@@ -474,7 +474,7 @@ function guideState() {
   const c = S.quest.concept, cn = D.concepts[c][0], n = Object.keys(S.quest.found).length, k = `Quest · ${cn} · ${n} of ${S.quest.goal}`;
   const here = (D.conceptBooks[c] || {})[S.book] && !S.quest.found[S.book];
   if (here) return S.view === "book"
-    ? {k, t: `Open any verse with a gold ring, or let me pick one${S.role ? " in your role's voice if there is one" : ""}.`, a: [["Show me one", "showMeOne()"]]}
+    ? {k, t: `Open any verse with a gold ring, or let me pick one${S.role ? " with your role at its centre if there is one" : ""}.`, a: [["Show me one", "showMeOne()"]]}
     : {k, t: `<b>${esc(BOOK[S.book].name)}</b> holds ${D.conceptBooks[c][S.book]} ${D.conceptBooks[c][S.book] === 1 ? "verse" : "verses"} with <span class="ta">${esc(cn)}</span>. Go inside.`, a: [[`Enter ${BOOK[S.book].name}`, "enterBook(S.book)"]]};
   const tgt = questTarget(); if (!tgt) return {k, t: "No more reachable books hold this concept.", a: [["See your finds", "showComplete()"]]};
   const r = route(S.book, tgt);
@@ -498,7 +498,7 @@ function hud() {
 function legend() {
   let h = `<div><i style="background:var(--sound)"></i>Green line: sound links, you can hop</div><div><i style="background:#3a4566"></i>No line: no sound link, you can't</div>`;
   if (S.quest && S.quest.type === "concept") h += `<div><i style="background:var(--gold)"></i>Gold ring: holds <span class="ta">${esc(D.concepts[S.quest.concept][0])}</span></div>`;
-  if (S.role) h += `<div><i style="background:#fff"></i>White star: ${esc(ROLE[S.role].en.toLowerCase())} speaks it</div>`;
+  if (S.role) h += `<div><i style="background:#fff"></i>White star: ${esc(ROLE[S.role].en.toLowerCase())} at the centre</div>`;
   if (S.epic) h += `<div><i style="background:var(--gold)"></i>Gold stars: this scene's verses</div>`;
   $("#legend").innerHTML = h;
 }
@@ -760,7 +760,7 @@ function panel(html) { $("#panel").innerHTML = html ? `<button class="close" typ
 function closePanel() { $("#panel").innerHTML = ""; document.documentElement.style.setProperty("--pw", "0px"); }
 function vitem(id) {
   const v = verse(id) || {}, gold = S.quest && S.quest.type === "concept" && (v.c || []).includes(S.quest.concept), voice = S.role && lensOf(id, S.role) === "speaks";
-  return `<button class="vitem ${gold ? "gold" : ""} ${voice ? "voice" : ""}" type="button" onclick="${bookOf(id) === S.book ? "openVerse" : "goVerse"}('${id}')"><span class="id">${esc(id)}${voice ? " · " + esc(ROLE[S.role].en.toLowerCase()) + " speaks" : ""}${gold ? " · ✦ quest" : ""}</span><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><span class="rd">${esc(clip(v.r, 120))}</span></button>`;
+  return `<button class="vitem ${gold ? "gold" : ""} ${voice ? "voice" : ""}" type="button" onclick="${bookOf(id) === S.book ? "openVerse" : "goVerse"}('${id}')"><span class="id">${esc(id)}${voice ? " · " + esc(ROLE[S.role].en.toLowerCase()) + " at the centre" : ""}${gold ? " · ✦ quest" : ""}</span><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><span class="rd">${esc(clip(v.r, 120))}</span></button>`;
 }
 function sampleBridge(a, b) {
   return LINKS.filter(l => l.g === "sound" && ((bookOf(l.a) === a && bookOf(l.b) === b) || (bookOf(l.a) === b && bookOf(l.b) === a)));
@@ -786,7 +786,7 @@ async function showBookPanel(b, opts) {
   h += `</div>`;
   if (S.role) {
     const rb = D.roleBooks[S.role][b] || [0, 0, 0], r = ROLE[S.role];
-    h += `<div class="lens">Through ${esc(r.en.toLowerCase())}'s eyes: <b>${esc(r.en)} speaks ${rb[0].toLocaleString()}</b> ${rb[0] === 1 ? "verse" : "verses"} here and appears in ${rb[1].toLocaleString()} more. ${rb[2].toLocaleString()} turn on your role's concerns.</div>`;
+    h += `<div class="lens">Through ${esc(r.en.toLowerCase())}'s eyes: <b>${esc(r.en)} is at the centre of ${rb[0].toLocaleString()}</b> ${rb[0] === 1 ? "verse" : "verses"} here and appears in ${rb[1].toLocaleString()} more. ${rb[2].toLocaleString()} turn on your role's concerns.</div>`;
   }
   const lm = D.landmarks.findIndex(l => l.book === b);
   if (lm >= 0) { const L = D.landmarks[lm]; h += `<h3>Landmark</h3><img class="illo" src="${imgSrc(L.img)}" alt="${esc(L.title)}" loading="lazy"><p class="sub"><b>${esc(L.title)}.</b> ${esc(L.line)}</p>${here && L.verse ? `<div class="row"><button class="btn ghost" type="button" onclick="goVerse('${L.verse}')">Open the landmark verse</button></div>` : ""}`; }
@@ -798,7 +798,7 @@ async function showBookPanel(b, opts) {
     }
     if (S.role) {
       const sp = versesOf(b).filter(id => lensOf(id, S.role) === "speaks").sort((x, y) => soundLinks(y).length - soundLinks(x).length);
-      if (sp.length) h += `<h3>${esc(ROLE[S.role].en)} speaks · ${sp.length}</h3><div class="vlist">${sp.slice(0, 6).map(vitem).join("")}</div>`;
+      if (sp.length) h += `<h3>${esc(ROLE[S.role].en)} at the centre · ${sp.length}</h3><div class="vlist">${sp.slice(0, 6).map(vitem).join("")}</div>`;
     }
     const top = versesOf(b).sort((x, y) => soundLinks(y).length - soundLinks(x).length).slice(0, 5);
     h += `<h3>Most connected verses here</h3><div class="vlist">${top.map(vitem).join("")}</div>`;
@@ -834,7 +834,7 @@ async function openVerse(id) {
   h += `<div class="head"><div class="kick">${esc(B.name)} · ${esc(id)}<br><span style="color:var(--ink3)">${esc(B.groupName)}${v.ch && PARTS.get(B.file).chapters[v.ch] ? " · " : ""}</span><span class="ta" lang="ta" style="color:var(--ink3);text-transform:none;letter-spacing:0">${v.ch && PARTS.get(B.file).chapters[v.ch] ? esc(PARTS.get(B.file).chapters[v.ch].title) : ""}</span></div><div class="emb" style="width:64px;height:64px;justify-self:end">${lm ? "" : GROUP_EMBLEM[B.group] || ""}</div></div>`;
   if (v.who) h += `<p class="sub ta" lang="ta">${esc(v.who)}</p>`;
   const badges = [];
-  if (S.role) { const l = lensOf(id, S.role); if (l === "speaks") badges.push(`<span class="badge lensb">${esc(ROLE[S.role].en)} speaks</span>`); else if (l === "appears") badges.push(`<span class="badge lensb">${esc(ROLE[S.role].en)} appears</span>`); }
+  if (S.role) { const l = lensOf(id, S.role); if (l === "speaks") badges.push(`<span class="badge lensb">${esc(ROLE[S.role].en)} at the centre</span>`); else if (l === "appears") badges.push(`<span class="badge lensb">${esc(ROLE[S.role].en)} appears</span>`); }
   if (S.quest && S.quest.type === "concept" && (v.c || []).includes(S.quest.concept)) badges.push(`<span class="badge lensb">✦ carries your quest</span>`);
   if (v.x) badges.push(`<span class="badge flag" title="Readers disagreed about this verse">contested reading</span>`);
   if (v.u) badges.push(`<span class="badge flag" title="The reading is uncertain">uncertain</span>`);
@@ -877,7 +877,7 @@ function showQuestPanel() {
     const c = S.quest.concept, n = Object.keys(S.quest.found).length;
     h += `<div class="kick">Your quest</div><h2><span class="ta" lang="ta">${esc(D.concepts[c][0])}</span></h2><p class="sub">${esc(D.concepts[c][1])}</p>`;
     h += `<div class="meter"><i style="width:${100 * n / S.quest.goal}%"></i></div><p class="sub">${n} of ${S.quest.goal} books. Find a verse that carries it in ${S.quest.goal} different books.</p>`;
-    h += `<h3>How to play</h3><p class="sub">1. Gold rings on the map mark books that hold the concept.<br>2. Hop along green lines (sound links) to reach them. The guide at the top always shows the next hop.<br>3. Inside a book, open a verse with a gold ring. ${S.role ? "White stars are spoken by your role: finding the concept in your own voice is marked on your record." : ""}<br>4. From any verse, <b>See the link</b> explains a connection before you cross it.</p>`;
+    h += `<h3>How to play</h3><p class="sub">1. Gold rings on the map mark books that hold the concept.<br>2. Hop along green lines (sound links) to reach them. The guide at the top always shows the next hop.<br>3. Inside a book, open a verse with a gold ring. ${S.role ? "White stars have your role at their centre: finds like that are marked on your record." : ""}<br>4. From any verse, <b>See the link</b> explains a connection before you cross it.</p>`;
     const found = Object.entries(S.quest.found);
     if (found.length) h += `<h3>Found so far</h3><div class="vlist">${found.map(([, id]) => vitem(id)).join("")}</div>`;
   } else {
@@ -905,7 +905,7 @@ function openOverlay(html) { $("#toast").innerHTML = ""; const o = $("#overlay")
 function closeOverlay() { $("#overlay").classList.remove("on"); }
 function roleCard(r) {
   const rb = Object.values(D.roleBooks[r.id]), sp = rb.reduce((a, x) => a + x[0], 0), ap = rb.reduce((a, x) => a + x[1], 0), nb = rb.filter(x => x[0] || x[1]).length;
-  return `<button class="role" type="button" onclick="pickRole('${r.id}')"><span class="emb">${ROLE_EMBLEM[r.id] || ""}</span><span class="em" lang="ta">${esc(r.ta)}</span><span class="nm">${esc(r.en)}</span><span class="bl">${esc(r.blurb)}</span><span class="st">${sp > 20 ? `Speaks ${sp.toLocaleString()} verses · ` : ""}appears in ${ap.toLocaleString()} · ${nb} books</span></button>`;
+  return `<button class="role" type="button" onclick="pickRole('${r.id}')"><span class="emb">${ROLE_EMBLEM[r.id] || ""}</span><span class="em" lang="ta">${esc(r.ta)}</span><span class="nm">${esc(r.en)}</span><span class="bl">${esc(r.blurb)}</span><span class="st">${sp > 10 ? `At the centre of ${sp.toLocaleString()} verses · ` : ""}appears in ${ap.toLocaleString()} · ${nb} books</span></button>`;
 }
 function epicCard(b) {
   const B = BOOK[b], art = motifFor(b === "silappathikaram" ? "anklet" : b === "manimekalai" ? "bowl" : b === "civaka_cintamani" ? "wedding" : b === "valayapathi" ? "release" : "teaching");
@@ -926,7 +926,7 @@ function showStart() {
   <button class="qc feat" type="button" onclick="startTour()"><div class="art"><img src="${imgSrc("01_landscape_heart.jpg")}" alt="" style="width:100%;height:100%;object-fit:cover"></div><div class="en" style="font-weight:600;color:var(--gold2)">The grand tour</div><div class="en">Eight illustrated landmarks</div><div class="n">From a Kuruntokai waterfall to the grammar ring</div></button></div>
   <h2>Or take a role, and quest for a concept</h2>
   <div class="roles">${D.roles.map(roleCard).join("")}</div>
-  <p class="small">Roles are read from the graph's own reading of each verse: a role <i>speaks</i> when the reading opens with that speaker ("The woman tells her friend…") and <i>appears</i> when the reading names it. It is a quick reading of the readings, not a hand count, so a few verses will be mis-sorted.</p>
+  <p class="small">Roles are read from the graph's own reading of each verse: a role is <i>at the centre</i> when the reading opens with that person, speaking or acting ("The woman tells her friend…", "The king rises from sleep…"), and <i>appears</i> when the reading names it. It is a quick reading of the readings, not a hand count, so a few verses will be mis-sorted.</p>
   <div class="row"><button class="btn ghost" type="button" onclick="pickRole(null)">Quest without a role</button>${store.get("picked", false) ? `<button class="btn ghost" type="button" onclick="closeOverlay()">Back to the map</button>` : ""}</div>`);
 }
 function pickRole(id) {
@@ -936,7 +936,7 @@ function pickRole(id) {
   openOverlay(`<button class="back" type="button" onclick="showStart()">← Roles and journeys</button>
   ${r ? `<div class="emb bigemb">${ROLE_EMBLEM[r.id] || ""}</div>` : ""}<div class="kick">${r ? `You are ${esc(r.en.toLowerCase())}` : "No role"}</div>
   <h1 style="font-size:clamp(32px,5vw,48px)">${r ? `<span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(r.ta)}</span> ${esc(r.en)}` : "A traveller"}</h1>
-  <p class="lede">${r ? esc(r.blurb) + " " : ""}Pick a concept. You'll look for it in up to seven books, hopping only along sound links. ${r ? `Verses ${esc(r.en.toLowerCase())} speaks shine white inside each book.` : ""}</p>
+  <p class="lede">${r ? esc(r.blurb) + " " : ""}Pick a concept. You'll look for it in up to seven books, hopping only along sound links. ${r ? `Verses with ${esc(r.en.toLowerCase())} at the centre shine white inside each book.` : ""}</p>
   <div class="quests">${qc}</div>
   <p class="small" style="margin-top:18px">Or search every concept in the graph:</p>
   <input class="search" type="search" placeholder="e.g. rain, friendship, நட்பு" autocomplete="off" oninput="conceptSearch(this.value)"><div class="quests" id="cres"></div>
@@ -953,8 +953,8 @@ function showComplete() {
   if (S.quest.type === "concept") {
     const c = S.quest.concept, f = S.quest.found;
     h += `<h1 style="font-size:clamp(32px,5vw,52px)"><span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(D.concepts[c][0])}</span> across the corpus</h1>`;
-    h += `<p class="lede">You found ${esc(D.concepts[c][1].split(";")[0])} in ${Object.keys(f).length} books in ${S.hops} hops.${S.role ? ` ${Object.keys(S.quest.voiced).length} of your finds are spoken by ${esc(ROLE[S.role].en.toLowerCase())}.` : ""} Here is how each book says it.</p><div class="found" style="margin-top:20px">`;
-    for (const [b, id] of Object.entries(f)) { const v = verse(id) || {}; h += `<div class="find"><b>${esc(BOOK[b].name)} · ${esc(id)}</b>${S.quest.voiced[b] ? " · in your role's voice" : ""}<br><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><br>${esc(v.r || "")}</div>`; }
+    h += `<p class="lede">You found ${esc(D.concepts[c][1].split(";")[0])} in ${Object.keys(f).length} books in ${S.hops} hops.${S.role ? ` ${Object.keys(S.quest.voiced).length} of your finds ${Object.keys(S.quest.voiced).length === 1 ? "has" : "have"} ${esc(ROLE[S.role].en.toLowerCase())} at the centre.` : ""} Here is how each book says it.</p><div class="found" style="margin-top:20px">`;
+    for (const [b, id] of Object.entries(f)) { const v = verse(id) || {}; h += `<div class="find"><b>${esc(BOOK[b].name)} · ${esc(id)}</b>${S.quest.voiced[b] ? " · your role at the centre" : ""}<br><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><br>${esc(v.r || "")}</div>`; }
     h += `</div>`;
   } else h += `<h1 style="font-size:clamp(32px,5vw,52px)">The grand tour</h1><p class="lede">Eight landmarks in ${S.hops} hops. Every link you crossed was graded sound by two independent readers.</p>`;
   h += `<div class="row"><button class="btn" type="button" onclick="pickRole(S.role)">Another quest</button><button class="btn ghost" type="button" onclick="showEpics()">Walk an epic</button><button class="btn ghost" type="button" onclick="S.quest=null;save();refresh();closeOverlay()">Keep roaming</button><a class="btn ghost" href="../../viz/index.html">Open the full Atlas</a></div>`;
@@ -967,7 +967,7 @@ function showHelp() {
   <h2>The guide</h2><p class="body">The bar under the top buttons always shows your next step and a button for it. If you are unsure, press it.</p>
   <h2>Moving</h2><p class="body">Click a book on the map to see it; <b>Hop here</b> moves you along its sound links. <b>Look inside</b> shows its verses as stars, in reading order from the centre outward. Open a verse to read the Tamil, the graph's reading and where you can go next. <b>See the link</b> shows both verses and the graders' note before you cross. Drag or use WASD to pan, scroll or pinch to zoom, Esc to step back.</p>
   <h2>The six kinds of link</h2><p class="body">${Object.values(TYPES).map(([n, d]) => `<b>${esc(n)}:</b> ${esc(d)}`).join("<br>")}</p>
-  <h2>Roles, quests and journeys</h2><p class="body">A role is a lens, read from who speaks and who appears in each verse's reading. A quest asks you to find one concept in up to seven books. The epic journeys walk the five great epics scene by scene, using the graph's own scene summaries. The grand tour visits eight illustrated landmarks. The Tholkappiyam has no literary links: it is the grammar every poem is read by, so its ring opens from every book and onto every book.</p>
+  <h2>Roles, quests and journeys</h2><p class="body">A role is a lens, read from who is at the centre of each verse's reading (speaking or acting) and who appears in it. A quest asks you to find one concept in up to seven books. The epic journeys walk the five great epics scene by scene, using the graph's own scene summaries. The grand tour visits eight illustrated landmarks. The Tholkappiyam has no literary links: it is the grammar every poem is read by, so its ring opens from every book and onto every book.</p>
   <h2>Sources</h2><p class="body">The Tamil text, readings, scene summaries, concepts and grades are the published <a href="../../viz/index.html">Tamil Corpus Atlas</a>; the methods are in <a href="../../docs/report/index.html">How the graph was built</a>. Source texts come from Project Madurai. The illustrations and emblems are imagined, not historical. Siddha verses are history, never remedies.</p>
   <div class="row"><button class="btn" type="button" onclick="closeOverlay()">Back to the game</button><button class="btn ghost" type="button" onclick="store.set('coached',false);closeOverlay();coachMaybe()">Replay the tutorial</button></div>`);
 }
@@ -976,7 +976,7 @@ function showHelp() {
 const COACH = [
   ["The universe", "Each glowing cluster is one book of Tamil poetry. Colours mark families: the Sangam anthologies, the ethics books, the epics, the hymns, the modern poets."],
   ["You", "The bright lamp marked <b>you</b> is where you stand. <b style='color:var(--sound)'>Green lines</b> are sound links: two independent readers agreed the verses at each end really connect. You can only hop along them."],
-  ["Inside a book", "Look inside a book and every star is a verse, in reading order from the centre out. Gold rings carry your quest; white stars are spoken by your role."],
+  ["Inside a book", "Look inside a book and every star is a verse, in reading order from the centre out. Gold rings carry your quest; white stars have your role at their centre."],
   ["The guide", "The gold bar at the top always says what to do next, with a button that does it. Every link explains itself before you cross it."],
 ];
 let coachI = 0;
