@@ -63,19 +63,19 @@ ROLES = [
      "blurb": "The heroine of the love poems: secret love, waiting, the quarrel that love enjoys, longing and the steadfast wife.",
      "speak": r"^(?:The|A|His) (?:woman|heroine|wife|girl|young woman|bride|beloved)\b",
      "about": r"\b(?:heroine|wife|the woman|a woman|the girl|his beloved)\b",
-     "concepts": ["kaamam", "pirivu", "oodal", "karpu", "kaamanoy", "nenju", "kalaviyal", "punarchi"]},
+     "concepts": ["kaamam", "pirivu", "oodal", "karpu", "kaamanoy", "nenju", "kalaviyal"]},
     {"id": "man", "letter": "M", "en": "The man in love", "ta": "தலைவன்",
      "blurb": "The hero of the love poems: the meeting, the journey away for wealth or war, the heart he argues with, and the return.",
      "speak": r"^(?:The|A|Her) (?:man|hero|husband|lover|young man)\b",
      "about": r"\b(?:hero|husband|the man|her lover|the lover)\b",
-     "concepts": ["kaamam", "pirivu", "kalaviyal", "punarchi", "nenju", "kaamanoy", "selvam"]},
+     "concepts": ["kaamam", "pirivu", "kalaviyal", "nenju", "kaamanoy", "selvam"]},
     {"id": "friend", "letter": "F", "en": "The friend", "ta": "தோழி",
      "blurb": "The heroine's confidante, who speaks more Sangam love poems than anyone: she teases, warns, carries messages and pushes for marriage.",
      "speak": r"^(?:The|A|Her) (?:friend|confidante)\b",
      "about": r"\b(?:friend|friends|confidante)\b",
      "concepts": ["kalaviyal", "pirivu", "natpu", "kaamam", "oodal"]},
     {"id": "mother", "letter": "O", "en": "The mother", "ta": "தாய்",
-     "blurb": "The mother and the foster-mother: worry for a daughter who has eloped, pride in a son at war, and the mother's love the devotional poets borrow.",
+     "blurb": "The mother and the foster-mother: worry for a daughter who has gone away with the man she loves, pride in a brave son, and the mother's love the devotional poets borrow.",
      "speak": r"^(?:The|A|Her|His) (?:mother|foster-mother|foster mother|nurse)\b",
      "about": r"\b(?:mother|mothers|foster-mother|foster mother)\b",
      "concepts": ["makkal", "anbu", "acham", "pirivu"]},
@@ -137,6 +137,23 @@ SENSE_GUARD = {
     "makkal": (_w("child|children|sons?|daughters?|infant|baby|offspring|womb|bore|birth|born|prince|princess|heir"), _w("people|subjects|citizens|mankind|humans?|human beings|populace|mortals")),
 }
 
+# Family view (on by default in the game): a verse, link note or epic scene summary that speaks of
+# grown-up love, gore or drinking is marked, so the game keeps it out of quests and lists and hides
+# its text until a grown-up turns family view off. Cautious by design: it hides some harmless ones.
+ADULT = re.compile(
+    r"\b(?:breasts?|bosoms?|nipples?|embrac\w*|lovemaking|love-making|making love|courtesans?|harlots?|"
+    r"prostitut\w*|concubines?|mistress|naked|nude|nudity|lust|lusts|lustful|lusting|sex|sexual\w*|intercourse|"
+    r"seduc\w*|adulter\w*|kiss\w*|thighs?|loins|genital\w*|union of lovers|lovers' union|sleeps? with|lies? with|"
+    r"her lips|his lips|blood\w*|gore|corpses?|carcass\w*|behead\w*|entrails|guts|severed|slaughter\w*|"
+    r"disembowel\w*|flesh-eating|eat(?:s|ing)? (?:the )?flesh|toddy|liquor|drunken\w*|drunkards?|intoxicat\w*|arrack|"
+    r"other wom[ae]n(?:'s)?|another woman(?:'s)?|rival wi\w*|co-wi\w*|second wife|new wife|new wedding|new bride|"
+    r"unfaithful\w*|infidelit\w*|philander\w*|womani[sz]\w*|faithless\w*|wed another|marry another|"
+    r"bright-jewelled women)\b",
+    re.I)
+ADULT_CONCEPTS = ["punarchi", "parathai", "varaivinmagalir", "kal"]
+# Read by hand and found suitable, though the word list catches them (a god and his consort).
+ADULT_ALLOW = {"ar:4034"}
+
 TYPES = ["agrees", "develops", "qualifies", "tension", "same_image", "parallel_domain"]
 GRADES = ["sound", "weak", "forced", "wrong"]
 
@@ -154,9 +171,10 @@ def main():
                 return prefix_book[p]
         raise SystemExit("no book for verse id %s" % vid)
 
-    verses, links, book_file = {}, [], {}
+    verses, links, book_file, chapters = {}, [], {}, {}
     for fi, name in enumerate(files):
         part = load_part(name)
+        chapters.update(part.get("chapters", {}))
         for vid, v in part["verses"].items():
             verses[vid] = v
             book_file[v["book"]] = fi
@@ -234,6 +252,16 @@ def main():
     def carries(vid, c):
         return c in (verses[vid].get("c") or []) and vid not in off.get(c, ())
 
+    adult_v = {vid for vid, v in verses.items()
+               if vid not in ADULT_ALLOW and (ADULT.search(v.get("r") or "") or ADULT.search(v.get("n") or ""))}
+    notes = {}
+    for name in files:
+        for l in load_part(name)["links"]:
+            notes[(l["a"], l["b"])] = l.get("note") or ""
+    adult_l = [i for i, (a, b, t, g, fi) in enumerate(links)
+               if a in adult_v or b in adult_v or ADULT.search(notes.get((a, b), ""))]
+    adult_ch = sorted(c for c, ch in chapters.items() if ADULT.search(ch.get("theme") or ""))
+
     # concept threads: for each concept, the sound links between two verses in different books that
     # both carry it, as indices into the links list. A quest walks one of these chains.
     threads = {}
@@ -285,6 +313,7 @@ def main():
         "conceptBooks": concept_books,
         "threads": threads,
         "offSense": {c: sorted(ids) for c, ids in sorted(off_sense.items())},
+        "adult": {"verses": sorted(adult_v), "links": adult_l, "chapters": adult_ch, "concepts": ADULT_CONCEPTS},
         "landmarks": landmarks,
         "totals": {"books": len(books), "verses": sum(1 for v in verses.values() if v["book"] != "tholkappiyam"),
                    "grammarUnits": sum(1 for v in verses.values() if v["book"] == "tholkappiyam"),

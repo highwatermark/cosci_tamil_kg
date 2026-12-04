@@ -263,6 +263,7 @@ async function loadData() {
   PREFIX = D.books.map(b => [b.prefix, b.id]).sort((x, y) => y[0].length - x[0].length);
   for (const r of D.roles) ROLE[r.id] = r;
   for (const [c, ids] of Object.entries(D.offSense || {})) OFF[c] = new Set(ids);
+  const A = D.adult || {}; ADV = new Set(A.verses || []); ADL = new Set(A.links || []); ADC = new Set(A.chapters || []); ADCON = new Set(A.concepts || []);
   for (const [a, b, s, w, f, x] of D.bridges) {
     BRIDGE.set(a + "|" + b, [s, w, f, x]);
     if (s > 0) for (const [u, v] of [[a, b], [b, a]]) { if (!SOUND_ADJ.has(u)) SOUND_ADJ.set(u, []); SOUND_ADJ.get(u).push([v, s]); }
@@ -295,8 +296,11 @@ function verse(id) { const b = BOOK[bookOf(id)]; const p = b && PARTS.get(b.file
 async function getVerse(id) { const b = BOOK[bookOf(id)]; await withLoading("Opening " + b.name + "…", b.file); return verse(id); }
 function linkRecord(l) { const p = PARTS.get(l.f); return p ? p.links.find(x => x.a === l.a && x.b === l.b) : null; }
 function soundLinks(id) { return (LINKS_OF.get(id) || []).map(i => LINKS[i]).filter(l => l.g === "sound"); }
-let OFF = {};
-function carries(id, c) { const v = verse(id); return !!v && (v.c || []).includes(c) && !(OFF[c] && OFF[c].has(id)); }
+let OFF = {}, ADV = new Set(), ADL = new Set(), ADC = new Set(), ADCON = new Set();
+let FAMILY = store.get("family", true);
+const adultV = id => FAMILY && ADV.has(id), adultL = i => FAMILY && ADL.has(i), adultCh = ch => FAMILY && ADC.has(ch);
+const HIDDEN = "Hidden in family view: this verse is about grown-up love, the violence of war or drinking. A grown-up can switch family view off under How it works.";
+function carries(id, c) { const v = verse(id); return !!v && !adultV(id) && (v.c || []).includes(c) && !(OFF[c] && OFF[c].has(id)); }
 function versesOf(b) { const p = PARTS.get(BOOK[b].file); return p ? Object.keys(p.verses).filter(id => p.verses[id].book === b) : []; }
 
 // ---------- roles ----------
@@ -343,7 +347,7 @@ function questBooks(c) { return Object.entries(D.conceptBooks[c] || {}).filter((
 // A thread: verses that all carry the concept, each joined to the next by a sound link, each in a
 // different book. Prefer threads that visit more books and verses with the role at their centre.
 function planThread(c, role) {
-  const edges = (D.threads[c] || []).map(i => LINKS[i]), adj = new Map();
+  const edges = (D.threads[c] || []).filter(i => !adultL(i)).map(i => LINKS[i]), adj = new Map();
   for (const l of edges) for (const [u, v] of [[l.a, l.b], [l.b, l.a]]) { if (!adj.has(u)) adj.set(u, []); adj.get(u).push([v, l.i]); }
   const bonus = id => { const l = role ? lensOf(id, role) : null; return l === "speaks" ? 4 : l === "appears" ? 2 : 0; };
   let best = null, bestScore = -1, budget = 60000;
@@ -468,18 +472,18 @@ function showScene() {
   if (!S.epic) return;
   const b = S.epic.book, B = BOOK[b], sc = epicScenes(b), s = sc[S.epic.idx]; if (!s) return;
   S.verse = null;
-  const art = motifFor(s.themes.join(" ")) || `<svg viewBox="0 0 320 180"><rect width="320" height="180" fill="#0c1428"/><g transform="translate(90 0) scale(.9)">${GROUP_EMBLEM[B.group] || ""}</g></svg>`;
+  const art = motifFor(s.themes.filter((t, i) => !adultCh(s.chapters[i])).join(" ") || s.title) || `<svg viewBox="0 0 320 180"><rect width="320" height="180" fill="#0c1428"/><g transform="translate(90 0) scale(.9)">${GROUP_EMBLEM[B.group] || ""}</g></svg>`;
   let h = `<div class="kick">${esc(B.name)} · scene ${S.epic.idx + 1} of ${sc.length}${s.section && s.section !== s.title ? " · " + esc(s.section) : ""}</div>`;
   h += `<div class="scene-art">${art}</div><h2 class="ta" lang="ta">${esc(s.title)}</h2>`;
   h += `<p class="sub" style="font-size:12px;color:var(--ink3);margin-top:8px">The graph's summary of this scene</p>`;
-  h += s.themes.map(t => `<p class="reading" style="margin-top:6px">${esc(t)}</p>`).join("");
+  h += s.chapters.map((ch, i) => adultCh(ch) ? `<p class="sub" style="margin-top:6px;font-style:italic">Part of this scene's summary is hidden in family view.</p>` : `<p class="reading" style="margin-top:6px">${esc(s.themes[i])}</p>`).join("");
   h += `<div class="row"><button class="btn ghost" type="button" onclick="sceneStep(-1)" ${S.epic.idx ? "" : "disabled"}>◀ Previous</button><button class="btn" type="button" onclick="sceneStep(1)" ${S.epic.idx < sc.length - 1 ? "" : "disabled"}>Next scene ▶</button></div>`;
-  const vs = s.verses;
+  const vs = s.verses.filter(id => !adultV(id));
   h += `<h3>Read the scene · ${vs.length} ${vs.length === 1 ? "verse" : "verses"}</h3><div class="vlist">${vs.slice(0, 14).map(id => vitem(id)).join("")}</div>`;
   if (vs.length > 14) h += `<p class="sub">…and ${vs.length - 14} more, lit in gold on the map.</p>`;
   // where the scene echoes
   const echo = {};
-  for (const id of vs) for (const l of soundLinks(id)) { const o = l.a === id ? l.b : l.a, ob = bookOf(o); if (ob !== b) (echo[ob] = echo[ob] || []).push([id, o, l.i]); }
+  for (const id of vs) for (const l of soundLinks(id).filter(l => !adultL(l.i))) { const o = l.a === id ? l.b : l.a, ob = bookOf(o); if (ob !== b) (echo[ob] = echo[ob] || []).push([id, o, l.i]); }
   const eb = Object.entries(echo).sort((x, y) => y[1].length - x[1].length);
   if (eb.length) {
     h += `<h3>Where this scene echoes · sound links to other books</h3><div class="links">`;
@@ -749,7 +753,7 @@ function bookAt(sx, sy) { let best = null, bd = 1e9; for (const B of D.books) { 
 function starAt(sx, sy) { let best = null, bd = 13; for (const s of bookStars) { const [x, y] = bToScreen(s.x, s.y), d = Math.hypot(x - sx, y - sy); if (d < bd) { bd = d; best = s.id; } } return best; }
 function hover(sx, sy) {
   const tip = $("#tip"); let h = null;
-  if (S.view === "book") { hoverStar = starAt(sx, sy); if (hoverStar) { const v = verse(hoverStar); h = `<b>${esc(hoverStar)}</b><br><span class="ta">${esc((v.t || [])[0] || "")}</span><br>${esc(clip(v.r, 110))}`; } }
+  if (S.view === "book") { hoverStar = starAt(sx, sy); if (hoverStar) { const v = verse(hoverStar); h = adultV(hoverStar) ? `<b>${esc(hoverStar)}</b><br>Hidden in family view` : `<b>${esc(hoverStar)}</b><br><span class="ta">${esc((v.t || [])[0] || "")}</span><br>${esc(clip(v.r, 110))}`; } }
   else {
     hoverBook = bookAt(sx, sy);
     if (hoverBook) {
@@ -810,6 +814,7 @@ async function showMeOne() { if (S.view !== "book") await enterBook(S.book, {kee
 
 // ---------- crossing a link: explain it first ----------
 async function crossing(i, fromId) {
+  if (adultL(i)) { panel(`<div class="kick">A link</div><p class="sub">This link is hidden in family view, because one of its verses or its note is about grown-up matters.</p><div class="row"><button class="btn ghost" type="button" onclick="openVerse('${fromId}')">◀ Back</button></div>`); return; }
   S.crossing = {i, fromId};
   const l = LINKS[i], toId = l.a === fromId ? l.b : l.a, fb = bookOf(fromId), tb = bookOf(toId);
   await withLoading("Fetching both verses…", BOOK[fb].file); await withLoading("Fetching both verses…", BOOK[tb].file); await withLoading("Fetching the note…", l.f);
@@ -837,11 +842,12 @@ async function cross(i, fromId) {
 function panel(html) { $("#panel").innerHTML = html ? `<button class="close" type="button" aria-label="Close panel" onclick="closePanel()">×</button>` + html : ""; $("#panel").scrollTop = 0; document.documentElement.style.setProperty("--pw", panelW() + "px"); }
 function closePanel() { $("#panel").innerHTML = ""; document.documentElement.style.setProperty("--pw", "0px"); }
 function vitem(id) {
+  if (adultV(id)) return `<button class="vitem" type="button" disabled style="opacity:.5"><span class="id">${esc(id)} · hidden in family view</span></button>`;
   const v = verse(id) || {}, gold = S.quest && S.quest.type === "concept" && carries(id, S.quest.concept), voice = S.role && lensOf(id, S.role) === "speaks";
   return `<button class="vitem ${gold ? "gold" : ""} ${voice ? "voice" : ""}" type="button" onclick="${bookOf(id) === S.book ? "openVerse" : "goVerse"}('${id}')"><span class="id">${esc(id)}${voice ? " · " + esc(ROLE[S.role].en.toLowerCase()) + " at the centre" : ""}${gold ? " · ✦ quest" : ""}</span><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><span class="rd">${esc(clip(v.r, 120))}</span></button>`;
 }
 function sampleBridge(a, b) {
-  return LINKS.filter(l => l.g === "sound" && ((bookOf(l.a) === a && bookOf(l.b) === b) || (bookOf(l.a) === b && bookOf(l.b) === a)));
+  return LINKS.filter(l => l.g === "sound" && !adultL(l.i) && ((bookOf(l.a) === a && bookOf(l.b) === b) || (bookOf(l.a) === b && bookOf(l.b) === a)));
 }
 async function showBookPanel(b, opts) {
   opts = opts || {};
@@ -875,10 +881,10 @@ async function showBookPanel(b, opts) {
       h += ids.length ? `<div class="vlist">${ids.slice(0, 10).map(vitem).join("")}</div>` : `<p class="sub">None in this book.</p>`;
     }
     if (S.role) {
-      const sp = versesOf(b).filter(id => lensOf(id, S.role) === "speaks").sort((x, y) => soundLinks(y).length - soundLinks(x).length);
+      const sp = versesOf(b).filter(id => !adultV(id) && lensOf(id, S.role) === "speaks").sort((x, y) => soundLinks(y).length - soundLinks(x).length);
       if (sp.length) h += `<h3>${esc(ROLE[S.role].en)} at the centre · ${sp.length}</h3><div class="vlist">${sp.slice(0, 6).map(vitem).join("")}</div>`;
     }
-    const top = versesOf(b).sort((x, y) => soundLinks(y).length - soundLinks(x).length).slice(0, 5);
+    const top = versesOf(b).filter(id => !adultV(id)).sort((x, y) => soundLinks(y).length - soundLinks(x).length).slice(0, 5);
     h += `<h3>Most connected verses here</h3><div class="vlist">${top.map(vitem).join("")}</div>`;
   }
   if (here && !inside) {
@@ -905,6 +911,11 @@ async function openVerse(id) {
   const st = bookStars.find(x => x.id === id); if (st) { bookCam.auto = false; bookCam.tx = st.x; bookCam.ty = st.y; bookCam.tz = Math.max(bookCam.z, Math.min(2.6, fitZ() * 2.2)); }
   const arr = S.arrival && (LINKS[S.arrival.link].a === id || LINKS[S.arrival.link].b === id) ? S.arrival : null; S.arrival = null;
   onOpenVerse(id);
+  if (adultV(id)) {
+    const B0 = BOOK[b];
+    panel(`<div class="kick">${esc(B0.name)} · ${esc(id)}</div><p class="sub" style="margin-top:10px">${HIDDEN}</p><div class="row"><button class="btn ghost" type="button" onclick="${S.epic ? "backToScene()" : `showBookPanel('${b}')`}">◀ Back</button></div>`);
+    return;
+  }
   const B = BOOK[b], lm = D.landmarks.find(l => l.verse === id);
   let h = "";
   if (arr) { const l = LINKS[arr.link], rec = linkRecord(l); h += `<div class="arrive"><b>You crossed from ${esc(BOOK[bookOf(arr.from)].name)} · ${esc(arr.from)}</b> by a <i>${esc(TYPES[l.t][0].toLowerCase())}</i> link. ${esc(clip(rec && rec.note, 220))}<div class="row" style="margin-top:8px"><button class="btn ghost" type="button" onclick="crossing(${arr.link},'${id}')">◀ Go back</button></div></div>`; }
@@ -929,10 +940,10 @@ async function openVerse(id) {
   h += `<div class="tamil" lang="ta">${(v.t || []).map(esc).join("<br>")}</div><p class="reading">${esc(v.r)}</p>`;
   if (v.n) h += `<details><summary>The graph's note</summary><p>${esc(v.n)}</p></details>`;
   if (S.role) h += `<div class="lens">${lensSentence(id)}</div>`;
-  const ls = (LINKS_OF.get(id) || []).map(i => LINKS[i]), order = {sound: 0, weak: 1, forced: 2, wrong: 3};
+  const allLs = (LINKS_OF.get(id) || []).map(i => LINKS[i]), ls = allLs.filter(l => !adultL(l.i)), hiddenLs = allLs.length - ls.length, order = {sound: 0, weak: 1, forced: 2, wrong: 3};
   ls.sort((a, c) => order[a.g] - order[c.g] || (bookOf(a.a === id ? a.b : a.a) === b) - (bookOf(c.a === id ? c.b : c.a) === b));
   const ns = ls.filter(l => l.g === "sound").length;
-  h += `<h3>Where you can go from here · ${ns} open, ${ls.length - ns} locked</h3>`;
+  h += `<h3>Where you can go from here · ${ns} open, ${ls.length - ns} locked${hiddenLs ? `, ${hiddenLs} hidden in family view` : ""}</h3>`;
   if (ls.length) {
     h += `<div class="links">` + ls.map(l => {
       const o = l.a === id ? l.b : l.a, ob = BOOK[bookOf(o)], tn = (TYPES[l.t] || [l.t])[0];
@@ -1021,7 +1032,7 @@ function showEpics() {
 function showStart() {
   const t = D.totals;
   openOverlay(`<div class="kick">Tamil Corpus Atlas · a game</div><h1>Payanam<span class="ta" lang="ta">பயணம்</span></h1>
-  <p class="lede">${t.books} books, ${t.verses.toLocaleString()} verses and ${t.sound.toLocaleString()} links that independent graders judged sound. Choose who you are, then a journey. You can only travel along sound links, and every crossing explains itself before you take it.</p>
+  <p class="lede">${t.books} books, ${t.verses.toLocaleString()} verses and ${t.sound.toLocaleString()} links that independent graders judged sound. Choose who you are, then a journey. You can only travel along sound links, and every crossing explains itself before you take it. ${FAMILY ? "Family view is on." : ""}</p>
   <h2>Journeys</h2>
   <div class="quests"><button class="qc feat" type="button" onclick="showEpics()"><div class="art">${motifFor("anklet")}</div><div class="en" style="font-weight:600;color:var(--gold2)">The five great epics</div><div class="ta" lang="ta" style="font-size:16px">ஐம்பெருங்காப்பியங்கள்</div><div class="n">Scene by scene, with links out</div></button>
   <button class="qc feat" type="button" onclick="startTour()"><div class="art"><img src="${imgSrc("01_landscape_heart.jpg")}" alt="" style="width:100%;height:100%;object-fit:cover"></div><div class="en" style="font-weight:600;color:var(--gold2)">The grand tour</div><div class="en">Eight illustrated landmarks</div><div class="n">From a Kuruntokai waterfall to the grammar ring</div></button></div>
@@ -1033,7 +1044,7 @@ function showStart() {
 function pickRole(id) {
   S.role = id; store.set("picked", true); save(); refresh();
   const r = id ? ROLE[id] : null, cs = r ? r.concepts : ["aram", "anbu", "kaamam", "eegai", "arivu", "nilaiyaamai", "arul", "selvam"];
-  const qc = cs.filter(c => D.conceptBooks[c]).map(c => { const bk = D.conceptBooks[c], n = Object.values(bk).reduce((a, x) => a + x, 0); return `<button class="qc" type="button" onclick="startConceptQuest('${c}')"><div class="ta" lang="ta">${esc(D.concepts[c][0])}</div><div class="en">${esc(D.concepts[c][1])}</div><div class="n">${n.toLocaleString()} verses · ${Object.keys(bk).length} books</div></button>`; }).join("");
+  const qc = cs.filter(c => D.conceptBooks[c] && !(FAMILY && ADCON.has(c))).map(c => { const bk = D.conceptBooks[c], n = Object.values(bk).reduce((a, x) => a + x, 0); return `<button class="qc" type="button" onclick="startConceptQuest('${c}')"><div class="ta" lang="ta">${esc(D.concepts[c][0])}</div><div class="en">${esc(D.concepts[c][1])}</div><div class="n">${n.toLocaleString()} verses · ${Object.keys(bk).length} books</div></button>`; }).join("");
   openOverlay(`<button class="back" type="button" onclick="showStart()">← Roles and journeys</button>
   ${r ? `<div class="emb bigemb">${ROLE_EMBLEM[r.id] || ""}</div>` : ""}<div class="kick">${r ? `You are ${esc(r.en.toLowerCase())}` : "No role"}</div>
   <h1 style="font-size:clamp(32px,5vw,48px)">${r ? `<span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(r.ta)}</span> ${esc(r.en)}` : "A traveller"}</h1>
@@ -1045,7 +1056,7 @@ function pickRole(id) {
 }
 function conceptSearch(q) {
   q = q.trim().toLowerCase(); const out = $("#cres"); if (q.length < 2) { out.innerHTML = ""; return; }
-  const hits = Object.entries(D.concepts).filter(([id, [ta, gl]]) => id.includes(q) || ta.includes(q) || gl.toLowerCase().includes(q)).slice(0, 18);
+  const hits = Object.entries(D.concepts).filter(([id]) => !(FAMILY && ADCON.has(id))).filter(([id, [ta, gl]]) => id.includes(q) || ta.includes(q) || gl.toLowerCase().includes(q)).slice(0, 18);
   out.innerHTML = hits.map(([c, [ta, gl]]) => { const bk = D.conceptBooks[c] || {}; return `<button class="qc" type="button" onclick="startConceptQuest('${c}')"><div class="ta" lang="ta">${esc(ta)}</div><div class="en">${esc(gl)}</div><div class="n">${Object.values(bk).reduce((a, x) => a + x, 0)} verses · ${Object.keys(bk).length} books</div></button>`; }).join("") || `<p class="small">No concept matches.</p>`;
 }
 function showComplete() {
@@ -1071,6 +1082,10 @@ function showComplete() {
   h += `<div class="row"><button class="btn" type="button" onclick="pickRole(S.role)">Another quest</button><button class="btn ghost" type="button" onclick="showEpics()">Walk an epic</button><button class="btn ghost" type="button" onclick="S.quest=null;save();refresh();closeOverlay()">Keep roaming</button><a class="btn ghost" href="../../viz/index.html">Open the full Atlas</a></div>`;
   openOverlay(h);
 }
+function toggleFamily() {
+  if (FAMILY && !confirm("Show verses about grown-up love, the violence of war and drinking?")) return;
+  FAMILY = !FAMILY; store.set("family", FAMILY); S.quest = null; save(); refresh(); showHelp(); showBookPanel(S.book);
+}
 function showHelp() {
   const t = D.totals;
   openOverlay(`<button class="back" type="button" onclick="closeOverlay()">← Back</button><div class="kick">How it works</div><h1 style="font-size:clamp(30px,5vw,46px)">Travel by graded links</h1>
@@ -1079,6 +1094,7 @@ function showHelp() {
   <h2>Moving</h2><p class="body">Click a book on the map to see it; <b>Hop here</b> moves you along its sound links. <b>Look inside</b> shows its verses as stars, in reading order from the centre outward. Open a verse to read the Tamil, the graph's reading and where you can go next. <b>See the link</b> shows both verses and the graders' note before you cross. Drag or use WASD to pan, scroll or pinch to zoom, Esc to step back.</p>
   <h2>The six kinds of link</h2><p class="body">${Object.values(TYPES).map(([n, d]) => `<b>${esc(n)}:</b> ${esc(d)}`).join("<br>")}</p>
   <h2>Roles, quests and journeys</h2><p class="body">A role is a lens, read from who is at the centre of each verse's reading (speaking or acting) and who appears in it. A quest asks you to find one concept in up to seven books. The epic journeys walk the five great epics scene by scene, using the graph's own scene summaries. The grand tour visits eight illustrated landmarks. The Tholkappiyam has no literary links: it is the grammar every poem is read by, so its ring opens from every book and onto every book.</p>
+  <h2>Family view</h2><p class="body">Family view is <b>${FAMILY ? "on" : "off"}</b>. When it is on, verses, link notes and scene summaries about grown-up love, the violence of war or drinking are kept out of quests and lists, and their text is hidden. It errs on the side of caution.</p><div class="row"><button class="btn ghost" type="button" onclick="toggleFamily()">${FAMILY ? "Turn family view off" : "Turn family view on"}</button></div>
   <h2>Sources</h2><p class="body">The Tamil text, readings, scene summaries, concepts and grades are the published <a href="../../viz/index.html">Tamil Corpus Atlas</a>; the methods are in <a href="../../docs/report/index.html">How the graph was built</a>. Source texts come from Project Madurai. The illustrations and emblems are imagined, not historical. Siddha verses are history, never remedies.</p>
   <div class="row"><button class="btn" type="button" onclick="closeOverlay()">Back to the game</button><button class="btn ghost" type="button" onclick="store.set('coached',false);closeOverlay();coachMaybe()">Replay the tutorial</button></div>`);
 }
