@@ -75,6 +75,21 @@
         "public"
       ],
       "port": 8821
+    },
+    {
+      "name": "repo",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-I",
+        "-m",
+        "http.server",
+        "8822",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "."
+      ],
+      "port": 8822
     }
   ]
 }

@@ -12,6 +12,7 @@ public/ keeps the repository's own relative layout, so links between the pages w
     public/site/nilai.html                 Nilai v1, the bilingual file over the four-book graph
     public/site/unarvu.html                Unarvu, the companion page on consciousness and AGI
     public/viz/                            the Tamil Corpus Atlas and its data shards
+    public/site/payanam/                   Payanam, the traversal game over the Atlas (reads public/viz/ shards)
     public/research-atlas/dist/            the Tamil Research Atlas and its evidence files
     public/docs/report/index.html          the methods report
 
@@ -183,6 +184,15 @@ def main():
         copy("viz/" + f.name)
     write_page(atlas, "viz/index.html")
 
+    # Payanam, the traversal game: its page, emblems, map data and landmark illustrations.
+    # It loads the Atlas shards from ../../viz/, copied above.
+    game = (ROOT / "site/payanam/index.html").read_text(encoding="utf-8")
+    for name in ("emblems.js", "payanam-data.json"):
+        copy("site/payanam/" + name)
+    for img in sorted((ROOT / "site/payanam/img").glob("*.jpg")):
+        copy("site/payanam/img/" + img.name)
+    write_page(game, "site/payanam/index.html")
+
     # the Tamil Research Atlas and its evidence (built by research-atlas/assemble.py)
     ra = ROOT / "research-atlas/dist"
     for f in sorted(ra.rglob("*")):
@@ -265,6 +275,9 @@ def landing():
          "body": "Nilai's companion page: what the Siddhar and devotional verses say about awareness, set beside today's questions about machine minds."},
     ]
     tools = [
+        {"href": "site/payanam/index.html", "name": "Payanam · the game", "ta": "பயணம்",
+         "body": "Take a role the books hold (a king, a citizen, a lover, a friend, a mother, a poet, a devotee) and travel "
+                 "all 48 books along the links graded sound, questing for one concept across 2,000 years."},
         {"href": "viz/index.html", "name": "Tamil Corpus Atlas", "ta": "தமிழ்த் தொகுப்பு அட்லஸ்",
          "body": f"Read the marked verses from {books} {literary}books and follow their shared concepts and published literary links across the corpus."
                  + (" Read the Tholkappiyam’s grammar units alongside their frame tags." if grammar_units else "")},
