@@ -16,6 +16,7 @@ Output:
   lens       verse id -> role letters (upper case: the role is at the centre; lower case: it appears)
   roleBooks  role -> book -> [at the centre, appears, concerns]
   concepts   id -> [tamil, gloss]; conceptBooks: concept -> book -> verse count
+  threads    concept -> indices of sound links joining two books' verses that both carry it
   landmarks  the eight illustrated stops, each a verse and one of its sound links
 """
 import json
@@ -117,6 +118,25 @@ LANDMARKS = [
      "The Tholkappiyam has no literary links: it is the grammar the poems are read by."),
 ]
 
+# Concepts whose Tamil word has a second sense that the tags sometimes follow (screened 2026-12-04;
+# see docs/concept-sense-check.md). A verse tagged with one of these is set aside for that concept in
+# the game when its reading uses the other sense and not the glossed one, so a thread never jumps
+# senses. The Atlas tags themselves are unchanged.
+def _w(words):
+    return re.compile(r"\b(?:%s)\b" % words, re.I)
+
+
+SENSE_GUARD = {
+    "iravu": (_w("beg|begs|begging|beggar|beggars|ask|asks|asking|alms|petition|suppliants?|supplicants?|gifts?"), _w("night|nights|midnight|darkness")),
+    "kaalam": (_w("timing|right time|seasons?|occasions?|opportunity|time to act|wait|waits|waiting|moment"), _w("day|days|night|nights|hours?|morning|evening|years|ages?")),
+    "arul": (_w("compassion|kindness|kind|mercy|merciful|pity|living beings|creatures|tender|cruel|cruelty|kill|killing"), _w("god|lord|siva|shiva|divine|murugan|vishnu|deity|worship|devotees?")),
+    "padai": (_w("army|armies|troops|forces|host|soldiers|warriors|ranks"), _w("weapons?|spears?|swords?|bows?|arrows?|blades?|discus|staff")),
+    "uyir": (_w("life|lives|breath|alive|die|dies|death|dying|live"), _w("souls?|beings|creatures|living things")),
+    "kalavu": (_w("theft|thief|thieves|steal|steals|stealing|stolen|rob|robbers?|goldsmith"), _w("tryst|lovers?|beloved|heroine|secret love|union")),
+    "kudi": (_w("lineage|line|famil(?:y|ies)|birth|born|clan|ancestors?|house of|descent|noble"), _w("subjects|citizens|populace|tax|taxes")),
+    "makkal": (_w("child|children|sons?|daughters?|infant|baby|offspring|womb|bore|birth|born|prince|princess|heir"), _w("people|subjects|citizens|mankind|humans?|human beings|populace|mortals")),
+}
+
 TYPES = ["agrees", "develops", "qualifies", "tension", "same_image", "parallel_domain"]
 GRADES = ["sound", "weak", "forced", "wrong"]
 
@@ -201,9 +221,34 @@ def main():
         if code:
             lens[vid] = code
 
-    concept_books = {}
-    for v in verses.values():
+    off_sense = {}
+    for vid, v in verses.items():
         for c in v.get("c") or []:
+            if c in SENSE_GUARD:
+                keep, other = SENSE_GUARD[c]
+                r = v.get("r") or ""
+                if other.search(r) and not keep.search(r):
+                    off_sense.setdefault(c, []).append(vid)
+    off = {c: set(ids) for c, ids in off_sense.items()}
+
+    def carries(vid, c):
+        return c in (verses[vid].get("c") or []) and vid not in off.get(c, ())
+
+    # concept threads: for each concept, the sound links between two verses in different books that
+    # both carry it, as indices into the links list. A quest walks one of these chains.
+    threads = {}
+    for i, (a, b, t, g, fi) in enumerate(links):
+        if g != "sound" or book_of(a) == book_of(b):
+            continue
+        for c in set(verses[a].get("c") or []) & set(verses[b].get("c") or []):
+            if carries(a, c) and carries(b, c):
+                threads.setdefault(c, []).append(i)
+
+    concept_books = {}
+    for vid, v in verses.items():
+        for c in v.get("c") or []:
+            if not carries(vid, c):
+                continue
             concept_books.setdefault(c, {}).setdefault(v["book"], 0)
             concept_books[c][v["book"]] += 1
 
@@ -238,6 +283,8 @@ def main():
         "lens": lens, "roleBooks": role_books,
         "concepts": {c: [v["tamil"], v["gloss"]] for c, v in concepts.items()},
         "conceptBooks": concept_books,
+        "threads": threads,
+        "offSense": {c: sorted(ids) for c, ids in sorted(off_sense.items())},
         "landmarks": landmarks,
         "totals": {"books": len(books), "verses": sum(1 for v in verses.values() if v["book"] != "tholkappiyam"),
                    "grammarUnits": sum(1 for v in verses.values() if v["book"] == "tholkappiyam"),

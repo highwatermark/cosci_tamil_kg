@@ -262,6 +262,7 @@ async function loadData() {
   for (const b of D.books) BOOK[b.id] = b;
   PREFIX = D.books.map(b => [b.prefix, b.id]).sort((x, y) => y[0].length - x[0].length);
   for (const r of D.roles) ROLE[r.id] = r;
+  for (const [c, ids] of Object.entries(D.offSense || {})) OFF[c] = new Set(ids);
   for (const [a, b, s, w, f, x] of D.bridges) {
     BRIDGE.set(a + "|" + b, [s, w, f, x]);
     if (s > 0) for (const [u, v] of [[a, b], [b, a]]) { if (!SOUND_ADJ.has(u)) SOUND_ADJ.set(u, []); SOUND_ADJ.get(u).push([v, s]); }
@@ -294,6 +295,8 @@ function verse(id) { const b = BOOK[bookOf(id)]; const p = b && PARTS.get(b.file
 async function getVerse(id) { const b = BOOK[bookOf(id)]; await withLoading("Opening " + b.name + "…", b.file); return verse(id); }
 function linkRecord(l) { const p = PARTS.get(l.f); return p ? p.links.find(x => x.a === l.a && x.b === l.b) : null; }
 function soundLinks(id) { return (LINKS_OF.get(id) || []).map(i => LINKS[i]).filter(l => l.g === "sound"); }
+let OFF = {};
+function carries(id, c) { const v = verse(id); return !!v && (v.c || []).includes(c) && !(OFF[c] && OFF[c].has(id)); }
 function versesOf(b) { const p = PARTS.get(BOOK[b].file); return p ? Object.keys(p.verses).filter(id => p.verses[id].book === b) : []; }
 
 // ---------- roles ----------
@@ -337,34 +340,87 @@ const hopsWord = n => n === 1 ? "1 hop" : n + " hops";
 
 // ---------- quests ----------
 function questBooks(c) { return Object.entries(D.conceptBooks[c] || {}).filter(([b]) => b !== "tholkappiyam" && route(S.book, b)).sort((a, b) => b[1] - a[1]); }
-function startConceptQuest(c) {
+// A thread: verses that all carry the concept, each joined to the next by a sound link, each in a
+// different book. Prefer threads that visit more books and verses with the role at their centre.
+function planThread(c, role) {
+  const edges = (D.threads[c] || []).map(i => LINKS[i]), adj = new Map();
+  for (const l of edges) for (const [u, v] of [[l.a, l.b], [l.b, l.a]]) { if (!adj.has(u)) adj.set(u, []); adj.get(u).push([v, l.i]); }
+  const bonus = id => { const l = role ? lensOf(id, role) : null; return l === "speaks" ? 4 : l === "appears" ? 2 : 0; };
+  let best = null, bestScore = -1, budget = 60000;
+  const dfs = (path, links, books, score) => {
+    if (--budget < 0) return;
+    const sc = path.length * 10 + score;
+    if (sc > bestScore) { bestScore = sc; best = {stops: path.slice(), links: links.slice()}; }
+    if (path.length >= 7) return;
+    for (const [w, li] of adj.get(path[path.length - 1]) || []) {
+      const wb = bookOf(w); if (books.has(wb)) continue;
+      path.push(w); links.push(li); books.add(wb);
+      dfs(path, links, books, score + bonus(w));
+      path.pop(); links.pop(); books.delete(wb);
+    }
+  };
+  const starts = [...adj.keys()].sort((x, y) => bonus(y) - bonus(x) || adj.get(y).length - adj.get(x).length);
+  for (const s of starts.slice(0, 80)) { if (budget < 0) break; dfs([s], [], new Set([bookOf(s)]), bonus(s) * 1.5); }
+  return best && best.stops.length >= 3 ? best : null;
+}
+async function startConceptQuest(c) {
+  const th = planThread(c, S.role);
+  if (th) {
+    S.quest = {type: "thread", concept: c, stops: th.stops, links: th.links, step: 0, found: {}, voiced: {}, goal: th.stops.length}; S.epic = null;
+    const first = bookOf(th.stops[0]);
+    save(); closeOverlay();
+    if (S.book !== first) { S.book = first; S.trail.push(first); }
+    S.view = "map"; cam.x = BOOK[first].x; cam.y = BOOK[first].y; focusBook(first, .9);
+    refresh(); coachMaybe(); showQuestPanel();
+    return;
+  }
   const goal = Math.min(7, questBooks(c).length);
   if (!goal) { toast("No book you can reach holds that concept.", "red"); return; }
   S.quest = {type: "concept", concept: c, goal, found: {}, voiced: {}}; S.epic = null;
   save(); closeOverlay(); refresh(); coachMaybe();
   showQuestPanel();
 }
+function threadNext() { const q = S.quest; return q && q.type === "thread" && q.step < q.stops.length ? q.stops[q.step] : null; }
+function threadPrev() { const q = S.quest; return q && q.type === "thread" && q.step > 0 ? q.stops[q.step - 1] : null; }
+async function readStop() {
+  const id = threadNext(); if (!id) return;
+  const b = bookOf(id);
+  if (S.book !== b) { if (canHop(S.book, b)) { if (!(await hop(b, {silent: true}))) return; } else { S.book = b; S.trail.push(b); toast(`You return to your thread in ${esc(BOOK[b].name)}.`); } }
+  await enterBook(b, {keepPanel: true}); await openVerse(id);
+}
+async function seeThreadLink() {
+  const q = S.quest, from = threadPrev(); if (!from) return;
+  if (S.book !== bookOf(from)) { S.book = bookOf(from); S.trail.push(S.book); }
+  if (S.view !== "book") await enterBook(S.book, {keepPanel: true});
+  S.verse = from; crossing(q.links[q.step - 1], from);
+}
 function startTour() { S.quest = {type: "tour", step: 0}; S.epic = null; save(); closeOverlay(); refresh(); coachMaybe(); showQuestPanel(); }
 function questTarget() {
   if (!S.quest) return null;
   if (S.quest.type === "tour") { const lm = D.landmarks[S.quest.step]; return lm ? lm.book : null; }
+  if (S.quest.type === "thread") { const n = threadNext(); return n ? bookOf(n) : null; }
   const todo = questBooks(S.quest.concept).map(x => x[0]).filter(b => !S.quest.found[b]);
   let best = null, bl = 1e9;
   for (const b of todo) { const r = route(S.book, b); if (r && r.length < bl) { best = b; bl = r.length; } }
   return best;
 }
-function questDone() { return !!S.quest && (S.quest.type === "tour" ? S.quest.step >= D.landmarks.length : Object.keys(S.quest.found).length >= S.quest.goal); }
+function questDone() { return !!S.quest && (S.quest.type === "tour" ? S.quest.step >= D.landmarks.length : S.quest.type === "thread" ? S.quest.step >= S.quest.stops.length : Object.keys(S.quest.found).length >= S.quest.goal); }
 function conceptVersesHere(b) {
   if (!S.quest || S.quest.type !== "concept") return [];
-  const c = S.quest.concept, ids = versesOf(b).filter(id => (verse(id).c || []).includes(c));
+  const c = S.quest.concept, ids = versesOf(b).filter(id => carries(id, c));
   return ids.sort((x, y) => (lensOf(y, S.role) === "speaks") - (lensOf(x, S.role) === "speaks") || soundLinks(y).length - soundLinks(x).length);
 }
 function onOpenVerse(id) {
   const b = bookOf(id), lmIdx = D.landmarks.findIndex(l => l.verse === id);
   if (lmIdx >= 0 && !S.visitedLandmarks.includes(lmIdx)) S.visitedLandmarks.push(lmIdx);
-  if (S.quest && S.quest.type === "concept") {
+  if (S.quest && S.quest.type === "thread" && threadNext() === id) {
+    const q = S.quest; q.found[b] = id; q.step++;
+    if (S.role && lensOf(id, S.role) === "speaks") q.voiced[b] = id;
+    toast(`✦ Stop ${q.step} of ${q.stops.length}: <span class="ta">${esc(D.concepts[q.concept][0])}</span> in ${esc(BOOK[b].name)}.`, "gold");
+    if (questDone()) setTimeout(showComplete, 2200);
+  } else if (S.quest && S.quest.type === "concept") {
     const v = verse(id);
-    if (v && (v.c || []).includes(S.quest.concept) && !S.quest.found[b]) {
+    if (v && carries(id, S.quest.concept) && !S.quest.found[b]) {
       S.quest.found[b] = id;
       const voiced = S.role && lensOf(id, S.role) === "speaks"; if (voiced) S.quest.voiced[b] = id;
       toast(`✦ Found <span class="ta">${esc(D.concepts[S.quest.concept][0])}</span> in ${esc(BOOK[b].name)}: ${Object.keys(S.quest.found).length} of ${S.quest.goal}${voiced ? ", with your role at its centre" : ""}.`, "gold");
@@ -471,8 +527,18 @@ function guideState() {
     const r = route(S.book, lm.book);
     return {k: `Grand tour · ${i} of ${n}`, t: `Next landmark: <b>${esc(lm.title)}</b> in ${esc(BOOK[lm.book].name)}, ${hopsWord(r.length - 1)} away.`, a: [[`Hop to ${BOOK[r[1]].name}`, `hop('${r[1]}')`]]};
   }
+  if (S.quest.type === "thread") {
+    const q = S.quest, cn = D.concepts[q.concept][0], k = `Thread · ${cn} · stop ${Math.min(q.step + 1, q.stops.length)} of ${q.stops.length}`;
+    const next = threadNext(), prev = threadPrev(), nb = BOOK[bookOf(next)];
+    if (!prev) return {k, t: `Your thread begins in <b>${esc(nb.name)}</b>. Read the first verse.`, a: [["Read stop 1", "readStop()"]]};
+    const l = LINKS[q.links[q.step - 1]], tn = TYPES[l.t][0].toLowerCase();
+    if (S.crossing && S.crossing.i === l.i) return {k, t: `The panel shows both verses and why the graders judged the link sound. Cross when you're ready.`, a: [[`Cross to ${nb.name} ▶`, `cross(${l.i},'${S.crossing.fromId}')`]]};
+    if (S.verse === prev) return {k, t: `You've read ${esc(prev)}. It links to <b>${esc(nb.name)}</b> (${esc(tn)}). See why they connect, then cross.`, a: [["See the link", "seeThreadLink()"]]};
+    if (S.verse === next) return {k, t: `Cross to ${esc(nb.name)} to read stop ${q.step + 1}.`, a: [["Read it", "readStop()"]]};
+    return {k, t: `Your thread continues from ${esc(prev)} to <b>${esc(nb.name)}</b>.`, a: [["See the link", "seeThreadLink()"], ["Skip to the verse", "readStop()", "ghost"]]};
+  }
   const c = S.quest.concept, cn = D.concepts[c][0], n = Object.keys(S.quest.found).length, k = `Quest · ${cn} · ${n} of ${S.quest.goal}`;
-  const here = (D.conceptBooks[c] || {})[S.book] && !S.quest.found[S.book];
+  const here =(D.conceptBooks[c] || {})[S.book] && !S.quest.found[S.book];
   if (here) return S.view === "book"
     ? {k, t: `Open any verse with a gold ring, or let me pick one${S.role ? " with your role at its centre if there is one" : ""}.`, a: [["Show me one", "showMeOne()"]]}
     : {k, t: `<b>${esc(BOOK[S.book].name)}</b> holds ${D.conceptBooks[c][S.book]} ${D.conceptBooks[c][S.book] === 1 ? "verse" : "verses"} with <span class="ta">${esc(cn)}</span>. Go inside.`, a: [[`Enter ${BOOK[S.book].name}`, "enterBook(S.book)"]]};
@@ -571,6 +637,15 @@ function drawMap(t) {
     ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.stroke();
     ctx.fillStyle = B.color + "cc"; const n = Math.min(26, 6 + Math.round(Math.sqrt(B.verses)));
     for (let i = 0; i < n; i++) { const a = i * 2.39996 + t * .05, d = Math.sqrt((i + .5) / n) * r * .85; ctx.fillRect(x + Math.cos(a) * d, y + Math.sin(a) * d, 1.5, 1.5); }
+    if (S.quest && S.quest.type === "thread") {
+      const k = S.quest.stops.findIndex(id => bookOf(id) === B.id);
+      if (k >= 0) {
+        const done = k < S.quest.step;
+        ctx.strokeStyle = done ? "#f3c76a" : `rgba(243,199,106,${.45 + .3 * Math.sin(t * 2 + B.x) ** 2})`; ctx.lineWidth = done ? 3 : 1.8;
+        ctx.beginPath(); ctx.arc(x, y, r + 6, 0, 7); ctx.stroke();
+        ctx.fillStyle = "#ffdf9a"; ctx.font = "700 12px " + FONT; ctx.textAlign = "center"; ctx.fillText(String(k + 1), x, y - r - 9);
+      }
+    }
     if (qc && D.conceptBooks[qc] && D.conceptBooks[qc][B.id]) {
       const done = S.quest.found[B.id];
       ctx.strokeStyle = done ? "#f3c76a" : `rgba(243,199,106,${.45 + .3 * Math.sin(t * 2 + B.x) ** 2})`; ctx.lineWidth = done ? 3 : 1.6;
@@ -636,7 +711,8 @@ function drawBook(t) {
     const l = S.role ? lensOf(s.id, S.role) : null;
     if (l === "speaks") { col = "#ffffff"; r += 1.2; }
     if (scene) { if (scene.has(s.id)) { col = "#f3c76a"; r += 1.4; } else col = "rgba(120,135,170,.25)"; }
-    if (qc && (v.c || []).includes(qc)) { ctx.strokeStyle = S.quest.found[S.book] === s.id ? "#f3c76a" : `rgba(243,199,106,${.55 + .4 * Math.sin(t * 2.5 + s.x) ** 2})`; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.arc(x, y, r + 4.5, 0, 7); ctx.stroke(); }
+    if (S.quest && S.quest.type === "thread" && S.quest.stops.includes(s.id)) { ctx.strokeStyle = S.quest.stops.indexOf(s.id) < S.quest.step ? "#f3c76a" : `rgba(243,199,106,${.55 + .4 * Math.sin(t * 2.5) ** 2})`; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.arc(x, y, r + 6, 0, 7); ctx.stroke(); }
+    if (qc && carries(s.id, qc)) { ctx.strokeStyle = S.quest.found[S.book] === s.id ? "#f3c76a" : `rgba(243,199,106,${.55 + .4 * Math.sin(t * 2.5 + s.x) ** 2})`; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.arc(x, y, r + 4.5, 0, 7); ctx.stroke(); }
     if (l === "appears" && !scene) { ctx.strokeStyle = "rgba(255,255,255,.35)"; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(x, y, r + 2.5, 0, 7); ctx.stroke(); }
     if (lmVerse.includes(s.id)) { ctx.save(); ctx.translate(x, y); ctx.rotate(Math.PI / 4 + t * .5); ctx.strokeStyle = "#f3c76a"; ctx.lineWidth = 1.5; ctx.strokeRect(-8, -8, 16, 16); ctx.restore(); }
     ctx.fillStyle = s.id === S.verse ? "#ffdf9a" : col;
@@ -734,6 +810,7 @@ async function showMeOne() { if (S.view !== "book") await enterBook(S.book, {kee
 
 // ---------- crossing a link: explain it first ----------
 async function crossing(i, fromId) {
+  S.crossing = {i, fromId};
   const l = LINKS[i], toId = l.a === fromId ? l.b : l.a, fb = bookOf(fromId), tb = bookOf(toId);
   await withLoading("Fetching both verses…", BOOK[fb].file); await withLoading("Fetching both verses…", BOOK[tb].file); await withLoading("Fetching the note…", l.f);
   const fv = verse(fromId), tv = verse(toId), rec = linkRecord(l), [tn, td] = TYPES[l.t] || [l.t, ""];
@@ -746,9 +823,10 @@ async function crossing(i, fromId) {
   h += `<h3>Why the graders judged it sound</h3><p class="note">${esc(rec && rec.note ? rec.note : "No note recorded.")}</p>`;
   h += `<p class="sub" style="font-size:12px">Sound means: ${esc(GRADE_WHY.sound)}</p>`;
   h += `<div class="row"><button class="btn green" type="button" onclick="cross(${i},'${fromId}')">Cross to ${esc(BOOK[tb].name)} ▶</button><button class="btn ghost" type="button" onclick="openVerse('${fromId}')">Stay here</button></div>`;
-  panel(h);
+  panel(h); refresh();
 }
 async function cross(i, fromId) {
+  S.crossing = null;
   const l = LINKS[i], toId = l.a === fromId ? l.b : l.a, tb = bookOf(toId);
   S.arrival = {from: fromId, link: i};
   if (tb !== S.book) { if (!(await hop(tb, {silent: true}))) return; }
@@ -759,7 +837,7 @@ async function cross(i, fromId) {
 function panel(html) { $("#panel").innerHTML = html ? `<button class="close" type="button" aria-label="Close panel" onclick="closePanel()">×</button>` + html : ""; $("#panel").scrollTop = 0; document.documentElement.style.setProperty("--pw", panelW() + "px"); }
 function closePanel() { $("#panel").innerHTML = ""; document.documentElement.style.setProperty("--pw", "0px"); }
 function vitem(id) {
-  const v = verse(id) || {}, gold = S.quest && S.quest.type === "concept" && (v.c || []).includes(S.quest.concept), voice = S.role && lensOf(id, S.role) === "speaks";
+  const v = verse(id) || {}, gold = S.quest && S.quest.type === "concept" && carries(id, S.quest.concept), voice = S.role && lensOf(id, S.role) === "speaks";
   return `<button class="vitem ${gold ? "gold" : ""} ${voice ? "voice" : ""}" type="button" onclick="${bookOf(id) === S.book ? "openVerse" : "goVerse"}('${id}')"><span class="id">${esc(id)}${voice ? " · " + esc(ROLE[S.role].en.toLowerCase()) + " at the centre" : ""}${gold ? " · ✦ quest" : ""}</span><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><span class="rd">${esc(clip(v.r, 120))}</span></button>`;
 }
 function sampleBridge(a, b) {
@@ -823,19 +901,27 @@ async function openVerse(id) {
   const v = await getVerse(id); if (!v) { toast("That verse is not in the published Atlas."); return; }
   const b = bookOf(id);
   if (S.view !== "book" || S.book !== b) { if (S.book !== b) { S.book = b; S.trail.push(b); } S.view = "book"; layoutBook(b); }
-  S.verse = id;
+  S.verse = id; S.crossing = null;
   const st = bookStars.find(x => x.id === id); if (st) { bookCam.auto = false; bookCam.tx = st.x; bookCam.ty = st.y; bookCam.tz = Math.max(bookCam.z, Math.min(2.6, fitZ() * 2.2)); }
   const arr = S.arrival && (LINKS[S.arrival.link].a === id || LINKS[S.arrival.link].b === id) ? S.arrival : null; S.arrival = null;
   onOpenVerse(id);
   const B = BOOK[b], lm = D.landmarks.find(l => l.verse === id);
   let h = "";
   if (arr) { const l = LINKS[arr.link], rec = linkRecord(l); h += `<div class="arrive"><b>You crossed from ${esc(BOOK[bookOf(arr.from)].name)} · ${esc(arr.from)}</b> by a <i>${esc(TYPES[l.t][0].toLowerCase())}</i> link. ${esc(clip(rec && rec.note, 220))}<div class="row" style="margin-top:8px"><button class="btn ghost" type="button" onclick="crossing(${arr.link},'${id}')">◀ Go back</button></div></div>`; }
+  const tq = S.quest && S.quest.type === "thread" ? S.quest : null, ti = tq ? tq.stops.indexOf(id) : -1;
+  if (tq && ti >= 0 && ti < tq.step) {
+    const cn = D.concepts[tq.concept][0], nextId = tq.stops[ti + 1];
+    h += `<div class="lens" style="border-color:var(--gold)"><b>✦ Stop ${ti + 1} of ${tq.stops.length} on your thread of <span class="ta">${esc(cn)}</span></b> (${esc(D.concepts[tq.concept][1].split(";")[0])}). Read how this verse holds it.`;
+    if (nextId) { const l = LINKS[tq.links[ti]]; h += `<br>Next, it links to <b>${esc(BOOK[bookOf(nextId)].name)}</b>: <i>${esc(TYPES[l.t][0].toLowerCase())}</i>.<div class="row" style="margin-top:8px"><button class="btn green" type="button" onclick="crossing(${l.i},'${id}')">See the link ▶</button></div>`; }
+    else h += `<br>This is the last stop.`;
+    h += `</div>`;
+  }
   if (lm) h += `<div class="kick">Landmark · ${esc(lm.title)}</div><img class="illo" src="${imgSrc(lm.img)}" alt="${esc(lm.title)}">`;
   h += `<div class="head"><div class="kick">${esc(B.name)} · ${esc(id)}<br><span style="color:var(--ink3)">${esc(B.groupName)}${v.ch && PARTS.get(B.file).chapters[v.ch] ? " · " : ""}</span><span class="ta" lang="ta" style="color:var(--ink3);text-transform:none;letter-spacing:0">${v.ch && PARTS.get(B.file).chapters[v.ch] ? esc(PARTS.get(B.file).chapters[v.ch].title) : ""}</span></div><div class="emb" style="width:64px;height:64px;justify-self:end">${lm ? "" : GROUP_EMBLEM[B.group] || ""}</div></div>`;
   if (v.who) h += `<p class="sub ta" lang="ta">${esc(v.who)}</p>`;
   const badges = [];
   if (S.role) { const l = lensOf(id, S.role); if (l === "speaks") badges.push(`<span class="badge lensb">${esc(ROLE[S.role].en)} at the centre</span>`); else if (l === "appears") badges.push(`<span class="badge lensb">${esc(ROLE[S.role].en)} appears</span>`); }
-  if (S.quest && S.quest.type === "concept" && (v.c || []).includes(S.quest.concept)) badges.push(`<span class="badge lensb">✦ carries your quest</span>`);
+  if (S.quest && S.quest.type === "concept" && carries(id, S.quest.concept)) badges.push(`<span class="badge lensb">✦ carries your quest</span>`);
   if (v.x) badges.push(`<span class="badge flag" title="Readers disagreed about this verse">contested reading</span>`);
   if (v.u) badges.push(`<span class="badge flag" title="The reading is uncertain">uncertain</span>`);
   if (v.f) badges.push(`<span class="badge flag" title="The source text may be damaged here">text flagged</span>`);
@@ -873,6 +959,21 @@ function askQuest(c) {
 function showQuestPanel() {
   if (!S.quest) return showBookPanel(S.book);
   let h = "";
+  if (S.quest.type === "thread") {
+    const q = S.quest, c = q.concept;
+    h += `<div class="kick">Your thread${S.role ? " · " + esc(ROLE[S.role].en.toLowerCase()) : ""}</div><h2><span class="ta" lang="ta">${esc(D.concepts[c][0])}</span></h2><p class="sub">${esc(D.concepts[c][1])}</p>`;
+    h += `<div class="meter"><i style="width:${100 * q.step / q.stops.length}%"></i></div>`;
+    h += `<p class="sub">${q.stops.length} verses in ${q.stops.length} books, each carrying this concept, each joined to the next by a link two readers graded sound. Read a verse, see why it links to the next, cross, and read on.</p>`;
+    h += `<h3>The route</h3><div class="vlist">`;
+    q.stops.forEach((id, i) => {
+      const b = BOOK[bookOf(id)], done = i < q.step, cur = i === q.step, l = i > 0 ? LINKS[q.links[i - 1]] : null;
+      if (l) h += `<div class="carrow" style="text-align:left;padding-left:12px;color:${i <= q.step ? "var(--sound)" : "var(--ink3)"}">↓ ${esc(TYPES[l.t][0].toLowerCase())}</div>`;
+      const lens = S.role ? lensOf(id, S.role) : null;
+      h += `<div class="vitem ${cur ? "gold" : ""}" style="${done ? "" : cur ? "" : "opacity:.55"}"><span class="id">Stop ${i + 1} · ${esc(b.name)} · ${esc(id)}${done ? " · ✦ read" : cur ? " · next" : ""}${lens === "speaks" ? " · " + esc(ROLE[S.role].en.toLowerCase()) + " at the centre" : lens === "appears" ? " · " + esc(ROLE[S.role].en.toLowerCase()) + " appears" : ""}</span><span class="ta" lang="ta">${done || cur ? esc(((verse(id) || {}).t || [])[0] || "") : ""}</span></div>`;
+    });
+    h += `</div><div class="row">${q.step === 0 ? `<button class="btn" type="button" onclick="readStop()">Read stop 1</button>` : `<button class="btn" type="button" onclick="${S.verse === threadPrev() ? "seeThreadLink()" : "readStop()"}">Continue</button>`}</div>`;
+    panel(h); return;
+  }
   if (S.quest.type === "concept") {
     const c = S.quest.concept, n = Object.keys(S.quest.found).length;
     h += `<div class="kick">Your quest</div><h2><span class="ta" lang="ta">${esc(D.concepts[c][0])}</span></h2><p class="sub">${esc(D.concepts[c][1])}</p>`;
@@ -950,7 +1051,17 @@ function conceptSearch(q) {
 function showComplete() {
   if (!S.quest) return;
   let h = `<div class="kick">Quest complete</div>`;
-  if (S.quest.type === "concept") {
+  if (S.quest.type === "thread") {
+    const q = S.quest, c = q.concept;
+    h += `<h1 style="font-size:clamp(32px,5vw,52px)">A thread of <span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(D.concepts[c][0])}</span></h1>`;
+    h += `<p class="lede">${esc(D.concepts[c][1].split(";")[0])}, followed through ${q.stops.length} books, verse to verse, over links two readers graded sound.${S.role && Object.keys(q.voiced).length ? ` ${Object.keys(q.voiced).length} of the stops ${Object.keys(q.voiced).length === 1 ? "has" : "have"} ${esc(ROLE[S.role].en.toLowerCase())} at the centre.` : ""}</p><div class="found" style="margin-top:20px">`;
+    q.stops.forEach((id, i) => {
+      const v = verse(id) || {}, l = i > 0 ? LINKS[q.links[i - 1]] : null, rec = l ? linkRecord(l) : null;
+      if (l) h += `<div class="carrow" style="text-align:left;color:var(--sound)">↓ ${esc(TYPES[l.t][0].toLowerCase())}${rec && rec.note ? `: <span style="font-weight:400;color:var(--ink2)">${esc(clip(rec.note, 200))}</span>` : ""}</div>`;
+      h += `<div class="find"><b>${esc(BOOK[bookOf(id)].name)} · ${esc(id)}</b><br><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><br>${esc(v.r || "")}</div>`;
+    });
+    h += `</div>`;
+  } else if (S.quest.type === "concept") {
     const c = S.quest.concept, f = S.quest.found;
     h += `<h1 style="font-size:clamp(32px,5vw,52px)"><span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(D.concepts[c][0])}</span> across the corpus</h1>`;
     h += `<p class="lede">You found ${esc(D.concepts[c][1].split(";")[0])} in ${Object.keys(f).length} books in ${S.hops} hops.${S.role ? ` ${Object.keys(S.quest.voiced).length} of your finds ${Object.keys(S.quest.voiced).length === 1 ? "has" : "have"} ${esc(ROLE[S.role].en.toLowerCase())} at the centre.` : ""} Here is how each book says it.</p><div class="found" style="margin-top:20px">`;
