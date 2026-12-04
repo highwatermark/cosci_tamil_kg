@@ -129,4 +129,75 @@
       <g class="e-spin" fill="none" stroke="#cbd5e1" stroke-width="3"><ellipse cx="100" cy="100" rx="72" ry="26"/><ellipse cx="100" cy="100" rx="72" ry="26" transform="rotate(60 100 100)"/><ellipse cx="100" cy="100" rx="72" ry="26" transform="rotate(120 100 100)"/></g>
       <text x="100" y="118" text-anchor="middle" font-size="52" fill="#ffdf9a" font-family="Tamil Sangam MN, Noto Sans Tamil, sans-serif">அ</text></svg>`,
   };
+
+  // Scene motifs for the five great epics. A scene takes the first motif whose pattern matches the
+  // graph's own summary of that scene, so the picture follows what the summary says happens.
+  const S = (body) => `<svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#0c1428"/>${body}</svg>`;
+  window.SCENE_MOTIFS = [
+    {id: "fire", re: /\b(burn|burns|burned|burnt|burning|fire|flames?|blaze)\b/i, svg: S(`
+      <rect y="120" width="320" height="60" fill="#2a1410"/>
+      <g fill="#3b2a26"><rect x="40" y="70" width="40" height="60"/><rect x="96" y="50" width="34" height="80"/><path d="M150 130 L150 60 L175 36 L200 60 L200 130 Z"/><rect x="220" y="76" width="44" height="54"/></g>
+      <g class="e-flame"><path d="M60 120 C70 84 92 96 84 60 C108 84 112 108 100 130 Z" fill="#ff7a2f"/><path d="M170 124 C176 92 196 100 190 64 C214 90 214 112 204 130 Z" fill="#ffb14a"/><path d="M236 126 C244 98 262 106 256 78 C276 100 276 116 266 130 Z" fill="#ff7a2f"/></g>
+      <circle class="e-glow" cx="160" cy="90" r="90" fill="#ff7a2f" opacity=".16"/>`)},
+    {id: "anklet", re: /\banklets?\b|சிலம்பு/i, svg: S(`
+      <circle class="e-glow" cx="160" cy="90" r="70" fill="#f3c76a" opacity=".14"/>
+      <ellipse cx="160" cy="92" rx="70" ry="40" fill="none" stroke="#f3c76a" stroke-width="12"/>
+      <g fill="#ffdf9a">${Array.from({length: 14}, (_, i) => { const a = i / 14 * Math.PI * 2; return `<circle cx="${(160 + Math.cos(a) * 70).toFixed(1)}" cy="${(92 + Math.sin(a) * 40).toFixed(1)}" r="5"/>`; }).join("")}</g>
+      <g class="e-gems" fill="#ff6b6b"><circle cx="160" cy="150" r="5"/><circle cx="176" cy="160" r="4"/><circle cx="146" cy="162" r="4"/></g>`)},
+    {id: "bowl", re: /\b(bowl|alms|amudhasurabhi|begging|hunger|feeds?|food)\b/i, svg: S(`
+      <circle class="e-glow" cx="160" cy="82" r="64" fill="#ffd25e" opacity=".2"/>
+      <path d="M100 96 Q160 160 220 96 Z" fill="#c9a86a"/><ellipse cx="160" cy="96" rx="60" ry="10" fill="#e7cfa3"/>
+      <g class="e-notes" fill="#fff4cc"><circle cx="146" cy="70" r="5"/><circle cx="162" cy="58" r="6"/><circle cx="178" cy="72" r="5"/></g>`)},
+    {id: "prison", re: /\b(prison|jail|chains?|captive|captivity)\b/i, svg: S(`
+      <rect x="90" y="40" width="140" height="110" fill="#1f2638"/>
+      <g stroke="#76809a" stroke-width="6">${[110, 135, 160, 185, 210].map(x => `<line x1="${x}" y1="40" x2="${x}" y2="150"/>`).join("")}</g>
+      <circle class="e-glow" cx="160" cy="96" r="18" fill="#ffdf9a" opacity=".5"/>`)},
+    {id: "sea", re: /\b(sea|ship|ships|shore|voyage|island|harbou?r|wreck|ocean)\b/i, svg: S(`
+      <circle cx="250" cy="50" r="20" fill="#ffdf9a"/>
+      <path d="M110 112 L210 112 L196 132 L124 132 Z" fill="#8a5a2b"/><rect x="158" y="56" width="4" height="56" fill="#c9a86a"/><path d="M162 58 L200 104 L162 104 Z" fill="#e7cfa3"/>
+      <g class="e-wave" fill="none" stroke-width="6" stroke-linecap="round"><path d="M0 140 Q40 124 80 140 T160 140 T240 140 T320 140" stroke="#3d6fb6"/><path d="M0 160 Q40 144 80 160 T160 160 T240 160 T320 160" stroke="#2c5490"/></g>`)},
+    {id: "war", re: /\b(war|battle|battles|army|armies|siege|fights?|elephants?|cavalry|spears?)\b/i, svg: S(`
+      <rect y="140" width="320" height="40" fill="#2b2216"/>
+      <path d="M60 140 C60 104 76 84 108 84 C136 84 148 104 148 124 L148 140 Z" fill="#6f6a62"/><path d="M60 110 C46 112 40 128 46 140" stroke="#6f6a62" stroke-width="8" fill="none"/><circle cx="128" cy="100" r="3" fill="#111"/>
+      <g stroke="#dfe6f2" stroke-width="4"><line x1="200" y1="140" x2="240" y2="40" class="e-glint"/><line x1="230" y1="140" x2="270" y2="44"/></g>
+      <circle cx="214" cy="118" r="18" fill="none" stroke="#f27d52" stroke-width="6"/>`)},
+    {id: "wedding", re: /\b(marri\w*|wedding|weds?|bride|bridegroom|svayamvara)\b/i, svg: S(`
+      <circle class="e-glow" cx="160" cy="96" r="60" fill="#f472b6" opacity=".16"/>
+      <g class="e-garland">${Array.from({length: 13}, (_, i) => { const a = Math.PI * (0.05 + i * 0.075); return `<circle cx="${(160 + Math.cos(a) * 80).toFixed(1)}" cy="${(30 + Math.sin(a) * 90).toFixed(1)}" r="8" fill="${i % 2 ? "#f472b6" : "#ffdf9a"}"/>`; }).join("")}</g>
+      <path class="e-flame" d="M160 96 C170 116 172 128 166 138 C162 144 158 144 154 138 C148 128 150 116 160 96 Z" fill="#ffd25e"/>`)},
+    {id: "dance", re: /\b(danc\w*|stage|debut|music|vina|yal|lute|songs?|sings?|singer)\b/i, svg: S(`
+      <rect x="40" y="130" width="240" height="14" fill="#7c4a1e"/>
+      <path d="M40 40 Q160 10 280 40 L280 52 Q160 24 40 52 Z" fill="#a0522d"/>
+      <circle class="e-glow" cx="160" cy="88" r="46" fill="#f3c76a" opacity=".18"/>
+      <g class="e-walker"><circle cx="160" cy="64" r="10" fill="#f2a3b5"/><path d="M160 74 L160 104 M160 84 L136 70 M160 84 L186 96 M160 104 L144 128 M160 104 L180 124" stroke="#f2a3b5" stroke-width="6" stroke-linecap="round" fill="none"/></g>`)},
+    {id: "festival", re: /\b(festival|drum|drums|proclamation|procession|celebrat\w*)\b/i, svg: S(`
+      <g class="e-spin" style="transform-origin:160px 80px" fill="#f3c76a" opacity=".6">${Array.from({length: 10}, (_, i) => { const a = i / 10 * Math.PI * 2; return `<circle cx="${(160 + Math.cos(a) * 60).toFixed(1)}" cy="${(80 + Math.sin(a) * 60).toFixed(1)}" r="4"/>`; }).join("")}</g>
+      <rect x="128" y="96" width="64" height="44" rx="10" fill="#a0522d"/><ellipse cx="160" cy="96" rx="32" ry="10" fill="#e7cfa3"/>
+      <g stroke="#e7cfa3" stroke-width="3"><line x1="128" y1="100" x2="192" y2="136"/><line x1="192" y1="100" x2="128" y2="136"/></g>`)},
+    {id: "court", re: /\b(king|kings|court|throne|sceptre|queen|palace|minister|crown)\b/i, svg: S(`
+      <rect y="140" width="320" height="40" fill="#1b2134"/>
+      <g fill="#2a3350"><rect x="40" y="40" width="20" height="100"/><rect x="260" y="40" width="20" height="100"/></g>
+      <path d="M120 140 L120 90 L200 90 L200 140 Z" fill="#7c4a1e"/><path d="M130 90 L130 50 L190 50 L190 90" fill="#a0522d"/>
+      <path d="M136 46 L142 30 L152 42 L160 26 L168 42 L178 30 L184 46 Z" fill="#f3c76a" class="e-gem"/>`)},
+    {id: "forest", re: /\b(forests?|wilderness|waste|wastes|desert|road|roads|journey|travels?|hunters?|path)\b/i, svg: S(`
+      <path d="M0 150 Q160 110 320 150 L320 180 L0 180 Z" fill="#3a2b1a"/>
+      <g fill="#2f5f45"><path d="M40 150 L64 80 L88 150 Z"/><path d="M230 150 L256 70 L282 150 Z"/><path d="M270 150 L290 100 L310 150 Z"/></g>
+      <path d="M90 176 C140 150 180 150 220 120" stroke="#c9a86a" stroke-width="8" fill="none" stroke-dasharray="10 8"/>
+      <circle class="e-walker" cx="150" cy="140" r="7" fill="#ffdf9a"/><circle cx="250" cy="40" r="16" fill="#fbbf24"/>`)},
+    {id: "garden", re: /\b(gardens?|groves?|flowers?|garlands?|blossoms?|park)\b/i, svg: S(`
+      <rect y="140" width="320" height="40" fill="#1f3a28"/>
+      <g class="e-bloom">${[[70, 110, "#f472b6"], [120, 96, "#ffdf9a"], [170, 112, "#a78bfa"], [220, 98, "#f472b6"], [260, 116, "#ffdf9a"]].map(([x, y, c]) => `<line x1="${x}" y1="${y}" x2="${x}" y2="140" stroke="#4aa37f" stroke-width="3"/><circle cx="${x}" cy="${y}" r="12" fill="${c}"/><circle cx="${x}" cy="${y}" r="4" fill="#fff4cc"/>`).join("")}</g>`)},
+    {id: "release", re: /\b(renounc\w*|ascetic|monks?|nuns?|tapas|release|dharma|buddha|jina|monaster\w*|vows?|penance|preach\w*|teaching)\b/i, svg: S(`
+      <circle class="e-glow" cx="160" cy="86" r="56" fill="#a78bfa" opacity=".2"/>
+      <circle cx="160" cy="62" r="14" fill="#e7cfa3"/>
+      <path d="M118 130 C118 100 138 82 160 82 C182 82 202 100 202 130 Z" fill="#c9774a"/>
+      <ellipse cx="160" cy="134" rx="56" ry="10" fill="#7c4a1e"/>`)},
+    {id: "city", re: /\b(city|cities|town|towns|streets?|puhar|madurai|vanji|kanchi|mansions?)\b/i, svg: S(`
+      <g fill="#24304e"><rect x="20" y="96" width="40" height="64"/><rect x="66" y="70" width="34" height="90"/><path d="M110 160 L110 64 L136 36 L162 64 L162 160 Z"/><rect x="170" y="84" width="46" height="76"/><rect x="224" y="60" width="30" height="100"/><rect x="262" y="100" width="40" height="60"/></g>
+      <g class="e-glow" fill="#ffdf9a">${[[34, 110], [80, 90], [130, 90], [190, 100], [236, 80], [280, 116]].map(([x, y]) => `<rect x="${x}" y="${y}" width="8" height="10"/>`).join("")}</g>`)},
+    {id: "invocation", re: /\b(invocation|benediction|patikam|preface|hails?|prayer)\b/i, svg: S(`
+      <circle class="e-glow" cx="160" cy="80" r="60" fill="#ffd25e" opacity=".22"/>
+      <path class="e-flame" d="M160 44 C172 66 176 80 168 94 C164 102 156 102 152 94 C144 80 148 66 160 44 Z" fill="#ffd25e"/>
+      <path d="M124 104 L196 104 L184 120 L136 120 Z" fill="#c98b4a"/><rect x="152" y="120" width="16" height="30" fill="#8a5a2b"/>`)},
+  ];
 })();

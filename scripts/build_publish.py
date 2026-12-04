@@ -276,8 +276,9 @@ def landing():
     ]
     tools = [
         {"href": "site/payanam/index.html", "name": "Payanam · the game", "ta": "பயணம்",
-         "body": "Take a role the books hold (a king, a citizen, a lover, a friend, a mother, a poet, a devotee) and travel "
-                 "all 48 books along the links graded sound, questing for one concept across 2,000 years."},
+         "body": "Walk the five great epics scene by scene, or take a role the books hold (a king, a citizen, a lover, a "
+                 "friend, a mother, a poet, a devotee) and travel all 48 books along the links graded sound, questing for one "
+                 "concept. Every crossing shows both verses and the graders' note."},
         {"href": "viz/index.html", "name": "Tamil Corpus Atlas", "ta": "தமிழ்த் தொகுப்பு அட்லஸ்",
          "body": f"Read the marked verses from {books} {literary}books and follow their shared concepts and published literary links across the corpus."
                  + (" Read the Tholkappiyam’s grammar units alongside their frame tags." if grammar_units else "")},
