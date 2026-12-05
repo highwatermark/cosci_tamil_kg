@@ -165,6 +165,16 @@ button:focus-visible, input:focus-visible, .row:focus-visible { outline: 2px sol
   stroke: var(--panel); stroke-width: 3px; paint-order: stroke; }
 .node.concept text { font-size: 15px; fill: var(--ink); font-weight: 500; }
 .dim { opacity: .1; }
+/* Ring view: verses as ticks round the rim, links bundled through the centre along book and group */
+.lk { fill: none; vector-effect: non-scaling-stroke; }
+svg.focus .lk:not(.dim) { stroke-opacity: .95; stroke-width: 1.6px; }
+svg.focus .lk.dim { opacity: .04; }
+.node.tick path { stroke-linecap: butt; }
+.ringtxt { fill: var(--muted); font-family: var(--f-ui); cursor: default; }
+.ringtxt.book { cursor: pointer; }
+.ringtxt.book:hover, .ringtxt.book.on { fill: var(--ink); font-weight: 600; }
+.ringtxt.group { fill: var(--ink); font-weight: 600; letter-spacing: .02em; }
+.ringarc { fill: none; stroke: var(--rule); }
 /* Detail panel */
 #detail h2 { font: 600 20px/1.25 var(--f-ui); margin: 0; }
 #detail .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
@@ -848,11 +858,11 @@ function lightUp(ids, labelText) {
 }
 
 // ---- Graph ----
-const svg = d3.select("#svg"), root = svg.append("g"), gLinks = root.append("g"), gNodes = root.append("g");
-const zoom = d3.zoom().scaleExtent([0.1, 6]).on("zoom", e => root.attr("transform", e.transform));
+const svg = d3.select("#svg"), root = svg.append("g"), gRing = root.append("g"), gLinks = root.append("g"), gNodes = root.append("g");
+const zoom = d3.zoom().scaleExtent([0.1, 6]).on("zoom", e => { root.attr("transform", e.transform); if (ring) ringText(e.transform.k); });
 svg.call(zoom);
 const tip = document.getElementById("tip");
-let sim, nodeSel, linkSel, current = { nodes: [], links: [] };
+let sim, nodeSel, linkSel, current = { nodes: [], links: [] }, ring = null;
 
 function visibleLinks() {
   if (state.thread !== null) {
@@ -905,6 +915,135 @@ function conceptGraph() {
     const [a, b] = k.split("|"); return { source: a, target: b, w };
   });
   return { nodes, links };
+}
+
+// ---- Ring: books round a circle in group order, verses as ticks on their book's arc (chapter order),
+// tick length by links; each link is bundled through its book's and group's hubs, so many links between
+// the same two books merge into one visible cable. Used when the Links view shows many books at once.
+function ringLayout(g) {
+  // Ring order: as GROUP_ORDER, but the devotional groups (Paripadal, the mystics, Thirumurai, Prabandham) sit side by side.
+  const RING_ORDER = ["ettuthogai_akam", "kilkanakku_akam", "ettuthogai_puram", "pattupattu", "ethics", "ettuthogai_devotional",
+    "devotional", "thirumurai", "prabandham", "epics_great", "epics_minor", "modern"];
+  const rank = b => { const i = RING_ORDER.indexOf(GROUP_OF(b)); return i < 0 ? 99 : i; };
+  const R = 300, books = BOOK_ORDER.filter(b => g.nodes.some(d => d.book === b)).sort((a, b) => rank(a) - rank(b) || BOOK_ORDER.indexOf(a) - BOOK_ORDER.indexOf(b));
+  const byBook = {}; for (const d of g.nodes) (byBook[d.book] = byBook[d.book] || []).push(d);
+  const pos = id => { const v = verses[id], c = KG.chapters[v.ch]; return [c?.num ?? 0, v.num]; };
+  for (const b of books) byBook[b].sort((x, y) => { const [a1, a2] = pos(x.id), [b1, b2] = pos(y.id); return a1 - b1 || a2 - b2; });
+  const total = g.nodes.length, minSlots = Math.max(8, total * 0.009);
+  const weight = b => Math.max(byBook[b].length, minSlots);
+  const groups = [...new Set(books.map(GROUP_OF))];
+  const gapBook = 0.006, gapGroup = 0.045;
+  const free = 2 * Math.PI - gapBook * books.length - gapGroup * groups.length;
+  const per = free / books.reduce((s, b) => s + weight(b), 0);
+  const bookArc = {}, groupArc = {};
+  let a = gapGroup / 2, lastG = null;
+  for (const b of books) {
+    const gname = GROUP_OF(b);
+    if (lastG !== null && gname !== lastG) a += gapGroup;
+    lastG = gname;
+    const span = weight(b) * per, list = byBook[b], step = span / list.length;
+    list.forEach((d, i) => { d.ang = a + step * (i + 0.5); });
+    bookArc[b] = [a, a + span];
+    (groupArc[gname] = groupArc[gname] || [a, a + span])[1] = a + span;
+    a += span + gapBook;
+  }
+  const xy = (ang, r) => [r * Math.sin(ang), -r * Math.cos(ang)];
+  const maxLen = 30, lenOf = d => Math.min(maxLen, 3 + Math.sqrt(d.deg) * 3.2);
+  const slot = 2 * Math.PI * R / total;
+  for (const d of g.nodes) { [d.x, d.y] = xy(d.ang, R); d.len = lenOf(d); d.r = 1.5; d.w = Math.max(0.35, Math.min(2.2, slot * 0.8)); }
+  const mid = ([s, e]) => (s + e) / 2;
+  const hubBook = b => xy(mid(bookArc[b]), R * 0.74), hubGroup = gn => xy(mid(groupArc[gn]), R * 0.36);
+  const line = d3.line().curve(d3.curveBundle.beta(0.82));
+  const pathOf = l => {
+    const s = l.source, t = l.target, bs = s.book, bt = t.book, gs = GROUP_OF(bs), gt = GROUP_OF(bt);
+    const pts = [[s.x, s.y], hubBook(bs)];
+    if (bs !== bt) { if (gs !== gt) pts.push(hubGroup(gs), hubGroup(gt)); else pts.push(hubGroup(gs)); pts.push(hubBook(bt)); }
+    pts.push([t.x, t.y]);
+    return line(pts);
+  };
+  const rArc = R + maxLen + 6;
+  return { R, books, groups, bookArc, groupArc, xy, pathOf, rArc };
+}
+// Screen room (px) outside the group arc for group and book names; book names are cut to fit it.
+const RING_LABEL_PX = 92, RING_NAME_MAX = 15;
+const ringName = b => BOOK_NAMES[b].length > RING_NAME_MAX ? BOOK_NAMES[b].slice(0, RING_NAME_MAX - 1).trimEnd() + "…" : BOOK_NAMES[b];
+function ringArcPath(s, e, r, rev) {
+  const [x0, y0] = ring.xy(rev ? e : s, r), [x1, y1] = ring.xy(rev ? s : e, r);
+  return `M${x0},${y0}A${r},${r} 0 ${e - s > Math.PI ? 1 : 0} ${rev ? 0 : 1} ${x1},${y1}`;
+}
+function ringText(k) {
+  const { rArc } = ring;
+  gRing.selectAll("path.gtp").attr("d", gn => {
+    const [s, e] = ring.groupArc[gn], m = (s + e) / 2, rev = m > Math.PI / 2 && m < 3 * Math.PI / 2;
+    return ringArcPath(s - 0.4, e + 0.4, rArc + (rev ? 14 : 5) / k, rev);
+  });
+  // a group's name shows only where its arc (with a little overhang) is long enough on screen to hold it
+  gRing.selectAll("text.group").attr("font-size", 10 / k).attr("display", function () {
+    const gn = this.__gn, [s, e] = ring.groupArc[gn];
+    return (e - s + 0.25) * (rArc * k + 10) >= (GROUP_SHORT[gn] || groupName(gn)).length * 6 ? null : "none";
+  });
+  gRing.selectAll("text.book").attr("font-size", 9 / k).attr("transform", b => {
+    const m = (ring.bookArc[b][0] + ring.bookArc[b][1]) / 2, deg = m * 180 / Math.PI - 90, r = rArc + 20 / k;
+    return m > Math.PI ? `rotate(${deg + 180}) translate(${-r},0)` : `rotate(${deg}) translate(${r},0)`;
+  });
+  gRing.selectAll("path.ringarc").attr("stroke-width", 2 / k);
+}
+
+function renderRing() {
+  const byId = Object.fromEntries(current.nodes.map(d => [d.id, d]));
+  current.links.forEach(l => { l.source = byId[l.a]; l.target = byId[l.b]; });
+  gLinks.selectAll("line").remove();
+  const sound = current.links.length > 3000 ? 0.14 : current.links.length > 1000 ? 0.22 : 0.35;
+  linkSel = gLinks.selectAll("path").data(current.links, d => d.a + "|" + d.b).join("path")
+    .attr("class", "lk").attr("d", ring.pathOf)
+    .attr("stroke", d => css("--t-" + d.type))
+    .attr("stroke-width", d => d.grade === "sound" ? 1 : 0.8)
+    .attr("stroke-opacity", d => d.grade === "sound" ? sound : sound * 0.6)
+    .attr("stroke-dasharray", d => d.grade === "sound" ? null : d.grade === "weak" ? "5 3" : "2 3");
+
+  nodeSel = gNodes.selectAll("g.node").data(current.nodes, d => d.kind + d.id).join(enter => {
+    const g = enter.append("g").attr("class", "node").attr("tabindex", 0);
+    g.append("path"); g.append("text").attr("dy", "0.32em");
+    return g;
+  });
+  nodeSel.classed("concept", false).classed("tick", true).on(".drag", null)
+    .attr("transform", d => `translate(${d.x},${d.y})`);
+  const fills = {};
+  nodeSel.select("path").attr("d", d => { const [ux, uy] = [Math.sin(d.ang), -Math.cos(d.ang)]; return `M0,0L${ux * d.len},${uy * d.len}`; })
+    .attr("fill", "none").style("stroke", d => fills[d.part] ??= css("--" + d.part) || css("--muted")).style("stroke-width", d => d.w);
+  nodeSel.select("text").attr("x", 0).attr("y", 0).attr("text-anchor", d => d.ang > Math.PI ? "end" : "start")
+    .attr("transform", d => { const deg = d.ang * 180 / Math.PI - 90; return d.ang > Math.PI ? `rotate(${deg + 180}) translate(${-d.len - 3},0)` : `rotate(${deg}) translate(${d.len + 3},0)`; })
+    .text(baseLabel);
+  nodeSel.on("click", (e, d) => selectVerse(d.id))
+    .on("keydown", (e, d) => { if (e.key === "Enter") selectVerse(d.id); })
+    .on("mouseenter", (e, d) => showTip(e, d)).on("mousemove", moveTip).on("mouseleave", () => tip.style.display = "none");
+
+  // Group arcs with their names along them, then each book's name pointing outward.
+  const { rArc } = ring;
+  ring.groups.forEach((gn, i) => {
+    const [s, e] = ring.groupArc[gn];
+    gRing.append("path").attr("class", "ringarc").attr("d", ringArcPath(s, e, rArc, false));
+    gRing.append("path").datum(gn).attr("class", "gtp").attr("id", "garc" + i).attr("fill", "none");
+    gRing.append("text").attr("class", "ringtxt group").property("__gn", gn)
+      .append("textPath").attr("href", "#garc" + i).attr("startOffset", "50%").attr("text-anchor", "middle").text(GROUP_SHORT[gn] || groupName(gn));
+  });
+  const counts = {}; current.links.forEach(l => { counts[l.source.book] = (counts[l.source.book] || 0) + 1; counts[l.target.book] = (counts[l.target.book] || 0) + 1; });
+  const bookOn = b => {
+    gRing.selectAll(".ringtxt.book").classed("on", t => t === b);
+    if (!b) return highlight();
+    svg.classed("focus", true);
+    linkSel.classed("dim", l => l.source.book !== b && l.target.book !== b);
+    const near = new Set(); current.links.forEach(l => { if (l.source.book === b) near.add(l.target.id); if (l.target.book === b) near.add(l.source.id); });
+    nodeSel.classed("dim", d => d.book !== b && !near.has(d.id));
+  };
+  gRing.selectAll(".ringtxt.book").data(ring.books).join("text").attr("class", "ringtxt book").attr("dy", "0.32em")
+    .attr("text-anchor", b => { const m = (ring.bookArc[b][0] + ring.bookArc[b][1]) / 2; return m > Math.PI ? "end" : "start"; })
+    .text(ringName)
+    .on("mouseenter", (e, b) => bookOn(b)).on("mouseleave", () => bookOn(null))
+    .append("title").text(b => `${BOOK_NAMES[b]} · ${BOOK_TAMIL[b]} · ${fmt(counts[b] || 0)} links shown`);
+
+  document.getElementById("hint").textContent = `${fmt(current.nodes.length)} verses, ${fmt(current.links.length)} links. Books sit round the ring by group; each tick is a verse, longer for more links. Links bundle through the centre, so bright cables are many links between the same books. Hover a book's name to see its links; scroll to zoom, click a verse.`;
+  autoFit = true; fitView(true); ringText(d3.zoomTransform(svg.node()).k); highlight();
 }
 
 function renderGrid() {
@@ -1061,6 +1200,12 @@ function render() {
     : `${current.nodes.length} concepts, sized by verses expressing them; squares appear in more than one book. Lines join concepts that share 5 or more verses.`;
 
   if (sim) sim.stop();
+  const shownBooks = new Set(current.nodes.map(d => d.book));
+  ring = state.view === "verses" && state.thread === null && current.nodes.length > 400 && shownBooks.size >= 3 ? ringLayout(current) : null;
+  gRing.selectAll("*").remove(); svg.classed("focus", false);
+  zoom.scaleExtent([0.1, ring ? 40 : 6]);
+  if (ring) { renderRing(); return; }
+  gLinks.selectAll("path").remove();
   const dense = current.links.length > 3000 ? 0.32 : current.links.length > 1200 ? 0.45 : current.links.length > 500 ? 0.7 : 1;
   linkSel = gLinks.selectAll("line").data(current.links, d => state.view === "verses" ? d.a + "|" + d.b : d.source + "|" + d.target)
     .join("line")
@@ -1074,10 +1219,10 @@ function render() {
     g.append("path"); g.append("text").attr("dy", "0.32em");
     return g;
   });
-  nodeSel.classed("concept", d => d.kind === "concept");
+  nodeSel.classed("concept", d => d.kind === "concept").classed("tick", false);
   const fills = {};
-  nodeSel.select("path").attr("d", shape).attr("fill", d => fills[d.part] ??= css("--" + d.part) || css("--muted"));
-  nodeSel.select("text").attr("x", d => d.r + 3).text(baseLabel);
+  nodeSel.select("path").attr("d", shape).attr("fill", d => fills[d.part] ??= css("--" + d.part) || css("--muted")).style("stroke", null).style("stroke-width", null);
+  nodeSel.select("text").attr("x", d => d.r + 3).attr("transform", null).attr("text-anchor", null).text(baseLabel);
   nodeSel.on("click", (e, d) => d.kind === "verse" ? selectVerse(d.id) : selectConcept(d.id))
     .on("keydown", (e, d) => { if (e.key === "Enter") d.kind === "verse" ? selectVerse(d.id) : selectConcept(d.id); })
     .on("mouseenter", (e, d) => showTip(e, d)).on("mousemove", moveTip).on("mouseleave", () => tip.style.display = "none")
@@ -1109,6 +1254,11 @@ function fitView(instant) {
   const { width, height } = document.getElementById("stage").getBoundingClientRect();
   let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
   for (const d of current.nodes) { x0 = Math.min(x0, d.x); x1 = Math.max(x1, d.x); y0 = Math.min(y0, d.y); y1 = Math.max(y1, d.y); }
+  if (ring) {
+    const k = Math.max(0.05, (Math.min(width, height) / 2 - 8 - RING_LABEL_PX) / ring.rArc);
+    (instant ? svg : svg.transition().duration(400)).call(zoom.transform, d3.zoomIdentity.translate(width / 2, height / 2).scale(k));
+    return;
+  }
   x0 -= 20; x1 += 40; y0 -= 20; y1 += 20;
   const k = Math.min(2, 0.95 * Math.min(width / (x1 - x0), height / (y1 - y0)));
   (instant ? svg : svg.transition().duration(400)).call(zoom.transform,
@@ -1121,14 +1271,15 @@ function ticked() {
 }
 
 // A node's resting label: big concepts and well-linked verses (every verse in a thread).
-const baseLabel = d => d.kind === "concept" ? (d.deg >= 60 ? d.id : "") : (d.deg >= 5 || state.thread !== null ? label(d.id) : "");
+const baseLabel = d => ring ? "" : d.kind === "concept" ? (d.deg >= 60 ? d.id : "") : (d.deg >= 5 || state.thread !== null ? label(d.id) : "");
 function highlight() {
   if (!nodeSel) return;
   const s = state.selected;
   nodeSel.select("text").text(baseLabel);  // clear the neighbour labels of the last selection
   if (!s || s.kind !== (state.view === "verses" ? "verse" : "concept") || !current.nodes.some(n => n.id === s.id)) {
-    nodeSel.classed("dim", false).classed("sel", false); linkSel.classed("dim", false); return;
+    nodeSel.classed("dim", false).classed("sel", false); linkSel.classed("dim", false); svg.classed("focus", false); return;
   }
+  svg.classed("focus", !!ring);
   const near = new Set([s.id]);
   current.links.forEach(l => { if (l.source.id === s.id) near.add(l.target.id); if (l.target.id === s.id) near.add(l.source.id); });
   nodeSel.classed("sel", d => d.id === s.id).classed("dim", d => !near.has(d.id));
