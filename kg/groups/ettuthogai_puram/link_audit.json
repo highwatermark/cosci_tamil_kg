@@ -104,30 +104,6 @@
    }
   },
   "by_target_group": {
-   "devotional": {
-    "links": 2,
-    "by_grade": {
-     "weak": 2
-    },
-    "sound_pct": 0.0,
-    "sound_or_weak_pct": 100.0,
-    "teaches_failed": 1,
-    "agreement": {
-     "links_graded_more_than_once": 0,
-     "grade_pairs": 0,
-     "exact": 0,
-     "exact_pct": null,
-     "kappa_sound": null,
-     "disagreements": 0
-    },
-    "calibration": {
-     "links": 8,
-     "exact": 5,
-     "stricter": 1,
-     "more_lenient": 2,
-     "exact_pct": 62.5
-    }
-   },
    "ethics": {
     "links": 210,
     "by_grade": {
@@ -229,6 +205,30 @@
      "stricter": 0,
      "more_lenient": 0,
      "exact_pct": 100.0
+    }
+   },
+   "thirumurai": {
+    "links": 2,
+    "by_grade": {
+     "weak": 2
+    },
+    "sound_pct": 0.0,
+    "sound_or_weak_pct": 100.0,
+    "teaches_failed": 1,
+    "agreement": {
+     "links_graded_more_than_once": 0,
+     "grade_pairs": 0,
+     "exact": 0,
+     "exact_pct": null,
+     "kappa_sound": null,
+     "disagreements": 0
+    },
+    "calibration": {
+     "links": 8,
+     "exact": 5,
+     "stricter": 1,
+     "more_lenient": 2,
+     "exact_pct": 62.5
     }
    }
   }
@@ -3677,7 +3677,7 @@
    "book": "purananuru",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_puram",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "round2",
    "grades": [
@@ -14285,7 +14285,7 @@
    "book": "purananuru",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_puram",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "round2",
    "grades": [

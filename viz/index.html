@@ -175,6 +175,8 @@ svg.focus .lk.dim { opacity: .04; }
 .ringtxt.book:hover, .ringtxt.book.on { fill: var(--ink); font-weight: 600; }
 .ringtxt.group { fill: var(--ink); font-weight: 600; letter-spacing: .02em; }
 .ringarc { fill: none; stroke: var(--rule); }
+.ringarc.family { stroke: var(--accent); }
+.ringtxt.book.sub { fill: var(--accent); }
 /* Detail panel */
 #detail h2 { font: 600 20px/1.25 var(--f-ui); margin: 0; }
 #detail .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
@@ -182,6 +184,7 @@ svg.focus .lk.dim { opacity: .04; }
 .pills { display: flex; flex-wrap: wrap; gap: 5px; }
 .pill { font-size: 11.5px; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; font-weight: 500; }
 .pill.contested { color: var(--accent); }
+.pill.sub { color: var(--accent); font-size: 10.5px; padding: 0 6px; }
 .pill.uncertain, .pill.weak { color: var(--warn); }
 .pill.textflag, .pill.forced, .pill.wrong { color: var(--bad); }
 .pill.sound, .pill.supported, .pill.confirmed { color: var(--good); }
@@ -434,18 +437,25 @@ const BOOKS = KG.books;
 for (const b of Object.values(BOOKS)) b.total ??= b.verses;
 const progressOf = b => b.fs === "frame" || b.verses < b.total ? `marked ${b.verses.toLocaleString("en")} of ${b.total.toLocaleString("en")}` : "";
 const GROUP_ORDER = ["ettuthogai_akam", "kilkanakku_akam", "ettuthogai_puram", "pattupattu", "ettuthogai_devotional",
-  "ethics", "devotional", "thirumurai", "prabandham", "epics_great", "epics_minor", "modern", "grammar"].filter(g => Object.values(BOOKS).some(m => m.group === g));
+  "ethics", "thirumurai", "prabandham", "vallalar", "devotional", "epics_great", "epics_minor", "modern", "grammar"].filter(g => Object.values(BOOKS).some(m => m.group === g));
 const LITERARY_GROUPS = GROUP_ORDER.filter(g => g !== "grammar");
 const GROUP_SHORT = { ettuthogai_akam: "Ettuthogai akam", kilkanakku_akam: "Kilkanakku akam", ettuthogai_puram: "Ettuthogai puram",
-  pattupattu: "Pattupattu", ettuthogai_devotional: "Paripadal", ethics: "Ethics", devotional: "Devotional, mystic",
-  epics_great: "Great epics", epics_minor: "Minor epics", thirumurai: "Thirumurai",
-  prabandham: "Prabandham", modern: "Vallalar and Bharathiyar", grammar: "Grammar" };
+  pattupattu: "Pattupattu", ettuthogai_devotional: "Paripadal", ethics: "Ethics", devotional: "Siddhars",
+  epics_great: "Great epics", epics_minor: "Minor epics", thirumurai: "Shaivam",
+  prabandham: "Vainavam", vallalar: "Vallalar", modern: "Bharathiyar", grammar: "Grammar" };
+// The devotional family: Shaivam, Vainavam and Vallalar (docs/corpus-groups.md). Within Shaivam the
+// Thiruppugazh is Kaumaram, Murugan devotion, and is marked so wherever books are named.
+const FAMILY = { thirumurai: "Devotional", prabandham: "Devotional", vallalar: "Devotional" };
+const SUBTRADITION = { thiruppugazh: "Kaumaram" };
 const groupName = g => KG.groups[g]?.name || g;
 const nBooks = Object.keys(BOOKS).length, nGroups = Object.values(KG.groups).filter(g => g.books.length).length;
 document.getElementById("atlas-title").textContent = `Tamil literary knowledge graph, ${nBooks} books in ${nGroups} groups`;
 document.getElementById("svg").setAttribute("aria-label", `Graph of verses and links across ${nBooks} Tamil books`);
-// Books in group order, then in the registry's order within a group.
-const BOOK_ORDER = Object.keys(BOOKS).sort((a, b) => GROUP_ORDER.indexOf(BOOKS[a].group) - GROUP_ORDER.indexOf(BOOKS[b].group));
+// Books in group order, then in the registry's order within a group; Shaivam runs in Thirumurai order
+// (8, 9, 10, 11) with the Thiruppugazh (Kaumaram) last.
+const IN_GROUP = ["tiruvasagam", "thiruvisaippa", "tirumanthiram", "thirumurai11", "thiruppugazh"];
+const BOOK_ORDER = Object.keys(BOOKS).sort((a, b) => GROUP_ORDER.indexOf(BOOKS[a].group) - GROUP_ORDER.indexOf(BOOKS[b].group)
+  || (IN_GROUP.includes(a) && IN_GROUP.includes(b) ? IN_GROUP.indexOf(a) - IN_GROUP.indexOf(b) : 0));
 const BOOK_NAMES = Object.fromEntries(BOOK_ORDER.map(b => [b, BOOKS[b].name]));
 const BOOK_TAMIL = Object.fromEntries(BOOK_ORDER.map(b => [b, BOOKS[b].tamil]));
 const PREFIX = Object.fromEntries(BOOK_ORDER.map(b => [b, BOOKS[b].prefix]));
@@ -551,7 +561,7 @@ const icon = b => `<svg width="13" height="13" viewBox="-6.5 -6.5 13 13" aria-hi
 document.getElementById("books").innerHTML =
   GROUP_ORDER.map(g => `<label class="gl"><input type="checkbox" id="gb-${g}" checked>${esc(groupName(g))}</label>` +
     BOOK_ORDER.filter(b => GROUP_OF(b) === g).map(b =>
-      `<label class="bk"><input type="checkbox" id="b-${b}" checked>${icon(b)}${esc(BOOK_NAMES[b])} <span class="ta">${esc(BOOK_TAMIL[b])}</span> <span class="ta">${PREFIX[b]}</span> ${progressOf(BOOKS[b])}</label>`).join("")).join("") +
+      `<label class="bk"><input type="checkbox" id="b-${b}" checked>${icon(b)}${esc(BOOK_NAMES[b])}${SUBTRADITION[b] ? ` <span class="pill sub">${SUBTRADITION[b]}</span>` : ""} <span class="ta">${esc(BOOK_TAMIL[b])}</span> <span class="ta">${PREFIX[b]}</span> ${progressOf(BOOKS[b])}</label>`).join("")).join("") +
   `<p class="label" style="margin-top:8px">Colour</p>` +
   Object.values(PARTS).map(([k, name]) => `<div><span class="dot" style="background:var(--${k})"></span>${name} (Kural, Naladiyar)</div>`).join("") +
   `<p class="legend-note">Every other book has its own colour and shape, shown beside its name; the short code after it is its search prefix.</p>`;
@@ -921,9 +931,10 @@ function conceptGraph() {
 // tick length by links; each link is bundled through its book's and group's hubs, so many links between
 // the same two books merge into one visible cable. Used when the Links view shows many books at once.
 function ringLayout(g) {
-  // Ring order: as GROUP_ORDER, but the devotional groups (Paripadal, the mystics, Thirumurai, Prabandham) sit side by side.
+  // Ring order: Paripadal (Thirumal and Murugan) leads into the devotional family, Vainavam, Shaivam and Vallalar,
+  // then the Siddhars, Bharathiyar and the epics.
   const RING_ORDER = ["ettuthogai_akam", "kilkanakku_akam", "ettuthogai_puram", "pattupattu", "ethics", "ettuthogai_devotional",
-    "devotional", "thirumurai", "prabandham", "epics_great", "epics_minor", "modern"];
+    "prabandham", "thirumurai", "vallalar", "devotional", "modern", "epics_great", "epics_minor"];
   const rank = b => { const i = RING_ORDER.indexOf(GROUP_OF(b)); return i < 0 ? 99 : i; };
   const R = 300, books = BOOK_ORDER.filter(b => g.nodes.some(d => d.book === b)).sort((a, b) => rank(a) - rank(b) || BOOK_ORDER.indexOf(a) - BOOK_ORDER.indexOf(b));
   const byBook = {}; for (const d of g.nodes) (byBook[d.book] = byBook[d.book] || []).push(d);
@@ -977,16 +988,16 @@ function ringText(k) {
     const [s, e] = ring.groupArc[gn], m = (s + e) / 2, rev = m > Math.PI / 2 && m < 3 * Math.PI / 2;
     return ringArcPath(s - 0.4, e + 0.4, rArc + (rev ? 14 : 5) / k, rev);
   });
-  // a group's name shows only where its arc (with a little overhang) is long enough on screen to hold it
+  // a group's name shows only where its own arc is long enough on screen to hold it
   gRing.selectAll("text.group").attr("font-size", 10 / k).attr("display", function () {
     const gn = this.__gn, [s, e] = ring.groupArc[gn];
-    return (e - s + 0.25) * (rArc * k + 10) >= (GROUP_SHORT[gn] || groupName(gn)).length * 6 ? null : "none";
+    return (e - s + 0.04) * (rArc * k + 10) >= (GROUP_SHORT[gn] || groupName(gn)).length * 6.2 ? null : "none";
   });
   gRing.selectAll("text.book").attr("font-size", 9 / k).attr("transform", b => {
     const m = (ring.bookArc[b][0] + ring.bookArc[b][1]) / 2, deg = m * 180 / Math.PI - 90, r = rArc + 20 / k;
     return m > Math.PI ? `rotate(${deg + 180}) translate(${-r},0)` : `rotate(${deg}) translate(${r},0)`;
   });
-  gRing.selectAll("path.ringarc").attr("stroke-width", 2 / k);
+  gRing.selectAll("path.ringarc").attr("stroke-width", function () { return (this.classList.contains("family") ? 4 : 2) / k; });
 }
 
 function renderRing() {
@@ -1022,7 +1033,7 @@ function renderRing() {
   const { rArc } = ring;
   ring.groups.forEach((gn, i) => {
     const [s, e] = ring.groupArc[gn];
-    gRing.append("path").attr("class", "ringarc").attr("d", ringArcPath(s, e, rArc, false));
+    gRing.append("path").attr("class", "ringarc" + (FAMILY[gn] ? " family" : "")).attr("d", ringArcPath(s, e, rArc, false));
     gRing.append("path").datum(gn).attr("class", "gtp").attr("id", "garc" + i).attr("fill", "none");
     gRing.append("text").attr("class", "ringtxt group").property("__gn", gn)
       .append("textPath").attr("href", "#garc" + i).attr("startOffset", "50%").attr("text-anchor", "middle").text(GROUP_SHORT[gn] || groupName(gn));
@@ -1038,11 +1049,11 @@ function renderRing() {
   };
   gRing.selectAll(".ringtxt.book").data(ring.books).join("text").attr("class", "ringtxt book").attr("dy", "0.32em")
     .attr("text-anchor", b => { const m = (ring.bookArc[b][0] + ring.bookArc[b][1]) / 2; return m > Math.PI ? "end" : "start"; })
-    .text(ringName)
+    .classed("sub", b => !!SUBTRADITION[b]).text(b => SUBTRADITION[b] ? `${ringName(b)} · ${SUBTRADITION[b]}` : ringName(b))
     .on("mouseenter", (e, b) => bookOn(b)).on("mouseleave", () => bookOn(null))
-    .append("title").text(b => `${BOOK_NAMES[b]} · ${BOOK_TAMIL[b]} · ${fmt(counts[b] || 0)} links shown`);
+    .append("title").text(b => `${BOOK_NAMES[b]} · ${BOOK_TAMIL[b]}${SUBTRADITION[b] ? " · " + SUBTRADITION[b] + " (within Shaivam)" : ""} · ${fmt(counts[b] || 0)} links shown`);
 
-  document.getElementById("hint").textContent = `${fmt(current.nodes.length)} verses, ${fmt(current.links.length)} links. Books sit round the ring by group; each tick is a verse, longer for more links. Links bundle through the centre, so bright cables are many links between the same books. Hover a book's name to see its links; scroll to zoom, click a verse.`;
+  document.getElementById("hint").textContent = `${fmt(current.nodes.length)} verses, ${fmt(current.links.length)} links. Books sit round the ring by group; each tick is a verse, longer for more links. Links bundle through the centre, so bright cables are many links between the same books. The accent arc marks the devotional family: Vainavam, Shaivam (Thiruppugazh is Kaumaram) and Vallalar. Hover a book's name to see its links; scroll to zoom, click a verse.`;
   autoFit = true; fitView(true); ringText(d3.zoomTransform(svg.node()).k); highlight();
 }
 
@@ -1120,7 +1131,7 @@ function renderBridges() {
 function showBridgesIntro() {
   detail.innerHTML = `<div class="empty"><h2>How the groups connect</h2>
     <p>A bridge is a link whose two verses are in different corpus groups (docs/corpus-groups.md). Every link was graded blind; a bridge counts for something only if its group pair's sound share beats the groups' own within-group baseline on the diagonal.</p>
-    <p>The Kural, Naladiyar, Tirumanthiram, Thiruppugazh and Siddhar links were graded in earlier passes with their own briefs, so the ethics and devotional cells mix two grading regimes.</p></div>`;
+    <p>The Kural, Naladiyar, Tirumanthiram, Thiruppugazh and Siddhar links were graded in earlier passes with their own briefs, so the ethics, Shaivam and Siddhar cells mix two grading regimes.</p></div>`;
 }
 function showBridge(a, b) {
   state.pair = [a, b];

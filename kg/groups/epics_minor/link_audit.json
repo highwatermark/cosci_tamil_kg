@@ -216,30 +216,29 @@
   },
   "by_target_group": {
    "devotional": {
-    "links": 166,
+    "links": 41,
     "by_grade": {
-     "sound": 11,
-     "weak": 95,
-     "forced": 57,
-     "wrong": 3
+     "sound": 2,
+     "weak": 28,
+     "forced": 11
     },
-    "sound_pct": 6.6,
-    "sound_or_weak_pct": 63.9,
-    "teaches_failed": 129,
+    "sound_pct": 4.9,
+    "sound_or_weak_pct": 73.2,
+    "teaches_failed": 31,
     "agreement": {
-     "links_graded_more_than_once": 27,
-     "grade_pairs": 184,
-     "exact": 121,
-     "exact_pct": 65.8,
-     "kappa_sound": 0.938,
-     "disagreements": 10
+     "links_graded_more_than_once": 8,
+     "grade_pairs": 8,
+     "exact": 6,
+     "exact_pct": 75.0,
+     "kappa_sound": 0.0,
+     "disagreements": 2
     },
     "calibration": {
-     "links": 316,
-     "exact": 171,
-     "stricter": 100,
-     "more_lenient": 45,
-     "exact_pct": 54.1
+     "links": 148,
+     "exact": 76,
+     "stricter": 54,
+     "more_lenient": 18,
+     "exact_pct": 51.4
     }
    },
    "epics_great": {
@@ -396,6 +395,33 @@
      "more_lenient": 2,
      "exact_pct": 75.0
     }
+   },
+   "thirumurai": {
+    "links": 125,
+    "by_grade": {
+     "sound": 9,
+     "weak": 67,
+     "forced": 46,
+     "wrong": 3
+    },
+    "sound_pct": 7.2,
+    "sound_or_weak_pct": 60.8,
+    "teaches_failed": 98,
+    "agreement": {
+     "links_graded_more_than_once": 19,
+     "grade_pairs": 176,
+     "exact": 115,
+     "exact_pct": 65.3,
+     "kappa_sound": 1.0,
+     "disagreements": 8
+    },
+    "calibration": {
+     "links": 292,
+     "exact": 158,
+     "stricter": 92,
+     "more_lenient": 42,
+     "exact_pct": 54.1
+    }
    }
   }
  },
@@ -484,7 +510,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -934,7 +960,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -1108,7 +1134,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -1279,7 +1305,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -1344,7 +1370,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -1758,7 +1784,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -2434,7 +2460,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -2479,7 +2505,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -2757,7 +2783,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -2792,7 +2818,7 @@
    "book": "naga_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -3428,7 +3454,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -3696,7 +3722,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -3766,7 +3792,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -4641,7 +4667,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -4696,7 +4722,7 @@
    "book": "neelakesi",
    "target_book": "thiruppugazh",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -4983,7 +5009,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -5582,7 +5608,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -5721,7 +5747,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -5826,7 +5852,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -6282,7 +6308,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -7896,7 +7922,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -8268,7 +8294,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -8303,7 +8329,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -9066,7 +9092,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -10048,7 +10074,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -10402,7 +10428,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -10595,7 +10621,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -13786,7 +13812,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -13855,7 +13881,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -14286,7 +14312,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -14706,7 +14732,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -14923,7 +14949,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -15104,7 +15130,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -15398,7 +15424,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -15511,7 +15537,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -16202,7 +16228,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -16373,7 +16399,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -16715,7 +16741,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -16887,7 +16913,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -17035,7 +17061,7 @@
    "book": "neelakesi",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/epic",
    "grades": [
@@ -17473,7 +17499,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -17713,7 +17739,7 @@
    "book": "soolamani",
    "target_book": "thiruppugazh",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -18244,7 +18270,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -18634,7 +18660,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -19288,7 +19314,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -19497,7 +19523,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -19566,7 +19592,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -19680,7 +19706,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -20722,7 +20748,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -20757,7 +20783,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -20965,7 +20991,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -21449,7 +21475,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -21484,7 +21510,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -21901,7 +21927,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -22559,7 +22585,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -23546,7 +23572,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -23625,7 +23651,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -23798,7 +23824,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -24973,7 +24999,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -25607,7 +25633,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -26395,7 +26421,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -26777,7 +26803,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -27643,7 +27669,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -28263,7 +28289,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -28940,7 +28966,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -29114,7 +29140,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -30099,7 +30125,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -30728,7 +30754,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -31108,7 +31134,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -32753,7 +32779,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -33968,7 +33994,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -34037,7 +34063,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -35271,7 +35297,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -35908,7 +35934,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -37554,7 +37580,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -37865,7 +37891,7 @@
    "book": "soolamani",
    "target_book": "thiruppugazh",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -38922,7 +38948,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -39165,7 +39191,7 @@
    "book": "soolamani",
    "target_book": "thiruppugazh",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -39304,7 +39330,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -39754,7 +39780,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -39857,7 +39883,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -40039,7 +40065,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -40109,7 +40135,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -40395,7 +40421,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -40533,7 +40559,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -40776,7 +40802,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -40811,7 +40837,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -41122,7 +41148,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -41187,7 +41213,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -41325,7 +41351,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -41568,7 +41594,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -41707,7 +41733,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -42055,7 +42081,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -42090,7 +42116,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -42272,7 +42298,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -42307,7 +42333,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -42481,7 +42507,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -42724,7 +42750,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -42933,7 +42959,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -43140,7 +43166,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -43209,7 +43235,7 @@
    "book": "soolamani",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -44626,7 +44652,7 @@
    "book": "udayana_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -44901,7 +44927,7 @@
    "book": "udayana_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -45349,7 +45375,7 @@
    "book": "udayana_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -48267,7 +48293,7 @@
    "book": "udayana_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -48648,7 +48674,7 @@
    "book": "udayana_kumara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -48747,7 +48773,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -48886,7 +48912,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -49538,7 +49564,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -49850,7 +49876,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -50126,7 +50152,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -50507,7 +50533,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -50542,7 +50568,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -50924,7 +50950,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -51713,7 +51739,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -52057,7 +52083,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -52443,7 +52469,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -52721,7 +52747,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -53198,7 +53224,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -53407,7 +53433,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -53545,7 +53571,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -54057,7 +54083,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -54333,7 +54359,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -54645,7 +54671,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [
@@ -54748,7 +54774,7 @@
    "book": "yasodhara_kaviyam",
    "target_book": "tirumanthiram",
    "group_a": "epics_minor",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "sonnet",
    "proposed_in": "wave6",
    "grades": [

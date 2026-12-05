@@ -8,7 +8,7 @@ kg/groups/bridges_summary.json (sound% by group pair, within-group pairs include
 and kg/groups/index.json (each group's books, field sets, counts and graph files).
 
 The Kural, Naladiyar, Tirumanthiram, Thiruppugazh and Siddhar graphs are kept as they are, in
-kg/<book>/; the index lists them as members of the ethics and devotional groups, and their links
+kg/<book>/; the index lists them as members of the ethics, Shaivam (thirumurai) and Siddhar (devotional) groups, and their links
 between groups go into bridges.jsonl. The Tholkappiyam is the grammar group's frame: cited, not linked.
 
 Nodes
@@ -59,8 +59,8 @@ GROUP_NAMES = {  # docs/corpus-groups.md, in its order
     "ettuthogai_devotional": "Ettuthogai, devotional", "pattupattu": "Pattupattu",
     "ethics": "Pathinenkilkanakku, ethics", "kilkanakku_akam": "Pathinenkilkanakku, akam",
     "epics_great": "Epics, great", "epics_minor": "Epics, minor",
-    "devotional": "Devotional and mystic", "thirumurai": "Thirumurai, the Nayanmars",
-    "prabandham": "Divya Prabandham, the Alvars", "modern": "Vallalar and Bharathiyar", "grammar": "Grammar"}
+    "thirumurai": "Devotional, Shaivam", "prabandham": "Devotional, Vainavam", "vallalar": "Devotional, Vallalar",
+    "devotional": "Siddhar mystics", "modern": "Modern poetry, Bharathiyar", "grammar": "Grammar"}
 LINK_TYPES = {"tension", "agrees", "develops", "qualifies", "same_image", "parallel_domain"}
 
 

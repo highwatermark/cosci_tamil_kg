@@ -402,26 +402,13 @@
    "wrong": 12
   }
  },
- "devotional": {
-  "name": "Devotional and mystic",
-  "books": [
-   "siddhar",
-   "thiruppugazh",
-   "tirumanthiram"
-  ],
-  "built_here": [],
-  "kept_graphs": {
-   "siddhar": "kg/siddhar/",
-   "thiruppugazh": "kg/thiruppugazh/",
-   "tirumanthiram": "kg/tirumanthiram/"
-  },
-  "field_sets": []
- },
  "thirumurai": {
-  "name": "Thirumurai, the Nayanmars",
+  "name": "Devotional, Shaivam",
   "books": [
    "thirumurai11",
+   "thiruppugazh",
    "thiruvisaippa",
+   "tirumanthiram",
    "tiruvasagam"
   ],
   "built_here": [
@@ -429,7 +416,10 @@
    "thiruvisaippa",
    "tiruvasagam"
   ],
-  "kept_graphs": {},
+  "kept_graphs": {
+   "thiruppugazh": "kg/thiruppugazh/",
+   "tirumanthiram": "kg/tirumanthiram/"
+  },
   "field_sets": [
    "song"
   ],
@@ -463,7 +453,7 @@
   }
  },
  "prabandham": {
-  "name": "Divya Prabandham, the Alvars",
+  "name": "Devotional, Vainavam",
   "books": [
    "prabandham"
   ],
@@ -502,14 +492,63 @@
    "wrong": 1
   }
  },
- "modern": {
-  "name": "Vallalar and Bharathiyar",
+ "vallalar": {
+  "name": "Devotional, Vallalar",
   "books": [
-   "arutpa",
+   "arutpa"
+  ],
+  "built_here": [
+   "arutpa"
+  ],
+  "kept_graphs": {},
+  "field_sets": [
+   "song"
+  ],
+  "nodes": "kg/groups/vallalar/nodes.jsonl",
+  "edges": "kg/groups/vallalar/edges.jsonl",
+  "audit": "kg/groups/vallalar/link_audit.json",
+  "node_counts": {
+   "Chapter": 248,
+   "Verse": 3016,
+   "Entity": 2060,
+   "School": 7
+  },
+  "edge_counts": {
+   "IN_CHAPTER": 3016,
+   "EXPRESSES": 10662,
+   "NAMES": 3670,
+   "CLAIMS": 3331,
+   "POLEMIC": 190,
+   "ECHOES": 39,
+   "LINK": 1327
+  },
+  "verses_by_book": {
+   "arutpa": 3016
+  },
+  "links": 1327,
+  "links_by_grade": {
+   "sound": 1229,
+   "weak": 96,
+   "wrong": 2
+  }
+ },
+ "devotional": {
+  "name": "Siddhar mystics",
+  "books": [
+   "siddhar"
+  ],
+  "built_here": [],
+  "kept_graphs": {
+   "siddhar": "kg/siddhar/"
+  },
+  "field_sets": []
+ },
+ "modern": {
+  "name": "Modern poetry, Bharathiyar",
+  "books": [
    "bharathi"
   ],
   "built_here": [
-   "arutpa",
    "bharathi"
   ],
   "kept_graphs": {},
@@ -521,32 +560,30 @@
   "edges": "kg/groups/modern/edges.jsonl",
   "audit": "kg/groups/modern/link_audit.json",
   "node_counts": {
-   "Chapter": 317,
-   "Verse": 3406,
-   "Entity": 2245,
+   "Chapter": 69,
+   "Verse": 390,
+   "Entity": 199,
    "Person": 133,
-   "School": 9
+   "School": 7
   },
   "edge_counts": {
-   "IN_CHAPTER": 3406,
-   "EXPRESSES": 12021,
-   "NAMES": 3883,
-   "CLAIMS": 4289,
-   "POLEMIC": 239,
-   "ECHOES": 41,
+   "IN_CHAPTER": 390,
+   "EXPRESSES": 1359,
+   "CLAIMS": 958,
+   "NAMES": 213,
+   "POLEMIC": 49,
+   "ECHOES": 2,
    "ACTS": 475,
    "SPEAKS": 100,
-   "LINK": 1456
+   "LINK": 129
   },
   "verses_by_book": {
-   "arutpa": 3016,
    "bharathi": 390
   },
-  "links": 1456,
+  "links": 129,
   "links_by_grade": {
-   "sound": 1347,
-   "weak": 106,
-   "wrong": 2,
+   "sound": 118,
+   "weak": 10,
    "forced": 1
   }
  },

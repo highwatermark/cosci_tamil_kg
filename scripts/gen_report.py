@@ -26,8 +26,8 @@ def svg_open(w, h, label):
 # 1. sound% by group (horizontal bars)
 GN = {'ettuthogai_akam': 'Ettuthogai akam', 'ettuthogai_puram': 'Ettuthogai puram', 'ettuthogai_devotional': 'Paripadal',
       'pattupattu': 'Pattupattu', 'ethics': 'Ethics', 'kilkanakku_akam': 'Kilkanakku akam',
-      'epics_great': 'Great epics', 'epics_minor': 'Minor epics', 'devotional': 'Devotional (kept)',
-      'thirumurai': 'Thirumurai', 'prabandham': 'Divya Prabandham', 'modern': 'Vallalar and Bharathiyar'}
+      'epics_great': 'Great epics', 'epics_minor': 'Minor epics', 'devotional': 'Siddhar mystics',
+      'thirumurai': 'Shaivam', 'prabandham': 'Vainavam', 'vallalar': 'Vallalar', 'modern': 'Bharathiyar'}
 bg = sorted(((group, row) for group, row in audit['by_group'].items() if group != 'grammar'),
             key=lambda kv: -kv[1]['sound_pct'])
 def bar_groups():
@@ -55,7 +55,7 @@ def bar_groups():
 # 2. bridge heatmap
 HG = [('ettuthogai_akam', 'Ett. akam'), ('kilkanakku_akam', 'Kil. akam'), ('ettuthogai_puram', 'Ett. puram'),
       ('pattupattu', 'Pattupattu'), ('ettuthogai_devotional', 'Paripadal'), ('ethics', 'Ethics'),
-      ('devotional', 'Devotional'), ('epics_great', 'Great epics'), ('epics_minor', 'Minor epics')]
+      ('devotional', 'Siddhars'), ('epics_great', 'Great epics'), ('epics_minor', 'Minor epics')]
 HG.extend((k, GN[k]) for k in active if k not in dict(HG))
 
 def cell(a, b):

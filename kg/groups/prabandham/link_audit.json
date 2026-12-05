@@ -67,28 +67,28 @@
   },
   "by_target_group": {
    "devotional": {
-    "links": 64,
+    "links": 10,
     "by_grade": {
-     "sound": 56,
-     "weak": 8
+     "sound": 8,
+     "weak": 2
     },
-    "sound_pct": 87.5,
+    "sound_pct": 80.0,
     "sound_or_weak_pct": 100.0,
-    "teaches_failed": 3,
+    "teaches_failed": 0,
     "agreement": {
-     "links_graded_more_than_once": 64,
-     "grade_pairs": 79,
-     "exact": 75,
-     "exact_pct": 94.9,
-     "kappa_sound": 0.789,
-     "disagreements": 4
+     "links_graded_more_than_once": 10,
+     "grade_pairs": 10,
+     "exact": 8,
+     "exact_pct": 80.0,
+     "kappa_sound": 0.0,
+     "disagreements": 2
     },
     "calibration": {
-     "links": 164,
-     "exact": 118,
-     "stricter": 16,
-     "more_lenient": 30,
-     "exact_pct": 72.0
+     "links": 64,
+     "exact": 48,
+     "stricter": 6,
+     "more_lenient": 10,
+     "exact_pct": 75.0
     }
    },
    "epics_great": {
@@ -316,28 +316,28 @@
     }
    },
    "thirumurai": {
-    "links": 85,
+    "links": 139,
     "by_grade": {
-     "sound": 79,
-     "weak": 6
+     "sound": 127,
+     "weak": 12
     },
-    "sound_pct": 92.9,
+    "sound_pct": 91.4,
     "sound_or_weak_pct": 100.0,
-    "teaches_failed": 3,
+    "teaches_failed": 6,
     "agreement": {
-     "links_graded_more_than_once": 85,
-     "grade_pairs": 100,
-     "exact": 96,
-     "exact_pct": 96.0,
-     "kappa_sound": 0.481,
-     "disagreements": 4
+     "links_graded_more_than_once": 139,
+     "grade_pairs": 169,
+     "exact": 163,
+     "exact_pct": 96.4,
+     "kappa_sound": 0.766,
+     "disagreements": 6
     },
     "calibration": {
-     "links": 168,
-     "exact": 121,
+     "links": 176,
+     "exact": 127,
      "stricter": 17,
-     "more_lenient": 30,
-     "exact_pct": 72.0
+     "more_lenient": 32,
+     "exact_pct": 72.2
     }
    }
   }
@@ -930,7 +930,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -1390,7 +1390,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -1610,7 +1610,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -1742,7 +1742,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -1894,7 +1894,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -1938,7 +1938,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -2026,7 +2026,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -2114,7 +2114,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -3802,7 +3802,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -3846,7 +3846,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -4022,7 +4022,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -4438,7 +4438,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -4658,7 +4658,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -4922,7 +4922,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave14",
    "grades": [
@@ -5362,7 +5362,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave15",
    "grades": [
@@ -6174,7 +6174,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave15",
    "grades": [
@@ -7226,7 +7226,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave15",
    "grades": [
@@ -8678,7 +8678,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave15",
    "grades": [
@@ -11290,7 +11290,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave15",
    "grades": [
@@ -11774,7 +11774,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave15",
    "grades": [
@@ -12694,7 +12694,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave17",
    "grades": [
@@ -13726,7 +13726,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave18",
    "grades": [
@@ -13946,7 +13946,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave18",
    "grades": [
@@ -14474,7 +14474,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave18",
    "grades": [
@@ -14606,7 +14606,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave18",
    "grades": [
@@ -15530,7 +15530,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave19",
    "grades": [
@@ -16146,7 +16146,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave19",
    "grades": [
@@ -17134,7 +17134,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave19",
    "grades": [
@@ -17222,7 +17222,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave19",
    "grades": [
@@ -17530,7 +17530,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave19",
    "grades": [
@@ -18430,7 +18430,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave19",
    "grades": [
@@ -21790,7 +21790,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -22054,7 +22054,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -22866,7 +22866,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -23218,7 +23218,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -23438,7 +23438,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -24538,7 +24538,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -24626,7 +24626,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -24758,7 +24758,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -26114,7 +26114,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -27806,7 +27806,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave20",
    "grades": [
@@ -29190,7 +29190,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -29454,7 +29454,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -30202,7 +30202,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -30750,7 +30750,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -31330,7 +31330,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -32694,7 +32694,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -32978,7 +32978,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -33330,7 +33330,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -33990,7 +33990,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -34274,7 +34274,7 @@
    "book": "prabandham",
    "target_book": "thiruppugazh",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -34714,7 +34714,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -35066,7 +35066,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [
@@ -35198,7 +35198,7 @@
    "book": "prabandham",
    "target_book": "tirumanthiram",
    "group_a": "prabandham",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave21",
    "grades": [

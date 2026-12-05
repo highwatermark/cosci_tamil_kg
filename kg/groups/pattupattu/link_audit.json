@@ -67,29 +67,27 @@
   },
   "by_target_group": {
    "devotional": {
-    "links": 13,
+    "links": 3,
     "by_grade": {
-     "sound": 3,
-     "weak": 9,
-     "forced": 1
+     "weak": 3
     },
-    "sound_pct": 23.1,
-    "sound_or_weak_pct": 92.3,
-    "teaches_failed": 8,
+    "sound_pct": 0.0,
+    "sound_or_weak_pct": 100.0,
+    "teaches_failed": 1,
     "agreement": {
-     "links_graded_more_than_once": 12,
-     "grade_pairs": 31,
-     "exact": 23,
-     "exact_pct": 74.2,
+     "links_graded_more_than_once": 3,
+     "grade_pairs": 3,
+     "exact": 3,
+     "exact_pct": 100.0,
      "kappa_sound": 1.0,
-     "disagreements": 1
+     "disagreements": 0
     },
     "calibration": {
-     "links": 8,
-     "exact": 7,
+     "links": 4,
+     "exact": 3,
      "stricter": 1,
      "more_lenient": 0,
-     "exact_pct": 87.5
+     "exact_pct": 75.0
     }
    },
    "ethics": {
@@ -244,6 +242,32 @@
      "more_lenient": 11,
      "exact_pct": 71.7
     }
+   },
+   "thirumurai": {
+    "links": 10,
+    "by_grade": {
+     "sound": 3,
+     "weak": 6,
+     "forced": 1
+    },
+    "sound_pct": 30.0,
+    "sound_or_weak_pct": 90.0,
+    "teaches_failed": 7,
+    "agreement": {
+     "links_graded_more_than_once": 9,
+     "grade_pairs": 28,
+     "exact": 20,
+     "exact_pct": 71.4,
+     "kappa_sound": 1.0,
+     "disagreements": 1
+    },
+    "calibration": {
+     "links": 8,
+     "exact": 7,
+     "stricter": 1,
+     "more_lenient": 0,
+     "exact_pct": 87.5
+    }
    }
   }
  },
@@ -307,7 +331,7 @@
    "book": "pattupattu",
    "target_book": "thiruppugazh",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
@@ -391,7 +415,7 @@
    "book": "pattupattu",
    "target_book": "thiruppugazh",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
@@ -435,7 +459,7 @@
    "book": "pattupattu",
    "target_book": "tirumanthiram",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
@@ -479,7 +503,7 @@
    "book": "pattupattu",
    "target_book": "thiruppugazh",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
@@ -611,7 +635,7 @@
    "book": "pattupattu",
    "target_book": "tirumanthiram",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
@@ -675,7 +699,7 @@
    "book": "pattupattu",
    "target_book": "thiruppugazh",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
@@ -719,7 +743,7 @@
    "book": "pattupattu",
    "target_book": "thiruppugazh",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
@@ -763,7 +787,7 @@
    "book": "pattupattu",
    "target_book": "tirumanthiram",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
@@ -807,7 +831,7 @@
    "book": "pattupattu",
    "target_book": "thiruppugazh",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave7",
    "grades": [
@@ -2293,7 +2317,7 @@
    "book": "pattupattu",
    "target_book": "thiruppugazh",
    "group_a": "pattupattu",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [

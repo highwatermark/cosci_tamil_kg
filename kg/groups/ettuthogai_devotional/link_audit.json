@@ -66,32 +66,6 @@
    }
   },
   "by_target_group": {
-   "devotional": {
-    "links": 15,
-    "by_grade": {
-     "sound": 5,
-     "weak": 9,
-     "forced": 1
-    },
-    "sound_pct": 33.3,
-    "sound_or_weak_pct": 93.3,
-    "teaches_failed": 9,
-    "agreement": {
-     "links_graded_more_than_once": 3,
-     "grade_pairs": 17,
-     "exact": 17,
-     "exact_pct": 100.0,
-     "kappa_sound": 1.0,
-     "disagreements": 0
-    },
-    "calibration": {
-     "links": 50,
-     "exact": 39,
-     "stricter": 6,
-     "more_lenient": 5,
-     "exact_pct": 78.0
-    }
-   },
    "ethics": {
     "links": 48,
     "by_grade": {
@@ -243,6 +217,32 @@
      "more_lenient": 2,
      "exact_pct": 90.9
     }
+   },
+   "thirumurai": {
+    "links": 15,
+    "by_grade": {
+     "sound": 5,
+     "weak": 9,
+     "forced": 1
+    },
+    "sound_pct": 33.3,
+    "sound_or_weak_pct": 93.3,
+    "teaches_failed": 9,
+    "agreement": {
+     "links_graded_more_than_once": 3,
+     "grade_pairs": 17,
+     "exact": 17,
+     "exact_pct": 100.0,
+     "kappa_sound": 1.0,
+     "disagreements": 0
+    },
+    "calibration": {
+     "links": 50,
+     "exact": 39,
+     "stricter": 6,
+     "more_lenient": 5,
+     "exact_pct": 78.0
+    }
    }
   }
  },
@@ -306,7 +306,7 @@
    "book": "paripadal",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -442,7 +442,7 @@
    "book": "paripadal",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -510,7 +510,7 @@
    "book": "paripadal",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -808,7 +808,7 @@
    "book": "paripadal",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -842,7 +842,7 @@
    "book": "paripadal",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -910,7 +910,7 @@
    "book": "paripadal",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -1066,7 +1066,7 @@
    "book": "paripadal",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -1208,7 +1208,7 @@
    "book": "paripadal",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "pilots/sangam",
    "grades": [
@@ -1474,7 +1474,7 @@
    "book": "paripadal",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "pilots/sangam",
    "grades": [
@@ -1606,7 +1606,7 @@
    "book": "paripadal",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "pilots/sangam",
    "grades": [
@@ -2548,7 +2548,7 @@
    "book": "paripadal",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -2684,7 +2684,7 @@
    "book": "paripadal",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -2718,7 +2718,7 @@
    "book": "paripadal",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -3520,7 +3520,7 @@
    "book": "paripadal",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -5316,7 +5316,7 @@
    "book": "paripadal",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_devotional",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [

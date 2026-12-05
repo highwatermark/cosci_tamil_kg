@@ -96,9 +96,11 @@ GROUP = {"akananuru": "ettuthogai_akam", "natrinai": "ettuthogai_akam", "kurunto
          "kural": "ethics", "naladiyar": "ethics",
          "tiruvasagam": "thirumurai", "thiruvisaippa": "thirumurai", "thirumurai11": "thirumurai",
          "thirukkovaiyar": "thirumurai", "thevaram": "thirumurai", "periya_puranam": "thirumurai",
-         "prabandham": "prabandham", "avvaiyar": "ethics", "arutpa": "modern", "bharathi": "modern",
+         "prabandham": "prabandham", "avvaiyar": "ethics", "arutpa": "vallalar", "bharathi": "modern",
          "tholkappiyam": "grammar",
-         "tirumanthiram": "devotional", "thiruppugazh": "devotional", "siddhar": "devotional"}
+         # Shaivam takes the Tirumanthiram (the tenth Thirumurai) and the Thiruppugazh (Kaumaram, Murugan
+         # devotion within the Shaiva fold); the "devotional" id now holds the Siddhar songs alone.
+         "tirumanthiram": "thirumurai", "thiruppugazh": "thirumurai", "siddhar": "devotional"}
 for _b, (_fs, _) in NEW.items():
     if _b not in GROUP:
         GROUP[_b] = {"ethics": "ethics", "akam": "kilkanakku_akam", "puram": "kilkanakku_akam"}.get(_fs)

@@ -49,7 +49,7 @@ GROUP = {"akananuru": "ettuthogai_akam", "natrinai": "ettuthogai_akam", "kurunto
          "purananuru": "ettuthogai_puram", "patitruppattu": "ettuthogai_puram",
          "paripadal": "ettuthogai_devotional", "pattupattu": "pattupattu",
          "kural": "ethics", "naladiyar": "ethics",
-         "tirumanthiram": "devotional", "thiruppugazh": "devotional", "siddhar": "devotional"}
+         "tirumanthiram": "thirumurai", "thiruppugazh": "thirumurai", "siddhar": "devotional"}
 # Flags in kg/core/sangam_text_flags.jsonl that mean the text itself should be checked (repairs and
 # formulaic repeated lines are already settled).
 REVIEW_FLAGS = {"misprint_candidate", "edition_variant", "line_count", "lineation", "spelling",

@@ -11,7 +11,8 @@
 No file may exceed LIMIT (16 MB); the export stops if one does.
 
 Sources: the five kept graphs (kg/kural, naladiyar, tirumanthiram, thiruppugazh, siddhar; the Kural
-and Naladiyar go in the ethics file, the other three in the devotional file) and the group graphs
+and Naladiyar go in the ethics file, the Tirumanthiram and Thiruppugazh in the Shaivam (thirumurai) file,
+the Siddhar songs in the devotional file) and the group graphs
 (kg/groups/<group>/, built by scripts/build_group_graphs.py), which hold every marked book, the
 Akananuru, Purananuru and Pattupattu included.
 

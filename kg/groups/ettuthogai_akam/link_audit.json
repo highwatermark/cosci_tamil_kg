@@ -216,28 +216,28 @@
   },
   "by_target_group": {
    "devotional": {
-    "links": 5,
+    "links": 2,
     "by_grade": {
-     "sound": 2,
-     "weak": 3
+     "sound": 1,
+     "weak": 1
     },
-    "sound_pct": 40.0,
+    "sound_pct": 50.0,
     "sound_or_weak_pct": 100.0,
-    "teaches_failed": 3,
+    "teaches_failed": 1,
     "agreement": {
-     "links_graded_more_than_once": 1,
-     "grade_pairs": 6,
-     "exact": 6,
-     "exact_pct": 100.0,
-     "kappa_sound": 1.0,
+     "links_graded_more_than_once": 0,
+     "grade_pairs": 0,
+     "exact": 0,
+     "exact_pct": null,
+     "kappa_sound": null,
      "disagreements": 0
     },
     "calibration": {
-     "links": 22,
-     "exact": 18,
-     "stricter": 4,
+     "links": 8,
+     "exact": 6,
+     "stricter": 2,
      "more_lenient": 0,
-     "exact_pct": 81.8
+     "exact_pct": 75.0
     }
    },
    "ethics": {
@@ -393,6 +393,31 @@
      "stricter": 6,
      "more_lenient": 4,
      "exact_pct": 58.3
+    }
+   },
+   "thirumurai": {
+    "links": 3,
+    "by_grade": {
+     "sound": 1,
+     "weak": 2
+    },
+    "sound_pct": 33.3,
+    "sound_or_weak_pct": 100.0,
+    "teaches_failed": 2,
+    "agreement": {
+     "links_graded_more_than_once": 1,
+     "grade_pairs": 6,
+     "exact": 6,
+     "exact_pct": 100.0,
+     "kappa_sound": 1.0,
+     "disagreements": 0
+    },
+    "calibration": {
+     "links": 14,
+     "exact": 12,
+     "stricter": 2,
+     "more_lenient": 0,
+     "exact_pct": 85.7
     }
    }
   }
@@ -24215,7 +24240,7 @@
    "book": "kalittokai",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_akam",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "pilots/sangam",
    "grades": [
@@ -29345,7 +29370,7 @@
    "book": "kuruntokai",
    "target_book": "thiruppugazh",
    "group_a": "ettuthogai_akam",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [
@@ -37967,7 +37992,7 @@
    "book": "natrinai",
    "target_book": "tirumanthiram",
    "group_a": "ettuthogai_akam",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave4",
    "grades": [

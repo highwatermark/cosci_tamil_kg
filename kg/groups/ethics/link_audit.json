@@ -393,29 +393,29 @@
   },
   "by_target_group": {
    "devotional": {
-    "links": 14,
+    "links": 12,
     "by_grade": {
-     "sound": 6,
+     "sound": 4,
      "weak": 6,
      "forced": 2
     },
-    "sound_pct": 42.9,
-    "sound_or_weak_pct": 85.7,
+    "sound_pct": 33.3,
+    "sound_or_weak_pct": 83.3,
     "teaches_failed": 4,
     "agreement": {
-     "links_graded_more_than_once": 7,
-     "grade_pairs": 12,
-     "exact": 6,
-     "exact_pct": 50.0,
-     "kappa_sound": -0.333,
+     "links_graded_more_than_once": 6,
+     "grade_pairs": 11,
+     "exact": 5,
+     "exact_pct": 45.5,
+     "kappa_sound": -0.375,
      "disagreements": 4
     },
     "calibration": {
-     "links": 52,
-     "exact": 45,
+     "links": 46,
+     "exact": 39,
      "stricter": 4,
      "more_lenient": 3,
-     "exact_pct": 86.5
+     "exact_pct": 84.8
     }
    },
    "epics_great": {
@@ -613,6 +613,30 @@
      "stricter": 1,
      "more_lenient": 0,
      "exact_pct": 75.0
+    }
+   },
+   "thirumurai": {
+    "links": 2,
+    "by_grade": {
+     "sound": 2
+    },
+    "sound_pct": 100.0,
+    "sound_or_weak_pct": 100.0,
+    "teaches_failed": 0,
+    "agreement": {
+     "links_graded_more_than_once": 1,
+     "grade_pairs": 1,
+     "exact": 1,
+     "exact_pct": 100.0,
+     "kappa_sound": 1.0,
+     "disagreements": 0
+    },
+    "calibration": {
+     "links": 10,
+     "exact": 9,
+     "stricter": 1,
+     "more_lenient": 0,
+     "exact_pct": 90.0
     }
    }
   }
@@ -1622,7 +1646,7 @@
    "book": "acharakkovai",
    "target_book": "tirumanthiram",
    "group_a": "ethics",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "opus",
    "proposed_in": "wave5/ethics",
    "grades": [
@@ -8460,7 +8484,7 @@
    "book": "avvaiyar",
    "target_book": "tirumanthiram",
    "group_a": "ethics",
-   "group_b": "devotional",
+   "group_b": "thirumurai",
    "marker_model": "gpt-6.2-astra",
    "proposed_in": "wave34-pilot",
    "grades": [
