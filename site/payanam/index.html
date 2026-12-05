@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Payanam · பயணம்</title>
-<meta name="description" content="Payanam: take a role from the Tamil classics, a king, a citizen, a lover, and travel 48 books along graded links to find a concept across 2,000 years of poetry, or walk the five great epics scene by scene.">
+<title>Continuum · நீட்சி</title>
+<meta name="description" content="Continuum: step into a character from the Tamil classics and traverse 48 books across 2,000 years along verified sound links, walk the five great epics, or ponder 2526.">
 <link rel="icon" href="data:,">
 <style>
 :root{
   --sky:#070b16;--ink:#eef0f6;--ink2:#aab3c8;--ink3:#7d87a1;--line:rgba(170,185,220,.18);
   --panel:rgba(10,15,30,.93);--card:rgba(255,255,255,.04);--gold:#f3c76a;--gold2:#ffdf9a;--sound:#5fd3a2;--weak:#d9a650;--forced:#e8705f;--wrong:#c25a75;
+  --fut:#67e8f9;--fut2:#a78bfa;--futbg:rgba(103,232,249,.08);--futline:rgba(103,232,249,.42);
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
   --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
   --tamil:"Tamil Sangam MN","Noto Sans Tamil","Noto Serif Tamil","Tamil MN","Latha",sans-serif;
@@ -24,13 +25,23 @@ a{color:var(--gold2)}
 /* top bar */
 #hud{position:fixed;left:12px;right:12px;top:10px;display:flex;gap:8px;align-items:center;pointer-events:none;z-index:6}
 #hud>*{pointer-events:auto}
-.brand{font:600 13px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--gold);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 13px;white-space:nowrap}
-.brand .ta{letter-spacing:0;text-transform:none;font-size:15px;margin-right:6px}
+.brand{font:600 13px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--gold);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;transition:border-color .18s,background .18s}
+.brand:hover,.brand:focus-visible{border-color:var(--gold);background:rgba(243,199,106,.14)}
+.brand .ta{letter-spacing:0;text-transform:none;font-size:15px;margin-right:2px}
+.brand .home-ic{font-size:13px;opacity:.8}
 .chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;color:var(--ink2);white-space:nowrap}
 .chip b{color:var(--ink);font-weight:600}
 .spacer{flex:1}
-.hbtn{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;color:var(--ink)}
+.hbtn{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;color:var(--ink);white-space:nowrap}
 .hbtn:hover,.hbtn:focus-visible{border-color:var(--gold)}
+.hbtn.active{border-color:var(--gold);background:rgba(243,199,106,.16);color:var(--gold2)}
+.hbtn.fut-btn{border-color:var(--futline);color:var(--fut);background:rgba(12,24,42,.92)}
+.hbtn.fut-btn:hover,.hbtn.fut-btn:focus-visible{border-color:var(--fut);background:rgba(103,232,249,.16)}
+.hbtn .pill-n{display:inline-block;margin-left:5px;padding:1px 6px;border-radius:999px;background:rgba(243,199,106,.22);color:var(--gold2);font-size:11px;font-weight:700}
+.chip.clickable{cursor:pointer}
+.chip.clickable:hover{border-color:var(--gold)}
+.chip .rx{margin-left:6px;opacity:.65;font-weight:700}
+.chip .rx:hover{opacity:1;color:var(--gold2)}
 .hud-emb{display:inline-block;width:22px;height:22px;vertical-align:-6px;margin-right:4px}
 /* guide: always the next step */
 #guide{position:fixed;left:12px;top:56px;z-index:6;width:min(560px,calc(100vw - 24px - var(--pw,0px)));background:linear-gradient(180deg,rgba(28,36,62,.97),rgba(14,20,38,.97));border:1px solid rgba(243,199,106,.55);border-radius:14px;padding:10px 12px 10px 14px;display:none;gap:10px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
@@ -79,7 +90,27 @@ summary{cursor:pointer;color:var(--ink2)}
 .btn.ghost{border-color:var(--line);background:none;color:var(--ink)}
 .btn.green{border-color:var(--sound);background:rgba(95,211,162,.16);color:#c9f3df}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.illo{width:100%;border-radius:12px;display:block;margin:6px 0 4px;aspect-ratio:1376/768;object-fit:cover;background:#111}
+.illo{width:100%;border-radius:12px;display:block;margin:6px 0 6px;aspect-ratio:16/9;object-fit:cover;background:#0c1428;border:1px solid rgba(243,199,106,.22)}
+.scene-hero{position:relative;border-radius:12px;overflow:hidden;margin:8px 0 6px;aspect-ratio:16/9;background:#0c1428;border:1px solid rgba(243,199,106,.26)}
+.scene-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.scene-hero .motif-badge{position:absolute;right:8px;bottom:8px;width:72px;height:42px;border-radius:8px;overflow:hidden;border:1px solid rgba(243,199,106,.45);box-shadow:0 4px 14px rgba(0,0,0,.55)}
+.scene-hero .motif-badge svg{display:block;width:100%;height:100%}
+.era-pill{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;color:var(--gold2);background:rgba(243,199,106,.09);border:1px solid rgba(243,199,106,.32);border-radius:999px;padding:3px 10px;margin:6px 0 4px}
+.time-jump{border:1px solid rgba(243,199,106,.38);background:linear-gradient(135deg,rgba(243,199,106,.09),rgba(95,211,162,.06));border-radius:11px;padding:10px 12px;margin:10px 0;font-size:13px;line-height:1.45}
+.time-jump .tj-head{font-weight:600;color:var(--gold2);margin-bottom:6px}
+.era-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:6px}
+.era-cell{font-size:9.5px;text-align:center;padding:4px 2px;border-radius:6px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.era-cell.from{border-color:var(--gold);background:rgba(243,199,106,.18);color:var(--gold2);font-weight:600}
+.era-cell.to{border-color:var(--sound);background:rgba(95,211,162,.18);color:#c9f3df;font-weight:600}
+.era-cell.both{border-color:var(--sound);background:rgba(95,211,162,.24);color:#fff;font-weight:600}
+.era-bars{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:8px;align-items:end;height:54px;padding:6px 8px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.era-bar-col{display:flex;flex-direction:column;align-items:center;gap:3px;height:100%;justify-content:flex-end}
+.era-bar-fill{width:100%;min-height:2px;border-radius:3px 3px 0 0;background:linear-gradient(180deg,var(--gold),rgba(243,199,106,.35))}
+.era-bar-lbl{font-size:9px;color:var(--ink3);text-align:center;line-height:1.1}
+.era-bar-n{font-size:9.5px;color:var(--gold2);font-weight:600}
+.scene-nav-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 12px;padding:8px 10px;border-radius:10px;background:rgba(243,199,106,.08);border:1px solid rgba(243,199,106,.35)}
+.scene-nav-bar .btn{padding:5px 10px;font-size:12px}
+.scene-nav-bar .sn-info{font-size:12px;color:var(--gold2);font-weight:600;margin-right:auto}
 .scene-art{width:100%;border-radius:12px;overflow:hidden;margin:8px 0 4px;aspect-ratio:320/180}
 .scene-art svg{display:block;width:100%;height:100%}
 .vlist{display:flex;flex-direction:column;gap:5px}
@@ -105,6 +136,99 @@ summary{cursor:pointer;color:var(--ink2)}
 .typebox{border:1px solid rgba(95,211,162,.5);background:rgba(95,211,162,.07);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.5;margin-top:10px}
 .typebox b{color:#c9f3df}
 .note{font:400 15px/1.55 var(--serif);color:var(--ink);border-left:3px solid var(--sound);padding:2px 0 2px 12px;margin-top:10px}
+/* Visual bridge hook, highlights, breadcrumbs, quest stepper, passport, 2526 tile */
+mark.hl{background:rgba(243,199,106,.26);color:#fff6d6;border-bottom:1.5px solid var(--gold);border-radius:3px;padding:0 3px}
+mark.hl-en{background:rgba(95,211,162,.22);color:#d7fff0;border-bottom:1.5px solid var(--sound);border-radius:3px;padding:0 3px}
+.hook-card{border:1px solid rgba(95,211,162,.55);background:linear-gradient(150deg,rgba(95,211,162,.12),rgba(243,199,106,.07));border-radius:12px;padding:12px 14px;margin:10px 0}
+.hook-card .hk-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}
+.hook-card .hk-type{font:700 11px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:rgba(95,211,162,.2);color:#c9f3df;border:1px solid rgba(95,211,162,.5)}
+.hook-card .hk-line{font:500 15px/1.5 var(--serif);color:#fff;margin:6px 0 0}
+.hook-card .hk-words{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.hook-pill{font-size:12px;padding:3px 8px;border-radius:999px;background:rgba(243,199,106,.16);border:1px solid rgba(243,199,106,.45);color:var(--gold2)}
+.deep-dive{margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:8px 11px;background:rgba(255,255,255,.025)}
+.deep-dive summary{font-weight:600;color:var(--gold2);font-size:13px}
+.detour-bar{border:1px solid rgba(243,199,106,.6);background:rgba(243,199,106,.12);border-radius:11px;padding:9px 11px;margin:0 0 11px;font-size:12.5px;line-height:1.45}
+.detour-bar b{color:var(--gold2)}
+.detour-bar .row{margin-top:7px}
+.detour-bar .btn{padding:5px 10px;font-size:12px}
+.crumb-bar{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:0 0 10px;padding:6px 9px;border-radius:9px;background:rgba(255,255,255,.035);border:1px solid var(--line);font-size:11.5px;color:var(--ink3)}
+.crumb-btn{background:none;border:none;padding:2px 5px;border-radius:5px;color:var(--ink2);font-size:11.5px}
+.crumb-btn:hover{background:rgba(243,199,106,.15);color:var(--gold2)}
+.crumb-btn.cur{color:var(--gold2);font-weight:600}
+.stepper{margin:0 0 12px;padding:9px 10px;border-radius:11px;background:rgba(243,199,106,.06);border:1px solid rgba(243,199,106,.32)}
+.stepper-hd{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+.step-track{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.step-node{display:inline-flex;align-items:center;gap:4px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:11.5px;color:var(--ink3);text-align:left}
+.step-node.done{border-color:rgba(95,211,162,.5);background:rgba(95,211,162,.1);color:#c9f3df}
+.step-node.cur{border-color:var(--gold);background:rgba(243,199,106,.2);color:#fff;font-weight:600}
+.step-node.viewing{box-shadow:0 0 0 1.5px #fff}
+.step-node:disabled{opacity:.5;cursor:default}
+.step-arr{font-size:10px;color:var(--ink3)}
+.onward-tag{display:inline-block;margin-left:6px;font-size:11px;padding:1px 6px;border-radius:999px;background:rgba(95,211,162,.12);color:#9ce9c6;border:1px solid rgba(95,211,162,.3)}
+.onward-tag.leaf{background:rgba(217,166,80,.1);color:var(--weak);border-color:rgba(217,166,80,.3)}
+.seg-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:8px 0 6px;background:rgba(255,255,255,.03)}
+.seg-toggle button{border:none;background:none;padding:5px 11px;font-size:12px;color:var(--ink2)}
+.seg-toggle button.on{background:rgba(243,199,106,.2);color:var(--gold2);font-weight:600}
+/* Passport modal */
+.pass-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:10px;margin-top:14px}
+.pass-stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pass-stat .pv{font:700 24px/1.1 var(--serif);color:var(--gold2)}
+.pass-stat .pl{font-size:12px;color:var(--ink3);margin-top:4px}
+.era-stamps{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px;margin-top:12px}
+.stamp{border:1px dashed var(--line);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.02);opacity:.55}
+.stamp.lit{border-style:solid;border-color:rgba(95,211,162,.6);background:rgba(95,211,162,.09);opacity:1}
+.stamp .st-k{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--sound);font-weight:700}
+.stamp .st-n{font:600 14px/1.3 var(--serif);color:#fff;margin-top:3px}
+.stamp .st-s{font-size:11.5px;color:var(--ink3);margin-top:2px}
+/* Separated 2526 Future Horizon (கற்பனை) */
+.fut-divider{margin:34px 0 18px;border:none;border-top:1.5px dashed var(--futline)}
+.fut-tile{position:relative;text-align:left;width:100%;border:1.5px solid var(--futline);background:linear-gradient(135deg,rgba(14,32,58,.92),rgba(32,20,62,.88));border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:180px 1fr auto;gap:16px;align-items:center;transition:border-color .2s,transform .18s}
+.fut-tile:hover,.fut-tile:focus-visible{border-color:var(--fut);transform:translateY(-2px)}
+.fut-tile-art{width:180px;aspect-ratio:16/10;border-radius:10px;overflow:hidden;border:1px solid var(--futline);background:#091326}
+.fut-tile-art img{width:100%;height:100%;object-fit:cover;display:block}
+.fut-hero{width:100%;max-height:300px;aspect-ratio:16/8;border-radius:14px;overflow:hidden;border:1px solid var(--futline);margin:14px 0;background:#081224;position:relative}
+.fut-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.fut-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,22,0) 55%,rgba(7,11,22,.78) 100%);pointer-events:none}
+.fut-hero-cap{position:absolute;left:14px;bottom:10px;z-index:2;font-size:12px;color:#e0faff;letter-spacing:.04em}
+@media (max-width:760px){.fut-tile{grid-template-columns:1fr}.fut-tile-art{width:100%}}
+/* Concept Realm Emblems (Aram, Porul, Inbam, Veedu & realms) */
+.realm-ic{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;vertical-align:-3px;margin-right:4px;flex-shrink:0}
+.realm-ic svg{width:100%;height:100%;display:block}
+.realm-badge{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink)}
+.realm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:12px}
+.realm-card{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:rgba(255,255,255,.03)}
+.realm-card.lit{background:linear-gradient(145deg,rgba(255,255,255,.06),rgba(255,255,255,.02))}
+.realm-medallion{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid rgba(255,255,255,.15);background:rgba(7,11,22,.75)}
+.realm-medallion svg{width:28px;height:28px;display:block}
+.realm-info{min-width:0;flex:1}
+.realm-info .rn{font:600 15px/1.2 var(--serif);color:#fff}
+.realm-info .rt{font-family:var(--tamil);font-size:13.5px;margin-left:5px}
+.realm-info .rs{font-size:11.5px;color:var(--ink3);margin-top:3px}
+.view-pill{position:fixed;left:12px;bottom:146px;z-index:5;display:none;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px}
+.view-pill.on{display:inline-flex}
+.view-pill button{border:none;background:none;padding:5px 10px;border-radius:999px;font-size:11.5px;color:var(--ink2)}
+.view-pill button.on{background:rgba(243,199,106,.2);color:var(--gold2);font-weight:600}
+.fut-pill{display:inline-block;font:700 10.5px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:rgba(103,232,249,.15);border:1px solid var(--futline);color:var(--fut)}
+.fut-banner{border:1px solid var(--futline);background:linear-gradient(135deg,rgba(103,232,249,.1),rgba(167,139,250,.1));border-radius:14px;padding:14px 16px;margin:12px 0;font-size:13.5px;line-height:1.55;color:var(--ink2)}
+.fut-banner b{color:var(--fut)}
+.fut-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.fut-tab{border:1px solid var(--futline);background:rgba(103,232,249,.05);color:var(--ink2);border-radius:999px;padding:7px 13px;font-size:13px}
+.fut-tab.on{background:rgba(103,232,249,.2);border-color:var(--fut);color:#fff;font-weight:600}
+.dilemma-box{border:1px solid rgba(167,139,250,.48);background:rgba(167,139,250,.08);border-radius:14px;padding:14px 16px;margin:14px 0}
+.dilemma-btn{display:block;width:100%;text-align:left;margin-top:8px;padding:10px 13px;border-radius:10px;border:1px solid rgba(167,139,250,.4);background:rgba(255,255,255,.04);color:var(--ink);font-size:13.5px}
+.dilemma-btn:hover,.dilemma-btn.picked{border-color:var(--fut);background:rgba(103,232,249,.14)}
+.kural-card{border:1px solid var(--futline);background:rgba(8,18,36,.85);border-radius:14px;padding:15px 16px;margin-top:12px}
+.kural-card .kc-no{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--fut)}
+.kural-card .kc-ta{font-family:var(--tamil);font-size:19px;line-height:1.65;color:#fff;margin:6px 0}
+.kural-card .kc-en{font:400 15.5px/1.5 var(--serif);color:var(--ink);margin:4px 0}
+.kural-card .kc-why{font-size:13px;color:var(--ink2);margin-top:6px}
+.scan-grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.scan-foot{border:1px solid rgba(103,232,249,.28);border-radius:8px;padding:5px 8px;background:rgba(103,232,249,.05);font-size:11.5px;line-height:1.35}
+.scan-foot b{display:block;color:#fff;font-family:var(--tamil);font-size:13.5px}
+.scan-foot span{color:var(--ink3);font-family:var(--tamil)}
+.anchor-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.anchor-btn{border:1px solid rgba(243,199,106,.5);background:rgba(243,199,106,.1);color:var(--gold2);border-radius:999px;padding:6px 12px;font-size:12.5px}
+.anchor-btn:hover{background:rgba(243,199,106,.24)}
 .found{display:flex;flex-direction:column;gap:6px}
 .find{border-left:3px solid var(--gold);padding:4px 0 4px 10px;font-size:13px;line-height:1.45;color:var(--ink2)}
 .find b{color:var(--ink)}
@@ -122,30 +246,37 @@ summary{cursor:pointer;color:var(--ink2)}
 /* overlay */
 #overlay{position:fixed;inset:0;z-index:20;background:radial-gradient(ellipse at 50% 30%,rgba(23,33,62,.95),rgba(5,8,16,.98));overflow:auto;display:none}
 #overlay.on{display:block}
-.ov{max-width:1040px;margin:0 auto;padding:46px 20px 60px}
+.ov{max-width:1040px;margin:0 auto;padding:46px 20px 84px}
 .ov h1{font:600 clamp(38px,6vw,64px)/1.05 var(--serif);margin:8px 0 0}
 .ov h1 .ta{font-size:.8em;color:var(--gold);margin-left:10px}
 .ov h2{font:600 12px/1.3 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);margin:34px 0 0}
 .ov .lede{font:400 clamp(17px,2vw,20px)/1.55 var(--serif);color:var(--ink);max-width:46em;margin:16px 0 0}
 .ov .small{color:var(--ink3);font-size:13px;line-height:1.55;margin-top:10px;max-width:52em}
 .ov .body{color:var(--ink2);font-size:15px;line-height:1.6;max-width:48em}
-.roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:12px;margin-top:14px}
-.role{position:relative;text-align:left;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;min-height:180px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
-.role:hover,.role:focus-visible{border-color:var(--gold)}
-.role .em{font:600 32px/1 var(--tamil);color:var(--gold);margin-right:62px}
-.role .nm{font:600 17px/1.25 var(--serif);margin-right:62px}
-.role .bl{font-size:13px;line-height:1.5;color:var(--ink2)}
-.role .st{margin-top:auto;font-size:12px;color:var(--ink3)}
-.role .emb{position:absolute;right:10px;top:8px;width:64px;height:64px}
-.quests{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:14px}
-.qc{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.qc:hover,.qc:focus-visible{border-color:var(--gold)}
+.roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:14px}
+.role{position:relative;text-align:left;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:14px;padding:0 0 14px;min-height:240px;display:flex;flex-direction:column;gap:6px;overflow:hidden;transition:border-color .2s,transform .18s}
+.role:hover,.role:focus-visible{border-color:var(--gold);transform:translateY(-2px)}
+.role-banner{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#0c1428}
+.role-banner img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.role:hover .role-banner img{transform:scale(1.04)}
+.role-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,22,.05) 35%,rgba(10,15,30,.92) 100%)}
+.role-body{padding:0 15px;display:flex;flex-direction:column;gap:5px;flex:1;margin-top:-26px;position:relative;z-index:1}
+.role .em{font:600 24px/1.1 var(--tamil);color:var(--gold)}
+.role .nm{font:600 17px/1.25 var(--serif);color:#fff}
+.role .bl{font-size:12.8px;line-height:1.48;color:var(--ink2)}
+.role .st{margin-top:auto;padding-top:4px;font-size:11.5px;color:var(--ink3)}
+.role .emb{position:absolute;right:10px;top:8px;width:44px;height:44px;background:rgba(7,11,22,.72);border:1px solid rgba(243,199,106,.35);border-radius:10px;padding:3px;z-index:2}
+.quests{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:14px}
+.qc{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;transition:border-color .2s,transform .18s}
+.qc:hover,.qc:focus-visible{border-color:var(--gold);transform:translateY(-2px)}
 .qc .ta{font-size:20px;color:var(--gold2)}
 .qc .en{font-size:14px;margin-top:3px}
-.qc .n{font-size:12px;color:var(--ink3);margin-top:6px}
+.qc .n{font-size:12px;color:var(--ink3);margin-top:6px;line-height:1.4}
 .qc.feat{border-color:rgba(243,199,106,.45);background:rgba(243,199,106,.07)}
-.qc .art{border-radius:8px;overflow:hidden;margin:-4px -6px 8px;aspect-ratio:320/150}
-.qc .art svg{display:block;width:100%;height:100%}
+.qc .art{border-radius:8px;overflow:hidden;margin:-4px -6px 10px;aspect-ratio:16/9;background:#0c1428}
+.qc .art img,.qc .art svg{display:block;width:100%;height:100%;object-fit:cover}
+.role-hero-banner{width:100%;max-width:680px;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid rgba(243,199,106,.35);margin:10px 0 14px;background:#0c1428}
+.role-hero-banner img{width:100%;height:100%;object-fit:cover;display:block}
 .search{width:100%;max-width:420px;margin-top:14px;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);font-size:15px}
 .back{background:none;border:none;color:var(--ink2);padding:0;font-size:14px;margin-bottom:6px}
 .bigemb{width:110px;height:110px;margin-bottom:6px}
@@ -164,7 +295,7 @@ summary{cursor:pointer;color:var(--ink2)}
 #loading{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:14px;display:none}
 #tip{position:fixed;z-index:8;pointer-events:none;background:rgba(10,15,30,.96);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:12px;max-width:290px;display:none;line-height:1.4}
 #tip .ta{font-size:14px}
-#legend{position:fixed;left:12px;bottom:12px;z-index:4;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 11px;font-size:12px;color:var(--ink2);line-height:1.6;max-width:300px}
+#legend{position:fixed;left:12px;bottom:56px;z-index:4;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 11px;font-size:12px;color:var(--ink2);line-height:1.6;max-width:300px}
 #legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 @media (max-width:760px){
   #panel{top:auto;left:8px;right:8px;width:auto;bottom:46px;max-height:50vh;border-radius:14px}
@@ -202,16 +333,23 @@ summary{cursor:pointer;color:var(--ink2)}
 <body>
 <canvas id="sky" aria-label="Star map of 48 Tamil books. The guide and the panel can do everything the map does."></canvas>
 <div id="hud">
-  <span class="brand"><span class="ta" lang="ta">பயணம்</span><span class="en">Payanam</span></span>
-  <span class="chip" id="hudRole" style="display:none"></span>
+  <button class="brand" id="btnHome" type="button" title="Return to Home &amp; Journeys"><span class="home-ic" aria-hidden="true">⌂</span><span class="ta" lang="ta">நீட்சி</span><span class="en">Continuum</span></button>
+  <span class="chip clickable" id="hudRole" style="display:none" title="Change or clear role"></span>
   <span class="spacer"></span>
   <span class="chip" id="hudWarps" title="Hops made along sound links"><span class="long">Hops </span><b>0</b></span>
-  <button class="hbtn" id="btnMap" type="button" title="Back to the star map (Esc)">Map</button>
-  <button class="hbtn" id="btnMenu" type="button">Play<span class="long"> · roles &amp; journeys</span></button>
-  <button class="hbtn" id="btnHelp" type="button" aria-label="How it works">?<span class="long"> How it works</span></button>
+  <button class="hbtn active" id="btnMap" type="button" title="Star-cluster map (Esc)">Map</button>
+  <button class="hbtn" id="btnTimeline" type="button" title="Arrange all 48 books across 2,000 years">Timeline</button>
+  <button class="hbtn" id="btnPassport" type="button" title="Your 2,000-Year Explorer Passport">Passport<span class="pill-n" id="passCount">0</span></button>
+  <button class="hbtn fut-btn" id="btnFuture" type="button" title="Standalone 2526 Reflection (கற்பனை) · Next 500 Years">2526<span class="long"> · +500y</span></button>
+  <button class="hbtn" id="btnMenu" type="button">Home<span class="long"> · journeys</span></button>
+  <button class="hbtn" id="btnHelp" type="button" aria-label="How it works">?<span class="long"> Help</span></button>
 </div>
 <div id="guide" role="status" aria-live="polite"></div>
 <aside id="panel" aria-live="polite"></aside>
+<div id="viewPill" class="view-pill" aria-label="Switch canvas view">
+  <button id="vpGraph" type="button" onclick="switchCanvasView('map')">✦ World Graph</button>
+  <button id="vpBook" type="button" onclick="switchCanvasView('book')">◎ Book Spiral</button>
+</div>
 <div id="legend"></div>
 <div id="overlay" role="dialog" aria-modal="true"></div>
 <div id="coach" role="dialog" aria-live="polite"></div>
@@ -247,10 +385,376 @@ const GRADE_WHY = {
 };
 const EPICS = ["silappathikaram", "manimekalai", "civaka_cintamani", "valayapathi", "kundalakesi"];
 
+const APP_NAME = { en: "Continuum", ta: "நீட்சி", subtitle: "2,000 Years of Tamil Thought · +500 Ahead" };
 let D, BOOK = {}, PREFIX = [], LINKS = [], LINKS_OF = new Map(), BRIDGE = new Map(), SOUND_ADJ = new Map(), ROLE = {};
 const PARTS = new Map(), LOADING = new Map();
-const S = {role: null, quest: null, epic: null, book: "kuruntokai", view: "map", verse: null, sel: null,
-  hops: 0, trail: ["kuruntokai"], visitedLandmarks: [], arrival: null};
+const S = {role: null, quest: null, epic: null, book: "kuruntokai", view: "map", layout: "sky", verse: null, sel: null,
+  hops: 0, trail: ["kuruntokai"], vTrail: [], visitedLandmarks: [], arrival: null, epicKeyOnly: true};
+const P = {books: [], eras: [], concepts: {}, epics: [], roles: [], crossings: 0, verses: [], futureVisited: false, stances: {}};
+
+// ---------- Concept Realm Logos (Aram, Porul, Inbam, Veedu + all 13 realms) ----------
+const REALM_META = {
+  aram: {
+    color: "#f3c76a", ta: "அறம்", en: "Aram · Virtue", sub: "Duty, ethics, justice & compassion",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17"/><path d="M8 20h8"/><path d="M5 7h14"/><path d="M5 7l-2.5 6a3 3 0 0 0 5 0L5 7z"/><path d="M19 7l-2.5 6a3 3 0 0 0 5 0L19 7z"/><circle cx="12" cy="4" r="1.2" fill="currentColor"/></svg>`
+  },
+  porul: {
+    color: "#5fd3a2", ta: "பொருள்", en: "Porul · Polity & World", sub: "Kingship, statecraft, wealth & society",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16l1.5-9-5 3.5L12 5l-4.5 6.5-5-3.5L4 17z"/><path d="M6 20h12"/><circle cx="12" cy="12.5" r="1.3" fill="currentColor"/></svg>`
+  },
+  inbam: {
+    color: "#f48fb1", ta: "இன்பம்", en: "Inbam · Love & Inner Life", sub: "Akam landscapes, longing, union & delight",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4.2 4.2 0 0 1 7-3.1A4.2 4.2 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M12 10.5c1.2-1.8 2.8-2 3.5-1"/></svg>`
+  },
+  veedu: {
+    color: "#b39ddb", ta: "வீடு", en: "Veedu · Liberation", sub: "Renunciation, open sky & release",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>`
+  },
+  irai: {
+    color: "#fbbf24", ta: "இறை", en: "Divine & Grace", sub: "Devotion, shrines & grace-light",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 2.8 3 4.8 3 7a3 3 0 1 1-6 0c0-2.2 1-4.2 3-7z"/><path d="M6 16h12l-2 4H8l-2-4z"/><path d="M12 13v3"/></svg>`
+  },
+  ullam: {
+    color: "#67e8f9", ta: "உள்ளம்", en: "Mind & Heart", sub: "Awareness, thought & inner resolve",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg>`
+  },
+  udal: {
+    color: "#f59e0b", ta: "உடல்", en: "Body & Life", sub: "Embodiment, breath & vitality",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5.5" r="2.2"/><path d="M7 11c2.5-1 7.5-1 10 0M12 8v7M9 21l3-6 3 6"/></svg>`
+  },
+  yogam: {
+    color: "#a78bfa", ta: "யோகம்", en: "Yoga & Stillness", sub: "Contemplation & inner alchemy",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c3 3.5 3 8.5 0 12-3-3.5-3-8.5 0-12z"/><path d="M5 14c2.5-1.5 5-.5 7 2 2-2.5 4.5-3.5 7-2"/><path d="M4 19h16"/></svg>`
+  },
+  iyarkai: {
+    color: "#4ade80", ta: "இயற்கை", en: "Nature & Thinai", sub: "Rain, hills, ocean & seasons",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5c-6 0-11 3.5-12 10 4 0 8.5-1.5 11-5.5"/><path d="M5 19c2-4 5-6.5 9-8"/></svg>`
+  },
+  samugam: {
+    color: "#38bdf8", ta: "சமூகம்", en: "Community", sub: "Kinship, hospitality & fellowship",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="2.5"/><circle cx="16" cy="9" r="2"/><path d="M4 19c.6-3 2.8-4.5 5-4.5s4.4 1.5 5 4.5"/><path d="M14.5 15c1.8.2 3.8 1.4 4.5 4"/></svg>`
+  },
+  aivu: {
+    color: "#2dd4bf", ta: "ஆய்வு", en: "Inquiry & Evidence", sub: "Discernment, logic & testing",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/><path d="M9 11h4M11 9v4"/></svg>`
+  },
+  pulamai: {
+    color: "#fb923c", ta: "புலமை", en: "Poetics & Grammar", sub: "Language, metre & scholarship",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 4c-5 1-9.5 5-12 11l-2 5 5-2c6-2.5 10-7 9-14z"/><path d="M8 16l5-5"/></svg>`
+  },
+  kaalam: {
+    color: "#cbd5e1", ta: "காலம்", en: "Time & Fate", sub: "Impermanence, seasons & destiny",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3v4l5 5 5-5V3M7 21v-4l5-5 5 5v4"/></svg>`
+  },
+};
+function realmIcon(catId, size) {
+  const m = REALM_META[catId];
+  if (!m) return "";
+  const st = size ? `style="width:${size}px;height:${size}px;color:${m.color}"` : `style="color:${m.color}"`;
+  return `<span class="realm-ic" ${st} title="${esc(m.en)}">${m.svg}</span>`;
+}
+function conceptCat(c) { return (D.concepts && D.concepts[c] && D.concepts[c][2]) || ""; }
+function conceptRealmIcon(c, size) { return realmIcon(conceptCat(c), size); }
+function verseRealmBadgesHtml(v) {
+  if (!v || !v.c || !v.c.length) return "";
+  const cats = [...new Set(v.c.map(conceptCat).filter(k => REALM_META[k]))];
+  // Prioritize Aram, Porul, Inbam, Veedu first
+  const prio = ["aram", "porul", "inbam", "veedu"];
+  cats.sort((a, b) => (prio.includes(a) ? prio.indexOf(a) : 9) - (prio.includes(b) ? prio.indexOf(b) : 9));
+  return cats.slice(0, 4).map(k => {
+    const m = REALM_META[k];
+    return `<span class="realm-badge" style="border-color:${m.color}66;color:${m.color}" title="${esc(m.en)}: ${esc(m.sub)}">${realmIcon(k, 14)}<span class="ta" lang="ta">${esc(m.ta)}</span> ${esc(m.en.split(" · ")[0])}</span>`;
+  }).join("");
+}
+
+// ---------- Passport & Discovery Tracking ----------
+function loadPassport() {
+  const saved = store.get("passport", null);
+  if (saved && typeof saved === "object") {
+    P.books = Array.isArray(saved.books) ? saved.books : [];
+    P.eras = Array.isArray(saved.eras) ? saved.eras : [];
+    P.concepts = saved.concepts && typeof saved.concepts === "object" ? saved.concepts : {};
+    P.epics = Array.isArray(saved.epics) ? saved.epics : [];
+    P.roles = Array.isArray(saved.roles) ? saved.roles : [];
+    P.crossings = +saved.crossings || 0;
+    P.verses = Array.isArray(saved.verses) ? saved.verses : [];
+    P.futureVisited = !!saved.futureVisited;
+    P.stances = saved.stances && typeof saved.stances === "object" ? saved.stances : {};
+  }
+  for (const b of S.trail || []) recordBookVisit(b, true);
+  savePassport();
+}
+function savePassport() {
+  store.set("passport", {
+    books: P.books.slice(-60), eras: P.eras, concepts: P.concepts, epics: P.epics,
+    roles: P.roles, crossings: P.crossings, verses: P.verses.slice(-300),
+    futureVisited: P.futureVisited, stances: P.stances
+  });
+  const pc = $("#passCount");
+  if (pc) pc.textContent = Object.keys(P.concepts).length;
+}
+function recordBookVisit(b, silent) {
+  if (!b || !BOOK[b]) return;
+  let changed = false;
+  if (!P.books.includes(b)) { P.books.push(b); changed = true; }
+  const era = BOOK[b].era;
+  if (typeof era === "number" && !P.eras.includes(era)) { P.eras.push(era); changed = true; }
+  if (changed && !silent) savePassport();
+}
+function recordVerseDiscovery(id, v) {
+  let changed = false;
+  const b = bookOf(id);
+  recordBookVisit(b, true);
+  if (!P.verses.includes(id)) { P.verses.push(id); changed = true; }
+  if (v && Array.isArray(v.c)) {
+    for (const c of v.c) {
+      if (D.concepts && D.concepts[c] && !(FAMILY && ADCON.has(c))) {
+        P.concepts[c] = (P.concepts[c] || 0) + 1;
+        changed = true;
+      }
+    }
+  }
+  if (changed) savePassport();
+}
+function recordCrossing() { P.crossings++; savePassport(); }
+function recordEpicWalk(b) { if (b && !P.epics.includes(b)) { P.epics.push(b); savePassport(); } }
+function recordRolePlay(r) { if (r && !P.roles.includes(r)) { P.roles.push(r); savePassport(); } }
+
+// ---------- Visual Connection Hooks & Concept Highlighting ----------
+const EN_STOP = new Set(["about","above","across","after","again","against","alone","along","always","among","another","around","because","before","behind","being","below","between","beyond","both","cannot","could","does","doing","during","each","either","every","first","found","from","gives","given","having","hence","however","into","itself","just","like","lines","link","makes","making","more","most","much","must","neither","never","only","other","others","over","poem","poems","same","says","said","saying","second","self","shall","should","since","some","still","such","than","that","their","them","then","there","these","they","this","those","through","thus","under","until","upon","verse","verses","very","what","when","where","which","while","whoever","whom","whose","will","with","within","without","word","words","would","your"]);
+function firstSentence(s, maxLen) {
+  s = String(s || "").trim();
+  if (!s) return "";
+  const m = s.match(/^(.+?[.!?])(?:\s|$)/);
+  const one = m ? m[1] : s;
+  return clip(one, maxLen || 190);
+}
+function extractBridgeTerms(fv, tv, rec, sharedC) {
+  const taTerms = new Set(), enTerms = new Set();
+  for (const c of sharedC || []) {
+    const meta = D.concepts && D.concepts[c];
+    if (!meta) continue;
+    for (const tok of String(meta[0]).split(/[\s/,·-]+/)) if (tok.length >= 2) taTerms.add(tok);
+    for (const tok of String(meta[1]).split(/[^a-zA-Z]+/)) {
+      const lw = tok.toLowerCase();
+      if (lw.length >= 4 && !EN_STOP.has(lw)) enTerms.add(lw);
+    }
+  }
+  const note = (rec && rec.note) || "";
+  for (const m of note.matchAll(/[\u0B80-\u0BFF]{3,}/g)) taTerms.add(m[0]);
+  const bothEn = ((fv && fv.r) || "") + " " + ((tv && tv.r) || "");
+  const fvLow = ((fv && fv.r) || "").toLowerCase(), tvLow = ((tv && tv.r) || "").toLowerCase();
+  for (const m of note.matchAll(/[A-Za-z]{4,}/g)) {
+    const w = m[0].toLowerCase();
+    if (EN_STOP.has(w)) continue;
+    if (fvLow.includes(w) || tvLow.includes(w)) enTerms.add(w);
+  }
+  // Also highlight active quest concept if present
+  if (S.quest && S.quest.concept && D.concepts[S.quest.concept]) {
+    const meta = D.concepts[S.quest.concept];
+    for (const tok of String(meta[0]).split(/[\s/,·-]+/)) if (tok.length >= 2) taTerms.add(tok);
+    for (const tok of String(meta[1]).split(/[^a-zA-Z]+/)) {
+      const lw = tok.toLowerCase();
+      if (lw.length >= 4 && !EN_STOP.has(lw)) enTerms.add(lw);
+    }
+  }
+  return {
+    ta: [...taTerms].sort((a, b) => b.length - a.length).slice(0, 12),
+    en: [...enTerms].sort((a, b) => b.length - a.length).slice(0, 10),
+  };
+}
+function highlightText(text, terms, cls) {
+  const safe = esc(text || "");
+  if (!terms || !terms.length) return safe;
+  const pat = terms.map(t => esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).filter(Boolean).join("|");
+  if (!pat) return safe;
+  try {
+    const re = new RegExp(cls === "hl" ? `(${pat})` : `\\b(${pat}\\w*)`, cls === "hl" ? "g" : "gi");
+    return safe.replace(re, `<mark class="${cls}">$1</mark>`);
+  } catch (e) { return safe; }
+}
+function highlightBoth(text, terms) {
+  const safe = esc(text || "");
+  if (!terms) return safe;
+  const ta = (terms.ta || []).map(t => esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).filter(Boolean);
+  const en = (terms.en || []).map(t => esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).filter(Boolean);
+  if (!ta.length && !en.length) return safe;
+  const parts = [];
+  if (ta.length) parts.push(`(?<ta>${ta.join("|")})`);
+  if (en.length) parts.push(`\\b(?<en>(?:${en.join("|")})\\w*)`);
+  try {
+    const re = new RegExp(parts.join("|"), "gi");
+    return safe.replace(re, (m, ...args) => {
+      const grp = args[args.length - 1] || {};
+      return grp.ta ? `<mark class="hl">${m}</mark>` : `<mark class="hl-en">${m}</mark>`;
+    });
+  } catch (e) { return safe; }
+}
+
+// ---------- Breadcrumb Trail & Thread Recovery Helpers ----------
+function pushVerseTrail(id) {
+  if (!id) return;
+  const idx = S.vTrail.indexOf(id);
+  if (idx >= 0) S.vTrail = S.vTrail.slice(0, idx + 1);
+  else { S.vTrail.push(id); if (S.vTrail.length > 7) S.vTrail.shift(); }
+}
+function breadcrumbHtml(currentId) {
+  if (!S.vTrail || S.vTrail.length <= 1) return "";
+  const items = S.vTrail.map((vid, idx) => {
+    const b = BOOK[bookOf(vid)], cur = vid === currentId;
+    const lbl = (b ? b.name.split(" ")[0] : "") + " " + vid.split(":").slice(1).join(":");
+    return (idx ? `<span style="opacity:.45">→</span>` : "") +
+      `<button class="crumb-btn ${cur ? "cur" : ""}" type="button" onclick="returnToVerse('${vid}')" title="Jump back to ${esc(b ? b.name : "")} ${esc(vid)}">${esc(lbl)}</button>`;
+  }).join("");
+  return `<div class="crumb-bar"><span style="font-weight:600;color:var(--ink2);margin-right:3px">Trail:</span>${items}</div>`;
+}
+async function returnToVerse(id) {
+  const b = bookOf(id); if (!b || !BOOK[b]) return;
+  if (S.book !== b) { S.book = b; S.trail.push(b); }
+  await enterBook(b, {keepPanel: true});
+  await openVerse(id);
+}
+function isDetoured(currentId) {
+  if (S.quest && S.quest.type === "thread" && !questDone()) {
+    if (!currentId) return false;
+    const idx = S.quest.stops.indexOf(currentId);
+    return idx < 0 || idx > S.quest.step;
+  }
+  return false;
+}
+function detourBannerHtml(currentId) {
+  if (isDetoured(currentId)) {
+    const q = S.quest, cn = thTa(q), prev = threadPrev(), next = threadNext();
+    const curStep = Math.max(1, Math.min(q.step || 1, q.stops.length));
+    return `<div class="detour-bar">🧭 <b>Detouring from your ${q.walk ? "character journey" : "thread"}</b> (<span class="ta">${esc(cn)}</span> · Stage ${curStep}/${q.stops.length}). Explore freely — your original thread is safely held.<div class="row">${prev ? `<button class="btn" type="button" onclick="returnToVerse('${prev}')">↩ Back to Stage ${q.step}</button>` : ""}${next ? `<button class="btn green" type="button" onclick="readStop()">Continue to Stage ${q.step + 1} ▶</button>` : ""}<button class="btn ghost" type="button" onclick="showQuestPanel()">View route</button></div></div>`;
+  }
+  if (S.epic && S.book !== S.epic.book) {
+    return `<div class="detour-bar">🧭 <b>Exploring outside ${esc(BOOK[S.epic.book].name)}</b> (paused at Scene ${S.epic.idx + 1}).<div class="row"><button class="btn" type="button" onclick="backToScene()">↩ Back to Scene ${S.epic.idx + 1}</button></div></div>`;
+  }
+  return "";
+}
+function questStepperHtml(viewingId, crossingToId) {
+  if (!S.quest || S.quest.type !== "thread") return "";
+  const q = S.quest, cn = thTa(q), doneN = Math.min(q.step, q.stops.length);
+  const cIcon = q.concept ? conceptRealmIcon(q.concept, 14) : "";
+  const nodes = q.stops.map((sid, i) => {
+    const b = BOOK[bookOf(sid)], done = i < q.step, cur = i === q.step, viewing = sid === viewingId || sid === crossingToId;
+    const roleStar = S.role && lensOf(sid, S.role) === "speaks" ? " ★" : "";
+    const isTarget = crossingToId && sid === crossingToId;
+    const icon = done ? "✓" : isTarget ? "▶" : cur ? "●" : "○";
+    const click = (done || cur) ? `onclick="jumpThreadStop(${i})"` : "disabled";
+    return (i ? `<span class="step-arr">→</span>` : "") +
+      `<button class="step-node ${done ? "done" : cur ? "cur" : ""} ${viewing ? "viewing" : ""}" type="button" ${click} title="${esc(b.name)} · ${esc(b.span || "")} · ${esc(sid)}"><span>${i + 1} ${icon}</span><span>${esc(b.name.split(" ")[0])}${roleStar}${isTarget ? " · crossing" : ""}</span></button>`;
+  }).join("");
+  return `<div class="stepper"><div class="stepper-hd"><span>${cIcon}Quest Stages · <span class="ta" style="text-transform:none;font-size:13px">${esc(cn)}</span></span><span>${doneN}/${q.stops.length} stages</span></div><div class="step-track">${nodes}</div></div>`;
+}
+async function jumpThreadStop(idx) {
+  if (!S.quest || S.quest.type !== "thread") return;
+  const q = S.quest, sid = q.stops[idx]; if (!sid) return;
+  // If clicking the next stage (q.step) while already viewing the crossing hook for it, complete the crossing!
+  if (idx === q.step && q.step > 0) {
+    const li = q.links[q.step - 1], fromId = q.stops[q.step - 1];
+    if (S.crossing && S.crossing.i === li) { await cross(li, fromId); return; }
+    await crossing(li, fromId);
+    return;
+  }
+  const b = bookOf(sid);
+  if (S.book !== b) { S.book = b; S.trail.push(b); }
+  await openVerse(sid, {keepMap: true});
+}
+
+// ---------- timeline & art helpers ----------
+const EPIC_IMG = {
+  silappathikaram: "epic_silappathikaram.jpg",
+  manimekalai: "epic_manimekalai.jpg",
+  civaka_cintamani: "epic_civaka_cintamani.jpg",
+  valayapathi: "epic_valayapathi.jpg",
+  kundalakesi: "epic_kundalakesi.jpg",
+};
+const GROUP_IMG = {
+  ettuthogai_akam: "01_landscape_heart.jpg",
+  ettuthogai_puram: "02_kinship_giving.jpg",
+  pattupattu: "02_kinship_giving.jpg",
+  ettuthogai_devotional: "06_devotion_garland.jpg",
+  ethics: "03_discernment.jpg",
+  kilkanakku_akam: "01_landscape_heart.jpg",
+  epics_great: "epic_silappathikaram.jpg",
+  epics_minor: "epic_valayapathi.jpg",
+  devotional: "05_inner_alchemy.jpg",
+  thirumurai: "06_devotion_garland.jpg",
+  prabandham: "06_devotion_garland.jpg",
+  vallalar: "07_compassion_rain.jpg",
+  modern: "07_compassion_rain.jpg",
+  grammar: "08_grammar_astrolabe.jpg",
+};
+function bookImg(b) {
+  const B = BOOK[b];
+  if (!B) return "01_landscape_heart.jpg";
+  if (B.img) return B.img;
+  if (EPIC_IMG[b]) return EPIC_IMG[b];
+  return GROUP_IMG[B.group] || "01_landscape_heart.jpg";
+}
+function conceptImg(c) {
+  const meta = D.concepts && D.concepts[c];
+  const cat = meta && meta[2];
+  return (cat && D.taxCats && D.taxCats[cat] && D.taxCats[cat][3]) || "03_discernment.jpg";
+}
+function conceptEraBarsHtml(c) {
+  const bk = D.conceptBooks[c] || {};
+  const counts = (D.eras || []).map(() => 0);
+  for (const [bid, n] of Object.entries(bk)) {
+    const B = BOOK[bid];
+    if (B && typeof B.era === "number") counts[B.era] += n;
+  }
+  const maxC = Math.max(1, ...counts);
+  return `<div class="era-bars" title="Verses carrying this concept across eras">${(D.eras || []).map((e, i) => {
+    const pct = counts[i] ? Math.max(12, Math.round(counts[i] / maxC * 100)) : 4;
+    return `<div class="era-bar-col"><span class="era-bar-n">${counts[i] || ""}</span><div class="era-bar-fill" style="height:${pct}%;opacity:${counts[i] ? 1 : .18}"></div><span class="era-bar-lbl">${esc(e.short)}</span></div>`;
+  }).join("")}</div>`;
+}
+function timeJumpHtml(fb, tb) {
+  const A = BOOK[fb], B = BOOK[tb];
+  if (!A || !B || !D.eras) return "";
+  const dy = Math.abs((B.year || 0) - (A.year || 0));
+  const spanLabel = dy >= 150 ? `Across ~${Math.round(dy / 50) * 50} years` : A.era === B.era ? "Same historical era" : "Across neighbouring eras";
+  const strip = D.eras.map((e, i) => {
+    const cls = (i === A.era && i === B.era) ? "both" : i === A.era ? "from" : i === B.era ? "to" : "";
+    return `<div class="era-cell ${cls}" title="${esc(e.label)} (${esc(e.span)})">${esc(e.short)}</div>`;
+  }).join("");
+  return `<div class="time-jump"><div class="tj-head">⏳ ${esc(spanLabel)} · ${esc(A.span || "")} → ${esc(B.span || "")}</div><div class="era-strip">${strip}</div></div>`;
+}
+function computeTimelineCoords() {
+  const byEra = new Map();
+  for (const b of D.books) {
+    const e = typeof b.era === "number" ? b.era : 0;
+    if (!byEra.has(e)) byEra.set(e, []);
+    byEra.get(e).push(b);
+  }
+  const colW = 360, x0 = 260;
+  for (const [e, list] of byEra.entries()) {
+    list.sort((a, b) => (b.verses || 0) - (a.verses || 0));
+    const n = list.length;
+    const cols = n > 7 ? 2 : 1;
+    list.forEach((b, i) => {
+      const col = i % cols, row = Math.floor(i / cols), rows = Math.ceil(n / cols);
+      const ySpan = Math.max(760, rows * 126);
+      b.tx = x0 + e * colW + (cols === 2 ? (col === 0 ? -74 : 74) : 0);
+      b.ty = 740 - ySpan / 2 + (rows === 1 ? ySpan / 2 : row * (ySpan / Math.max(1, rows - 1)));
+      b.dx = b.x; b.dy = b.y;
+    });
+  }
+}
+function targetPos(B) { return S.layout === "timeline" ? [B.tx, B.ty] : [B.x, B.y]; }
+function curPos(B) { return [B.dx !== undefined ? B.dx : B.x, B.dy !== undefined ? B.dy : B.y]; }
+function setMapLayout(mode) {
+  S.layout = mode;
+  S.view = "map"; S.verse = null;
+  $("#btnMap").classList.toggle("active", mode === "sky");
+  $("#btnTimeline").classList.toggle("active", mode === "timeline");
+  if (mode === "timeline") { cam.tx = 1160; cam.ty = 740; cam.tz = Math.min(.50, Math.max(.30, (W - panelW() - 90) / 2360)); }
+  else { focusBook(S.book, .68); }
+  refresh();
+}
 
 // ---------- data ----------
 function bookOf(id) { for (const [p, b] of PREFIX) if (id.startsWith(p + ":")) return b; return null; }
@@ -260,6 +764,7 @@ function canHop(a, b) { return a !== b && (a === "tholkappiyam" || b === "tholka
 async function loadData() {
   D = await (await fetch("payanam-data.json")).json();
   for (const b of D.books) BOOK[b.id] = b;
+  computeTimelineCoords();
   PREFIX = D.books.map(b => [b.prefix, b.id]).sort((x, y) => y[0].length - x[0].length);
   for (const r of D.roles) ROLE[r.id] = r;
   for (const [c, ids] of Object.entries(D.offSense || {})) OFF[c] = new Set(ids);
@@ -379,11 +884,13 @@ function startWalk() {
 }
 function beginThread(q) {
   Object.assign(q, {step: 0, found: {}, voiced: {}, goal: q.stops.length});
-  S.quest = q; S.epic = null;
+  S.quest = q; S.epic = null; S.hops = 0; S.vTrail = []; S.crossing = null;
   const first = bookOf(q.stops[0]);
   save(); closeOverlay();
-  if (S.book !== first) { S.book = first; S.trail.push(first); }
-  S.view = "map"; cam.x = BOOK[first].x; cam.y = BOOK[first].y; focusBook(first, .9);
+  if (S.book !== first) { S.book = first; S.trail = [first]; }
+  S.view = "map";
+  const second = q.stops[1] ? bookOf(q.stops[1]) : null;
+  if (second) focusPair(first, second); else focusBook(first, .85);
   refresh(); coachMaybe(); showQuestPanel();
   if (q.traveller) toast(`${esc(ROLE[S.role].en)} is not in a chain of verses about <span class="ta">${esc(D.concepts[q.concept][0])}</span>, so you walk this thread as a traveller.`);
 }
@@ -395,7 +902,7 @@ async function startConceptQuest(c) {
   }
   const goal = Math.min(7, questBooks(c).length);
   if (!goal) { toast("No book you can reach holds that concept.", "red"); return; }
-  S.quest = {type: "concept", concept: c, goal, found: {}, voiced: {}}; S.epic = null;
+  S.quest = {type: "concept", concept: c, goal, found: {}, voiced: {}}; S.epic = null; S.hops = 0; S.vTrail = []; S.crossing = null;
   save(); closeOverlay(); refresh(); coachMaybe();
   showQuestPanel();
 }
@@ -405,15 +912,14 @@ async function readStop() {
   const id = threadNext(); if (!id) return;
   const b = bookOf(id);
   if (S.book !== b) { if (canHop(S.book, b)) { if (!(await hop(b, {silent: true}))) return; } else { S.book = b; S.trail.push(b); toast(`You return to your thread in ${esc(BOOK[b].name)}.`); } }
-  await enterBook(b, {keepPanel: true}); await openVerse(id);
+  await openVerse(id, {keepMap: true});
 }
 async function seeThreadLink() {
   const q = S.quest, from = threadPrev(); if (!from) return;
   if (S.book !== bookOf(from)) { S.book = bookOf(from); S.trail.push(S.book); }
-  if (S.view !== "book") await enterBook(S.book, {keepPanel: true});
   S.verse = from; crossing(q.links[q.step - 1], from);
 }
-function startTour() { S.quest = {type: "tour", step: 0}; S.epic = null; save(); closeOverlay(); refresh(); coachMaybe(); showQuestPanel(); }
+function startTour() { S.quest = {type: "tour", step: 0}; S.epic = null; S.hops = 0; S.vTrail = []; S.crossing = null; save(); closeOverlay(); refresh(); coachMaybe(); showQuestPanel(); }
 function questTarget() {
   if (!S.quest) return null;
   if (S.quest.type === "tour") { const lm = D.landmarks[S.quest.step]; return lm ? lm.book : null; }
@@ -473,28 +979,67 @@ function motifFor(text) {
   for (const m of window.SCENE_MOTIFS || []) { const n = (text.match(new RegExp(m.re.source, "gi")) || []).length; if (n > bn) { bn = n; best = m; } }
   return best ? best.svg : null;
 }
+function epicMajorIndices(b, sc) {
+  const maj = (D.epicMajorScenes && D.epicMajorScenes[b]) || [];
+  const out = [];
+  for (const m of maj) {
+    const idx = sc.findIndex(s => s.chapters.includes(m.ch));
+    if (idx >= 0) out.push({idx, en: m.en, hook: m.hook, ch: m.ch});
+  }
+  return out;
+}
 async function startEpic(b, idx) {
   await withLoading("Opening " + BOOK[b].name + "…", BOOK[b].file);
-  S.epic = {book: b, idx: idx || 0}; save(); closeOverlay();
+  S.epic = {book: b, idx: idx || 0}; S.quest = null; S.hops = 0; S.vTrail = []; S.crossing = null;
+  recordEpicWalk(b); recordBookVisit(b);
+  save(); closeOverlay();
   if (S.book !== b) {
     if (S.view === "book" || !canHop(S.book, b)) { S.book = b; S.trail.push(b); }
     else { await hop(b, {silent: true}); }
   }
   await enterBook(b, {keepPanel: true}); showScene(); refresh(); coachMaybe();
 }
+function setEpicKeyMode(flag) {
+  S.epicKeyOnly = !!flag;
+  if (S.epic && S.epicKeyOnly) {
+    const sc = epicScenes(S.epic.book), maj = epicMajorIndices(S.epic.book, sc);
+    if (maj.length && !maj.some(m => m.idx === S.epic.idx)) S.epic.idx = maj[0].idx;
+  }
+  save(); showScene(); refresh();
+}
 function sceneNow() { if (!S.epic) return null; const sc = epicScenes(S.epic.book); return sc[Math.max(0, Math.min(S.epic.idx, sc.length - 1))]; }
+function sceneTitleDisplay(s, b) {
+  if (s.title && s.title.toLowerCase() === "kundalakesi") return "குண்டலகேசி · Surviving fragments";
+  return s.title;
+}
 function showScene() {
   if (!S.epic) return;
   const b = S.epic.book, B = BOOK[b], sc = epicScenes(b), s = sc[S.epic.idx]; if (!s) return;
+  const maj = epicMajorIndices(b, sc), hasKeyMode = maj.length > 1 && maj.length < sc.length;
+  const keyMode = hasKeyMode && S.epicKeyOnly;
+  const curMaj = maj.find(m => m.idx === S.epic.idx);
+  const keyPos = keyMode ? maj.findIndex(m => m.idx === S.epic.idx) : -1;
   S.verse = null;
-  const art = motifFor(s.themes.filter((t, i) => !adultCh(s.chapters[i])).join(" ") || s.title) || `<svg viewBox="0 0 320 180"><rect width="320" height="180" fill="#0c1428"/><g transform="translate(90 0) scale(.9)">${GROUP_EMBLEM[B.group] || ""}</g></svg>`;
-  let h = `<div class="kick">${esc(B.name)} · scene ${S.epic.idx + 1} of ${sc.length}${s.section && s.section !== s.title ? " · " + esc(s.section) : ""}</div>`;
-  h += `<div class="scene-art">${art}</div><h2 class="ta" lang="ta">${esc(s.title)}</h2>`;
+  const motifSvg = motifFor(s.themes.filter((t, i) => !adultCh(s.chapters[i])).join(" ") || s.title);
+  const heroImg = bookImg(b);
+  const stepLabel = keyMode && keyPos >= 0 ? `key scene ${keyPos + 1} of ${maj.length} (scene ${S.epic.idx + 1}/${sc.length})` : `scene ${S.epic.idx + 1} of ${sc.length}`;
+  let h = `<div class="kick">${esc(B.name)} · ${stepLabel}${s.section && s.section !== s.title ? " · " + esc(s.section) : ""}</div>`;
+  if (B.span) h += `<div class="era-pill">⏳ ${esc(B.span)}${B.author ? " · " + esc(B.author) : ""}</div>`;
+  if (hasKeyMode) {
+    h += `<div><div class="seg-toggle"><button class="${keyMode ? "on" : ""}" type="button" onclick="setEpicKeyMode(true)">Key scenes (${maj.length})</button><button class="${!keyMode ? "on" : ""}" type="button" onclick="setEpicKeyMode(false)">All scenes (${sc.length})</button></div></div>`;
+  }
+  h += `<div class="scene-hero"><img src="${imgSrc(heroImg)}" alt="${esc(B.name)}">${motifSvg ? `<div class="motif-badge" title="Scene motif">${motifSvg}</div>` : ""}</div>`;
+  if (curMaj) h += `<div class="kick" style="margin-top:8px;color:var(--gold2)">${esc(curMaj.en)}</div>`;
+  h += `<h2 class="ta" lang="ta">${esc(sceneTitleDisplay(s, b))}</h2>`;
+  if (curMaj && curMaj.hook) h += `<p class="sub" style="color:var(--ink);margin-top:4px">${esc(curMaj.hook)}</p>`;
   h += `<p class="sub" style="font-size:12px;color:var(--ink3);margin-top:8px">The graph's summary of this scene</p>`;
-  h += s.chapters.map((ch, i) => adultCh(ch) ? `<p class="sub" style="margin-top:6px;font-style:italic">Part of this scene's summary is hidden in family view.</p>` : `<p class="reading" style="margin-top:6px">${esc(s.themes[i])}</p>`).join("");
-  h += `<div class="row"><button class="btn ghost" type="button" onclick="sceneStep(-1)" ${S.epic.idx ? "" : "disabled"}>◀ Previous</button><button class="btn" type="button" onclick="sceneStep(1)" ${S.epic.idx < sc.length - 1 ? "" : "disabled"}>Next scene ▶</button></div>`;
+  h += s.chapters.map((ch, i) => adultCh(ch) ? `<p class="sub" style="margin-top:6px;font-style:italic">Part of this scene's summary is hidden in family view. <button class="btn ghost" style="padding:3px 9px;font-size:11.5px;margin-left:6px" type="button" onclick="toggleFamilyFromGame()">Show full literary text</button></p>` : `<p class="reading" style="margin-top:6px">${esc(s.themes[i])}</p>`).join("");
+  const canPrev = keyMode ? keyPos > 0 : S.epic.idx > 0;
+  const canNext = keyMode ? (keyPos >= 0 && keyPos < maj.length - 1) : S.epic.idx < sc.length - 1;
+  h += `<div class="row"><button class="btn ghost" type="button" onclick="sceneStep(-1)" ${canPrev ? "" : "disabled"}>◀ Previous</button><button class="btn" type="button" onclick="sceneStep(1)" ${canNext ? "" : "disabled"}>${keyMode ? "Next key scene ▶" : "Next scene ▶"}</button></div>`;
   const vs = s.verses.filter(id => !adultV(id));
-  h += `<h3>Read the scene · ${vs.length} ${vs.length === 1 ? "verse" : "verses"}</h3><div class="vlist">${vs.slice(0, 14).map(id => vitem(id)).join("")}</div>`;
+  const hiddenCount = s.verses.length - vs.length;
+  h += `<h3>Read the scene · ${vs.length} ${vs.length === 1 ? "verse" : "verses"}${hiddenCount ? ` (${hiddenCount} hidden in family view)` : ""}</h3><div class="vlist">${vs.slice(0, 14).map(id => vitem(id)).join("")}</div>`;
   if (vs.length > 14) h += `<p class="sub">…and ${vs.length - 14} more, lit in gold on the map.</p>`;
   // where the scene echoes
   const echo = {};
@@ -502,10 +1047,14 @@ function showScene() {
   const eb = Object.entries(echo).sort((x, y) => y[1].length - x[1].length);
   if (eb.length) {
     h += `<h3>Where this scene echoes · sound links to other books</h3><div class="links">`;
-    h += eb.slice(0, 8).map(([ob, arr]) => `<div class="link sound"><div><div class="who">${esc(BOOK[ob].name)} <span class="ta" style="color:var(--ink3)">${esc(BOOK[ob].ta)}</span></div><div class="what">${arr.length} sound ${arr.length === 1 ? "link" : "links"} · e.g. ${esc(arr[0][0])} ${esc(TYPES[LINKS[arr[0][2]].t][0].toLowerCase())} ${esc(arr[0][1])}</div></div><button class="go" type="button" onclick="crossing(${arr[0][2]},'${arr[0][0]}')">See the link</button></div>`).join("");
+    h += eb.slice(0, 8).map(([ob, arr]) => `<div class="link sound"><div><div class="who">${esc(BOOK[ob].name)} <span class="ta" style="color:var(--ink3)">${esc(BOOK[ob].ta)}</span></div><div class="what">${arr.length} sound ${arr.length === 1 ? "link" : "links"} · ${esc(BOOK[ob].span || "")} · ${esc(TYPES[LINKS[arr[0][2]].t][0])}</div></div><button class="go" type="button" onclick="crossing(${arr[0][2]},'${arr[0][0]}')">See the link</button></div>`).join("");
     h += `</div>`;
   } else h += `<h3>Where this scene echoes</h3><p class="sub">No sound links leave this scene for other books.</p>`;
-  h += `<h3>All scenes</h3><div class="scenes">${sc.map((x, i) => `<button class="scn ${i === S.epic.idx ? "on" : ""}" type="button" onclick="gotoScene(${i})"><span class="k">${i + 1}</span><span class="ta" lang="ta">${esc(x.title)}</span></button>`).join("")}</div>`;
+  if (keyMode) {
+    h += `<h3>Key scenes of ${esc(B.name)}</h3><div class="scenes">${maj.map((m, mi) => `<button class="scn ${m.idx === S.epic.idx ? "on" : ""}" type="button" onclick="gotoScene(${m.idx})"><span class="k">${mi + 1}</span><span><b style="color:#fff">${esc(m.en)}</b><br><span class="ta" lang="ta" style="color:var(--ink3)">${esc(sceneTitleDisplay(sc[m.idx], b))}</span></span></button>`).join("")}</div>`;
+  } else {
+    h += `<h3>All scenes</h3><div class="scenes">${sc.map((x, i) => `<button class="scn ${i === S.epic.idx ? "on" : ""}" type="button" onclick="gotoScene(${i})"><span class="k">${i + 1}</span><span class="ta" lang="ta">${esc(sceneTitleDisplay(x, b))}</span></button>`).join("")}</div>`;
+  }
   h += `<div class="row"><button class="btn ghost" type="button" onclick="leaveEpic()">Leave the journey</button></div>`;
   panel(h);
   focusScene();
@@ -517,7 +1066,17 @@ function focusScene() {
   bookCam.tx = (x0 + x1) / 2; bookCam.ty = (y0 + y1) / 2; bookCam.auto = false;
   const span = Math.max(80, x1 - x0, y1 - y0); bookCam.tz = Math.max(.35, Math.min(3, Math.min(W - panelW(), H - panelH() - topB()) * .55 / span));
 }
-function sceneStep(d) { const sc = epicScenes(S.epic.book); S.epic.idx = Math.max(0, Math.min(sc.length - 1, S.epic.idx + d)); save(); showScene(); refresh(); }
+function sceneStep(d) {
+  const b = S.epic.book, sc = epicScenes(b), maj = epicMajorIndices(b, sc);
+  if (S.epicKeyOnly && maj.length > 1 && maj.length < sc.length) {
+    const pos = maj.findIndex(m => m.idx === S.epic.idx);
+    const nextPos = Math.max(0, Math.min(maj.length - 1, (pos < 0 ? 0 : pos) + d));
+    S.epic.idx = maj[nextPos].idx;
+  } else {
+    S.epic.idx = Math.max(0, Math.min(sc.length - 1, S.epic.idx + d));
+  }
+  save(); showScene(); refresh();
+}
 function gotoScene(i) { S.epic.idx = i; save(); showScene(); refresh(); }
 async function backToScene() {
   const b = S.epic.book;
@@ -543,12 +1102,25 @@ function restore() {
 function guideState() {
   if (S.epic && S.book !== S.epic.book) return {k: `Journey · ${BOOK[S.epic.book].name} · paused`, t: `You followed a link out to <b>${esc(BOOK[S.book].name)}</b>. Read on, cross further, or go back to scene ${S.epic.idx + 1}.`, a: [["◀ Back to the scene", "backToScene()"], ["Leave the journey", "leaveEpic()", "ghost"]]};
   if (S.epic) {
-    const sc = epicScenes(S.epic.book), s = sc[S.epic.idx];
-    return {k: `Journey · ${BOOK[S.epic.book].name}`, t: s ? `Scene ${S.epic.idx + 1} of ${sc.length}: <span class="ta">${esc(s.title)}</span>. Read it, open its verses, then go on.` : "Opening…",
-      a: [S.epic.idx > 0 && ["◀", "sceneStep(-1)", "ghost"], S.epic.idx < sc.length - 1 ? ["Next scene ▶", "sceneStep(1)"] : ["Finish", "finishEpic()"]].filter(Boolean)};
+    const b = S.epic.book, sc = epicScenes(b), s = sc[S.epic.idx];
+    const maj = epicMajorIndices(b, sc), keyMode = S.epicKeyOnly && maj.length > 1 && maj.length < sc.length;
+    const keyPos = keyMode ? maj.findIndex(m => m.idx === S.epic.idx) : -1;
+    const hasPrev = keyMode ? keyPos > 0 : S.epic.idx > 0;
+    const hasNext = keyMode ? (keyPos >= 0 && keyPos < maj.length - 1) : S.epic.idx < sc.length - 1;
+    if (S.verse && s) {
+      const vs = s.verses.filter(id => !adultV(id));
+      const vi = vs.indexOf(S.verse);
+      const nextV = vi >= 0 && vi < vs.length - 1 ? vs[vi + 1] : null;
+      return {k: `Journey · ${BOOK[b].name} · ${keyMode && keyPos >= 0 ? `key scene ${keyPos + 1}/${maj.length}` : `scene ${S.epic.idx + 1}`}`,
+        t: nextV ? `Reading verse ${vi + 1} of ${vs.length} in <span class="ta">${esc(sceneTitleDisplay(s, b))}</span>.` : `End of this scene. Return to the scene or continue to the next.`,
+        a: [["◀ Scene", "backToScene()", "ghost"], nextV ? ["Next verse ▶", `openVerse('${nextV}')`] : (hasNext ? [keyMode ? "Next key scene ▶" : "Next scene ▶", "sceneStep(1)"] : ["Finish", "finishEpic()"])]};
+    }
+    const curMaj = maj.find(m => m.idx === S.epic.idx);
+    return {k: `Journey · ${BOOK[b].name}`, t: s ? `${keyMode && keyPos >= 0 ? `Key scene ${keyPos + 1} of ${maj.length}` : `Scene ${S.epic.idx + 1} of ${sc.length}`}: ${curMaj ? `<b>${esc(curMaj.en)}</b> · ` : ""}<span class="ta">${esc(sceneTitleDisplay(s, b))}</span>.` : "Opening…",
+      a: [hasPrev && ["◀", "sceneStep(-1)", "ghost"], hasNext ? [keyMode ? "Next key scene ▶" : "Next scene ▶", "sceneStep(1)"] : ["Finish", "finishEpic()"]].filter(Boolean)};
   }
-  if (!S.quest) return {k: "Free roam", t: "Click any book to look at it. Green lines are sound links you can hop along.", a: [["Choose a journey", "openMenu()"]]};
-  if (questDone()) return {k: "Quest complete", t: "You've finished. See what you found.", a: [["See your finds", "showComplete()"]]};
+  if (!S.quest) return {k: "Free roam", t: "Click any book to look at it. Green lines are verified sound links you can hop along.", a: [["Home · journeys", "showStart()"]]};
+  if (questDone()) return {k: "Quest complete", t: "You've finished. See your quest chronicle & passport.", a: [["See chronicle", "showComplete()"]]};
   if (S.quest.type === "tour") {
     const lm = D.landmarks[S.quest.step], i = S.quest.step + 1, n = D.landmarks.length;
     if (S.book === lm.book) return {k: `Grand tour · ${i} of ${n}`, t: `You're at <b>${esc(BOOK[lm.book].name)}</b>. Open the landmark: <b>${esc(lm.title)}</b>.`, a: [[lm.verse ? "Open the landmark" : "Enter the grammar ring", lm.verse ? `goVerse('${lm.verse}')` : "finishGrammar()"]]};
@@ -556,14 +1128,20 @@ function guideState() {
     return {k: `Grand tour · ${i} of ${n}`, t: `Next landmark: <b>${esc(lm.title)}</b> in ${esc(BOOK[lm.book].name)}, ${hopsWord(r.length - 1)} away.`, a: [[`Hop to ${BOOK[r[1]].name}`, `hop('${r[1]}')`]]};
   }
   if (S.quest.type === "thread") {
-    const q = S.quest, cn = thTa(q), k = `${q.walk ? "Journey" : "Thread"} · ${cn}${q.traveller ? " · as a traveller" : ""} · stop ${Math.min(q.step + 1, q.stops.length)} of ${q.stops.length}`;
+    const q = S.quest, cn = thTa(q);
     const next = threadNext(), prev = threadPrev(), nb = BOOK[bookOf(next)];
-    if (!prev) return {k, t: `Your thread begins in <b>${esc(nb.name)}</b>. Read the first verse.`, a: [["Read stop 1", "readStop()"]]};
+    const shownStop = (prev && S.verse === prev) ? q.step : Math.min(q.step + 1, q.stops.length);
+    const k = `${q.walk ? "Journey" : "Thread"} · ${cn}${q.traveller ? " · as a traveller" : ""} · stage ${shownStop} of ${q.stops.length}`;
+    if (S.verse && isDetoured(S.verse)) {
+      return {k: `${k} · on a detour`, t: `Exploring <b>${esc(BOOK[S.book].name)}</b> off your thread. Your original stage is safely held.`,
+        a: [prev && [`↩ Back to stage ${q.step}`, `returnToVerse('${prev}')`], [`Continue to stage ${q.step + 1} ▶`, "readStop()", "green"]].filter(Boolean)};
+    }
+    if (!prev) return {k, t: `Your thread begins in <b>${esc(nb.name)}</b>. Read stage 1.`, a: [["Read stage 1", "readStop()"]]};
     const l = LINKS[q.links[q.step - 1]], tn = TYPES[l.t][0].toLowerCase();
-    if (S.crossing && S.crossing.i === l.i) return {k, t: `The panel shows both verses and why the graders judged the link sound. Cross when you're ready.`, a: [[`Cross to ${nb.name} ▶`, `cross(${l.i},'${S.crossing.fromId}')`]]};
-    if (S.verse === prev) return {k, t: `You've read ${esc(prev)}. It links to <b>${esc(nb.name)}</b> (${esc(tn)}). See why they connect, then cross.`, a: [["See the link", "seeThreadLink()"]]};
-    if (S.verse === next) return {k, t: `Cross to ${esc(nb.name)} to read stop ${q.step + 1}.`, a: [["Read it", "readStop()"]]};
-    return {k, t: `Your thread continues from ${esc(prev)} to <b>${esc(nb.name)}</b>.`, a: [["See the link", "seeThreadLink()"], ["Skip to the verse", "readStop()", "ghost"]]};
+    if (S.crossing && S.crossing.i === l.i) return {k: `${q.walk ? "Journey" : "Thread"} · ${cn} · crossing to stage ${q.step + 1} of ${q.stops.length}`, t: `See the highlighted bridge between both verses, then cross when ready.`, a: [[`Cross to ${nb.name} ▶`, `cross(${l.i},'${S.crossing.fromId}')`]]};
+    if (S.verse === prev) return {k, t: `Stage ${q.step} complete. Next it connects to <b>${esc(nb.name)}</b> (${esc(tn)}).`, a: [["See the link ▶", "seeThreadLink()"]]};
+    if (S.verse === next) return {k, t: `Cross to ${esc(nb.name)} to read stage ${q.step + 1}.`, a: [["Read it", "readStop()"]]};
+    return {k, t: `Your thread continues from ${esc(BOOK[bookOf(prev)].name)} to <b>${esc(nb.name)}</b>.`, a: [["See the link ▶", "seeThreadLink()"], ["Return to stage", `returnToVerse('${prev}')`, "ghost"]]};
   }
   const c = S.quest.concept, cn = D.concepts[c][0], n = Object.keys(S.quest.found).length, k = `Quest · ${cn} · ${n} of ${S.quest.goal}`;
   const here =(D.conceptBooks[c] || {})[S.book] && !S.quest.found[S.book];
@@ -586,9 +1164,41 @@ function openMenu() { if (S.role === null && !store.get("picked", false)) showSt
 // ---------- HUD and legend ----------
 function hud() {
   const hr = $("#hudRole");
-  if (S.role) { const r = ROLE[S.role]; hr.style.display = "inline-block"; hr.innerHTML = `<span class="hud-emb">${ROLE_EMBLEM[r.id] || ""}</span><span class="ta" lang="ta">${esc(r.ta)}</span> <b>${esc(r.en)}</b>`; } else hr.style.display = "none";
+  if (S.role) { const r = ROLE[S.role]; hr.style.display = "inline-block"; hr.innerHTML = `<span class="hud-emb">${ROLE_EMBLEM[r.id] || ""}</span><span class="ta" lang="ta">${esc(r.ta)}</span> <b>${esc(r.en)}</b><span class="rx" title="Clear role" onclick="event.stopPropagation();clearRole()">×</span>`; hr.onclick = () => pickRole(S.role); } else { hr.style.display = "none"; hr.onclick = null; }
   $("#hudWarps b").textContent = S.hops;
+  $("#btnMap").classList.toggle("active", S.view === "map" && S.layout === "sky");
+  $("#btnTimeline").classList.toggle("active", S.view === "map" && S.layout === "timeline");
+  const vp = $("#viewPill");
+  if (vp) {
+    const showVp = !!(S.verse || S.crossing || S.view === "book");
+    vp.classList.toggle("on", showVp);
+    $("#vpGraph").classList.toggle("on", S.view === "map");
+    $("#vpBook").classList.toggle("on", S.view === "book");
+  }
 }
+async function switchCanvasView(mode) {
+  if (mode === "map") {
+    S.view = "map";
+    if (S.crossing) {
+      const l = LINKS[S.crossing.i], toId = l.a === S.crossing.fromId ? l.b : l.a;
+      focusPair(bookOf(S.crossing.fromId), bookOf(toId));
+    } else if (S.quest && S.quest.type === "thread") {
+      const next = threadNext();
+      if (next && bookOf(next) !== S.book) focusPair(S.book, bookOf(next));
+      else focusBook(S.book, .82);
+    } else focusBook(S.book, .72);
+    refresh();
+  } else if (mode === "book") {
+    await withLoading("Opening " + BOOK[S.book].name + "…", BOOK[S.book].file);
+    S.view = "book"; layoutBook(S.book);
+    if (S.verse) {
+      const st = bookStars.find(x => x.id === S.verse);
+      if (st) { bookCam.auto = false; bookCam.tx = st.x * .35; bookCam.ty = st.y * .35; bookCam.tz = Math.min(1.5, fitZ() * 1.15); }
+    }
+    refresh();
+  }
+}
+function clearRole() { S.role = null; save(); refresh(); if (S.view === "book" && S.verse) openVerse(S.verse); else if (S.epic) showScene(); else showBookPanel(S.book); }
 function legend() {
   let h = `<div><i style="background:var(--sound)"></i>Green line: sound links, you can hop</div><div><i style="background:#3a4566"></i>No line: no sound link, you can't</div>`;
   if (S.quest && S.quest.type === "concept") h += `<div><i style="background:var(--gold)"></i>Gold ring: holds <span class="ta">${esc(D.concepts[S.quest.concept][0])}</span></div>`;
@@ -621,7 +1231,17 @@ function topB() { const g = $("#guide"); return (g.classList.contains("on") ? g 
 function cy0() { return (topB() + H - panelH()) / 2; }
 function toScreen(x, y) { return [(x - cam.x) * cam.z + (W - panelW()) / 2, (y - cam.y) * cam.z + cy0()]; }
 function toWorld(sx, sy) { return [(sx - (W - panelW()) / 2) / cam.z + cam.x, (sy - cy0()) / cam.z + cam.y]; }
-function focusBook(b, z) { const B = BOOK[b]; cam.tx = B.x; cam.ty = B.y; cam.tz = z || Math.max(cam.z, .85); }
+function focusBook(b, z) { const B = BOOK[b], [bx, by] = targetPos(B); cam.tx = bx; cam.ty = by; cam.tz = z || Math.max(cam.z, .85); }
+function focusPair(a, b) {
+  const A = BOOK[a], B = BOOK[b];
+  if (!A || !B) return focusBook(a || b, .82);
+  if (a === b) return focusBook(a, .85);
+  const [ax, ay] = targetPos(A), [bx, by] = targetPos(B);
+  cam.tx = (ax + bx) / 2; cam.ty = (ay + by) / 2;
+  const dist = Math.hypot(bx - ax, by - ay);
+  const avail = Math.min(Math.max(320, W - panelW() - 120), Math.max(280, H - panelH() - topB() - 120));
+  cam.tz = Math.max(.42, Math.min(1.05, avail / Math.max(340, dist * 1.65)));
+}
 function curve(ax, ay, bx, by) { const mx = (ax + bx) / 2, my = (ay + by) / 2, dx = bx - ax, dy = by - ay; return [mx - dy * .18, my + dx * .18]; }
 const FONT = "-apple-system,Segoe UI,Helvetica,Arial,sans-serif";
 const TAMIL_FONT = getComputedStyle(document.documentElement).getPropertyValue("--tamil");
@@ -642,21 +1262,79 @@ function draw(now) {
   requestAnimationFrame(draw);
 }
 function drawArc(A, B, style, w, dash) {
-  const [ax, ay] = toScreen(A.x, A.y), [bx, by] = toScreen(B.x, B.y), [cx, cy] = curve(ax, ay, bx, by);
+  const [apx, apy] = curPos(A), [bpx, bpy] = curPos(B);
+  const [ax, ay] = toScreen(apx, apy), [bx, by] = toScreen(bpx, bpy), [cx, cy] = curve(ax, ay, bx, by);
   ctx.strokeStyle = style; ctx.lineWidth = w; ctx.setLineDash(dash || []);
   ctx.beginPath(); ctx.moveTo(ax, ay); ctx.quadraticCurveTo(cx, cy, bx, by); ctx.stroke(); ctx.setLineDash([]);
 }
 function drawMap(t) {
   const cur = S.book, target = S.epic ? S.epic.book : questTarget(), qc = S.quest && S.quest.type === "concept" ? S.quest.concept : null;
   const path = target && target !== cur ? route(cur, target) : null;
+  // Smoothly animate books between constellation sky and chronological timeline!
+  for (const B of D.books) {
+    const [tx, ty] = targetPos(B);
+    B.dx = B.dx !== undefined ? B.dx + (tx - B.dx) * .12 : tx;
+    B.dy = B.dy !== undefined ? B.dy + (ty - B.dy) * .12 : ty;
+  }
+  // Draw chronological era columns & headers in Timeline mode (classical 6 eras only; 2526 is strictly standalone)
+  if (S.layout === "timeline" && D.eras) {
+    const colW = 360, x0 = 260;
+    D.eras.forEach((era, i) => {
+      const wx = x0 + i * colW;
+      const [sx, syTop] = toScreen(wx, 180);
+      const [sxLeft] = toScreen(wx - colW / 2, 180);
+      ctx.save();
+      ctx.strokeStyle = "rgba(243,199,106,.12)"; ctx.lineWidth = 1; ctx.setLineDash([4, 6]);
+      ctx.beginPath(); ctx.moveTo(sxLeft, topB()); ctx.lineTo(sxLeft, H - panelH()); ctx.stroke();
+      ctx.setLineDash([]);
+      const headY = Math.max(topB() + 24, syTop - 32);
+      ctx.textAlign = "center";
+      ctx.fillStyle = "rgba(243,199,106,.92)"; ctx.font = "700 11.5px " + FONT;
+      ctx.fillText((cam.z < .46 ? era.short : era.label).toUpperCase(), sx, headY);
+      ctx.fillStyle = "rgba(180,192,220,.65)"; ctx.font = "10.5px " + FONT;
+      ctx.fillText(era.span, sx, headY + 15);
+      ctx.restore();
+    });
+  }
   for (const [a, b, s] of D.bridges) {
     if (!s) continue; const touches = a === cur || b === cur;
     drawArc(BOOK[a], BOOK[b], touches ? "rgba(95,211,162,.6)" : "rgba(150,170,220,.06)", touches ? Math.min(3.4, .8 + Math.log10(s + 1)) : .7);
   }
   for (let i = 1; i < S.trail.length; i++) { const A = BOOK[S.trail[i - 1]], B = BOOK[S.trail[i]]; if (A && B && A !== B) drawArc(A, B, "rgba(243,199,106,.45)", 2, [5, 6]); }
-  if (path && path.length > 1) for (let i = 1; i < path.length; i++) drawArc(BOOK[path[i - 1]], BOOK[path[i]], `rgba(255,223,154,${.45 + .3 * Math.sin(t * 3) ** 2})`, 3);
+  // Highlight the full Quest Thread chain across books so the player always sees Stage 1 -> Stage 2 -> Stage 3
+  if (S.quest && S.quest.type === "thread") {
+    for (let i = 1; i < S.quest.stops.length; i++) {
+      const A = BOOK[bookOf(S.quest.stops[i - 1])], B = BOOK[bookOf(S.quest.stops[i])];
+      if (!A || !B || A === B) continue;
+      const done = i < S.quest.step;
+      const active = i === S.quest.step;
+      drawArc(A, B, done ? "rgba(95,211,162,.85)" : active ? `rgba(255,223,154,${.65 + .3 * Math.sin(t * 3.5) ** 2})` : "rgba(243,199,106,.42)", active ? 3.8 : 2.6, active ? [] : [6, 5]);
+    }
+  } else if (path && path.length > 1) {
+    for (let i = 1; i < path.length; i++) drawArc(BOOK[path[i - 1]], BOOK[path[i]], `rgba(255,223,154,${.45 + .3 * Math.sin(t * 3) ** 2})`, 3);
+  }
+  // Active crossing bridge spotlight with pulsing glow + floating relation label
+  if (S.crossing) {
+    const cl = LINKS[S.crossing.i], cTo = cl.a === S.crossing.fromId ? cl.b : cl.a;
+    const cA = BOOK[bookOf(S.crossing.fromId)], cB = BOOK[bookOf(cTo)];
+    if (cA && cB && cA !== cB) {
+      drawArc(cA, cB, `rgba(95,211,162,${.75 + .25 * Math.sin(t * 4) ** 2})`, 4.4);
+      const [apx, apy] = curPos(cA), [bpx, bpy] = curPos(cB);
+      const [ax, ay] = toScreen(apx, apy), [bx, by] = toScreen(bpx, bpy), [cx, cy] = curve(ax, ay, bx, by);
+      const mx = .25 * ax + .5 * cx + .25 * bx, my = .25 * ay + .5 * cy + .25 * by;
+      const lbl = ((TYPES[cl.t] || [cl.t])[0] || "").toUpperCase();
+      ctx.save();
+      ctx.font = "700 10.5px " + FONT;
+      const tw = ctx.measureText(lbl).width + 18;
+      ctx.fillStyle = "rgba(10,20,34,.92)"; ctx.strokeStyle = "#5fd3a2"; ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.roundRect(mx - tw / 2, my - 11, tw, 22, 11); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#c9f3df"; ctx.textAlign = "center"; ctx.fillText(lbl, mx, my + 4);
+      ctx.restore();
+    }
+  }
   for (const B of D.books) {
-    const [x, y] = toScreen(B.x, B.y), r = B.r * cam.z;
+    const [bpx, bpy] = curPos(B);
+    const [x, y] = toScreen(bpx, bpy), r = B.r * cam.z;
     if (x < -120 || y < -120 || x > W + 120 || y > H + 120) continue;
     const reachable = canHop(cur, B.id);
     const gl = ctx.createRadialGradient(x, y, 0, x, y, r * 1.8); gl.addColorStop(0, B.color + (B.id === cur || reachable ? "66" : "30")); gl.addColorStop(1, B.color + "00");
@@ -683,8 +1361,8 @@ function drawMap(t) {
     if (S.role) { const rb = D.roleBooks[S.role][B.id]; if (rb && rb[0]) { ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(x - r * .72, y - r * .72, 2.2 + Math.min(3, Math.log10(rb[0] + 1) * 1.6), 0, 7); ctx.fill(); } }
     const lm = D.landmarks.findIndex(l => l.book === B.id);
     if (lm >= 0) { const done = S.visitedLandmarks.includes(lm); ctx.save(); ctx.translate(x + r * .75, y - r * .75); ctx.rotate(Math.PI / 4); ctx.fillStyle = done ? "#f3c76a" : "rgba(243,199,106,.3)"; ctx.strokeStyle = "#f3c76a"; ctx.fillRect(-4, -4, 8, 8); ctx.strokeRect(-4, -4, 8, 8); ctx.restore(); }
-    if (cam.z > .42 || B.id === cur || B.id === hoverBook || B.id === target || B.id === S.sel) {
-      ctx.textAlign = "center"; ctx.fillStyle = B.id === cur ? "#fff" : reachable ? "rgba(220,240,232,.92)" : "rgba(200,210,235,.55)";
+    if (cam.z > .36 || B.id === cur || B.id === hoverBook || B.id === target || B.id === S.sel) {
+      ctx.textAlign = "center"; ctx.fillStyle = B.id === cur ? "#fff" : reachable ? "rgba(220,240,232,.92)" : "rgba(200,210,235,.62)";
       ctx.font = `${B.id === cur ? 700 : 500} ${Math.max(10, Math.min(14, 11 * cam.z + 4))}px ${FONT}`; ctx.fillText(B.name, x, y + r + 15);
       if (cam.z > .75) { ctx.font = `12px ${TAMIL_FONT}`; ctx.fillStyle = "rgba(200,210,235,.6)"; ctx.fillText(B.ta, x, y + r + 30); }
     }
@@ -692,16 +1370,17 @@ function drawMap(t) {
   let px, py;
   if (hopAnim) {
     const k = Math.min(1, (performance.now() - hopAnim.t) / hopAnim.d), e = k < .5 ? 2 * k * k : 1 - (-2 * k + 2) ** 2 / 2;
-    const A = BOOK[hopAnim.from], B = BOOK[hopAnim.to], [ax, ay] = toScreen(A.x, A.y), [bx, by] = toScreen(B.x, B.y), [cx, cy] = curve(ax, ay, bx, by);
+    const A = BOOK[hopAnim.from], B = BOOK[hopAnim.to], [apx, apy] = curPos(A), [bpx, bpy] = curPos(B);
+    const [ax, ay] = toScreen(apx, apy), [bx, by] = toScreen(bpx, bpy), [cx, cy] = curve(ax, ay, bx, by);
     px = (1 - e) ** 2 * ax + 2 * (1 - e) * e * cx + e * e * bx; py = (1 - e) ** 2 * ay + 2 * (1 - e) * e * cy + e * e * by;
     drawArc(A, B, "rgba(95,211,162,.95)", 3.4);
     if (k >= 1) { const done = hopAnim.done; hopAnim = null; done && done(); }
-  } else { const B = BOOK[cur]; [px, py] = toScreen(B.x, B.y); px += Math.cos(t * 1.4) * B.r * cam.z * .55; py += Math.sin(t * 1.4) * B.r * cam.z * .55; }
+  } else { const B = BOOK[cur], [bpx, bpy] = curPos(B); [px, py] = toScreen(bpx, bpy); px += Math.cos(t * 1.4) * B.r * cam.z * .55; py += Math.sin(t * 1.4) * B.r * cam.z * .55; }
   const pg = ctx.createRadialGradient(px, py, 0, px, py, 24); pg.addColorStop(0, "rgba(255,240,190,1)"); pg.addColorStop(.25, "rgba(255,214,120,.85)"); pg.addColorStop(1, "rgba(255,214,120,0)");
   ctx.fillStyle = pg; ctx.beginPath(); ctx.arc(px, py, 24, 0, 7); ctx.fill();
   if (!hopAnim) { ctx.fillStyle = "#fff"; ctx.font = "600 11px " + FONT; ctx.textAlign = "center"; ctx.fillText("you", px, py - 16); }
   if (target && target !== cur && !hopAnim) {
-    const T = BOOK[target], [tx, ty] = toScreen(T.x, T.y);
+    const T = BOOK[target], [tpx, tpy] = curPos(T), [tx, ty] = toScreen(tpx, tpy);
     if (tx < 20 || ty < topB() || tx > W - panelW() - 20 || ty > H - panelH() - 20) {
       const a = Math.atan2(ty - py, tx - px), cxm = (W - panelW()) / 2, cym = cy0(), rr = Math.min(cxm - 40, (H - panelH() - topB()) / 2 - 30);
       const ex = cxm + Math.cos(a) * rr, ey = cym + Math.sin(a) * rr;
@@ -724,32 +1403,60 @@ function drawBook(t) {
   if (bookCam.auto) { bookCam.z += (fitZ() - bookCam.z) * .15; bookCam.x *= .85; bookCam.y *= .85; }
   else if (bookCam.tx !== null) { bookCam.x += (bookCam.tx - bookCam.x) * .1; bookCam.y += (bookCam.ty - bookCam.y) * .1; bookCam.z += (bookCam.tz - bookCam.z) * .1; if (Math.abs(bookCam.tx - bookCam.x) < .3) bookCam.tx = null; }
   const [cx, cy] = bToScreen(0, 0);
-  const gl = ctx.createRadialGradient(cx, cy, 0, cx, cy, bookCam.R * bookCam.z * 1.25); gl.addColorStop(0, B.color + "30"); gl.addColorStop(1, B.color + "00");
-  ctx.fillStyle = gl; ctx.beginPath(); ctx.arc(cx, cy, bookCam.R * bookCam.z * 1.25, 0, 7); ctx.fill();
+  const gl = ctx.createRadialGradient(cx, cy, 0, cx, cy, bookCam.R * bookCam.z * 1.35); gl.addColorStop(0, B.color + "44"); gl.addColorStop(1, B.color + "00");
+  ctx.fillStyle = gl; ctx.beginPath(); ctx.arc(cx, cy, bookCam.R * bookCam.z * 1.35, 0, 7); ctx.fill();
   // reading path
-  ctx.strokeStyle = B.color + "22"; ctx.lineWidth = 1; ctx.beginPath();
+  ctx.strokeStyle = B.color + "44"; ctx.lineWidth = 1.2; ctx.beginPath();
   bookStars.forEach((s, i) => { const [x, y] = bToScreen(s.x, s.y); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke();
   const qc = S.quest && S.quest.type === "concept" ? S.quest.concept : null, part = PARTS.get(B.file);
   const sn = S.epic && S.epic.book === S.book ? sceneNow() : null, scene = sn ? new Set(sn.verses) : null;
   const lmVerse = D.landmarks.map(l => l.verse);
+  let selScreen = null;
   for (const s of bookStars) {
     const [x, y] = bToScreen(s.x, s.y); if (x < -10 || y < -10 || x > W + 10 || y > H + 10) continue;
     const v = part.verses[s.id], sc = soundLinks(s.id).length;
-    let r = 1.8 + Math.min(3, sc * .5), col = sc ? "rgba(185,230,210,.85)" : "rgba(150,165,200,.45)";
+    let r = 2.6 + Math.min(3.5, sc * .6), col = sc ? "rgba(135,235,195,.95)" : "rgba(175,190,225,.62)";
     const l = S.role ? lensOf(s.id, S.role) : null;
-    if (l === "speaks") { col = "#ffffff"; r += 1.2; }
-    if (scene) { if (scene.has(s.id)) { col = "#f3c76a"; r += 1.4; } else col = "rgba(120,135,170,.25)"; }
-    if (S.quest && S.quest.type === "thread" && S.quest.stops.includes(s.id)) { ctx.strokeStyle = S.quest.stops.indexOf(s.id) < S.quest.step ? "#f3c76a" : `rgba(243,199,106,${.55 + .4 * Math.sin(t * 2.5) ** 2})`; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.arc(x, y, r + 6, 0, 7); ctx.stroke(); }
-    if (qc && carries(s.id, qc)) { ctx.strokeStyle = S.quest.found[S.book] === s.id ? "#f3c76a" : `rgba(243,199,106,${.55 + .4 * Math.sin(t * 2.5 + s.x) ** 2})`; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.arc(x, y, r + 4.5, 0, 7); ctx.stroke(); }
-    if (l === "appears" && !scene) { ctx.strokeStyle = "rgba(255,255,255,.35)"; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(x, y, r + 2.5, 0, 7); ctx.stroke(); }
+    if (l === "speaks") { col = "#ffffff"; r += 1.3; }
+    if (scene) { if (scene.has(s.id)) { col = "#f3c76a"; r += 1.5; } else col = "rgba(120,135,170,.28)"; }
+    if (S.quest && S.quest.type === "thread" && S.quest.stops.includes(s.id)) { ctx.strokeStyle = S.quest.stops.indexOf(s.id) < S.quest.step ? "#f3c76a" : `rgba(243,199,106,${.55 + .4 * Math.sin(t * 2.5) ** 2})`; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.arc(x, y, r + 6, 0, 7); ctx.stroke(); }
+    if (qc && carries(s.id, qc)) { ctx.strokeStyle = S.quest.found[S.book] === s.id ? "#f3c76a" : `rgba(243,199,106,${.55 + .4 * Math.sin(t * 2.5 + s.x) ** 2})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(x, y, r + 4.5, 0, 7); ctx.stroke(); }
+    if (l === "appears" && !scene) { ctx.strokeStyle = "rgba(255,255,255,.42)"; ctx.lineWidth = 1.1; ctx.beginPath(); ctx.arc(x, y, r + 2.5, 0, 7); ctx.stroke(); }
     if (lmVerse.includes(s.id)) { ctx.save(); ctx.translate(x, y); ctx.rotate(Math.PI / 4 + t * .5); ctx.strokeStyle = "#f3c76a"; ctx.lineWidth = 1.5; ctx.strokeRect(-8, -8, 16, 16); ctx.restore(); }
     ctx.fillStyle = s.id === S.verse ? "#ffdf9a" : col;
-    ctx.beginPath(); ctx.arc(x, y, s.id === hoverStar || s.id === S.verse ? r + 2 : r, 0, 7); ctx.fill();
-    if (s.id === S.verse) { ctx.strokeStyle = "#ffdf9a"; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(x, y, r + 9 + Math.sin(t * 4) * 2, 0, 7); ctx.stroke(); }
+    ctx.beginPath(); ctx.arc(x, y, s.id === hoverStar || s.id === S.verse ? r + 2.2 : r, 0, 7); ctx.fill();
+    if (s.id === S.verse) { selScreen = [x, y]; ctx.strokeStyle = "#ffdf9a"; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.arc(x, y, r + 9 + Math.sin(t * 4) * 2, 0, 7); ctx.stroke(); }
   }
+  // Draw glowing outgoing link rays from the currently selected verse so its connections are visible on the spiral!
+  if (S.verse && selScreen) {
+    const outBooks = [];
+    const seenB = new Set();
+    for (const l of soundLinks(S.verse).filter(x => !adultL(x.i))) {
+      const o = l.a === S.verse ? l.b : l.a, ob = bookOf(o);
+      if (ob && ob !== S.book && !seenB.has(ob)) { seenB.add(ob); outBooks.push([ob, l.t]); }
+      if (outBooks.length >= 6) break;
+    }
+    const [sx, sy] = selScreen;
+    outBooks.forEach(([ob, lt], idx) => {
+      const ang = -Math.PI * .75 + (outBooks.length > 1 ? idx * (Math.PI * 1.5 / (outBooks.length - 1)) : 0);
+      const dist = Math.min(135, Math.max(75, bookCam.R * bookCam.z * .65));
+      const ex = sx + Math.cos(ang) * dist, ey = sy + Math.sin(ang) * dist;
+      ctx.save();
+      ctx.strokeStyle = "rgba(95,211,162,.65)"; ctx.lineWidth = 1.6; ctx.setLineDash([4, 4]);
+      ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(ex, ey); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = BOOK[ob].color; ctx.beginPath(); ctx.arc(ex, ey, 5.5, 0, 7); ctx.fill();
+      ctx.strokeStyle = "#5fd3a2"; ctx.lineWidth = 1.4; ctx.stroke();
+      ctx.fillStyle = "#d7fff0"; ctx.font = "600 11px " + FONT; ctx.textAlign = "center";
+      ctx.fillText(BOOK[ob].name, ex, ey - 10);
+      ctx.restore();
+    });
+  }
+  const titleX = Math.max(150, Math.min(cx, (W - panelW()) - 150));
+  const titleY = Math.max(topB() + 26, cy - bookCam.R * bookCam.z - 14);
   ctx.textAlign = "center"; ctx.fillStyle = "#fff"; ctx.font = "600 16px Georgia,serif";
-  ctx.fillText(B.name, cx, Math.max(topB() + 14, cy - bookCam.R * bookCam.z - 12));
-  ctx.fillStyle = "rgba(200,210,235,.55)"; ctx.font = "12px " + FONT; ctx.fillText("first verse at the centre · reading order spirals out", cx, Math.max(topB() + 30, cy - bookCam.R * bookCam.z + 4));
+  ctx.fillText(B.name + (B.span ? "  ·  " + B.span : ""), titleX, titleY);
+  ctx.fillStyle = "rgba(200,210,235,.65)"; ctx.font = "12px " + FONT; ctx.fillText("first verse at the centre · reading order spirals out", titleX, titleY + 16);
 }
 
 // ---------- input ----------
@@ -773,7 +1480,7 @@ function zoomBy(f, sx, sy) {
   if (S.view === "book") { bookCam.auto = false; bookCam.tx = null; bookCam.z = Math.max(.25, Math.min(16, bookCam.z * f)); return; }
   cam.tx = null; const [wx, wy] = toWorld(sx, sy); cam.z = Math.max(.25, Math.min(3, cam.z * f)); const [nx, ny] = toWorld(sx, sy); cam.x += wx - nx; cam.y += wy - ny;
 }
-function bookAt(sx, sy) { let best = null, bd = 1e9; for (const B of D.books) { const [x, y] = toScreen(B.x, B.y), d = Math.hypot(x - sx, y - sy); if (d < Math.max(16, B.r * cam.z + 6) && d < bd) { bd = d; best = B.id; } } return best; }
+function bookAt(sx, sy) { let best = null, bd = 1e9; for (const B of D.books) { const [bpx, bpy] = curPos(B), [x, y] = toScreen(bpx, bpy), d = Math.hypot(x - sx, y - sy); if (d < Math.max(16, B.r * cam.z + 6) && d < bd) { bd = d; best = B.id; } } return best; }
 function starAt(sx, sy) { let best = null, bd = 13; for (const s of bookStars) { const [x, y] = bToScreen(s.x, s.y), d = Math.hypot(x - sx, y - sy); if (d < bd) { bd = d; best = s.id; } } return best; }
 function hover(sx, sy) {
   const tip = $("#tip"); let h = null;
@@ -782,7 +1489,7 @@ function hover(sx, sy) {
     hoverBook = bookAt(sx, sy);
     if (hoverBook) {
       const B = BOOK[hoverBook], s = soundBetween(S.book, hoverBook);
-      h = `<b>${esc(B.name)}</b> <span class="ta">${esc(B.ta)}</span><br>${B.verses.toLocaleString()} ${esc(B.unit)} · ${esc(B.groupName)}<br>` +
+      h = `<b>${esc(B.name)}</b> <span class="ta">${esc(B.ta)}</span><br><span style="color:var(--gold2)">${esc(B.span || "")}</span> · ${B.verses.toLocaleString()} ${esc(B.unit)}<br>` +
         (hoverBook === S.book ? "You are here. Click to look inside." : canHop(S.book, hoverBook) ? `<span style="color:var(--sound)">${hoverBook === "tholkappiyam" || S.book === "tholkappiyam" ? "Through the grammar ring" : s + " sound links from here"}: you can hop</span>` : `<span style="color:var(--forced)">No sound link from ${esc(BOOK[S.book].name)}</span>`);
     }
   }
@@ -819,7 +1526,7 @@ function hop(b, opts) {
     const from = S.book;
     S.view = "map"; S.verse = null; focusBook(from, Math.min(cam.z, .8));
     hopAnim = {from, to: b, t: performance.now(), d: 1200, done: () => {
-      S.book = b; S.sel = null; S.hops++; S.trail.push(b); save(); focusBook(b, Math.max(cam.z, .85)); refresh();
+      S.book = b; S.sel = null; S.hops++; S.trail.push(b); recordBookVisit(b); save(); focusBook(b, Math.max(cam.z, .85)); refresh();
       if (!opts.silent) showBookPanel(b, {from});
       res(true);
     }};
@@ -829,37 +1536,75 @@ async function enterBook(b, opts) {
   opts = opts || {};
   await withLoading("Opening " + BOOK[b].name + "…", BOOK[b].file);
   if (b !== S.book) { if (!(await hop(b, {silent: true}))) return; }
-  S.view = "book"; S.sel = null; layoutBook(b); save(); refresh();
+  S.view = "book"; S.sel = null; recordBookVisit(b); layoutBook(b); save(); refresh();
   if (!opts.keepPanel) S.epic && S.epic.book === b ? showScene() : showBookPanel(b);
 }
 function toMap() { S.view = "map"; S.verse = null; focusBook(S.book); showBookPanel(S.book); refresh(); }
 async function goVerse(id) { const b = bookOf(id); if (b !== S.book && !(await hop(b, {silent: true}))) return; await enterBook(b, {keepPanel: true}); await openVerse(id); }
 async function showMeOne() { if (S.view !== "book") await enterBook(S.book, {keepPanel: true}); const ids = conceptVersesHere(S.book); if (ids.length) openVerse(ids[0]); }
 
-// ---------- crossing a link: explain it first ----------
+// ---------- crossing a link: visual concept hook first, with World Graph & Quest Stages always visible ----------
 async function crossing(i, fromId) {
-  if (adultL(i)) { panel(`<div class="kick">A link</div><p class="sub">This link is hidden in family view, because one of its verses or its note is about grown-up matters.</p><div class="row"><button class="btn ghost" type="button" onclick="openVerse('${fromId}')">◀ Back</button></div>`); return; }
+  if (adultL(i)) { panel(`<div class="kick">A link</div><p class="sub">This link is hidden in family view, because one of its verses or its note is about grown-up matters.</p><div class="row"><button class="btn ghost" type="button" onclick="openVerse('${fromId}')">◀ Back</button><button class="btn ghost" type="button" onclick="toggleFamilyFromGame()">Turn family view off</button></div>`); return; }
   S.crossing = {i, fromId};
   const l = LINKS[i], toId = l.a === fromId ? l.b : l.a, fb = bookOf(fromId), tb = bookOf(toId);
+  // Keep the 48-book World Graph visible and framed on BOTH connected books so you literally see the bridge!
+  if (fb !== tb) {
+    S.view = "map";
+    focusPair(fb, tb);
+  }
   await withLoading("Fetching both verses…", BOOK[fb].file); await withLoading("Fetching both verses…", BOOK[tb].file); await withLoading("Fetching the note…", l.f);
   const fv = verse(fromId), tv = verse(toId), rec = linkRecord(l), [tn, td] = TYPES[l.t] || [l.t, ""];
-  const dir = l.a === fromId ? "this verse → that one" : "that verse → this one";
-  let h = `<div class="kick">Crossing a sound link</div><h2>${esc(BOOK[fb].name)} → ${esc(BOOK[tb].name)}</h2>`;
-  h += `<div class="typebox"><b>${esc(tn)}.</b> ${esc(td)} <span style="color:var(--ink3)">(${dir})</span></div>`;
-  h += `<div class="cross"><div class="cside"><div class="kick">From · ${esc(BOOK[fb].name)} · ${esc(fromId)}</div><div class="tamil" lang="ta">${(fv.t || []).slice(0, 2).map(esc).join("<br>")}${(fv.t || []).length > 2 ? " …" : ""}</div><p class="reading">${esc(clip(fv.r, 240))}</p></div>`;
-  h += `<div class="carrow">↓ ${esc(tn.toLowerCase())} ↓</div>`;
-  h += `<div class="cside"><div class="kick">To · ${esc(BOOK[tb].name)} · ${esc(toId)}</div><div class="tamil" lang="ta">${(tv.t || []).slice(0, 2).map(esc).join("<br>")}${(tv.t || []).length > 2 ? " …" : ""}</div><p class="reading">${esc(clip(tv.r, 240))}</p></div></div>`;
-  h += `<h3>Why the graders judged it sound</h3><p class="note">${esc(rec && rec.note ? rec.note : "No note recorded.")}</p>`;
-  h += `<p class="sub" style="font-size:12px">Sound means: ${esc(GRADE_WHY.sound)}</p>`;
-  h += `<div class="row"><button class="btn green" type="button" onclick="cross(${i},'${fromId}')">Cross to ${esc(BOOK[tb].name)} ▶</button><button class="btn ghost" type="button" onclick="openVerse('${fromId}')">Stay here</button></div>`;
+  const graphDir = `In the graph, ${BOOK[bookOf(l.a)].name} (${l.a}) ${tn.toLowerCase()} ${BOOK[bookOf(l.b)].name} (${l.b}).`;
+  const sharedC = (fv.c || []).filter(c => (tv.c || []).includes(c) && D.concepts[c]);
+  const terms = extractBridgeTerms(fv, tv, rec, sharedC);
+  const dy = Math.abs((BOOK[tb].year || 0) - (BOOK[fb].year || 0));
+  const jumpChip = dy >= 150 ? `⏳ ~${Math.round(dy / 50) * 50} yrs` : BOOK[fb].era === BOOK[tb].era ? "⏳ Same era" : "⏳ Neighbouring era";
+  const hookNote = rec && rec.note ? firstSentence(rec.note, 210) : td;
+  const onwardTo = soundLinks(toId).filter(x => x.i !== i && !adultL(x.i)).length;
+
+  let h = detourBannerHtml(fromId) + breadcrumbHtml(fromId);
+  if (S.quest && S.quest.type === "thread") h += questStepperHtml(fromId, toId);
+  h += `<div class="kick">What connects these two verses</div><h2>${esc(BOOK[fb].name)} → ${esc(BOOK[tb].name)}</h2>`;
+  // 1. Instant Visual Hook Box upfront
+  h += `<div class="hook-card">`;
+  h += `<div class="hk-top"><span class="hk-type">${esc(tn)}</span><span class="badge">${esc(jumpChip)} · ${esc(BOOK[fb].span || "")} → ${esc(BOOK[tb].span || "")}</span></div>`;
+  h += `<div class="hk-line">${highlightBoth(hookNote, terms)}</div>`;
+  if (sharedC.length || terms.ta.length) {
+    h += `<div class="hk-words">`;
+    for (const c of sharedC.slice(0, 4)) h += `<span class="hook-pill">${conceptRealmIcon(c, 14)}<span class="ta" lang="ta">${esc(D.concepts[c][0])}</span> · ${esc(D.concepts[c][1].split(";")[0])}</span>`;
+    if (!sharedC.length) for (const w of terms.ta.slice(0, 3)) h += `<span class="hook-pill">✦ <span class="ta" lang="ta">${esc(w)}</span></span>`;
+    h += `</div>`;
+  }
+  h += `</div>`;
+  // 2. Highlighted side-by-side preview snippets (first 2 lines + highlighted gist)
+  const fvTa = (fv.t || []).slice(0, 2).map(line => highlightText(line, terms.ta, "hl")).join("<br>");
+  const tvTa = (tv.t || []).slice(0, 2).map(line => highlightText(line, terms.ta, "hl")).join("<br>");
+  const fvEn = highlightText(clip(fv.r, 150), terms.en, "hl-en");
+  const tvEn = highlightText(clip(tv.r, 150), terms.en, "hl-en");
+  h += `<div class="cross"><div class="cside"><div class="kick">From · ${esc(BOOK[fb].name)} · ${esc(fromId)}</div><div class="tamil" lang="ta">${fvTa}${(fv.t || []).length > 2 ? " …" : ""}</div><p class="reading">${fvEn}</p></div>`;
+  h += `<div class="carrow">↓ ${esc(tn.toLowerCase())} · highlighted words connect them ↓</div>`;
+  h += `<div class="cside"><div class="kick">To · ${esc(BOOK[tb].name)} · ${esc(toId)} ${onwardTo ? `<span class="onward-tag">${onwardTo} onward</span>` : `<span class="onward-tag leaf">End-node</span>`}</div><div class="tamil" lang="ta">${tvTa}${(tv.t || []).length > 2 ? " …" : ""}</div><p class="reading">${tvEn}</p></div></div>`;
+  // Primary CTA right after the hook!
+  h += `<div class="row"><button class="btn green" type="button" onclick="cross(${i},'${fromId}')">Cross to ${esc(BOOK[tb].name)} ▶</button><button class="btn ghost" type="button" onclick="openVerse('${fromId}',{keepMap:true})">Stay here</button></div>`;
+  // 3. Progressive disclosure: expand full verses, full editorial note, 6-era timeline & verification
+  h += `<details class="deep-dive"><summary>Expand full verses, timeline &amp; editorial note</summary>`;
+  h += timeJumpHtml(fb, tb);
+  h += `<div class="typebox"><b>${esc(tn)}.</b> ${esc(td)}<div style="color:var(--ink3);font-size:12px;margin-top:4px">${esc(graphDir)}</div></div>`;
+  h += `<h3>Full editorial note</h3><p class="note">${highlightBoth(rec && rec.note ? rec.note : "No note recorded.", terms)}</p>`;
+  h += `<h3>Full verses</h3><div class="cside" style="margin-top:6px"><div class="kick">${esc(BOOK[fb].name)} · ${esc(fromId)}</div><div class="tamil" lang="ta">${(fv.t || []).map(line => highlightText(line, terms.ta, "hl")).join("<br>")}</div><p class="reading">${highlightText(fv.r || "", terms.en, "hl-en")}</p></div>`;
+  h += `<div class="cside" style="margin-top:8px"><div class="kick">${esc(BOOK[tb].name)} · ${esc(toId)}</div><div class="tamil" lang="ta">${(tv.t || []).map(line => highlightText(line, terms.ta, "hl")).join("<br>")}</div><p class="reading">${highlightText(tv.r || "", terms.en, "hl-en")}</p></div>`;
+  h += `<p class="sub" style="font-size:12px;margin-top:10px"><b>Verified sound:</b> Two independent readers graded this link blind — ${esc(GRADE_WHY.sound)}</p>`;
+  h += `</details>`;
   panel(h); refresh();
 }
 async function cross(i, fromId) {
   S.crossing = null;
   const l = LINKS[i], toId = l.a === fromId ? l.b : l.a, tb = bookOf(toId);
   S.arrival = {from: fromId, link: i};
+  recordCrossing();
   if (tb !== S.book) { if (!(await hop(tb, {silent: true}))) return; }
-  await enterBook(tb, {keepPanel: true}); await openVerse(toId);
+  await openVerse(toId, {keepMap: true});
 }
 
 // ---------- panels ----------
@@ -885,7 +1630,10 @@ async function showBookPanel(b, opts) {
       h += `<div class="arrive" id="howhere"><b>How you got here:</b> ${ls.length} ${ls.length === 1 ? "verse in" : "verses in"} ${esc(fromB.name)} ${ls.length === 1 ? "has" : "have"} a sound link to ${esc(B.name)}. <span class="sub">Loading one…</span></div>`;
     }
   }
-  h += `<div class="head"><div><div class="kick">${esc(B.groupName)}</div><h2>${esc(B.name)} <span class="ta" lang="ta" style="font-size:18px;color:var(--ink2)">${esc(B.ta)}</span></h2><p class="sub">${B.verses.toLocaleString()} ${esc(B.unit)}. ${here ? "<b style='color:#fff'>You are here.</b>" : canHop(S.book, b) ? "<span style='color:var(--sound)'>You can hop here.</span>" : "<span style='color:var(--forced)'>No sound link from where you are.</span>"}</p></div><div class="emb">${GROUP_EMBLEM[B.group] || ""}</div></div>`;
+  h += `<div class="head"><div><div class="kick">${esc(B.groupName)}</div><h2>${esc(B.name)} <span class="ta" lang="ta" style="font-size:18px;color:var(--ink2)">${esc(B.ta)}</span></h2>${B.span ? `<div class="era-pill">⏳ ${esc(B.span)}${B.author ? " · " + esc(B.author) : ""}</div>` : ""}<p class="sub">${B.verses.toLocaleString()} ${esc(B.unit)}. ${here ? "<b style='color:#fff'>You are here.</b>" : canHop(S.book, b) ? "<span style='color:var(--sound)'>You can hop here.</span>" : "<span style='color:var(--forced)'>No sound link from where you are.</span>"}</p></div><div class="emb">${GROUP_EMBLEM[B.group] || ""}</div></div>`;
+  if (B.about) h += `<p class="sub" style="margin-top:8px;color:var(--ink)">${esc(B.about)}</p>`;
+  const lm = D.landmarks.findIndex(l => l.book === b);
+  if (lm < 0 && (B.img || EPIC_IMG[b])) h += `<img class="illo" src="${imgSrc(bookImg(b))}" alt="${esc(B.name)}" loading="lazy" style="margin-top:10px">`;
   h += `<div class="row">`;
   if (here) h += inside ? `<button class="btn ghost" type="button" onclick="toMap()">Back to the map</button>` : `<button class="btn" type="button" onclick="enterBook('${b}')">Look inside</button>`;
   else if (canHop(S.book, b)) h += `<button class="btn green" type="button" onclick="hop('${b}')">Hop here ▶</button>`;
@@ -896,7 +1644,6 @@ async function showBookPanel(b, opts) {
     const rb = D.roleBooks[S.role][b] || [0, 0, 0], r = ROLE[S.role];
     h += `<div class="lens">Through ${esc(r.en.toLowerCase())}'s eyes: <b>${esc(r.en)} is at the centre of ${rb[0].toLocaleString()}</b> ${rb[0] === 1 ? "verse" : "verses"} here and appears in ${rb[1].toLocaleString()} more. ${rb[2].toLocaleString()} turn on your role's concerns.</div>`;
   }
-  const lm = D.landmarks.findIndex(l => l.book === b);
   if (lm >= 0) { const L = D.landmarks[lm]; h += `<h3>Landmark</h3><img class="illo" src="${imgSrc(L.img)}" alt="${esc(L.title)}" loading="lazy"><p class="sub"><b>${esc(L.title)}.</b> ${esc(L.line)}</p>${here && L.verse ? `<div class="row"><button class="btn ghost" type="button" onclick="goVerse('${L.verse}')">Open the landmark verse</button></div>` : ""}`; }
   if (inside) {
     if (S.quest && S.quest.type === "concept") {
@@ -927,33 +1674,69 @@ async function showBookPanel(b, opts) {
     if (el) el.innerHTML = `<b>How you got here:</b> ${ls.length} sound ${ls.length === 1 ? "link joins" : "links join"} ${esc(BOOK[opts.from].name)} and ${esc(B.name)}. For example, ${esc(theirs)} and ${esc(mine)} — <i>${esc(TYPES[l.t][0].toLowerCase())}</i>: ${esc(clip(rec && rec.note, 260))}<div class="row" style="margin-top:8px"><button class="btn green" type="button" onclick="goVerse('${mine}')">Read ${esc(mine)}</button></div>`;
   }
 }
-async function openVerse(id) {
+async function openVerse(id, opts) {
+  opts = opts || {};
   const v = await getVerse(id); if (!v) { toast("That verse is not in the published Atlas."); return; }
   const b = bookOf(id);
-  if (S.view !== "book" || S.book !== b) { if (S.book !== b) { S.book = b; S.trail.push(b); } S.view = "book"; layoutBook(b); }
+  const keepMap = opts.keepMap || (S.quest && S.quest.type === "thread" && S.view === "map");
+  if (S.book !== b) { S.book = b; S.trail.push(b); }
+  if (keepMap) {
+    S.view = "map";
+  } else if (S.view !== "book" || !bookStars.length || bookOf(bookStars[0].id) !== b) {
+    S.view = "book"; layoutBook(b);
+  }
   S.verse = id; S.crossing = null;
-  const st = bookStars.find(x => x.id === id); if (st) { bookCam.auto = false; bookCam.tx = st.x; bookCam.ty = st.y; bookCam.tz = Math.max(bookCam.z, Math.min(2.6, fitZ() * 2.2)); }
+  pushVerseTrail(id);
+  recordVerseDiscovery(id, v);
+  if (S.view === "book") {
+    const st = bookStars.find(x => x.id === id);
+    if (st) { bookCam.auto = false; bookCam.tx = st.x * .35; bookCam.ty = st.y * .35; bookCam.tz = Math.min(1.5, fitZ() * 1.15); }
+  }
   const arr = S.arrival && (LINKS[S.arrival.link].a === id || LINKS[S.arrival.link].b === id) ? S.arrival : null; S.arrival = null;
   onOpenVerse(id);
+  if (S.view === "map") {
+    const nxt = S.quest && S.quest.type === "thread" ? threadNext() : null;
+    if (nxt && bookOf(nxt) !== b) focusPair(b, bookOf(nxt));
+    else focusBook(b, .82);
+  }
   if (adultV(id)) {
     const B0 = BOOK[b];
-    panel(`<div class="kick">${esc(B0.name)} · ${esc(id)}</div><p class="sub" style="margin-top:10px">${HIDDEN}</p><div class="row"><button class="btn ghost" type="button" onclick="${S.epic ? "backToScene()" : `showBookPanel('${b}')`}">◀ Back</button></div>`);
+    panel(detourBannerHtml(id) + `<div class="kick">${esc(B0.name)} · ${esc(id)}</div><p class="sub" style="margin-top:10px">${HIDDEN}</p><div class="row"><button class="btn ghost" type="button" onclick="${S.epic ? "backToScene()" : `showBookPanel('${b}')`}">◀ Back</button><button class="btn ghost" type="button" onclick="toggleFamilyFromGame()">Turn family view off</button></div>`);
     return;
   }
   const B = BOOK[b], lm = D.landmarks.find(l => l.verse === id);
-  let h = "";
-  if (arr) { const l = LINKS[arr.link], rec = linkRecord(l); h += `<div class="arrive"><b>You crossed from ${esc(BOOK[bookOf(arr.from)].name)} · ${esc(arr.from)}</b> by a <i>${esc(TYPES[l.t][0].toLowerCase())}</i> link. ${esc(clip(rec && rec.note, 220))}<div class="row" style="margin-top:8px"><button class="btn ghost" type="button" onclick="crossing(${arr.link},'${id}')">◀ Go back</button></div></div>`; }
+  let h = detourBannerHtml(id) + breadcrumbHtml(id);
+  if (S.quest && S.quest.type === "thread") h += questStepperHtml(id);
+  if (S.epic && S.epic.book === b) {
+    const s = sceneNow();
+    if (s) {
+      const vs = s.verses.filter(vid => !adultV(vid)), vi = vs.indexOf(id);
+      const prevV = vi > 0 ? vs[vi - 1] : null, nextV = vi >= 0 && vi < vs.length - 1 ? vs[vi + 1] : null;
+      h += `<div class="scene-nav-bar"><span class="sn-info">Scene ${S.epic.idx + 1} · verse ${vi >= 0 ? vi + 1 : 1}/${vs.length}</span><button class="btn ghost" type="button" onclick="backToScene()">◀ Scene</button>${prevV ? `<button class="btn ghost" type="button" onclick="openVerse('${prevV}')">◀</button>` : ""}${nextV ? `<button class="btn" type="button" onclick="openVerse('${nextV}')">Next verse ▶</button>` : ""}</div>`;
+    }
+  }
+  // Compute highlight terms if arriving via link or active concept quest/thread
+  let hlTerms = {ta: [], en: []};
+  if (arr) {
+    const l = LINKS[arr.link], rec = linkRecord(l), fv = verse(arr.from);
+    const sharedC = fv ? (fv.c || []).filter(c => (v.c || []).includes(c) && D.concepts[c]) : [];
+    hlTerms = extractBridgeTerms(fv || {}, v, rec, sharedC);
+    const hook = rec && rec.note ? firstSentence(rec.note, 200) : TYPES[l.t][1];
+    h += `<div class="arrive"><b>Crossed from ${esc(BOOK[bookOf(arr.from)].name)} · ${esc(arr.from)}</b> <span class="badge snd" style="margin-left:4px">${esc(TYPES[l.t][0])}</span><div style="margin-top:5px">${highlightBoth(hook, hlTerms)}</div><div class="row" style="margin-top:8px"><button class="btn ghost" type="button" onclick="crossing(${arr.link},'${id}')">◀ Compare both verses</button></div></div>`;
+  } else if (S.quest && S.quest.concept) {
+    hlTerms = extractBridgeTerms({}, v, null, [S.quest.concept]);
+  }
   const tq = S.quest && S.quest.type === "thread" ? S.quest : null, ti = tq ? tq.stops.indexOf(id) : -1;
   if (tq && ti >= 0 && ti < tq.step) {
     const cn = thTa(tq), nextId = tq.stops[ti + 1];
-    h += tq.walk ? `<div class="lens" style="border-color:var(--gold)"><b>✦ Stop ${ti + 1} of ${tq.stops.length} following <span class="ta">${esc(cn)}</span> ${esc(ROLE[tq.role].en.toLowerCase())}</b>. Read what ${esc(ROLE[tq.role].en.toLowerCase())} does or says here.`
-      : `<div class="lens" style="border-color:var(--gold)"><b>✦ Stop ${ti + 1} of ${tq.stops.length} on your thread of <span class="ta">${esc(cn)}</span></b> (${esc(thGloss(tq))}). Read how this verse holds it.`;
-    if (nextId) { const l = LINKS[tq.links[ti]]; h += `<br>Next, it links to <b>${esc(BOOK[bookOf(nextId)].name)}</b>: <i>${esc(TYPES[l.t][0].toLowerCase())}</i>.<div class="row" style="margin-top:8px"><button class="btn green" type="button" onclick="crossing(${l.i},'${id}')">See the link ▶</button></div>`; }
-    else h += `<br>This is the last stop.`;
+    h += tq.walk ? `<div class="lens" style="border-color:var(--gold)"><b>✦ Stage ${ti + 1} of ${tq.stops.length} following <span class="ta">${esc(cn)}</span> ${esc(ROLE[tq.role].en.toLowerCase())}</b>. Read what ${esc(ROLE[tq.role].en.toLowerCase())} does or says here.`
+      : `<div class="lens" style="border-color:var(--gold)"><b>✦ Stage ${ti + 1} of ${tq.stops.length} on your thread of <span class="ta">${esc(cn)}</span></b> (${esc(thGloss(tq))}). Read how this verse holds it.`;
+    if (nextId) { const l = LINKS[tq.links[ti]]; h += `<br>Next, it links to <b>${esc(BOOK[bookOf(nextId)].name)}</b> (${esc(BOOK[bookOf(nextId)].span || "")}): <i>${esc(TYPES[l.t][0].toLowerCase())}</i>.<div class="row" style="margin-top:8px"><button class="btn green" type="button" onclick="crossing(${l.i},'${id}')">See the link ▶</button></div>`; }
+    else h += `<br>This is the final stage! <div class="row" style="margin-top:8px"><button class="btn" type="button" onclick="showComplete()">View Quest Chronicle ✦</button></div>`;
     h += `</div>`;
   }
   if (lm) h += `<div class="kick">Landmark · ${esc(lm.title)}</div><img class="illo" src="${imgSrc(lm.img)}" alt="${esc(lm.title)}">`;
-  h += `<div class="head"><div class="kick">${esc(B.name)} · ${esc(id)}<br><span style="color:var(--ink3)">${esc(B.groupName)}${v.ch && PARTS.get(B.file).chapters[v.ch] ? " · " : ""}</span><span class="ta" lang="ta" style="color:var(--ink3);text-transform:none;letter-spacing:0">${v.ch && PARTS.get(B.file).chapters[v.ch] ? esc(PARTS.get(B.file).chapters[v.ch].title) : ""}</span></div><div class="emb" style="width:64px;height:64px;justify-self:end">${lm ? "" : GROUP_EMBLEM[B.group] || ""}</div></div>`;
+  h += `<div class="head"><div><div class="kick">${esc(B.name)} · ${esc(id)}<br><span style="color:var(--ink3)">${esc(B.groupName)}${v.ch && PARTS.get(B.file).chapters[v.ch] ? " · " : ""}</span><span class="ta" lang="ta" style="color:var(--ink3);text-transform:none;letter-spacing:0">${v.ch && PARTS.get(B.file).chapters[v.ch] ? esc(PARTS.get(B.file).chapters[v.ch].title) : ""}</span></div>${B.span ? `<div class="era-pill">⏳ ${esc(B.span)}${B.author ? " · " + esc(B.author) : ""}</div>` : ""}</div><div class="emb" style="width:64px;height:64px;justify-self:end">${lm ? "" : GROUP_EMBLEM[B.group] || ""}</div></div>`;
   if (v.who) h += `<p class="sub ta" lang="ta">${esc(v.who)}</p>`;
   const badges = [];
   if (S.role) { const l = lensOf(id, S.role); if (l === "speaks") badges.push(`<span class="badge lensb">${esc(ROLE[S.role].en)} at the centre</span>`); else if (l === "appears") badges.push(`<span class="badge lensb">${esc(ROLE[S.role].en)} appears</span>`); }
@@ -961,8 +1744,9 @@ async function openVerse(id) {
   if (v.x) badges.push(`<span class="badge flag" title="Readers disagreed about this verse">contested reading</span>`);
   if (v.u) badges.push(`<span class="badge flag" title="The reading is uncertain">uncertain</span>`);
   if (v.f) badges.push(`<span class="badge flag" title="The source text may be damaged here">text flagged</span>`);
-  if (badges.length) h += `<div class="badges">${badges.join("")}</div>`;
-  h += `<div class="tamil" lang="ta">${(v.t || []).map(esc).join("<br>")}</div><p class="reading">${esc(v.r)}</p>`;
+  const realmBadges = verseRealmBadgesHtml(v);
+  if (badges.length || realmBadges) h += `<div class="badges">${realmBadges}${badges.join("")}</div>`;
+  h += `<div class="tamil" lang="ta">${(v.t || []).map(line => highlightText(line, hlTerms.ta, "hl")).join("<br>")}</div><p class="reading">${highlightText(v.r || "", hlTerms.en, "hl-en")}</p>`;
   if (v.n) h += `<details><summary>The graph's note</summary><p>${esc(v.n)}</p></details>`;
   if (S.role) h += `<div class="lens">${lensSentence(id)}</div>`;
   const allLs = (LINKS_OF.get(id) || []).map(i => LINKS[i]), ls = allLs.filter(l => !adultL(l.i)), hiddenLs = allLs.length - ls.length, order = {sound: 0, weak: 1, forced: 2, wrong: 3};
@@ -972,12 +1756,16 @@ async function openVerse(id) {
   if (ls.length) {
     h += `<div class="links">` + ls.map(l => {
       const o = l.a === id ? l.b : l.a, ob = BOOK[bookOf(o)], tn = (TYPES[l.t] || [l.t])[0];
-      if (l.g === "sound") return `<div class="link sound"><div><div class="who">${esc(ob.name)} · ${esc(o)}</div><div class="what">${esc(tn)}</div></div><button class="go" type="button" onclick="crossing(${l.i},'${id}')">See the link ▶</button></div>`;
+      if (l.g === "sound") {
+        const onward = soundLinks(o).filter(x => x.i !== l.i && !adultL(x.i)).length;
+        const degTag = onward > 0 ? `<span class="onward-tag">${onward} onward</span>` : `<span class="onward-tag leaf">End-node</span>`;
+        return `<div class="link sound"><div><div class="who">${esc(ob.name)} · ${esc(o)}${degTag}</div><div class="what">${esc(tn)} · ${esc(ob.span || "")}</div></div><button class="go" type="button" onclick="crossing(${l.i},'${id}')">See hook ▶</button></div>`;
+      }
       return `<div class="link"><div><div class="who">${esc(ob.name)} · ${esc(o)}</div><div class="what">${esc(tn)} · graded ${esc(l.g)}</div></div><button class="lock g-${l.g}" type="button" onclick="whyLocked(${l.i},this)">🔒 why?</button></div>`;
     }).join("") + `</div>`;
   } else h += `<p class="sub">No graded links leave this verse. Go back to the book to pick another.</p>`;
-  if ((v.c || []).length) h += `<h3>Concepts · tap one to quest for it</h3><div class="concepts">${v.c.map(c => `<button class="cchip ${S.quest && S.quest.concept === c ? "on" : ""}" type="button" title="${esc(D.concepts[c] ? D.concepts[c][1] : c)}" onclick="askQuest('${c}')"><span class="ta" lang="ta">${esc(D.concepts[c] ? D.concepts[c][0] : c)}</span>${esc(D.concepts[c] ? D.concepts[c][1].split(";")[0] : "")}</button>`).join("")}</div>`;
-  h += `<div class="row">${S.epic ? `<button class="btn ghost" type="button" onclick="backToScene()">◀ Back to the scene</button>` : `<button class="btn ghost" type="button" onclick="showBookPanel('${b}')">◀ ${esc(B.name)}</button>`}</div>`;
+  if ((v.c || []).length) h += `<h3>Concepts · tap one to quest for it</h3><div class="concepts">${v.c.map(c => `<button class="cchip ${S.quest && S.quest.concept === c ? "on" : ""}" type="button" title="${esc(D.concepts[c] ? D.concepts[c][1] : c)}" onclick="askQuest('${c}')">${conceptRealmIcon(c, 15)}<span class="ta" lang="ta">${esc(D.concepts[c] ? D.concepts[c][0] : c)}</span>${esc(D.concepts[c] ? D.concepts[c][1].split(";")[0] : "")}</button>`).join("")}</div>`;
+  h += `<div class="row">${S.epic ? `<button class="btn ghost" type="button" onclick="backToScene()">◀ Back to the scene</button>` : `<button class="btn ghost" type="button" onclick="showBookPanel('${b}')">◀ ${esc(B.name)}</button>`}<button class="btn ghost" type="button" onclick="showStart()">⌂ Home</button></div>`;
   panel(h);
 }
 async function whyLocked(i, btn) {
@@ -997,23 +1785,35 @@ function showQuestPanel() {
   let h = "";
   if (S.quest.type === "thread") {
     const q = S.quest, who = q.role ? ROLE[q.role].en.toLowerCase() : "";
+    const artImg = q.walk ? (ROLE[q.role].img || "02_kinship_giving.jpg") : conceptImg(q.concept);
+    const cat = !q.walk && D.concepts[q.concept] && D.concepts[q.concept][2];
+    const tax = cat && D.taxCats && D.taxCats[cat];
     h += `<div class="kick">${q.walk ? "Your journey" : "Your thread"}${q.role ? " · " + esc(who) : q.traveller ? " · as a traveller" : ""}</div><h2><span class="ta" lang="ta">${esc(thTa(q))}</span>${q.walk ? " " + esc(ROLE[q.role].en) : ""}</h2><p class="sub">${esc(q.walk ? thGloss(q) : D.concepts[q.concept][1])}</p>`;
+    h += `<img class="illo" src="${imgSrc(artImg)}" alt="${esc(thTa(q))}">`;
+    if (tax) h += `<div class="era-pill">${realmIcon(cat, 15)}Concept realm: <span class="ta" lang="ta">${esc(tax[0])}</span> · ${esc(tax[1])}</div>`;
+    if (!q.walk) h += conceptEraBarsHtml(q.concept);
     h += `<div class="meter"><i style="width:${100 * q.step / q.stops.length}%"></i></div>`;
-    h += `<p class="sub">${q.stops.length} verses in ${q.stops.length} books, ${q.walk ? `each with ${esc(who)} in it` : q.role ? `each carrying this concept with ${esc(who)} in it` : "each carrying this concept"}, each joined to the next by a link two readers graded sound. Read a verse, see why it links to the next, cross, and read on.</p>`;
+    h += questStepperHtml(S.verse);
+    h += `<p class="sub">${q.stops.length} stages across ${q.stops.length} books, ${q.walk ? `each with ${esc(who)} in it` : q.role ? `each carrying this concept with ${esc(who)} in it` : "each carrying this concept"}, joined by links two readers graded sound. Read a verse, see the highlighted bridge, cross, and advance.</p>`;
     if (q.traveller) h += `<div class="lens">${esc(ROLE[S.role].en)} is not in a chain of verses about this concept, so this thread is walked as a traveller. For a thread that keeps ${esc(ROLE[S.role].en.toLowerCase())} at every stop, pick one from ${esc(ROLE[S.role].en.toLowerCase())}'s journeys.<div class="row" style="margin-top:8px"><button class="btn ghost" type="button" onclick="pickRole('${S.role}')">${esc(ROLE[S.role].en)}'s journeys</button></div></div>`;
-    h += `<h3>The route</h3><div class="vlist">`;
+    h += `<h3>Stages of this quest</h3><div class="vlist">`;
     q.stops.forEach((id, i) => {
       const b = BOOK[bookOf(id)], done = i < q.step, cur = i === q.step, l = i > 0 ? LINKS[q.links[i - 1]] : null;
       if (l) h += `<div class="carrow" style="text-align:left;padding-left:12px;color:${i <= q.step ? "var(--sound)" : "var(--ink3)"}">↓ ${esc(TYPES[l.t][0].toLowerCase())}</div>`;
       const lens = S.role ? lensOf(id, S.role) : null;
-      h += `<div class="vitem ${cur ? "gold" : ""}" style="${done ? "" : cur ? "" : "opacity:.55"}"><span class="id">Stop ${i + 1} · ${esc(b.name)} · ${esc(id)}${done ? " · ✦ read" : cur ? " · next" : ""}${lens === "speaks" ? " · " + esc(ROLE[S.role].en.toLowerCase()) + " at the centre" : lens === "appears" ? " · " + esc(ROLE[S.role].en.toLowerCase()) + " appears" : ""}</span><span class="ta" lang="ta">${done || cur ? esc(((verse(id) || {}).t || [])[0] || "") : ""}</span></div>`;
+      const canClick = done || cur;
+      h += `<button class="vitem ${cur ? "gold" : ""}" type="button" ${canClick ? `onclick="jumpThreadStop(${i})"` : "disabled"} style="${done ? "" : cur ? "" : "opacity:.55"}"><span class="id">Stage ${i + 1} · ${esc(b.name)} (${esc(b.span || "")}) · ${esc(id)}${done ? " · ✓ complete" : cur ? " · ● current" : " · ○ upcoming"}${lens === "speaks" ? " · ★ " + esc(ROLE[S.role].en.toLowerCase()) + " at centre" : lens === "appears" ? " · " + esc(ROLE[S.role].en.toLowerCase()) + " appears" : ""}</span><span class="ta" lang="ta">${done || cur ? esc(((verse(id) || {}).t || [])[0] || "") : ""}</span></button>`;
     });
-    h += `</div><div class="row">${q.step === 0 ? `<button class="btn" type="button" onclick="readStop()">Read stop 1</button>` : `<button class="btn" type="button" onclick="${S.verse === threadPrev() ? "seeThreadLink()" : "readStop()"}">Continue</button>`}</div>`;
+    h += `</div><div class="row">${q.step === 0 ? `<button class="btn" type="button" onclick="readStop()">Start Stage 1 ▶</button>` : `<button class="btn" type="button" onclick="${S.verse === threadPrev() ? "seeThreadLink()" : "readStop()"}">Continue ▶</button>`}</div>`;
     panel(h); return;
   }
   if (S.quest.type === "concept") {
     const c = S.quest.concept, n = Object.keys(S.quest.found).length;
+    const cat = D.concepts[c] && D.concepts[c][2], tax = cat && D.taxCats && D.taxCats[cat];
     h += `<div class="kick">Your quest</div><h2><span class="ta" lang="ta">${esc(D.concepts[c][0])}</span></h2><p class="sub">${esc(D.concepts[c][1])}</p>`;
+    h += `<img class="illo" src="${imgSrc(conceptImg(c))}" alt="${esc(D.concepts[c][0])}">`;
+    if (tax) h += `<div class="era-pill">${realmIcon(cat, 15)}Concept realm: <span class="ta" lang="ta">${esc(tax[0])}</span> · ${esc(tax[1])}</div>`;
+    h += conceptEraBarsHtml(c);
     h += `<div class="meter"><i style="width:${100 * n / S.quest.goal}%"></i></div><p class="sub">${n} of ${S.quest.goal} books. Find a verse that carries it in ${S.quest.goal} different books.</p>`;
     h += `<h3>How to play</h3><p class="sub">1. Gold rings on the map mark books that hold the concept.<br>2. Hop along green lines (sound links) to reach them. The guide at the top always shows the next hop.<br>3. Inside a book, open a verse with a gold ring. ${S.role ? "White stars have your role at their centre: finds like that are marked on your record." : ""}<br>4. From any verse, <b>See the link</b> explains a connection before you cross it.</p>`;
     const found = Object.entries(S.quest.found);
@@ -1035,7 +1835,7 @@ async function finishGrammar() {
 }
 function finishEpic() {
   const B = BOOK[S.epic.book], n = epicScenes(S.epic.book).length;
-  openOverlay(`<div class="kick">Journey complete</div><div class="emb bigemb">${GROUP_EMBLEM[B.group]}</div><h1 style="font-size:clamp(32px,5vw,52px)">${esc(B.name)} <span class="ta" lang="ta">${esc(B.ta)}</span></h1><p class="lede">You walked all ${n} scenes. ${EPICS.filter(e => e !== S.epic.book).length} more great epics wait, each with its own links out into the corpus.</p><div class="row"><button class="btn" type="button" onclick="showEpics()">Another epic</button><button class="btn ghost" type="button" onclick="leaveEpic();closeOverlay()">Keep exploring ${esc(B.name)}</button></div>`);
+  openOverlay(`<div class="kick">Journey complete · ${esc(B.span || "")}</div><div class="role-hero-banner"><img src="${imgSrc(bookImg(B.id))}" alt="${esc(B.name)}"></div><h1 style="font-size:clamp(32px,5vw,52px)">${esc(B.name)} <span class="ta" lang="ta">${esc(B.ta)}</span></h1><p class="lede">You walked all ${n} scenes. ${EPICS.filter(e => e !== S.epic.book).length} more great epics wait, each with its own links out into the corpus.</p><div class="row"><button class="btn" type="button" onclick="showEpics()">Another epic</button><button class="btn ghost" type="button" onclick="leaveEpic();closeOverlay()">Keep exploring ${esc(B.name)}</button></div>`);
 }
 
 // ---------- overlays ----------
@@ -1043,44 +1843,60 @@ function openOverlay(html) { $("#toast").innerHTML = ""; const o = $("#overlay")
 function closeOverlay() { $("#overlay").classList.remove("on"); }
 function roleCard(r) {
   const rb = Object.values(D.roleBooks[r.id]), sp = rb.reduce((a, x) => a + x[0], 0), ap = rb.reduce((a, x) => a + x[1], 0), nb = rb.filter(x => x[0] || x[1]).length;
-  return `<button class="role" type="button" onclick="pickRole('${r.id}')"><span class="emb">${ROLE_EMBLEM[r.id] || ""}</span><span class="em" lang="ta">${esc(r.ta)}</span><span class="nm">${esc(r.en)}</span><span class="bl">${esc(r.blurb)}</span><span class="st">${sp > 10 ? `At the centre of ${sp.toLocaleString()} verses · ` : ""}appears in ${ap.toLocaleString()} · ${nb} books</span></button>`;
+  return `<button class="role" type="button" onclick="pickRole('${r.id}')"><div class="role-banner"><img src="${imgSrc(r.img || "01_landscape_heart.jpg")}" alt="${esc(r.en)}" loading="lazy"><span class="emb">${ROLE_EMBLEM[r.id] || ""}</span></div><div class="role-body"><span class="em" lang="ta">${esc(r.ta)}</span><span class="nm">${esc(r.en)}</span><span class="bl">${esc(r.blurb)}</span><span class="st">${sp > 10 ? `At the centre of ${sp.toLocaleString()} verses · ` : ""}appears in ${ap.toLocaleString()} · ${nb} books</span></div></button>`;
 }
 function epicCard(b) {
-  const B = BOOK[b], art = motifFor(b === "silappathikaram" ? "anklet" : b === "manimekalai" ? "bowl" : b === "civaka_cintamani" ? "wedding" : b === "valayapathi" ? "release" : "teaching");
-  const note = B.verses < 100 ? `Only ${B.verses} verses survive, as fragments quoted in later works.` : `${B.verses.toLocaleString()} ${esc(B.unit)}.`;
-  return `<button class="qc feat" type="button" onclick="startEpic('${b}')"><div class="art">${art}</div><div class="ta" lang="ta">${esc(B.ta)}</div><div class="en">${esc(B.name)}</div><div class="n">${note}</div></button>`;
+  const B = BOOK[b];
+  const note = B.verses < 100 ? `Only ${B.verses} verses survive as fragments.` : `${B.verses.toLocaleString()} ${esc(B.unit)}.`;
+  return `<button class="qc feat" type="button" onclick="startEpic('${b}')"><div class="art"><img src="${imgSrc(bookImg(b))}" alt="${esc(B.name)}" loading="lazy"></div><div class="ta" lang="ta">${esc(B.ta)}</div><div class="en">${esc(B.name)}</div><div class="n" style="color:var(--gold2)">${esc(B.span || "")}${B.author ? " · " + esc(B.author) : ""}</div><div class="n">${note}</div></button>`;
 }
 function showEpics() {
-  openOverlay(`<button class="back" type="button" onclick="showStart()">← Back</button><div class="kick">Journeys</div><h1 style="font-size:clamp(32px,5vw,52px)">The five great epics <span class="ta" lang="ta">ஐம்பெருங்காப்பியங்கள்</span></h1>
-  <p class="lede">Walk each epic scene by scene. Every scene shows the graph's own summary, its verses lit on the map, and the sound links that carry it out to other books.</p>
+  openOverlay(`<button class="back" type="button" onclick="showStart()">← Back</button><div class="kick">Journeys · c. 5th – 10th c. CE</div><h1 style="font-size:clamp(32px,5vw,52px)">The five great epics <span class="ta" lang="ta">ஐம்பெருங்காப்பியங்கள்</span></h1>
+  <p class="lede">Walk each epic scene by scene. Every scene shows the graph's own summary, its verses lit on the map, its historical era, and the sound links that carry it out to other books.</p>
   <div class="quests">${EPICS.map(epicCard).join("")}</div>`);
 }
 function showStart() {
-  const t = D.totals;
-  openOverlay(`<div class="kick">Tamil Corpus Atlas · a game</div><h1>Payanam<span class="ta" lang="ta">பயணம்</span></h1>
-  <p class="lede">${t.books} books, ${t.verses.toLocaleString()} verses and ${t.sound.toLocaleString()} links that independent graders judged sound. Choose who you are, then a journey. You can only travel along sound links, and every crossing explains itself before you take it. ${FAMILY ? "Family view is on." : ""}</p>
-  <h2>Journeys</h2>
-  <div class="quests"><button class="qc feat" type="button" onclick="showEpics()"><div class="art">${motifFor("anklet")}</div><div class="en" style="font-weight:600;color:var(--gold2)">The five great epics</div><div class="ta" lang="ta" style="font-size:16px">ஐம்பெருங்காப்பியங்கள்</div><div class="n">Scene by scene, with links out</div></button>
-  <button class="qc feat" type="button" onclick="startTour()"><div class="art"><img src="${imgSrc("01_landscape_heart.jpg")}" alt="" style="width:100%;height:100%;object-fit:cover"></div><div class="en" style="font-weight:600;color:var(--gold2)">The grand tour</div><div class="en">Eight illustrated landmarks</div><div class="n">From a Kuruntokai waterfall to the grammar ring</div></button></div>
-  <h2>Or take a role, and quest for a concept</h2>
+  const t = D.totals, cN = Object.keys(P.concepts).length;
+  openOverlay(`<div class="kick">Tamil Corpus Atlas · a playable graph</div><h1>${esc(APP_NAME.en)}<span class="ta" lang="ta">${esc(APP_NAME.ta)}</span></h1>
+  <p class="lede">${t.books} books across 2,000 years, ${t.verses.toLocaleString()} verses, and ${t.sound.toLocaleString()} links that independent graders judged sound. Travel along verified sound links, explore the timeline, or walk the five great epics scene by scene. ${FAMILY ? "Family view is on." : ""}</p>
+  <div class="row" style="margin-top:12px">
+    <button class="btn ghost" type="button" onclick="showPassport()">✦ Explorer Passport · ${P.books.length}/${t.books} books · ${cN} concepts</button>
+    ${store.get("picked", false) ? `<button class="btn ghost" type="button" onclick="closeOverlay()">↩ Return to map</button>` : ""}
+  </div>
+  <h2>Featured journeys</h2>
+  <div class="quests"><button class="qc feat" type="button" onclick="showEpics()"><div class="art"><img src="${imgSrc("epic_silappathikaram.jpg")}" alt="The five great epics"></div><div class="en" style="font-weight:600;color:var(--gold2)">The five great epics</div><div class="ta" lang="ta" style="font-size:16px">ஐம்பெருங்காப்பியங்கள்</div><div class="n">Key scenes &amp; full scenes across Silappathikaram, Manimekalai, Civaka Cintamani, Valayapathi &amp; Kundalakesi</div></button>
+  <button class="qc feat" type="button" onclick="startTour()"><div class="art"><img src="${imgSrc("01_landscape_heart.jpg")}" alt="The grand tour"></div><div class="en" style="font-weight:600;color:var(--gold2)">The grand tour</div><div class="en">Eight illustrated landmarks</div><div class="n">From a Sangam Kuruntokai waterfall to the Tholkappiyam grammar ring</div></button>
+  <button class="qc feat" type="button" onclick="closeOverlay();setMapLayout('timeline');showBookPanel(S.book)"><div class="art"><img src="${imgSrc("08_grammar_astrolabe.jpg")}" alt="2,000-year timeline"></div><div class="en" style="font-weight:600;color:var(--gold2)">Explore the 2,000-year timeline</div><div class="en">Six eras · 48 books</div><div class="n">See all 48 books arranged from Sangam to Bharathiyar, with bridges jumping across centuries</div></button></div>
+  <h2>Or step into a character's world, and follow a quest across centuries</h2>
   <div class="roles">${D.roles.map(roleCard).join("")}</div>
-  <p class="small">Roles are read from the graph's own reading of each verse: a role is <i>at the centre</i> when the reading opens with that person, speaking or acting ("The woman tells her friend…", "The king rises from sleep…"), and <i>appears</i> when the reading names it. It is a quick reading of the readings, not a hand count, so a few verses will be mis-sorted.</p>
-  <div class="row"><button class="btn ghost" type="button" onclick="pickRole(null)">Quest without a role</button>${store.get("picked", false) ? `<button class="btn ghost" type="button" onclick="closeOverlay()">Back to the map</button>` : ""}</div>`);
+  <p class="small">Roles are read from the graph's own reading of each verse: a role is <i>at the centre</i> when the reading opens with that person, speaking or acting ("The woman tells her friend…", "The king rises from sleep…"), and <i>appears</i> when the reading names it. Artwork is imagined, not historical; all readings, concepts, and link grades come strictly from the Atlas.</p>
+  <div class="row"><button class="btn ghost" type="button" onclick="pickRole(null)">Quest without a role</button>${store.get("picked", false) ? `<button class="btn ghost" type="button" onclick="closeOverlay()">Back to the map</button>` : ""}</div>
+  <hr class="fut-divider">
+  <h2 style="margin-top:0;color:var(--fut)">Standalone reflection · imagined extrapolation (கற்பனை)</h2>
+  <button class="fut-tile" type="button" onclick="showFuture2526()" style="margin-top:12px">
+    <div class="fut-tile-art"><img src="${imgSrc("future_hero.jpg")}" alt="2526 futuristic horizon" loading="lazy"></div>
+    <div>
+      <span class="fut-pill">2026 → 2526 · Standalone · Unlinked to Classical Graph</span>
+      <div style="font:600 22px/1.25 var(--serif);color:#fff;margin-top:8px">The Next 500 Years · <span class="ta" lang="ta" style="color:var(--fut)">நிலைக்குறள்</span></div>
+      <div class="sub" style="margin-top:6px">A quiet space of its own to ponder what humans should hold onto over the next 500 years: 10 newly written 2026 kural venba couplets, futuristic illustrations, live <span class="ta">நேர் · நிரை</span> metre scansion, and 2526 dilemmas.</div>
+    </div>
+    <span class="btn" style="border-color:var(--fut);background:rgba(103,232,249,.16);color:#e0faff">Ponder 2526 ▶</span>
+  </button>`);
 }
 function pickRole(id) {
-  S.role = id; store.set("picked", true); save(); refresh();
+  S.role = id; store.set("picked", true); if (id) recordRolePlay(id); save(); refresh();
   const r = id ? ROLE[id] : null, rt = r ? D.roleThreads[id] || {} : {};
   // a role offers only threads that keep the role at every stop, longest first, its own concepts breaking ties
   const walkKey = r && D.roleWalks[id] ? D.roleWalks[id][0].join() : "";
   const cs = r ? Object.keys(rt).filter(c => !(FAMILY && ADCON.has(c)) && rt[c][0].join() !== walkKey).sort((x, y) => rt[y][0].length - rt[x][0].length || r.concepts.includes(y) - r.concepts.includes(x)).slice(0, 8)
     : ["aram", "anbu", "kaamam", "eegai", "arivu", "nilaiyaamai", "arul", "selvam"].filter(c => D.conceptBooks[c]);
   const who = r ? r.en.toLowerCase() : "", walk = r && D.roleWalks[id];
-  const qc = (walk ? `<button class="qc feat" type="button" onclick="startWalk()"><div class="ta" lang="ta">${esc(r.ta)}</div><div class="en">Follow ${esc(who)} from book to book</div><div class="n">${walk[0].length} books, ${esc(who)} in every verse</div></button>` : "")
-    + cs.map(c => { const bk = D.conceptBooks[c] || {}, n = Object.values(bk).reduce((a, x) => a + x, 0); return `<button class="qc" type="button" onclick="startConceptQuest('${c}')"><div class="ta" lang="ta">${esc(D.concepts[c][0])}</div><div class="en">${esc(D.concepts[c][1])}</div><div class="n">${r ? `A thread of ${rt[c][0].length} books, ${esc(who)} in every stop` : `${n.toLocaleString()} verses · ${Object.keys(bk).length} books`}</div></button>`; }).join("");
-  openOverlay(`<button class="back" type="button" onclick="showStart()">← Roles and journeys</button>
-  ${r ? `<div class="emb bigemb">${ROLE_EMBLEM[r.id] || ""}</div>` : ""}<div class="kick">${r ? `You are ${esc(r.en.toLowerCase())}` : "No role"}</div>
+  const qc = (walk ? `<button class="qc feat" type="button" onclick="startWalk()"><div class="ta" lang="ta">${esc(r.ta)}</div><div class="en">Follow ${esc(who)} from book to book</div><div class="n">${walk[0].length} stages · ${walk[0].length} books, ${esc(who)} in every verse</div></button>` : "")
+    + cs.map(c => { const bk = D.conceptBooks[c] || {}, n = Object.values(bk).reduce((a, x) => a + x, 0), cat = D.concepts[c][2], tax = cat && D.taxCats && D.taxCats[cat]; return `<button class="qc" type="button" onclick="startConceptQuest('${c}')"><div class="ta" lang="ta">${esc(D.concepts[c][0])}</div><div class="en">${esc(D.concepts[c][1])}</div>${tax ? `<div class="n" style="color:var(--gold2)">${esc(tax[1])}</div>` : ""}<div class="n">${r ? `${rt[c][0].length} stages across ${rt[c][0].length} books, ${esc(who)} in every stop` : `${n.toLocaleString()} verses · ${Object.keys(bk).length} books`}</div></button>`; }).join("");
+  openOverlay(`<button class="back" type="button" onclick="showStart()">← Home · roles &amp; journeys</button>
+  ${r && r.img ? `<div class="role-hero-banner"><img src="${imgSrc(r.img)}" alt="${esc(r.en)}"></div>` : ""}<div class="kick">${r ? `You are ${esc(r.en.toLowerCase())}` : "No role"}</div>
   <h1 style="font-size:clamp(32px,5vw,48px)">${r ? `<span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(r.ta)}</span> ${esc(r.en)}` : "A traveller"}</h1>
-  <p class="lede">${r ? esc(r.blurb) + " " : ""}${r ? `Each journey here keeps ${esc(who)} in every verse you stop at, book to book along sound links.` : "Pick a concept. You'll follow it verse to verse through up to seven books, along sound links."}</p>
+  <p class="lede">${r ? esc(r.blurb) + " " : ""}${r ? `Each quest here lays out stages from book to book along verified sound links, keeping ${esc(who)} present at every stop.` : "Pick a concept. You'll follow it verse to verse through up to seven books, along sound links."}</p>
   <div class="quests">${qc}</div>
   <p class="small" style="margin-top:18px">Or search every concept in the graph${r ? `. Where ${esc(who)} is not in a chain of verses about it, you walk it as a traveller` : ""}:</p>
   <input class="search" type="search" placeholder="e.g. rain, friendship, நட்பு" autocomplete="off" oninput="conceptSearch(this.value)"><div class="quests" id="cres"></div>
@@ -1094,39 +1910,182 @@ function conceptSearch(q) {
 }
 function showComplete() {
   if (!S.quest) return;
-  let h = `<div class="kick">Quest complete</div>`;
+  let h = `<div class="kick">Quest Chronicle · Complete</div>`;
   if (S.quest.type === "thread") {
     const q = S.quest;
-    h += `<h1 style="font-size:clamp(32px,5vw,52px)">${q.walk ? "Following" : "A thread of"} <span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(thTa(q))}</span>${q.walk ? " " + esc(ROLE[q.role].en) : ""}</h1>`;
-    h += `<p class="lede">${esc(q.walk ? ROLE[q.role].en : thGloss(q))}, followed through ${q.stops.length} books, verse to verse, over links two readers graded sound.${S.role && Object.keys(q.voiced).length ? ` ${Object.keys(q.voiced).length} of the stops ${Object.keys(q.voiced).length === 1 ? "has" : "have"} ${esc(ROLE[S.role].en.toLowerCase())} at the centre.` : ""}</p><div class="found" style="margin-top:20px">`;
+    const stopBooks = q.stops.map(id => BOOK[bookOf(id)]);
+    const years = stopBooks.map(b => b.year || 0), minY = Math.min(...years), maxY = Math.max(...years);
+    const eraSet = [...new Set(stopBooks.map(b => b.era))].sort((a, b) => a - b);
+    const spanText = (maxY - minY) >= 150 ? `~${Math.round((maxY - minY) / 50) * 50} years across ${eraSet.length} historical ${eraSet.length === 1 ? "era" : "eras"}` : `${eraSet.length} historical ${eraSet.length === 1 ? "era" : "eras"}`;
+    const arcConcepts = new Set();
+    for (const id of q.stops) for (const c of ((verse(id) || {}).c || [])) if (D.concepts[c]) arcConcepts.add(c);
+    h += `<h1 style="font-size:clamp(32px,5vw,52px)">${q.walk ? "Arc of" : "Thread of"} <span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(thTa(q))}</span>${q.walk ? " " + esc(ROLE[q.role].en) : ""}</h1>`;
+    h += `<p class="lede">${esc(q.walk ? ROLE[q.role].en : thGloss(q))}, traversed across ${q.stops.length} books (${spanText}) over verified sound links.${S.role && Object.keys(q.voiced).length ? ` ${Object.keys(q.voiced).length} of the ${q.stops.length} stages put ${esc(ROLE[S.role].en.toLowerCase())} at the centre.` : ""}</p>`;
+    h += `<div class="pass-grid"><div class="pass-stat"><div class="pv">${q.stops.length}</div><div class="pl">Stages completed</div></div><div class="pass-stat"><div class="pv">${eraSet.length}</div><div class="pl">Historical eras crossed</div></div><div class="pass-stat"><div class="pv">${arcConcepts.size}</div><div class="pl">Concepts encountered</div></div><div class="pass-stat"><div class="pv">${Object.keys(P.concepts).length}</div><div class="pl">Passport concepts total</div></div></div>`;
+    if (arcConcepts.size) {
+      h += `<h2>Concepts woven through this arc</h2><div class="badges" style="margin-top:10px">${[...arcConcepts].slice(0, 14).map(c => `<span class="badge lensb"><span class="ta" lang="ta">${esc(D.concepts[c][0])}</span> · ${esc(D.concepts[c][1].split(";")[0])}</span>`).join("")}</div>`;
+    }
+    h += `<h2>Stage-by-stage chronicle</h2><div class="found" style="margin-top:12px">`;
     q.stops.forEach((id, i) => {
-      const v = verse(id) || {}, l = i > 0 ? LINKS[q.links[i - 1]] : null, rec = l ? linkRecord(l) : null;
-      if (l) h += `<div class="carrow" style="text-align:left;color:var(--sound)">↓ ${esc(TYPES[l.t][0].toLowerCase())}${rec && rec.note ? `: <span style="font-weight:400;color:var(--ink2)">${esc(clip(rec.note, 200))}</span>` : ""}</div>`;
-      h += `<div class="find"><b>${esc(BOOK[bookOf(id)].name)} · ${esc(id)}</b><br><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><br>${esc(v.r || "")}</div>`;
+      const v = verse(id) || {}, B = BOOK[bookOf(id)], l = i > 0 ? LINKS[q.links[i - 1]] : null, rec = l ? linkRecord(l) : null;
+      if (l) h += `<div class="carrow" style="text-align:left;color:var(--sound)">↓ ${esc(TYPES[l.t][0])}${rec && rec.note ? `: <span style="font-weight:400;color:var(--ink2)">${esc(firstSentence(rec.note, 200))}</span>` : ""}</div>`;
+      h += `<div class="find"><b>Stage ${i + 1} · ${esc(B.name)} (${esc(B.span || "")}) · ${esc(id)}</b>${S.role && lensOf(id, S.role) === "speaks" ? " · ★ role at centre" : ""}<br><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><br>${esc(v.r || "")}</div>`;
     });
     h += `</div>`;
   } else if (S.quest.type === "concept") {
     const c = S.quest.concept, f = S.quest.found;
     h += `<h1 style="font-size:clamp(32px,5vw,52px)"><span class="ta" lang="ta" style="margin:0;color:var(--gold)">${esc(D.concepts[c][0])}</span> across the corpus</h1>`;
     h += `<p class="lede">You found ${esc(D.concepts[c][1].split(";")[0])} in ${Object.keys(f).length} books in ${S.hops} hops.${S.role ? ` ${Object.keys(S.quest.voiced).length} of your finds ${Object.keys(S.quest.voiced).length === 1 ? "has" : "have"} ${esc(ROLE[S.role].en.toLowerCase())} at the centre.` : ""} Here is how each book says it.</p><div class="found" style="margin-top:20px">`;
-    for (const [b, id] of Object.entries(f)) { const v = verse(id) || {}; h += `<div class="find"><b>${esc(BOOK[b].name)} · ${esc(id)}</b>${S.quest.voiced[b] ? " · your role at the centre" : ""}<br><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><br>${esc(v.r || "")}</div>`; }
+    for (const [b, id] of Object.entries(f)) { const v = verse(id) || {}; h += `<div class="find"><b>${esc(BOOK[b].name)} (${esc(BOOK[b].span || "")}) · ${esc(id)}</b>${S.quest.voiced[b] ? " · ★ role at centre" : ""}<br><span class="ta" lang="ta">${esc((v.t || [])[0] || "")}</span><br>${esc(v.r || "")}</div>`; }
     h += `</div>`;
   } else h += `<h1 style="font-size:clamp(32px,5vw,52px)">The grand tour</h1><p class="lede">Eight landmarks in ${S.hops} hops. Every link you crossed was graded sound by two independent readers.</p>`;
-  h += `<div class="row"><button class="btn" type="button" onclick="pickRole(S.role)">Another quest</button><button class="btn ghost" type="button" onclick="showEpics()">Walk an epic</button><button class="btn ghost" type="button" onclick="S.quest=null;save();refresh();closeOverlay()">Keep roaming</button><a class="btn ghost" href="../../viz/index.html">Open the full Atlas</a></div>`;
+  h += `<div class="row"><button class="btn" type="button" onclick="showPassport()">✦ Open Explorer Passport</button><button class="btn ghost" type="button" onclick="pickRole(S.role)">Another quest</button><button class="btn ghost" type="button" onclick="showEpics()">Walk an epic</button><button class="btn ghost" type="button" onclick="S.quest=null;save();refresh();closeOverlay()">Keep roaming</button><a class="btn ghost" href="../../viz/index.html">Open full Atlas</a></div>`;
   openOverlay(h);
 }
+
+// ---------- 2,000-Year Explorer Passport ----------
+function passportRank() {
+  const score = P.books.length * 2 + Object.keys(P.concepts).length + P.epics.length * 8 + P.crossings * 2 + P.eras.length * 6;
+  if (score >= 120) return ["Master of the 2,000-Year Graph", "சங்கமணி"];
+  if (score >= 60) return ["Chronicle Keeper", "நூல்வல்லார்"];
+  if (score >= 25) return ["Century Wayfarer", "காலப் பயணி"];
+  return ["Seeker at the Gate", "அறிவுத் தேடுநர்"];
+}
+function showPassport() {
+  const t = D.totals, [rankEn, rankTa] = passportRank();
+  const cEntries = Object.entries(P.concepts).filter(([c]) => D.concepts[c]).sort((a, b) => b[1] - a[1]);
+  // Count discovered concepts by realm (focus on the classical Four Aims: Aram, Porul, Inbam, Veedu + others)
+  const byRealm = {}, totalByRealm = {};
+  for (const [cid, meta] of Object.entries(D.concepts || {})) {
+    const cat = meta[2];
+    if (cat) totalByRealm[cat] = (totalByRealm[cat] || 0) + 1;
+  }
+  for (const [cid] of cEntries) {
+    const cat = conceptCat(cid);
+    if (cat) byRealm[cat] = (byRealm[cat] || 0) + 1;
+  }
+  const coreRealms = ["aram", "porul", "inbam", "veedu"];
+  const realmCardsHtml = coreRealms.map(k => {
+    const m = REALM_META[k], foundN = byRealm[k] || 0, totN = totalByRealm[k] || 1;
+    const pct = Math.min(100, Math.round(foundN / Math.max(1, Math.min(totN, 12)) * 100));
+    return `<div class="realm-card ${foundN ? "lit" : ""}" style="${foundN ? `border-color:${m.color}66` : ""}">
+      <div class="realm-medallion" style="color:${m.color};${foundN ? `border-color:${m.color}88;box-shadow:0 0 18px ${m.color}28` : "opacity:.55"}">${m.svg}</div>
+      <div class="realm-info">
+        <div><span class="rn">${esc(m.en.split(" · ")[0])}</span><span class="rt" lang="ta" style="color:${m.color}">${esc(m.ta)}</span></div>
+        <div class="rs">${esc(m.sub)}</div>
+        <div class="rs" style="color:${foundN ? m.color : "var(--ink3)"};font-weight:600;margin-top:4px">${foundN} ${foundN === 1 ? "concept" : "concepts"} discovered</div>
+        <div class="meter" style="margin-top:5px"><i style="width:${foundN ? Math.max(10, pct) : 0}%;background:${m.color}"></i></div>
+      </div>
+    </div>`;
+  }).join("");
+  const eraHtml = (D.eras || []).map((e, i) => {
+    const lit = P.eras.includes(i);
+    const inEra = D.books.filter(b => b.era === i);
+    const visInEra = inEra.filter(b => P.books.includes(b.id));
+    return `<div class="stamp ${lit ? "lit" : ""}"><div class="st-k">${lit ? "✦ Stamped" : "○ Unvisited"}</div><div class="st-n">${esc(e.label)}</div><div class="st-s">${esc(e.span)}</div><div class="st-s" style="color:${lit ? "var(--gold2)" : "var(--ink3)"};margin-top:4px">${visInEra.length} / ${inEra.length} books</div></div>`;
+  }).join("");
+  const cHtml = cEntries.length
+    ? `<div class="concepts" style="margin-top:12px">${cEntries.slice(0, 60).map(([c, n]) => `<button class="cchip" type="button" onclick="startConceptQuest('${c}')" title="Start a thread for ${esc(D.concepts[c][1])}">${conceptRealmIcon(c, 15)}<span class="ta" lang="ta">${esc(D.concepts[c][0])}</span>${esc(D.concepts[c][1].split(";")[0])} <span style="color:var(--gold2);font-size:11px;margin-left:3px">×${n}</span></button>`).join("")}</div>`
+    : `<p class="sub" style="margin-top:10px">Open verses or cross verified links to collect classical Tamil concepts in your Codex.</p>`;
+  openOverlay(`<button class="back" type="button" onclick="closeOverlay()">← Back to map</button>
+  <div class="kick">2,000-Year Explorer Passport · Local Progress</div>
+  <h1 style="font-size:clamp(30px,5vw,48px)">${esc(rankEn)} <span class="ta" lang="ta">${esc(rankTa)}</span></h1>
+  <p class="lede">Your living field record across 48 classical Tamil books, six historical eras, and verified knowledge-graph links. Stored locally on your device.</p>
+  <div class="pass-grid">
+    <div class="pass-stat"><div class="pv">${P.eras.length}<span style="font-size:15px;color:var(--ink3)">/${(D.eras || []).length}</span></div><div class="pl">Historical eras stamped</div></div>
+    <div class="pass-stat"><div class="pv">${P.books.length}<span style="font-size:15px;color:var(--ink3)">/${t.books}</span></div><div class="pl">Classical books visited</div></div>
+    <div class="pass-stat"><div class="pv">${cEntries.length}</div><div class="pl">Concepts discovered</div></div>
+    <div class="pass-stat"><div class="pv">${P.crossings}</div><div class="pl">Sound links crossed</div></div>
+    <div class="pass-stat"><div class="pv">${P.epics.length}<span style="font-size:15px;color:var(--ink3)">/5</span></div><div class="pl">Great Epics walked</div></div>
+    <div class="pass-stat"><div class="pv">${S.visitedLandmarks.length}<span style="font-size:15px;color:var(--ink3)">/${D.landmarks.length}</span></div><div class="pl">Landmarks visited</div></div>
+  </div>
+  <h2>Classical realms · அறம் · பொருள் · இன்பம் · வீடு</h2>
+  <div class="realm-grid">${realmCardsHtml}</div>
+  <h2>Era stamps (c. 1st c. BCE – 20th c. CE)</h2>
+  <div class="era-stamps">${eraHtml}</div>
+  <h2>Concepts discovered (${cEntries.length}) · click any to launch a quest</h2>
+  ${cHtml}
+  <div class="row" style="margin-top:22px">
+    <button class="btn" type="button" onclick="copyPassportSummary()">Copy passport summary</button>
+    <button class="btn ghost" type="button" onclick="showStart()">⌂ Home · journeys</button>
+  </div>`);
+}
+function copyPassportSummary() {
+  const [rankEn] = passportRank();
+  const topC = Object.entries(P.concepts).filter(([c]) => D.concepts[c]).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([c]) => `${D.concepts[c][0]} (${D.concepts[c][1].split(";")[0]})`);
+  const txt = `${APP_NAME.en} · 2,000-Year Explorer Passport\nRank: ${rankEn}\nEras stamped: ${P.eras.length}/${(D.eras || []).length} | Books: ${P.books.length}/${D.totals.books} | Great Epics: ${P.epics.length}/5\nConcepts discovered: ${Object.keys(P.concepts).length} | Verified links crossed: ${P.crossings}` + (topC.length ? `\nTop concepts: ${topC.join(", ")}` : "");
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(() => toast("✦ Passport summary copied to clipboard.", "gold")).catch(() => toast("Could not copy automatically.", "red"));
+  } else toast("Clipboard unavailable in this browser.", "red");
+}
+
+// ---------- Standalone 2526 Reflection (கற்பனை · Next 500 Years · Unlinked to anything) ----------
+let _futFrontier = "discernment", _futShowAll = false;
+function showFuture2526(fid, showAll) {
+  const F = D.future2526;
+  if (!F || !F.frontiers) { toast("2526 horizon data not available."); return; }
+  if (fid) _futFrontier = fid;
+  if (typeof showAll === "boolean") _futShowAll = showAll;
+  P.futureVisited = true; savePassport();
+  const fr = F.frontiers.find(x => x.id === _futFrontier) || F.frontiers[0];
+  const bySlot = Object.fromEntries((F.couplets || []).map(c => [c.slot, c]));
+  const picked = P.stances[fr.id];
+  const renderCouplet = c => {
+    const scHtml = (c.scan || []).map(([w, pat, foot]) => `<div class="scan-foot"><b>${esc(w)}</b><span>${esc(pat)}</span><br><span style="color:var(--fut)">${esc(foot)}</span></div>`).join("");
+    return `<div class="kural-card">
+      <div class="kc-no">நிலைக்குறள் ${c.slot} / 10 · kural venba ${c.edhugai ? "· edhugai ✓" : ""}</div>
+      <div class="kc-ta" lang="ta">${(c.ta || []).map(esc).join("<br>")}</div>
+      <div class="kc-en">${esc(c.en)}</div>
+      <div class="kc-why">${esc(c.why)}</div>
+      <details style="margin-top:8px"><summary style="color:var(--fut);font-size:12.5px">Inspect venba metre scansion (நேர் · நிரை)</summary><div class="scan-grid">${scHtml}</div><p class="sub" style="font-size:11.5px;margin-top:8px">Metre checked by <code>scripts/venba_check.py</code>.</p></details>
+    </div>`;
+  };
+  const coupletList = _futShowAll ? (F.couplets || []) : fr.slots.map(s => bySlot[s]).filter(Boolean);
+  const activeImg = _futShowAll ? (F.heroImg || "future_hero.jpg") : (fr.img || F.heroImg || "future_hero.jpg");
+  const activeCap = _futShowAll ? "Imagined 2526 · Ten Nilaikkural couplets for the next five centuries" : `${fr.kicker} · ${fr.title}`;
+  openOverlay(`<button class="back" type="button" onclick="showStart()">← Back to Home</button>
+  <span class="fut-pill">கற்பனை · Standalone 2526 Reflection · Unlinked to Classical Graph</span>
+  <h1 style="font-size:clamp(30px,5vw,50px);margin-top:10px">2026 → 2526 · The Next 500 Years <span class="ta" lang="ta" style="color:var(--fut)">நிலைக்குறள்</span></h1>
+  <div class="fut-banner"><b>Standalone space:</b> ${esc(F.disclaimer)}<br><br><b>The bridge word <span class="ta" lang="ta" style="color:#fff">பொறி</span>:</b> In the classical Thirukkural, <span class="ta" lang="ta">பொறி</span> meant the five human senses; today it means <i>machine</i>. ${esc(F.themeNote || "")}</div>
+  <div class="fut-tabs">
+    ${F.frontiers.map(x => `<button class="fut-tab ${!_futShowAll && x.id === fr.id ? "on" : ""}" type="button" onclick="showFuture2526('${x.id}',false)">${esc(x.title)}</button>`).join("")}
+    <button class="fut-tab ${_futShowAll ? "on" : ""}" type="button" onclick="showFuture2526('${fr.id}',true)">All 10 couplets</button>
+  </div>
+  <div class="fut-hero"><img src="${imgSrc(activeImg)}" alt="${esc(activeCap)}"><div class="fut-hero-cap">${esc(activeCap)}</div></div>
+  ${_futShowAll ? `<h2>All ten Nilaikkural couplets for 2526</h2><p class="sub">Two lines, four feet then three — questions for what humans should protect and cultivate across the next five centuries.</p>` : `
+    <div class="kick" style="color:var(--fut);margin-top:8px">${esc(fr.kicker || "2526 Reflection")}</div>
+    <h2 style="font-size:20px;text-transform:none;letter-spacing:0;color:#fff;margin-top:4px">${esc(fr.title)} <span class="ta" lang="ta" style="color:var(--fut);font-size:17px">${esc(fr.ta)}</span></h2>
+    <p class="body" style="margin-top:6px">${esc(fr.question)}</p>
+    <div class="dilemma-box">
+      <div class="kick" style="color:var(--fut2)">2526 Question to Ponder</div>
+      <p style="margin:6px 0 8px;font-size:14.5px;color:#fff">${esc(fr.dilemma.prompt)}</p>
+      ${fr.dilemma.choices.map((ch, idx) => `<button class="dilemma-btn ${picked === idx ? "picked" : ""}" type="button" onclick="pickStance('${fr.id}',${idx})"><b>${idx + 1}. ${esc(ch.label)}</b>${picked === idx ? `<div style="margin-top:6px;color:var(--fut);font-size:13px">${esc(ch.take)}</div>` : ""}</button>`).join("")}
+    </div>
+    <h2>Nilaikkural couplets for this question</h2>`}
+  ${coupletList.map(renderCouplet).join("")}
+  <div class="row" style="margin-top:24px">
+    <button class="btn ghost" type="button" onclick="showStart()">⌂ Return to Home</button>
+    <button class="btn ghost" type="button" onclick="closeOverlay()">Close</button>
+  </div>`);
+}
+function pickStance(fid, idx) { P.stances[fid] = idx; savePassport(); showFuture2526(fid, false); }
 function toggleFamily() {
   if (FAMILY && !confirm("Show verses about grown-up love, the violence of war and drinking?")) return;
   FAMILY = !FAMILY; store.set("family", FAMILY); S.quest = null; save(); refresh(); showHelp(); showBookPanel(S.book);
 }
+function toggleFamilyFromGame() {
+  if (FAMILY && !confirm("Show verses about grown-up love, the violence of war and drinking?")) return;
+  FAMILY = !FAMILY; store.set("family", FAMILY); save(); refresh();
+  if (S.epic && !S.verse) showScene(); else if (S.verse) openVerse(S.verse); else showBookPanel(S.book);
+}
 function showHelp() {
   const t = D.totals;
   openOverlay(`<button class="back" type="button" onclick="closeOverlay()">← Back</button><div class="kick">How it works</div><h1 style="font-size:clamp(30px,5vw,46px)">Travel by graded links</h1>
-  <p class="lede">A model proposed each of the graph's ${t.links.toLocaleString()} links between verses, and two independent readers graded it sound, weak, forced or wrong. ${t.sound.toLocaleString()} were judged sound. In Payanam the sound links are the roads; the rest are locked doors you can inspect.</p>
-  <h2>The guide</h2><p class="body">The bar under the top buttons always shows your next step and a button for it. If you are unsure, press it.</p>
-  <h2>Moving</h2><p class="body">Click a book on the map to see it; <b>Hop here</b> moves you along its sound links. <b>Look inside</b> shows its verses as stars, in reading order from the centre outward. Open a verse to read the Tamil, the graph's reading and where you can go next. <b>See the link</b> shows both verses and the graders' note before you cross. Drag or use WASD to pan, scroll or pinch to zoom, Esc to step back.</p>
+  <p class="lede">A model proposed each of the graph's ${t.links.toLocaleString()} links between verses, and two independent readers graded it sound, weak, forced or wrong. ${t.sound.toLocaleString()} were judged sound. Here the sound links are the roads; the rest are locked doors you can inspect.</p>
+  <h2>The guide &amp; never getting lost</h2><p class="body">The gold bar under the top buttons always shows your next step. If you follow a side link off a thread, a detour recovery bar and clickable breadcrumb trail let you return to your original stage in one click. Click the top-left <b>⌂</b> brand or <b>Home</b> button at any time to return to the hub.</p>
+  <h2>Visual hooks &amp; progressive disclosure</h2><p class="body">Clicking <b>See hook ▶</b> highlights the shared concepts and connecting words inside both verses first, so you immediately see why they connect, with an expand toggle for the full verses and complete editorial note.</p>
+  <h2>Explorer Passport &amp; 2526 Horizon</h2><p class="body">Your <b>Explorer Passport</b> tracks visited eras, books, Great Epics, and concepts discovered locally on your device. The <b>2526 · +500y</b> horizon is strictly quarantined as imagined 2026 extrapolation (<span class="ta">கற்பனை</span>) and never alters any classical graph count or link.</p>
   <h2>The six kinds of link</h2><p class="body">${Object.values(TYPES).map(([n, d]) => `<b>${esc(n)}:</b> ${esc(d)}`).join("<br>")}</p>
-  <h2>Roles, quests and journeys</h2><p class="body">A role is a lens, read from who is at the centre of each verse's reading (speaking or acting) and who appears in it. A quest asks you to find one concept in up to seven books. The epic journeys walk the five great epics scene by scene, using the graph's own scene summaries. The grand tour visits eight illustrated landmarks. The Tholkappiyam has no literary links: it is the grammar every poem is read by, so its ring opens from every book and onto every book.</p>
   <h2>Family view</h2><p class="body">Family view is <b>${FAMILY ? "on" : "off"}</b>. When it is on, verses, link notes and scene summaries about grown-up love, the violence of war or drinking are kept out of quests and lists, and their text is hidden. It errs on the side of caution.</p><div class="row"><button class="btn ghost" type="button" onclick="toggleFamily()">${FAMILY ? "Turn family view off" : "Turn family view on"}</button></div>
   <h2>Sources</h2><p class="body">The Tamil text, readings, scene summaries, concepts and grades are the published <a href="../../viz/index.html">Tamil Corpus Atlas</a>; the methods are in <a href="../../docs/report/index.html">How the graph was built</a>. Source texts come from Project Madurai. The illustrations and emblems are imagined, not historical. Siddha verses are history, never remedies.</p>
   <div class="row"><button class="btn" type="button" onclick="closeOverlay()">Back to the game</button><button class="btn ghost" type="button" onclick="store.set('coached',false);closeOverlay();coachMaybe()">Replay the tutorial</button></div>`);
@@ -1137,13 +2096,13 @@ const COACH = [
   ["The universe", "Each glowing cluster is one book of Tamil poetry. Colours mark families: the Sangam anthologies, the ethics books, the epics, the hymns, the modern poets."],
   ["You", "The bright lamp marked <b>you</b> is where you stand. <b style='color:var(--sound)'>Green lines</b> are sound links: two independent readers agreed the verses at each end really connect. You can only hop along them."],
   ["Inside a book", "Look inside a book and every star is a verse, in reading order from the centre out. Gold rings carry your quest; white stars have your role at their centre."],
-  ["The guide", "The gold bar at the top always says what to do next, with a button that does it. Every link explains itself before you cross it."],
+  ["The guide", "The gold bar at the top always says what to do next, with a button that does it. Every link highlights the words and concepts connecting both verses before you cross."],
 ];
 let coachI = 0;
 const COACH_EPIC = [
-  ["Scenes", "The panel tells one scene at a time, in the graph's own summary. Its verses glow gold on the spiral; the epic reads from the centre outward."],
-  ["Links out", "Each scene lists where it echoes in other books. <b>See the link</b> shows both verses and the graders' note before you cross."],
-  ["The guide", "The gold bar at the top moves you through the scenes. Press <b>Next scene</b> when you're ready."],
+  ["Key Scenes & All Scenes", "Walk the epic's key dramatic scenes first, or switch to all scenes anytime. Verses glow gold on the spiral; the epic reads from the centre outward."],
+  ["Links out", "Each scene lists where it echoes in other books. <b>See the link</b> highlights what connects both verses before you cross."],
+  ["The guide", "The gold bar at the top moves you through the scenes. Press <b>Next key scene</b> when you're ready."],
 ];
 let coachSet = COACH;
 function coachMaybe() { const key = S.epic ? "coachedEpic" : "coached"; if (store.get(key, false)) return; coachSet = S.epic ? COACH_EPIC : COACH; coachI = 0; renderCoach(); }
@@ -1156,14 +2115,20 @@ function coachNext() { if (++coachI >= coachSet.length) closeCoach(); else rende
 function closeCoach() { $("#coach").classList.remove("on"); store.set(coachSet === COACH_EPIC ? "coachedEpic" : "coached", true); }
 
 // ---------- boot ----------
-$("#btnMap").onclick = () => { closeOverlay(); toMap(); };
+$("#btnHome").onclick = () => showStart();
+$("#btnMap").onclick = () => { closeOverlay(); setMapLayout("sky"); showBookPanel(S.book); };
+$("#btnTimeline").onclick = () => { closeOverlay(); setMapLayout("timeline"); showBookPanel(S.book); };
+$("#btnPassport").onclick = () => showPassport();
+$("#btnFuture").onclick = () => showFuture2526();
 $("#btnMenu").onclick = () => showStart();
 $("#btnHelp").onclick = showHelp;
 addEventListener("resize", resize);
 (async function boot() {
   resize();
-  try { await loadData(); } catch (e) { document.body.insertAdjacentHTML("beforeend", `<p style="position:fixed;inset:40% 0 auto;text-align:center">Could not load the map data (${esc(e.message)}).</p>`); return; }
-  restore(); refresh();
+  const ld = $("#loading"); ld.textContent = `Opening ${APP_NAME.en} · 48 Tamil books…`; ld.style.display = "block";
+  try { await loadData(); } catch (e) { ld.style.display = "none"; document.body.insertAdjacentHTML("beforeend", `<p style="position:fixed;inset:40% 0 auto;text-align:center">Could not load the map data (${esc(e.message)}).</p>`); return; }
+  ld.style.display = "none";
+  restore(); loadPassport(); refresh();
   cam.x = BOOK[S.book].x; cam.y = BOOK[S.book].y; focusBook(S.book, .62);
   requestAnimationFrame(draw);
   if (S.epic) { try { await startEpic(S.epic.book, S.epic.idx); } catch (e) { S.epic = null; } }

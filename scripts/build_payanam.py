@@ -51,49 +51,49 @@ def load_part(name):
 # (speaking or acting), and
 # "appears" when the reading names it. Concerns are the concepts that belong to the role's world.
 ROLES = [
-    {"id": "king", "letter": "K", "en": "The king", "ta": "அரசன்",
+    {"id": "king", "letter": "K", "en": "The king", "ta": "அரசன்", "img": "role_king.jpg",
      "blurb": "Rule, the straight and the bent sceptre, war, gifts and the realm, as the kings of the epics, the Puram poems and the Kural's chapters on kingship see them.",
      "speak": r"^(?:The|A) (?:king|ruler|chieftain)\b",
      "about": r"\b(?:king|kings|king's|ruler|rulers|chieftain|chieftains|monarch|sceptre)\b",
      "concepts": ["arasu", "vendhan", "sengol", "kodungol", "naduvu", "padai", "maram", "naadu", "eegai", "pugazh"]},
-    {"id": "citizen", "letter": "C", "en": "The citizen", "ta": "குடிமகன்",
+    {"id": "citizen", "letter": "C", "en": "The citizen", "ta": "குடிமகன்", "img": "role_citizen.jpg",
      "blurb": "The householder's world: virtue, guests, farming, giving, friendship and gratitude. The citizen seldom speaks in these books, so this lens follows the household and its concerns.",
      "speak": r"^(?:The|A) (?:householder|farmer|townsman|citizen|townspeople)\b",
      "about": r"\b(?:householder|householders|household|farmer|farmers|ploughman|ploughmen|guest|guests|townspeople|citizens?)\b",
      "concepts": ["aram", "eegai", "virundhu", "uzhavu", "natpu", "nanri", "makkal", "sutram", "ozhukkam"]},
-    {"id": "woman", "letter": "W", "en": "The woman in love", "ta": "தலைவி",
+    {"id": "woman", "letter": "W", "en": "The woman in love", "ta": "தலைவி", "img": "role_woman.jpg",
      "blurb": "The heroine of the love poems: secret love, waiting, the quarrel that love enjoys, longing and the steadfast wife.",
      "speak": r"^(?:The|A|His) (?:woman|heroine|wife|girl|young woman|bride|beloved)\b",
      "about": r"\b(?:heroine|wife|the woman|a woman|the girl|his beloved)\b",
      "concepts": ["kaamam", "pirivu", "oodal", "karpu", "kaamanoy", "nenju", "kalaviyal"]},
-    {"id": "man", "letter": "M", "en": "The man in love", "ta": "தலைவன்",
+    {"id": "man", "letter": "M", "en": "The man in love", "ta": "தலைவன்", "img": "role_man.jpg",
      "blurb": "The hero of the love poems: the meeting, the journey away for wealth or war, the heart he argues with, and the return.",
      "speak": r"^(?:The|A|Her) (?:man|hero|husband|lover|young man)\b",
      "about": r"\b(?:hero|husband|the man|her lover|the lover)\b",
      "concepts": ["kaamam", "pirivu", "kalaviyal", "nenju", "kaamanoy", "selvam"]},
-    {"id": "friend", "letter": "F", "en": "The friend", "ta": "தோழி",
+    {"id": "friend", "letter": "F", "en": "The friend", "ta": "தோழி", "img": "role_friend.jpg",
      "blurb": "The heroine's confidante, who speaks more Sangam love poems than anyone: she teases, warns, carries messages and pushes for marriage.",
      "speak": r"^(?:The|A|Her) (?:friend|confidante)\b",
      "about": r"\b(?:friend|friends|confidante)\b",
      "concepts": ["kalaviyal", "pirivu", "natpu", "kaamam", "oodal"]},
-    {"id": "mother", "letter": "O", "en": "The mother", "ta": "தாய்",
+    {"id": "mother", "letter": "O", "en": "The mother", "ta": "தாய்", "img": "role_mother.jpg",
      "blurb": "The mother and the foster-mother: worry for a daughter who has gone away with the man she loves, pride in a brave son, and the mother's love the devotional poets borrow.",
      "speak": r"^(?:The|A|Her|His) (?:mother|foster-mother|foster mother|nurse)\b",
      "about": r"\b(?:mother|mothers|foster-mother|foster mother)\b",
      "concepts": ["makkal", "anbu", "acham", "pirivu"]},
-    {"id": "father", "letter": "P", "en": "The father", "ta": "தந்தை",
+    {"id": "father", "letter": "P", "en": "The father", "ta": "தந்தை", "img": "role_father.jpg",
      "blurb": "The heroine's father who guards the house, the father who sends a son to war, the fathers of the epic heroes. The books mostly speak about him rather than let him speak. In the hymns 'Father' is usually the god, so this lens reads only the Sangam, ethics and epic books and Bharathi.",
      "speak": r"^(?:The|A|Her|His) (?:father|foster-father)\b",
      "about": r"\b(?:father|fathers|father's|foster-father)\b",
      "groups": ["ettuthogai_akam", "ettuthogai_puram", "pattupattu", "ethics", "kilkanakku_akam", "epics_great", "epics_minor"],
      "books": ["bharathi"],
      "concepts": ["makkal", "maram", "kalvi", "pugazh", "selvam"]},
-    {"id": "poet", "letter": "B", "en": "The poet", "ta": "புலவர்",
+    {"id": "poet", "letter": "B", "en": "The poet", "ta": "புலவர்", "img": "06_devotion_garland.jpg",
      "blurb": "The bards and poets inside the poems: singing a patron's praise, asking for gifts, and in the hymns, speaking for themselves.",
      "speak": r"^(?:The|A) (?:bard|minstrel|poet|poetess|singer|panan)\b",
      "about": r"\b(?:bard|bards|minstrel|minstrels|panan|poets)\b",
      "concepts": ["pugazh", "eegai", "kalvi", "azhagu"]},
-    {"id": "devotee", "letter": "D", "en": "The devotee", "ta": "அடியார்",
+    {"id": "devotee", "letter": "D", "en": "The devotee", "ta": "அடியார்", "img": "role_devotee.jpg",
      "blurb": "The servant of the god in the hymns: service, grace, the feet of the lord and the company of other devotees.",
      "speak": r"^(?:The|A) (?:devotee|servant|saint)\b",
      "about": r"\b(?:devotee|devotees|servants of)\b",
@@ -165,9 +165,243 @@ ADULT = re.compile(
 ADULT_CONCEPTS = ["punarchi", "parathai", "varaivinmagalir", "kal", "piranil", "kaimmai"]
 # Read by hand and found suitable, though the word list catches them (a god and his consort).
 ADULT_ALLOW = {"ar:4034"}
+# Patikam preface of Silappathikaram: mentions Kannaki's legend ("one-breasted woman") as the epic's moral frame.
+ADULT_CH_ALLOW = {"si:1"}
 # Read by hand and hidden, though the word list misses them: a girl described by her body and waist; the god as a
 # visitor with many homes; a night visit; her warmth in the cold season.
 ADULT_DENY = {"nt:8", "ar:pathigam:2.99", "ai:229", "ku:376"}
+
+# Chronological eras across 2,000 years of Tamil literature (approximate scholarly consensus ranges).
+ERAS = [
+    {"id": "sangam",      "label": "Sangam & Grammar",       "short": "Sangam",       "span": "c. 1st c. BCE – 3rd c. CE"},
+    {"id": "post_sangam", "label": "Post-Sangam Ethics",     "short": "Ethics",       "span": "c. 4th – 6th c. CE"},
+    {"id": "epics_early", "label": "Twin Great Epics",       "short": "Twin Epics",   "span": "c. 5th – 6th c. CE"},
+    {"id": "bhakti",      "label": "Bhakti & Early Mystic",  "short": "Bhakti",       "span": "c. 6th – 11th c. CE"},
+    {"id": "epics_late",  "label": "Later Epics & Siddhars", "short": "Later",        "span": "c. 9th – 17th c. CE"},
+    {"id": "modern",      "label": "Modern Tamil Dawn",      "short": "Modern",       "span": "19th – 20th c. CE"},
+]
+
+# Group-level timeline & literary context grounded in docs/corpus-groups.md
+GROUP_TIMELINE = {
+    "grammar":               (0,  -50, "c. 1st c. BCE – 3rd c. CE", "Classical Grammar",
+                              "The theory of Tamil letters, words, and poetic meaning — the frame every classical poem is read by."),
+    "ettuthogai_akam":       (0,  150, "c. 1st – 3rd c. CE",        "Sangam · Eight Anthologies (Akam)",
+                              "Inner life of love, longing, and waiting, read through the five Tamil landscapes (thinai)."),
+    "ettuthogai_puram":      (0,  160, "c. 1st – 3rd c. CE",        "Sangam · Eight Anthologies (Puram)",
+                              "Outer life: kings, generosity, war, fame, grief, and universal human kinship."),
+    "pattupattu":            (0,  210, "c. 2nd – 3rd c. CE",        "Sangam · Ten Idylls",
+                              "Long guide poems leading bards to royal patrons, ancient cities, and the hills of Murugan."),
+    "ettuthogai_devotional": (0,  320, "c. 3rd – 5th c. CE",        "Late Sangam · Musical Hymns",
+                              "Early devotional songs celebrating Murugan, Thirumal, and the festive Vaigai river."),
+    "ethics":                (1,  520, "c. 4th – 7th c. CE",        "Pathinenkilkanakku · Ethics",
+                              "Short didactic verses weighing virtue, conduct, friendship, learning, and impermanence."),
+    "kilkanakku_akam":       (1,  540, "c. 5th – 6th c. CE",        "Pathinenkilkanakku · Akam",
+                              "Classical landscape love poetry distilled into brief post-Sangam stanzas."),
+    "epics_great":           (2,  520, "c. 5th – 10th c. CE",       "Five Great Epics · ஐம்பெருங்காப்பியங்கள்",
+                              "Justice, karma, and renunciation carried in sweeping Tamil narrative epics."),
+    "epics_minor":           (4, 1050, "c. 9th – 12th c. CE",       "Five Minor Epics · Jain",
+                              "Jain narrative and philosophical debate epics examining karma, non-violence, and doctrine."),
+    "devotional":            (3,  900, "c. 6th – 17th c. CE",       "Mystic & Siddhar",
+                              "Inner divinity, yoga, breath, and outspoken critique of outer ritual."),
+    "thirumurai":            (3,  860, "c. 7th – 11th c. CE",       "Thirumurai · Nayanmars",
+                              "Saiva devotional hymns of surrender, melting love, and sacred Tamil shrines."),
+    "prabandham":            (3,  780, "c. 6th – 9th c. CE",        "Divya Prabandham · Twelve Alvars",
+                              "Vaishnava devotional hymns adapting classical Sangam love imagery to address the divine."),
+    "vallalar":              (5, 1855, "19th c. CE (1823–1874)",    "Vallalar · Thiruvarutpa",
+                              "Songs of universal compassion (jeeva karunyam), boundless grace-light, and equality beyond caste."),
+    "modern":                (5, 1912, "Early 20th c. CE (1882–1921)", "Modern Tamil Poetry · Bharathiyar",
+                              "Compassion, equality, freedom, and living echoes of two millennia of classical Tamil verse."),
+}
+
+# Book-specific historical overrides & artwork where individual works have distinct eras/authors/art.
+BOOK_INFO = {
+    "tholkappiyam":     {"era": 0, "year":  -50, "span": "c. 1st c. BCE – 3rd c. CE", "author": "Tholkappiyar",
+                         "about": "The earliest surviving Tamil grammar — framing letters, words, and poetic landscapes across the corpus.", "img": "08_grammar_astrolabe.jpg"},
+    "kuruntokai":       {"era": 0, "year":  140, "span": "c. 1st – 3rd c. CE", "author": "205 Sangam poets", "img": "01_landscape_heart.jpg"},
+    "purananuru":       {"era": 0, "year":  150, "span": "c. 1st – 3rd c. CE", "author": "150+ Sangam poets", "img": "02_kinship_giving.jpg"},
+    "kural":            {"era": 1, "year":  450, "span": "c. 4th – 5th c. CE", "author": "Thiruvalluvar",
+                         "about": "1,330 two-line couplets across virtue (aram), polity (porul), and love (inbam) — the central hub of the graph.", "img": "03_discernment.jpg"},
+    "naladiyar":        {"era": 1, "year":  580, "span": "c. 6th – 7th c. CE", "author": "Jain ascetics",
+                         "about": "400 four-line quatrains on impermanence, renunciation, character, and society."},
+    "avvaiyar":         {"era": 4, "year": 1150, "span": "c. 12th c. CE (attributed)", "author": "Avvaiyar",
+                         "about": "Aathichoodi, Konrai Vendhan, Moodhurai, and Nalvazhi — concise ethical maxims taught across generations."},
+    "silappathikaram":  {"era": 2, "year":  480, "span": "c. 5th c. CE", "author": "Ilango Adigal",
+                         "about": "The Tale of the Anklet — Kannaki's journey through Puhar, Madurai, and Vanji testing royal justice and fate.", "img": "epic_silappathikaram.jpg"},
+    "manimekalai":      {"era": 2, "year":  550, "span": "c. 6th c. CE", "author": "Seethalai Saathanar",
+                         "about": "Sequel to Silappathikaram — Madhavi's daughter receives the inexhaustible bowl Amudhasurabhi and debates philosophical schools.", "img": "epic_manimekalai.jpg"},
+    "civaka_cintamani": {"era": 4, "year":  920, "span": "c. 9th – 10th c. CE", "author": "Tirutakkadevar",
+                         "about": "3,145 viruttam verses tracing Prince Civakan's triumphs, marriages, and final turn toward Jain renunciation.", "img": "epic_civaka_cintamani.jpg"},
+    "valayapathi":      {"era": 4, "year":  950, "span": "c. 9th – 10th c. CE", "author": "Jain poet (anonymous)",
+                         "about": "72 surviving verses quoted in later commentaries — treasured fragments of a lost Great Epic on wealth and dharma.", "img": "epic_valayapathi.jpg"},
+    "kundalakesi":      {"era": 4, "year":  950, "span": "c. 9th – 10th c. CE", "author": "Nathakuthanar",
+                         "about": "19 surviving verses of a lost Buddhist Great Epic on impermanence, debate, and liberation.", "img": "epic_kundalakesi.jpg"},
+    "tirumanthiram":    {"era": 3, "year":  700, "span": "c. 6th – 9th c. CE", "author": "Tirumular",
+                         "about": "2,783 verses uniting yoga, Saiva philosophy, and inner devotion ('love itself is Siva').", "img": "05_inner_alchemy.jpg"},
+    "tiruvasagam":      {"era": 3, "year":  880, "span": "c. 9th c. CE", "author": "Manikkavasagar",
+                         "about": "661 intensely personal devotional hymns famed for melting even stone hearts into love.", "img": "06_devotion_garland.jpg"},
+    "prabandham":       {"era": 3, "year":  780, "span": "c. 6th – 9th c. CE", "author": "The Twelve Alvars",
+                         "about": "Vaishnava devotional hymns weaving Sangam landscape yearning into songs of sacred shrines.", "img": "06_devotion_garland.jpg"},
+    "thiruppugazh":     {"era": 4, "year": 1450, "span": "15th c. CE", "author": "Arunagirinathar",
+                         "about": "1,325 rhythmically intricate musical hymns of surrender and praise to Murugan."},
+    "siddhar":          {"era": 4, "year": 1400, "span": "c. 10th – 17th c. CE", "author": "Tamil Siddhars (Pattinathar, Sivavakkiyar & others)",
+                         "about": "2,701 direct, iconoclastic verses probing the body, breath, illusion, and inner awakening.", "img": "05_inner_alchemy.jpg"},
+    "arutpa":           {"era": 5, "year": 1855, "span": "19th c. CE (1823–1874)", "author": "Ramalinga Adigal (Vallalar)",
+                         "about": "3,016 hymns of universal compassion (jeeva karunyam), boundless grace-light, and equality beyond caste.", "img": "07_compassion_rain.jpg"},
+    "bharathi":         {"era": 5, "year": 1912, "span": "Early 20th c. CE (1882–1921)", "author": "Subramania Bharathiyar",
+                         "about": "390 modern poems uniting fearlessness, freedom, and vivid echoes of the classical Tamil canon.", "img": "07_compassion_rain.jpg"},
+}
+
+# Contextual artwork mapped to each of the 13 KG taxonomy categories so every concept quest has evocative art.
+CAT_IMG = {
+    "aram":    "04_moral_order.jpg",
+    "porul":   "role_king.jpg",
+    "inbam":   "01_landscape_heart.jpg",
+    "veedu":   "epic_kundalakesi.jpg",
+    "udal":    "05_inner_alchemy.jpg",
+    "ullam":   "03_discernment.jpg",
+    "irai":    "06_devotion_garland.jpg",
+    "yogam":   "05_inner_alchemy.jpg",
+    "iyarkai": "07_compassion_rain.jpg",
+    "samugam": "02_kinship_giving.jpg",
+    "aivu":    "03_discernment.jpg",
+    "pulamai": "08_grammar_astrolabe.jpg",
+    "kaalam":  "epic_valayapathi.jpg",
+}
+
+# Curated key scenes for the Five Great Epics (grounded in viz/data_epics_great.js chapter IDs & themes).
+# Each tuple: (first_chapter_id, short_english_title, one_line_hook_from_kg_theme)
+EPIC_MAJOR_SCENES = {
+    "silappathikaram": [
+        ("si:1",  "Preface: The Three Truths",         "Hill folk tell of Kannaki; Ilango frames justice, karma, and steadfastness."),
+        ("si:3",  "Puhar: Setting Up the Household",   "Newly married Kannaki and Kovalan begin their life in prosperous Puhar."),
+        ("si:13", "Leaving Puhar Before Dawn",         "Driven by past deeds, Kovalan and Kannaki slip out of Puhar for Madurai."),
+        ("si:21", "The Killing in Madurai",            "Kannaki cooks Kovalan's last meal; the goldsmith's plot brings a fatal verdict."),
+        ("si:26", "Kannaki Indicts the Pandya King",   "Kannaki breaks her anklet in court; the king falls crying 'Am I a king? I am the thief.'"),
+        ("si:28", "The Fire of Madurai",               "Madurai burns at Kannaki's vow as the city's four guardian deities depart."),
+        ("si:33", "Senguttuvan's Himalayan Stone",     "The Chera king vows to bring a Himalayan stone to consecrate the Pathini shrine."),
+    ],
+    "manimekalai": [
+        ("mm:1",  "Preface: Puhar & Manimekalai",      "How Puhar earned its names and the arc of Madhavi's daughter turning to dharma."),
+        ("mm:7",  "Chakravala Kottam",                 "Beside Puhar's burning ground, the goddess reveals the cosmos and impermanence."),
+        ("mm:10", "The Jewel Seat at Manipallavam",    "At the Buddha's seat on Manipallavam, Manimekalai remembers her former birth."),
+        ("mm:12", "Receiving Amudhasurabhi",           "The guardian Deepathilakai guides Manimekalai to the inexhaustible alms bowl."),
+        ("mm:18", "Feeding the Public Hall",           "Filled first by Aathirai, the bowl feeds the crowd and cures Kayasandigai's hunger."),
+        ("mm:20", "Prison Turned to House of Dharma",  "Manimekalai feeds prisoners and asks the king to remake the prison as a hall of care."),
+        ("mm:28", "The Schools of Vanji (அளவை)",       "Manimekalai hears every philosophical school's means of valid knowledge and fallacies."),
+        ("mm:32", "Dependent Arising & Renunciation",  "Aravanar expounds the twelve links of dependent arising at Kanchi."),
+    ],
+    "civaka_cintamani": [
+        ("cc:1",   "Invocation & Preface",             "Refuge in the Jina whose bliss is self-won, his dharma, and his assembly."),
+        ("cc:3",   "Emangadam & Civakan's Birth",      "The monsoon-blessed land of Emangadam and the beginning of Prince Civakan's story."),
+        ("cc:23",  "Gandharvadattai's Contest",        "Debates over fate versus effort lead to the musical contest that wins Gandharvadattai."),
+        ("cc:51",  "Equanimity in Exile",              "Freed from prison, Civakan meets both triumph and loss with calm as fruit of past deeds."),
+        ("cc:100", "Triumphant Return to the City",    "Civakan enters his father's royal city in victory as the townspeople celebrate."),
+        ("cc:112", "Mukti: The Turn to Renunciation",  "At the Jina temple, Civakan turns from kingdom and pleasures toward liberation."),
+    ],
+    "valayapathi": [
+        ("vp:1", "Surviving Fragments (72 verses)",    "Quoted in later anthologies: release from past deeds, wealth, and Jain dharma."),
+    ],
+    "kundalakesi": [
+        ("kd:1", "Surviving Fragments (19 verses)",    "Nineteen treasured fragments on impermanence, compassion, and Buddhist debate."),
+    ],
+}
+
+# Strictly separated 2526 extrapolation metadata (NEVER mixed into or linked to the classical graph).
+# Couplets & scansion are loaded verbatim from site/nilai/index.html (<script data-slot="1..10">).
+FUTURE_2526_META = {
+    "disclaimer": "Imagined 2026 extrapolation (கற்பனை) — stands entirely on its own for pondering the next 500 years, separate from the 48-book classical knowledge graph. Newly composed in 2026 in kural venba metre (checked by scripts/venba_check.py) and not yet reviewed by a Tamil scholar.",
+    "themeNote": "Questions for accelerated human evolution over the next five centuries: cognitive discernment when answers are infinite, moral stake in living bodies, shared human commons, and inward flourishing when machines perform every outer task.",
+    "heroImg": "future_hero.jpg",
+    "frontiers": [
+        {
+            "id": "discernment",
+            "title": "Cognitive Bandwidth & Discernment",
+            "ta": "பொறியறிவும் அளவையும்",
+            "kicker": "2526 · Question 01 · Knowing vs Judging",
+            "img": "future_01_discernment.jpg",
+            "question": "When intelligence and fluent answers are infinite, what sharpens human judgment instead of dulling it?",
+            "dilemma": {
+                "prompt": "In 2526, cognitive companions whisper instant answers before you finish forming a doubt. Where do you invest human effort?",
+                "choices": [
+                    {"label": "Scale evidence discipline (அளவை)", "take": "Matches Couplets 1, 2 & 6: abundance shifts scarcity from knowing to judging. Keep testing, falsifiability, and questioning alive."},
+                    {"label": "Keep the mind's slow first-person struggle", "take": "Matches Couplet 1: chosen difficulty trains discernment so tools amplify human judgment rather than replacing it."}
+                ]
+            },
+            "slots": [1, 2, 6]
+        },
+        {
+            "id": "embodiment",
+            "title": "Embodiment, Kinship & Moral Stake",
+            "ta": "உயிர்மெய்யும் இணக்கமும்",
+            "kicker": "2526 · Question 02 · Speech Without a Body",
+            "img": "future_02_embodiment.jpg",
+            "question": "A machine can simulate empathy and render verdicts at light-speed. What stays tied to a living body that can feel pain and owe a debt?",
+            "dilemma": {
+                "prompt": "An autonomous civic model offers faster rulings than any human court — yet cannot feel pain or regret if wrong. Who holds responsibility?",
+                "choices": [
+                    {"label": "Tie every voice to an accountable living body", "take": "Matches Couplet 3: speech with no body has no moment that feels pain or owes a debt — keep a human who bears the weight of judgment."},
+                    {"label": "Keep testing felt kinship vs calculation", "take": "Matches Couplet 5: calculation scales infinitely while the inner self's felt kinship must be lived and continually examined."}
+                ]
+            },
+            "slots": [3, 5]
+        },
+        {
+            "id": "pluralism",
+            "title": "Shared Commons & Human Agency",
+            "ta": "யார்க்கும் பொது",
+            "kicker": "2526 · Question 03 · Refusing to Eat Alone",
+            "img": "future_03_commons.jpg",
+            "question": "If accelerated cognition concentrates in a few hands, humanity fractures. What does it mean to refuse to eat knowledge alone?",
+            "dilemma": {
+                "prompt": "Cognitive augmentation arrives first as a privilege for the few. What principle keeps human evolution plural and free?",
+                "choices": [
+                    {"label": "Build intelligence as a shared public commons", "take": "Matches Couplet 4: the world stands on those who will not eat alone — measure progress by who is nourished, not how much is computed."},
+                    {"label": "Protect diverse human paths & plural agency", "take": "Matches Couplet 4: keep open tables and independent voices so humanity steers its tools instead of converging on one oracle."}
+                ]
+            },
+            "slots": [4]
+        },
+        {
+            "id": "evolution",
+            "title": "Scale, Impermanence & Love",
+            "ta": "விசும்பும் அன்பும்",
+            "kicker": "2526 · Question 04 · What Remains Human",
+            "img": "future_04_evolution.jpg",
+            "question": "From inside the atom to open cosmos, when machines can do every external task, what inward capacities become the frontier of human evolution?",
+            "dilemma": {
+                "prompt": "Five centuries from now, almost every external labour is automated. What defines a flourishing human life?",
+                "choices": [
+                    {"label": "Build for revision (நிலையாமை) & open awareness", "take": "Matches Couplets 7, 8 & 9: scale stops being a wall and becomes a window; learning impermanence keeps life unbewildered through rapid change."},
+                    {"label": "Measure every capability by love & care (அன்பு)", "take": "Matches Couplet 10: even in an age when machines do everything, the wealth called love is what marks us human."}
+                ]
+            },
+            "slots": [7, 8, 9, 10]
+        }
+    ]
+}
+
+
+def load_future_2526():
+    """Extract the 10 verified Nilaikkural couplets verbatim from site/nilai/index.html."""
+    nilai_path = ROOT / "site" / "nilai" / "index.html"
+    couplets = []
+    if nilai_path.is_file():
+        html = nilai_path.read_text(encoding="utf-8")
+        for m in re.finditer(r'<script type="text/plain" data-slot="(\d+)">(.*?)</script>', html, re.S):
+            slot = int(m.group(1))
+            obj = json.loads(m.group(2))
+            obj["slot"] = slot
+            couplets.append(obj)
+        couplets.sort(key=lambda x: x["slot"])
+    return {
+        "status": "extrapolation",
+        "year": 2526,
+        "heroImg": FUTURE_2526_META["heroImg"],
+        "disclaimer": FUTURE_2526_META["disclaimer"],
+        "themeNote": FUTURE_2526_META["themeNote"],
+        "frontiers": FUTURE_2526_META["frontiers"],
+        "couplets": couplets,
+    }
 
 TYPES = ["agrees", "develops", "qualifies", "tension", "same_image", "parallel_domain"]
 GRADES = ["sound", "weak", "forced", "wrong"]
@@ -196,16 +430,22 @@ def main():
         for l in part["links"]:
             links.append((l["a"], l["b"], l["type"], l["grade"], fi))
 
-    # every book on the map, with its shard
+    # every book on the map, with its shard and grounded historical timeline context
     books = []
     for b, m in books_meta.items():
         if b not in layout["books"]:
             raise SystemExit("layout.json has no position for %s" % b)
         x, y, r = layout["books"][b]
+        g_era, g_year, g_span, g_trad, g_about = GROUP_TIMELINE.get(
+            m["group"], (3, 900, "Classical Tamil", kg["groups"][m["group"]]["name"], ""))
+        bi = BOOK_INFO.get(b, {})
         books.append({"id": b, "name": m["name"], "ta": m["tamil"], "group": m["group"],
                       "groupName": kg["groups"][m["group"]]["name"], "prefix": m["prefix"],
                       "unit": m.get("unit") or "verses", "verses": m["verses"], "x": x, "y": y, "r": r,
-                      "color": layout["groups"][m["group"]], "file": book_file.get(b)})
+                      "color": layout["groups"][m["group"]], "file": book_file.get(b),
+                      "era": bi.get("era", g_era), "year": bi.get("year", g_year),
+                      "span": bi.get("span", g_span), "author": bi.get("author", g_trad),
+                      "about": bi.get("about", g_about), "img": bi.get("img")})
 
     # bridges between books, counted by grade
     pair = {}
@@ -273,7 +513,7 @@ def main():
             notes[(l["a"], l["b"])] = l.get("note") or ""
     adult_l = [i for i, (a, b, t, g, fi) in enumerate(links)
                if a in adult_v or b in adult_v or ADULT.search(notes.get((a, b), ""))]
-    adult_ch = sorted(c for c, ch in chapters.items() if ADULT.search(ch.get("theme") or ""))
+    adult_ch = sorted(c for c, ch in chapters.items() if c not in ADULT_CH_ALLOW and ADULT.search(ch.get("theme") or ""))
 
     # concept threads: for each concept, the sound links between two verses in different books that
     # both carry it, as indices into the links list. A quest walks one of these chains.
@@ -380,19 +620,39 @@ def main():
     index = json.loads((ROOT / "kg/groups/index.json").read_text(encoding="utf-8"))
     fields = index.get("grammar", {}).get("frame_fields", {})
 
+    # Taxonomy realms & concept -> realm mapping from the published Atlas core
+    tax = kg.get("taxonomy") or {}
+    tax_cats = {c["id"]: [c["tamil"], c["name"], c["gloss"], CAT_IMG.get(c["id"], "03_discernment.jpg")]
+                for c in tax.get("categories", [])}
+    concept_cat = {}
+    for cid, place in (tax.get("placement") or {}).items():
+        prim = (place.get("primary") or "").split(".")[0]
+        if prim in tax_cats:
+            concept_cat[cid] = prim
+
+    # Curated major scenes for the Five Great Epics (verify every chapter ID exists in published chapters)
+    epic_major = {}
+    for eb, items in EPIC_MAJOR_SCENES.items():
+        epic_major[eb] = [{"ch": ch, "en": en, "hook": hook} for ch, en, hook in items if ch in chapters]
+
+    future_2526 = load_future_2526()
+
     data = {
         "source": "Built by scripts/build_payanam.py from the published Atlas shards in viz/.",
-        "files": files, "types": TYPES, "grades": GRADES,
+        "files": files, "types": TYPES, "grades": GRADES, "eras": ERAS,
         "groups": {g: {"name": kg["groups"][g]["name"], "color": layout["groups"][g]} for g in kg["groups"]},
         "books": books, "bridges": bridges, "links": link_rows,
-        "roles": [{k: r[k] for k in ("id", "letter", "en", "ta", "blurb", "concepts")} for r in ROLES],
+        "roles": [{k: r[k] for k in ("id", "letter", "en", "ta", "blurb", "concepts", "img")} for r in ROLES],
         "lens": lens, "roleBooks": role_books,
-        "concepts": {c: [v["tamil"], v["gloss"]] for c, v in concepts.items()},
+        "concepts": {c: [v["tamil"], v["gloss"], concept_cat.get(c, "")] for c, v in concepts.items()},
+        "taxCats": tax_cats,
         "conceptBooks": concept_books,
         "threads": threads, "roleThreads": role_threads, "roleWalks": role_walks,
         "offSense": {c: sorted(ids) for c, ids in sorted(off_sense.items())},
         "adult": {"verses": sorted(adult_v), "links": adult_l, "chapters": adult_ch, "concepts": ADULT_CONCEPTS},
         "landmarks": landmarks,
+        "epicMajorScenes": epic_major,
+        "future2526": future_2526,
         "totals": {"books": len(books), "verses": sum(1 for v in verses.values() if v["book"] != "tholkappiyam"),
                    "grammarUnits": sum(1 for v in verses.values() if v["book"] == "tholkappiyam"),
                    "links": len(links), "sound": sum(1 for l in links if l[3] == "sound"),
