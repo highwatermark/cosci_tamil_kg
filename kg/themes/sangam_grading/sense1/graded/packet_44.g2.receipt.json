@@ -1,0 +1,36 @@
+{
+  "role": "g2",
+  "requested_model": "gemini-4-neon-high",
+  "effort": "high",
+  "client": "agy",
+  "client_version": "1.5.24",
+  "input_sha256": {
+    "sense-grader-brief.md": "40179952d675cb54a9e83b1f36f02536fb11b15089962e3b51cb506b6d7a25eb",
+    "packet_44.md": "5b6fd17fbb2294397242f59ed4d66636c89498736e95655570bc6109d33fd77c"
+  },
+  "started_utc": "2026-12-04T23:36:25.789889+00:00",
+  "state": "returned",
+  "elapsed_seconds": 415.686,
+  "exit_code": 0,
+  "provider_output_sha256": "291aea0e93af031f216a3152e48691e81c936e65dc012ba8fd9292efa5216e22",
+  "session_id": "3dd96be3-5cb6-46c3-859e-98aa94693072",
+  "usage": {
+    "input_tokens": 31023,
+    "output_tokens": 49693,
+    "thinking_tokens": 43544,
+    "cache_read_tokens": 0,
+    "total_tokens": 80716
+  },
+  "client_duration_seconds": 413.042177,
+  "client_init": {
+    "model": "gemini-4-neon-high",
+    "permission_mode": "request-review"
+  },
+  "reported_model": "gemini-4-neon-high",
+  "model_evidence": "Antigravity init.model",
+  "output_sha256": "f6c930180da6aef5dbec9c588af079a9fd53e89436d76f56e9cca4eac9df0a65",
+  "items": {
+    "links": 0,
+    "senses": 60
+  }
+}

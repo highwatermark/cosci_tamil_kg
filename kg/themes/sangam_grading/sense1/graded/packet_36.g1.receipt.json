@@ -1,0 +1,77 @@
+{
+  "role": "g1",
+  "requested_model": "claude-opus-5-5",
+  "effort": "high",
+  "client": "claude",
+  "client_version": "2.1.332 (Claude Code)",
+  "input_sha256": {
+    "sense-grader-brief.md": "40179952d675cb54a9e83b1f36f02536fb11b15089962e3b51cb506b6d7a25eb",
+    "packet_36.md": "29b3ad563fda6603b3c389910a71e33ae1692b2df9cbc4a3bc17ab7ecf8d518c"
+  },
+  "started_utc": "2026-12-04T22:21:37.586292+00:00",
+  "state": "returned",
+  "elapsed_seconds": 105.96,
+  "exit_code": 0,
+  "provider_output_sha256": "ee167d3f616a45e64623d6dc041b079d33173a5d974e39e86ffc254c508fd3bf",
+  "session_id": "48b29cc2-9bc4-44e4-aabd-e342688f2cb4",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 29318,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 11664,
+    "output_tokens_details": {
+      "thinking_tokens": 5364
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 29318,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 11664,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 29318,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 29318
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "by_model": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 11664,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 29318,
+      "webSearchRequests": 0,
+      "costUSD": 0.467832,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 5364,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 29318,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "client_duration_ms": 105446,
+  "reported_model": "claude-opus-5-5",
+  "model_evidence": "Claude result.modelUsage",
+  "output_sha256": "da110fa13c99650084803790cf0f1937c7388d0a517bf18d18b1d3237bc4ff92",
+  "items": {
+    "links": 0,
+    "senses": 59
+  }
+}

@@ -120,24 +120,27 @@ LANDMARKS = [
      "The Tholkappiyam has no literary links: it is the grammar the poems are read by."),
 ]
 
-# Concepts whose Tamil word has a second sense that the tags sometimes follow (screened 2026-12-04;
-# see docs/concept-sense-check.md). A verse tagged with one of these is set aside for that concept in
-# the game when its reading uses the other sense and not the glossed one, so a thread never jumps
-# senses. The Atlas tags themselves are unchanged.
-def _w(words):
-    return re.compile(r"\b(?:%s)\b" % words, re.I)
+# Concepts whose Tamil word has a second sense (docs/concept-sense-check.md). The Atlas tags were
+# corrected by a blind sense wave (kg/themes/sangam_grading/sense1): a tag moved only where all three
+# readers agreed. What remains is held here: a verse still carrying one of these tags is set aside for
+# that concept in the game when at least two of the three readers said the verse is not about the
+# tag's own sense (contested queue), or all three said so but the tag could not move (held), so a
+# thread never jumps senses.
+SENSE_WAVES = ROOT / "kg/themes/sangam_grading"
 
 
-SENSE_GUARD = {
-    "iravu": (_w("beg|begs|begging|beggar|beggars|ask|asks|asking|alms|petition|suppliants?|supplicants?|gifts?"), _w("night|nights|midnight|darkness")),
-    "kaalam": (_w("timing|right time|seasons?|occasions?|opportunity|time to act|wait|waits|waiting|moment"), _w("day|days|night|nights|hours?|morning|evening|years|ages?")),
-    "arul": (_w("compassion|kindness|kind|mercy|merciful|pity|living beings|creatures|tender|cruel|cruelty|kill|killing"), _w("god|lord|siva|shiva|divine|murugan|vishnu|deity|worship|devotees?")),
-    "padai": (_w("army|armies|troops|forces|host|soldiers|warriors|ranks"), _w("weapons?|spears?|swords?|bows?|arrows?|blades?|discus|staff")),
-    "uyir": (_w("life|lives|breath|alive|die|dies|death|dying|live"), _w("souls?|beings|creatures|living things")),
-    "kalavu": (_w("theft|thief|thieves|steal|steals|stealing|stolen|rob|robbers?|goldsmith"), _w("tryst|lovers?|beloved|heroine|secret love|union")),
-    "kudi": (_w("lineage|line|famil(?:y|ies)|birth|born|clan|ancestors?|house of|descent|noble"), _w("subjects|citizens|populace|tax|taxes")),
-    "makkal": (_w("child|children|sons?|daughters?|infant|baby|offspring|womb|bore|birth|born|prince|princess|heir"), _w("people|subjects|citizens|mankind|humans?|human beings|populace|mortals")),
-}
+def sense_holds():
+    holds = {}
+    q = SENSE_WAVES / "contested" / "sense-queue.json"
+    for x in json.loads(q.read_text(encoding="utf-8")) if q.exists() else []:
+        if sum("A" not in x[r] for r in ("m", "g1", "g2")) >= 2:
+            holds.setdefault(x["concept"], set()).add(x["id"])
+    for pub in sorted(SENSE_WAVES.glob("sense*/publication.json")):
+        for x in json.loads(pub.read_text(encoding="utf-8"))["held"]:
+            if "A" not in x["answer"]:
+                holds.setdefault(x["concept"], set()).add(x["id"])
+    return holds
+
 
 # Family view (on by default in the game): a verse, link note or epic scene summary that speaks of
 # grown-up love, gore or drinking is marked, so the game keeps it out of quests and lists and hides
@@ -252,13 +255,10 @@ def main():
             lens[vid] = code
 
     off_sense = {}
-    for vid, v in verses.items():
-        for c in v.get("c") or []:
-            if c in SENSE_GUARD:
-                keep, other = SENSE_GUARD[c]
-                r = v.get("r") or ""
-                if other.search(r) and not keep.search(r):
-                    off_sense.setdefault(c, []).append(vid)
+    for c, ids in sense_holds().items():
+        kept = sorted(vid for vid in ids if vid in verses and c in (verses[vid].get("c") or []))
+        if kept:
+            off_sense[c] = kept
     off = {c: set(ids) for c, ids in off_sense.items()}
 
     def carries(vid, c):

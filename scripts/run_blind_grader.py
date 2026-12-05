@@ -34,6 +34,17 @@ ASSIGNMENT = (
     "packet. Give the deciding Tamil in each link reason. Return just the "
     "requested JSON object. The caller saves this response to the assigned file."
 )
+SENSE_ASSIGNMENT = (
+    "You are an independent blind reader of Tamil literature. The complete "
+    "brief comes first, followed by one complete packet. Read the brief, then "
+    "every line of the packet. Use only these two documents. Answer every "
+    "QUESTION on its merits from the supplied Tamil. The readings are claims to "
+    "check. Use no tools, other files, past conversations, web, remembered "
+    "translations or modern commentary. Do not aim for any proportion of "
+    "answers. Retain the exact question labels, verse IDs and concept IDs in "
+    "packet order. Give the deciding Tamil in each reason. Return just the "
+    "requested JSON object. The caller saves this response to the assigned file."
+)
 
 
 def dump(path, value):
@@ -76,16 +87,18 @@ def decode_answer(text):
     answer = json.loads(body)
     if not isinstance(answer, dict) or not isinstance(answer.get("links"), list):
         raise ValueError("Grader did not return a packet object with a links array")
+    if "senses" in answer and not isinstance(answer["senses"], list):
+        raise ValueError("Grader returned a senses field that is not an array")
     return answer
 
 
-def cli(role, logs):
+def cli(role, logs, assignment=ASSIGNMENT):
     if role == "g1":
         return ["claude", "--print", "--model", MODELS[role], "--effort", "high",
                 "--safe-mode", "--tools", "", "--strict-mcp-config",
                 "--mcp-config", '{"mcpServers":{}}', "--disable-slash-commands",
                 "--no-chrome", "--no-session-persistence", "--permission-mode",
-                "dontAsk", "--output-format", "json", "--system-prompt", ASSIGNMENT]
+                "dontAsk", "--output-format", "json", "--system-prompt", assignment]
     denied = ["read_file", "write_file", "read_url", "execute_url", "command", "mcp"]
     settings = {"allowNonWorkspaceAccess": False, "toolPermission": "request-review",
                 "permissions": {"deny": [name + "(*)" for name in denied]}}
@@ -145,9 +158,10 @@ def main():
     out = folder / f"{packet.stem}.{args.role}.json"
     original = {p.name: digest(p) for p in files}
     docs = f"--- {brief.name} ---\n{brief.read_text()}\n--- {packet.name} ---\n{packet.read_text()}"
-    command = cli(args.role, logs)
+    assignment = SENSE_ASSIGNMENT if brief.name == "sense-grader-brief.md" else ASSIGNMENT
+    command = cli(args.role, logs, assignment)
     payload = docs if args.role == "g1" else json.dumps({
-        "event": "user", "message": {"content": ASSIGNMENT + "\n\n" + docs}},
+        "event": "user", "message": {"content": assignment + "\n\n" + docs}},
         ensure_ascii=False) + "\n"
     version = subprocess.check_output([command[0], "--version"], cwd=folder, text=True).strip()
     meta = {"role": args.role, "requested_model": MODELS[args.role], "effort": "high",
