@@ -4,6 +4,10 @@ A knowledge graph of classical and devotional Tamil literature, built from a mir
 [Project Madurai list of works](https://www.projectmadurai.org/pmworks.html) (crawled 2026-10-31;
 the list was last updated by the site on 20 May 2026).
 
+![The Atlas links ring: every link graded sound between two different books, lit one group at a time](docs/img/atlas_ring.gif)
+
+*The Atlas's links ring. Each tick on the ring is a verse, grouped by book and tradition. Each line is a link that both graders called sound between two different books: 5,774 links across 47 books. The animation lights up one group at a time. Open it live in the [Tamil Corpus Atlas](https://highwatermark.github.io/cosci_tamil_kg/viz/) (Links view, three or more books shown).*
+
 ## Status: complete (29 November 2026)
 
 The project reached its planned end with Stage 4 (commit `7434acf`). By the owner's decision of
@@ -11,12 +15,12 @@ The project reached its planned end with Stage 4 (commit `7434acf`). By the owne
 
 | | |
 |---|---|
-| Books | 48, in 13 groups (47 literary books and the Tholkappiyam) |
+| Books | 48, in 14 groups (47 literary books and the Tholkappiyam) |
 | Literary verses and units | 28,008, each with a reading and concepts |
 | Grammar verses (Tholkappiyam) | 1,603 in 76 chapters (the payiram and 1,602 nurpas) |
 | Grammar tags, published / held back | 37,439 / 4,239 (published only where the marker and both graders agree) |
 | Links, all graded | 18,119, of which 10,709 sound |
-| Links between groups | 7,053, of which 3,834 sound |
+| Links between groups | 7,514, of which 3,952 sound |
 | Shared concepts | 532 |
 
 **Where to start.** Build the site with `python3 -I scripts/build_publish.py`, serve it with
